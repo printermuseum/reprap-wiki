@@ -1,0 +1,39 @@
+Partlist exported from C:/Documents and Settings/Owner/Desktop/tiny2313_stepper_2_SMc_glass.sch at 11/17/2010 4:50:42 PM
+
+Part     Value         Device            Package     Description                           
+C1       22pf          C-EUC0805         C0805       CAPACITOR, European symbol            
+C2       22pf          C-EUC0805         C0805       CAPACITOR, European symbol            
+C3       100n          C-EUC0805         C0805       CAPACITOR, European symbol            
+C4       470uf 16v     CPOL-EUF          PANASONIC_F POLARIZED CAPACITOR, European symbol  
+C6       0.1uf         C-EUC0805         C0805       CAPACITOR, European symbol            
+C7       470uf 50V     CPOL-EUF          PANASONIC_F POLARIZED CAPACITOR, European symbol  
+C8       0.1uf         C-EUC0805         C0805       CAPACITOR, European symbol            
+D1       SB560         SCHOTTKY-DIODESMD SMB         Schottky Diode                        
+D2       SB560         SCHOTTKY-DIODESMD SMB         Schottky Diode                        
+D3       SB560         SCHOTTKY-DIODESMD SMB         Schottky Diode                        
+D4       SB560         SCHOTTKY-DIODESMD SMB         Schottky Diode                        
+D5       SB560         SCHOTTKY-DIODESMD SMB         Schottky Diode                        
+D6       SB560         SCHOTTKY-DIODESMD SMB         Schottky Diode                        
+D7       SB560         SCHOTTKY-DIODESMD SMB         Schottky Diode                        
+D8       SB560         SCHOTTKY-DIODESMD SMB         Schottky Diode                      
+
+IC1      TINY2313      ATTINY2313V-10S   SO20L       MICROCONTROLLER                       
+ISP1     AVRISP-6      AVRISP-6          AVRISP      AVR ISP HEADER                        
+J1       i2c           PINHD-1X2         1X02        PIN HEADER                            
+J2       i2c           PINHD-1X2         1X02        PIN HEADER                            
+JP1      FTDI          M06SIP            1X06        Header 6                              
+L298P--1 L298P         L298P             POWERSO-20  L298P                                 
+LED1     PWR           LED5MM            LED5MM      LED                                   
+LED2     PD6           LED5MM            LED5MM      LED                                   
+Q1       16Mhz         CRYSTALSMD        HC49UP      Crystals                              
+R1       4k7           R-EU_R0805        R0805       RESISTOR, European symbol             
+R2       4k7           R-EU_M0805        M0805       RESISTOR, European symbol             
+R3       4k7           R-EU_R0805        R0805       RESISTOR, European symbol             
+R4       1k            R-EU_R0805        R0805       RESISTOR, European symbol             
+R5       1k            R-EU_R0805        R0805       RESISTOR, European symbol             
+S1       Reset         10-XX             B3F-10XX    OMRON SWITCH                          
+SV4      Home          MA03-1            MA03-1      PIN HEADER                            
+SV5      End           MA03-1            MA03-1      PIN HEADER                            
+X1       M1            AK500/2           AK500/2     CONNECTOR                             
+X2       M2            AK500/2           AK500/2     CONNECTOR                             
+X3       9090-4V       9090-4V           9090-4V     Disk Drive Power four position        
