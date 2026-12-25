@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1100" height="1100">
+  <defs>
+    <linearGradient id="linearGradient1">
+      <stop stop-color="white" stop-opacity="1" offset="0" />
+      <stop stop-color="white" stop-opacity="0" offset="1" />
+    </linearGradient>
+    <linearGradient id="linearGradient2">
+      <stop stop-color="#4E4E4E" stop-opacity="1" offset="0" />
+      <stop stop-color="black" stop-opacity="1" offset="1" />
+    </linearGradient>
+    <linearGradient id="linearGradient3">
+      <stop stop-color="white" stop-opacity="1" offset="0" />
+      <stop stop-color="black" stop-opacity="1" offset="1" />
+    </linearGradient>
+    <radialGradient cx="540" cy="385" r="275" fx="540" fy="385" id="radialGradient1" xlink:href="#linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.493015,-5.379777e-2,4.839223e-2,1.342989,-294.0629,-143.4861)" />
+    <radialGradient cx="568" cy="570" r="377" fx="568" fy="570" id="radialGradient2" xlink:href="#linearGradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.267284,-1.180291e-2,5.762025e-3,1.047278,-155.0534,-20.27359)" />
+    <radialGradient cx="540" cy="385" r="275" fx="540" fy="385" id="radialGradient3" xlink:href="#linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.10631,1.509336,-1.340454,9.685578e-2,1220.969,-261.0332)" />
+    <radialGradient cx="540" cy="385" r="275" fx="540" fy="385" id="radialGradient4" xlink:href="#linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-6.735522e-2,-1.5013,1.342506,-6.18357e-2,-142.6139,1497.407)" />
+    <radialGradient cx="540" cy="385" r="275" fx="540" fy="385" id="radialGradient5" xlink:href="#linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1.493984,-4.648212e-4,4.177708e-4,-1.343861,1420.743,1279.781)" />
+    <radialGradient cx="540" cy="385" r="275" fx="540" fy="385" id="radialGradient6" xlink:href="#linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.985929,0.138825,-0.146981,-1.043851,1203.15,1089.059)" />
+    <radialGradient cx="540" cy="385" r="275" fx="540" fy="385" id="radialGradient7" xlink:href="#linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.275669,-1.213782,1.1691,-0.266605,36.63663,1420.989)" />
+    <radialGradient cx="540" cy="385" r="275" fx="540" fy="385" id="radialGradient8" xlink:href="#linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.149787,1.271714,-1.121532,0.133563,1113.204,-146.8534)" />
+    <radialGradient cx="540" cy="385" r="275" fx="540" fy="385" id="radialGradient9" xlink:href="#linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.105552,7.74798e-3,-8.129093e-3,1.159958,-63.07552,-106.2507)" />
+  </defs>
+  <path d="M 790,864 C 744,864 592,800 561,585 C 533,396 662,312 770,312 C 914,312 1045,427 1050,581 C 1055,735 939,863 790,864 z " fill="url(#radialGradient3)" />
+  <path d="M 790,864 C 744,864 592,800 561,585 C 533,396 662,312 770,312 C 914,312 1045,427 1050,581 C 1055,735 939,863 790,864 z " fill="url(#radialGradient8)" />
+  <path d="M 317,391 C 363,392 513,460 539,674 C 562,863 431,943 323,940 C 179,936 51,818 50,665 C 49,512 168,388 317,391 z " fill="url(#radialGradient4)" />
+  <path d="M 317,391 C 363,392 513,460 539,674 C 562,863 431,943 323,940 C 179,936 51,818 50,665 C 49,512 168,388 317,391 z " fill="url(#radialGradient7)" />
+  <path d="M 945 570 A 377 321 0 1 1  191,570 A 377 321 0 1 1  945 570 z" transform="matrix(0.817083,-0.613018,0.730339,0.998319,-316.3828,369.4199)" fill="url(#radialGradient2)" />
+  <path d="M 807,327 C 783,424 581,459 434,450 C 338,444 247,435 255,327 C 255,183 379,57 531,57 C 683,57 840,189 807,327 z " fill="url(#radialGradient1)" />
+  <path d="M 807,327 C 783,424 581,459 434,450 C 338,444 247,435 255,327 C 255,183 379,57 531,57 C 683,57 840,189 807,327 z " fill="url(#radialGradient9)" />
+  <path d="M 343,771 C 347,725 421,578 634.2163,562 C 823,547 896,682 889,789 C 879,933 755,1055 603,1050 C 451,1044 333,920 343,771 z " fill="url(#radialGradient5)" />
+  <path d="M 343,771 C 347,725 421,578 634.2163,562 C 823,547 896,682 889,789 C 879,933 755,1055 603,1050 C 451,1044 333,920 343,771 z " fill="url(#radialGradient6)" />
+</svg>
