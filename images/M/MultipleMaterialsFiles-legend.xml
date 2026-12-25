@@ -1,0 +1,67 @@
+<!-- the values in this file are made-up and are only used to illustrate structure.  -->
+<reprap-fab-at-home-build version="0.1">
+	<!-- a build consists of a variety of objects -->
+	<object name="Corner Bracket">
+		<!-- each object can contain multiple files. -->
+		<files>
+			<!-- each file has a location, filetype, and material -->
+			<file location="1.stl" filetype="application/sla" material="HDPE">
+				<!-- you can specify a transform on the file level.  it is applied to this file only. -->
+				<transform3D>
+				     <row m00="1.0" m01="0.0" m02="0.0" m03="2.0"/>
+				     <row m10="0.0" m11="1.0" m12="0.0" m13="2.0"/>
+				     <row m20="0.0" m21="0.0" m22="1.0" m23="2.0"/>
+				     <row m30="0.0" m31="0.0" m32="0.0" m33="1.0"/>
+				</transform3D>
+			</file>
+			<file location="2.stl" material="Silicone">
+				<transform3D>
+				     <row m00="1.0" m01="0.0" m02="0.0" m03="2.0"/>
+				     <row m10="0.0" m11="1.0" m12="0.0" m13="2.0"/>
+				     <row m20="0.0" m21="0.0" m22="1.0" m23="2.0"/>
+				     <row m30="0.0" m31="0.0" m32="0.0" m33="1.0"/>
+				</transform3D>
+			</file>
+		</files>
+		<!-- you can also supply a transform on the object level that is applied to every file in the object, after they are all loaded. -->
+		<transform3D>
+		     <row m00="1.0" m01="0.0" m02="0.0" m03="2.0"/>
+		     <row m10="0.0" m11="1.0" m12="0.0" m13="2.0"/>
+		     <row m20="0.0" m21="0.0" m22="1.0" m23="2.0"/>
+		     <row m30="0.0" m31="0.0" m32="0.0" m33="1.0"/>
+		</transform3D>
+	</object>
+	<object name="X Carriage">
+		<files>
+			<file location="http://www.example.com/xcarriage.stl" material="HDPE">
+				<transform3D>
+				     <row m00="1.0" m01="0.0" m02="0.0" m03="2.0"/>
+				     <row m10="0.0" m11="1.0" m12="0.0" m13="2.0"/>
+				     <row m20="0.0" m21="0.0" m22="1.0" m23="2.0"/>
+				     <row m30="0.0" m31="0.0" m32="0.0" m33="1.0"/>
+				</transform3D>
+			</file>
+			<file location="3.stl" material="Polyfilla">
+				<transform3D>
+				     <row m00="1.0" m01="0.0" m02="0.0" m03="2.0"/>
+				     <row m10="0.0" m11="1.0" m12="0.0" m13="2.0"/>
+				     <row m20="0.0" m21="0.0" m22="1.0" m23="2.0"/>
+				     <row m30="0.0" m31="0.0" m32="0.0" m33="1.0"/>
+				</transform3D>
+			</file>
+		</files>
+		<transform3D>
+		     <row m00="1.0" m01="0.0" m02="0.0" m03="0.0"/>
+		     <row m10="0.0" m11="1.0" m12="0.0" m13="0.0"/>
+		     <row m20="0.0" m21="0.0" m22="1.0" m23="0.0"/>
+		     <row m30="0.0" m31="0.0" m32="0.0" m33="1.0"/>
+		</transform3D>
+	</object>
+	<!-- you can also supply a transform on the build level that is applied to each and every object, after they are all loaded. -->
+	<transform3D>
+	     <row m00="1.0" m01="0.0" m02="0.0" m03="0.0"/>
+	     <row m10="0.0" m11="1.0" m12="0.0" m13="0.0"/>
+	     <row m20="0.0" m21="0.0" m22="1.0" m23="0.0"/>
+	     <row m30="0.0" m31="0.0" m32="0.0" m33="1.0"/>
+	</transform3D>
+</reprap-fab-at-home-build>
