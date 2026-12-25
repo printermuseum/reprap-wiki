@@ -1,0 +1,38 @@
+{{Development
+|name = Hangprinter
+|status = working
+|image = 800px-Hangprinter_v3_printing_01.jpg
+|description = A RepRap using walls and ceiling as its frame
+|author = tobben
+|contributors = [[User:NinthDimension|NinthDimension]]
+|license = [[GPL]]
+|reprap = Sui Generis
+|url =  https://hangprinter.org
+|cadModel = OpenSCAD
+|categories = [[:Category:Working developments|Working developments]]
+}}
+
+The Hangprinter is an original RepRap design created by Torbjørn Ludvigsen ([[user:tobben]]) that is installed in a given space using the room itself as the frame. The design can also fit in a frame or under a table if one so desires. The printer has an effector that is suspended from the ceiling and moves using stationary motors with pulleys and very stiff line.
+
+{{#ev:vimeo|271008419}}
+
+== Advantages Over Traditional Designs ==
+<ul>
+<li> Low part count.</li>
+
+<li> Huge build volume (especially height) ([[MegaRap]]).</li>
+<li> Space efficient. When printer is idle, it retracts itself up to the ceiling, leaving the whole room, including all desktop area, free to be used for other things.</li>
+</ul>
+
+== Drawbacks Compared To Traditional Designs ==
+<ul> 
+<li> Reliability. Nothing unsolvable, but fewer engineering hours have been put into the details of this design compared to traditional ones. </li>
+<li> Takes up much space while printing. </li>
+</ul>
+
+== Further reading ==
+
+* See [https://hangprinter.org hangprinter.org] for up to date links and information. -tobben
+* https://hangprinter.org/resources/ has a list of some of the people who have built a Hangprinter.
+* [[B&TRap]]
+* Is Hangprinter a kind of {{tag|Delta}} ?

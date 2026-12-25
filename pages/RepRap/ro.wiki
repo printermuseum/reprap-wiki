@@ -1,0 +1,185 @@
+Other translations in Romanian:
+[[Generation_7_Electronics/ro|Translation of Generation 7 Electronics]]
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Bine aţi venit la <span id="projectName" style="color:#005288;">RepRap.org</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+
+[[File:Inside3DPrinting150x150.jpg|left|link=http://www.inside3dprinting.com]]'''ŞTIRI: Veniţi la  [http://www.inside3dprinting.com/ Evenimentul "Inside 3D Printing" din New York City]! Evenimentul va avea loc în perioada 22-23 Aprilie 2013. Am aranjat ca reprapper-ii (adică voi!) să primiţi un discount special de 15% pentru admitere - menţionaţi codul RRP15.'''
+<br clear="all">
+
+<hr>
+
+<br><br>
+
+<b><font size="+2">RepRap</font></b> este primul proiect al omenirii cu scopul de a crea o [[wikipedia:Self-replicating machine|maşină de producţie cu capacităţi de auto-replicare]].
+
+<b>RepRap</b> ia forma unui produs [[wikipedia:Free_software|gratis]] [[wikipedia:3D printing|desktop 3D printer]] capabil să printeze obiecte 3D din plastic. De vreme ce multe dintre componentele RepRap sunt făcute din plastic, RepRap fiind cel care printează acele componente, se poate spune că RepRap este capabil de auto-replicare. RepRap poate produce un set de componente proprii pe care oricine îl poate folosi pentru asamblarea unui RepRap. Aceasta înseamnă totodată că, odata ce deţii un RepRap, poţi sa printezi [http://thingiverse.com o mulţime de piese folositoare] şi, prin urmare, poţi [[Media:Three_mendels_parent_children.jpg|tipări un alt RepRap]] pentru un [[Loaner Program|prieten]]...
+
+'''RepRap înseamnă construirea de maşini capabile de auto-replicare''' şi punerea proiectelor lor la dispoziţia oricui. Folosim imprimare 3D pentru a realiza acest lucru, dar daca dispui de alte tehnologii de replicare ce pot fi puse la dispoziţia tuturor în mod gratuit, atunci acesta este locul potrivit pentru tine.
+
+'''Reprap.org este un proiect al comunităţii''', ceea ce înseamnă că eşti binevenit să editezi majoritatea paginilor din cadrul acestui site, sau chiar sa creezi pagini proprii. Paginile portalelor [[community portal]] şi [[Development|New Development]] au multe informaţii legate de modalităţi de a te implica. Foloseşte link-urile de mai jos si din stânga pentru a explora conţinutul site-ului. Vei găsi conţinut parţial sau complet [[Translations|tradus în alte limbi]].
+
+'''RepRap''' a fost prima imprimantă 3D low-cost, iar Proiectul RepRap a declanşat revoluţia imprimantelor 3D open-source. A ajuns să fie cea mai utilizată imprimantă 3D la scară largă în rândul membrilor Comunităţii de Producători: [[File:3D-printing-user-chart.png|center]]
+
+<small>Source: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, ''Statistical Studies of Peer Production''.  [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion/ Disponibil aici].</small>
+
+
+
+</td>
+<td valign="top">
+<videoflash type="vimeo">5202148</videoflash>
+</td>
+</tr>
+</table>
+
+
+<center style="font-weight:bold;size=+5px">[[About|Despre]]   |   [http://thingiverse.com Obiecte RepRap]   |   [[Community portal|Comunitate]]   |   [[RepRap help|Ajutor şi suport]]</center>
+</div>
+</div>
+
+<br>
+<center style="font-weight:Bold;">Construieşte o maşină RepRap </center>
+
+<center>Dacă RepRap este o noutate pentru tine, ar trebui probabil să începi cu [[Prusa|Prusa Mendel]] (dacă vrei o construcţie de volum mare) sau [[RepRapPro Huxley|Huxley]] (dacă vrei o maşină de dimensiuni mici).
+</center><br>
+
+<center>
+{| cellpadding="5px"
+|{{Notice2|'''Prusa Mendel'''|height=auto;padding:10px 20px;|
+[[File:assembled-prusa-mendel.jpg|thumb|Prusa Mendel|x120px]]
+
+RepRap în mărimea originală, Orientat spre Costuri Mici si Uşurinţa de Furnizare a Componentelor
+* [[Prusa|Prezentare generală]]
+* [[Prusa_Buyers_Guide|Cum să-l obţii?]]
+* [[Prusa_Build_Manual|Cum să-l construieşti?]]
+* [[Prusa_User_Manual|Cum să-l foloseşti?]]
+* [[:Category:Prusa_Development|Îmbunătăţiri]]
+|align=left|
+}}
+
+|{{Notice2|'''MendelMax'''|height=auto;padding:10px 20px;|
+[[File:Mendelmax.jpg|x120px|thumb|MendelMax]]
+
+RepRap în mărimea originală, Orientat spre Rigiditate Structurala şi Uşurinţa Asamblării
+* [[MendelMax|Prezentare generală]]
+* [[MendelMax_Buyers_Guide|Cum să-l obţii?]]
+* [[MendelMax_Build_Manual|Cum să-l construieşti?]]
+* [[MendelMax_User_Manual|Cum să-l foloseşti?]]
+* [[:Category:MendelMax_Development|Îmbunătăţiri]]
+|align=left|
+}}
+
+|-
+
+|{{Notice2|'''Wallace'''|height=auto;padding:10px 20px;|
+[[File:Wallace.jpg|x120px|thumb|Wallace]]
+
+RepRap mai mic pentru a reduce numărul pieselor componente şi complexitatea construcţiei
+* [[Wallace|Prezentare generală]]
+* [[Wallace_Buyers_Guide|Cum să-l obţii?]]
+* [[Wallace_Build_Manual|Cum să-l construieşti?]]
+* [[Wallace_User_Manual|Cum să-l foloseşti?]]
+* [[:Category:Wallace_Development|Îmbunătăţiri]]
+|align=left|
+}}
+
+|{{Notice2|'''Mendel Original'''|height=auto;padding:10px 20px;|
+[[File:mendel.jpg|x120px|thumb|Mendel Original]]
+
+Primul design Mendel: complet funcţional, dar mult mai complicat decât variantele mai recente
+* [[Mendel|Prezentare generală]]
+* [[Mendel_Buyers_Guide|Cum să-l obţii?]]
+* [[Mendel_Build_Manual|Cum să-l construieşti?]]
+* [[Mendel_User_Manual|Cum să-l foloseşti?]]
+* [[:Category:Mendel_Development|Îmbunătăţiri]]
+|align=left|
+}}
+
+|-
+
+|{{Notice2|align=left|'''RepRapPro Huxley'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-huxley.jpg|x120px|thumb|Huxley]]
+
+RepRap mai mic pentru a reduce numărul pieselor componente şi pentru portabilitate.
+* [[RepRapPro Huxley|Prezentare generală]]
+* [[Huxley_Buyers_Guide|Cum să-l obţii?]]
+* [[RepRapPro Huxley|Cum să-l construieşti?]]
+* [[RepRapPro_Huxley_commissioning|Cum să-l foloseşti?]]
+* [[Îmbunătăţiri]]
+|align=left|
+}}
+
+|{{Notice2|align=left|'''RepRapPro Mendel'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-Mendel.jpg|x120px|thumb|Mendel]]
+
+Design RepRap pentru printare 3D cu mai multe materiale/culori.
+* [[RepRapPro Mendel|Prezentare generală]]
+* [[Mendel_Buyers_Guide|Cum să-l obţii?]]
+* [[RepRapPro Mendel|Cum să-l construieşti?]]
+* [[RepRapPro_Mendel_commissioning|Cum să-l foloseşti?]]
+* [[Îmbunătăţiri]]
+|align=left|
+}}
+
+|}
+
+</center>
+
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Recent Wiki Changes</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[:Category:Community| Comunitate]]
+[[:Category:Categories| Categorii]]
+
+
+<center style="font-weight:Bold;"> Imprimante 3D RepRap mai vechi. Design-urile pentru aceste imprimante au fost înlocuite cu design-uri mai noi (dacă decizi să le construieşti o faci pe cont propriu).</center>
+
+<center>Dacă RepRap este o noutate pentru tine, ar trebui probabil să începi cu [[Prusa|Prusa Mendel]] (dacă vrei o construcţie de volum mare) sau [[RepRapPro Huxley|Huxley]] (dacă vrei o maşină de dimensiuni mici).
+</center><br>
+
+<center>
+{| cellpadding="1px"
+|{{Notice2|'''Huxley Original'''|height=auto;padding:10px 20px;|
+[[File:Mini-mendel.jpg|x120px|thumb|Huxley Original]]
+
+Mini RepRap Original
+* [[Huxley|Prezentare generală]]
+<br><br><br><br>
+|align=left|
+}}
+
+
+|{{Notice2|'''Darwin'''|height=auto;padding:10px 20px;|
+[[File:All_3_axes_fdmd_sml.jpg|x120px|thumb|Darwin]]
+
+Primul RepRap
+* [[Darwin|Prezentare generală]]
+<br><br><br><br>
+|align=left|
+}}
+
+|}
+
+</center>
+
+<br>
+
+[[Category:Community/ro| ]]
+[[Category:Categories/ro| ]]

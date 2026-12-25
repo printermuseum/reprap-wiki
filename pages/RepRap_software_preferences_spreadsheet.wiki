@@ -1,0 +1,19 @@
+The spreadsheet below acts as a parameter glossary with suggested values (''developers, please add in columns for your own values - it'll be very interesting to compare.'')
+
+
+
+<iframe width='100%' height='600' frameborder='0' src='http://spreadsheets.google.com/pub?key=pbqMg27bCbpyAk6ak4-5UWQ&output=html&widget=true'></iframe>
+[http://spreadsheets.google.com/pub?key=pbqMg27bCbpyAk6ak4-5UWQ Edit file on Google Spreadsheets]
+
+Google will maintain an edit history.
+
+=== Users' properties files ===
+
+Here are the actual properties files.  If you upload a file, please sort it alphabetically (Linux: $ sort reprap.properties > my-name-reprap.properties) to make it easier to compare them.
+
+* [[[[image:RepRapSoftwarePreferencesSpreadsheet-../RepRapSoftwarePreferencesDocumentation/adrian-bowyer-reprap.properties|adrian-bowyer-reprap.properties]]: Adrian's properties file|thumb]]
+
+-- Main.AdrianBowyer - 11 Sep 2008
+
+
+[[Category:Darwin calibration]]

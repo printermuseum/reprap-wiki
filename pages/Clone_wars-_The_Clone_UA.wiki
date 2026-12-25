@@ -1,0 +1,318 @@
+{{Template:Not_English}}
+{{Languages|Clone_wars:_The_Clone_UA}}
+
+[[File:Reprap-gen2.png|right|300px]]
+
+== Achievements ==
+* [[File:Icono premio.png]] '''The firstborn''': The first clone of [[Clone_wars:Impresora_Death_Star|Death Star]]
+* [[File:Icono premio.png]] '''Nieto''' is the first clone of [http://www.iearobotics.com/wiki/index.php?title=Impresora_3D:MADRE MADRE]
+* [[File:Icono premio.png]] '''Expansion''': The first clone created at the University of Alicante. Second clone in the province
+
+== Introduction ==
+The Clone UA is the first in a series of clones created at the University of Alicante. The goal is to build the printer using as far as possible materials obtained in Spain without affecting the final quality of the printer. This objective has been achieved quite successfully. For it has been used to manufacture some parts that could not be found here as screws or hotend drag. For the latter the design of one of the best on the market, the LulzBot / Budaschnozzle, whose design was chosen is open. On the side of 'must' what could not be found here was the pcb of Sanguinololu based electronics and hot MKII.
+
+The whole process of manufacturing the printer is properly documented on this page as well as the problems encountered. I hope that all the information listed here serve or may serve anyone who wants mounted his own.
+
+
+== Author ==
+* [http://www.dccia.ua.es/~dviejo Diego Viejo]
+[http://www.dccia.ua.es Ciencia de la Computación e Inteligencia Artificial]
+
+Robótica y Visión Tridimensional
+
+[http://www.ua.es Universidad de Alicante]
+
+== ID Card ==
+{| class="wikitable" style="width:100%"
+|- 
+| <center>[[File:Clone-23-The Clone UA Jedi.jpg|200px]]</center>
+|
+* '''Name''': '''<font color="#0000FF">The Clone UA</font>'''
+* '''Model''': [http://reprap.org/wiki/Prusa_Mendel Prusa Mendel] iteración 2
+* '''Generation''': 2
+* '''Material''': Plástico ABS
+* '''Color''': Blanco
+* '''Ancestor printer''': [[Clone_wars:Impresora_Death_Star | Death Star]]
+* '''Electrónics''': Sanguinololu v1.3
+* '''Firmware''': [http://www.reprap.org/wiki/Sprinter Sprinter]
+* '''Extruder''': [[Clone_wars:_Prusa_Iteraci%C3%B3n_2#Extrusor:_Jonaskuehling_Greg.27s_Wade_Reloaded | Jonaskuehling Greg Wade Reloaded]] -> Reemplaza a [http://www.thingiverse.com/thing:8252 Greg Frost Extruder]
+* '''Hot-End''': RepRapWorld V5 -> Reemplaza a [http://reprap.org/wiki/LulzBot/Budaschnozzle Budaschnozzle] (home made)
+* '''Birth''': 23th May 2012, 22.00 hours
+* '''Owner''': Diego Viejo (dviejo)
+| <center>[[File:Clone_UA_logo.png|200px]]</center>
+|}
+
+== '''Construction/Evolution''' ==
+'''Máster de la orden Jedi'''
+* Terminado el tercer clon totalmente operativo 
+-------------------- '''Consejero Jedi Supremo'''
+* <s>Terminado el segundo clon totalmente operativo 
+---------------------- '''Consejero Jedi: Miembro del consejo'''
+* <s>Terminado el primer clon totalmente operativo (Jedi)
+------- '''Jedi Master'''
+* <s>Imprimir un juego de piezas completo para montar otro clon</s> 
+----------------------- '''Jedi'''
+* <s>Lograr imprimir la primera pieza!</s>  
+* <s>Tener plástico</s>
+* <s>Calibración de la impresora</s>
+* <s>Ajustes finos</s>
+* <s>Instalación del software</s>
+* <s>Pruebas de todas las partes</s>
+---------------------------------------------- '''Aspirante a Jedi'''
+* <s>Tocar la marcha imperial!!</s> 
+* <s>Cableado</s>
+* <s>Montar la base caliente</s>
+* <s>Colocar los finales de carrera</s>
+* <s>Montar electrónica y descargar firmware</s>
+* <s>Comprar electrónica</s>
+* <s>Montar el extrusor (cuerpo y "hot end")</s>
+--------------------------------------------------------------------------- '''Padawan''' 
+* <s>Montar el eje Z</s> 
+* <s>Montar el eje Y</s>
+* <s>Montar el eje X</s>
+* <s>Cortar las varillas lisas</s>
+* <s>Comprar las correas</s>
+* <s>Comprar las varillas lisas</s>
+* <s>Comprar los motores paso a paso</s>
+* <s>Imprimir las piezas necesarias</s>
+--------------------------------------------------------------------------- '''Aspirante a Padawan'''
+* <s>Montar la estructura básica (Paso 5 completado)</s> 
+* <s>Imprimir las piezas necesarias</s>
+* <s>Cortar las varillas roscadas</s>
+* <s>Comprar las varillas roscadas, tuercas y arandelas M8</s>
+--------------------------------------------------------------------------- '''Solicitante'''
+* <s>Solicitar el ingreso en la academia</s>
+
+== Historia ==
+
+*''' [[26 Junio]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+
+[[File:Jonas Extruder UA.jpg|border|200px]]
+|  Vitaminando la impresora. He impreso el extrusor Jonaskueling. Tiene pinta de que va a funcionar mucho mejor. Menos backslash y mayor torque al tener una mayor desmultiplicación. 
+|}
+
+*''' [[25 Junio]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Prusa2Set.jpg|border|200px]]
+|  Después de muchos ajustes y de sufrir multiples problemas, ya he terminado de imprimir un juego completo de piezas para la iteración 2 de la impresora Prusa. Ésto situa a The Clone UA en la categoría de Jedi Master. En breve, os relataré todos los problemas que he tenido.
+|}
+
+
+*''' [[23 Mayo]] de [[2012]]'''
+{| class="wikitable"
+|-
+| <videoflash>E9adOAncDMc|300|250</videoflash>
+| Bueno, después de ajustar todo de nuevo y apretar mucho más los tornillos del extrusor que comprimen el filamento realizo otra prueba de extrusión. Esta vez parece que todo va bien. Aparentemente no hay restos de plástico en el Hobbed así que me decido a realizar ya la primera pieza impresa. Como no puede ser de otra forma, será un cubo de calibración de 20x20x10 centímetros. Empieza la impresión... que tensión... ahí está! se imprime!!! Que momento! son las 22.00 horas, estoy reventado, pero muy contento al fin. '''The Clone UA ha nacido''' 
+
+|-
+| <videoflash>59hQ-ap5kkU|300|250</videoflash>
+| Aquí tenéis la primera prueba de extrusión autónoma. Esta vez el extrusor es el que mueve el filamento y no mi mano. Parece que todo va bien... nooooo. Al final el filamento empezó a deslizar sobre el hobbed-bolt. Se ha llenado de virutas de plástico. Trato de desmontarlo y para empeorar las cosas el plástico no quiere salir del hotend. Se ha quedado atascado. Lo desmonto todo. Por suerte no ha sido nada lo del atasco. el Hobbed ya descansa en acetona para soltar el plástico. Ahora toca descansar un rato e ir a comer. 
+|-
+| 
+[[File:Hotend extrusor.jpg|border|200px]]
+|  El montaje se completa instalando el extrusor. Viene la prueba de fuego. Tratar de extruir plástico. Si todo sale bien, en muy poco tiempo estarémos imprimiendo. ¡Qué nervios!
+|-
+| 
+[[File:Hotend filament.jpg|border|200px]]
+|  Primera prueba. Lo caliento hasta los 230 grados. Sin problemas, echa algo de humo, pero los cables y sus aislantes parece que no son. Pienso que es por las impurezas que puede haber en las distintas partes. Cojo filamento de 3mm. y lo empujo a mano por el hotend. Pasa con suavidad y empieza a salir el filamento. ¡Qué preciosidad! Se me van a saltar las lágrimas. El filamento mide exáctamente 0.49 mm. de grosor. no está nada mal.
+|-
+| 
+[[File:Hotend install.jpg|border|200px]]
+|  Ahora ya toca montarlo para ver que tal queda. Vaya el lowerplate es demasiado grande y dificulta su instalación. Pero después de darle muchas vueltas, ahí está, qué ganas de probarlo!!!!
+|-
+| 
+[[File:Hotend parts.jpg|border|200px]]
+|  Y no me he podido resistir a desmontarlo para verlo bien. Los que tengáis un Budas veréis que hay ciertas diferencias. La idea es la misma, pero en la fabricación de las piezas se han introducido algunas variantes para buscar principalmente una mayor robustez. Buen trabajo del taller mecánico.
+|-
+| 
+[[File:Hotend bottom.jpg|border|200px]]
+|  Una foto más desde abajo, para poder observar bien los detalles. El nozzle es de 0.5 mm. y está hecho en latón al igual que el cuerpo. El bloque para la resistencia, el lowerplate y el disipador van en aluminio. El upperplate y el mounting están hechos en PVC. El resto de piezas son en teflón. No hemos utilizado PEEK. 
+|-
+| 
+[[File:HotendFull.jpg|border|200px]]
+| El hotend se ha hecho de esperar, pero ya está aquí. Tiene muy buena pinta. Se parece mucho al budas, verdad?
+|}
+
+
+*''' [[10 Mayo]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Hotend2.jpg|border|200px]]
+|  Otra fotillo. Ya tengo todo listo. ¡Qué ganas de que esté terminado!
+|-
+| 
+[[File:Hotend3.jpg|border|200px]]
+| Me he pasado por el taller para ver los progresos. No es mucho, pero la cosa marcha. A ver si está para la semana que viene.
+|}
+
+*''' [[3 Mayo]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Hotend1.jpg|border|200px]]
+| Hoy he podido ver cómo va la construcción del hot-end. Me han llamado del taller mecánico de la UA para aclarar ciertos aspectos de la construcción de las piezas. Lo bueno es que he podido ver que ya van teniendo cosas hechas y aunque la foto no haya salido muy allá, ¡tiene muy buena pinta!
+|}
+
+*''' [[2 Mayo]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+<videoflash>nb6oWmker0c|300|250</videoflash>
+| Empiezo las pruebas para la impresión de circuitos. Una vez calibrada la base para que sea paralela al eje X he empotrado el rotulador y he ajustado el final de carrera del eje Z para que se acople a esta configuración. La primera prueba la he realizado sobre una caja de CD. Podéis ver el video. La impresión ha salido muy bien, aunque hay que ajustar algún parámetro del programa que traduce el circuito a gcode. 
+|-
+| 
+[[File:Padawan.jpg|border|200px]]
+| Ya tengo listo el siguiente adaptador de los pololus. La impresora vuelve a moverse. Ahora toca empezar a imprimir circuitos. El primero que tengo en mente es un circuito simple que hará de puente entre la fuente de alimentación y la impresora, para no tener que cortar ningún cable de la fuente ni hacer chapuzas para que funcione. 
+|}
+
+*''' [[1 Mayo]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:HeatBed.jpg|border|200px]]
+| Ayer llegó la base caliente para la impresora. Es un alivio porque no tenía muy claro cómo nivelar la base para empezar a dibujar circuitos impresos (que es el primer trabajo que va a realizar la impresora). Con la heatbed es mucho más fácil. Al final he tenido que cambiar la base de cartón por una de madera. Las piezas del taller de mecánica no llegan :( He terminado de montar la base caliente y el termistor (epcos 100k). La primera vez que he llevado la base a 110 grados, cuando iba por unos 80 el aislante que había puesto para el tornillo que sujeta el mosfet al disipador se ha derretido. Lo he cambiado por kapton y parece que va bien. También le he añadido ventilación forzada al disipador de los mosfet. En la segunda prueba he llegado a 110 grados y lo he mantenido un rato sin que el disipador del mosfet llegase a quemar (no como la primera vez). Lo malo es que al volver a conectar todo he fallado al encajar el adaptador de los pololu y al encender... fumata blanca
+|-
+| 
+[[File:BlownPololus.jpg|border|200px]]
+| Malas noticias. Hoy he tenido un pequeño percance que ha acabado con los pololus. Ha sido muy espectacular pero representa un paso atrás en la construcción de la impresora. Lo único es que como no hay mal que por bien no venga, voy a diseñar un nuevo adaptador para los pololus que tengo de reserva. Esta vez será más pequeño y manejable.
+|}
+
+*''' [[30 Abril]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Padawan.jpg|border|200px]]
+| He terminado un acoplador para poner un rotulador en el carro de la impresora. Lo he fabricado de madera (realmente cartón prensado). El mecanismo por el que el rotulador se sujeta es muy simple: el agujero es ligeramente inferior al diámetro del rotulador y éste queda encajado. Parece robusto. He hecho algunas pruebas con el software que aparece [http://reprap.org/wiki/Pen_Holder aquí] para traducir ficheros eagle a gcode y parece que funciona más o menos bien. El problema que tengo es que la superficie de la base no está del todo nivelada y hay partes en las que el rotulador no toca la superficie. Esto se podría arreglar con la incorporación de la base caliente. Menos mal que creo que me está esperando en correos!
+|}
+
+
+*''' [[26 Abril]] de [[2012]]'''
+{| class="wikitable"
+|-
+| <videoflash>DzjHPlnXhDM|300|250</videoflash>
+| Terminada la electrónica, cableados los motores e instalados los finales de carrera. The clone UA empieza a moverse. Hoy ha tocado por primera vez la marcha imperial!!!
+|}
+
+* ''' [[18 Abril]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Padawan.jpg|border|200px]]
+| Hoy he terminado de montar los ejes X, Y, Z. The Clone UA ha ascendido así a la categoría de Padawan. He tenido que improvisar una base para el eje Y ya que la que tengo pedida en PVC tardará en llegar. La que he puesto la he hecho con 3 cartulinas de cartón pegadas con pegamento de barra. Es algo provisional. Lo único que quería era terminar el montaje de los ejes y así poder ir probando la electrónica según la vaya teniendo terminada. Por cierto, ¡el ascenso a padawan posibilita que esta página vea la luz!
+|}
+
+* ''' [[13 Abril]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:ExtensionPololuBottom.jpg|border|200px]]
+| Vista de la cara inferior con los conectores para el Sanguino.
+|-
+| 
+[[File:ExtensionPololuTop.jpg|border|200px]]
+| Vista de la cara superior con el cableado.
+|-
+|
+[[File:ExtensionPololu.jpg|border|200px]]
+| Esta es la solución al problema de los pololus de tamaño mayor al reservado para ellos en el Sanguinololu. Es una especie de adaptador hecho a mano con una placa perforada.
+|}
+
+* ''' [[04 Abril]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Pololus.jpg|border|200px]]
+| También han llegado los controladores de los motores. Son los pololus A4988 con regulador de tensión. Otro pequeño fallo por mi parte ya que aunque son compatibles con los que no tienen el regulador, estos no encajan en el espacio reservado para ellos en el Sanguinololu. Momento de bajón. Me toca hacer un apaño.
+|-
+|
+[[File:Motores.jpg|border|200px]]
+| Por fin han llegado los motores, lástima que sea el último día antes de las vacaciones. Hasta la vuelta no podré terminar de montar los ejes. Estos motores Nema 17 funcionan a 12V y una corriente máxima de 0.33A. Parece ser que la resistencia interna no es la más apropiada para los controladores que utilizamos (por el microstepping), pero es posible que aún así, todo funcione bien. Realmente no teníamos acceso a otros en estos momentos.
+|}
+
+* '''[[31 Marzo]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Sanguinololu-UA.jpg|border|200px]]
+| Montaje del Sanguinololu listo. El siguiente paso es subir el firmware y probarlo. Ahora falta recibir los motores y los pololus. Cuando estén aquí estaré más cerca de tocar la marcha imperial. EDITO: El micro no es el que debía ser. Es un ATMega644 y debía ser un ATMega644p. Puede parecer que no deberían tener mucha diferencia, ¿verdad? pues sí que la hay. La versión 'p' incluye un segundo puerto para comunicaciones y sin éste el firmware de la impresora no funcionará.
+|-
+| 
+[[File:CorreasyPoleas.jpg|border|200px]]
+| También han llegado las correas y las poleas y toda la electrónica necesaria para montar el Sanguinololu.
+|-
+|
+[[File:SanguinololuPCB1.jpg|border|200px]]
+| Hoy han llegado los PCB de los sanguinololus. He pedido dos por si acaso.
+|}
+
+
+* '''[[23 Marzo]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Lm8uu.jpg|border|200px]]
+| Por fin han llegado los cojinetes lineales lm8uu desde China
+|-
+|
+[[File:Mejora_proceso_hobbed.jpg|border|200px]]
+| Ya tengo una buena colección de Hobbed Bolts trabajados por mi mismo. El taladro de columna y un macho de roscar han sido la clave. Podría hacer más, así que si alguien necesita tornillos de estos para su extrusor, que se ponga en contacto conmigo, seguro que llegamos a un acuerdo.
+|}
+
+
+* '''[[13 Marzo]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Montaje_paso_5.jpg|border|200px]]
+| Ayer llegaron los cojinetes radiales. Hoy he terminado la estructura básica
+|}
+
+
+* '''[[06 Marzo]] de [[2012]]'''
+{| class="wikitable"
+|-
+| 
+[[File:Pontaje_Paso_4.jpg|border|200px]]
+| Pasos 2, 3 y 4 de la estructura a falta de recibir los cojinetes
+|}
+
+* '''[[05 de Marzo]] de [[2012]]''' 
+{| class="wikitable"
+|-
+| 
+[[File:Montaje_Paso_1.JPG|border|200px]]
+| Terminado el primer paso del montaje de la estructura
+|}
+** Recibido el pedido de ferretería 
+
+<gallery caption="Recibidas las piezas impresas por Death Star de manos de Fernando" widths="110px" heights="110px" perrow="5">
+File:deathstar_delivery_20120306-01.jpg
+File:deathstar_delivery_20120306-02.jpg
+File:deathstar_delivery_20120306-03.jpg
+</gallery>
+
+== Galería de Fotos ==
+
+<gallery caption="Haciendo Hobbed bolts" widths="110px" heights="110px" perrow="5">
+File:Hobbed1.jpg
+File:Hobbed1_fails.jpg
+File:Hobbed2y3.jpg
+File:Hobbed2 works.jpg
+</gallery>
+
+== Enlaces ==
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

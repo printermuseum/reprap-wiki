@@ -1,0 +1,11 @@
+{{ClosedSource}}
+
+==CraftWare, our free software==
+
+CraftWare is an all in one advanced slicer software written by [[Craftunique]] from scratch. [[Slicing]] is an essential part of 3D printing as it is the process that turns your digital 3D model into the toolpath information understood by 3D printers. An algorithm which generates such a toolpath must be smart enough to provide the most precise pathway for the best possible results and quality. Shorter build time also can be achieved using good toolpath information. With CraftWare you can interactively and easily build custom non-vertical support bars. With CraftWare, you can also attempt to print non-watertight objects.
+
+Works best with our printer [[Craftbot]], but all printers are supported which understands the standard G-CODE set.
+
+[[File:Craftware.jpg]]
+
+* [http://craftunique.com/craftware official website]

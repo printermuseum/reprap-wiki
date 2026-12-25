@@ -1,0 +1,58 @@
+{{Development
+<!--Header-->
+|name = EXT6
+|status = Experimental
+<!--Image-->
+|image = RAMPS-FD-EXT6.png
+<!--General-->
+|description = Extruder Expansion Board
+|license = GPL
+|author = bobc
+|reprap = 
+|categories = [[:Category:Electronics|Electronics]]
+|cadModel = KiCAD
+|url = [https://github.com/bobc/bobc_hardware/tree/master/RAMPS-FD-EXT github]
+}}
+=Extruder Expansion Boards=
+
+<gallery>
+Image:EXT4.png
+Image:RAMPS-FD-EXT6.png
+</gallery>
+
+An expansion board to allow additional extruders to be operated.
+
+There are now two variants : 
+
+* EXT4 supports up to 4 extruders with a direct GPIO interface, does not require firmware change apart from config
+* EXT6 supports up to 6 extruders with I2C/SPI interfaces, to make better use of limited IO but requires firmware support
+
+= EXT4 =
+
+[[File:EXT4.png|500px]]
+
+== Prototype ==
+Features:
+
+* slots for 4 stepper driver modules
+* 4 thermistor inputs
+* 4 MOSFET outputs
+* compatible with 3.3V or 5V electronics
+* independent stepper drivers, heater control and thermistor inputs
+
+= EXT6 =
+
+[[File:RAMPS-FD-EXT6.png|500px]]
+
+== Bill of Materials ==
+To be documented..
+
+== Prototype ==
+Features:
+
+* slots for 6 stepper driver modules
+* 6 thermistor inputs
+* 6 MOSFET outputs with PWM control
+* fast low latency SPI compatible interface
+* interface requires minimum number of pins
+* compatible with 3.3V or 5V electronics

@@ -1,0 +1,116 @@
+<big><u> LINGUA / LANGUAGE </u></big>
+
+{{Prusa i3d Language}}
+
+{{Prusa i3d sumario_PT}}
+__FORCETOC__
+{{Note|Esta página está em desenvolvimento... Porque o nome mk2b poderia confundir com a MK2 alteramos o nomes para [[Prusa i3d]]}}
+
+== Montagem Interruptor e Caixa de Fusível ==
+
+[[Image:passo6_fixa.jpg|thumb|480px|right|A caixa com a ficha.]]
+
+'''Listagem:'''
+* 1x IEC 320 C14 com caixa para fusível
+* 3x porca M3
+* Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/400w_caixa.stl 400w_caixa.stl]
+* 5x terminais de cravar 6.3mm (opcionalmente pode-se usar 6)
+* Manga retráctil ou as mangas incluídas para os 5 terminais
+* 3x Cabo eléctrico de 2mm ou 2.4mm com 130mm de comprimento
+* 1x Cabo eléctrico de 2mm ou 2.4mm com 70mm de comprimento
+
+'''Ferramentas Necessárias:'''
+* Alicate para cravar ou de pontas
+* Isqueiro 
+
+'''Materiais necessários ilustrados com imagens:'''
+
+{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:IEC320C14.jpg|100px|]] || IEC 320 C14 com caixa para fusível ||1
+|-align="center"
+| [[File:PorcaM3.jpg|100px|]] || Porca M3 || 3
+|-align="center"
+| [[File:400w_caixa.jpg|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/400w_caixa.stl 400w_caixa.stl] || 1
+|-align="center"
+| [[File:conector6_3mm.jpg|100px|]] || terminais de cravar 6.3mm || 5 (opcional 6)
+|-align="center"
+| [[File:Manga.jpg|100px|]] || Manga retráctil ou as mangas incluídas para os 5 terminais || 50cm aprox
+|-align="center"
+| [[File:cabos3.jpg|100px|]] || Cabo eléctrico de 2mm ou 2.4mm com 130mm de comprimento || 3
+|-align="center"
+| [[File:cabos1.jpg|100px|]] || Cabo eléctrico de 2mm ou 2.4mm com 70mm de comprimento || 1
+|-
+|}
+
+::'''Montagem:'''
+::<gallery>
+File:passo1_cravar.jpg|Passo 1: Descarnar e cravar os terminais apenas num dos lados dos 3 cabos de 130mm de comprimento
+File:passo2_manga.jpg|Passo 2: Insira as mangas retrateis, faça o mesmo procedimento para o cabo de 70mm de comprimento
+File:passo3_aquecer.jpg|Passo 3: Aqueça de forma a que a manga se molde e isole o terminal
+File:passo4_IEC.jpg|Passo 4: Insira os terminais na ficha IEC 320 C14
+File:passo5_ICE_caixa.jpg|Passo 5: Insira a ficha na caixa impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/400w_caixa.stl 400w_caixa.stl]
+File:passo6_fixa.jpg|Passo 6: Pressione para que entre, pode precisar de desbastar um pouco os cantos
+File:passo7_porcasm3.jpg|Passo 7: Insira as porcas M3 no interior da caixa impressa
+</gallery>
+'''NOTA:''' Tenha especial atenção em cravar depois de inserir a manga no cabo de 70mm de um dos lados primeiro.
+
+
+== Montagem Transformador 400w ==
+
+[[Image:Passo3 nocoment.jpg|thumb|480px|right|Fonte de alimentação com caixa.]]
+
+'''Listagem:'''
+* 1x Caixa com a ficha do passo anterior
+* 4x Cabos de 1.5mm com aprox. 450mm de comprimento (2 cabos de 2 fios)
+* 1x Transformador PSU de 400w modelo recomendado S-400-12
+* 1x Cabo de Alimentação
+
+'''Ferramentas Necessárias:'''
+* Chave de estrela ou philips
+* Multímetro para medir 12v
+
+'''Materiais necessários ilustrados com imagens:'''
+
+{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:passo6_fixa.jpg|100px|]] || passo anterior || 1
+|-align="center"
+| [[File:2cabosde2.jpg|100px|]] || Cabos de 2mm a 2.4mm (na pior das hipóteses pode usar de 1.5mm não menos) com aprox. 400mm de comprimento (2 cabos de 2 fios)  || 4
+|-align="center"
+| [[File:400w_PSU.jpg|100px|]] || PSU de 400w S-400-12 || 1
+|-align="center"
+| [[File:Cabofonte.jpg|100px|]] || Cabo de alimentação || 1
+|-
+|}
+
+::'''Montagem:'''
+::<gallery>
+File:Passo1 cabos2.jpg|Passo 1: Prenda os cabos na fonte de acordo com a imagem. Repare que do lado esquerdo são os pólos positivos e do lado direito os negativos.
+File:Passo2 cabos3.jpg|Passo 2: Prenda os cabos de voltagem AC que vêm do interruptor de acordo com a imagem (terra, neutro, positivo)
+File:Passo3 nocoment.jpg|Passo 3: Confirme as ligações passe os cabos de 12V, que vêm da alimentação pelas ranhuras da caixa.
+File:Passo4 ligar.jpg|Passo 4: Ligue à alimentação, ao ligar verifique se o LED verde liga na alimentação, se o LED não ligar confirme as ligações novamente.
+File:Passo5 terminais.jpg|Passo 5: Utilize os terminais do multímetro o vermelho no positivo e o preto no negativo. A imagem mostra a polaridade de forma invertida, no entanto é possível medir mas o valor vai aparecer negativo.
+File:Passo6 multi.jpg|Passo 6: Observe o multímetro, é suposto ter entre 12 a 14v para que a mesa não demore muito tempo a aquecer.
+File:Passo7 rodar.jpg|Passo 7: Rode no sentido dos ponteiros do relógio para que aumente a voltagem.
+File:Passo8 13v.jpg|Passo 8: Pare num valor entre 13.8v e 13.9v.
+</gallery>
+'''NOTAS:''' Verifique se a voltagem ficou entre 13.5V e 14V, não exceda os 14V. Assegure que no interior da caixa os cabos fiquem bem presos na fonte e não passam as barreiras pretas dos pólos positivo e negativo.
+
+== Notas Finais ==
+
+Desligue da corrente e reserve esta parte para usar mais tarde. Pode experimentar colocar a fonte dentro da caixa, pode eventualmente ter de fazer um pouco de pressão sobre os cabos, mas lebre-se que deve ter sempre os terminais da fonte bem apertados para evitar que se desconectem.
+
+{{Prusa i3d sumario_PT}}
+
+[[Category:Prusa i3 Derivate]]

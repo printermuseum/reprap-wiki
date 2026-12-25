@@ -1,0 +1,105 @@
+{{Languages|RepRap}}
+{{Cabecera Portal}}
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Bienvenido a <span id="projectName" style="color:#005288;">RepRap.org en español</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+
+
+'''RepRap''' es la primera [http://es.wikipedia.org/wiki/M%C3%A1quina_autoreplicante máquina auto-replicante] de uso general de la humanidad.
+
+'''RepRap''' tiene la forma de una [http://es.wikipedia.org/wiki/Impresora_3D impresora 3D] [http://es.wikipedia.org/wiki/Hardware_libre libre] capaz de imprimir objetos plásticos. Como muchas de las partes están hechas de plástico y '''RepRap''' imprime esas partes, '''RepRap''' puede auto-replicarse haciendo un equipo de sí misma, un equipo que cualquier persona puede ensamblar si cuenta con el tiempo y los materiales. Esto también significa que si tiene un '''RepRap''' puede imprimir un [http://www.thingiverse.com/ sinfín de cosas útiles], y también puede imprimir una '''RepRap''' para un amigo.
+
+El proyecto '''RepRap''' es una iniciativa creada con el propósito de crear una [http://es.wikipedia.org/wiki/Impresora_3D máquina de prototipado rápido] [http://es.wikipedia.org/wiki/Software_libre libre] que sea capaz de replicarse a sí misma. Una máquina de este tipo puede fabricar [http://www.thingiverse.com/tag:reprap objetos físicos] a partir de modelos generados por ordenador: de la misma manera que la impresora de un ordenador permite imprimir imágenes en dos dimensiones en papel, RepRap imprime objetos en 3D a base de plástico, permitiendo la fabricación de objetos. Incluso RepRap puede generar las partes necesarias para construir otra máquina igual a ella. El proyecto reprap fue iniciado en febrero del 2004 por Andrian Bowyer en Inglaterra, pero actualmente hay personas colaborando en otras partes del mundo.
+
+RepRap está disponible bajo la licencia [http://es.wikipedia.org/wiki/GNU_General_Public_License GNU GPL]. Esta licencia permite que podamos copiar, estudiar, distribuir y mejorar sus diseños y código fuente. Tomando como  analogía la Teoría de la Evolución de [http://es.wikipedia.org/wiki/Charles_Darwin Darwin], la comunidad que trabaja alrededor del proyecto puede mejorar los diseños actuales permitiendo que la máquina evolucione con el tiempo, de una manera incluso más rápida que los animales en la Naturaleza.
+
+Como los [http://es.wikipedia.org/wiki/Virus virus], RepRap requiere de ensamblaje. Es allí donde entra en una [http://es.wikipedia.org/wiki/Simbiosis relación simbiótica] con el hombre muy similar a la relación entre flores y abejas: RepRap sería la flor y el humano la abeja. RepRap produce objetos para el hombre, así como la flor produce [http://es.wikipedia.org/wiki/Néctar_(botánica) néctar] para las abejas, y a cambio el hombre ayudará a RepRap a ensamblar sus partes y así reproducirse, tal como la abeja lleva el polen a otra flor con el mismo objeto.
+
+Entonces, si el proyecto tiene éxito, estaríamos hablando de que en cada casa o centro comunitario existiría un RepRap. Sólo sería necesario [http://www.thingiverse.com/tag:reprap descargar de Internet el diseño del objecto] que deseamos (o pagar a alguien para que lo haga), y la máquina lo construirá.
+
+A nivel económico/social RepRap plantea grandes cambios: menos fábricas, menos necesidad de transporte de bienes, menos necesidad de dinero, más autonomía, más desarrollos tecnológicos locales, etc.
+
+En los 70's acceder a un computador era exclusivo y limitado, ahora no lo es. Es así como RepRap plantea un nuevo modelo de fabricación para todos, una fábrica que puede hacer mas fábricas.
+<br/>
+<br/>
+[[File:3D-printing-user-chart.png|center]]
+<small>Source: Moilanen, J. & Vadén, T.: Fabricación en Movimiento: primera encuesta sobre la comunidad de la impresión en 3D, ''estudios estadísticos de producción entre pares''.  [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion/ Disponible aquí].</small>
+
+</td>
+<td valign="top">
+<br/>
+{{#ev:vimeo|5202148|480x360|right}}
+</td>
+</tr>
+</table>
+
+<center style="font-weight:bold;">[[About|Acerca de]]   |   [[The RepRap Object Library/es|Objetos reprapeados]]   |   [[Community portal|Comunidad]]   |   [[RepRap_help/es|Soporte y Ayuda]]</center>
+</div>
+</div>
+<br/>
+<br>
+<center style="font-weight:Bold;">Construya una '''RepRap'''</center>
+
+<center> Si usted es nuevo en '''RepRap''', usted probablemente debería iniciar con una [[Prusa_i3/es|Prusa Mendel]] (Si quiere construir cosas muy voluminosas) o [[RepRapPro Huxley/es|Huxley]] (Si quiere una máquina pequeña).
+</center><br> 
+
+<center>
+{| cellpadding="5px"
+
+|{{Notice2 | '''Mendel Original'''|height=auto;padding:10px 20px;|
+[[File:mendel.jpg|thumb|Mendel Original|x120px]]
+
+Primer diseño de Mendel: completamente funcional,
+pero más complicada que las variantes posteriores
+* [[Mendel en español|Visión general]]
+{{RepRap Links ES|
+* |prefix=* |name=Mendel}}|align=left|
+}}
+
+|{{Notice2|'''Wallace'''|height=auto;padding:10px 20px;|
+[[File:Wallace.jpg|x120px|thumb|Wallace]]
+
+La mas pequeña '''RepRap''' diseñada para reducir la cantidad de partes y minimizar la complejidad de construcción
+* [[Wallace/es|Visión general]]
+{{RepRap Links|
+* |prefix=* |name=Wallace}}|align=left|
+}}
+
+|-
+
+|{{Notice2|'''Darwin'''|height=auto;padding:10px 20px;|
+[[File:All_3_axes_fdmd_sml.jpg|x120px|thumb|Darwin]]
+
+La primera '''RepRap'''
+* [[Darwin|Visión general]]
+{{RepRap Links ES|
+* |prefix=* |name=Darwin}}|align=left|
+}}
+
+
+|{{Notice2|'''Desarrollo actual'''|height=auto;padding:10px 20px;|
+* [[:Category:Development/es|Índice del desarrollo]]
+* [[:Category:RepStrap|Desarrollo de RepStrap]]|align=left|
+}}
+
+|}
+
+</center>
+
+<br>
+
+== Más Información ==
+
+*'''[[Economía RepRap | Economía RepRap]]'''.
+
+*'''[[Génesis]]'''.
+
+*'''[[Filosofía]]'''.
+
+[[Category:Community/es| ]]
+[[Category:Categories/es| ]]

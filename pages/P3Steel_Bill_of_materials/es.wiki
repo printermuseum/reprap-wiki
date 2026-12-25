@@ -1,0 +1,132 @@
+<center>[[P3Steel_Bill_of_materials|English]] • [[P3Steel_Bill_of_materials/es|Español]]</center>
+----
+
+<center>[[P3Steel/es|Introducción]] | [[P3Steel Bill of materials/es|Listado de componentes]] | [[P3Steel Proteins/es|Proteinas]] | [[P3Steel Vitamins/es|Vitaminas]] | [[P3Steel Y axis assembly/es|Ensamblado del eje Y]] | [[P3Steel Y axis assembly/es|Ensamblado del eje X]] | [[P3Steel Connecting X axis and Z axis/es|Conexión de los ejes X y Z]] | [[P3Steel Motor assembly/es|Ensamblado de los motores]] | [[P3Steel X and Y axis motions/es|Instalación de correas en los ejes X e Y]] | [[P3Steel Heated bed assembly/es|Instalacion de la Heated bed]] | [[P3Steel Extruder assembly/es|Ensamblado del extrusor]] | [[P3Steel Electronics and wiring/es|Electrónica y cableados]]</center>
+
+----
+
+= [http://www.reprap.org/wiki/P3Steel_Proteins/es Proteinas] =
+Puesto que prácticamente toda la estructura es de acero, solo serán necesarias las siguientes piezas impresas:
+{| class="wikitable" 
+|- align="center"
+! Pieza !! Cantidad
+|- align="center"
+! Endstop Holder
+| 3 a 6
+|- align="center"
+! X-Axis Motor end
+| 1
+|- align="center"
+! X-Axis idler end
+| 1
+|- align="center"
+! X carriage
+| 1
+|- align="center"
+! Y belt holder
+| 1
+|- align="center"
+! Extruder (*1)
+| 1
+|}
+
+(*1): Consta de varias partes plásticas que dependen del modelo escogido.
+
+= Vitaminas =
+==Partes mecánicas==
+
+{| class="wikitable" 
+|- align="center"
+! Pieza !! Cantidad !! Precio !! Precio total
+|- align="center"
+! Rodamientos lineales LM8UU
+| 11
+| --
+| --
+|- align="center"
+! Rodamientos axiales 608zz
+| 3 para el extrusor, 1 para el Idler del eje Y
+| --
+| --
+|- align="center"
+! Rodamientos axiales otros (pendiente)
+| --
+| --
+| --
+|- align="center"
+! Poleas GT2 o T2.5
+| 2
+| --
+| --
+|- align="center"
+! Correas GT2 o T2.5
+| --
+| --
+| --
+|- align="center"
+! Acoplador flexible de 5mm a 5mm
+| 2
+| --
+| --
+|- align="center"
+! Motores paso a paso Nema 17
+| 5
+| --
+| --
+|}
+
+==Varillaje==
+
+=== Varillas roscadas ===
+
+Debido a su construcción, mayoritariamente en chapa de acero, solo se necesitan '''2 varillas roscadas''' de métrica '''M5''':
+
+* 2x Varilla roscada M5x295 mm
+
+=== Varillas Lisas ===
+
+Se necesitan '''6 varillas''', de los siguientes tamaños:
+* 2x Ø8x375 mm para el eje X
+* 2x Ø8x341 mm para el eje Y (350mm para la version 2.01 de la estructura)
+* 2x Ø8x320 mm para el eje Z
+
+==Electrónica==
+{| class="wikitable" 
+|- align="center"
+! Pieza !! Cantidad !! Precio !! Precio total
+|- align="center"
+| Placa Arduino Mega 2560 (o compatible)
+| 1
+| --
+| --
+|- align="center"
+| Placa RAMPS 1.4
+| 1
+| --
+| --
+|- align="center"
+| Driver para motores paso a paso.
+| 4
+| --
+| --
+|- align="center"
+| Finales de carrera.
+| 3
+| --
+| --
+|- align="center"
+| [[RepRapDiscount_Smart_Controller|Smart LCD]]
+| 1(Optional)
+| --
+| --
+|- align="center"
+| Fuente de alimentación.
+| 1
+| --
+| --
+|}
+
+== Tornillería ==
+La estructura se monta con 40 tornillos M3x12mm y 40 tuercas
+
+[[Category:P3Steel]]

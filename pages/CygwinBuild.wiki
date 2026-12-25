@@ -1,0 +1,47 @@
+= Building Firmware under Cygwin =
+
+== Prerequisites ==
+
+Cygwin should be installed with at least the following packages:
+* wget
+* gcc
+* g++
+* make
+* subversion
+* unzip
+
+
+== Build Process ==
+
+These are temporary instructions for building the reprap firmware under cygwgin.
+
+* Run cygwin
+* Choose a location to build the source.  For now it should be somewhere without spaces in the path.  <tt>/usr/src</tt> is a reasonable place to do this for now.  From the windows filesystem point of view, this will typically be <tt>C:\cygwin\usr\src</tt>
+* Issue the following commands
+** <tt>mkdir /usr/src</tt>    &nbsp;&nbsp;&nbsp;(just in case it doesn't exist - ignore the error if it already exists)
+** <tt>mkdir /usr/src/reprap</tt>
+** <tt>cd /usr/src/reprap</tt>
+** <tt>wget http://reprap.org/bin/viewfile/Main/SimonMcAuliffe?filename=cygwin-firmware.zip</tt>
+** <tt>unzip cygwin-firmware.zip</tt>
+** <tt>cd firmware</tt>
+** <tt>PATH=${PATH}:`pwd`/sdcc/bin</tt>    &nbsp;&nbsp;&nbsp;(note these are back-ticks not apostrophes)
+** <tt>make</tt>
+* The output .hex files will be stored in subdirectories of <tt>C:\cygwin\usr\src\reprap\firmware\build\16f628</tt>
+
+After changes to source code, subsequent builds can be executed by just re-running the <tt>make</tt> command.
+
+If re-entering cygwin, to re-build you will first need to issue the following commands:
+* <tt>cd /usr/src/reprap/firmware</tt>
+* <tt>PATH=${PATH}:`pwd`/sdcc/bin</tt>
+
+Then the <tt>make</tt> command can be executed as necessary.
+
+== Updating code to get the latest version ==
+
+* <tt>cd /usr/src/reprap/firmware</tt>
+* <tt>svn update devices</tt>   
+
+-- Main.SimonMcAuliffe - 19 May 2006
+
+
+[[Category:Firmware development]]

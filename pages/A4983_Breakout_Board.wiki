@@ -1,0 +1,40 @@
+:''Please see the [[Pololu stepper driver board]] for a newer version (e.g. A4988).''
+
+The Allegro A4983 microstepping stepper motor driver chip is used in many RepRaps and RepStraps.
+It is used in many of the so-called "[[Official Electronics]]". 
+
+See [[StepperMotor]] for a table comparing the A4983 chip itself to alternative chips,
+and a big table comparing the Pololu A4983 breakout board to alternative stepper motor driver boards.
+
+Most people buy it already soldered to a breakout board, which makes it act like a single easy-to-connect-to DIP chip that handles things that required 2 or 3 chips and a fistful of discrete components in earlier times.
+
+RepRap electronics using the Pololu A4983 breakout board
+include:
+[[Huxley#Steppers]],
+[[Pololu Extruder Stripboard]],
+[[Pololu Electronics]],
+[[Erik's Ultimaker's v1.1 PCB]],
+[[UBW32 Blue Banana Electronics]],
+[[RAMPS]]
+.
+
+Alas, the A4983 chip itself comes in a "28-VFQFN Exposed Pad" package, which many people prefer not to deal with directly.
+It's even more difficult to deal with than the TSSOP package that we abandoned after the [[Stepper Motor Driver 2.1]] fiasco :-).
+Nevertheless, a few brave souls design RepRap electronics using the bare A4983 chip without a breakout board:
+[[Generation 8 Electronics]],
+... is that the only one?
+
+Is any other breakout board available for this chip?
+Did the following files ever exist ?:
+[[Image:A4983_Breakout_Board_01.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+[[Image:A4983_Breakout_Board_02.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+[[Image:A4983_Breakout_Board_03.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+[[Image:A4983_Breakout_Board_04.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+Or, as seems likely, were they merely placeholders?
+
+* [http://forums.reprap.org/read.php?151,60146 RepRap discussion forum: "Questions on the Polulu A4983"]
+* [http://forums.reprap.org/read.php?13,40062 RepRap discussion forum: "Cheap Reprap Electronics"]
+* [http://forums.reprap.org/read.php?13,67280 "attaching heat sink to pololu chip - with what?"]
+
+[[Category:Stepper motor drivers]]
+[[category:reference]]

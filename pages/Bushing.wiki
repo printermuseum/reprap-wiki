@@ -1,0 +1,33 @@
+{{Vitamin
+|name = Bushing
+|description = Bearing surface with no rolling elements.
+|wikipedia = [[Wikipedia:Bushing (bearing)#Bushing|Bushing (bearing)]]
+}}
+A '''bushing''' is a plain bearing (no rolling elements) that only provides a bearing surface. They are less noisy than linear ball bearings, but not always practical to integrate. In addition to commercial available bushings, there are a slew of printable bushing designs available on Thingiverse. These include self-centering bushings, LM8UU bearing style bushings, and [[PLA bushings|clip on bushings]].
+
+== Vendors ==
+{| class="wikitable sortable"
+|- style="background-color:#f0f0f0;"
+! Vendor !! From !! Product !! Bore !! Material !! class="unsortable" | Additional notes
+|-
+| 3DMakerWorld || US || [http://www.3dmakerworld.com/store/parts-accessories/hardware/8mm-bronze-bushing 8mm bushing] and [http://www.3dmakerworld.com/store/parts-accessories/hardware/10mm-bronze-bushing 10mm bushing] || 8 and 10 mm || bronze || 
+|-
+| [https://alfa-tech3d.com/da/ Alfa-Tech3D] || DK || [https://alfa-tech3d.com/en/bearing/bronze-bearing-bushing-ultimaker-size-8-x-11-x-22-mm.html Self-lubricating Bearing] || 8  mm || bronze || Delivered Worldwide ||
+|-
+| RobotDigg || CN || [http://www.robotdigg.com/ Self-lubricating Bearing] || 8 and 10 mm || bronze || 
+|-
+| Goldmine || US || [http://www.goldmine-elec-products.com/prodinfo.asp?number=G15956 Bushing with flange] || 8 mm || bronze || Don't use on 5/16" rod.
+|-
+| Paoparts || FR || [http://www.paoparts.com/fr/152-palier-clips-iglidur-d6.html Iglidur D6] || 6 mm || plastic || &nbsp;
+|-
+| Paoparts || FR || [http://www.paoparts.com/fr/roulement-a-billes/153-bagues-iglidur-d8.html Iglidur D8] || 8 mm || plastic || &nbsp;
+|-
+| Igus || US || [http://igus.com/default.asp?PAGE=IGLIDE many] || multiple || &nbsp; || &nbsp;
+|-
+| TechPaladin || US || [http://techpaladin.com/store/#ecwid:category=1941327&mode=product&product=8773976 Sleeve Bushing] || 8 mm || bronze || Self-aligning.
+|-
+| HexaCube || DE|| [http://www.hexacube.de/pages/linearlager-ubersicht igus RJ4JP and RJMP, Self-lubricating bearing] || 8 mm, 10 mm, 12 mm || bronze, plastic || shipping within Europe.
+|}
+
+== UHMWPE bushings ==
+One RepRapper has used Ultra High Molecular Weight Polyethylene to create self-lubricating bushings that are less noisy, but deform under load and have increated wear and play over time compared to linear bearings. More information in [http://forums.reprap.org/read.php?2,177379 DIY linear bearings (no PLA)] on the forum.

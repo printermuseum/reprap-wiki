@@ -1,0 +1,67 @@
+{{Development:Stub}}
+
+ These are good resources for creating wiki pages.
+ [[Very Messy Example]] and [[Columbus]] 
+ --[[User:Sebastien Bailard|Sebastien Bailard]] 07:23, 10 September 2010 (UTC)
+
+{{Development
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Paulus|reprap = Ultimaker
+|categories = [[:Category:T-Slot|T-Slot]][[Category:T-Slot]],[[:Category:Files Missing|Files Missing]][[Category:Files Missing]]
+}} 
+
+[[Image:box_shaped_t_slot_bot.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+[[Image:extruder1.jpg|left|400px|This is 400 pixels wide, and on the left.]]
+[[Image:extruder2.jpg|left|400px|This is 400 pixels wide, and on the left.]]
+----
+
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:box_shaped_t_slot_bot_solid_model.xml.zip|.xml.zip]], [[media:box_shaped_t_slot_bot_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:box_shaped_t_slot_bot_many_parts.zip|.xml.zip]], [[media:box_shaped_t_slot_bot_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:box_shaped_t_slot_bot_even_more_files.zip|.xml.zip]], [[media:box_shaped_t_slot_bot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ Please edit this and click the links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+[[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+
+=Bill of Materials/Parts List=
+*
+
+=Discussion=
+I am ready to make my own large ceramic printer. 24"x36"x24" is the size build window I am after. Any thoughts on extruders for this process and can the stock reprap board run something like this. That way I can have my students use existing software and be up and running quickly.
+
+=More Examples=
+*[[Flickr Example]]
+*[[Video Example]]
+*[[Very Messy Example]]

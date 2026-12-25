@@ -1,0 +1,30 @@
+{{Development:Stub}}
+{{Development
+|image = bevel_gear_pair.jpg
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = GregFrost
+|reprap = ?
+|categories = [[:Category:Examples|Examples]]
+}}
+
+If you want to print gears, you have come to the right place. This OpenSCAD script provides modules for both Spur and Bevel Gears:
+
+[http://www.thingiverse.com/thing:3575 Parametric Involute Bevel and Spur Gears] (for OpenSCAD) by Greg Frost.
+
+Greg Frost developed these gears as a useful utility but primarily with a view to printing this amazing 3D puzzle that someone linked in the "Let's design something! (I've got an idea ...)" forum : [http://www.brainblog.to/item/2008/11/herz-aus-zahnraedern Heart Shaped Conical Gear Cluster].
+
+The design has evolved to the point where the gears are modeled, but the task of working out how to mount them still remains to be done:
+
+[[File:HeartShapedGears.jpg|640px]]
+
+Each gear will need to be printed in two parts and joined together.
+
+And printing begins:
+
+[[File:Gear9.jpg|640px]]
+
+* [http://www.thingiverse.com/derivative:13277 derivative: "Parametric Involute Bevel and Spur Gears"]
+
+[[Category:Gears]]

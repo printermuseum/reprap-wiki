@@ -1,0 +1,40 @@
+{{BT7272A}}
+{{Languages}}
+{{Development
+|image = BT7272A.jpg
+|status = Working
+|name = BT7272A
+|description = 3DYMY single board version of the RAMPS 1.4 "Plus" board
+|license = [[GPL]]
+|categories = [[:Category:Electronics|Electronics]]
+}}
+
+=Summary=
+The BT7272A RAMPS 1.4 "Plus", made by (now apparently defunct) 3DYMY (http://3dymy.com), integrates the Mega 2560 and RAMPS 1.4 electronics into a single board solution.
+
+=Features=
+(Paraphrased from a sales page)
+# All functions are on a single board, helping eliminate the "cumbersome" problem of multiple interfaces
+# Two-way serial interface available, allowing for bluetooth, wifi, or a touchscreen
+# Single/dual Z-axis wiring, running in synch, support
+# Servo support
+# Dual extrusion head support
+# Auto-leveling support
+# Uses high-quality MOSFET for better cooling
+# 12-24 volt power input support
+# Supports LCD2004 and 12864 LCD
+
+=Documentation=
+
+Unfortunately, with 3DYMY apparently being out of business, documentation is somewhat hard to find.  At the time of this writing (2019/8/21), Marlin 1.1.x  fixes does support the board...  mostly.  There are a few pin changes in relation to the LCD display that need to be redefined, and the available pinouts are written with earlier versions of Marlin in mind, so some names have changed.
+
+Also to note, the available documentation has been shown to be "minorly" incorrect.  Specifically, on the LCD2004 pin list, at least one LCD board mounted to a BT7262A controller has the BTN_EN1 and BTN_EN2 lines reversed (pins 25 and 29).  Always verify the hardware on hand for proper wiring and pin definitions!
+
+[[File:main_pins.jpg|none|thumb|200px|Main header locations]]
+[[File:LCD_connector_pins.jpg|none|thumb|200px|LCD connector pinout]]
+
+[[File:generic_LCD.jpg|none|thumb|200px|Mainboard and generic LCD IO pin assignments]]
+[[File:LCD2004_IO.jpg|none|thumb|200px|Mainboard and LCD2004 LCD pin IO assignments]]
+[[File:LCD12864_IO.jpg|none|thumb|200px|Mainboard and LCD12864 LCD IO pin assignments]]
+
+[[Category:Electronics]]

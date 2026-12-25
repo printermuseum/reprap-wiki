@@ -1,0 +1,43 @@
+===Bottom bars===
+I used an alternate frame-vertex for these parts found on [http://www.thingiverse.com/thing:2200 thingiverse].
+
+Attach two frame vertices and the z idler bracket to a stud.  Don't worry about getting the nuts that hold the idler bracket tight yet.  They will be adjusted later.  Measure the distance between the frame vertices and make sure it is equal to J1 (200 mm).
+
+[[Image:mini-mendel-frame-bottom-idler.jpg|500px|border]]
+
+Do the same thing with the z motor bracket.
+
+[[Image:mini-mendel-frame-bottom-motor.jpg|500px|border]]
+
+===Equilateral Triangles===
+Add another frame vertex and two more threaded rods to make two equilateral triangles.  Once again make sure the distance between the frame vertices are equal to J1 (200 mm).
+
+[[Image:mini-mendel-frame-side.jpg|500px|border]]
+
+===Top bars===
+Use the two top threaded rods to connect the two triangles.  The distance between the frame vertices along these rods should be J2 (140 mm).
+
+[[Image:mini-mendel-frame-top.jpg|500px|border]]
+
+===Y Idler===
+Attach the y idler bracket with two threaded rods.  Make sure to put on the nuts and washers to hold the y-bar-clamps later on.  I used an [http://www.thingiverse.com/thing:3843 alternative y-bar-clamp] which also has to be installed while building the frame.
+
+I found it helped to put the idler on first and then tighten the two nuts on it.  Then I have a nice lever to turn the rod with.
+
+Make sure the distance between the frame vertices is J2 (140 mm).
+
+[[Image:mini-mendel-frame-yidlerend.jpg|500px|border]]
+
+===Y Motor===
+Attach the two threaded rods as was done on the y idler side.  Don't forget the washers and nuts to hold the y-bar-clamps.
+
+[[Image:mini-mendel-frame-ymotorend.jpg|500px|border]]
+
+===Z Base===
+Install the two threaded rods that support the z motor and idler brackets.
+
+[[Image:mini-mendel-frame-zbase.jpg|500px|border]]
+
+Use a string to line up the z-axis.  See the [http://objects.reprap.org/wiki/Mendel_frame#Frame_ends Mendel instructions] for this technique.
+
+[[Category:Mini-Mendel Variation]]

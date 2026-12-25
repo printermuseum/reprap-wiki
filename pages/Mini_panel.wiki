@@ -1,0 +1,37 @@
+Mini Panel is a mini 12864 panel for 3d printer.
+
+{{Development
+|image = MiniPanel.JPG
+|status = Working
+|name = Mega controller
+|description = Single board solution, Remix of Arduino mega and RAMPS
+|license = [[GPL]]
+|author = Makerlab
+|reprap = nothing
+|categories = {{tag|Electronics interface with display}}
+}}
+
+
+=Summary=
+
+
+
+[[File:Mega_Controller_connections.jpg|720px]]
+
+=Connecting to Ramps =
+Mini Panel can be connected to the Ramps. But need a little modification for Ramps. Mini Panel use AUX-2 and AUX-3 in Ramps. But the AUX-2 pin1 and pin2 should be like the following picture.
+[[File:MiniPanel_ramps.jpg|700px]]
+
+=Connecting to Mega controller=
+Mini Panel is designed for {Mega controller},
+
+Hooking up the LCD display is pretty easy, just follow the wiring diagram below. Note that the connector is turned 180 degrees in the image. The trimpot on the board sets the contrast of the LCD, if you don't see anything, you probably need to turn this.
+
+[[File:Mega_controller_MiniPanel.JPG|720px]]
+
+
+
+=Files=
+
+
+= How to get it =

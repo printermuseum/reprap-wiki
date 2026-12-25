@@ -1,0 +1,14 @@
+This page documents the addition of Wifi capacities to the RAMPS Arduino Mega Shield.   (I am currently working on RAMPS 1.4)
+
+Using the Arduino Mega 2560's UART port 2 (pins 16 and 17) the Wifi module acts like a USB cable to send GCODE to the printer.
+
+== Components ==
+* Roving Networks RN-XV Module (Get it here: [https://www.sparkfun.com/products/10822 Sparkfun], or [http://www.mouser.com/ProductDetail/Roving-Networks/RN171XVW-I-RM/?qs=sGAEpiMZZMsSm7LhMeloEDuLr0wvUPSm Mouser.com] or [http://www.digikey.ca/scripts/dksearch/dksus.dll?vendor=0&keywords=RN171XVW-I%2FRM Digikey])
+* Logic Level Converter ( Like this one [https://www.sparkfun.com/products/8745 Sparkfun] )
+
+== Software ==
+* Marlin (Updated to use UART2)
+* PySerial
+
+[[Category:Wireless 3D printing]]
+[[Category:RAMPS]]

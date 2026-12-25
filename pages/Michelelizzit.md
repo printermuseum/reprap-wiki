@@ -1,0 +1,43 @@
+# Michelelizzit
+
+> From the RepRap wiki, <https://reprap.org/wiki/Michelelizzit>, revision 180125 of 2017-08-31. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
+
+## **Closed loop control 3D printer from old inkjet printers**
+
+<img src="../images/M/Michelelizzit.jpg" alt="Michelelizzit.jpg">
+
+Based on clone of <a href="../pages/Arduino_Nano.md">Arduino Nano</a> and breadboard
+
+## Arduino Pin
+
+Encoder 1 pin 1 2\
+Encoder 1 pin 2 3\
+Encoder 2 pin 1 A3\
+Encoder 2 pin 2 A2\
+Encoder 3 pin 1 10\
+Encoder 3 pin 2 12\
+Motor 1 pin 1 5\
+Motor 1 pin 2 4\
+Motor 2 pin 1 6\
+Motor 2 pin 2 9\
+Motor 3 pin 1 7\
+Motor 3 pin 2 8\
+Motor 4 pin 1 A0\
+Motor 4 pin 2 A1\
+Motor 5 pin 1 A4\
+Motor 5 pin 2 A5\
+Motor 4 endstop A7\
+Thermistor A6\
+Heater 13\
+
+## Source
+
+[github.com/michelelizzit/printer](https://github.com/michelelizzit/printer)
+
+## Categories
+
+---
+
+Categories: Electronics, Experimental developments
+
+First version 2017-08-31, 2 revisions. Written by Jobo.

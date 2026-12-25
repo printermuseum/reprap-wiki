@@ -1,0 +1,215 @@
+{{Languages|Prusa i3}}
+[[Category:Prusa i3| ]]
+{{RepRapNavigation|name=Prusa i3}}
+
+{{Development
+|name = Prusa i3
+|status = working
+|image = Prusai3-metalframe.jpg
+|description = Prusa i3 is a design by Josef Prusa.
+|license = [[GPL]]
+|author = Prusajr
+|reprap = Prusa i3
+|categories =
+[[:Category:Prusa i3|Prusa i3]],
+{{tag|Prusa i3 Development}},
+{{tag|Prusa Mendel Development}},
+{{tag|Prusa Mendel}},
+{{tag|Mendel Variations}},
+{{tag|Cartesian-XZ-head}}
+|url = [https://github.com/josefprusa/Prusa3-vanilla Github]
+}}The Prusa i3 (iteration 3) precedes a third iteration (i3) MK2 which can be found here: [[Prusa i3 MK2]]. The i3 incorporates lessons learned from the previous two Prusa designs, as well as other popular modern RepRap designs.
+See also [[Prusa Mendel (iteration 2)]].
+
+{{Note | Derivates | The Prusa i3 is a very popular design, which led to many people creating derivates. We list these derivates in [[:Category: Prusa i3 Derivate]]. Also check [http://reprap.org/wiki/Prusa_i3_Variants the Prusa i3 Variants page], as well as [http://reprap.org/wiki/Category:Prusa_i3_Development the Prusa i3 Development page]}}
+&nbsp;
+
+==Specifications==
+
+{| class="wikitable"
+! scope="col"|&nbsp;
+! scope="col"|Single Sheet Frame
+! scope="col"|Box Frame
+|-
+! scope="row"|Plastic Parts (exc. Extruder)
+|26
+|29
+|-
+! scope="row"|Non Printed Parts (approx.)
+|337
+|293
+|-
+! scope="row"|Cost (USD)
+|$300-1000
+|$300-$800
+|-
+! scope="row"|Controller Electronics
+|Almost all RepRap
+|Almost all RepRap
+|-
+! scope="row"|Printing Size (mm)
+|200 x 200 x 200
+|200 x 200 x 270
+|-
+! scope="row"|Motors
+|5 x [[NEMA 17]] Stepper
+|5 x [[NEMA 17]] Stepper
+|-
+! scope="row"|Frame Material
+|6mm Aluminium, Wood
+|12mm Wood
+|-
+! scope="row"|Frame Manufacture
+|Laser Cutter, CNC, Water Jet
+|Basic Woodwork Tools
+|-
+! scope="row"|Pro
+|Easy assembly
+|Rigid XZ to Y Connection
+|-
+! scope="row"|Con
+|Specialised Tools
+|Looks less professional?
+|-
+|}
+
+==Main improvements==
+The following is a list of the main improvements made upon the Prusa Mendel Iteration 2
+
+* Enhanced frame rigidity (prevents x-axis backlash)
+* Easy assembly
+* Parametric files for multiple sizes/bearings or bushings
+
+== Development ==
+The development of the Prusa Mendel is hosted on github: https://github.com/josefprusa/Prusa3.
+
+== History ==
+
+=== Prusa i2 (November 2011) ===
+
+On 11-11-11, the [https://github.com/prusajr/PrusaMendel Prusa i2] is [http://blog.reprap.org/2011/11/prusa-iteration-2.html announced on the reprap blog].
+
+=== Prusa i3 (May 2012) ===
+
+The [https://github.com/josefprusa/Prusa3/commit/d3618a65684dae11b45e364b28529af3ea1782e5 first commit] to the Prusa3 GitHub repository.
+
+=== "Final refactoring complete" (September 3 2012) ===
+
+Josef Prusa: "[https://github.com/josefprusa/Prusa3/commit/e6b2166c14e240d841483d0f21b6b062177efbb0 Final refactoring complete]."
+
+There were many commits the following months, evidencing the continuous development process.
+
+The rate of commits dropped rapidly after August 2013.
+
+However, that is not the end of the Prusa i3 development. See [http://reprap.org/wiki/Category:Prusa_i3_Development the Prusa i3 Development page here].
+
+=== Original development moved to Vanilla (January 2014) ===
+
+Prusa moved the original development to "[https://github.com/josefprusa/Prusa3-vanilla vanilla repository]" on Github in January of 2014.
+
+=== Offical kit available (May 2015)===
+
+In May 2015, the official kit became [http://shop.prusa3d.com/en/3d-printers/59-original-prusa-i3-kit-with-lcd.html available from Prusa].
+
+== Variants ==
+''Main article: [[Prusa_i3_Variants|Prusa i3 Variants]]''
+
+The release of the Prusa i3 under the [[GPL]] license and numerous other factors (its low cost, minimal [[BOM]], simple assembly and calibration procedures, more than adequate documentation, etc) have encouraged the further development of a growing number of Prusa i3 "variants" worldwide, with different parts, different materials and different assembly processes, but which altogether adhere to the general looks, component assembly, dimensions and functionality of the original Prusa i3.
+
+See the page [[Prusa_i3_Variants]] for an attempt to list the Prusa i3 Open Source variants along with their differences / improvements and "genetic lineage". Also check out the [[:Category: Prusa i3 Derivate]] page which lists using the wiki tagging feature.
+
+== Printed Parts ==
+
+[[OpenSCAD]] files for the printed parts are available on the [https://github.com/josefprusa/Prusa3 Github repository].
+
+To compile the parts and render [[STL]] files, copy <code>configuration.scad.dist</code>[https://github.com/josefprusa/Prusa3/blob/master/box_frame/configuration.scad.dist] to <code>configuration.scad</code>, and customize by editing values.
+
+Precompiled STL files to make the printer can be found at [[Clone_wars:_Prusa_iteraci%C3%B3n_3|the Clone Wars page for the i3]], and here zipped up: [[file:clonewars.zip]].<ref>Please note that the zipped files are not compatible with holes for the Z axis brackets in the Prusa3ALU-*.dxf drawings, at least the ones in the old/ folder in github. Also, the models for Y-axis brackets are for M8 rods. Compiling your own and investigating the Prusa github packages is highly recommended!</ref>
+
+==Frame type==
+
+Most major Prusa i3 Frame Styles fall into two categories: the Single Sheet Frame, and the Box Style Frame.
+
+The Single Sheet Frame is designed to be manufactured through the use of a Laser cutter, WaterJet, or CNC Mill / Router Table. There are two current development tracks within the Single Sheet Frame, an Aluminium frame style, and a gusseted Wood frame style. Both are designed to support 6mm or thicker framing material. Both the [http://reprap.org/wiki/JBFromOZ#Single_Plate_Style EiNSTeiN variant] and the [http://reprap.org/wiki/Prusa_i3_Rework_Introduction i3 Rework] designs use single sheet aluminum frames, as do most kits. The Box Style Frame, on the other hand, is designed to be easily manufactured at home with basic woodworking tools. The Y-axis for both frame styles is similar to that of the older Prusa Mendel Iteration 2. 
+
+
+===Single Sheet Frame===
+
+This is a frame created from flat metal sheet, typically Aluminium, but can also be made from other material with a thickness usually between 3mm (0.125 inch) and 6mm (0.25 inch).
+
+[[File:Prusai3-metalframe.jpg|thumb|none|alt=Prusa i3 with a single metal sheet style frame.|Prusa i3 with a single metal sheet style frame.]]
+
+
+'''Pro:'''
+
+* Looks professional (subjective).
+
+'''Con:'''
+
+* Requires specialized tools (e.g. [https://en.wikipedia.org/wiki/Water_jet_cutter abrasive water jet cutter], laser cutter, CNC router) or contracting out.
+* Less rigid connection between XZ-frame and Y-frame part.
+
+
+=== Box Style Frame ===
+
+This frame is created from 8 small sheets of wood.
+
+[[File:i3-boxframe.jpg|thumb|none|alt=Prusa i3 with a box style frame|Prusa i3 with a box style frame]]
+
+
+'''Pro:'''
+
+* Can be created with standard DIY tools.
+* More rigid connection between XZ&ndash;frame and Y&ndash;frame part part.
+
+'''Con:'''
+
+* Looks less professional (subjective)
+
+==Electronics==
+===Stepper Motors===
+
+The Prusa i3 uses, including the extruder, 5 NEMA17 stepper motors. Two of these motors, the Z axis motors, are connected to the same stepper driver of the electronics. If using Wade's Extruder, its stepper motor needs a minimum holding torque of 40Ncm (0.4Nm). More information can be found on the [[Stepper Motor]] page.
+
+===Controller Electronics===
+
+About any RepRap controller works for the Prusa i3. Required features: 4 stepper drivers, 1 thermistor input and 1 heater output for the extruder and optionally another thermistor/heater pair for the heated bed. Choosing the best one for your printer is mostly a matter of taste. For comparisons, see [[List of electronics]], [[Comparison of Electronics]] and [[Alternative Electronics]].
+
+===Extruder===
+
+[[Extruder]]
+
+On November 12th, 2012 Josef Prusa (@josefprusa) tweeted a picture of his metal frame i3 with a custom dual extruder mounted.
+
+[[File:prusai3dual.jpg|thumb|none|alt=Prusa i3 with an unnamed dual extruder mounted.|Prusa i3 with an unnamed dual extruder mounted.]]
+
+Previous posts on Prusa's twitter feed reveal that Sound (Slic3r's Developer) inspired Prusa to attach a dual extruder.
+
+In may 2015 was published the [[&makers]] single direct drive extruder named [[&struder]], was designed to use on [[Wood multitool]] and now is adapted to use on prusa i3.
+
+===Heated Bed===
+The Prusa i3 includes a [[Heated Bed]] which allows for the use of materials such as [[ABS]] and nylon which can experience significant warping if printing on a cold platform.
+
+*MK3 heating bed, aluminum plate thickness of 3 mm, uniform heating, fast, back has good heat preservation, high temperature can be heated to 120 degrees
+[[File:I3-12.jpg]]
+
+==Filament Holder==
+
+For Sheet Style, 
+
+*[http://www.thingiverse.com/thing:60720 http://www.thingiverse.com/thing:60720]
+*[http://www.thingiverse.com/thing:68329 http://www.thingiverse.com/thing:68329]
+*[http://www.thingiverse.com/thing:153792 http://www.thingiverse.com/thing:153792]
+
+For Box Style,
+*[http://www.thingiverse.com/thing:104557 http://www.thingiverse.com/thing:104557],but I recommend using threaded rod and bearings with this thing, like [http://www.thingiverse.com/make:41414 this]
+*[http://www.thingiverse.com/thing:111157 http://www.thingiverse.com/thing:111157]
+*Top rated mountain hunting boots
+
+==Videos==
+*Mini Prusa i3 Aluminum (English) [https://www.youtube.com/playlist?list=PLBuiTTpnAMwcDGwIIBbVGtsCXVkUxjhEn Detailed HD Assembly Videos on Youtube (engineglue)]
+*Montando la Prusa Mendel i3 (Spanish) [http://www.youtube.com/watch?v=-31Zn7wY7jk http://www.youtube.com/watch?v=-31Zn7wY7jk]
+*Aluminium Body i3 (Spanish) [http://reprap.org/wiki/User:OverCraft3D Video montaje completo por capítulos (OverCraft3D)]
+
+==Notes==
+{{reflist}}

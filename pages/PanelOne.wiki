@@ -1,0 +1,28 @@
+{{Development
+|name = PanelOne
+|status = working 
+|image = PanelOne_front_measure.jpg
+|description = RepRap electronics controller, with LCD, Optional SD card, and rotary encoder.
+|license = CERN OHL
+|author = Think3dPrint3d
+|categories = [[:Category:Electronics|Electronics]], [[:Category:Display|Display]],
+|reprap = Panelolu
+|url = http://blog.think3dprint3d.com/2014/08/panelone-lcd-screen-for-33v-and-5v.html
+}}
+[[File:PanelOne_case_Front_v2.JPG|600px]]
+
+
+The PanelOne is a simple LCD, rotary encoder and SD card board designed initially for RAMPS but adapter boards may be produced for other electronics
+
+Version 1 Design requirements:
+  - Single sided PCB that could be routed/silk screened easily
+  - Use cheaply available, through hole components
+  - Use cheaply available, pre made cables
+
+The [http://blog.think3dprint3d.com/2014/04/OpenSCAD-PanelOne-case-design.html case design is the subject of an OpenSCAD tutorial]
+
+Subsequently version 2 has been released which uses some surface mount components but still plugs into a RAMPS with cheap 2x5 IDC cables which are readily available, with no adaptor board required. More info on this blog post which also covers a further update that makes the same design compatible with either 3.3V or 5V electronics.
+
+[http://blog.think3dprint3d.com/2014/08/panelone-lcd-screen-for-33v-and-5v.html PanelOne Blog post]
+
+As always Think3dPrint3d designs are open hardware (CERN OHL 1.2) - the latest KiCAD files are [https://github.com/T3P3/PanelOne/tree/master/3.3V available on our Github.]

@@ -1,0 +1,159 @@
+{{Languages|Very Messy Example}}
+----
+{{Development
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Example_User
+|reprap = Sui Generis
+|categories = [[:Category:Examples|Examples]][[Category:Examples]],[[:Category:Has Files|Has Files]][[Category:Has Files]],[[:Category:Missing Files|Missing Files]][[Category:Missing Files]]
+}}Данная страница это пример [[:Category:Development|страницы разработки]], который Вы можете использовать для разработки своего проекта.
+
+<!-- notice how the first paragraph is right behind the template, no newline in between. This is required to have the first line of text to the left aligned vertically (top boundary) with the Development box to the right. -->
+
+{{notice2|Страница-шаблон|При создании новой страницы, нажмите правка и скопируйте содержимое этой страницы и наполните своим контентом.}}
+
+
+== Создание страницы ==
+
+Добавить страницу возможно 3 способами:
+
+==== Красная ссылка ====
+
+Красным на страницах подсвечиваются несуществующие ссылки, вот почему красная. Можно также сказать добавить через несуществующею ссылку.Чтобы создать страницу достаточно на '''существующей''' странице разместить ссылку на Вашу страницу.
+
+Разработчики MediaWiki сделали простым добавление ссылок на новые страницы. Пример создания ссылки на Вашу новую страницу должен выглядеть так *[[название_страницы]]* без звездочек. Выглядит как к примеру ссылка на страницу белорусского принтера [[Планета]].
+
+Я бы настоятельно рекомендовал бы делать ссылку на ваш проект со страницы [[RepRap_Options/ru]]
+
+==== Через поиск ====
+
+Или создайте страницу через поиск. Введите имя Вашей будущей страницы и нажмите поиск, далее на стрницк поиска нажмите красную ссылку и создайте страницу.
+
+==== Через адресную строку ====
+
+Впишите в адресную строку http://reprap.org/wiki/'''название_новой_страницы'''
+
+== Интеграция с форумом (RSS) ==
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">[http://forums.reprap.org/feed.php?2,510314 Форум/Новостная лента]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?2,510314,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+== Фотографии ==
+
+Как говориться лучше 1 раз увидеть, чем 100 раз услышать или прочитать. Выкладывайте побольше фотографий.
+
+==== Размещение фото сбоку ====
+
+[[File:Example.jpg | thumb | Краткое описание здесь.]]
+Очень удобно выкладывать фотографии сбоку от текста. Для правильного отображения во всех браузерах нужно размещать тег <nowiki>{{Clear}}</nowiki>. Это гарантирует дальнейшее написание текста с новой строки.
+
+==== Создание галереи ====
+
+Создание Галереи очень хорошая идея
+
+<gallery widths=200px perrow=3>
+File:Example.jpeg | Первое фото.
+
+File:Example.jpeg | Второе фото.
+
+File:Example.jpeg | Третье фото.
+
+File:Example.jpeg | Четвертое фото.
+
+File:Example.jpeg | И так далее ...
+</gallery>
+
+==== Фото в таблице ====
+
+так де можно опубликовать фото в таблице
+
+{| width="90%" align="center"
+| [[File:Example.jpeg | center | 200px | thumb | If you add a "thumb", you can still make the picture large, but also add some descriptive text.]]
+| [[File:Example.jpeg | center | 200px | thumb | "center" makes sure pictures align by their centers in such a picture-table. ]]
+|-
+| [[File:Example.jpeg | center | 300px]]
+| [[File:Example.jpeg | center | 300px | thumb | On how to do all this, see source code of this section.]]
+|}
+
+== Текст ==
+
+Конечно Вам обязательно нужно вставить текст на Вашу страницу:
+
+ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст.
+ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст.
+ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст.
+ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст.
+ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст.
+ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст.
+ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст.
+также вставляйие ссылки
+Пример ссылки [[Example|Пример]]. Добавляется так *[[название страницы|Название для ссылки]](без *)
+Ссылка пользователя ([[User:Example User|Example_User]]) Добавляется *[[User:ник_пользователяназвание|Название ссылки]]*(без *)
+
+
+== Создайте темы на форуме ==
+
+http://forums.reprap.org/{{Clear}}
+Например:[http://forums.reprap.org/list.php?54 Группа русскоязычного сообщества RepRap]{{Clear}}
+[http://forums.reprap.org/read.php?2,510314 Обсуждение принтера "Планета"]
+
+== Пример добавления изображений/фото ==
+
+[[Image:example.jpg|thumb|Название рисунка]]
+
+== Файлы и детали ==
+
+Файлы деталей
+
+== Сборка ==
+
+Чтобы не делать большую страницу,добавляйте еще страницы для проекта.{{Clear}}
+Например: страница сборки *[[ссылка_страницы/Сборка]]* (без*){{Clear}}  
+страница регулировки *[[ссылка_страницы/Регулировка]]* (без*){{Clear}} 
+и так далее...
+
+== Загрузки ==
+
+*[[Image:uploaded_files_example.zip]]
+*[[Image:even_more_example_files.zip]]
+*[[Image:example_part.stl]]
+*[[Image:other_example_part.stl]]
+
+== Фото и рисунки ==
+
+<gallery>
+Image:Wiki.png
+Image:Example.jpg|Captioned
+Image:Wiki.png
+Image:Example.jpg|[[Help:Contents/Links|Links]] can be put in captions.
+Image:Wiki.png
+Image:Example.jpg|Full [[MediaWiki]]<br />[[syntax]] may now be used…
+</gallery>
+
+== Больше примеров ==
+
+*[[Flickr Example]]
+*[[Video Example]]
+
+== Большие изображения ==
+
+[[Image:example.jpg|frame|right| Иногда нужны большие изображения чтобы рассмотреть мелкие детали.]] Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. 
+
+{{Example Artifacts}}
+
+Пример вставки видео с Vimeo http://vimeo.com/ 
+<videoflash type="vimeo">5202148</videoflash>
+Чтобы вставить видео с YouTube нужно скопировать только кусок ссылки между"=" и "&" с адресной строки "youtube.com/watch?v='''2FU0v-3gloo'''&feature=player_embedded".
+<videoflash type="youtube">Hl4Gf5R4YJg</videoflash>

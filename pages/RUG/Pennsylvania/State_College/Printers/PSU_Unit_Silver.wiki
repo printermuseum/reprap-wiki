@@ -1,0 +1,68 @@
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|[[File:PSU_unit_silver.png‎|frameless|x300px]]
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+|[[RUG/Pennsylvania/State_College/Printers/PSU_Unit_Silver | Silver]] <includeonly> <!-- PRINTER'S LOGO --> [[File:PSU_unit_silver.png|link=RUG/Pennsylvania/State_College/Printers/PSU_Unit_Silver|25px|alt=Silver]] </includeonly> 
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|Silver
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|?
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+|?
+</onlyinclude>
+|}
+|}
+
+----
+[[File:PSU_unit_Silver.jpg]]
+
+This page is for information about the PSU Unit Silver, which is fully operational. In order to make the noise lower,put some heavy stuff on the -Y half bed. 
+
+
+== Operating Specifications ==
+{| class="wikitable" style="text-align: center;"
+!colspan=8 |Operating Specifications
+|-
+!Name
+!Status
+!Design
+!Electronics
+!Firmware
+!Extruder
+!Temperature
+!Comments
+|-
+|Silver
+|style="background-color: green;"|Working
+|[[Ohm]]
+|[[RAMPS]]
+|[[RAMPS 1.4]]
+|0.5mm tip
+|205C
+|None.
+|}
+
+==Changes need to be made in order to get better prints==
+Silver is a printer good at printing square blocks. The print speed of Silver is very fast. However, due to the bad quality of Open-X carriage(warping), Silver right now cannot print perfectly circular parts. The open-x carriage can be replaced to increase print quality. Also, a Fan is mounted on the frame of Silver, but not connected.
+
+The right open-Y carriage arm was damaged and repaired with super glue. However, the problem remains and that part needs to be replaced.
+
+
+
+
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

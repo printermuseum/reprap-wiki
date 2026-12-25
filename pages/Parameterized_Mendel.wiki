@@ -1,0 +1,19 @@
+{{Development
+|status = Experimental
+|name = Parameterized Mendel
+|description = 
+|license = 
+|author = timschmidt
+|reprap = Mendel
+|categories = 
+|cadModel = 
+|url = http://github.com/timschmidt/parameterized-mendel
+}}
+
+{{stub}}
+
+== Introduction ==
+
+An [[OpenSCAD]] rewrite of all the solid models made in such a way that everything is parameterized.  Therefore much easier to tweak.
+
+[http://github.com/timschmidt/parameterized-mendel This] really deserves it's own wiki page...

@@ -1,0 +1,43 @@
+{{Development
+|name = Clamping Parametric Shaft Collars
+|description = clamping parametric shaft collars
+|license = [[GPL]]
+|author = Example User
+|reprap = Sui Generis
+|categories = [[:Category:RBS|RBS]][[Category:RBS]], [[:Category:Has Files|Has Files]][[Category:Has Files]], [[:Category:Files Missing|Files Missing]][[Category:Files Missing]], [[:Category:Needs Render|Needs Render]][[Category:Needs Render|Needs Render]]
+}}
+
+
+__TOC__
+
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Shaft_collar.scad
+| ONE PIECE CLAMPING PARAMETRIC SHAFT COLLAR
+| OpenSCAD file for a one piece clamping parametric shaft collar.
+| [[File:Shaft_collar.scad|.scad]] 
+| [[User:Timschmidt|--Timschmidt]] 12:00, Today's Date 20xx (UTC)
+|-
+| shaft_collar_2p.scad
+| TWO PIECE CLAMPING PARAMETRIC SHAFT COLLAR
+| OpenSCAD file for a two piece clamping parametric shaft collar.
+| [[File:Shaft_collar_2p.scad]] 
+| [[User:Timschmidt|--Timschmidt]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:your_bot_even_more_files.zip|.xml.zip]], [[media:your_bot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|}
+
+=Reference=
+* http://en.wikipedia.org/wiki/Shaft_Collar

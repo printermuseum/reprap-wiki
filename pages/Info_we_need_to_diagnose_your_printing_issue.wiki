@@ -1,0 +1,43 @@
+When you have a problem with a 3D print, please post in the Printing forum:[http://forums.reprap.org/list.php?262]
+
+
+== <br>Before posting please first search the Forums, and review the following helpful information ==
+[[Reference]], [[Troubleshooting]], [[Calibration]], and Tutorials http://reprap.org/wiki/Category:Tutorials<br>
+<br>
+== When posting your printing problem, please provide the following information ==
+*The kind of printer you are using, and how long you have been using it.<br>
+*The kind of controller and display you are using.<br> 
+*The firmware are you using.<br>
+*The nature of the problem, and what you've already tried to correct it.<br>
+*The kind of filament you are using, PLA, ABS, etc.<br>
+*Clear Photos showing the problem and your printer - <b>this is critical</b>, see below.<br>
+*Bed Temperature<br>
+*Printing temperatures<br>
+*Print speeds<br>
+*A link to the Gcode file.  This contains important information, including the settings used - at the top and bottom (especially with Slic3r).  
+If the file is larger than 614 KB you need to a link to it (you can use free Dropbox [http://dropbox.com], etc),  or cut and paste those comments in your post (not ideal: harder to read).<br>
+<br>
+
+==How to get a good clear photo==
+*Don't try to take a picture with your camera/phone held too close to the object.<br>
+*Take your time and move back slowly until it will focus clearly.<br>
+*Take a pictures of at least the front and side of the object.<br>
+*Crop your pictures.  This can be done in your phone, or on your PC using Paint or Gimp[https://www.gimp.org/downloads/].<br>
+<br>
+==Attaching your files and photos==
+You can use the "<u>Attach File</u>" link, however if the file is larger than 614 KB you need to embed a link to it.<br><br>
+==Embedding a link to a large file==
+You can use other file hosting services, this example uses Dropbox<br>
+#On the Dropbox web page, click the share button next to the image, and copy the link.<br>
+#Above your post: click the <b>Insert Url</b> button.<br>
+#Paste the Dropbox link.<br>
+==Embedding an image from Dropbox==
+To embed an Image from Dropbox you need to provide a more direct link:<br>
+#On the Dropbox web page, click the share button next to the image, and copy the link.<br>
+#Above your post: click the <b>Insert Image Url</b> button.<br>
+#Paste the Dropbox link.<br>
+#Change <b>www.dropbox.com</b> to <b>dl.dropboxusercontent.com</b>
+
+[[Category:Troubleshooting]]
+[[Category:Tutorials]]
+[[Category:Reference]]

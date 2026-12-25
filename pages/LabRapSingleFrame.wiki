@@ -1,0 +1,168 @@
+<div class="LanguageLinks">
+<table width="100%" style="clear: both; border-collapse: collapse; padding: 0; margin: 0; font-size: 85%;">
+<tr valign="top" style="background: #ffffff">
+<!--td style="width: 25px; padding-left: 0.5em;"></td>
+<td style="width: 10px; white-space: nowrap; padding: 4px 1em 0 0.5em; border-right: 1px solid #ffffff;">'''Languages:'''&nbsp;</td--><td style="padding: 1px 1em 0; background: #ffffff;">
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}|{{#language:es}}]]&nbsp;&bull;&nbsp;
+</td></tr></table></div>
+
+{{RepRapNavigation_ES|name=LabRap-SingleFrame}}
+
+{{DesarrolloMultiple
+|name = LabRap-SingleFrame
+|status = Prototipo
+|image = LabRap_SingleFrame.JPG
+|description = LabRap-SingleFrame, Construido por RepRap Chile.
+|license = [[GPLv2]]
+|author1 = JuanIglesias
+|author2 = ""
+|author3 = ""
+|Contributors = RepRap Chile
+|reprap = P3Steel
+|categories = {{tag | Prusa i3 Derivate}}, <br> {{tag | Cartesian-XZ-head}}
+|cadModel = [[File:Single_frame-5mm_Acrilic_LabRap.zip]]
+|url = 
+}}
+
+== Introduction ==
+
+Diseñado y construido por el grupo 'RepRap Chile'.
+
+== Proteínas ==
+Piezas impresas para la impresora.
+
+Las piezas pueden descargarse del sitio prusa3d.com, acá el link: [http://http://http://www.prusa3d.com/wp-content/uploads/prusa-i3-175-stl.zip]
+
+{| class="wikitable sortable" border="1"
+| Descripción
+| Ruta
+| Imagen
+|-
+| Pieza 1|| http://www.thingiverse.com/ || [[File:Mk8_mount_preview_featured.jpg|100px]]
+|-
+| Pieza 2|| http://www.thingiverse.com/ || [[File:Mk8_mount_preview_featured.jpg|100px]]
+|}
+'''
+
+== Vitaminas ==
+
+{| class="wikitable sortable" border="1"
+| Partes
+| Cantidad
+| Descripción
+| Imagen
+|-
+| Pieza 1 || 10 || Descripcion pieza 1 || [[File:M3x10inox-500x500.jpg|100px]] [[File:Tornillos-Din-7380-inox-500x500.jpg|100px]]
+|-
+| Pieza 2 || 10 || Descripcion pieza 2 || [[File:M3x10inox-500x500.jpg|100px]] [[File:Tornillos-Din-7380-inox-500x500.jpg|100px]]
+|-
+| Pieza 3 || 10 || Descripcion pieza 3 || [[File:M3x10inox-500x500.jpg|100px]] [[File:Tornillos-Din-7380-inox-500x500.jpg|100px]]
+|}
+
+
+=== Herramientas ===
+
+{| class="wikitable sortable" border="1"
+|-
+| Nombre
+| Cantidad
+| Descripción
+| Imagen
+|-
+| Herramienta 1 || 1 || Desc || [[File:Llave Allen 2mm.png|100px|]]
+|-
+| Herramienta 2 || 1 || Desc || [[File:Llave Allen 2mm.png|100px|]]
+|}
+
+== Electronica ==
+
+{| class="wikitable sortable" border="1"
+| Partes
+| Cantidad
+| Precio unitario
+| Precio total
+| Imagen
+|-
+| [http://reprap.org/wiki/Arduino_Mega Placa Arduino Mega 2560 (o compatible)]|| 1|| -|| - || [[File:Arduino_mega.jpg|100px]]
+|-
+| [http://reprap.org/wiki/RAMPS_1.4/es Placa RAMPS 1.4]|| 1|| -|| - || [[File:RAMPS1-3_fin.JPG|100px]]
+|-
+| [http://reprap.org/wiki/Pololu_stepper_driver_board Controladores motores paso a paso (Pololu).]|| 4|| -|| - || [[File:0J4575.1200.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Mechanical_Endstop Final de carrera(EndStop)]|| 3|| -|| - || [[File:EndStopMecanico.jpeg|100px]]
+|-
+| Cable USB tipo B de 1.8 metros || 1|| -|| - || [[File:Cable_USB_tipo_B_1,8_metros.png|100px]]
+|-
+| Cable motor Nema 17 || 4|| -|| - || [[File:Cable_motor_Nema_17.png|100px]]
+|-
+| Cable final de carrera 40 cm || 2|| -|| - || [[File:Cable_para_final_de_carrera.png|100px]]
+|-
+| Cable final de carrera 85 cm || 1|| -|| - || [[File:Cable_para_final_de_carrera.png|100px]]
+|-
+| Ventilador de 50 x 50 mm || 1|| -|| - || [[File:Ventilador_50x50mm.png|100px]]
+|-
+| [http://reprap.org/wiki/RepRapDiscount_Smart_Controller Pantalla de control LCD] || 1|| -|| - || [[File:SmartAdapter.JPG|100px]]
+|-
+| [http://reprap.org/wiki/PCB_Heatbed Cama caliente 200x200 (HeatBed)]|| 1|| -|| - || [[File:PCB_HEATBED.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Thermistor Termistores 100K (1xHeatBed 1xHotEnd)]|| 2|| -|| - || [[File:Cache-R4840127-01.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Power_Supply Fuente de poder (12v 20-30A)]|| 1|| -|| - || [[File:Oem_type_psu.jpg|100px]]
+|}
+
+== Partes mecanicas  ==
+
+{| class="wikitable sortable" border="1"
+| Partes
+| Cantidad
+| Precio unitario
+| Precio total
+| Imagen
+|-
+| [http://reprap.org/wiki/Linear_bearing Rodamientos lineales LM8UU] || 11|| -|| - || [[File:LM8UU.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Ball_bearing Rodamientos axiales 608zz] || 2|| -|| - || [[File:608zz.JPG|100px]]
+|-
+| [http://reprap.org/wiki/Choosing_Belts_and_Pulleys Poleas GT2] || 2|| -|| - || [[File:Polea-gt2.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Choosing_Belts_and_Pulleys Correa GT2, 6mm] || 2mt|| -|| - || [[File:Correa-gt2.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Coupling Acople flexible 5mm a 8mm]|| 2|| -|| - || [[File:Acople_flexible_5mm_a_8mm.jpg|100px]]
+|-
+| [http://reprap.org/wiki/NEMA_17_Stepper_motor Motores paso a paso NEMA 17]|| 5|| -|| - || [[File:RepRap-NEMA-17.jpg|100px]]
+|-
+| Husillos THSL-300-8D || 2|| -|| - || [[File:Modificacion_husillo.jpg|100px]]
+|}
+
+== Barras lisas ==
+
+Son necesarias 6 Varillas de acero de 8mm de los siguientes tamaños:
+
+*2x Ø8x395 mm para el eje X.
+*2x Ø8x341 mm para el eje Y.
+*2x Ø8x320 mm para el eje Z.
+
+== plano de corte laser  ==
+
+*Las Piezas pueden ser cortadas en acrilico de 5mm, MDF de 5,5mm y Terciado(Plywood) de 6mm de espesor. 
+
+[[File:LabRap_SingleFrame.JPG|500px|center]]
+
+Archivo DWG con el plano de las piezas a cortar.
+
+[[File:Single_frame-5mm_Acrilic_LabRap.zip]]  LabRap SingleFrame acrílico 5mm
+
+[[File:Single frame-5.5mm MDF LabRap.zip]]  LabRap SingleFrame MDF 5.5mm
+
+[[File:Single frame-6mm Plywood LabRap.zip]]  LabRap SingleFrame Terciado 6mm
+
+== Marlin Firmware ==
+
+[[File:Marlin_Logo.png|300px|center]]
+[http://reprap.org/wiki/Marlin RepRap Marlin] 
+
+Firmware con los parámetros probados.
+[[File:]]
+
+== Enlaces ==
+* [http://forums.reprap.org/list.php?411 Foro RepRap Chile]

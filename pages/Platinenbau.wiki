@@ -1,0 +1,30 @@
+{{Template:Mendel Documentation Header (Deutsch)}}
+
+[[Image:motherboard.jpg|thumb|300px|Motherboard]]
+
+Diese Seiten beschreiben die standardmäßige RepRap-Elektronik. Daneben gibt es jedoch auch [[alternative electronics|alternative Elektronik]].
+
+Wenn man sich die fertigen Platinen für Mendel bei [http://makerbot.com  MakerBot Industries] kauft, erhält man die Versionen, die für ihre [http://store.makerbot.com/cupcake-cnc/cupcake-cnc-basic.html CupCake Maschine] gedacht sind. Diese können so wie sie sind verwendet werden, die Verkabelung des Mendel wird jedoch viel ordentlicher, wenn man einige kleine Änderungen an ihnen vornimmt (eine Zange, eine Pinzette, ein kleiner Schraubendreher und ein Lötkolben sind alles was man dafür braucht). Einzelheiten wie man diese Modifikationen durchführt findet man hier:
+
+* [[Platinenanpassung für Mendel]].
+
+Wenn man Kits oder unbestückte Platinen und eigene Bauteile zum Bestücken kauft, kann man sie natürlich auch von Anfang an selbst zusammenlöten. Hier sind die Anleitungen um die Kit-Platinen selbst zusammenzubauen. Für einen Mendel braucht man:
+
+* 1 [[Motherboard 1.2 (Deutsch)|RepRap Motherboard]] (''mendel/electronics/motherboard''),
+* 1 [[Mendel USB- und Stromanschluss]] (kein Eagle-Entwurf - einfach nur ein Stück Lötstreifenplatine),
+* 3 [[Schrittmotortreiber 2.3| RepRap Schrittmotortreiber]] (''mendel/electronics/stepper-motor-driver'', [http://store.makerbot.com/electronics/pcbs/stepper-motor-driver-v2-3-pcb.html Platine online kaufen]),
+* 3 [[Optischer Grenztaster 2.1| RepRap Optische Grenztaster]] (''mendel/electronics/opto-endstop'', [http://store.makerbot.com/electronics/pcbs/opto-endstop-v2-1.html Platine online kaufen]), und
+* so viele [[Extrudersteuerung 2.2|RepRap Extrudersteuerungen]] wie Extruder vorhanden sind  (''mendel/electronics/extruder-controller'', [http://store.makerbot.com/electronics/pcbs/extruder-controller-v2-2-pcb.html Platine online kaufen]).
+
+Der Pfad der [http://www.cadsoft.de Eagle]-Leiterplattendesign-Dateien für diese Platinen innerhalb der Verzeichnisstruktur, wo man die [[Installation der Software|Software installiert hat]], steht in den Klammern hinter den Links. 
+
+Es gibt eine Seite mit Einzelheiten darüber wie man jede der [[Die_RepRap-Elektronik_Testen|Platinen testet]].
+
+<hr>
+
+Möglicherweise besteht auch Interesse an der Experimentellen [[Pololu Electronics]]-Seite
+<hr>
+
+Zurück zur [[Mendel Bauanleitung]].
+
+[[Category:Electronics/de]]

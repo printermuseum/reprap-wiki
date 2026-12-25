@@ -1,0 +1,18 @@
+The RepRap Focused Development Group is a team within the RepRap community utilizing development practices that favor human-readable CAD formats (like [http://openscad.org/ OpenSCAD]), revision control (like [http://git-scm.com/ Git]), and modular parts libraries (like [[MCAD]]), resulting in a more flexible RepRap with many configuration options and documentation generated at compile/rendering time.
+
+We put an emphasis on moving our work "upstream" where that makes sense.  
+
+==Resources==
+Code hosting:
+
+Mailing list: http://reprap.org/mailman/listinfo/reprap-dev
+
+IRC: #reprap on irc.freenode.net
+
+==To Do==
+* create an "easy tasks for new developers" wiki page
+** Perhaps take one of the [[RepRap help#How you can help us]], [[ToDoList]] pages, and then polish it up a bit?
+* improve [[MCAD]] documentation - with pictures and uploaded files.
+* integrate libraries prusa mendel depends on into MCAD
+
+[[Category:Development]]

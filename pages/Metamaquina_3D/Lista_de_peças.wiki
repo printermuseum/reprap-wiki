@@ -1,0 +1,139 @@
+== Peças plásticas impressas ==
+
+{| class="wikitable sortable" border="1" style="text-align:center;"
+|-
+! scope="col" class="unsortable" | Imagem
+! scope="col" | Quantidade
+! scope="col" | Nome em português
+! scope="col" | Descrição
+! scope="col" | Nome em inglês
+|-
+| [[File:MM-Coupling-Lineart.png|200px]] || <span style="font-size:60px;color:grey">2</span> || Acoplador ||  Usados para prender os eixos dos motores às roscas do eixo Z. || coupling pair
+|-
+| [[File:Y_Bushing-Lineart.png|200px]] || <span style="font-size:60px;color:grey">3</span> || Suporte para LM8UU || Suporte para prender os rolamentos lineares LM8UU || LM8UU holder
+|-
+| [[File:MM-Endstop_holder-Lineart.png|200px]] || <span style="font-size:60px;color:grey">3</span> || Suporte chave de fim-de-curso || Suporte para afixar os sensores de fim-de-curso. || endstop holder
+|-
+| [[File:MM_Sanguinololu_holder-Lineart.png|200px]] || <span style="font-size:60px;color:grey">2</span> || Suporte para Sanguinololu || Suporte para afixar a placa eletrônica "Sanguinololu" || sanguinololu holder
+|- 
+| [[File:MM-X-end-idler-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Extremidade X passiva || Peça estrutural que comõe o lado esquerdo do eixo X.|| LM8UU x-end-idler 
+|-
+| [[File:MM-X-end-motor-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Extremidade X ativa || Peça estrutural que compõe o lado direito do eixo X || LM8UU x-end-motor
+|-
+| [[File:Y_Bracket-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Suporte para motor Y || Peça estrutural que sustenta o motor do eixo Y. || Y motor bracket
+|-
+| [[File:Z_motor_mount-Lineart.png|200px]] || <span style="font-size:60px;color:grey">2</span> || Suporte para motor Z || Peça estrutural que sustenta um dos motores do eixo Z. || z motor mount
+|-
+| [[File:MM-Belt_clamp-Lineart.png|200px]] || <span style="font-size:60px;color:grey">4</span> || Trava-correia || Peça para fixar as correias. || belt clamp
+|-
+| [[File:MM_Bar_clamp-Lineart.png|200px]] || <span style="font-size:60px;color:grey">8</span> || Trava barra-barra || Peça estrutural para prender um par de barras M8 em um ângulo de 90 graus. || bar clamp
+|-
+| [[File:MM_Rod-clamp-Lineart.png|200px]] || <span style="font-size:60px;color:grey">2</span> || Trava-haste || Peça para fixar os eixos lisos verticais. || rod clamp
+|-
+| [[File:MM-Pulley-Lineart.png|200px]] || <span style="font-size:60px;color:grey">2</span> || Pinhão de movimentação || Pinhão para os motores dos eixos X e Y. || pulley 
+|-
+| [[File:MM-Frame_vertex_foot_L-Lineart.png|200px]] || <span style="font-size:60px;color:grey">2</span> || Pé levógiro || Pés com curvatura para a esquerda. || frame-vertex with foot L
+|-
+| [[File:MM-Frame_vertex_foot_D-Lineart.png |200px]] || <span style="font-size:60px;color:grey">2</span> || Pé destrógiro || Pés com curvatura para a direita. || frame-vertex with foot D
+|-
+| [[File:MM-Frame_Vertex-Lineart.png|200px]] || <span style="font-size:60px;color:grey">2</span> || Vértice superior || Vértices superiores da estrutura. || frame-vertex 
+|-
+| [[File:MM-Jhead-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Bloco extrusor || Corpo principal do extrusor. || extruder block
+|-
+| [[File:MM-Guidler-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Pinça || Pinça que mantém o filamento plástico pressionado contra os dentes do parafuso de tração. || extruder idler block
+|-
+| [[File:MM-Belt-clamp-nut-holder-Lineart.png|200px]] || <span style="font-size:60px;color:grey">2</span> || Trava-porcas || Usados para fixar as porcas da trava-correia. || belt clamp nut holder
+|-
+| [[File:MM-X-carriage-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Carro X || Usado para fixar o extrusor ao eixo x. || x carriage
+|-
+| [[File:MM-Clasp-bar-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Trava-pinça || Alça móvel utilizada para abrir/fechar a pinça do extrusor, possibilitando melhor acesso para procedimentos de manutenção. || extruder clasp bar
+|-
+| [[File:MM Wade Big-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Engrenagem tratora || Engrenagem grande do extrusor, responsável por girar o parafuso de tração. || drive gear
+|-
+| [[File:MM-Nut-wing-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Borboleta || responsável pelo alinhamento da base. || Nut wing
+|-
+| [[File:MM_Wade_Small-Lineart.png|200px]] || <span style="font-size:60px;color:grey">1</span> || Pinhão de extrusão || Engrenagem pequena do extrusor, ligada diretamente ao eixo do motor. || hub gear
+|}
+
+== Barras lisas ==
+*2x 410mm 8mm aço inoxidável ou aço cromado
+*2x 406mm 8mm aço inoxidável ou aço cromado
+*2x 350mm 8mm aço inoxidável ou aço cromado
+
+== Barras roscadas ==
+* 6x 370mm M8 - para os triângulos laterais
+* 4x 294mm M8 - par inferiores frontais e par inferior traseiro
+* 3x 440mm M8 - par superior (segurando os motores do eixo Z) e barra central inferior
+* 1x 210mm M8 - rosca de movimentação do eixo Z
+* 1x 180mm M8 - rosca de movimentação do eixo Z mais curta para deixar espaço livre para instalação da fonte de tensão
+* 1x 20mm M8 - pequeno eixo para o rolamento que é instalado dentro da pinça do extrusor
+
+<!--
+
+== Porcas, Parafusos e Arroelas ==
+
+*100 porcas M8
+*100 arroelas M8
+*5 arroelas de lanterneiro M8 (Mudguard washer)
+*1 porca Nyloc/parlock M8
+
+
+*15 porcas M4 
+*10 porcas parloc M4
+*10 arroelas M4
+*3 parafusos M4x16
+*4 parafusos M4x50
+*6x M4 CSK Machine Screw 40mm
+
+
+*40 arroelas M3
+*80 porcas M3
+*3 parafusos M3x8
+*20 parafusos M3x10
+*30 parafusos M3x16
+*20 parafusos M3x20
+*25x M3 CSK Machine Screw 12mm
+*2x M3 CSK Machine Screw 16mm
+*3x M3 Grub Screw 6mm
+
+-->
+
+== Correias ==
+*Correia T5 de 840mm (T5 pitch timing belt)
+*Correia T5 de 900mm (T5 pitch timing belt)
+
+== Rolamentos ==
+* 6 rolamentos 608zz
+* 10 rolamentos lineares LM8UU
+<!--
+==Chapas==
+*1x 4mm aluminium heated print bed
+[[File:print-bed.jpg|100px]]
+[[Media:Longboat-Prusa-heated-print-bed.dxf]]
+*1x 4mm aluminium X-plate
+[[File:x-plate.jpg|200px]]
+[[Media:Longboat-Prusa-X-Plate.dxf]]
+*1x 4mm aluminium Y-plate
+[[File:y-plate.jpg|200px]]
+[[Media:Longboat-Prusa-Y-Plate.dxf]]
+-->
+
+==Peças para a base aquecida ==
+* 1 termistor
+* 1 base aquecida [[PCB_Heatbed|MK1]] de 22.5cm x 22.5cm
+
+==Peças para o Hot End==
+
+* Bico extrusor, modelo [[J_Head_Nozzle|JHead]]: peça metálica usinada, compatível com filamento plástico de 3mm de diâmetro e com orifício de extrusão de 0.35mm de diâmetro, o que possibilita ajustes (por software) de espessura de camada entre 0,1mm e 0,25mm, o que corresponde à precisão da impressão na direção Z.
+
+* corpo isolante para o bico extrusor, feito de PEEK, material isolante térmico, cujo propósito é evitar que o calor do bico suba para a parte fria do extrusor (feita de peças plásticas).
+
+==Electrônica==
+
+* eletrônica Sanguinololu 1.3a (mas qualquer outra eletrônica deve funcionar numa boa também).
+* sensores de fim-de-curso (conhecidos por "micro-switch", normalmente fechados, isto é, em curto no jargão da eletrônica).
+
+==Motores de passo==
+* 5 motores de passo bipolares NEMA17 2,5kgf
+
+[[Category:Metamaquina 3D]]

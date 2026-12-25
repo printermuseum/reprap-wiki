@@ -1,0 +1,612 @@
+{{Languages}}
+
+This page has a list of all ''active'' reprap electronics.  It is still a work in progress.  
+
+For a list of electronics that compares features, see the [[Comparison of Electronics]] page.
+
+For a list of out-of-date electronics, see [[List of Abandoned and Deprecated Electronics | ''Deprecated Electronics'']].
+
+= 32 bits Community based, tested and supported electronics =
+
+For 32-bit boards see the [[:Category:32-bit_board|32-bit boards category]]
+
+== [[Generation 7 Electronics]] ==
+
+{{electronics|name=Generation 7 Electronics
+|author=[[User:Traumflug | Traumflug]]
+|status=active as of March, 2016
+
+|description=
+Gen7 is an easy to use, robust and DIY-able board. PCBs can be bought, milled or etched DIY.
+
+|features=
+* License: [http://creativecommons.org/licenses/by-nc/3.0/ CC BY-NC-SA].
+* Designed for DIY-ability.
+* NXP LPC1114 processor, delivering up to 130'000&nbsp;steps/second.
+* Up to 1/32 microstepping (uses exchangeable Pololus/[[StepStick]]s)
+* Typically 48&nbsp;MHz CPU clock, overclockable.
+
+|firmware=
+* [[List of Firmware#Teacup | Teacup]]
+
+|obtain=
+Kits available at [http://reprap-diy.com RepRap DIY].
+
+|documentation=
+Details for building are on the [[Gen7]] page. You can download the schematics which are developed using [[Useful Software Packages#gEDA.2Fgaf|gEDA]] over at Github. You can download them by typing:
+
+ git clone https://github.com/Traumflug/Generation_7_Electronics.git
+}}
+
+== [[Smoothieboard]] ==
+
+{{electronics|name=SmoothieBoard
+|author=Arthur
+|status=active
+|description=
+ARM-based RepRap electronics
+
+|features=
+* License=[[GPL]] [[CERN OHL]] ( [http://www.oshwa.org/definition/ Open Hardware] )
+* Single board solution, integrated motor drivers ( with [http://smoothieware.org/general-appendixes#external-drivers easy external driver connection] )
+* Based on LPC1769 ( 120Mhz, 64kB RAM, 512kB ROM ) Cortex-M3 microcontroller
+* A lot of features standard on board, including microSD card, digital current control.
+* Easy file-based configuration ( no compilation, no firmware upload )
+* 2, 4 or 6 Mosfets ( capable of double extrusion ).
+* Integrated well-cooled A5984 stepper drivers, capable of going to their full 2A, 1/32 microstepping (3, 4 or 5 drivers depending board version)
+* USB interface exposing serial and mass storage
+* Design with focus on cost and connectors options
+* Ethernet ( including [http://smoothieware.org/network web interface] and network access via [[Pronterface]] )
+* Extremely feature-rich
+* Can also control CNC mills and laser cutters
+* Large dedicated community
+
+|firmware=
+* [[Smoothie]] firmware
+
+|obtain=
+See [http://smoothieware.org/getting-smoothieboard Getting a smoothieboard].
+
+|documentation=
+* [[Smoothieboard]] on the Reprap wiki.
+* [http://smoothieware.org/3d-printer-guide Smoothie 3D printer step-by-step guide]
+* http://smoothieware.org/ : documentation starting point page ( flashing, configuring, using )
+* http://smoothieware.org/smoothieboard
+* [https://github.com/arthurwolf/SmoothieBoard Eagle files]
+* [https://github.com/arthurwolf/Smoothie Smoothie firmware on github]
+* [http://hackaday.com/2013/09/30/smoothieboard-the-be-all-end-all-cnc-controller/ "Hackaday: Smoothieboard, The Be-all, End-all CNC Controller"]
+* '''[https://www.kickstarter.com/projects/arthurwolf/smoothieboard-v2 Smoothieboard v2 on Kickstarter!]'''
+}}
+
+== [[Duet]] ==
+
+{{electronics|name=Duet
+|author=Think3dPrint3d and RepRapPro
+|status=active
+|description= 32 bits Arduino Due compatible ARM-based integrated electronics
+
+|features=
+* License=[http://www.ohwr.org/documents/294 CERN OHW License 1.2]
+* Single board solution 123x100mm, 2 versions (V0.6: 4 drivers, V0.8.5: 5 drivers)
+* 32 bits SAM3X8E ARM processor, same as in the Arduino Due
+* Integrated stepper drivers A4982 with firmware controlled current, 2A
+* Connector for Duex4 expansion board adding 4 more axes for 5/6 material printing
+* On board SD 2.0 compliant uSD card slot (supports SDHC cards) for autonomous printing
+* Ethernet Port with transfer speed up to 400 kb/s with fast SD-card. Programmable MAC address 
+* Integrated [[Duet_Web_Control | web server]] for control with a browser via Ethernet or control via USB
+* Supports [[:category:RepRap Firmware |RepRap Firmware]] features such as IR Z probe, axis compensation, digital current control and multi extruder mixing. DC42 fork support delta, H and CoreXY kinematics.
+* Support touchscreen interface PanelDue
+* Fully Open Source and designed in KiCAD, Open Source EDA software
+
+|firmware=
+* [[:category:RepRap Firmware | RepRap Firmware]] 
+* [https://github.com/ambrop72/aprinter Aprinter]
+
+|obtain=
+See [http://reprap.org/wiki/Duet#Where_to_get_it RepRap Wiki, Duet Where to get it].
+
+|documentation=
+* [http://blog.think3dprint3d.com/2013/12/Duet-Arduino-Due-compatible-3DPrinter-controller.html Intro to the Duet]
+* [https://github.com/reprappro/RepRapFirmware/tree/duet RepRap Firmware on Github]
+* [https://reprappro.com/documentation/ormerod/commissioning/ RepRapPro Ormerod commissioning documentation]
+* [http://blog.think3dprint3d.com/2014/03/Setting-up-Eclipse-for-Arduino-Due-and-Duet.html Think3dPrint3d blog post on firmware compilation]
+* [https://github.com/T3P3/Duet KiCAD schematic, board layout and other design files]
+* [http://blog.think3dprint3d.com/2013/12/duet-fet-psu-and-stepper-driver-testing.html Duet thermal testing results]
+
+}}
+
+
+== [[Replicape]] ==
+
+{{electronics|name=Replicape
+|author=[[User:Eliasbakken | Elias Bakken]]
+|status=active
+
+|description=
+Replicape is a high end add on board for BeagleBone Black featuring 5 TMC2100 stepper motor controllers, 3 heater MosFets, 4 fans and 6 endstops. It has support for 2 servos, inductive sensor and cold end monitoring. 
+
+|features=
+* License=[[CC-BY-SA]]
+* High power TMC2100 stepper drivers with 1/256 microstepping
+* Support for two extruders
+* Up to 4 fans/LED strips/Solenoids
+* 6 End stop inputs
+* Dallas 1-wire connector for up to 10 temperature probes. 
+* On board 12 V and 5 V step down DC-DC converters. 
+* Ethernet, USB host/device, SPI, I2C, WiFi through dongle
+* Programmable microstepping and current for the stepper motors.
+* Dedicated 200 MHz on-chip CPU for stepper timings (PRU) 
+* PWM and MosFet drivers on all MosFets. 
+* 4 GB on board flash and MicroSD slot
+* HDMI output for 4.3" capacitive touch screen [[manga_screen | Manga Screen]]
+* CPU: ARM Cortex-A8 1 GHz
+
+|firmware=
+* [[Redeem]]
+
+|obtain=
+Available through the web shop:  [http://www.thing-printer.com/product/replicape/ | http://www.thing-printer.com/product/replicape/] 
+
+|documentation=
+See the RepRap wiki [http://reprap.org/wiki/Replicape Replicape]
+}}
+
+= 8 bits community based, tested and supported electronics =
+
+For 8/16-bit boards see the [[:Category:8/16-bit_board|8/16-bit boards category]]
+
+== [[Melzi]] ==
+
+{{electronics|name=Melzi
+|author=[[User:Joem | Joem]]
+|status=active as of May, 2013
+
+|description=
+Melzi is a low-cost all-in-one solution for Reprap and other CNC devices. It features an on board Sanguino clone using the ATMEGA644P or ATMEGA1284P. Its four axes are powered by Pololu pin compatible stepper drivers.
+
+|features=
+* License=[[GPL V2]]
+* On board Pololu stepper drivers
+* ATmega based
+* up to 1/16 microstepping
+
+
+|firmware=
+* [https://github.com/reprappro/Marlin RepRapPro Marlin]
+* [https://github.com/ambrop72/aprinter Aprinter]
+
+|obtain=
+* [http://www.emakershop.com/browse/listing?l=425 RepRapPro]
+
+|documentation=
+[http://reprap.org/wiki/Melzi Melzi]
+}}
+
+== [[PiBot for Repetier Motherboard]] ==
+{{electronics|name=PiBot for Repetier Motherboard
+|author=[[User:panxinlong7373 | panxinlong7373]]
+|status=active as of July, 2013
+
+|description=
+Designed for [[Repetier-Firmware | Repetier]] and [[PiBot-box]] .
+* It Offer an easy convert solution that to change your CNC machine into a 3D printer.
+* Easy use for DIY enthusiast, convenience for secondary development.
+* More extrude header and more types of machine support. 
+* Make it similar to computer host and you can easily handle it only plug few cables.
+
+|features=
+
+* PiBot-Box development kit Supported. Offer a set of solution to your electronics. Easy use and transplant.
+* IDC & HT-396 cold-pressed terminal,It means these anti-plug linker is very convenience,fast and reliable. 
+* build-in pins assignment silk in the Top Over layer. It more convenience to change or make your own assignment. 
+* Officially authorization to add the Repetier terms on the boards. Support all the function in the [[Repetier-Host]] and [[Repetier-Firmware]].
+* Compatible all of the pins in the Arduino Mega 2560 and Arduino ADK
+* It's flexible! Capability to supply motors and heaters with a different voltage.  
+* The heat bed with independent power source and Self-recovered safety. With two MOSFET parallel solution that can driver more powerful heat bed(optional function, you can use the soldered MOSFET only). 
+* It's affordable! PCBs are easy to buy or to manufacture [[PiBot]], RepRap, CNC machine or to etch DIY.
+* Heater driver with heat sink,compatible more powerful heated header.
+* [[PiBot for Repetier Motherboard]] and [[PiBot TB6600 Stepper Driver]] are discrete solutions.
+* CPU: ATmega2560, ATmega1280 (Atmel Corp.)
+* 4x to 6x PiBot TB6600 Stepper Driver, exchangeable, up to 4.5A output and 45v input,adjustable microstepping. Using a IDC-24pin port, neat and dust-free finish.
+* USB connector.
+* Integrated hardware for a fan, three extruder, a heated bed, 4 temperature sensor, 6 [[PiBot Endstop]]s.
+* IDC-20pin expand port, include: SD cards, keys, dispaly LCD (lcd1602 or lcd2004),reset button.
+* Extension Boards for additional extruder, temperature sensor, fans, I2C bus device.
+* Extraction free pins use for whatever is desireable.
+* Single Supply, use the LM317[[File:LM317 for PiBot.pdf]] 3-terminal adjustable regulater, 5v supply solution. So the input can up to 40v.
+* All parts are licensed under [http://creativecommons.org/licenses/by-nc-sa/3.0/ CC BY-NC-SA 3.0 ].
+
+|firmware=
+* [[List of Firmware#Repetier | Repetier]] (recomand the newerest)
+* [[List of Firmware#PiBot for Repetier | PiBot for Repetier]] (recommended for beginners)
+* [[List of Firmware#Marlin | Marlin]] (recommended for advanced users)
+
+|obtain=
+see [http://www.pibot.com PiBot hardware] and [[PiBot_for_Repetier_Motherboard#How to Build |how to DIY one PiBot for Repetier]].
+
+|documentation=
+Details are on the [http://www.pibot.com|PiBot] page.  You can download the schematics and design documents in [[PiBot_for_Repetier_Motherboard|PiBot for Repetier motherboard]].  You can download them by typing:
+
+ PiBot download URL http://pibot.com/download.htms|https://pibot.com/download.htms
+}}
+
+== [[RAMPS]] ==
+
+{{electronics|name=RAMPS
+|author=[[User:johnnyr | johnnyr]]
+|status=active as of August, 2011
+|description=Arduino MEGA based modular RepRap electronics.
+RAMPS has become the most popular, most used RepRap electronics from 2012 up until the present date (february 2015). It shares circuitry concepts (stepper driver, thermistor, heater MOSFETs, etc.) with many other electronics. Also note that the price of both the RAMPS board and the Arduino Mega 2560 as well as the Pololu drivers has been driven down by copycat manufacturers in China (warning: the quality of clone parts can vary a lot from manufacturer to manufacturer and even between lots from the same manufacturer).
+
+|features=
+* License=[[GPL]]
+* Built on stable Arduino Mega base
+* Modular - easier to troubleshoot
+* ATmega based
+* up to 1/32 microstepping (using DRV8825 based driver boards)
+* etch resist prepared up to v1.3, v1.4 is optimized for smd
+
+|firmware=
+* [[Repetier-Firmware]]
+* [[Marlin]]
+* [[Sprinter]]
+* [[Teacup]]
+* [https://github.com/ambrop72/aprinter Aprinter]
+
+|obtain=
+See [[RAMPS#How_to_get_it | RAMPS "How to get it"]].
+
+|documentation=
+[[Arduino_Mega_Pololu_Shield | RAMPS]] 
+
+}}
+
+
+Other RAMPS derivatives exist : 
+* [[RUMBA]]
+* [[Rambo]]
+
+== [[Sanguinololu]] ==
+
+{{electronics|name=Sanguinololu
+|author=[[User:Joem | Joem]]
+|status=active
+
+|description=
+Sanguinololu is a low-cost all-in-one [[Pololu Electronics]] solution for Reprap and other CNC devices. It features an onboard Sanguino clone using the ATMEGA644P though a ATMEGA1284 is easily dropped in. Its four axes are powered by Pololu pin compatible stepper drivers.
+
+|features=
+* License=[[GPL]]
+* Pololu interchangable motor drivers
+* ATmega based
+* up to 1/16 microstepping
+
+|firmware=
+* List of Firmware
+
+|obtain=
+See [[Sanguinololu#Where_to_get_it.3F.21 | Sanguinololu's "How to get it"]] 
+
+|documentation=
+[http://reprap.org/wiki/Sanguinololu Sanguinololu]
+}}
+
+
+== [[SAV_MKI]] ==
+
+{{electronics|name=SAV MKI
+|author=[[User:FMalpartida | fm]]
+|status=active
+
+|description=
+The SAV MkI is an affordable all-in-one [[Pololu Electronics]] solution for 3D printer devices. This 3D printer board electronics has been designed using all the great contributions and feedback from the RepRap CloneWars group [[Proyecto_Clone_Wars]] in Spain.
+
+It improves upon the previous production-grade electronics set by adding well dimensioned logic-level power MOSFETS, SD card support, on-board regulated 3.3V to connect to 3.3V level peripherals such us Bluetooth, as well as improving on USB link's reliability and reducing cost by eliminating the FTDI UART chip.
+The SAV MkI is a derivative of Teensylu and the Printrboard, an AT90USB1286 development board originally based on Sanguinololu. The Atmel AT90USB1286 MCU has an on-chip USB, removing the need for the FTDI UART (USB-to-serial) IC. On-chip USB means that you will get faster firmware upload times, communications, g-code transfer and reduce the time file transfers take from the host to the on-board microSD card. The AT90USB connects at any baud rate regardless of firmware configuration, and operates virtually free of serial communication errors/pauses.
+
+|features=
+* License=[[CC-BY-SA]]
+* Hotend and heatbed well dimensioned FETs that can take up to 15A without heat-sinks.
+* High speed native USB interface connectivity going up to 12Mbps so that there is no lag on your prints.
+* 12V built-in fan controller for your layer fan or hot end cooling.
+* Micro SD reader for autonomous printing.
+* Bluetooth dongle (dongle not provided, tested with HC-05 and HC-06) interface adapted to its logic levels for wireless operation.
+* Expansion bus to connect a keyboard and LCD. Checkout its LCD companion the [[SAV_3D_LCD|SAV 3D LCD]]
+* Support for 4 standard pololu compatible stepper motor drivers.
+* Up to 1/32 stepping with DRV8825 driver
+* CPU: AT90USB1286 (Atmel Corp.)
+* Integrated hardware for a fan and 2 12V dedicated outputs.
+* Expansion port for LCD module [[SAV_3D_LCD|SAV 3D LCD]]
+
+|firmware=
+* Marlin (recommend to download from the SAV MkI wiki page - [[SAV_MKI]])
+
+|obtain=
+See [[SAV_MKI#Where_to_get_one | SAV MkI "Where to get one"]] 
+
+|documentation=
+[http://reprap.org/wiki/SAV_MKI SAV MKI]
+}}
+
+= RAMPS derivatives (8 bits) =
+ 
+== [[Megatronics]] ==
+
+{{electronics|name=Megatronics
+|author=[[User:brupje | Brupje]]
+|status=active
+|description=
+Arduino compatible RepRap electronics
+
+|features=
+* License=[[GPL]]
+* Single board solution, +/- 12x12cm
+* Powerful Atmega 2560 on board
+* A lot of features standard on board, including SD card and thermocouple support
+* Compatible with the standard Arduino software
+* Cheaper solution, because it's one board 
+* Easily extendible with LCD and keypad!
+
+|firmware=
+* Marlin
+
+|obtain=
+See [[Megatronics_1.0#Where_to_get_it | Megatronics "How to get it"]].
+
+|documentation=
+[[Megatronics_1.0]]
+
+}}
+
+== [[BAM&DICE]] ==
+
+{{electronics|name=BAM&DICE
+|author=[[User:domonoky| Domonoky]]
+|status=active
+|description=
+Arduino Mega compatible RepRap electronics
+
+|features=
+* License=[[GPL /Cern OHL]]
+* Size +- 6x10cm
+* Arduino Mega shield
+* Five extension slots for DICE stepper drivers or other extensions
+* Compatible with the standard Arduino software
+* Very powerful stepper drivers available. Up to 5A and 256x substepping depending on the choosen DICEs. 
+* Easily extendible with LCD, SD card and keypad!
+
+|firmware=
+* Marlin
+
+|obtain=
+See [http://www.2printbeta.de/Electronics/Controller/BAM-DICE-Arduino-STK-kit::328.html 2PrintBeta]
+
+|documentation=
+[[BAM&DICE]]
+
+}}
+
+== [[BAM%26DICE-DUE]] ==
+
+{{electronics|name=BAM&DICE-DUE
+|author=[[User:domonoky| Domonoky]]
+|status=active
+|description=
+Arduino Due compatible RepRap electronics
+
+|features=
+* License=[[GPL /Cern OHL]]
+* Size +- 6x10cm
+* Arduino Due shield - 84Mhz processing power
+* Five extension slots for DICE stepper drivers or other extensions
+* Compatible with the standard Arduino software
+* Very powerful stepper drivers available. Up to 5A and 256x substepping depending on the choosen DICEs. 
+* Easily extendible with LCD, SD card and keypad!
+* Wifi extension available
+
+|firmware=
+* Marlin
+
+|obtain=
+See [http://www.2printbeta.de/Electronics/Controller/BAM-DICE-DUE-kit::396.html 2PrintBeta]
+
+|documentation=
+[[BAM%26DICE-DUE]]
+
+}}
+
+
+== [[SinapTec]] ==
+
+{{electronics|name=SinapTec
+|author=[[User:jobo| jobo]]
+|status=active as of August 2017, v328.02
+|description=
+Arduino Nano based modular RepRap electronics. Etchable. DIY
+SinapTec uses the [[Arduino Nano]]. It shares circuitry concepts (stepper driver, thermistor, form factor.heater MOSFETs, etc.) with many other electronics that have the [[RAMPS]] form factor. The Arduino Nano is probably the cheapest Arduino board, with clones, that use standard RepRap firmware.
+
+|features=
+* License=[[GPL]]
+* Built on stable Arduino base
+* Modular - easier to troubleshoot and repair
+* ATmega based
+* up to 1/32 microstepping (using DRV8825 based driver boards)
+* etchable, customisable - DIY
+
+|firmware=
+* [[Repetier-Firmware]]
+* [[Marlin]]
+* [[Sprinter]]
+* [[Teacup]]
+* [https://github.com/ambrop72/aprinter Aprinter]
+|documentation=
+* [[SinapTec]]
+}}
+== [[3Drag controller]] ==
+
+{{electronics|name=[[3drag]] controller
+|author=[[User:Boris Landoni | Boris Landoni]]
+|status=active
+|description=
+Arduino compatible RepRap electronics
+
+|features=
+* License=told to be [[GPL]], but only schematic image and BOM published, see [[Licenses]]  
+* Small design - board is 110mm x 65mm
+* Powerful Atmega 2560 on board
+* Up to 4 [[Pololu stepper driver board]]s (or [http://store.open-electronics.org/stepper_driver Pololu compatible]) on-board (X,Y,Z,Extruder)
+* FT232RL on-board for USB connectivity
+* 2 input thermistor  
+* 3 N-MOSFETs for extruder, bed and fan
+* Selectable 12v/5v voltage or mechanical endstop
+* Extra pins available for expansion and development
+* Comunication LED and driver LED 
+* All SMD components 
+* Compatible with the standard Arduino software
+* Cheaper solution
+* Easily extendible with LCD and keypad!
+
+|firmware=
+* Marlin
+
+|obtain=
+*[http://store.open-electronics.org/3D/3D_electronics open-electronics.org].
+
+|documentation=
+*[[3Drag controller]]
+*[[3drag]]
+
+}}
+
+= Commercial alternatives =
+
+== [http://www.facebook.com/AZSMZ AZSMZ Mini (32 bits)] ==
+{{electronics|name=AZSMZ Mini 
+|author=cxandy
+|status=active
+|description=32 bits ARM-based integrated electronics, plug-in drivers, smoothie compatible
+|features=
+* License= Not mentioned on board nor on published documents
+* Single board solution with plug-in drivers, 104x68mm
+* 32BIT NPC LPC1768  ARM processor.
+* Compatible with LPC1768 based firmeware
+* 5 Driver sockets For A4988 (default is 1/16 micro stepping) or DRV8825 (default is 1/32 micro stepping
+* 1 High Current Mosfet for Heat bed control
+* 1 Mosfet for Hotend control
+* 1 FAN Mosfet
+* 4 end stops and 3 thermistor inputs
+* Wide input high efficiency switching Power supply (5v @ 1A max)
+* Micro SD card slot built in
+* USB interface exposing serial and mass storage
+|firmware=
+* [[Smoothie]] firmware
+|obtain=
+See http://www.facebook.com/AZSMZ.
+|documentation=
+http://www.facebook.com/AZSMZ
+}}
+
+== [[SMART RAMPS|SMART RAMPS(32 bits)]] ==
+{{electronics|name=SMART RAMPS 
+|author=cxandy
+|status=active
+|description= Arduino Due Shield
+
+|features=
+* license=indicated GPL on board schematic, but sources are not supplied, see [[licenses]] 
+* board size 10x6cm
+* Built on stable Arduino Due base
+* Modular - easier to troubleshoot
+* 5 plug-in drivers up to 1/32 microstepping (using DRV8825 based driver boards)
+
+|firmware=
+* [https://github.com/cxandy/Repetier-Firmware Repetier Github]
+* [[Repetier-Firmware]] [http://reprap.org/wiki/File:SMART_RAMPS_RepetierDue_En.zip Repetier For Due]
+* [[Marlin]]  <span style="color:#FF0000">Please add link to 32 bits version ?</span>
+
+
+|documentation=
+* [[SMART RAMPS]]
+}}
+
+== [[R2C2_RepRap_Electronics|R2C2 Electronics (32 bits)]] ==
+{{electronics|name=R2C2
+|author=[http://www.3dprinting-r2c2.com/ bitBOX]
+|status=site dead, no development since 2012
+|description=
+R2C2 is FAST (ARM 32bits running at 100MHz!), is the new cutting edge technology that drives RepRap 3D printers at [http://www.3dprinting-r2c2.com/?q=content/r2c2-running-reprap-mendel-his-maximum-speed-725mms their maximum speed]!!!
+
+Please read more on the official web page: [http://www.3dprinting-r2c2.com/?q=content/r2c2-documentation www.3DPrinting-R2C2.com]
+
+|features=
+* license=[http://creativecommons.org/licenses/by-nc/2.0/ CC-BY-NC] (You are free: to Share and Remix. Under the following conditions: Attribution and Noncommercial)
+* Just one board, a complete solution, to control your RepRap 3D printer (can also control any other 3D printer/laser/milling);
+* Plug and print - you will receive it completed assembled, tested, with proper versions of software and manuals on MicroSD card. No need to search on the web for the correct versions!
+* [http://www.3dprinting-r2c2.com/?q=content/r2c2-running-reprap-mendel-his-maximum-speed-725mms High speed printing] and quality due to the cutting edge technology 32 bits ARM microcontroller running at 100MHz with fast integrated USB controller;
+* [http://reprap.org/wiki/Heated_Bed Heated Bed] support;
+* MicroSD Card for stand alone printing (no need to be connected to a computer while printing) and to store board configurations in human readable text files.
+* Buzzer to alert user of the different states of the 3D printing process, like end of machine heating, start and end of printing, etc;
+* USB bootloader working as a USB Mass Storage device (works on Linux, Windows and MAC OS) - you will just need to copy/paste new firmwares to board as if is a USB pen flash;
+* Expansion header to support other functionalities like a second extruder for support material, support [http://wiki.makerbot.com/forum/t-283490 a laser to engrave/cut paper, wood, ABS, PLA, etc}];
+* 24/12 volts power input. At 24 volts power losses on cables are lower providing faster heating making it quicker to start printing;
+* All the firmware were developed with OpenSource development tools: ARM GCC, ARM GDB, OpenOCD JTAG Programmer/Debugger and Eclipse. We intend to continue developing firmware and expansion modules, for adding new features. We envision the R2C2 to became the "Arduino" of the RepRap world.
+* Open Source: R2C2 source files of PCB, schematic and firmware are available on R2C2 Github account and so every user can take advantage and improve/adapt/hack R2C2 for his own purposes.
+
+|firmware=
+R2C2 firmware is a mix of the famous GRBL and TeaCup firmwares. Latest stable firmware binary file can be download [https://github.com/bitboxelectronics/R2C2_Firmware/tree/master/stable_bins here] and is ready to flash using R2C2 USB bootloader.
+
+R2C2 firmware sources are on [https://github.com/bitboxelectronics/R2C2_Firmware R2C2 Firmware Github].
+
+|obtain=
+The quick and easy to install R2C2 complete electronics kit for RepRap 3D Printers can be found [http://shop.3dprinting-r2c2.com/ here].
+
+|documentation=
+R2C2 Electronics documentation, support and shop on official site: [http://www.3dprinting-r2c2.com/?q=content/r2c2-documentation www.3DPrinting-R2C2.com]
+* Please go to [http://www.3dprinting-r2c2.com/?q=content/development Development page] to know how to get the source files. (The link given there to the firmware sources is broken, try the next higher directory at https://github.com/bitboxelectronics/ ) 
+
+}}
+
+
+== Outdated ==
+
+
+== [[4pi]] ==
+
+{{electronics|name=4pi
+|author=Kliment
+|status=active
+|description= ARM-based RepRap electronics
+|size=100x80mm
+
+|features=
+* License=[[GPL]]
+* Single board solution, +/- pix4 inches
+* Based on Atmel SAM3U Cortex-M3 microcontroller
+* A lot of features standard on board, including microSD card, digital current control.
+* 5 Mosfets, 5 well-cooled stepper drivers ( supports dual extrusion )
+* High-speed USB interface
+
+|firmware=
+* [https://github.com/kliment/4pi-firmware 4pi-Sprinter]
+* [https://github.com/ambrop72/aprinter Aprinter]
+
+|obtain=
+See [https://0xfb.com/shop.html Web shop]
+
+|documentation=
+* [http://wiki.arcol.hu/blog:4pi Early documentation]
+* [https://github.com/kliment/4pi-firmware Firmware]
+* [https://github.com/kliment/reup Eagle files]
+
+}}
+
+== Further reading ==
+
+If you have some knowledge of electronics and want to help us make better electronics,
+check out the ideas at [[Vaporware Electronics]], [[FuturePlans]], [[FutureToolIdeas]], [[FirmwareWishList]], [[Alternative Electronics]], [[ideas to place]]
+
+[[Category:Electronics| ]]
+[[Category:Electronics development| ]]
+[[Category:RepRap machines]]
+[[Category:How to make Mendel]]
+[[Category:Reference]]

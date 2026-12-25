@@ -1,0 +1,41 @@
+{{Languages}}
+{{Development
+|name = Etched heatbed construction
+|status = working
+|image = Etched_and_ready.JPG
+|description = Wie man mit der Toner-Transfer-Methode ein Heatbed selbst ätzen kann
+|license = GPL 2.0
+|author = RobertKuhlmann
+|categories = [[:Category:Heated_Bed|Heated Bed]]
+|cadModel =
+}}
+[[Category:Heated_Bed]]
+
+So sieht meine Herangehensweise an die Produktion eines selbst hergestellten Heatbeds mit der Toner-Transfer-Methode aus:
+
+<gallery>
+File:Layout_Heatbed_RK1_parts_a_b.svg|Layout Teil I (Inkscape)
+File:Layout_Heatbed_RK1_parts_c_d.svg|Layout Teil II (Inkscape)
+File:Clean the board.JPG|Das Rohmaterial gründlich reinigen
+File:Sand the copper.JPG|Das Kupfer fein anschleifen
+File:Ironing the layout.JPG|Das Layout aufbügeln
+File:Ironing part2.JPG|Beim Bügeln Papiertücher als Puffer verwenden
+File:Remove the paper.JPG|Das Papier entfernen
+File:Not enough ironing.JPG|Hier wurde eindeutig zu wenig gebügelt
+File:Removing paper with latex gloves.JPG|Das Papier mit Latexhandschuhen entfernen
+File:Paper removed a good one.JPG|Dieser Versuch sieht gut aus.
+File:Paper removed completely.JPG|Papier vollständig entfernt
+File:Very fine details.JPG|Sehr feine Details
+File:Lacquer_pens.JPG|Lackstifte für Korrekturen
+File:All breaches fixed.JPG|Bereit zum Ätzen
+File:Etched_and_ready.JPG|Fertig geätzt und vom Toner befreit
+File:Tonertransfer_mit_100µm_Details.PNG|100µm feine Details mit Toner-Transfer-Methode</gallery>
+
+Tipps:
+* Ich verwende 1200er oder 1000er Schleifpapier zum Anschleifen des Kupfers. Das erlaubt feinste Details.
+* Der Laserdrucker ist ein billiger Samsung ML-2525W (69€).
+* Ich wässere das Layout nur wenige Sekunden, bevor es sich mit Latexhandschuhen gut abrubbeln lässt. Je mehr Kupferfläche mit Toner abgedeckt ist, desto länger muss gewässert werden. Normale Layouts lassen sich sofort freirubbeln.
+* Das Bügeleisen sollte so heiß wie möglich sein. Je länger man das Layout aufbügelt, desto weniger Lücken tauchen auf, wenn man das Papier entfernt.
+* Niemals das Papier direkt bügeln. Dann verschmieren Details und Linien fransen aus. Besser sind ein oder zwei Lagen Küchenpapier als Puffer zum Bügeleisen.
+* Mit Druck bügeln, aber ohne das Layout mit dem geschmolzenen Toner zu verschieben. Das erfordert etwas Übung.
+* Laminieren wäre zwar bequemer, liefert aber bei weitem nicht so gute Ergebnisse.

@@ -1,0 +1,57 @@
+{{Development:Stub}} //identifies pages under construction. remove when the page is relatively stable.
+{{Development
+|name = Y.A.R.D (Yet Another RepRap Design) - Name Subject to Change..
+|description = Documenting a new improved RepRap design by the team at RepRap-Shop.com
+|license = [[GPL]]
+|author = RepRap-Shop.com
+|reprap = Mendel
+|categories = [[:Category:Examples|Examples]][[Category:Examples]],[[:Category:Has Files|Has Files]][[Category:Has Files]], [[:Category:Files Missing|Files Missing]][[Category:Files Missing]], [[:Category:Needs Parts List|Needs Parts List]][[Category:Needs Parts List]], [[:Category:Needs Build Instructions|Needs Build Instructions]][[Category:Needs Build Instructions]], [[:Category:Needs Render|Needs Render]][[Category:Needs Render|Needs Render]]
+}} 
+
+----
+= Aims Of Y.A.R.D =
+*Precision
+*Low Cost
+*Multiple tool-heads - plus support material
+*Low volume of RP parts 
+*Minimal Bearings - bushings
+*Large build area/height
+*Easy operation
+*Easy assembly - quick
+*Integrated spool system for multiple types of filament
+*Modular
+*Multiple Bowden extruders
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:your_bot_solid_model.xml.zip|.xml.zip]], [[media:your_bot_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:your_bot_even_more_files.zip|.xml.zip]], [[media:your_bot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ Please edit this and click the links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+[[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+
+
+
+=More Examples=

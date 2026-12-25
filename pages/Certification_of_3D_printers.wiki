@@ -1,0 +1,35 @@
+[[Category:3D printers| ]]
+[[Category:Other 3D printers| ]]
+[[Category:RepRap machines| ]]
+
+Here you can find a list of 3D printers with a certificate
+
+It is divided by process, and in alphabetical order (keep in mind when adding)
+
+=FFF=
+
+==CE certificate for 3D printer==
+
+When adding :
+* Keep in mind that no FFF machine can comply with the LVD(2006/95/CE) as per annex 1-2-b
+* Keep in mind that to comply with the MD(2006/42/CE) the machine must either have a red switch or other means to put the machine in a neutral state in the same amount / or less time then an emergency switch.(a switch or only a mains connection at the back of the machine does NOT comply)
+* Keep in mind that to comply with the MD(2006/42/CE) there must be a sticker on the machine that states it has CE certification
+
+This is the logo for CE [[File:CE.jpg|200px]], this is China export [[File:ChinaExport.jpg|200px]]
+
+{| border="1"
+|-
+| ''' Name ''' || ''' Certification''' || ''' sticker''' 
+|-
+| CartesioM || 2006/42/CE  || [[File:cecartesiom.jpg|200px]]
+|-
+| CartesioW || 2006/42/CE  ||
+|-
+| CartesioE ||2006/42/CE  ||
+|-
+| Fortus900mc ||2006/42/CE  ||
+|}
+
+=SLS=
+
+=SLA=

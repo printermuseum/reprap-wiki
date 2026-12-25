@@ -1,0 +1,70 @@
+{{Languages|RepRapPro_Mendel_extruder_drive_assembly}}
+{{RepRapPro_Mendel_Contents}}
+
+=Alternatives=
+
+[[File:Reprappro_multi-materials-alternate-drives.jpg|500px]]
+
+There are two types of extruder drive available for RepRapPro Mendel, the printed parts for which are shown left and right above.  
+
+If you have the printed parts shown on the left, your instructions are on this page.
+
+<font color=#008000>If you have the printed parts shown on the right</font>, [[RepRapPro_Mendel_Mini_Extruder|then go here]].
+
+=Goal=
+
+By the end of this stage your extruder drive will be mounted on the back of your Mendel like this:
+
+[[File:Reprappro_mendel_extruder_drive_fitted.jpg|500px]]
+
+But without all of the wires.
+
+{{RepRapPro_extruder_drive_assembly}}
+
+=Step 4: Fitting the drive=
+
+{| border="1" style="text-align:center;"
+|columnspan="2"|[[File:reprappro-mendel-extruder-drive-fit-parts.jpg|300px]]
+|-	
+|'''Item'''
+|'''Quantity'''
+|-
+|Printed drive bracket
+|1
+|-
+|Printed U clip
+|1
+|-
+|M3 washers	
+|3
+|-
+|M3 nuts	
+|2
+|-
+|M3 x 35mm screw	
+|1
+|}
+
+Attach the drive bracket to the machine using the nuts on the top bars.  It goes on the left of the machine viewed from the front, with the support cylinder at the back.
+
+[[File:Reprappro_mendel_extruder_drive_fitted.jpg|400px]]
+
+This view is from the back of the machine.
+
+Use the screw a nut and two washers to attach the drive to the bracket.
+
+Fit the U clip on the frame to match up with the countersunk screw that you fitted to the drive before fitting the motor.
+
+Use a nut and washer to attach the drive to the clip.  You will probably find that you have to hold the free end of the screw with long-nosed pliers to tighten the nut - its head is inaccessible, of course.
+
+Finally, use the long-nosed pliers gently to remove the tongue.  Take out the PTFE tube and its brass fitting.  You will need these separate for the next step...
+
+=Next step=
+
+[[RepRapPro_Mendel_hot_end_assembly|Hot end assembly]]
+
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Mendel]]
+[[Category:Mendel_Development]]

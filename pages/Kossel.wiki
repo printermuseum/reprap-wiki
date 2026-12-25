@@ -1,0 +1,367 @@
+{{Development
+|name = Kossel
+|status = experimental
+|image = Kossel.jpg
+|description = Delta robot 3D printer with extrusion frame.
+|license = [[GPL]]
+|author = Johann
+|reprap = Rostock
+|categories = {{tag|Kossel}}
+|cadModel = [https://github.com/jcrocholl/kossel GitHub]
+|url = [http://deltabot.tumblr.com Blog]
+}}
+
+Kossel is a parametric delta robot 3D printer, built in 2012 by [[User:Johann|Johann]] in Seattle, USA, based on his [[Rostock]] prototype.
+
+It is named after [http://en.wikipedia.org/wiki/Albrecht_Kossel Albrecht Kossel], German biochemist and pioneer in the study of genetics. He was awarded the Nobel Prize for Physiology or Medicine in 1910 for his work in determining the chemical composition of nucleic acids, the genetic substance of biological cells.
+
+== History ==
+
+There are several printers in the Kossel family.
+
+Legacy Kossel
+* Spectra line instead of timing belt.
+* 623 bearings running directly on vertical 15 x 15 mm aluminum extrusion like OpenBeam, 6 bearings per carriage.
+* PG35L extruder directly on the end effector (moving platform).
+* This design is deprecated but the [https://github.com/jcrocholl/kossel/tree/legacy source files] are still available.
+
+OpenBeam Kossel Pro
+* Terence Tam's design for mass manufacturing.
+* Successfully funded on [http://www.kickstarter.com/projects/ttstam/openbeam-kossel-pro-a-new-type-of-3d-printer Kickstarter].
+* Stamped and injection molded parts instead of 3D printed.
+
+Mini Kossel
+* This is Johann's latest and stable version.
+* The rest of this page describes the details of Mini Kossel.
+
+== Design Goals ==
+
+* Zero backlash.
+* Type: Delta printer
+* Speed: 320 mm/s in all 3 directions.
+* Resolution: 100 steps/mm in all 3 directions.
+* Repeatability: better than 0.03 mm (30 micron)
+* Build volume: cylindrical, 170mm diameter, 240mm height.
+* Footprint: triangle, 300 mm width (240mm OpenBeam + printed corners).
+* Frame height: 600 mm.
+* Print surface: unheated round glass, doesn't move.
+* Mass of end effector with hotend: less than 50 grams.
+* Simplicity: fewer than 200 parts.
+* Hardware cost: less than $600 USD.
+* Fully automatic print surface level calibration (autoleveling).
+
+
+Optionally scale down to a {{tag|Traveling RepRap}} that fits within IATA hand luggage size limit (see [[transportation]]):
+* Frame height: 550 mm.
+* Footprint: triangle, 270 mm width, 250 mm across (210mm 15 x 15 mm aluminum extrusion like OpenBeam + printed corners).
+
+== Bill of Materials ==
+
+=== Printed parts ===
+
+[[File:Kossel-wgt.jpg|right|This set of parts weighed in at 271g (without power supply brackets).]]
+
+All files come from Johann's Kossel repo: https://github.com/jcrocholl/kossel
+
+* 1x [https://github.com/jcrocholl/kossel/blob/master/hotend_fan.stl hotend_fan.stl] which also serves to attach the hotend.
+* 1x [https://github.com/jcrocholl/kossel/blob/master/plate_1x.stl plate_1x.stl] which includes the following parts:
+** 1x [https://github.com/jcrocholl/kossel/blob/master/effector.stl End effector] [http://www.robotdigg.com/product/396/End-Effector-for-Kossel RobotDigg Effector]
+** 1x [https://github.com/jcrocholl/kossel/blob/master/extruder.stl Extruder] [http://www.robotdigg.com/product/404/Bowden-Extruder-Head-for-Kossel RobotDigg Extruder]
+** 1x [https://github.com/jcrocholl/kossel/blob/master/retractable.stl Retractable Z probe]
+** 2x [https://github.com/jcrocholl/kossel/blob/master/power_supply.stl Power supply bracket] (optional)
+* 3x [https://github.com/jcrocholl/kossel/blob/master/plate_3x.stl plate_3x.stl] which includes the following parts:
+** 3x [https://github.com/jcrocholl/kossel/blob/master/frame_motor.stl Bottom vertex] [http://www.robotdigg.com/category/15/Delta-Robot-3D-Printer RobotDigg]
+** 3x [https://github.com/jcrocholl/kossel/blob/master/frame_top.stl Top vertex] [http://www.robotdigg.com/category/15/Delta-Robot-3D-Printer RobotDigg]
+** 3x [https://github.com/jcrocholl/kossel/blob/master/carriage.stl Vertical carriage] [http://www.robotdigg.com/category/15/Delta-Robot-3D-Printer RobotDigg]
+** 6x [https://github.com/jcrocholl/kossel/blob/master/endstop.stl Endstop holder]
+** 3x [https://github.com/jcrocholl/kossel/blob/master/glass_tab.stl Print surface holder]
+
+Recommended print settings:
+* Layer height = 0.2 to 0.3 mm (around 60% of your nozzle size)
+* Perimeters = 3
+* Top/bottom solid layers = 3
+* Infill density = 50%
+
+Note, a PLA End effector may bend or warp if it is not cooled with a fan or insulated. The insulation can be as simple as a loose layer of tin foil to create air pockets between the tin foil and the part. An ABS end effector is less likely to bend. It can also help to insulate parts of the hot end with Kapton tape.
+
+* Quality machined aluminum parts are available from [http://www.robotdigg.com/category/15/page/1 RobotDigg]
+A kit with the printed parts is available @ [http://www.builda3dprinter.eu Builda3Ddprinter.eu] and [http://www.think3dprint3d.com/3D-Printer-Kits/Kossel-Mini-3dPrinter-Kit think3dprint3d] in Europe, or [http://www.TriDPrinting.com/BOM/Kossel-Mini/ TriDPrinting.com], [http://www.ebay.com/sch/m.html?_odkw=&_ipg=25&_osacat=0&_armrs=1&_ssn=crunchtech&_trksid=p2046732.m570.l1313.TR0.TRC0.H0.Xkossel&_nkw=kossel&_sacat=0&_from=R40 CrunchTech's eBay store] or from [http://www.ebay.com/usr/erie3dprinting?_trksid=p2047675.l2559 Erie 3D Printing] in the USA.
+
+=== Frame ===
+* 3x 600mm vertical [https://www.kickstarter.com/projects/ttstam/openbeam-an-open-source-miniature-construction-sys OpenBeam]  from [http://builda3dprinter.eu/product-category/mechanical/openbeam/ Builda3dprinter.eu] or [http://shop.chartup.com/index.php?cPath=1_149 OpenBeam.de] or Misumi HFS3-1515
+* 9x 240mm horizontal [https://www.kickstarter.com/projects/ttstam/openbeam-an-open-source-miniature-construction-sys OpenBeam]  from [http://builda3dprinter.eu/product-category/mechanical/openbeam/ Builda3dprinter.eu] or [http://shop.chartup.com/index.php?cPath=1_149 OpenBeam.de] or Misumi HFS3-1515
+* 1x 170mm round glass/borosilicate plate [http://www.TriDPrinting.com/BorosiicateGlass/ TriDPrinting.com] or [http://store.makea3dfactory.com/borosillicate-glass-170mm-round/ Makea3dfactory.com]or [http://builda3dprinter.eu/product-category/mechanical/buildplates/ Builda3dprinter.eu] or [http://http://www.ultibots.com/borosilicate-print-surface-170mm-round/ Ultibots LLC] or 3dprinteu.eu/shop
+
+=== Fasteners ===
+* 100x M3x8mm stainless steel screws (frame and most connections)
+* 100x M3 stainless steel nuts
+* 100x M3 nyloc nuts
+* 6x M3x20mm stainless steel screws (arm attachment to vertical carriage)
+* 12x M3x25mm stainless steel screws (belt idlers and effector-rod attachments)
+* 6x M3x35mm stainless steel screws (tensioners)
+* 50x M3x6mm stainless steel screws (rail attachment to extrusions - 8mm is too long!)
+* 12x M3x16mm stainless steel screws (push rod attachment)
+* 6x M2.5x12mm screws (micro switches)
+* 3x M2.5x16mm (automatic bed leveling probe)
+
+A nuts, bolts and screws kit is available from [http://www.TriDPrinting.com/BOM/Kossel-Mini/ TriDPrinting.com] or [http://builda3dprinter.eu/product-category/nuts_bolts/ Builda3dprinter.eu].
+
+=== Linear motion ===
+* 3x 400mm hardened steel rail and carriages [http://www.hiwin.com/images/lg/mgn-c_mgn-h.gif HIWIN MGN-12H]
+* 3x 1164mm GT2 belt closed loop with 2mm pitch and 6mm width - [http://www.ultibots.com/gt2-timing-belt-1164mm UltiBots LLC].
+* 6x F623ZZ flanged bearings 3x10x4mm (or F684ZZ 4x9x4mm for printed parts before June 21st)
+* 3x GT2 pulley with 16 teeth and 2mm pitch
+* 3x [http://ultimachine.com/content/kysan-1124090-nema-17-stepper-motor Kysan NEMA17 stepper motor],[http://www.TriDPrinting.com/Electronics/ TriDPrinting.com]or [http://builda3dprinter.eu/product/nema-17-stepper-motor/ Builda3dprinter.eu] or [http://www.ultibots.com/kysan-nema-17-stepper-motor/ UltiBots LLC].
+
+=== Diagonal push rods ===
+* 12x [http://www.amazon.com/dp/B000BOLVJY Traxxas 5347 rod ends] [http://www.reprap.cn/traxxas-5347-1-package-free-shipping-p-95.html Traxxas 5347 $14.99]
+* 12x [http://www.amazon.com/dp/B00A795LNU M4x20mm set screws]
+* 6x 180mm Carbon tube ID=4mm
+
+A pre-cut rod kit is available from [http://builda3dprinter.eu/product/carbon-rods-kossel-mini/ Builda3dprinter.eu] and are 3K woven carbon rods].
+Fully assembled carbon rod kit is available at 3dprinteu.eu/shop or [http://www.TriDPrinting.com/BOM/Kossel-Mini/ TriDPrinting.com] or [http://www.ultibots.com/mini-kossel-215mm-arms-assembled-x6 www.UltiBots.com]
+
+=== Bowden ===
+* 1x J-Head Hotend 0.5mm for 1.75mm filament
+* 1x Clear PFA tubing ID=2mm OD=4mm
+* 2x [http://www.amazon.com/dp/B004M8T28M Push fit connector ID=4mm with M5 thread] (or [http://www.amazon.com/dp/B0065RPSAO bigger thread] before June 21st).
+Motor
+* 1x NEMA-17 motor with an integrated Planetary gearbox with a 5 2/11 :1 ratio.(http://robot-italy.com, [http://builda3dprinter.eu/product/geared-extruder-motor/ Builda3dprinter.eu for EU]  (http://www.phidgets.com/products.php?product_id=3317 in US).
+* 1x Spur Gear, 22 Tooth, 12mm od, 8mm id - #S10T05M022S0508 from [http://sdp-si.com/eStore/Catalog/PartNumber/S10T05M022S0508 SDP-SI]or [http://builda3dprinter.eu/product/spur-gear/ Builda3dprinter.eu]. Alternately, a Hardened MK7 drive gear that fits the geared stepper motor is available from [http://www.TriDPrinting.com/Mechanical-Parts/#3D-Printer-Hobbed-Drive-Gear TriDPrinting.com]
+* 3x M3-0.5x25 Cap Screw
+* 3x M3 Washer
+Idler
+* 1x 625 ball bearing (5x16x5)
+* 1x M5-0.8x20 Cap Screw
+* 1x M5 Washer
+* 1x M5-0.8 Hex Nut (Nylock optional)
+* 1x M3-0.5x16 Cap Screw
+* 1x M3 Washer
+* 1x M3-0.5 Hex Nut, Nylock
+
+=== Endstops ===
+* 3x [http://www.newark.com/omron-electronic-components/ss-5/micro-switch-pin-plunger-spdt-5a/dp/36K7635 Omron SS-5 micro switch] or [http://octopart.com/zm10b10a01-honeywell-52672 Honeywell ZM10B10A01] - [http://www.ultibots.com/endstop-microswitch-pin-plunger UltiBots LLC].
+
+'''Automatic Bed Leveling Options''' - Only need one of the following, depending on which you choose. 
+  '''FSR(force sensitive resistor)'''
+* 3x FSR circular pads
+* 3x mounts for fsr pads
+   '''Bed leveling probe'''
+[[File:Mini_Kossel_probe.jpg|200px|right|Z-probe showing safety pin detail.]]
+* 1x Micro switch (same as for endstops above)
+* 1x Bondhus 1.5mm allen wrench
+* 1x Safety pin with 2.5mm loop
+* 2x Ball point pen spring
+* 1x Euro-style terminal block connector
+* 1x Heat shrink tubing ID=2mm
+  '''Proximity Sensor'''
+Excellent guide to set up proximity leveling can be found on Instructables, search for "auto bed leveling Marlin"
+* 1x PNP Inductive proximity sensor 
+Several versions are available but the most popular and simple to use is the LJ12A3-4-Z/BY. This model works at 6-36vdc(many other models need at least 12v), and has a sensing distance of 4mm. Can be bought on eBay for <$5
+* 1x mount for your specific effector/carriage
+
+=== Electronics ===
+* 1 Electronics setup [[RepRap Interface Standard #RIS 1]] compatible or [[List_of_electronics|anything else compatible]]
+* 1x [http://www.amazon.com/dp/B0023Y9EQC 12V 5A LCD screen power supply]
+* 1x 3010 DC Fan and 1x 4515 Blower Fan [http://www.robotdigg.com/category/15/page/2 RobotDigg]
+
+=== Tools ===
+
+This is not a comprehensive list, but should give you an idea of what tools may be required. Review all build manuals/videos to ensure you have all necessary tools.
+
+* 1x metric caliper
+* 1x M4 Tap Drill bit
+* 1x M5 Tap Drill bit
+* 1x 1.5 mm allen wrench
+* 1x slow-set epoxy
+
+== Assembly instructions ==
+
+===Step By Step Instructions===
+
+For a video tutorial and step by step instructions see the following website:
+[http://builda3dprinter.eu/ Kossel mini & Kossel XL build instruction] or go to the [https://www.youtube.com/channel/UCIB6RIygkQMvwiRskL22p6w YouTube channel]
+
+
+Instructions for Kossel Mini kits from Blomker Industries 
+
+[https://ipfs.io/ipfs/QmbzMpR6KLP8fVQ5SWSNgapvXU61ktSz7aSKXR3DB7ADfF/Kossel_Mini_Assembly_Guide_V1_0.pdf IPFS link to Instructions]
+
+
+Detailed build manual from Think3dPrint3d with pictures for every step is available here:
+
+[http://www.think3dprint3d.com/3D-Printer-Kits/Kossel-Mini-3dPrinter-Kit/#tab-product-tab3 Think3dPrint3d Kossel mini build manual]
+
+
+This is a GERMAN translation of Think3dPrint3d's manual:
+
+[https://drive.google.com/file/d/0B-c6gC6YePkPSERMbmI4cURaNTg/view?usp=sharing HKBay.com Mini Kossel Detaillierte Bauanleitung in PDF Format]
+
+[http://www.instructables.com/id/Rostock-Mini-Kossel-3D-Delta-Drucker-HKBaycom HKBay.com Mini Kossel Detaillierte Bauanleitung auf Instructables.com]
+
+
+Wiring and commissioning instructions for Mini Kossel using 32-bit Duet electronics:
+
+https://miscsolutions.wordpress.com/2015/01/04/upgrading-the-mini-kossel-to-duet-electronics-part-1-hardware/ and the other articles in that series
+
+
+Video assembly from the perspective of someone new to the Kosssel:
+
+[https://www.youtube.com/playlist?list=PLBuiTTpnAMwdeFCarrO_I9IWF0DQ28YSG YouTube Playlist by engineglue]
+
+=== Autolevel probe ===
+
+X_MAX, Y_MAX, Z_MAX top endstops: NC (Normally Connected). M119 for these should show:
+* TRIGGERED when the carriage touches the endstop.
+* open during normal operation.
+
+Z_MIN autolevel probe: NO (Normally Open). M119 for Z_MIN should show:
+* TRIGGERED when the autolevel probe is retracted (up).
+* open when the autolevel probe is deployed (down).
+* TRIGGERED when the autolevel probe touches the print surface.
+
+Make sure that M119 does NOT show X_MIN or Y_MIN, if it does you must change them to -1 in Marlin/pins.h.
+
+Although the parts list suggests that a small allen wrench be used, in reality, a short piece of wire might work slightly better since it can rotate more easily.
+
+=== FSR Autolevel ===
+http://reprap.org/wiki/FSR
+
+[http://www.mini-kossel.com/FSR-SETUP-GUIDE Mini Kossel FSR Auto Leveling Setup Guide]
+
+=== Viki LCD with Azteeg X3 ===
+
+References:
+* [http://files.panucatt.com/datasheets/x3v1_1_wiring_diagram.pdf Azteeg X3 wiring diagram]
+* [http://files.panucatt.com/datasheets/viki_functions.pdf Viki LCD wiring diagram]
+* [http://forums.reprap.org/read.php?94,144780,201367 RepRap forum thread with pictures]
+
+Connect Viki J2 to Azteeg EXP3 port like this:
+* +5V to +5V (red)
+* GND to GND (black)
+* SDA to SDA (blue)
+* SCL to SCL (green)
+* ENC_A to D22 (white)
+* ENC_B to D7 (yellow)
+
+Connect Viki J3 to Azteeg ICSP port like this:
+* CS to CHIP SELECT (D53) (red)
+* BTN to D32 on EXP2 (optional) (black)
+* DI to MOSI (blue)
+* CLK to SCK (green)
+* DO to MISO (white)
+* CD to CARD DETECT (D49)(yellow)
+
+CS (D53) and CD (D49) are directly next to the ICSP port, slightly under the expansion shield, but the connectors still work fine if you push them in slightly angled.
+
+BTN is for the pause/stop/resume LCD button (kill switch). We recommend not connecting it and using a power switch for emergency stop instead. If you do want to use it, it should be connected to the Arduino BTN_ENC pin. Otherwise set BTN_ENC to -1 if not used.
+
+This uses the [https://github.com/lincomatic/LiquidTWI2 LiquidTWI2 library] v1.2.3 or later. Copy the LiquidTWI2 directory into the Arduino libraries subdirectory (something like /Applications/Arduino.app/Contents/Resources/Java/libraries/LiquidTWI2, just next to the existing LiquidCrystal folder). If you end up with a directory named "LiquidTWI2-master" then remove the "-master" part. We tested this successfully with Johann's latest Marlin version (as of 2014-03-21) and Arduino 1.0.5.
+
+In Marlin/Configuration.h uncomment or adjust the following lines:
+* #define MOTHERBOARD 33 // Azteeg X3
+* #define LCD_I2C_VIKI
+
+In Marlin/pins.h under MOTHERBOARD == 33 adjust the following lines:
+* #define SDSS 53
+* #define SDCARDDETECT 49
+* #define BTN_EN1 22
+* #define BTN_EN2 7
+* #define BTN_ENC 31
+
+Disconnect solder jumper JP12 at bottom of Azteeg X3 to disable onboard SD slot and use pins for external SD reader (Viki LCD SD slot).
+
+=== Where to buy ===
+
+{|class="wikitable sortable" 
+|- style="background-color:#999999;" 
+! Shop
+! Stock
+! Location
+|-
+| [https://www.3dprinterkart.com/ 3dprinterkart.com]
+| [https://goo.gl/Ml1m8z - Kossel/Delta Lowest Prices] 
+| India based - ships worldwide
+|-
+| [https://www.3dprintersbay.com/ 3dprintersbay.com]
+| [https://www.3dprintersbay.com/delta-3d-printers - Kossel/Delta Printers]
+| US based - Ships Worldwide
+|-
+| [http://www.builda3dprinter.eu Build A 3D Printer.eu]
+| [http://www.builda3dprinter.eu Kossel Mini & XL - Highest quality parts] 
+| EU/Netherlands based - ships worldwide
+|-
+| [http://www.think3dprint3d.com/ Think3dPrint3d]
+| [http://www.think3dprint3d.com/3D-Printer-Kits/complete-3D-printer-kits/Kossel-Mini-3dPrinter-Kit Complete DIY Kit] [http://www.think3dprint3d.com/deltaprinter-parts Components]
+| UK based - ships worldwide
+|-
+| [http://www.hkbay.com/store www.HKBay.com]
+| [http://www.hkbay.com/store/product_info.php?cPath=15&products_id=121 Komplettes DIY Kit mit Deutscher Anleitung] 
+| HK/Switzerland based - ships worldwide
+|-
+| [http://www.ultibots.com www.UltiBots.com]
+| [http://www.ultibots.com/delta/ Kossel Mini & 250 V-Slot DIY Kits] 
+| USA Based - ships worldwide
+|-
+|[http://3dmarkt.at/ 3DMarkt.at]
+|[http://3dmarkt.at/en/3D-Printer/Kossel-full-printer-kit-DIY.html Complete DIY SET, E3D Extruder, Large]
+|Austria based - shipping to EU
+|-
+|[http://www.reprap.cn/ reprap.cn]
+|[http://www.reprap.cn/k280-the-bigger-delta-3d-printer-kit-support-multi-material-p-194.html?cPath=4 full metal extruder,four wheels design bigger size]
+|China based - shipping to worldwide
+|-
+|[https://reprapworld.com/ reprapworld.com]
+|[https://reprapworld.com/?products_details&products_id/783/cPath/1735_1680#.Vyb8rM3hl0w/ Kossel mini]
+|Netherlands Based - ships worldwide
+|-
+|[http://reprap.pt/ RepRap PT]
+|[http://reprap.pt/pecas Printer Parts]
+|Portugal Based - Ships to Portugal and Spain
+|-
+|[http://www.funreprap.com FunReprap France]
+|[http://www.funreprap.com/19-kit-a-monterl Kit Kossel Mini et Maxi en Français]
+|Site Français - Mode d'emploi en Français
+|-
+|[http://www.replikeo.com Replikeo]
+|[http://www.replikeo.com/en/3d-printer-kits/47-kossel-3d-printer-kit.html Kit or Assembled Kossel ]
+|Hong Kong based - Worldwide shipping
+|-
+|[http://www.diykits.eu DIYKits.eu]
+|[http://www.diykits.eu/products/p_10935 Improved Kossel Mini Kit ]
+|EU/Croatia - Ships to EU
+|}
+
+== Links ==
+* Kits and Parts
+:* [https://www.3dprinterkart.com/Products/details/Anycubic%20kossel%20delta%20unassemble%203D%20Printer%20Kit/MzAy/USD Kossel Pulley Diy Kit]
+:* [http://www.builda3dprinter.eu/ Specialized shop in Delta printers with video manual to build a Kossel mini and the Kossel XL]
+:* [http://www.robotdigg.com/category/15/Delta-Robot-3D-Printer RobotDigg parts n full kits]
+:* [http://www.reprapmall.com/index.php?route=product/product&product_id=163  KITS $239]
+:* [http://www.reprapmall.com/index.php?route=product/product&product_id=117  Delta bigger size kit]
+:* [http://blomker.com/ Complete Kossel Mini Kit at $599USD ONLY!!]
+:* [http://www.think3dprint3d.com/3D-Printer-Kits/Kossel-Mini-3dPrinter-Kit/#tab-product-tab3 Think3dPrint3d's kit with detailed documentation on Kossel mini assembly]
+:* [http://www.reprap.cn/3d-printers-c-4   single/dual/bigger delta  KITS $179]
+* Guides and instructions
+:* [http://blomker.com/Kossel_Mini_Assembly_Guide_V1.0.pdf Assembly Guide for Blomker Industries Kossel Mini Kit]
+:* [https://drive.google.com/file/d/0B-c6gC6YePkPSERMbmI4cURaNTg/view?usp=sharing HKBay.com GERMAN translation] of [http://www.think3dprint3d.com/3D-Printer-Kits/Kossel-Mini-3dPrinter-Kit/#tab-product-tab3 Think3dPrint3d's manual]
+:* [https://www.rodsbooks.com/kossel-xl/ Information on how to pick parts]
+:* [http://flickr.com/photos/jcrocholl/tags/kossel Pictures on Flickr]
+:* [http://deltabot.tumblr.com Project blog on Tumblr]
+:* [http://minow.blogspot.com/index.html#4918805519571907051 Calibrating a delta printer manually]
+:* [http://reprap.org/wiki/%E6%90%AD%E5%BB%BAkossel3d%E6%89%93%E5%8D%B0%E6%9C%BA How to build a Kossel in china]《搭建kossel3d打印机》
+:* [https://docs.google.com/spreadsheet/ccc?key=0AihVdu60WUfgdGZUOW1BVVdzc2pjdzRSd0ZUMXgtM1E Frame size calculator] spreadsheet.
+:* [http://www.mini-kossel.com/FSR-SETUP-GUIDE Mini Kossel FSR Auto Leveling Setup Guide]
+:* [https://miscsolutions.wordpress.com/dc42s-large-kossel-build/ Larger (300mm dia. x 480mm print volume) high-accuracy Kossel design and parts list]
+* Electronics and firmware
+:* [http://www.youtube.com/watch?v=uDB4hE6nyYI Calibration video using Repetier firmware]
+:* [https://www.youtube.com/watch?v=xVrRGaeOiKA Auto calibration video using IR height sensor with Duet electronics and firmware]
+:* [https://github.com/jcrocholl/Marlin Modified Marlin firmware on GitHub for delta geometry on Arduino.]
+:* [https://github.com/dc42/RepRapFirmware/releases RepRapFirmware for delta geometry on Duet.]
+:* [https://miscsolutions.wordpress.com/2015/01/04/upgrading-the-mini-kossel-to-duet-electronics-part-1-hardware/ How to use Duet electronics in a Kossel]
+* Source files
+:* [https://github.com/jcrocholl/kossel OpenSCAD source files on GitHub] for printed plastic parts.
+:* [https://github.com/parate/Mini_Kossel_Heatbed A prototype heatbed design for the Mini Kossel.]
+* Community resources
+:* [https://groups.google.com/forum/#!forum/deltabot Online forum for delta printers with vast resources.]
+:* [https://reprap.org/forum/list.php?178 RepRap Forum for delta printers]

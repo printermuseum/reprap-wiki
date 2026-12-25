@@ -1,0 +1,17 @@
+== Documentation that is outdated and needs revising ==
+
+=== PICCommsLibrary ===
+A firmware library for PIC microcontrollers to simplify communication
+between RepRap modules and the controlling PC.
+
+=== JavaCommsLibrary ===
+The Java Comms library is used to talk to PIC devices using the PICCommsLibrary.
+
+== Other ==
+
+''... moved to [[Darwin/AlreadyDoneList]] ...''
+
+'''Some of this stuff may be important, some of it not.  It wasn't my intention to 'demote' any of these things, rather to tidy up the documentation page. - Main.ZachSmith'''
+
+
+[[Category:Deprecated firmware]]

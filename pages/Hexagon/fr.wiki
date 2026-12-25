@@ -1,0 +1,25 @@
+{{Languages}}
+{{Development
+|name = Hexagon
+|image = hexagon-hotend.jpg
+|status = working
+|description = Hexagon extruder
+|license = 
+|author = phd0
+|reprap = (nothing)
+|categories = [[:Category:Hot End|Hot End]], [[:Category:Extruders|Extruders]]
+|version = 1.0
+|url = 
+}}
+
+==Introduction==
+Nouveau produit apparu depuis début 2014. Semble prometteuse (meilleur que la Magma trop fragile). Utilisable sur de l'ABS et la PLA,  mais aussi sur des produits moins classique comme le Nylon, vu sa possibilité de monter jusqu'a 300 °C (théoriquement).
+
+== Paramétrage ==
+Avec [[Marlin]] paramétrage du fichier <code>Configuration.h</code> avec (à vérifier : en cours de test) :
+    #define  DEFAULT_Kp 22.2
+    #define  DEFAULT_Ki 1.08
+    #define  DEFAULT_Kd 114
+
+[[Category:Extruders]]
+[[Category:Hot End]]

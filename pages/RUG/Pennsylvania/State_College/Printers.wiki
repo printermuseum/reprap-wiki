@@ -1,0 +1,247 @@
+{|  align="center"
+ | [[File:Scrug_logo_small.png|500 px|link=RUG/Pennsylvania/State_College/Main]]
+ |}
+
+{{RUG/Pennsylvania/State_College/Navbar}}
+
+
+All our machines now feature NFC tags! With an NFC tag reader (some smart phones now have this capability), you can now reach each machine's individual page. Just look for and scan the round white sticker on each machine.
+
+=Present printers=
+
+{|class="wikitable" border="1" style="border-collapse:collapse; 
+!width="160px"|Name 
+!width="160px"|Color
+!width="160px"|Extruder
+!width="160px"|Temperature
+!width="160px"|Design
+!width="160px"|Electronics
+!width="160px"|Firmware
+!width="160px"|Operation Status
+
+
+
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit B}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit White}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit Rainbow}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit Gold}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Big Red}}
+|-
+{{:RUG/Pennsylvania/State College/PSU_Mcd}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Blue and White}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit Clear}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit Black}}
+|-
+{{:RUG/Pennsylvania/State College/BioFab@Home}}
+|-
+{{:RUG/Pennsylvania/State College/Printers/PSU_Unit_Yellow}}
+|-
+{{:RUG/Pennsylvania/State College/Printers/PSU_Brown_and_Blue}}
+|}
+
+[http://reprap.org/wiki/RUG/Pennsylvania/State_College/Software/Parts/Dual_Extruder#Editing_the_Gcode/ Dual extruder]
+
+=Printers Under Construction=
+
+{|class="wikitable" border="1" style="border-collapse:collapse; 
+!width="160px" |Name
+!width="160px"|Color
+!width="160px"|Extruder
+!width="160px"|Temperature
+!width="160px"|Design
+!width="160px"|Electronics
+!width="160px"|Firmware
+|-
+{{:RUG/Pennsylvania/State College/PSU_Prusa_i3_XL}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit A}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit Mondo}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit Green}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Rainbow2}}
+|-
+{{:RUG/Pennsylvania/State College/PSU_Wallace}}
+|-
+{{:RUG/Pennsylvania/State College/Printers/PSU_Unit_Delta}}
+|-
+
+|-
+|}
+
+=Former printers=
+
+{|
+|- style="vertical-align:top;"
+|
+{|class="wikitable" border="1" style="border-collapse:collapse; 
+!width="160px" |Printers sent elsewhere
+!width="160px"|Color
+!width="160px"|Extruder
+!width="160px"|Temperature
+|-
+{{:RUG/Pennsylvania/State College/PSU_Unit_Purple}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit Silver}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit Orange}}
+|}
+|-
+{|class="wikitable" border="1" style="border-collapse:collapse; 
+!width="160px" |Museum
+|-
+{{:RUG/Pennsylvania/State College/PSU Unit C}}
+|-
+{{:RUG/Pennsylvania/State College/PSU Fab@Home}}
+|-
+{{:RUG/Pennsylvania/State College/Printers/CupcakeCNC}}
+|-
+[http://reprap.org/mediawiki/index.php?title=RUG/Pennsylvania/State_College/Printers/Thing-O-Matic Thing-O-Matic]
+|}
+
+=Desktop/Personal 3D Printer Manufacturers=
+These companies sell 3D printers and kits intended for personal, DIY use with some potential for commercial application
+
+[http://www.bitsfrombytes.com/content/3dtouch-3d-printer/ '''BitsFromBytes.com''']<br />
+Bits from Bytes is part of 3D Systems, and sells a range of low-cost 3D printers and 3D printer kits including the 3D Touch and RapMan 3.2.<br />
+Cost: Discontinued see Cubify
+
+[http://bootsindustries.com/shop/felix-2-0-fully-assembled-and-calibrated/#!prettyPhoto/'''Boots Industries''' ]<br />
+Boots Industries produce a low-cost thermoplastic extrusion 3D printer called the Rostock, and also make nice 1.75mm PLA filament.<br />
+Cost: $1,899
+
+[http://www.kickstarter.com/projects/pirate3d/the-buccaneer-the-3d-printer-that-everyone-can-use/ '''The Buccaneer''']<br />
+This kickstarter project completely blew its funding goal of $100,000 and has funded $1.5 million. This project is hoping to have the buccaneer compete directly with Makerbot's Replicator 2, but for a much cheaper price.<br />
+Cost: $347
+
+[http://cubify.com/ '''Cubify''' ]<br />
+Cubify is part of 3D Systems, and sells several thermoplastic extrusion, consumer-grade 3D printers. These range from the single-material Cube, to the larger, multimaterial Cube X Duo and Cube X Trio.<br />
+Cost: $1,299
+
+[http://cb-printer.com/en//'''CB-Printer.com''' ]<br />
+CB-Printer is the first domestic 3D printer to be produced in Poland. Its '3D Printer CB-printer' is available either fully assembled or as a kit.<br />
+Cost: $2,239
+
+[http://www.pp3dp.com/'''Delta Micro Factory Corporation''' ]<br />
+The Delta Micro Factory Corporation is a Chinese 3D printer manufacturer. Under their PP3DP brand, the company sells the UP! range of low-cost, desktop 3D printers which use thermoplastic extrusion to build plastic objects. The same printers are also imported into the United States and resold by a company called Afinia.<br />
+Cost: $1649
+
+[http://www.fabathome.org/wiki/ '''Fab@Home''']<br />
+Fab@Home is a research project involved with 3D printers.  They produced two machines, an iteration I and an iteration II.  They did not directly sell their designs, but there was for a time a company which sold Fab@Home kits.  <br />
+Cost: ~$2,000
+
+[http://formlabs.com/products/our-printer/'''FormLabs''' ]<br />
+Formlabs produces a low-cost desktop stereolithographic printer called the Form 1<br />
+Cost: $3,299
+
+[http://makerbot.com '''Makerbot Industries''' ]<br />
+MakerBot produces a range of desktop 3D printers targeted at professionals.  The company claims around a 20 per cent share of all 3D printers sold.  They have recently been acquired by Stratasys<br />
+Cost: $2199 (mid-range product)
+
+[http://www.makergear.com/products/m-series-3d-printers/'''MakerGear''' ]<br />
+MakerGear develop products and services for the maker community, and sells its own M Series thermoplastic extrusion 3D printers in both kit and fully-assembled formats, as well as some RepRap open source models.<br />
+Cost: $1,775
+
+[http://mixshop.com '''Mixshop''']<br />
+Mixshop sells kits of various RepRap variations and their own Mix G1 printer.  <br />
+Cost: $549USD
+
+[http://portabee3dprinter.com/'''Portabee''' ]<br />
+The Portabee is a small, low-cost and foldable thermoplastic extrusion 3D printer available either fully assembled or as a kit.<br />
+Cost: $395
+
+[http://printrbot.com/product-category/3d-printers/'''PrintrBot''' ]<br />
+PrinterBot produces very low cost 3D printers in both kit-form and fully assembled. The company's printers are based on thermoplastic extrusion, and have iconic laser-cut-plywood body panels.<br />
+Cost: $299 - $999
+
+[http://www.reprappro.com/products/'''RepRapPro''']<br />
+RepRapPro sell a wide range of kits for building open source RepRap 3D printers based on thermoplastic extrusion technology.<br />
+Cost: Roughly $1000
+
+[http://reprapuniverse.com/'''ReprapUniverse.com''']<br />
+ReprapUniverse.com sells kits for MendleMax and Prussa open source RepRap 3D printers.<br />
+Cost: $1000 - $1200
+
+[http://store.solidoodle.com/index.php?route=product/category&path=59/'''Solidoodle''']<br />
+Solidoodle is a fully-assembled, low-cost 3D printer available in 'base', 'pro' and 'expert' versions.<br />
+Cost: $499 - $999
+
+[https://www.ultimaker.com/pages/our-printers/'''Ultimaker''']<br />
+The Ultimaker is a lightweight, robust and very well respected thermoplastic extrusion 3D printer that in group tests frequently beats all rivals on the basis of its speed and quality of output<br />
+Cost: $1640 - $2600
+
+[http://www.kickstarter.com/projects/b9creations/b9creator-a-diy-high-resolution-3d-printer/'''B9Creator - 3D Printer High Resolution DIY''']<br />
+This is a kick starter project is a cool initiative to develop a low-cost kit for a stereolithographic (SLA) 3D printer.<br />
+Cost: $2,795
+
+=Club Printers=
+{|class="wikitable" border="1" style="border-collapse:collapse; 
+!width="160px"|Name
+!width="160px"|Color
+!width="160px"|Extruder
+!width="160px"|Temperature
+|-
+|[http://reprap.org/wiki/RUG/Pennsylvania/State_College/Printers/PSU_Unit_Solidoodle_1 Solidoodle #1 ] 
+
+
+[http://reprap.org/wiki/RUG/Pennsylvania/State_College/Printers/PSU_Unit_Solidoodle_2 Solidoodle #2]
+
+
+[http://reprap.org/wiki/RUG/Pennsylvania/State_College/Printers/PSU_Unit_prusa_i3_1 Prusa i3 #1]
+
+
+[http://reprap.org/wiki/RUG/Pennsylvania/State_College/Printers/PSU_Unit_prusa_i3_2 Prusa i3 #2]
+
+
+[http://reprap.org/wiki/RUG/Pennsylvania/State_College/Printers/PSU_Unit_Ruby Ruby]
+
+|Silver
+
+
+Silver
+
+
+Wood
+
+
+Wood
+
+
+
+Ruby
+|.25mm
+
+.25mm
+
+
+.35mm
+
+
+.35mm
+
+
+
+?
+|200C
+
+200C
+
+
+?
+
+
+?
+
+
+?
+
+[[Category:RUG, Pennsylvania, State College]]

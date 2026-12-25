@@ -1,0 +1,235 @@
+{{Development
+|image= MrKim_Sarik_Printable_Transistors_part1-v1.3-1_2.jpg
+|status = Experimental
+|name = Printable Electronics Reference Devices and Materials
+|description = Printable Electronics Reference Devices and Materials
+|license = [[GPL]]
+|author = Mrkim
+|reprap = Sui Generis
+|url = [http://mrkimrobotics.com/ mrkimrobotics.com]
+|categories = [[:Category:electronics]]
+}} 
+
+
+
+----
+
+=Description:=
+This is a home for a set of reference devices and materials for printable electronics.
+
+=The Teflon Wick design for the Micron pen:=
+<table>
+<tr>
+<td>[[file:Sigma-micron-exploded-crop-800px.jpg|thumb|none]]</td>
+<td>[[file:Micron-teflon-wick-v2.png|thumb|none]]</td>
+</tr>
+<tr>
+<td>[[file:MrKim_Sarik_Printable_Transistors_part1-v1.3-32_2.jpg|thumb|none]]</td>
+</tr>
+</table>
+
+=Field Effect Transistor Patterns:=
+
+<b>Gate layer:</b><br>
+<table>
+<tr>
+<td>[[file:MrKim_Sarik_Printable_Transistors_part1-v1.3-26_2.png|thumb|none]]</td>
+</tr>
+</table>
+
+<b>Dielectric layer:</b><br>
+
+<b>Semi-conductor layer:</b><br>
+<table>
+<tr>
+<td>[[file:MrKim_Sarik_Printable_Transistors_part1-v1.3-33_2.jpg|thumb|none]]</td>
+</tr>
+</table>
+
+
+<b>Source-Drain layer:</b><br>
+<table>
+<tr>
+<td>[[file:MrKim_Sarik_Printable_Transistors_part1-v1.3-8_1.png|thumb|none]]</td>
+<td>[[file:MrKim_Sarik_Printable_Transistors_part1-v1.3-23_2.jpg|thumb|none]]</td>
+<td>[[file:MrKim_Sarik_Printable_Transistors_part1-v1.3-30_2.jpg|thumb|none]]</td>
+<td>[[file:MrKim_Sarik_Printable_Transistors_part1-v1.3-24_2.jpg|thumb|none]]</td>
+</tr>
+</table>
+
+<b>Fet CLUE session 12-09-10:</b><br>
+The gcode is machine specific:<br>
+[[file:Fet10bistableInverterGate.gcode.txt]]<br>
+[[file:Fet10bistableInverterInsulator.gcode.txt]]<br>
+[[file:Fet10bistableInverterSemiconductor.gcode.txt]]<br>
+[[file:Fet10bistableInverterSourceDrain.gcode.txt]]<br>
+[[file:Fet10bistableInverterRoute.gcode.txt]]<br>
+[[file:Fet10bistableInverterTextCH.gcode.txt]]<br>
+
+The Common-Lisp script that generates the gcode:<br>
+
+=Bistable Inverter:=
+<table>
+<tr>
+<td>[[file:MrKim_Sarik_Printable_Transistors_part1-v1.3-1_2.jpg|thumb|left]]</td>
+<td>[[file:Fet10bistableInvertersdgRoute.png|thumb|left]]</td>
+</tr>
+</table>
+
+=Materials:=
+<font size="4">There is a direct relation between non-toxicity and ease of printing.</font>
+*Less toxic, less cost.
+*With the same material different solvents will have unique morphologies.
+
+=Silver Ink:=
+<b>Features:</b><br>
+*Water based
+*While printing it is pretty close to non-toxic. If the tool head touches you while printing you probably won't die.
+*cold valveless tool head
+*With the right particle size cure temperatures can be below plastic extrusion temps.
+
+<b>Design:</b><br>
+Previously, we demonstrated that sub-micron silver ink could be printed into circuits and active devices with a modified Micron pen.
+After printing, the ink particles were sintered on a hot plate to increase the conductivity.
+
+The process worked well, but the ink was not readily available.
+Here is a possible method to fabricate the metallic ink.
+This would allow a cold process metal printing of circuits, devices and 3D structures.
+
+<b>Ionic Salt Crystals:</b><br> 
+A metal and an acid can form an ionic salt that is water soluble.<br> 
+The metal can be arranged in solution.<br>
+Then the salt can be reduced back into the metal with a reducing agent.<br> 
+This might be a general way to deliver a range of metals via a water solution.<br> 
+Or the particles can be reduced in the solution to yield a bunch of small particles. The colloid of particles would then be put in the pen.<br>
+
+Silver + Nitric Acid => Silver Nitrate(stains skin) + water + Nitrogen Oxide(a toxic gas)<br> 
+3 <b>Ag</b> + 4 HNO3 → 3 AgNO3 + 2 H2O + NO <br>
+
+A solution of small silver particles can then be made by mixing the Silver Nitrate with a reducer such as Ascorbic Acid or Sodium Citrate. This transfers an electron back to the silver ion.
+
+Silver Nitrate + Ascorbic Acid = Silver + DHA + Nitric Acid<br>
+2AgNO3 + C6H8O6 = <b>2Ag</b> + C6H6O6 + 2HNO3.<br>
+
+To prevent the small particles from clumping or redisolving, a stabilizer or “capping agent” is added such as Polyacrylic Acid (PAA).<br>
+PAA + Diethanolamine(DEA) or polyvinylpyrrolidinone (PVP) or Sometimes a dispersing surfactant is used instead.
+
+PAA is the absorbent powder in diapers and is listed as an irritant.
+
+This solution is then heated mildly on a hot plate from 1hr to 24hrs.<br>
+I guess this is mainly for brownian motion.
+
+Next, Ethanol(grain alcohol) which is less polar than water can be added to the water solution which will allow the particles to attract each other and precipitate out.
+
+The particles can be further concentrated by spinning them.
+
+<b>Viscosity:</b><br>
+Viscosity increases with the concentration of particles.
+Solutions of 50% silver particles with a small amount of a viscosity additive were reported to have a viscosity of 0.1-1.0cP.
+Previously successful inkjet inks had a listed viscosity of 12 cP.
+Normal drawing inks are near the viscosity of water 0.894 cP.
+
+So target concentrations of 50% silver particles by weight should work.
+
+<b>Notables:</b><br> 
+Printed silver process by Thomas Edison.<br> 
+(A)Silver nitrate (metal salt)<br>
+(B)reduced with printed vitamin C<br>
+
+Edison process was redone 2007 with ink-jets by Seyed Bidoki and Matthew Clark at University of Leeds.<br>
+Ink-jet fabrication of electronic components<br>
+S M Bidoki, D M Lewis, M Clark, A Vakorov, P A Millner and D McGorman
+
+NerdRage: Making Silver Nitrate
+
+Pen-on-Paper Flexible Electronics<br> 
+Analisa Russo, Bok Yeop Ahn, Jacob J. Adams, Eric B. Duoss, Jennifer T. Bernhard, and Jennifer A. Lewis 
+
+Wikipedia Ethanol precipitation
+
+Preparation and the mechanisms of formation of silver particles of different morphologies in homogeneous solutions, Lorenza Suber, Ivan Sondi, Egon Matijevic, Dan V. Goia
+
+3D silver-ink motors and actuators were printed by ink-jet in 2002:<br>
+Fuller, S. B., E. J. Wilhelm, et al. "Ink-jet printed nanoparticle microelectromechanical systems." (2002) Journal of Microelectromechanical Systems 11(1): 54-60.
+
+=Commercial Organic Semi-Conductors:=
+TIPS-Pentacene<Br>
+
+P3HT<br>
+
+Polypyrrole (PPy)<br>
+Electronic Conduction in Polymers: The Chemical Structure of Polypyrrole, by  R. McNeil (1963) (suggested by Arturo and others)
+
+Vat Yellow 1<br>
+http://en.wikipedia.org/wiki/Vat_dye
+http://en.wikipedia.org/wiki/Vat_Yellow_4
+
+Perylene-diimide<br>
+
+=Zero-Cost Organic Semiconductors:=
+<b>Nature is full of amazing electrical phenomena!</b><br>
+
+<b>The Class of Natural Pigments:</b><br>
+They are selected by nature to absorb light.<br>
+
+Beta-carotene:<br>
+<table>
+<tr>
+<td>[[file:800px-Beta-carotene-conjugation.png|thumb|none]]</td>
+</tr>
+</table>
+
+Mobility 4×10^(−4) cm^2/V/s<br> 
+Number Check: 7 orders of magnitude lower than the electron mobility in silicon<br>
+
+
+<b>Notables:</b><br>
+
+Lycopene has a striking resemblance to Polyacetylene and Beta-carotene.
+<table>
+<tr>
+<td>[[file:Lycopene.png|thumb|none]]</td>
+</tr>
+</table>
+
+http://www.nobelprize.org/nobel_prizes/chemistry/laureates/2000/public.html
+
+<b>Biocompatible-ingestible electronic circuits:</b><br>
+Biocompatible and Biodegradable Materials for Organic Field-Effect Transistors, by Mihai Irimia-Vladu
+
+Exotic materials for bio-organic electronics, by Mihai Irimia-Vladu (recommended by Arturo)
+
+Chlorophyll:
+
+=Dielectrics:=
+PVP<br>
+PMMA<br>
+
+The CP-1 test suggests art-store grade dielectrics are probably not good enough.<br>
+mrkim: The successful use of PVP and PMMA makes me doubt that result.<br>
+
+Glucose<br>
+
+=Substrates:=
+Glass microscope slides
+
+=Resistor:=
+Graphite Pencil<br>
+Carbon particle "Wire Glue" ink.<br>
+
+=Glow in the dark:=
+zinc sulfide
+
+=Capacitor:=
+
+=Surface Mount Motherboard Design for discrete components:=
+
+<table>
+<tr>
+<td>[[file:Viewer-opengl-06-08-11.png|thumb|none]]</td>
+<td>[[file:Viewer-opengl-06-07-11.png|thumb|none]]</td>
+</tr>
+</table>
+
+Components:<br> 
+Atmega1280

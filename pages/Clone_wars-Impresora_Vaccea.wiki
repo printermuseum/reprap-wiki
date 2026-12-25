@@ -1,0 +1,63 @@
+===UNDER CONSTRUCTION!!!===
+=Introducción=
+
+== Autor ==
+* [http://reprap.org/wiki/User:JmontesCW Jose Montes Moreno]
+
+== Ficha ==
+{| class="wikitable" style="width:100%"
+|- 
+|<center>[[File:Vaccea.jpg|250px]]</center> 
+|
+* '''Nombre:''' '''<font color="#0000FF">Vaccea</font>'''
+* '''Familia:''' Prusa i3 Hephestos [http://reprap.org/wiki/Prusa_i3_Hephestos/es (Wiki)]
+* '''Material:''' Plástico PLA
+* '''Color:''' Rojo
+* '''Impresora Progenitora:''' Desconocida
+* '''Electrónica:''' RAMPS 1.4 + Arduino MEGA 2560
+* '''Extrusor y Hot-end:''' Kit de extrusión y Hot-end HeatCore Unibody [http://www.bq.com/es/productos/heatcore-unibody.html [1]]
+* '''Software:'''
+** ''Firmware:'' Marlin modificado
+** ''Fileteador:'' Cura / Slic3r
+* '''Nacimiento:''' 07 de Febrero del 2015
+* '''Lugar:''' Madrid (España) 
+| <center> [[File:Logo_Vaccea_500px.png|300px]]</center>
+|}
+
+=Diario de trabajo=
+
+==Evolución==
+* '''Añadidos'''
+** ''Soporte para el rollo de filamento''[Enlace]
+** ''Pieza lateral para el motor del eje Y''[Enlace]
+** ''Caja para la RAMPS''[Enlace]
+** ''Caja para el LCD''[Enlace]
+** ''Ruleta para facilitar el manejo del LCD''[Enlace]
+** ''"Pies" para los motores del eje Z'' [http://www.thingiverse.com/thing:693476 (Diseño propio)]
+
+* '''Cambios'''
+** ''Estabilizador del eje Z''[Enlace]
+** ''Tobera''[Enlace]
+** ''Soporte para el fin de carrera del eje Z''[Enlace]
+** ''Recortar cables''
+
+* '''Pendientes'''
+** ''Iluminación LED para el extrusor''
+** ''Autolevel''
+** ''Interruptor ON/OFF''
+** ''Otros accesorios''
+
+=Multimedia=
+== Fotos ==
+
+== Vídeos ==
+
+= Enlaces =
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

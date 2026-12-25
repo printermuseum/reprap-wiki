@@ -1,0 +1,261 @@
+<span style="font-weight: bold;">Ich habe mir einmal ein
+paar Gedanken zu Skeinforge gemacht.</span><br>
+<br>
+Es geht mir darum, eine <span style="font-style: italic;">Beschreibung
+der wichtigsten Funktionen</span> zu
+machen, ohne gleich mathematisch zu werden. Einen groben <br>
+Abriss, mit dem auch ein Anf&auml;nger etwas Anfange
+kann.<br>
+<br>
+Skeinforge
+ist ein Tool mit dem G-Code erstellt werden kann. Also kein
+vollst&auml;ndiger Ersatz f&uuml;r den Host, sondern nur ein
+Ersatz
+f&uuml;r eine bestimmte Funktion im Host. Es hat einige
+Einstellm&ouml;glichkeiten mehr wie der Host. (ist aber nicht ganz
+Fehlerfrei) Ich verwende die letzte Version aus 2010 und beziehe mich
+auch darauf. Aber einiges findet man auch in der neuen 40 wieder.<br>
+<br>
+Um an die f&uuml;rs 3D-Drucken relevanten&nbsp; Funktionen zu
+kommen,
+klickt man oben auf Extrusion , darunter auf das Material (ABS <br>
+oder PLA) und unten dann auf Craft.<br>
+<br>
+Dann hat man jede Menge Kn&ouml;pfe zur verf&uuml;gung. Aber
+nicht
+bange machen lassen... die meisten kann man getrost erst mal ignorieren.<br>
+<br>
+F&uuml;r uns sind erst mal wichtig:<br>
+<br>
+Dimension<br>
+Export<br>
+Limit<br>
+Multiply<br>
+Temperatur<br>
+Speed<br>
+Raft<br>
+Fill<br>
+<br>
+und dann noch:<br>
+<br>
+Bottom<br>
+Carve<br>
+Camber<br>
+Comp<br>
+Preface<br>
+<br>
+Immer noch eine Menge aber halb so wild :)<br>
+<br>
+<br>
+<big style="font-weight: bold;">Dimension</big><br>
+<br>
+Hier stellen wir ein das der Extruder ein Stepper (Schrittmotor) ist
+und wie sich dieser verhalten soll. H&auml;kchen bei Aktivate rein
+und <span style="font-style: italic;">Absolute Extrusion
+Distance</span> an machen.<br>
+Damit das Material nicht jedesmal nachtropft, wenn der Extruder gerade
+nicht druckt, lassen wir ihn das Filament (den Kunststoffdraht) ein
+St&uuml;ck zur&uuml;ck ziehen. Bei der 30 Version kann man da
+ruhig mit
+extremen Werten ran gehen...(da scheint es einen Fehler zu geben) <span
+ style="font-style: italic;">Extruder Retraktion Speed </span>auf
+250 und<span style="font-style: italic;"> Retraktion
+Distance</span>
+auf 50mm. F&uuml;r den Anfang sind das schon mal brauchbare
+Werte...
+wenn das nicht reichen sollte kann man die noch erh&ouml;hen. Aber
+nicht &uuml;ber 350 gehen, sonst verliert der Extrudermotor
+Schritte.<br>
+<br>
+<big style="font-weight: bold;">Export</big><br>
+<br>
+Hier ist es wichtig das man die Kommentare ab stellt (der host kommt
+damit nicht klar) <span style="font-style: italic;">Delete
+All Comments</span>. Alles andere soll uns erst mal nicht
+intressieren.<br>
+<br>
+<big style="font-weight: bold;">Limit</big><br>
+<br>
+Hier kann man die Verfahrgeschwindigkeit der Achsen Limitieren. <br>
+Wichtig denn die Z-Achse darf nicht mit der selben Geschwindikeit
+laufen wie XY. Die w&uuml;rde sich dann verschlucken und Schritte
+verlieren. Also Limit Aktivieren, <span style="font-style: italic;">Maximum
+Initial Feed Rate</span> auf 30 und <span
+ style="font-style: italic;">Maximum Z Feed</span> Rate
+auf 1.<br>
+<br>
+<big style="font-weight: bold;">Multiply</big><br>
+<br>
+Mit dieser Funktion kann man gleich mehrere gleiche Teile auf einmal
+Erstellen lassen. <br>
+Aber man kann die Funktion auch dazu verwenden, das die Teile immer in
+die Mitte vom Tisch gesetzt werden. Funktion aktivieren und <span
+ style="font-style: italic;">Center X</span> und <span
+ style="font-style: italic;">Center Y</span> auf 100
+stellen (das ist etwa die Mitte vom Tisch). Aber <span
+ style="font-style: italic;">Numbers of Colomns</span>
+und <span style="font-style: italic;">Number of Rows</span>
+auf 1 stellen. Alles andere vielleicht sp&auml;ter einmal.<br>
+<br>
+<br>
+<big style="font-weight: bold;">Temperatur</big><br>
+<br>
+Hier wird es etwas mehr. Wir brauchen die Einstellungen die unter
+-Temperatur- stehen.<br>
+<br>
+<span style="font-style: italic;">Da haben wir Base. </span><br>
+Das ist das, was immer als Raft bezeichne wird. Die fette dicke
+Schicht, die zuerst auf den Tisch gedr&uuml;ckt wird, damit die
+Teile
+besser halten sollen (ohne Heizbett). <br>
+<br>
+<span style="font-style: italic;">Dann das Interface</span>.
+<br>
+Das ist eine art Sollbruchstelle damit man die Base sp&auml;ter
+auch
+wieder von dem Teil getrennt bekommt. Diese Schicht ist sp&auml;ter
+d&uuml;nn und leicht zu brechen.<br>
+<br>
+<span style="font-style: italic;">Objekt First Layer</span>.<br>
+Als Layer werden die einzelnen Schichten bezeichnet. Hier bezieht es
+sich auf die 1. Schicht die &uuml;ber dem Interface liegt Oder wenn
+man
+ohne Raft druckt die erste Schicht auf dem Tisch. Wenn man mit dem
+First Layer vern&uuml;nftig umehen kann, kann man recht gut ohne
+Raft
+drucken.Da haben wir einmal First Layer Perimeter Temperatur. <br>
+Ja ferflixt, wird sich so mancher jetzt fragen, was ist denn ein
+Perimeter ? <br>
+Ganz einfach, mit dem Perimeter wird die &Auml;u&szlig;ere
+Schicht des Teils bezeichnet, der Rand von jedem Layer. <br>
+Dann ist da noch First Layer Infill. Das Infill ist die
+F&uuml;llung innerhalb der Perimeter (der
+&auml;u&szlig;eren Linie) <br>
+Next Layer ist alles was danach auf den First layer kommt... fast
+k&ouml;nnte man sagen der Rest.<br>
+Support Layer. Support ist eine feine Sache. Damit wird das
+St&uuml;tzmaterial bezeichnet, damit man an manchen Stellen nicht
+in
+der Luft drucken muss. Der Supported Layer ist somit der erste Layer,
+der auf dem St&uuml;tzmaterial liegt also gest&uuml;tzt wird.<br>
+F&uuml;r den Anfang stellen wir hier aber die Temperaturen alle
+gleich
+ein. Das k&ouml;nnen wir sp&auml;ter immer noch besser
+anpassen.
+F&uuml;r <br>
+<br>
+PLA gehen wir auf ca 200&deg; und f&uuml;r ABS auf 240&deg;.<br>
+<br>
+<big style="font-weight: bold;">Speed</big><br>
+<br>
+Hier kommen wir nun an das Herzst&uuml;ck... fast alle anderen
+Einstellungen beziehen sich Prozentual auf die hier gemachten
+Einstellungen. Und zwar auf die Werte hinter <span
+ style="font-weight: bold;">Feed Rate</span> und hinter
+<span style="font-weight: bold;">Flow Rate</span>
+Setting.<br>
+<br>
+Feed Rate ist die Geschwindigkeit mit der sich die Achsen bewegen
+(au&szlig;er die Z-Achse, die haben wir ja unter Limit schon
+gedrosselt)<br>
+Flow Rate ist die Menge an Material die der Extruder bei der Bewegung
+der Achsen dr&uuml;ckt. Beide Werten k&ouml;nnen
+unabh&auml;ngig von
+einander verstellt werden. &nbsp;<br>
+Was mache denn nun wenn ich mehr Material in mein St&uuml;ck haben
+m&ouml;chte ? <br>
+Da habe ich jetzt 2 M&ouml;glichkeiten, entweder ich lasse die
+Maschine langsamer laufen, oder den Extruder schneller. <br>
+Da unsere Maschinen meist durch den Extruder aus gebremst werden.
+tasten wir uns langsam an die Maximale Geschwindigkeit unseres
+Extruders heran, und bleiben aber dann immer etwas darunter. Denn was
+nutzt mir ein Extruder er immer in seinem Grenzbereich l&auml;uft,
+und
+dann am Schluss, beim letzten Layer (nach vielen Stunden gespannten
+wartens) Aussetzer&nbsp; bekommt und ich alles weg werfen kann ?<br>
+Ich denke, bei einer vern&uuml;nftigen PEEK Spitze (Heaterbarrel)
+kann
+man ohne weiteres bei den ersten Versuchen mit Feed Rrate 20/Flow Rate
+20 ansetzen . Bei PFTE(Teflon) Extrudern macht das bitte nicht, da
+setzt mit 10/10 an. Denn sonst habt ihr wohl m&ouml;glich die
+Messingspitze auf dem Tisch liegen, weil sie unten raus gekommen ist.<br>
+<br>
+Fast alle anderen Einstellungen die irgendwas mit
+Verfahrgeschwindigkeit oder Flow Rate zu tun haben beziehen sich immer
+auf <br>
+diese beiden Werte. Wenn da dann <span style="font-style: italic;">(Ratio)</span>
+hinter steht und ein Wert von z.B. 0.5, sind das 50% von diesen
+Einstellungen hier <br>
+bei Speed.<br>
+Hier taucht auch wieder der vorhin schon mal erw&auml;hnte
+Perimeter auf... wie war das noch ? Richtig, die Au&szlig;enlinie .
+<br>
+Dann wieder unsere beiden angaben (Primeter) Feed Rate und (Perimeter)
+Flow Rate. Aber diesesmal bezogen auf den Perimeter und mit Ratio. Also
+was man hier eistellt sind Prozent von den beiden Hauptangaben <span
+ style="font-style: italic;">Feed Rate</span> und <span
+ style="font-style: italic;">Flow Rate</span>
+von vorhin. Setzen wir sie mal beide auf 0.7. Lassen also den Extruder
+und auch die Achsen mit 70% der Geschwindigkeit laufen. Dadurch werden
+die Au&szlig;enfl&auml;chen nachher sch&ouml;ner.
+Sp&auml;ter kann man
+die Flowrate vielleicht noch ein wenig anheben wenn es sein
+mu&szlig;.
+Das entscheiden wir aber nach dem ersten Testdruck.<br>
+<br>
+<br>
+<big style="font-weight: bold;">Raft</big><br>
+<br>
+Den Bgriff hatten wir weiter oben schon mal. Das war diese Schicht, die
+dazu dient das Teil auf dem Tisch besser ans halten zu bekommen. Wer
+jetzt auf die Idee kommt, ich drucke ohne Raft, dann deaktiviere ich
+das doch, der irrt. denn hier sind noch andere Funktionen drinn, die
+wir noch brauchen. <br>
+<br>
+Gehen wir mal davon aus, das wir auf BlueTape PLA drucken, dann
+k&ouml;nnen wir getrost ohne Raft arbeiten. <br>
+Das Selbe gilt f&uuml;r ABS wenn wir eine
+bezeizte&nbsp;Arbeitsfl&auml;che (im Englischen Headbed) haben
+und
+diese mit Kaptonband abgeklebt ist.<br>
+<br>
+Also stellen wir Base Layer(integer) und Interface Layer(integer) beide
+auf 0, dann sind beide abgeschaltet. So haben wir was wir wollen, und
+k&ouml;nne die Funktionen unter -<span
+ style="font-style: italic;">Objekt First Layer</span>-&nbsp;
+und -<span style="font-style: italic;">Support</span>-
+weiterhin nutzen.<br>
+<br>
+Wenn wir ohne Raft drucken m&uuml;ssen wir dem ersten Layer(Objekt
+First Layer) besondere Aufmerksamkeit widmen, da er ja unser <br>
+Raft ersetzen mu&szlig; ! &nbsp;Das macht man am besten, indem
+man den
+ersten Layer m&ouml;glichst langsam und mit etwas mehr Material
+druckt
+als es eigentlich n&ouml;tig ist. Zus&auml;tzlich geben wir dem
+Perimeter noch etwas mehr Material. Wenn wir hier das richtige
+Ma&szlig; finden, und der <br>
+Abstand der D&uuml;se zum Tisch richtig stimmt, dann h&auml;lt
+das auch ! <br>
+<span style="font-weight: bold;"><br>
+Wichtig ist der Abstand zum Tisch</span>.<br>
+Wenn wir zu nah am Tisch sind, kann es sein das der Extruder
+durchrutscht, weil das Material nicht mehr aus der D&uuml;se raus
+kann.
+<br>
+Sind wir zu weit vom Tisch, wird der Strang nicht richtig auf die
+Fl&auml;che gedr&uuml;ckt und h&auml;lt nicht. <br>
+Im Z-Endschalter auf Null stehend sollte gerade noch ein St&uuml;ck
+Papier zwischen Tisch und (sauberer) D&uuml;se passen. Dann
+m&uuml;&szlig;te es eigendlich stimmen. <br>
+<br>
+Ansonsten kann man mit der Funktion Bottom noch etwas nachhelfen indem
+man dort den Wert f&uuml;r Altitude um 0.1 mm anhebt. Dadurch geht
+die
+D&uuml;se beim 1. Layer um 0,1 mm h&ouml;her.
+
+(Weiter später)
+
+--[[User:Stoffel15|Stoffel15]] 17:15, 15 May 2011 (UTC)
+
+[[Category:3D model manufacturing software/de]]

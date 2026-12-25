@@ -1,0 +1,166 @@
+{{Development
+|name = P2F
+|status = working
+|image = Frame_zy_cross.jpg
+|description = Mendel variation made in China
+|license =
+|author = voicevon
+|reprap = Prusa
+|cadModel =
+|url = [http://www.yesrap.com YesRap]
+|categories = [[:Category:Mendel Variations|Mendel Variations]] [[Category:Mendel Variations]], [[:Category:Cartesian-XZ-head|XZ-head]] [[Category:Cartesian-XZ-head]], [[:Category:LaserCut|Laser Cut]] [[Category:LaserCut]]
+}}
+
+[[File:yesrap_pm25.jpg|right|200]]
+'''[[YesRap]] P2F is a completely redesigned 3D printer, based on concepts from [[Prusa i3]], [[MendelMax]], [[Ultimaker]], [http://www.3ders.org/articles/20120610-open-rail-an-open-source-universal-linear-rail-system.html Open Rail], etc. Thank all of them!'''
+
+= Overview =
+P2F is a 3D printer designed by YesRap in China. The main frame is constructed using [http://en.wikipedia.org/wiki/Laser_cutting laser cut] plywood. The linear bearing system, based on Open Rail and [http://makerslide.com/ MakerSlide], is also completely redesigned using laser cut steel plates, bent and mounted on plywood frame. The expected initial public release is March 15, 2013.
+
+= Main Improvements =
+# Mostly preassembled -------- Easy and fast assembly, about 5 hours for inexperienced user from opening of package to printing.
+# Plywood reinforced by aluminum profile  -------- strong, light weight and easy assembly.
+# Mostly maintenance free ------- no need for lubricant.
+# Replaceable extruder nozzle ------- less headache for clogged nozzle plus also easily switchable nozzle sizes.
+# Light weight -------- 6.5kg, lower shipping cost.
+# High speed ----------- travel = 300mm/s   print = 200mm/s.
+# Redesigned open rail  ------- all benefits from open rail design, plus ???
+# Low noise ------------  ??db
+
+= Parts List =
+== Electrical Parts ==
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | Part
+! scope="col" class="unsortable" | Picture
+|-
+| 1  || [[Sanguinololu]] 1.3A with ATmega1284P + USB or Bluetooth ||  |
+|-
+| 1  || Standard SD Card Slot ||  |
+|-
+| 1  || [[A4988]] Stepper Motor Driver ||  |
+|-
+| 1  || DC Power Supply 350W 12V 29A ||  |
+|-
+| 1  || [[Heated Bed]] with LED and Temperature Sensor ||  |
+|}
+
+== Mechanical Parts ==
+
+=== Plywood Parts List ===
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | Part
+! scope="col" class="unsortable" | Picture
+|-
+| 1  || FrameY || [[File:frame_Y.jpg|200px|right]] |
+|-
+| 1  || FrameZ || [[File:frame_Z]] |
+|-
+| 2  || Frame_Back side || [[File:frame_side]] |
+|-
+| 2  || Frame_Bottom side || [[File:frame_bottom]] |
+|-
+| 1  || Frame_Top || [[File:frame_top]] |
+|}
+
+=== Steel Parts List ===
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | Part
+! scope="col" class="unsortable" | Picture
+|-
+| 1  || FrameX ||  |
+|}
+
+=== Aluminum Parts List ===
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | Part
+! scope="col" class="unsortable" | Picture
+|-
+| 1  || Motor Y Mount ||  |
+|-
+| 6  || YesRail(R) ||  |
+|}
+
+
+== Additional Parts List ===
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | Part
+! scope="col" class="unsortable" | Picture
+|-
+| 1  || Extruder ||  |
+|-
+| 1  || Hot End ||  |
+|-
+| 1  || Borosilicate Glass ||  |
+|-
+| 1  || [http://reprap.org/wiki/LulzBot/Budaschnozzle BudaschNozzle] V1.1 ||  |
+|}
+==Assembly Procedure==
+Frame setup
+Z-motor
+z rods
+z_belt
+extruder
+Bowden
+bed
+electronics
+wires
+
+===Main Frame===
+{| class="wikitable sortable" border="1"
+! scope="col" | Order
+! scope="col" | todo
+! scope="col" class="unsortable" | Picture
+|-
+| 1  || cross frame_Z and frame_Y || [[File:Frame_zy_cross.jpg|100px]] |
+|-
+| 2  || insert two back side  ||  [[File:add_back_side.jpg]]|
+
+|}
+
+===Bottom Frame===
+{| class="wikitable sortable" border="1"
+! scope="col" | Order
+! scope="col" | todo
+! scope="col" class="unsortable" | Picture
+|-
+| 1  || Mount Y motor ||  |
+|-
+| 2  || Mount Y-home sensor  ||  |
+|-
+| 3  || Mount Y-home sensor  ||  |
+|-
+| 4  || Mount AC power socket to left bottom   ||  |
+|-
+| 5  || join two bottom peaces and Y-motor  ||  |
+|-
+| 6  || join two bottom frame to main frame  ||  |
+
+|}
+
+
+===Mount YesRail ===
+use m3*25 screw, 
+{| class="wikitable sortable" border="1"
+! scope="col" | Order
+! scope="col" | todo
+! scope="col" class="unsortable" | Picture
+|-
+| 1  || Mount YesRaail on Y ||  |
+|-
+| 2  || Mount YesRail on Z  ||  |
+|-
+|}
+
+= Links =
+[http://www.yesrap.com] YesRap's home page.
+
+[http://yesrap.taobao.com/] YesRap's taobao (equivalent to eBay) page.
+
+[http://v.youku.com/v_show/id_XNTE0NDI1NDIw.html] A video showing the printer printing using ABS.
+
+[http://photo.163.com/[email removed]/#m=2&aid=252465224&pid=8160856113] Photo gallery.

@@ -1,0 +1,57 @@
+{{Development
+|name = LISA Simpson
+|status = experimental
+<!-- |image = --> 
+|description = Delta Printer
+|license = [[GPL]]
+|author = Nicholas.seward
+|reprap = [[RepRap Morgan]], [[Rostock]], [[Delta]]
+|categories = {{tag|Delta}}, {{tag|RepRap machines}}
+|cadModel  = [https://github.com/NicholasSeward/ConceptFORGE/tree/master/LISA%20Simpson Github]
+|url = [http://conceptforge.org/ ConceptForge.org]
+}}
+
+LISA Simpson is a experimental [[Wikipedia:Delta_robot|delta robot]] 3D printer prototype, built in 2013 by [[User:nicholas.seward|Nicholas Seward]] (and his students) in Hot Springs, Arkansas, USA.  Simpson is named after George Gaylord Simpson who came up with the idea of Quantum Evolution, the theory that evolution can happen in abrupt burst. The name signifies that this is a quick divergence from other existing designs. 
+
+
+== Design Goals ==
+
+== Specifications == 
+
+== Videos ==
+
+<videoflash>T9ArP3Ies8k</videoflash>
+
+<videoflash>EMiPkpDFzuQ</videoflash>
+
+<videoflash>BM8me-aC3dM</videoflash>
+
+<videoflash>N7XVxtgHHhY</videoflash>
+
+== Bill of Materials ==
+
+The STLs are available on [https://github.com/NicholasSeward/ConceptFORGE/tree/master/LISA%20Simpson Github] as is the [https://github.com/NicholasSeward/ConceptFORGE/blob/master/LISA%20Simpson/BOM.csv Bill of Materials]. 
+
+== Firmware ==
+
+Your choice.  Currently gcode is transformed using a [https://github.com/NicholasSeward/ConceptFORGE/tree/master/LISA%20Simpson/GCODE%20PREPROCESSOR gcode preprocessor] and then sent to LISA Simpson.  I use [http://www.repetier.com/download/ Repetier] for machine control.
+
+== Software ==
+
+== Assembly ==
+
+== Homing ==
+
+Push the arms to the top. :-)
+
+== RepRapNess ==
+
+== Future Developments ==
+
+== Links ==
+
+1. [http://www.youtube.com/user/nickseward/videos Nicholas Seward's Youtube Channel]
+
+2. [https://github.com/NicholasSeward/ConceptFORGE/tree/master/LISA%20Simpson Github Repository]
+
+3. [http://forums.reprap.org/read.php?178,267835 RepRap forums: LISA Simpson discussion]

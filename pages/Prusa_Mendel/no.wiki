@@ -1,0 +1,189 @@
+WIP!!!
+UNDER ARBEID! Bidra gjerne!
+
+== Dette er et forsøk på å lage en norsk oversikt over nødvendige deler til Prusa Mendel og hvor (i Norge) de kan kjøpes ==
+
+{{Languages|Prusa Mendel}}
+
+__TOC__
+
+== Deleliste ==
+
+=== Printede Plastdeler ===
+Disse skaffer du på [http://www.reprap.no/forum/viewforum.php?f=8 forumet].
+=== Vitaminer / Jernvare / Deler som ikke kan printes ===
+
+'''Noter at noen tilleggsdeler som trengs til ekstruderdelen ikke er tatt med her. Noen er, noen ikke.'''
+
+Det virker som om de fleste butikker ikke fører M3 størrelser løst, det kan derfor lønne seg å kjøpe et sortimentsett. Problemet med disse er at butikkene sjeldent gidder å fortelle hvor mange av hver som inngår :(
+
+--[[User:Jamesb|Jamesb]] 17:09, 16 May 2012 (UTC) har kjøpt [http://www.clasohlson.com/no/Skrue--og-muttersett/Pr407042000 dette sortimentsett fra Clas] som inneholder bl.a.
+*55 M3x10 maskinskruer (ikke sekskantskruer)
+*45 M3x15 maskinskruer (ikke sekskantskruer)
+*30 M3x20 maskinskruer (ikke sekskantskruer)
+*ingen M3x25
+*"nok" M4x10
+*"nok" M4x15
+*"nok" M4x25
+*++
+
+{| class="wikitable sortable" border="1"
+|+Nødvendig jernvare
+|-
+! scope="col" | Antall
+! scope="col" | Deler
+! scope="col" | Kommentar
+! scope="col" | Leverandører
+|-
+| 83 || M8 mutter (sekskantmutter) || Kjøp 100 for å være på den sikre siden. ||
+* [http://www.biltema.no/no/Bygg/Festeelementer/Mutter/El-og-Blankforsinket/Mutter-19903/ Biltema 100 pakk varenummer 19840 ]
+*[http://www.biltema.no/no/Bygg/Festeelementer/Mutter/Varmforsinket-galvanisert/Mutter-870093/ Biltema 100 pakk varenummer 870100]
+
+|-
+| 93 || M8 skiver || Kjøp 100 for å være på den sikre siden. ||
+*[http://www.biltema.no/no/Bygg/Festeelementer/Skive/El-og-Blankforsinket/Planskive-rund-19570/ Biltema 100 pakk elforsinket varenummer 19884 '''tror jeg!'''] Hadde vært fint om Biltema kalte de M8 osv.
+
+|-
+| 6 || M8×30 store skiver ''mudguard / fender / penny washer'' || ||
+*[http://www.biltema.no/no/Bygg/Festeelementer/Skive/Rustfritt-stal-og-Syrebestandig-A4/Planskive-rustfri-19108/ Biltema ti-pakk varenummer 19182 er 8,4x40, er disse for store utvendig?]
+|-
+| 2 || M4×20 bolt/maskinskrue/sekskantskrue || For å feste ekstruderen. ||
+*[http://www.biltema.no/no/Bygg/Festeelementer/Skrue-og-Bolt/El-og-Blankforsinket/6-kantskrue-19792/ Biltema varenummer 19781 25-pakk men billig]
+|-
+| 2 || M4 mutter || For å feste ekstruderen. || 
+*[http://www.biltema.no/no/Bygg/Festeelementer/Mutter/El-og-Blankforsinket/Mutter-19903/ Biltema varenummer 19891 25-pakk men billig]
+|-
+| 2 || M4 skiver || For å feste ekstruderen. ||
+*[http://www.biltema.no/no/Bygg/Festeelementer/Skive/El-og-Blankforsinket/Planskive-rund-19875/ Biltema 100 pakk elforsinket varenummer 19871 '''tror jeg!''']
+|-
+| 22 || M3×10 bolt/maskinskrue/sekskantskrue || Veldig små ||
+*ikke på Biltema?
+*ikke på Clas?
+|-
+| 16 || M3×25 bolt/maskinskrue/sekskantskrue || Eller åtte M3×25 bolt pluss åtte M3x20 bolter. ''Or eight M3×25 bolt plus eight M3x20 bolts.  The M3x25 bolts are too long for the recent Prusa z-motor-holder and rod-clamp, and also for the Z motor couplings. See Section 8, steps 4 and 13 for details.''||
+*[http://www.clasohlson.no/Product/Product.aspx?id=164589945 er noen av disse riktig?]
+*ikke på Biltema?
+*ikke på Clas?
+|-
+| 4 || M3×40 bolt/maskinskrue/sekskantskrue ||  ||
+http://www.biltema.no/no/Bygg/Festeelementer/Skrue-og-Bolt/El-og-Blankforsinket/Boksskrue-10-stk-87758/
+|-
+| 70 || M3 skive|| ||
+|-
+| 40 || M3 mutter eller låsmutter || 8 optionally locknut / stop nut / nyloc||
+|-
+| 2 || M3 grub screw / set screw || Fastener || M3x8 seems about ideal but anything 6mm or longer should do. If these are hard to get, additional M3×10 bolts will do the job instead.
+|-
+|5? || lm8uu bærelager || Istedenfor printede plastlager||
+* [http://3dnor.no/shop/index.php?main_page=product_info&cPath=2_3&products_id=12 3DNor]
+|-
+| 3 || 608 hjullager (roller skate / inline skate / skateboard bærelager)|| Spør bare etter ''hjullager'' på skatebutikken.||
+* [http://www.biltema.no/no/Bil---MC/Laste-og-Trekke/Tilhenger/Reservedeler/Kulelager-41400/ Biltema varenummer 41450 eller 41451 (eller 41452)]
+|-
+| 4 || fjær fra kulepenn || Skal passe på M3 bolt. Fjær fra kulepenner er billige og lettilgjengelige. De er ca. 25mm lange ukomprimerte og ca.10mm sammenpresset. ||
+* Jobben.
+* Skrivebordet.
+|-
+| 1 || 225mm×225mm print top plate || Thick Sheet ||
+|-
+| 1 || 840mm×5mm T5 pitch timing belt || Belt || Y axis
+|-
+| 1 || 900mm×5mm T5 pitch timing belt || Belt || X axis
+|-
+| 5 || NEMA 17 bipolar steppermotor || Disse bør ha minst 20mm aksling. Minst en av motorene må ha holdemoment på minst 40Ncm.
+|-
+| 50 || buntebånd || Om du har tenkt å gjøre mye feil velg noen som kan åpnes igjen eller som er så billige at du kan klippe og kaste. ||
+*[http://www.biltema.no/no/Bil---MC/Bil-tilbehor/Bilelektrisk/Kabelklemmer-og-spennband/Bunteband-100-stk-35240/ Biltema har flere forskjellige buntebåndsett]
+*[http://www.clasohlson.no/Product/Category.aspx?id=164109511&_path=251882;85177594;164109381;164109511 Clas Ohlson har flere forskjellige buntebåndsett]
+|-
+| 1 || [[Wade's Geared Extruder]] || || for 1.75mm filament [[RepRap Universal Mini Extruder]]; or any other compatible extruder for either
+|-
+| 1 || Electronics + endstops || This can be [[RAMPS]], [[Sanguinololu]], [[Generation 6 Electronics|Gen6]], [[Generation 7 Electronics|Gen7]], [[Generation 3 Electronics|Gen3]], or any [[Alternative Electronics | other Mendel compatible electronics]]. Endstops are either optical switches or microswitches (Recommended), and you need three, one for each of the X, Y, Z axes.||
+*[http://xyzprinters.com/electronics/146-prusa-all-you-need-electronics-kit.html RAMPS sett med motorer.] OBS! Nederland
+*[http://xyzprinters.com/electronics/148-prusa-make-it-red-kit.html Sanguinololu sett med motorer.]
+|}
+
+=== Stenger ===
+*[http://www.norskstaal.no/ Norsk Stål kan ha glatte stenger?]
+*[http://www.reodors.no/index.php?main_page=product_info&cPath=10087&products_id=10808 Reodors har akselstål i halvmetre.]
+{| class="wikitable sortable" border="1"
+|+Nødvendige stenger
+|-
+! scope="col" | Antall
+! scope="col" | Deler
+! scope="col" | Kommentar
+! scope="col" | Leverandører
+|-
+| 6 || M8×370mm || Gjengestang || 3 per side <br><br> Note:Gjengestengene kan kuttes fra lengre gjengestenger. Se kappelisten under.
+|-
+| 4 || M8×294mm || Gjengestang || Foran og bak
+|-
+| 3 || M8×440mm || Gjengestang || Top og bunn
+|-
+| 2 || M8×210mm || Gjengestang || Z-akse mateskrue (Om du har kjøpt Prusa sett av moen i Norge så er det stor sjans for at man trenger lengre stang her. 280mm er da et minimum men den KAN være opptil 400mm om man har lange føtter på vertexene. Det anbefales å kjøpe en rustfri gjengestang til dette og da prøv å finn ei som er så rett og fin som mulig.
+|-
+| 1 || M8×50mm || Gjengestang || Eller M8x30 eller lengre bolt for X idler. Vær oppmerksom på at hvis skruen/bolten er for lang så kan det hende at gjengelengden ikke blir lang nok. Gjelder selvfølgelig ikke gjengestang.
+|-
+| 2 || 8mm×420mm || Slett metallstang || X-bar <br><br> Note: 304 rustfritt stål, A2 verktøystål, eller O1 verktøystål (Sølvstål) foreslås for de glatte stengene som glidelagerne skal gå mot. Disse stengene vil være med på å forhindre rust og for mye friksjon og er generelt rettere en andre typer stenger. Aluminium anbefales IKKE. Stengene bør settes inn med olje med jevne mellomrom for å forhindre rust og friksjon. Dette gjelder særlig O1 eller sølvstålstenger.
+|-
+| 2 || 8mm×406mm || Glatt stang || Y-bar
+|-
+| 2 || 8mm×350mm || Glatt stang || Z-bar
+|}
+
+{| class="wikitable sortable" border="1"
+|+Optional
+|-
+! scope="col" | Quantity
+! scope="col" | Description
+! scope="col" | Type
+! scope="col" class="unsortable" | Comments
+|-
+| 3 || 30mm×10mm Optoflags || Thin Sheet || if using opto endstops
+|-
+| 2 || 8mm ID spring || Spring || to eliminate backlash in the z axis
+|-
+| 1 || object with precisely 290mm length || || for frame alignment
+|-
+| 1 || object with precisely 234mm length || || for frame alignment
+|}
+
+Note: You can combine the latter two by having a piece of thick sheet with dimensions 290mm×234mm. Make sure to mark which side is which.
+
+Threaded Rod Cut Order (when cutting from 1m lengths):
+  Required: 6x1m Long 8mm Threaded Rods (or 5x1m pieces + 1x50cm piece)
+  
+  Rod 1: 370mm, 370mm, 210mm, ~50mm (The last piece will end up somewhat shorter than 50mm. )
+  Rod 2: 370mm, 370mm, 210mm, ~50mm ( Use it for your idler. Alternatively, an M8x30 or     )
+  Rod 3: 370mm, 294mm, 294mm, ~42mm ( longer bolt can be used.                              )
+  Rod 4: 370mm, 294mm, 294mm, ~42mm (Also, a piece of M8x20 threaded rod can be used        )
+  Rod 5: 440mm, 440mm, ~120mm       ( for the wade's/greg's extruder idler.                 )
+  Rod 6: 440mm
+
+Smooth Rod Cut Order (when cutting from 1m lengths):
+  Required: 3x1m Long 8mm Smooth Stainless Steel Rod 
+  
+  Rod 1: 420mm, 420mm 
+  Rod 2: 406mm, 406mm
+  Rod 3: 350mm, 350mm
+The Prusa Mendel uses the 4 drivers in the standard Mendel electronics package to drive 5 motors by using two steppers wired in parallel to one driver [http://blog.reprap.org/2010/10/story-of-simpler-mendel-y-and-z-axes.html].
+br
+
+==Norske (nett)butikker==
+
+*[http://3dnor.no/shop 3dnor]
+*[http://robonor.no robonor] Arduino
+
+Vitaminer
+*[http://biltema.no biltema]
+*[http://clasohlson.no clas ohlson]
+*[http://jula.no jula]
+*[http://www.norskstaal.no/ norsk stål] glatte stålstenger?
+*[http://www.reodors.no reodors] akselstål
+*[http://www.aratron.no/ aratron] belter og trinser og sånn
+*[http://www.astrup.no/id/58 Astrup] glatte stenger? alu extrusions?
+*Din lokale tre- eller jernvarebutikk skal kunne bestille stenger fra [http://www.hubert.no/index.html Hübert] (gjelder sør- og østlandet)
+
+
+
+[[Category:Prusa Mendel/no| ]]

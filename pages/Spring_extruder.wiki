@@ -1,0 +1,12 @@
+{{Development
+|status = experimental
+|description = A experimental extruder designed to be flexible against ooze blocking extruder path 
+|categories = {{tag|Extruders}}, {{tag|Hot End‎}}
+}}
+<flickr>4423627754</flickr>
+Since Casainho prints had blobs and springs, sometimes the extruder nozzle was going against them and causing problems, like changing the nozzle position and make displacement on XY axis. I decided to try make a kind of flexible extruder, using springs.
+
+It works perfectly! If there is something in the path of extruder, it simples goes over some side or go up, then the springs returns back the extruder to the same place, which means prints continues after as if nothing did happen :-)
+
+* [http://forums.reprap.org/read.php?70,37962 Forum message with more info];
+* [http://casainho-emcrepstrap.blogspot.com/2010/03/flexible-extruder-and-reprap-mendel.html Link to Casainho first experimental build].

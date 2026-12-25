@@ -1,0 +1,99 @@
+{{Languages|Community portal}}
+{{Portal Header/ja}}
+
+
+{{RepRapWiki Meta Header/ja}}
+
+<div style="border-bottom:1px solid #DDD; border-right:1px solid #DDD; margin-right:-1px;">
+<div style="border:1px solid #AAA; background-color:#FFFFFF; padding-left:6px;">
+<div style="float:right; background-color:#F7F7F7; padding:10px; padding-right:20px; border-left:1px solid #CCC; border-bottom:1px solid #DDD; border-right:1px solid #DDD; border-top:1px solid #FAFAFA; margin-left:50px;">
+<div style="font-size:90%; text-align:center;">'''Contents'''</div>
+<div style="text-align:left;">
+[[#コミュニティへの参加|1 コミュニティへの参加]]<br />
+[[#協力|2 協力]]<br />
+[[#ブログと参考資料|3 ブログと参考資料]]
+</div></div>
+<h1 style="margin-top:.1em; padding-left:5px; text-align:left; margin-bottom:.2em; border-bottom:0; font-weight:bold;">
+コミュニティポータル
+</h1>
+<div style="font-size:120%; margin-bottom:10px; text-align:left; padding-right:5%; line-height:150%; color:#222; padding-left:5px;">コミュニティーポータルへようこそ。ここは、RepRapプロジェクトにどのような変化が起こっているかを見つける場所です。RepRappersの仲間と連絡を取り合って、どのようなタスクが完了されるべきなのかを知ったり、最新のイベントや行われているアクティビティをRepRapの世界にシェアしましょう。
+</div><div style="clear:both;"></div></div></div>
+__NOTOC__
+
+== コミュニティへの参加 ==
+コミュニケーションの手段として、私たちは様々な手段を用意しています。好きなものを選びましょう。
+
+==== RepRap Wikiのアカウントの取得方法 ====
+現時点では、新しいRepRap Wikiのアカウントを取得するには、管理人に手動でのセットアップを依頼する必要があります。このWikiではスパムによる問題を抱えていたことがあり、これがアカウントの取得に一時的に制限が掛かってしまっている原因となっています。スパムの問題は現在も続いており、私たちはそれに対する対応を微調整している段階にあります。対策ができるまでお待ちください。
+
+新しいRepRap Wikiアカウントの取得方法の説明については、こちらのRepRapフォーラムの投稿 (英語) をご覧ください: [http://forums.reprap.org/read.php?1,641102 How to get a new RepRap wiki account] (RepRap Wikiアカウントの取得方法について)
+
+==== フォーラム ====
+
+'''[http://forums.reprap.org/ RepRap コミュニティフォーラム]''' では、現在のRepRapコミュニティイベントのたくさんの情報が共有されています。世界中のRepRapperたちと知り合い、協力をするのに適した場所です。フォーラムとIRCにはある程度の無駄が見られますが、いい具合にまとまっているようです。
+
+==== メーリングリスト ====
+
+RepRap では、誰でも参加できる2つのメーリングリストをホスティングしています。'''[http://reprap.org/mailman/listinfo/reprap-users reprap-users]'''、'''[http://reprap.org/mailman/listinfo/reprap-dev reprap-dev]'''.
+
+より詳しい情報や背景については、[[Mailing Lists|メーリングリスト]]をご参照ください。
+
+==== IRC ====
+
+'''freenodeでの''' IRC(インターネットリレーチャット) '''チャンネル [irc://chat.freenode.net/#reprap #RepRap]''' はたくさんのRepRapperが集まるとてもアクティブなコミュニティです。とても詳細なヘルプが必要な場合や、他のRepRapperと関わりを持ちたい場合などに便利な場所です。
+
+IRCに慣れていない場合には、Webブラウザを使って参加することもできます。http://webchat.freenode.net/?channels=reprap にアクセスして、チャンネルに参加しましょう。IRCでは、断片的情報を収集している ''kthx'' という bot をホストしています: http://bot.kthx.nl/bot/factoid
+
+特定の国ごとのチャンネルの情報など、IRCについてのより詳細な情報は [[IRC | こちらをご参照ください]]。
+
+==== ローカルユーザーグループ と Hackerspaces ====
+
+新しいRepRapperにとって興味深い情報は、[http://forums.reprap.org/index.php?19 RepRap ユーザーグループ (RUG) フォーラム] から集めることができます。ここでは、RepRapperのローカルハブを提供しています。RepRapをつくるにあたって、ローカルなヘルプが必要な場合、[http://forums.reprap.org/index.php?19 RUG フォーラム] または [http://hackerspaces.org/wiki/List_of_Hacker_Spaces Hackerspace] がスタート地点として、大きく役に立つでしょう。
+
+また、いくつかのRUGにおいては、[[:Category:RUG|RUG Wiki ページ]] も利用可能です。しかし、これらのほとんどは不完全なページとなっています。
+
+== 協力 ==
+: ''メイン: [[RepRap help|RepRap ヘルプ]]''
+=== 開発 ===
+RepRapプロジェクトはコミュニティによって運営されているプロジェクトです。したがって、プロジェクトを支援するのは、新しい拡張機能をつくったり、ブログを書いたり、[[:Category:Development|開発カタログ]] に投稿したりするくらい単純なことでも構いません。
+
+公式ソフトウェアやハードウェアのソースは [http://sourceforge.net/projects/reprap/develop/ RepRap Sourceforge SVN] に保存されています。パッチへの協力や、バグ報告を行いたい場合には、[http://sourceforge.net/tracker/?group_id=159590 Sourceforge の問題トラッカー] をご利用ください。一般的に問題トラッカーの方が、あなたのパッチを適用させやすく、より早いルートですが、どうしても誰かに依頼しなければならないという場合などには、[[User:AdrianBowyer|Adrian]] と直接連絡を取ってください。(英語)
+
+=== ドキュメンテーション ===
+現実に向き合ってみましょう。このWikiのドキュメンテーションは不完全なものであり、あなたは既にいくつかの修正案を持っていることでしょう。そうであれば、すぐにやりましょう！このWikiは、基本的にはオープンに編集ができます。(アカウントの取得方法は[http://forums.reprap.org/read.php?1,641102 フォーラムのこの投稿] をご覧ください) もしトラブルを抱えていたり、ページの編集方法がいまいちわからないという場合には、[[RepRap help|ヘルプページ]] をご覧ください。(ただ、このページも少しひどいものです... 循環問題を抱えているようですね...)
+
+RepRapドキュメンテーションのより詳細な情報や、完了させる必要のあるタスクについては、[[Wiki Administration|Wiki 管理]] ポータルから確認できます。
+
+RepRap Wiki上で [[Collaborative Publications|共同開発]] を行うことに興味を持つ人もいることでしょう。ただ、現在興味を持っている人を探すことは、IRCやフォーラムで行う方が良いでしょう。
+
+特に、デザインをシンプルに改善し、ドキュメントにより詳細な情報を追加し、13歳くらいの子どもでも RepRap をつくることができるようになるのであれば、それは多くの人にとって素晴らしいことと言えるでしょう。[[education|教育]]
+
+=== 寄付 ===
+あなたの経済的貢献は、RepRap開発チームにとって様々な面で援助となります。私たちは寄付金をうまく活用するよう、常に努力しています。新しいツールやモーター、より精密に調整されたエクストルーダーに投資をすることもありますが、私たちはあなたの寄付がメーカーコミュニティの効率的な成長へと繋がることを保証致します。つまるところ、あなたの寄付は私たちの進歩を助け、現在よりももっと素晴らしいプリンターが開発されることへと繋がります。
+* [http://sourceforge.net/donate/index.php?group_id=159590 RepRap 寄付ページ]
+* [http://www.cafepress.ca/reprap RepRap CafePress Shop] マグカップやオリジナルTシャツを販売しています
+
+<span id="Guidelines">
+
+== ブログと参考資料 ==
+
+=== RepRapperのブログ ===
+* [http://blog.reprap.org/ Core Team Blog ] - RepRap コアチームによる公式ブログです
+* [http://builders.reprap.org/ Builders Blog ] - RepRap コミュニティ向けの2つ目のRepRapブログです
+* [[Builders/Links_and_Blogs|Links and Blogs]] -  RepRapに直接つながる、あるいはRepRapperにとって興味深い内容を取り扱っている、様々なブログやWebサイトへのリンク集です
+
+=== 協力者 ===
+* [[Admin|管理人]]がいる間は、私たちは誰かを特別扱いするようなことはしません。これはつまり、このWikiやプロジェクト自体に貢献をして頂ける人は全員協力者であるということを意味します。彼らのアクティビティは、[[Special:ActiveUsers|こちら]]からご覧いただけます。
+
+=== その他の参考資料 ===
+
+* [[MediaMain|RepRap の報道内容]]
+* [[RelatedSites|関連サイト]]
+* [[Builders/Links and Blogs|開発者たちのサイトやブログへのリンク]]
+* [[DeveloperBookshelf|Developer Bookshelf]] (開発者の本棚) - このプロジェクトにおける、初期の開発状況をまとめた電子書籍の数々です。現在はRepRapのコア開発者による、様々なブログの投稿により構成されています。
+* [http://reprap.development-tracker.info RepRap Development Tracker] (RepRap 開発トラッカー) - GitHubやThingiverse、またこのWikiなど、多くのWebサイトで掲載されている3Dプリント技術開発事項のレジストリとなることを目的として作られた外部Webアプリケーションです
+* [https://www.reddit.com/r/reprap /r/RepRap] - RepRap のサブレディット
+* [http://8ch.net/reprap/ 8ch.net/reprap/] - 8chanの関連板
+
+
+[[Category:Community/ja| ]]

@@ -1,0 +1,72 @@
+{{Template:Mendel Documentation Header|Mechanical Construction}}
+
+= Overview =
+3D parts files are generally split into two different categories depending on the application used to edit/create them.  The two categories are either A) CAD files or B) 3D Modelling (or surface) files.  
+
+CAD files represent a part as the sum of multiple 3d objects that can be moved and/or manipulated so changes to the part can be made easily.  
+
+3D modelling files are represented using a surface mesh which upon which special effects can be applied.  These files are generally used for computer animation and artistic purposes.  They do not lend themselves to changes easily.
+
+
+The official 3d files for Mendel are stored on sourceforge under the project name 'reprap'.  To download all of them on a linux box, type in the following at the command line:
+
+ svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/
+
+= Parameterized Mendel =
+[[User:Timschmidt|Tim Shmidt]] took the files on the sourceforge repository and rewrote them using openSCAD.  He made them parameterized so you can adjust/tweak them.  It appears this project is stagnant/dead as there were a handful of commits in Sept 2010 but nothing has been done with this since.
+
+The code for the parameterized version of Mendel is hosted on Github at http://github.com/timschmidt/parameterized-mendel
+
+= Static Mendel  =
+
+The model is available in the following formats:
+
+== Wedge ==
+The CAD files for the wedge frame used in Mendel.
+=== Solid Edge ===
+
+''Please note this is not the same as Solid Works!''
+
+Available in Version 20, academic licence
+
+All part files for the cartesian robot are available under 'cartesian-robot-m4' [https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models here]. You will need to download the whole of 'cartesian-robot-m4', then search for the _SOLIDEDGE_README.txt for further instructions on opening the general assembly.
+
+WARNING: some assemblies have been tainted by a careless user and many parts reference a folder in \\campus\files\MechEng\Research\General\AB\AB-0001
+Manually repairing the SVN is time consuming and not reccomended at this time
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models Mendel in Solid Edge Format]
+
+=== AOI ===
+
+[http://www.artofillusion.org/ AOI] is a free, open-source solid modelling package. Model files have only been made for the individual printed parts, which can be found [https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/ here]. These parts are editable in AOI. There is no general assembly in this format. Advice on using AOI for RepRap can be found [http://www.reprap.org/bin/view/Main/AoI here].
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/ Mendel in AOI Format]
+
+=== STL ===
+Model files have only been included for the individual printed parts. These parts are not editable (not really anyway). There is no general assembly in this format.
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/ Official Mendel in STL Format]
+
+=== SolidWorks ===
+Idaholion has translated Mendel into SolidWorks 2010 format, available [[Mendel/SolidWorks|here]]
+
+== Extruder ==
+The CAD files for the Mendel pinch wheel extruder are stored separately (see link bellow). <b>These are required in addition to the wedge frame CAD files to build a Mendel.</b>
+The [[Geared_Nema17_Extruder_Driver|standard extruder is described here]].
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/extruders/geared-pinch-wheel Mendel Extruder CAD Files]
+
+== Alternatives and Improvements == 
+
+There are a number of alternatives and improvements to the standard Mendel design that are stored here:
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/alternative-parts Mendel Alternative CAD Files]
+
+See the README file at that location for an up-to-date list of what's available.
+
+== Elsewhere==
+Many people have made sets of mendel-parts on [[Thingiverse]] that can be printed at once. Some with the smaller parts holding down the larger ones against warping. 2 Examples are [http://www.thingiverse.com/thing:1884 here] and [http://www.thingiverse.com/thing:1884 here].<br/>
+There are also lots of unofficial [http://www.thingiverse.com/tag:reprap improved and corrected parts] to be found on Thingiverse.
+
+
+[[Category:3D model manufacturing]]

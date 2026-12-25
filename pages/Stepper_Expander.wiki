@@ -1,0 +1,168 @@
+{{NotOpenSource|missing = No sources at all.}}
+{{Development
+<!--Header-->
+|name = Stepper Expander
+|status = working
+<!--Image-->
+|image = Stepper Expander.jpg
+<!--General-->
+|description = For when you need more stepper drivers on your printer.
+|license = [[CC-BY-NC-SA]]
+|author = Kenneth Weiss
+|reprap = Sui Generis
+|categories = RepRap {{tag|Diamond Hotend}}, {{tag|Stepper motor drivers}}, {{tag|Electronics}}, {{tag|RAMPS}}
+|url = [http://reprap.me/stepper-expander-x1.html www.reprap.me]
+}}
+
+==Intro==
+The Stepper Expander X1/2/3 is designed as an easy way to add more stepper drivers to your 3D printer and other electronics.<Br>
+It can also be used to repair / patch-up boards where the stepper driver chip is SMD soldered on the board like Melzi, Printrboard and so on....<Br>
+
+[[File:SE-X1.png|200px]]<Br>
+Stepper Expander X1<Br>
+<BR>
+[[File:SE-X2.png|300px]]<Br>
+Stepper Expander X2<Br>
+<BR>
+[[File:SE-X3.png|400px]]<Br>
+Stepper Expander X3<Br>
+
+It is possible to set the microstepping for each stepstick. This is done via the solder jumpers called MS1, 2, 3. By default the pads of these solder jumpers are connected (On) but you can cut the thin traces individually with a sharp tool thereby disabling each of them. If needed at a later point the solder jumper pads can be reconnected using solder.
+
+==Pinout==
+{| class="wikitable" style="background: none; border=0; text-align: center;"
+|-
+| style="width: 200px; height: 100px; background: red; color: white;" | X1
+| style="width: 200px; background: green; color: white;" | X2
+| style="width: 200px; background: blue; color: white;" | X3
+|-
+| 
+ {| class="wikitable" style="text-align: center;"
+|-
+| style="width: 30px; height: 30px;" | n/c
+| style="width: 30px; background: red; color: white;" | EN
+| style="width: 30px; background: red; color: white;" | STP
+| style="width: 30px; background: red; color: white;" | DIR
+| style="width: 30px;" | +5V
+|-
+| style="height: 30px;" | n/c
+| style="background: green; color: white;" | EN
+| style="background: green; color: white;" | STP
+| style="background: green; color: white;" | DIR
+| GND
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+| style="width: 30px; height: 30px; background: blue; color: white;" | EN
+| style="width: 30px; background: blue; color: white;" | STP
+| style="width: 30px;" | GND
+| style="width: 30px;" | +5V
+|-
+| style="height: 30px;" | n/c
+| style="background: blue; color: white;" | DIR
+| GND
+| +5V
+|}
+| &nbsp;
+|-
+| 
+ {| class="wikitable" style="text-align: center;"
+|-
+| style="width: 30px; height: 30px;" | 66
+| style="width: 30px;" | 44
+| style="width: 30px;" | 64
+| style="width: 30px;" | 59
+| style="width: 30px;" | +5V
+|-
+| style="height: 30px;" | 65
+| 42
+| 40
+| 63
+| GND
+|}
+|
+{| class="wikitable" style="text-align: center;"
+|-
+| style="width: 30px; height: 30px; " | 58
+| style="width: 30px;" | 57
+| style="width: 30px;" | GND
+| style="width: 30px;" | +5V
+|-
+| style="height: 30px;" | 0
+| 1
+| GND
+| +5V
+|}
+| RAMPS pin numbering<BR>[[File:SE-RAMPS.JPG|90px]]
+|}
+
+'''Notice:''' the very first production batch, identified by green PCB (as opposed to the newer black version) counter-intuitively has the text VMOT placed next to the negative power terminal. This is fixed in newer batches as the VMOT label has been moved next to the positive side of the screw terminal.
+
+'''Misleading Documentation Notice:''' The PIN diagram above for the RAMPS states that the third stepper driver is wired to EN D58, STP D57 and DIR D1. This is misleading. D0 and D1 are also known as RX0 and TX0, ie serial port 0. this is connected to the USB/serial converter and is how all RAMPS talk to the controlling computer. You can only use these pins if your not using RAMPS USB eg if you have moved the serial port to other pins and added your own USB/serial converter.
+
+==As An Expansion Board==
+===Using RAMPS===
+See [[Adding more extruders]] for an easy guide to adding a third extruder motor to RAMPS<BR>
+[[File:RAMPS SE X1.jpg|300px]]<BR>
+RAMPS capable of running 3 extruder motors.<BR>
+<BR>
+[[File:RAMPS SE X2.jpg|300px]]<BR>
+RAMPS capable of running 4 extruder motors<BR>
+
+==Repair Jobs==
+There are many different 3D printer control boards and variations thereof but the general steps are the same.<BR>
+  
+===PrintrBoard===
+[[File:Printrboard AT90USB.png|300px]]<BR>
+Identify the contact points for DIR, STEP and ENABLE. <BR>
+As the traces can vary from one board version to another it's recommended to make the connections directly to the MCU unless there are other obvious alternatives.<BR>
+[[File:Printrboard connect points.JPG|400px]]<BR>
+The 5V and GND are usually easy to find at the capacitors.<BR>
+
+Cut the signal traces to the defective stepper driver so it won't make any trouble in the future.<BR>
+[[File:SE cable.jpg]]<Br>
+Take a 10 wire ribbon cable with a 2X5 female pin header connector and cut it to your desired length.<Br>
+For the Stepper Expander X1 only wire's 1, 2, 3, 5 and 7 are used.<Br>
+Wire 1 = 5V
+Wire 2 = GND
+wire 3 = DIR
+Wire 5 = STEP
+Wire 7 = EN <Br>
+[[File:SE Printrboard connected.JPG|300px]]<BR>
+Solder the wires to the right connections.<BR>
+
+It's a good idea to secure the wires to the board with hotglue or similar to prevent them from breaking off due to vibrations.<BR>
+Connect the stepper motor to the Stepper Expander and the power terminals on the Stepper Expander to the main board's power input and you should be good to go.<BR>
+
+===Melzi===
+
+[[File:Melzi def Z step.jpg|800px]]<BR>
+First remove any components that are causing any problems from the stepper driver you want to replace.<BR>
+<BR>
+[[File:Melzi ATmega.png|500px]]<Br>
+Identify the contact points for DIR, STEP and ENABLE.<Br>
+<BR>
+As the traces can vary from one board version to another it's recommended to make the connections directly to the MCU unless there are other obvious alternatives.<Br>
+[[File:Melzi connect points.jpg|500px]]<Br>
+The 5V and GND are usually easy to find at the capacitors.<Br> 
+<BR>
+Cut the signal traces to the defective stepper driver so it won't make any trouble in the future.<Br>
+[[File:SE cable.jpg]]<Br>
+Take a 10 wire ribbon cable with a 2X5 female pin header connector and cut it to your desired length.<Br>
+For the Stepper Expander X1 only wire's 1, 2, 3, 5 and 7 are used.<Br>
+Wire 1 = 5V
+Wire 2 = GND
+wire 3 = DIR
+Wire 5 = STEP
+Wire 7 = EN <Br>
+[[File:SE Melzi connected.jpg|520px]]<Br>
+Solder the wires to the right connections.<Br>
+<BR>
+It's a good idea to secure the wires to the board with hotglue or similar to prevent them from breaking off due to vibrations.<Br>
+Connect the stepper motor to the Stepper Expander and the power terminals on the Stepper Expander to the main board's power input and you should be good to go.
+
+==Where to get it==
+* [http://reprap.me/stepper-expander-x1.html RepRap.me]
+
+[[Category:RepRapMe]]

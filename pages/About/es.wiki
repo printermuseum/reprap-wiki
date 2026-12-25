@@ -1,0 +1,72 @@
+{{Languages|About}}
+{{Cabecera Portal}}
+
+
+[[Image:Ghosts-full-installation.jpg|thumb|300px|right|[http://bronwyn.co.nz/projects/gifts.html an exhibition of repraped parts]]]
+Mira tu ordenador e imagina que conectas una impresora 3D. En lugar de imprimir en trozos de papel, la impresora 3D hace piezas mecánicas reales y robustas. Para hacerte una idea de lo robustas que son, piensa en los ladrillos de Lego. Podrías hacer un montón de cosas útiles, pero curiosamente también podrías hacer la mayoría de las piezas para hacer otra impresora 3D. Estamos hablando de una máquina que podría copiarse.
+
+
+==La Realización==
+
+<div style="float:left; padding-right: 15px;">{{#ev:vimeo|5202148|480x360|right}}</div>
+RepRap fue inventado por [http://en.wikipedia.org/wiki/Adrian_Bowyer Adrian Bowyer] y [[BackgroundPage|la idea fue publicada online en Febrero de 2004]].
+
+La palabra RepRap es la abreviatura de '''Rep'''licating '''Rap'''id-prototyper. Es la práctica impresora 3D autocopiante introducida en el video de la izquierda, una máquina autorreplicante. La impresora 3D construye las piezas en capas de plástico. Esta tecnología existía antes de RepRap, pero la máquina comercial más barata costaba alrededor de los 30.000 €. Y ni siquiera se diseñó para que pudiera replicarse a sí mima. Así que lo que el equipo RepRap está haciendo es desarrollar y regalar los diseños de una máquina mucho más barata con la capacidad novedosa de ser capaz de autocopiar (los costos de materiales son alrededor de € 350). De esta manera es accesible a las pequeñas comunidades de desarrolladores del mundo, así como a las personas en el mundo en desarrollo. Siguiendo los principios del Movimiento de Software Libre, estamos distribuyendo la máquina RepRap sin costo alguno para todos bajo una Licencia Pública General de GNU. Por lo tanto, si tiene una máquina RepRap, puede usarla para hacer otra y dársela a un amigo ...
+
+El proyecto RepRap se hizo ampliamente conocido después de la gran cobertura de prensa en Marzo de 2005.
+
+==Máquinas autorreplicantes==
+
+Sin contar las tuercas y tornillos el último RepRap puede hacer el 70% de sus propias piezas; las otras partes están diseñadas para estar disponibles fácilmente en cualquier tienda. El objetivo principal del proyecto RepRap es crear y regalar máquinas para hacer cosas útiles que, entre otras cosas, le permita a su propietario hacer otra máquina similar para otra persona de manera barata y fácil.
+
+Para aumentar ese 70%, las futuras versiones de RepRap serán capaces de hacer su propio circuito eléctrico -una tecnología que ya hemos probado experimentalmente- aunque no sus chips electrónicos. Después de eso vamos a avanzar hacia hacer transistores, y así sucesivamente...
+
+[[Image:Pc-va.jpg|thumb|600px|center|Adrian Bowyer (izquierda) y Vik Olliver (a la derecha) con la máquina RepRap padre, fabricada con un prototipado rápido convencional, y la primera máquina RepRap de trabajo completa, hecha por RepRap a la izquierda. La máquina hija hizo las primeras partes del nieto de forma exitosa a las 14:00 horas UTC el 29 de mayo de 2008 en la Universidad de Bath en el Reino Unido, unos minutos después de su montaje.]]
+
+
+==Beca e Historia==
+
+Los académicos y otros que busquen artículos de revistas revisados sobre RepRap pueden comenzar con este artículo en Robotica. La cita y el enlace son:
+Jones, R., Haufe, P., Sells, E., Iravani, P., Olliver, V., Palmer, C., and Bowyer, A.,:  [[Media:Jones-et-al-paper.pdf|''RepRap - The Replicating Rapid Prototyper'']],  
+''Robotica'' (2011) volume 29, pp. 177–191. Cambridge University Press.
+
+Si está interesado en los aspectos legales de esta tecnología, entonces puede leer este documento:
+Bradshaw, S., Bowyer, A. and Haufe, P.: [http://www.law.ed.ac.uk/ahrc/script-ed/vol7-1/bradshaw.asp The Intellectual Property Implications Of Low-Cost 3D Printing], ScriptEd, April 2010 pp.5-31.
+
+Si está interesado en cómo puede usarse el RepRap para ayudar en el desarrollo sostenible, consulte:
+J. M. Pearce, C.M. Blair, K.J. Laciak, R. Andrews, A. Nosrat, and I. Zelenika-Zovko, [http://www.ccsenet.org/journal/index.php/jsd/article/view/6984/6385  3-D Printing of Open Source Appropriate Technologies for Self-Directed Sustainable Development], ''Journal of Sustainable Development', 3(4), 17-29, 2010.'''
+
+También hay un estudio sobre la propagación de RepRap y su población:
+Erik de Bruijn: [http://thesis.erikdebruijn.nl/master/bit.ly On the viability of the open source development model for the design of physical objects], November 8th 2010, University of Tilburg, The Netherlands.
+
+Para una revisión razonablemente actualizada de la literatura sobre la tecnología RepRap, consulte:[http://www.appropedia.org/3D_printable_PV_components_literature_review RepRap Lit Review]
+
+Para obtener una copia de todo [http://blog.reprap.org/ RepRap Blog] desde su inicio como un único archivo PDF [[:File:A_History_of_RepRap_Development.pdf|download this]] (41MB; thanks to [[:User:Garyhodgson|Gary Hodgson]]).  Las imágenes en los primeros posts del blog en línea están rotas, pero están todas en ese archivo.
+
+==Difundir la palabra==
+
+Puede utilizar libremente el logotipo RepRap (consulte los términos de la licencia a la izquierda) y el código QR:
+
+[[Image:Reprap-qr-logo-wide.png|150px|link=RepRap-QR]]
+
+==Glosario==
+
+*RepRap - n. cualquier máquina de prototipado rápido libre que pueda fabricar una fracción significativa de sus propias partes; hacer algo en una máquina RepRap.
+*RepStrap - n. cualquier máquina de prototipado rápido libre que no haga sus propias partes, pero que está pensada para hacer piezas para una RepRap.
+*reprapper - n. persona dedicada a hacer o usar RepRaps o RepStraps.
+*reprapable - adj. que es capaz de hacerse con una máquina RepRap.
+==Also See==
+
+* [[User:AdrianBowyer|Adrian Bowyer's]]  One sheet [http://sourceforge.net/p/reprap/code/HEAD/tree/trunk/users/adrian/Dissemination/reprap-handout-2011.pdf?format=raw Descripción del proyecto RepRap]
+* [[Background]]
+
+==Vídeo largo==
+
+<div style="float:left; padding-right: 15px;">
+<videoflash type="youtube"  width="400" height="320">yRM6cC-YtRw</videoflash>
+
+Charla reciente con preguntas y respuestas de Adrian Bowyer sobre RepRap y las máquinas de fabricación auto-replicantes.
+</div>
+
+[[Category:Community/es]]
+[[category:Self-Replication]]

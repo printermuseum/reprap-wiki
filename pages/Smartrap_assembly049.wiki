@@ -1,0 +1,370 @@
+{{merge to | Smartrap Build Manual}}
+
+{{Languages|Smartrap mini}}
+<div style="font-size:120%">
+<center>
+[[Smartrap_mini| Smartrap Mini]]
+|
+[[Get_Smartrap| How to Get Smartrap]]
+|
+[[Smartrap_Build_Manual | Smartrap Build Manual]]
+|
+[[Use_Smartrap | How to Use Smartrap]]
+|
+[[Smartrap_Improvements | Smartrap Improvements]]
+</center>
+</div>
+
+
+Welcome to the official document of the Smartrap's assembly.
+
+'''This is the assembly manual for the Smartrap V 0.4.9 !'''
+
+Each step of building should take around one minute.
+
+==Tools you need:==
+*Small screwdriver plate for M3
+*Bigger screwdriver for M6
+*Allen key 1mm
+
+==Printed parts==
+{| class="wikitable"
+| [[File:plate_base.jpg|frameless|border|250px|plate_base]]
+| plate_base
+|
+| [[File:plate_x.jpg|frameless|border| 300px |plate_x]]
+| plate_x
+|
+| [[File:plate_y.jpg|frameless|border| 300px |plate_y]]
+| plate_y
+|-
+| [[File:bottom.jpg|frameless|border| 300px |bottom]]
+| bottom
+|
+| [[File:endx_huxley.jpg|frameless|border| 300px |endx_huxley]]
+| endx_huxley
+|
+| [[File:endx_back.jpg|frameless|border| 300px |endx_back]]
+| endx_back
+|-
+| [[File:glassholders.jpg|frameless|border| 300px |glass_holder]]
+| glass_holder
+|
+| [[File:glass_support.jpg|frameless|border| 300px |glass_support]]
+| glass_support
+|
+| [[File:z_coupler.jpg|frameless|border| 300px |z_coupler]]
+| z_coupler
+|-
+| [[File:directdrive.jpg|frameless|border| 300px |direct_drive]]
+| direct_drive
+|
+| [[File:beltaxis.jpg|frameless|border| 300px |belt_axis]]
+| belt_axis
+|
+| [[File:belttensioner.jpg|frameless|border| 300px |belt_tensioner]]
+| belt_tensioner
+|-
+|}
+
+==Non printed parts==
+
+==Pre-assemble the head==
+
+{| class="wikitable"
+
+| [[File:049_head_1.jpg|frameless|border|300px|head 1]]
+| 1
+
+| [[File:049_head_2.jpg|frameless|border|300px| head 2]]
+| 2
+
+| [[File:049_head_3.jpg|frameless|border|300px| head 3]]
+| 3
+|-
+| [[File:049_head_4.jpg|frameless|border|300px| head 4]]
+| 4
+
+| [[File:049_head_5.jpg|frameless|border|300px| head 5]]
+| 5
+
+| [[File:049_head_6.jpg|frameless|border|300px| head 6]]
+| 6
+|-
+| [[File:049_head_7.jpg|frameless|border|300px| head 7]]
+| 7
+
+| [[File:049_head_8.jpg|frameless|border|300px| head 8]]
+| 8
+
+| [[File:049_head_9.jpg|frameless|border|300px| head 9]]
+| 9
+|-
+| [[File:049_head_10.jpg|frameless|border|300px| head 10]]
+| 10
+|}
+
+== Bottom / base ==
+
+{| class="wikitable"
+| [[File:base1.jpg|frameless|border|300px|base 1]]
+| 1
+| [[File:base2.jpg|frameless|border|300px|base 2]]
+| 2
+| [[File:base3.jpg|frameless|border|300px|base 3]]
+| 3
+|-
+| [[File:base4.jpg|frameless|border|300px|base 4]]
+| 4
+| [[File:base5.jpg|frameless|border|300px|base 5]]
+| 5
+| [[File:base6.jpg|frameless|border|300px|base 6]]
+| 6
+|-
+| [[File:base7.jpg|frameless|border|300px|base 7]]
+| 7
+| [[File:base8.jpg|frameless|border|300px|base 8]]
+| 8
+| [[File:base9.jpg|frameless|border|300px|base 9]]
+| 9
+|-
+| [[File:base10.jpg|frameless|border|300px|base 10]]
+| 10
+| [[File:base11.jpg|frameless|border|300px|base 11]]
+| 11
+| [[File:base12.jpg|frameless|border|300px|base 12]]
+| 12
+|-
+| [[File:base13.jpg|frameless|border|300px|base 13]]
+| 13
+|}
+
+== Y axis ==
+
+{| class="wikitable"
+| [[File:y1.jpg|frameless|border|300px|y 1]]
+| 1
+| [[File:y2.jpg|frameless|border|300px|y 2]]
+| 2
+| [[File:y3.jpg|frameless|border|300px|y 3]]
+| 3
+|-
+| [[File:y4.jpg|frameless|border|300px|y 4]]
+| 4
+| [[File:y5.jpg|frameless|border|300px|y 5]]
+| 5
+| [[File:y6.jpg|frameless|border|300px|y 6]]
+| 6
+|-
+| [[File:y7.jpg|frameless|border|300px|y 7]]
+| 7
+| [[File:y8.jpg|frameless|border|300px|y 8]]
+| 8
+| [[File:y9.jpg|frameless|border|300px|y 9]]
+| 9
+|-
+| [[File:y10.jpg|frameless|border|300px|y 10]]
+| 10
+| [[File:y11.jpg|frameless|border|300px|y 11]]
+| 11
+| [[File:y12.jpg|frameless|border|300px|y 12]]
+| 12
+|-
+| [[File:y13.jpg|frameless|border|300px|y 13]]
+| 13
+| [[File:y14.jpg|frameless|border|300px|y 14]]
+| 14
+| [[File:y15.jpg|frameless|border|300px|y 15]]
+| 15
+|-
+| [[File:y16.jpg|frameless|border|300px|y 16]]
+| 16
+| [[File:y17.jpg|frameless|border|300px|y 17]]
+| 17
+| [[File:y18.jpg|frameless|border|300px|y 18]]
+| 18
+|-
+| [[File:y19.jpg|frameless|border|300px|y 19]]
+| 19
+| [[File:y20.jpg|frameless|border|300px|y 20]]
+| 20
+| [[File:y21.jpg|frameless|border|300px|y 21]]
+| 21
+|-
+| [[File:y22.jpg|frameless|border|300px|y 22]]
+| 22
+|}
+
+
+== Extruder ==
+
+{| class="wikitable"
+| [[File:srextruder1.jpg|frameless|border|300px|y 1]]
+| 1
+| [[File:srextruder2.jpg|frameless|border|300px|y 2]]
+| 2
+| [[File:srextruder3.jpg|frameless|border|300px|y 3]]
+| 3
+|-
+| [[File:srextruder4.jpg|frameless|border|300px|y 4]]
+| 4
+| [[File:srextruder5.jpg|frameless|border|300px|y 5]]
+| 5
+| [[File:srextruder6.jpg|frameless|border|300px|y 6]]
+| 6
+|-
+| [[File:srextruder7.jpg|frameless|border|300px|y 7]]
+| 7
+|}
+
+== X axis ==
+
+{| class="wikitable"
+| [[File:xx1.jpg|frameless|border|300px|x 1]]
+| 1
+| [[File:xx2.jpg|frameless|border|300px|x 2]]
+| 2
+| [[File:xx3.jpg|frameless|border|300px|x 3]]
+| 3
+|-
+| [[File:xx4.jpg|frameless|border|300px|x 4]]
+| 4
+| [[File:xx5.jpg|frameless|border|300px|x 5]]
+| 5
+| [[File:xx6.jpg|frameless|border|300px|x 6]]
+| 6
+|-
+| [[File:xx7.jpg|frameless|border|300px|x 7]]
+| 7
+| [[File:xx8.jpg|frameless|border|300px|x 8]]
+| 8
+| [[File:xx9.jpg|frameless|border|300px|x 9]]
+| 9
+|-
+| [[File:xx10.jpg|frameless|border|300px|x 10]]
+| 10
+| [[File:xx11.jpg|frameless|border|300px|x 11]]
+| 11
+| [[File:xx12.jpg|frameless|border|300px|x 12]]
+| 12
+|-
+| [[File:xx13.jpg|frameless|border|300px|x 13]]
+| 13
+| [[File:xx14.jpg|frameless|border|300px|x 14]]
+| 14
+| [[File:xx15.jpg|frameless|border|300px|x 15]]
+| 15
+|-
+| [[File:xx16.jpg|frameless|border|300px|x 16]]
+| 16
+|}
+
+== Z axis ==
+
+{| class="wikitable"
+| [[File:zz1.jpg|frameless|border|300px|z 1]]
+| 1
+| [[File:zz2.jpg|frameless|border|300px|z 2]]
+| 2
+| [[File:zz3.jpg|frameless|border|300px|z 3]]
+| 3
+|-
+| [[File:zz4.jpg|frameless|border|300px|z 4]]
+| 4
+| [[File:zz5.jpg|frameless|border|300px|z 5]]
+| 5
+| [[File:zz6.jpg|frameless|border|300px|z 6]]
+| 6
+|-
+| [[File:zz7.jpg|frameless|border|300px|z 7]]
+| 7
+| [[File:zz8.jpg|frameless|border|300px|z 8]]
+| 8
+| [[File:zz9.jpg|frameless|border|300px|z 9]]
+| 9
+|-
+| [[File:zz10.jpg|frameless|border|300px|z 10]]
+| 10
+|}
+
+
+== Wiring ==
+
+{| class="wikitable"
+| [[File:swire1.jpg|frameless|border|300px|wire 1]]
+| 1
+| [[File:swire2.jpg|frameless|border|300px|wire 2]]
+| 2
+| [[File:swire3.jpg|frameless|border|300px|wire 3]]
+| 3
+|-
+| [[File:swire4.jpg|frameless|border|300px|wire 4]]
+| 4
+| [[File:swire5.jpg|frameless|border|300px|wire 5]]
+| 5
+| [[File:swire6.jpg|frameless|border|300px|wire 6]]
+| 6
+|-
+| [[File:swire7.jpg|frameless|border|300px|wire 7]]
+| 7
+| [[File:swire8.jpg|frameless|border|300px|wire 8]]
+| 8
+| [[File:swire9.jpg|frameless|border|300px|wire 9]]
+| 9
+|-
+| [[File:swire10.jpg|frameless|border|300px|wire 10]]
+| 10
+| [[File:swire11.jpg|frameless|border|300px|wire 11]]
+| 11
+| [[File:swire12.jpg|frameless|border|300px|wire 12]]
+| 12
+|-
+| [[File:swire13.jpg|frameless|border|300px|wire 13]]
+| 13
+| [[File:swire14.jpg|frameless|border|300px|wire 14]]
+| 14
+| [[File:swire15.jpg|frameless|border|300px|wire 15]]
+| 15
+|-
+| [[File:swire16.jpg|frameless|border|300px|wire 16]]
+| 16
+| [[File:swire17.jpg|frameless|border|300px|wire 17]]
+| 17
+| [[File:swire18.jpg|frameless|border|300px|wire 18]]
+| 18
+|-
+| [[File:swire19.jpg|frameless|border|300px|wire 19]]
+| 19
+| [[File:swire20.jpg|frameless|border|300px|wire 20]]
+| 20
+| [[File:swire21.jpg|frameless|border|300px|wire 21]]
+| 21
+|-
+| [[File:swire22.jpg|frameless|border|300px|wire 22]]
+| 22
+| [[File:swire23.jpg|frameless|border|300px|wire 23]]
+| 23
+| [[File:swire24.jpg|frameless|border|300px|wire 24]]
+| 24
+|-
+|}
+
+== Finishing ==
+
+{| class="wikitable"
+| [[File:sfinish1.jpg|frameless|border|300px|finish 1]]
+| 1
+| [[File:sfinish2.jpg|frameless|border|300px|z 2]]
+| 2
+| [[File:sfinish3.jpg|frameless|border|300px|z 3]]
+| 3
+|-
+| [[File:sfinish4.jpg|frameless|border|300px|z 4]]
+| 4
+| [[File:sfinish5.jpg|frameless|border|300px|z 5]]
+| 5
+| [[File:sfinish6.jpg|frameless|border|300px|z 6]]
+| 6
+|}
+
+[[Category:Smartrap]]

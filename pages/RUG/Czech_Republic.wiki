@@ -1,0 +1,112 @@
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?221 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?221,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+=Komunita=
+* [http://forums.reprap.org/index.php?321 oficiální české fórum]
+* [http://www.c-n-c.cz/viewforum.php?f=81 fórum na C-N-C.cz] - neoficiální, leč vcelku živé
+* Drobná komunitní fóra založená uživateli či výrobci součástek pro reprap
+** Pro výměnu zkušeností a vzájemnou pomoc bylo založeno komunitní forum na adrese http://3dforum.cz
+** [http://rebelove.org/forum/index.php Danovo fórum]
+
+=Překlady do češtiny=
+*[[Translations]] - seznam hlavních stránek přeložených do světových jazyků
+*[[RepRap/cs]] - hlavní stránka v češtině
+*[[Skeinforge/cs]] - návod na Skeinforge v češtině
+*[[Hotend/cs]] - přehled hotendů
+
+=Kde sehnat součástky=
+Místní obchody mohou být lepší nebo horší než online dodavatelé. Hodně to závisí na vašem místním distributorovi a jeho sortimentu. Krokové motory je obecně rozumné koupit na internetu, tyče a šroubky nejspíš ne. Prolistováním zlatých stránek rozhodně nic nezkazíte.
+
+== Seznam součástek pro jednotlivé verze tiskáren ==
+* Prusa i2 - ???
+* Prusa i3 - [https://docs.google.com/spreadsheet/ccc?key=0ApeqnFBVEd3HdGtGQzlheTA3ZFNvc1huYnBXM1pKR0E#gid=0 autor PazziCZ], [https://docs.google.com/spreadsheet/ccc?key=0AvHfWHzfPESpdG1UU1o3ejBDaUZBQ1hnQ0t1REozdkE&usp=sharing&richtext=true#gid=0 autor Dupl3xx], [https://docs.google.com/spreadsheet/pub?key=0AvSLc8cHCX75dEVOWXh0bTVYaWJTSU01R3FoQ0ZYd0E&output=html autor Blazra], [https://docs.google.com/spreadsheet/ccc?key=0Atda4_qKPRCXdFFLWXRnUTFaQi1CbV91cWtxUHJXX1E&usp=sharing autor ku8az]
+* Rebel 2 - [https://docs.google.com/spreadsheet/ccc?key=0AiV9eucMlg5YdGtvTWVLdXc5R3lSVnRMNVNFUWF6UFE&usp=sharing&richtext=true autor 999999333]
+* Rostock - ???
+
+==Tištěné plastové díly==
+*<nowiki>[</nowiki>[[User:Fugazza|Fugazza]]] tiskne
+*[[http://repraptiskarna.ic.cz/ Forrest]] tiskne všechny díly
+*[[http://josefprusa.cz/ Prusajr]] tiskne
+*[[http://diy4fun.blogspot.com/ Miroslav Batek]] má funkční Mendel, ale kdoví, jestli tiskne.
+*[[http://brmlab.cz/project/reprap Brmlab hackerspace]] mají funkční Prusa Mendel.
+*[[http://www.3dfab.cz/ 3dfab.cz]] ABS Filamenty a více
+*Laboratoř 3D tisku na FIT ČVUT [[http://3dprint.fit.cvut.cz 3dprint.fit.cvut.cz]] tiskne
+
+==Elektronika==
+* [http://www.charlies3dtechnologies.eu Charlie's 3D Technologies] - RAMPS 1.4
+* [http://www.hwkitchen.com/ HW Kitchen] - Arduino a shieldy (Šenov)
+* [http://shop.snailinstruments.com SnailInstruments] - RAMPS 1.4 a ovladače krokových motorů (Pololu 1182) (Beroun)
+* [http://www.czechduino.cz CzechDuino] - Levné Arduino desky a příslušenství (Plzeň)
+* RAMPS 1.4 - viz [http://forums.reprap.org/read.php?331,271226 fórum] - např. v Čechách [http://forums.reprap.org/read.php?325,259256 dj_god]; v zahraničí [http://reprap.me/ reprap.me]
+
+==Krokové motory==
+Bývaly doby, kdy čeští dodavatelé byli extrémně drazí, ale to už úplně neplatí. 
+
+[http://www.microcon.cz/ Microcon] - aktuálně (2013/09) zřejmě nejpříznivější český prodejce. V akci pod kódem "HQ" mají následující dva motory:
+* SX17-1005 (Nema 17, 0,50 Nm) 199,- Kč bez DPH
+* SX17-0905 (Nema 17, 0,55 Nm) 330,- Kč bez DPH 
+
+[http://www.slidesandballscrews.com/ Zapp] prý nejlepší, ale z Velké Británie :-/
+
+==Mechanické součásti==
+* [[http://www.ferona.cz/ Ferona]] dodává vše a je v Praze. Místní obchody by měly být také v pořádku.
+* [[http://www.vjrousek.cz/ Rousek]] prodává téměř všechny druhy šroubků, matek a podložek za dobré ceny.
+* [[http://www.fabory.cz/ FABORY]] v obchodech prodává i v malých množstvích, po registraci můžete získat slevu.
+
+==Řemeny==
+[http://www.tyma.cz/ Tyma] má řemeny i řemenice. Nicméně dražší než eshopy nebo ebay.
+
+U [http://megadyne.cz Megadyne] jsem si objednal řemeny přes kontaktní formulář za tyto ceny:
+  5T5-840 Ozubený řemen PU....83,-Kč/Ks bez DPH
+  5T5-900 Ozubený řemen PU....86,50 Kč/Ks bez DPH
+
+[http://www.pikron.cz Pikron] - 5T5 - kolem 95,-Kč/Ks bez DPH (2012)
+
+[http://www.haberkorn.cz Haberkorn-Ulmer] - 5T5 - 85 až 90,-Kč/Ks bez DPH (2012)
+
+==Hotend==
+viz podrobnější přehled hotendů na stránce [[Hotend/cs]] 
+
+=Meetingy, dílny, srazy, kluby bastlířů=
+* [http://brmlab.cz BrmLab hackerspace] každé úterý od 18:00. (Praha)
+
+=Klíčová slova, která vám pomůžou najít nejbližší skupinu RepRaperů=
+(klíčová slova: vaše město, zájmové centrum, hobby klub, dům dětí a mládeže, klub mladých elektrotechniků, experimentální media, linux, arduino, blender, RC modely letadel, modely raket, cnc, apod.)
+Bude to vyžadovat trochu hledání na googlu, kde zadáte své město a některé z výše uvedených klíčových slov do následujícího vyhledávacího řetězce:
+ "Vaše město" klíčové slovo (meetup OR meeting OR skupina OR klub OR společnost OR workshop OR hobby)
+
+Další nápady, kde hledat spřízněné duše
+* [https://www.google.cz/maps/ms?hl=cs&gl=cz&ie=UTF8&oe=UTF8&msa=0&msid=213224614884862431893.0004de8fe312f1c81c95f&dg=feature Mapa českých repraperů]
+* Místní/nejbližší strojírenská dílna nebo obchod s technikou, 
+* Vysoká škola s dílnou, kterou může využívat i veřejnost?
+* CNC Group Meetups na [http://cnczone.com cnczone.com] nebo podobné
+
+=Oficiální dodavatelé RepRapů a jejich součástek=
+* http://reprapobchod.cz/
+* http://ohin.cz/
+* http://www.reprap-parts.cz/reprap/
+* Pokud neseženete v Čechách, můžete se podívat i v zahraničí, nějaká doporučení najdete na
+** [http://dev.forums.reprap.org/index.php?93 http://dev.forums.reprap.org/index.php?93]
+** [[Suppliers]]
+
+=Členové=
+Členové uživatelské skupiny (RUG = Reprap User Group) Česká republika
+*[[User:Prusajr]]
+*[[User:Qantip]]
+*[[User:Fugazza]]
+
+=Projekty=
+* pro toho, kdo chce rozjet projekt a zveřejnit ho zde na wiki, existuje - [[Example|šablona vzorového projektu]]
+
+[[Category:RUG]]

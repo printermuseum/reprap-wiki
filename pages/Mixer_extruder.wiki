@@ -1,0 +1,35 @@
+{{Development
+<!--Header-->
+|name = Mixer extruder
+|status = experimental
+<!--Image-->
+|image = Mixer-extruder-block-3.jpg
+<!--General-->
+|description = An extrusion system for handling multiple materials.
+|license = GPL
+|author = Myles Corbett
+|reprap = all
+|categories = [[:Category:Hot End|Hot End]][[Category:Hot End]], [[:Category:Extruders|Extruders]][[Category:Extruders]], [[Category:Bowden Extruders]][[Category:Bowden Extruders]]
+|cadModel =  
+|url = [[File:RepRapColourMixingReport-jmc.pdf]]
+}}
+[[Category:Extruders]]
+[[Category:Hot End]]
+[[Category:Bowden Extruders]]
+[[Category:Color 3D printing]]
+
+[[File:colour-mixer.jpg]]
+
+Myles Corbett has done an excellent research project into mixer extruders.  You can download his report here:
+
+[[File:RepRapColourMixingReport-jmc.pdf]]
+
+And Pia Taubert continued his work:
+
+[[File:pia-taubert-material-mixing-report.pdf]]
+
+== Links ==
+* http://blog.reprap.org/2012/07/colour-mixing.html
+* http://blog.reprap.org/2012/04/colour-mixing.html
+* http://blog.reprap.org/2012/02/print-any-colour-you-like.html
+* [[File:RepRapColourMixingReport-jmc.pdf]] -- PDF with experiments, sources, and plans

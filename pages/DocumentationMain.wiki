@@ -1,0 +1,166 @@
+{{Deprecated}}
+{{merge|Combinatorics Problem}}
+= Documentation =
+ Warning, this page is utterly out of date.
+ McWire->[[WolfStrap]]
+ Darwin->[[Mendel]]
+ etc->etc 2.0
+ --[[User:Sebastien Bailard|Sebastien Bailard]] 02:33, 8 September 2010 (UTC)
+
+== Machines ==
+
+* [[RepRap Options]] - a page that describes whichever machine is currently a well-documented and recommended RepRap design. The designs typically assume you already have a RepRap available to build the next RepRap. (This is a bit of a chicken-and-egg problem).
+
+* [[What Tooling Do You Have]] - a page that helps you choose a bootstrap pathway towards building a RepRap when you don't already have a RepRap. Such bootstrap pathways typically involve building an intermediate RepStrap machine.
+
+* [[RepRap|RepRap]] - definition of a 'RepRap' machine
+* [[RepStrap|RepStrap]] - definition of a 'RepStrap' machine
+
+While the Mendel can already make some interesting objects, people (hopefully including yourself, dear reader) keep finding ways to push the boundaries of its capabilities and improve it in other ways.
+
+Some historically important and promising research developments include:
+
+* [[RepRapOneDarwin|RepRap "Darwin"]] - the first RepRap machine
+* [[RepStrap_1_0_Seedling|RepStrap "Seedling"]] - an easy to build RepStrap machine
+* Ed Sells: [[File:DocumentationMain-Thesis-EdSells-TowardsaSelf-ManufacturingRapidPrototypingMachine.pdf | Towards a Self-Manufacturing Rapid Prototyping Machine]]: The birth of "Darwin": a thesis written on the development towards a self-replicating machine.
+
+* [[Mendel]]
+* [[WolfStrap]] - an easy to build RepStrap machine
+* [[McWire Cartesian Bot 1 2]]
+* [[Bonsai RepStrap]]
+
+Machines can be thought of as a "stack" of various components:
+the tool head, the positioning system, the electronics, the firmware, the software, ...
+
+== Positioning Systems ==
+
+The mechanics, also called the positioning system, are how you move the toolheads around in 3D space.
+
+One of the things we've striven for in this project to achieve modularity with our designs.  The mechanical system is one system of a RepRap machine that is suitable for this.  For a normal RepRap machine you have 3 Axes: X, Y, and Z.  Regardless of which axis you place the build area on, and which axis you place the toolheads on, it all functions nearly identically regardless of which electronics system you are using.
+
+[[RepRapMechanics|Read more on the mechanical system]], or skip to the recommended [[McWire_Cartesian_Bot_1_2|McWire Cartesian Bot]].
+
+
+* [[RepRapMechanics|Mechanic System Overview]] - a comprehensive look at the various positioning systems.
+* [[AssemblingDarwinMachinery|Darwin's positioning system]] - this is the positioning system for Darwin.
+* [[McWire_Cartesian_Bot_1_2|McWire Cartesian Bot v1.2]] - this is the cartesian bot at the heart of RepStrap "Seedling"
+
+== Print Heads ==
+
+The toolheads are the things that actually lay down the build material.
+
+Currently, there is only one toolhead that is ready for general use, the Thermoplastic Extruder.  However, eventually we would like to support many different toolheads from simple markers for drawing to support material extruders to paste extruder to lasers for cutting/sintering to wax deposition heads for doing metal casting.  If you have a toolhead that does not heavily stress the cartesian bot, then it would be well suited for the RepRap platform.
+
+[[RepRapToolHeads|Read more on the toolheads system]] or skip to the [[RepRapOneDarwinThermoplastExtruder|Thermoplastic Extruder]].
+
+* [[RepRapToolHeads|Toolhead System Overview]] - a comprehensive look at the various toolheads RepRap supports.
+* [[ThermoplastExtruder_2_0|Thermoplastic Extruder v2.0]] - the most current version of our plastic extruder
+* [[SupportExtruder_1_0|Support Extruder v0.1]] - our new support material extruder
+* [[PrintingMaterials|Types of Plastic and Printing Materials]] - all our information on printing materials
+* [[FutureToolIdeas|Future Toolhead Ideas]] - our little place for speculation and brainstorming
+
+== Electronics ==
+
+The electronics are the brains of a RepRap system.
+
+The electronics system is another area that is suited for modularity.  There are basically two interfaces between the various systems:  the computer/RepRap interface and the electronics/machine interface.  These are generally the same regardless of which system of electronics you are using.
+
+[[RepRapElectronics|Read more on the electronics system]] or skip to the recommended [[Generation2Electronics|Arduino based electronics]].
+
+* [[RepRapElectronics|Electronics Overview]] - a birds eye view of the electronics subsystems.
+* [[Generation1Electronics|1st Gen. PIC Based Electronics]] - older boards (Universal Controller stuff)
+* [[Generation2Electronics|2nd Gen. Arduino Based Electronics]] - more modular system based on arduino
+* [[Generation3Electronics|3rd Gen. Sanguino Based Electronics]] - latest electronics.  supports multiple printheads.
+
+== Software ==
+* [https://sourceforge.net/projects/reprap/ Sourceforge] - this is who hosts our project
+* [[Subversion|Subversion Repository]] - instructions on how to publicly access our code
+
+* Host Software
+** [[DriverSoftware|RepRap Control Software]] - The software that makes your RepRap print stuff.
+** [[LiveCDPage|LiveCD Instructions]] - We have a LiveCD which allows you to boot directly into a RepRap environment.
+** [http://reprap.org/apidocs/host/html/ Host Controller API] - details on how the host software is programmed
+** [http://www.replicat.org ReplicatorG] - A driver based machine controller that takes GCode files as input.
+
+* Firmware
+** [[Arduino_GCode_Interpreter|The G-code interpreter for the Arduino]]
+** [[SNAPComms|SNAP Protocol]] - how RepRap communicates with the electronics.
+** [[Modules|SNAP Commands and Modules]] - the various commands we have defined for communicating via SNAP.
+** Arduino Firmware
+*** [http://www.arduino.cc Arduino Homepage] - Arduino is an open source self-programming microprocessor board
+*** [[Generation2Electronics#Program_the_Arduino|Generation2Electronics#Program_the_Arduino]] - Programming the Arduino with our firmware
+
+
+** PIC Firmware
+*** [[Firmware build process|Overview of the firmware build process]] (is this the same as [[CygwinBuild#Build_Process]] ?)
+*** [[StripboardJDM|Make a JDM Programmer]] - A simple PIC programmer for bootstrapping a RepRap.
+*** [[PICProgrammer|PICProgrammer]] - what you use to program the chips with the firmware
+
+
+== Developer Documentation ==
+* [[AlreadyDoneList|Already Done List]] - There is quite a bit already done.
+* [[ToDoList|To Do List]] - There's still quite a bit left to do.
+* Design Hints for [http://www.artofillusion.org Art of Illusion] (AoI)
+** [[AoI|Basic Hints for AoI]]
+** [[GearDesignInAoI|Designing Cog Gears and Cog Gear Trains]]
+** [[InvoluteProfile1|Designing Involute Profile Gear Pairs]]
+** [[AoIOnWintel|Using AoI on Wintel machines]]
+* [[File:FFFDesignGuide.pdf|Ed's FFF design guide]]
+* [[StyleGuide|Style Guide]] - Keep it pretty =)
+* [[IOBox|IOBox]] Networked module that allows simple I/O for quick experimenting
+* [[RepRapLogo|The RepRap Logo]]
+* [[RPOrders|RP Orders for the RepRap team]]
+* Making SourceForge Releases
+** [[ElectronicsReleaseProcess|Electronics Release Process]]
+** [[FirmwareReleaseProcess|Firmware Release Process]]
+** [[HostSoftwareReleaseProcess|Host Software Releases]]
+** [[ObjectFileReleaseProcess|Object File Releases]]
+* [[CheltenhamScienceFestival2008Do-list|Cheltenham Science Festival 2008 Do-list]]
+
+== Economics ==
+* [http://members.axion.net/~enrique/reprap_economics.html Reprap Economics] - Javascript to estimate costs of Reprap fabrication 
+
+
+== Presentations and Talks ==
+
+Here are the slides (usually in [http://www.openoffice.org/ Open Office] format) for talks and presentations given by members of the RepRap team at conferences and meetings.
+
+* RepRap poster for use at conferences and exhibitions [[[[image:DocumentationMain-poster.odg|in OpenOffice format]] and [[%ATTACHURL%/poster.pdf|in pdf format]].|thumb]]
+* [[[[image:DocumentationMain-ios.odp|ios.odp]]: Adrian's slides for his talk at the Irish Open Source Technology Conference, 2008.|thumb]]
+* [[[[image:DocumentationMain-reprap.odp|Slides]] in OpenOffice format for a talk on RepRap given at [http://www.dyson.co.uk/ Dyson] in April 2007 by Adrian Bowyer.|thumb]]
+* [http://staff.bath.ac.uk/ensab/replicator/Downloads/destruction.sxi Seminar slides].  These are the slides for a seminar on the project given at Bath University on 9 March 2005 by (AdrianBowyer).
+{| border="1"
+|-
+* [[[[image:DocumentationMain-reflections-projections-2006-bowyer.odp|Moving Hardware Through the Wires]] - these are the slides for the talk on RepRap at the [http://www.acm.uiuc.edu/conference/2006/ Refelctions || Projections 2006] ACM conference given by (AdrianBowyer).|thumb]]
+|}
+
+{| border="1"
+|-
+* And here's a [http://www.acm.uiuc.edu/conference/2006/video/UIUC-ACM-RP06-Bowyer.wmv video of Adrian Bowyer's Refelctions || Projections presentation] (150MB).
+|}
+
+* Based on the above, Vik Olliver's "Printing a penguin" presentation to [http://lca2007.linux.org.au/ LinuxConf Australia 2007] (LCA2007) in Sydney, January 2007 in [[[[image:DocumentationMain-printing_a_penguin_LCA_2007_Vik_Olliver.pdf|PDF]] and [[%ATTACHURL%/printing_a_penguin_LCA_2007_Vik_Olliver.odp|OpenDocument]] formats. Also available as [http://mirror.linux.org.au/pub/linux.conf.au/2007/video/talks/23.ogg cross-platform video] (OGG).|thumb]]
+* Paper on [[[[image:DocumentationMain-sells-bowyer.doc|incorporating electrical conductors]] into polymer RP objects - Ed Sells & Adrian Bowyer:  Directly incorporating electronics into conventional rapid prototypes, Proc. 7th National Conference on Rapid Design, Prototyping & Manufacturing,   Centre for Rapid Design and Manufacture, High Wycombe, June 2006.|thumb]]
+* "Fabricating a Free World" Presentation for O'Reilly [http://conferences.oreillynet.com/os2007/ OSCON 2007] by Vik Olliver as [[[[image:DocumentationMain-RepRap_OSCON_2007_Vik_Olliver.pdf|PDF]] and [[%ATTACHURL%/RepRap_OSCON_2007_Vik_Olliver.odp|OpenDocument]].|thumb]]
+* The [[[[image:DocumentationMain-reprap-short.odp|Open Office slides]] for Adrian's talk at Pop!Tech in October 2007.|thumb]]
+* [[[[image:DocumentationMain-Arduino_in_4D.odp|Open Office slides]] for LCA 2010 Arduino Evolution Presentation|thumb]]
+* [[[[image:DocumentationMain-Beyond_The_Pixel.odp|Open Office slides]] for LCA 2010 Beyond The Pixel - 2D & 3D CAD for eejits|thumb]]
+* RepRap Summary for Weltec in Hamilton 2012 by Vik Olliver as [[Media:RepRap_Hamilton_2012_Vik_Olliver.odp|OpenDocument Presentation]]
+* RepRap Talk to Cirencester Science and Technology Society by Adrian Bowyer in July 2010 as [[Media:cirencester.odp|OpenDocument Presentation]]
+* RepRap Talk in China by Adrian Bowyer in June 2015 as [[Media:bowyer-china.odp|OpenDocument Presentation]]
+
+== Archived Documentation ==
+
+Earlier versions of various RepRap documentation preserved here for historical reasons.
+
+* [http://reprap.org/Downloads/extruder/extruder.html Extruder Mk I]
+* [http://staff.bath.ac.uk/ensab/replicator/Downloads/report-01-04.doc Rapid Prototyped Electronic Circuits].  University of Bath Department of Mechanical Engineering Technical Report 01/04 in .doc format for Microsoft Word or OpenOffice.  This is a detailed report on Stage One of the RepRap Project, which is now complete. (EdSells)
+* [http://staff.bath.ac.uk/ensab/replicator/Downloads/RPEC-manual.doc Rapid Prototyping Electronic Circuits: Supplementary Manual] in .doc format for Microsoft Word or OpenOffice. (EdSells)
+* Report in .doc format: [[AutomaticDepositionOfMoltenAlloyIntoACastingChannelToCreateAVerySimpleElectro-mechanicalComponent|Automatic deposition of molten alloy into a casting channel to create a (very) simple electro-mechanical component]] (May 2005). This was done on an axis designed for self-replication (EdSells).
+
+== ReallyOldStuff ==
+
+Here you can find stuff from the really early days of RepRap.  It's been moved to [[ReallyOldStuff]] so the documentation page stays clear and concise.
+
+[[Category:Tutorials]]
+[[Category:RepRap machines]]

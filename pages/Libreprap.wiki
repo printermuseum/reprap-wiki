@@ -1,0 +1,23 @@
+{{Development
+|name = libreprap
+|description = a library intended to abstract host <-> reprap communication
+|license = [[BSD]]
+|author = Ralith
+|reprap = Sui Generis
+|categories = [[Software]]
+|url = https://github.com/Ralith/libreprap
+}}
+
+Libreprap is a library intended to abstract host <-> reprap communication, allowing all reprap host software to share common code for this task.
+
+Code hosting: https://github.com/Ralith/libreprap
+
+=Useful Links=
+[[GCode]]
+
+=Notes=
+==Desired Protocol Changes==
+* software flow control
+* Asynchronous comms: firmware should really be able to request a resend at any point, not just in response to another message.
+* confirmation of receipt and checksum validation should happen as soon as the message is received, not once it reaches the head of the queue, so error correction can occur while other blocks are being executed, helping to avoid pauses.
+* how is line numbering reset when a new file will be sent?

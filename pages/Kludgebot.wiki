@@ -1,0 +1,74 @@
+{{Development:Stub}}
+
+ These are good resources for creating wiki pages.
+ [[Example]] and [[Columbus]] 
+ --[[User:Sebastien Bailard|Sebastien Bailard]] 07:23, 10 September 2010 (UTC)
+
+{{Development
+|status = experimental
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Mike Payson
+|reprap = Sui Generis
+|categories = [[:Category:T-Slot|T-Slot]][[Category:T-Slot]],[[:Category:Has Files|Has Files]][[Category:Has Files]],[[:Category:Files Missing|Files Missing]][[Category:Files Missing]], [[:Category:Needs Render|Needs Render]][[Category:Needs Render|Needs Render]]
+}} 
+
+[[Image:kludgebot.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+
+----
+
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Kludgebot
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:kludgebot_solid_model.xml.zip|.xml.zip]], [[media:kludgebot_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Kludgebot
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:kludgebot_many_parts.zip|.xml.zip]], [[media:kludgebot_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Kludgebot
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:kludgebot_even_more_files.zip|.xml.zip]], [[media:kludgebot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Kludgebot 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ Please edit this and click the links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+[[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+=Resources=
+http://picasaweb.google.com/mikepayson/Kludgebot?authkey=Gv1sRgCKya-7KQg9y65gE#5511837330560910674
+
+=Cost=
+Projected cost is $500 for a completed bot
+
+=Personal Thoughts=
+Design goal: This is designed to be cheap and easily assembled by anyone with a minimal toobox. It should require no more than a screwdriver, hacksaw and file, though other tools may be required in the end. The printed part list is being kept to a minimum, so those of you who don't already have printers won't have to shell out $2-300 for a set of parts to get started. The majority of the parts are either readily available from multiple sources or are easily sourced from reputable vendors who ship globally with reasonable shipping costs. Whenever possible, multiple sources will be listed, and if you know of a source that I am missing, please list it here or in the talk page. For those of you who DO have printers, as many of the parts as possible are available in printed equivalents. The goal is to be as flexible as possible.
+
+Projected final cost including the entire mechanical stage, but not including motors, extruder, or electronics is under $200, and that could be reduced under $150 if you have access to a printer to increase the printed part content.
+
+This is not designed to be a bridge bot that you use to make some better bot. While I am designing it to be as simple to get started, it is designed as a first class bot and a true reprap, not a repstrap (though I call it a "Vitamin-Rich RepRap" since I favor off-the-shelf components over printed ones where it makes economic sense to do so).
+
+=More Examples=
+*[[Example]]
+*[[Flickr Example]]
+*[[Video Example]]

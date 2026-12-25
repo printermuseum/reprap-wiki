@@ -1,0 +1,118 @@
+
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|[[File:Green_small.png‎|frameless|x110px]]
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+|[[RUG/Pennsylvania/State_College/Printers/PSU_Unit_Green | Green]] <includeonly> <!-- PRINTER'S LOGO --> [[File:Green_small.png|link=RUG/Pennsylvania/State_College/Printers/PSU_Unit_Green|25px|alt=Alpha]] </includeonly>
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|Green 
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|?
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+|?
+</onlyinclude>
+|}
+|}
+
+This page is for information about the PSU Unit Green. This unit is of the [[Mendel]]/[[Prusa]] hybrid variety. All of the printed parts were printed in [[PLA]] by other units in our group.
+
+
+== Operating Specifications ==
+{| class="wikitable" style="text-align: center;"
+!colspan=8 |Operating Specifications
+
+|-
+!Name
+!Status
+!Design
+!Electronics
+!Firmware
+!Extruder
+!Temperature
+!Comments
+|-
+|Green
+|style="background-color: pink;"|Not Working
+|[[Ohm]]
+|[[Monotronics]]
+|???
+| style="text-align: left;"|
+* Greg's accessible extruder (is this the same as [[Greg's Hinged Extruder]]?)
+* techzone tip
+* thermocouple
+|202C
+|Mount new Z-Axis gear on further filed motor shaft
+|}
+
+== PSU Unit Green - Current Condition ==
+<gallery>
+
+File:Unit_Green.JPG|As of 9/15/11
+
+File:PSU_Unit_Green.jpg|As of 11/15/11
+
+File:Green5_12.JPG| Spring 2012
+
+File:green1.JPG| 4/28/2012
+</gallery>
+
+==Features==
+*'''Electronics'''
+**TechZone [[monotronics]].
+*'''Extruder'''
+**Greg's accessible extruder with techzone extruder tip and thermocouple.
+==Works in Progress==
+*'''Spool Holder'''
+**Working on making an easily foldable, and funtional spool holder. 
+***currently testing, will upload results when finished
+** [[RUG/Pennsylvania/State College/Software/Parts/Spool Arm]]
+*'''HPB'''
+**Heated Build Plate is being implemented. Almost fully functional.
+
+==Troubleshooting==
+Most likely to least likely:
+
+*'''Extruder'''
+**Stuttering: 
+***4-pin connector on the board needs reseated (unplug, replug).
+**Not Extruding: 
+****Idler tension too tight (digs hole in PLA) or too lose.
+**Uneven Extrusion: 
+***Gears not making proper contact. There is currently a black plate between the extruder motor and chassis in order to keep the gears flush.
+***Idler not doing it's job.
+**Cold Extrusion Prevented: 
+***If this occurs before a print, you can warm the tip manually with your hand until it reaches a temperature where it will set temp. You can fix this forever by reflashing the min temp for extrusion in the firmware.
+
+*'''Chassis'''
+**Prints not filling properly and/or skewed lines in XY:
+***Gears on X/Y motors have come loose, and need reseated and tightened on the flush part of the motor shaft.
+***Belts are too lose.
+***Gears on the motors are bad and the belts are slipping on them.
+**Prints are lopsided:
+***Bed is uneven. The bed is very finnicky and does not always sit perfectly flat on the rails, raising in one corner (usually back left). Secure the bed.
+**First layer not smashed enough:
+***Z-axis home is not close enough to the bed. This can be adjusted during the print by twisting the Z-rods but home position should be adjusted.
+***The settings in slicer are not using a 120% fill for the first layer (as opposed to 100% for normal layers).
+
+==Builders==
+*[[User:StephenThor | StephenThor]]
+*[[User:Elmatador | Elmatador]]
+*[[User:CharmQuark | CharmQuark]]
+
+
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

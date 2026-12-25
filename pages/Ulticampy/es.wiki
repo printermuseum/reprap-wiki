@@ -1,0 +1,64 @@
+{{Languages}}
+{{Development
+<!--Header-->
+|name = Ulticampy
+|status = Working
+<!--Image-->
+|image = Ulticampy2-1.jpeg
+<!--General-->
+|description = Reprap 3d printer.
+|license = Creative commons, atribution, no comercial, no derivs.
+|author = Juan Campillos
+|reprap = Ultimaker
+|categories = {{tag|RepRap machines/es}}
+|cadModel = [http://www.ulticampy.com/ Link]
+|url = [http://www.ulticampy.com/ Link]
+}}
+
+'''Introducción'''
+
+La versión 1 de la impresora 3D ulticampy es una versión totalmente funcional.
+
+Una impresora 3D económica de construir y mucho mas robusta y fiable que los modelos Prusa y Mendel, ademas podemos optar por cerrarla por completo, reduciendo el ruido y manteniendo el calor en el interior.
+
+Su estética es muy limpia gracias a que las tuercas van encastradas en el interior de los paneles lo que le da una apariencia muy comercial y limpia
+
+Las velocidades de impresión son bastante superiores a la de cualquier Prusa o Mendel
+
+Se puede montar en versión estrusor simple o con doble estrusor, el sistema de empuje de filamento es bowden con el que ahorramos peso en el eje y podemos usar guías de 6mm para mejorar la velocidad de impresión sin imperfecciones.
+
+Las medidas de impresión para doble estrusor son 175X180X200(mm) (Aprox) Si utilizamos un carro central mas pequeño de un solo estrusor las medias quedarán en 220X230X200 (mm) (Aprox).
+
+La ulticampy utiliza el sistema de autonivelado del eje Z implementado en la ultima versión del frimware marlin, lo que nos ahorra la calibración continua del final de carrera del eje Z
+
+Los casquillos de bronce para el deslizamiento de los ejes X e Y no tienen mantenimiento, con lo que mejora la fiabilidad y mantenimiento respecto a los rodamientos lineales
+
+'''Github: = [https://github.com/campy Link]'''
+
+
+
+== Ulticampy Versión 2 == 
+
+'''TODA LA INFORMACIÓN EN: [http://www.ulticampy.com/ Ulticampywiki]'''
+
+Mas Grande, mas rápida y mas precisa
+
+[[File:Ulticampy2-1.jpeg|none|300px]] 
+[[File:Ulticampy2-2.JPG|none|300px]]
+[[File:Ulticamp2-3.JPG|none|300px]]
+[[File:DSC_0086.JPG|none|300px]]
+[[File:DSC_0046.JPG|none|300px]]
+
+
+== Ulticampy Version 1 == 
+
+'''Ulticampy 3D Printer'''
+[[File:Ulticampy.jpg|none|300px]]
+
+
+
+
+
+'''Videos de la impresora funcionando (Youtube)''':
+
+<videoflash type="youtube">YYdzM99KZmc</videoflash>

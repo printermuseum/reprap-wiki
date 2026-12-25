@@ -1,0 +1,31 @@
+{{Languages|Slic3r}}
+
+{{Development
+|status = working
+|image = Slic3r_screenshot.png
+|description = STL-to-GCODE translator
+|license = AGPLv3
+|author = Sound
+|categories = {{tag|Software/it}}
+|url = [http://slic3r.org slic3r.org]
+}}
+
+==Introduzione==
+
+Slic3r è un convertitore da STL in gcode, made in Italy. Ha le seguenti caratteristiche :
+
+* Velocità
+* Facile configurazione
+* Fornisce sia un interfaccia grafica che una linea di comando''' 
+* Software libero (ospitato su GitHub)
+* Nuove funzionalità
+* Facilità di installazione ('' 'nessuna dipendenza necessaria''')
+
+==Compatibilità==
+
+Slic3r è multipiattaforma: gira su Linux,Windows e MacOS.
+
+
+Per maggiori informazioni [http://slic3r.org/ http://slic3r.org/]
+
+[https://github.com/fioresarro/Slic3r-Manuale-Italiano Manuale Italiano]

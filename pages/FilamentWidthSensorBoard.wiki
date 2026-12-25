@@ -1,0 +1,53 @@
+{{Development
+<!--Header-->
+|name = FilamentWidthSensorBoard
+|status = Experimental
+<!--Image-->
+|image = FilwidthSensorBoardPCB.jpg
+<!--General-->
+|description = Filament Width Sensor Board
+|license = GPLv3+
+|author = lkcl
+|categories = [[:Category:Electronics|Electronics]], {{tag|Surface-mount_electronics}}
+|cadModel = Eagle
+|url = [http://hands.com/~lkcl/filwidth]
+}}
+= TSL1401CL Filament Width Board =
+
+<gallery>
+Image:FilwidthSensorBoardPCB.jpg
+</gallery>
+
+= Prototype =
+
+Features:
+
+* 
+
+
+= Header =
+[[Image:FilWidthHdr.jpg |thumb|200px]]
+
+
+* Pin 14 (row 1, left): 
+* Pin 13 (row 1, right):
+* Pin 12 (row 2, left): 
+* Pin 11 (row 2, right):
+* Pin 10 (row 3, left): 
+* Pin 9 (row 3, right): 
+* Pin 8 (row 4, left): 
+* Pin 7 (row 4, right): 
+* Pin 6 (row 5, left): 
+* Pin 5 (row 5, right): 
+* Pin 4 (row 6, left): 
+* Pin 3 (row 6, right): 
+* Pin 2 (row 7, left): 
+* Pin 1 (row 7, right):
+
+<br clear="all"/>
+
+= Source, BOM, Schematics =
+
+* GPLv3+ licensed CAD Files, git repository and relevant component datasheets: http://hands.com/~lkcl/filwidth/
+* Schematic: http://hands.com/~lkcl/filwidth/filwidth.pdf
+* BOM: http://hands.com/~lkcl/tmc2660/filwidth.html

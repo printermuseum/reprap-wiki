@@ -1,0 +1,90 @@
+{{Template:Mendel Documentation Header ES|Mechanical Construction}}
+
+Durante esta fase puede resultarte útil las [[especificaciones de montaje de Mendel]]. 
+
+== Circuitos superiores ==
+
+=== Lista de materiales(''BOM'') ===
+
+Para un solo montaje. 		
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Nombre'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad total'''
+| align="center" style="background:#f0f0f0;"|'''Tipo'''
+|-
+| motherboard-plate.par||1||1||Chapa [[Media:Mendel motherboard-plate.par.png|imagen]] [[Media:Motherboard-plate.par.dxf‎|DXF]]
+|-
+| extruder-controller-v2-2.par||1||1||PCB
+|-
+| reprap-mother-board-v1.1.par||1||1||PCB
+|-
+| m3-capx20.par||6||6||Cierre
+|-
+| m3-nut.par||12||12||Cierre
+|-
+| m3-nylock.par||6||6||Cierre
+|-
+| m3-washer.par||24||24||Cierre
+|-
+| 
+|}
+
+=== Montaje ===
+
+Se usan tuercas M3 como separadores para elevar las placas ligeramente. Esto ayudará luego a conseguir un cableado más cuidado.
+
+[[Image:circuit-board-top-assembly.PNG|500px]]
+
+
+== Circuitos inferiores ==
+
+=== Lista de materiales ===
+
+Para un solo montaje. 		
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Nombre'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad total'''
+| align="center" style="background:#f0f0f0;"|'''Tipo'''
+|-
+| stepper-plate.par||1||1||Chapa [[Media:Stepper-plate.par.png|Imagen]] [[Media:Stepper-plate.par.dxf‎|DXF]]
+|-
+| xlr-bracket_1off.par||1||1||RP
+|-
+| stepper-motor-driver-v2-3.par||3||3||PCB
+|-
+| usb-female-pcb.par||1||1||PCB
+|-
+| xlr-3-pin-male-d-type.par||1||1||Electrónica
+|-
+| m4-nylock.par||12||12||Cierre
+|-
+| m4-nut.par||2||2||Cierre
+|-
+| m4-washer.par||52||52||Cierre
+|-
+| m4x16-cap.par||12||12||Cierre
+|-
+| m4x40-cap.par||2||2||Cierre
+|-
+| 
+|}
+
+=== Piezas RP ===
+
+[[Image:circuit-board-bottom-printed-parts.PNG]]
+ 
+
+=== Montaje ===
+
+Las PCBs de los controladores de los motores están elevadas sobre la chapa con dos arandelas.
+
+[[Image:circuit-board-bottom-assembly.PNG|500px]]
+
+Las conexiones de alimentación y de USB se agarran bien con dos tornillos 40mm M4 con sus cabezas debajo de la placa apuntado hacia arriba.  Primero asegura el conector XLR macho usando dos tuercas comunes y arandelas.  Luego añade la placa USB (sin arandelas por debajo) y asegúrala con tuercas autoblocantes y arandelas en lo alto. 
+
+----
+Vuelve a la página de origen, [[Construcción mecánica de Mendel]].
+
+[[Category:Mendel/es]]

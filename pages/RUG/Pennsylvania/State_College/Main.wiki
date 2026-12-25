@@ -1,0 +1,226 @@
+{|  align="center"
+ | [[File:Scrug_logo_small.png|500 px|link=RUG/Pennsylvania/State_College/Main]]
+ |}
+
+{{RUG/Pennsylvania/State_College/Navbar}}
+
+__TOC__
+
+= Welcome! =
+
+Welcome to the State College RepRap User's Group Wiki! 
+
+*Our meetings are on the 1st and 3rd Wednesdays of the month at 7pm at [http://themakespace.com/ The Make Space], downtown in the alley behind Green Bowl and the Fraser Street garage.
+
+*Thank you for visiting our page. We are a group of RepRap users based out of Penn State & the State College area. We participate in designing new parts and improvements for RepRap and have created a new merging of the [[Mendel | Mendel]] and [[Prusa Mendel | Prusa]] RepRap designs which we call the [[Ohm | Open Hybrid Mendel]], or [[Ohm | OHM]] for short. We also are developing the RepRap [[Mullis]] as a low-cost laboratory robot capable of preforming DNA amplification via a polymerase chain reaction.
+
+*Our project is combined with class offerings at Penn State, so if you are interested and attend PSU be sure to contact us for information!
+
+*Click [http://reprap.org/wiki/RUG/Basic_Print_Tutorial here] for a tutorial on how conduct a print with a RepRap Mendel!
+
+*Submit your creations to [http://reprap.org/wiki/RUG/Pennsylvania/State_College/Software/Printrverse Printrverse], a student-run printing service.
+
+= What's New? =
+
+For what used to be new, check [[RUG/Pennsylvania/State College/History|PSU RUG History]].
+
+*'''05.01.14''' [http://www.sedtapp.psu.edu/design/index.php/ College of Engineering Design] Showcase at [http://en.wikipedia.org/wiki/Bryce_Jordan_Center The Bryce Jordan Center], more info can be found [http://www.lf.psu.edu/Dates.html here].
+*'''12.12.13''' College of Engineering Design Showcase at The Bryce Jordan Center, more info can be found [http://www.lf.psu.edu/Dates.html here].
+*'''04.25.13''' Printer showcase in the Engineering Design Expo at the Bryce Jordan Center.
+*'''12.13.12''' Printer showcase in the Engineering Design Expo at the Bryce Jordan Center.
+*'''11.28.12''' Samantha Yuhas had her article about [http://onwardstate.com/community/power-to-the-people-mass-manufacturing-for-the-masses-takes-off-with-edsgn-497d/ EDSGN 497D]  published in Onward State.  
+
+*'''11.12.12''': Participation in the [http://onwardstate.com/2012/04/11/calling-all-computer-geeks-psu-hackathon-starts-friday/ PSU Hackathon].
+*'''9.17.12''': Prior newslines archived.
+
+=WorkShop=
+ 
+[[File:312Hammond.jpg|500x500px]]
+
+This is an updated picture of the working area of PSU RUG.  The location is still 312 Hammond, but over Winter break 2013-2014, the room was reorganized to segregate the 3D printing space from the regular class space.  To the left of this picture is the space for the Penn State 3D printing club.
+
+[[File:panorama.jpg]]
+
+This is the working area of PSU RUG (before Spring 2014 semester), which the room 312 of Hammond Building of Penn State. Most of the printers are placed in this area.
+
+[[File:StatusBoard.jpg]]
+
+This is the status board of some of the printers. Check this first before using any printers.
+
+
+
+Students in 3D-printing class are smart and they make their efforts to all kinds of projects. The class is a place where students communicate with each other, learn from each other and have so much fun.
+
+<videoflash type="youtube">INw93S9zN7s</videoflash>
+
+=Projects & [[RUG/Pennsylvania/State College/Exceptional Edits|Exceptional Edits]]=
+
+{| border="1" cellpadding="5" cellspacing="0" align="center"
+|+ <big> '''EXTRUDER-RELATED'''
+|-
+! width=175px style="background: #efefef;" | Name
+! width=500px style="background: #efefef;" | Description
+|-
+| [[RUG/Pennsylvania/State College/Dual_Extruder | Dual Extruder]]
+| Development of a dual extrusion system for existing machines.
+|-
+| [[RUG/Pennsylvania/State College/Universal Paste Extruder | Universal Paste Extruder]]
+| Details on a universal paste extruder.
+|-
+| [[RUG/Pennsylvania/State College/Stepper_Paste_Extruder | Stepper Paste Extruder]]
+| Development of paste extruder driven by a stepper motor.
+|-
+| [[RUG/Pennsylvania/State_College/Paste_extruder | Paste extruder]]
+| An OHM compatible pressurize air based paste extruder.
+|-
+
+|}
+
+
+{| border="1" cellpadding="5" cellspacing="0" align="center"
+|+ <big> '''DESIGN AND PRINTING OF SPECIFIC OBJECTS'''
+|-
+! width=175px style="background: #efefef;" | Name
+! width=500px style="background: #efefef;" | Description
+|-
+| [[RUG/Pennsylvania/State_College/Printed_Quadcopter | Printed Quadcopter]]
+| Printed Quadcopter project.
+|-
+| [[RUG/Pennsylvania/State College/Razor Blade Designs | Razor Blade Designs]]
+| These are designs for razorblade holders designed by our 497D class.
+|-
+| [[RUG/Pennsylvania/State College/Pen_Plotter | Pen Plotter]]
+|A design for a universal pen holder. STL files posted.
+|-
+
+|}
+
+
+{| border="1" cellpadding="5" cellspacing="0" align="center"
+|+ <big> '''HOW TO CREATE AND USE REP RAPS USED IN EDSGN CLASS'''
+|-
+! width=175px style="background: #efefef;" | Name
+! width=500px style="background: #efefef;" | Description
+|-
+| [[RUG/Pennsylvania/State College/Base_Plate | Base Plate]]
+| Base Plate project.
+|-
+| [[RUG/Pennsylvania/State_College/PrintingInstructions | Printing Instructions]]
+| The users' guide for Penn State's 3D printers.
+|-
+| [[RUG/Pennsylvania/State College/Solidworks OHM | Solidworks OHM]]
+| Fully assembled OHM in SolidWorks.
+|-
+
+|}
+
+
+{| border="1" cellpadding="5" cellspacing="0" align="center"
+|+ <big> '''TYPES OF PRINTERS'''
+|-
+! width=175px style="background: #efefef;" | Name
+! width=500px style="background: #efefef;" | Description
+|-
+| [[RUG/Pennsylvania/State College/Mullis | Mullis]]
+| Open Source PCR machine.
+|-
+| [[RUG/Pennsylvania/State College/TechZone_InfoHub | TechZone Projects]]
+| Projects from TechZone we have completed or plan on undertaking.
+|-
+
+|}
+
+
+{| border="1" cellpadding="5" cellspacing="0" align="center"
+|+ <big> '''NEW IDEAS'''
+|-
+! width=175px style="background: #efefef;" | Name
+! width=500px style="background: #efefef;" | Description
+|-
+| [[RUG/Pennsylvania/State_College/StepperMotorCamera | Stepper-motor camera]]
+| A system to take picture of an object being printed.
+|-
+| [[RUG/Pennsylvania/State College/Waste Reclamation System | Waste Reclamation System]]
+|Discussion on recycling print material.
+|-
+
+|}
+
+
+{| border="1" cellpadding="5" cellspacing="0" align="center"
+|+ <big> '''CODING'''
+|-
+! width=175px style="background: #efefef;" | Name
+! width=500px style="background: #efefef;" | Description
+|-
+| [[RUG/Pennsylvania/State_College/Vertex_Param | Vertex Parametrization]]
+| Development of OpenSCAD code for variable-angle vertices.
+|-
+| [[RUG/Pennsylvania/State College/CAD | CAD files]]
+| Posting Page for CAD files.
+|-
+
+|}
+
+
+{| border="1" cellpadding="5" cellspacing="0" align="center"
+|+ <big> '''OTHER PROJECTS'''
+|-
+! width=175px style="background: #efefef;" | Name
+! width=500px style="background: #efefef;" | Description
+|-
+| [[RUG/Pennsylvania/State_College/3D_scanning | 3D Scanning]]
+| Replicating objects using a 3D scanner.
+|-
+| [[RUG/Pennsylvania/State College/Hot_Tip | Hot Tip]]
+| Hot Tip project.
+|-
+|-
+| [[RUG/Pennsylvania/State College/SolarPanel | SolarPanel]]
+| Solar Panel Project.
+|-
+|}
+
+=Useful Links=
+*[http://reprap.org/wiki/SCRUG/Calibrations Calibrating Printer]
+*[http://reprap.org/wiki/Full_Rod_Cut_List Full Rod Cut List]
+*[http://www.reprap.org/wiki/PCB_Design  PCB Design using RepRap]
+*[[Gcode#RepRap_G_Code_Fields | G-Code]]
+*[http://wiki.makerbot.com/configuring-skeinforge Good Skeinforge primer]
+*[http://ultimachine.com/content/mendel-notes Skeinforge PLA Profile]
+*[http://www.mendel-parts.com/new_forum/phpBB3/viewtopic.php?f=37&t=119 Gen6 SF Settings]
+*[http://www.hive76.org/all-about-patents All About Patents]
+*[[Tips for Printing with RepSnapper]]
+*[http://reprap.org/wiki/Teacup_Firmware Teacup Firmware]
+*[[Plotting]]
+*[http://www.riccibitti.com/pcb/pcb.htm DIY PCBs toner transfer method]
+*[[File:PSURUGQR.png|20px]] [http://reprap.org/wiki/File:PSURUGQR.png Our RUG's QR Code ]
+*[http://reprap.org/wiki/File:jan30-2012.zip A Skeinforge Profile]
+*[http://reprap.org/wiki/RUG/Pennsylvania/State_College/Trouble_Shooting_Guide Troubleshooting Guide]
+*[http://reprap.org/wiki/RUG/Pennsylvania/State_College/RepRap_Media_Timeline Media Timeline]
+*[http://psu.printrverse.com/ Penn State Print Service]
+*[http://www.plasticsintl.com/plastics_chemical_resistence_chart.html Chemical Resistance Chart]
+*[http://reprap.org/wiki/User:Snc5178/Prntr MendelMax 1.5 Guide]
+*[[RUG/Pennsylvania/State_College/Printing_Material| Student Printing Material Guide]]
+*[[RUG/Pennsylvania/State_College/PrintingInstructions | Rep Rap Printing Instructions]]
+
+
+<br><br>
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?223 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?223,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+<br><br>
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College| ]]

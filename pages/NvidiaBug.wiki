@@ -1,0 +1,25 @@
+== Nvidia graphics cards and Java 3D ==
+
+On many systems with Nvidia graphics cards, Java 3D provokes a bug when it is run, giving an exception that will say something like <tt>libnvidia-tls.so.1: cannot handle TLS data</tt>.  Here is how to fix that:
+
+You have two files named <tt>libnvidia-tls.so.1.0.6106</tt> which will turn out to have different sizes (the <tt>1.0.6106</tt> may change with different versions).
+
+One is in <tt>/usr/lib</tt> (2352 bytes) and the other is in <tt>/usr/lib/tls</tt> (2004 bytes).
+
+Rename the one in <tt>/usr/lib/tls</tt> from <tt>libnvidia-tls.so.1.0.6106</tt> to <tt>libnvidia-tls.so.1.0.6106-tls</tt>
+
+Then copy the <tt>libnvidia-tls.so.1.0.6106</tt> located at <tt>/usr/lib</tt> to <tt>/usr/lib/tls</tt>.
+
+Sometimes the open-source Nvidia driver gives problems.  Check your file /etc/X11/xorg.conf (or /etc/X11/XF86Config on some systems).  If it contains a line that says:
+
+<tt>       Driver          "nv"</tt>
+
+change that to
+
+<tt>       Driver          "nvidia"</tt>
+
+
+-- Main.AdrianBowyer - 14 Dec 2006
+
+
+[[Category:Principles]]

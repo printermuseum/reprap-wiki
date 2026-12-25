@@ -1,0 +1,124 @@
+{{Development
+|name = XCbot
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = araspitfire
+|reprap = Mendel
+|categories = [[:Category:T-Slot|T-Slot]][[Category:T-Slot]], [[:Category:Aluminum|Aluminum]][[Category:Aluminum]]
+|url =[[http://araspitfire.blogspot.com]]Blog
+}}
+=Description=
+Another [[Extruded Aluminum]] Cartesian Bot.
+
+[[Image:IMG_3601.jpg|left|300px|This is 800 pixels wide, and on the left.]]
+ 
+
+'''Structure:''' <br /> 
+Flexlink XC aluminum structural tslot extrusion.
+
+'''Configuration:'''  <br />
+Similar to Mendel.
+
+'''Build Volume:'''   <br />
+33cm High x 30cm Wide (X) x 23.5cm Deep (Y)
+
+'''Materials:'''  <br />
+Aluminum extrusion.  
+
+
+
+
+
+
+
+
+Note:
+After printing and using a Mendel for some time.  I have decided that XCBot is not worth 'filling out', with respect to specific build information.
+
+While it prints fine, and is very robust.. the cost was about 1000 euros, and there are core aspects of the design that I would not reccommend.  Specifically the Z axis sliders.. were expensive and not as good as the bearing configuration on the X and Y.  XCBot much louder in operation, due to the radiative nature of the materials.. and the NEMA 23 motors.
+
+Additionally, it is my opinion that anyone who could fabricate the custom parts, would likely 'go their own way'... so the effort to 'finish' this description would be better spent on other things.
+
+----
+
+=Files (Coming Soon!!!)=
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:xcbot_solid_model.xml.zip|.xml.zip]], [[media:xcbot_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:xcbot_many_parts.zip|.xml.zip]], [[media:xcbot_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:xcbot_even_more_files.zip|.xml.zip]], [[media:xcbot_even_more_files.stl.zip  |.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ Please edit this and click the links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+[[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+
+=Bill of Materials/Parts List=
+*
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?177,52036 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?177,52036,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+==Downloads==
+Coming soon.
+
+=Photos and Drawings=
+<gallery>
+Image:TSLOTStrap1.jpg|Inventor Model
+Image:IMG_3602.jpg| Front View
+Image:IMG_3604.jpg| Back Side
+Image:IMG_3605.jpg| Z Leadnut
+Image:IMG_3608.jpg| Bottom View
+Image:IMG_3618.jpg| X Carriage
+Image:IMG_3613.jpg| Yoke Detail
+
+</gallery>
+
+
+==Links==
+[http://araspitfire.smugmug.com/Other/Reprap/12334669_ii9Jk#937064269_DNHEC]Smugmug Photo Page  (lots more images)
+
+[http://araspitfire.blogspot.com/]Blog for this project.
+
+==Notes:==
+Try using sample mediawiki stuff from [[Example]] --[[User:Sebastien Bailard|Sebastien Bailard]] 23:14, 17 July 2010 (UTC)
+
+
+This bot seems to be named after FlexLink's brand of extruded t-slot, series XC. [http://www.flexlink.com/en/offering/conveyor-systems/structural-systems/xc.jsp]

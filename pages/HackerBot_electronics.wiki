@@ -1,0 +1,567 @@
+{{RepRapNavigation|name=HackerBot|optional_field=electronics}}
+
+
+===Electronics diagram===
+
+<div align=center>[[File:Hackerbot-wiring.jpg]]</div>
+
+
+----
+
+====Power supply====
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #B40404; border: 1px solid #191007; text-align:center; font-size:x-large;">'''** PLEASE TAKE CARE! RISK OF INJURY, ELECTRIC SHOCK OR FIRE **</div>
+
+{| border=1
+|+ ''' #1 MAINS CABLE '''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || Power cable || L. 25cm, 3 x 1mm power cable 
+|-
+| align=center | 1 || Power cable 2° PSU || L. 20cm, 3 x 1mm power cable 
+|-
+| align=center | 1 || Power cable || L. 10cm,  2 x 1mm power cable 
+|-
+| align=center | 6 || Female fast-on connector || fully insulated type  (ex: RS 624-1178) 
+|-
+| align=center | 1 || Female fast-on connector for earth cable|| not insulated type  (ex: RS 624-1178) 
+|-
+|}
+
+[[File:Hackerbot step 34.jpg|600px|thumb|center|HackerBot Power supply wiring]]
+
+
+
+{| border=1
+|+ '''Power supply Inlet'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || Back panel PMMA || 449x79x5mm
+|-
+| align=center | 2 || M3x15 countersunk screws, 2x M3 nyloc nuts, 2x M3 washer || 
+|-
+| align=center style="color:green;background-color:#ffffcc;" | 1 || Power inlet || Bulgin BVA01/Z0000/11 with Light (RS: 352-1825)
+|-
+| align=center style="color:green;background-color:#ffffcc;" | OR || Power inlet || Bulgin BVA01/Z0000/10 w/o Light (RS: 352-1819)
+|-
+| align=center | 1 || Power inlet fuse || 230V use a 2A fuse (20mm type) - 110V use a 4A fuse.
+|}
+
+
+Bulgin Inlet connector datasheet: [http://www.bulgin.co.uk/Products/Polysnap_Connectors/BVA-BVB_Series.html]
+
+Assemble back panel with Bulgin inlet:
+
+[[File:Hackerbot step 34.1.jpg|600px|thumb|center|HackerBot Power supply inlet]]
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #B40404; border: 1px solid #191007; text-align:center; font-size:x-large;">'''** 110V / 230V is lethal. Please do not do wirings if you are not a tech and are you very sure what are you doing.  **</div>
+
+
+'''CHECK OUT the numbers/letters on the inlet backpanel. Dual pole switch are on A-A, and B-B.
+So same cable color on same letter.'''
+
+[[File:Hackerbot step 34.2b.jpg|600px|thumb|center|HackerBot Inlet connections]]
+
+
+cable all together: 
+
+[[File:Hackerbot step 34.2.jpg|600px|thumb|center|HackerBot Power supply]]
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #B40404; border: 1px solid #191007; text-align:center; font-size:x-large;">'''Bulgin inlet is VERY DANGEROUS because one power joint is not isolated!
+
+'''PLEASE USE HOT GLUE TO INSULATE ALL THE INLET BACK'''</div>
+
+[[File:Hackerbot step 34.3.jpg|600px|thumb|center|HackerBot inlet insulation]]
+
+
+'''DO EARTH CONNECTION TO CHASSIS, THIS IS MANDATORY. EVERY METAL PARTS MUST BE EARTHED!'''
+
+[[File:Hackerbot step 34.4.jpg|600px|thumb|center|HackerBot inlet insulation]]
+
+
+'''YOU MUST PLACE A VERY DEATH DANGER ADHESIVE!'''
+
+[[File:Hackerbot step 34.5.jpg|600px|thumb|center|HackerBot voltage danger]]
+
+
+----
+
+====RUMBA Controller====
+
+* n.1 RUMBA Controller board
+* n.4 DRV8825 Stepper motor Driver
+* n.4 M3x6 socket head scews (for pcb)
+* n.1 RUMBA BOX
+* n.4 M3x8 countersink socket head screws (rumba box cover)
+* n.4 M3x12 socket head screw
+* n.4 M3 nuts + washer
+* n.1 FAN 60x60x10
+* n.4 M3x25 socket head screw + nuts + washer (fan screws)
+
+
+[[File:Hackerbot step 35.3.jpg|600px|thumb|center|HackerBot RUMBA]]
+
+
+
+====MEGATRONICS Controller====
+
+* n.1 MEGATRONICS V3 Controller board
+* n.4 DRV8825 Stepper motor Driver
+* n.4 M3x6 socket head scews (for pcb)
+* n.1 MEGATRONICS BOX
+* n.1 MEGATRONICS BOX COVER (lasercut)
+* n.4 M3x6 socket head screws (box cover) + washer
+* n.4 M3x6 socket head screw
+* n.4 M3x12 nuts + n.8 washer + nuts
+
+
+
+----
+
+
+{| border=1
+|+ ''' #2 12V Power Supply '''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || #30 PSU-DRIVER silicon cable 0.5 mm || length: 55cm (red)
+|-
+| align=center | 1 || #30 PSU-DRIVER silicon cable 0.5 mm || length: 55cm (black)
+|-
+| align=center | 3 || #30 DRIVER-DRIVER silicon cable 0.5 mm || length: 12cm (red)
+|-
+| align=center | 3 || #30 DRIVER-DRIVER silicon cable 0.5 mm || length: 12cm (black)
+|-
+| align=center | 1 || #16 PSU-CONTROLLER silicon cable 1 mm || length: 85cm (red)
+|-
+| align=center | 1 || #16 PSU-CONTROLLER silicon cable 1 mm || length: 85cm (black)
+|-
+| align=center | 1 || terminali stagnati || 
+|-
+| align=center | * || Shrink tube || 
+|-
+|}
+
+
+{| border=1
+|+ ''' #3 24V Power Supply HEATBED'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || #17 PSU-Power HEATBED silicon cable 1 mm || length: 85cm (red)
+|-
+| align=center | 1 || #17 PSU-Power HEATBED silicon cable 1 mm || length: 85cm (black)
+|-
+| align=center | 1 || #KIT-SSR PSU-SSR silicon cable 1 mm || length: 55cm (red)
+|-
+| align=center | 1 || #KIT-SSR SSR-HEATBED silicon cable 1 mm2 || length: 145cm (red)
+|-
+| align=center | 1 || #KIT-SSR SSR-HEATBED silicon cable 1 mm2 || length: 145cm (black)
+|-
+| align=center | 1 || SSR-CONTROLLER silicon cable 1 mm2 || length: 50cm (red)
+|-
+| align=center | 1 || SSR-CONTROLLER silicon cable 1 mm2 || length: 50cm (black)
+|-
+| align=center | 1 || terminali stagnati
+|-
+| align=center | * || Shrink tube || 
+|-
+|}
+
+{| border=1
+|+ ''' #4 Controller Driver '''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || #27 EXTRUDER 0-DRIVER 4X0.25mm || length: 85cm 
+|-
+| align=center | 1 || #26 EXTRUDER 1-DRIVER 4X0.25mm || length: 90cm 
+|-
+| align=center | 1 || #23 Y-DRIVER 4X0.25mm || length: 75cm 
+|-
+| align=center | 1 || #24 X-DRIVER 4X0.25mm || length: 70cm 
+|-
+| align=center | 1 || terminali: stagnato/connettore ingresso scheda
+|-
+| align=center | * || Shrink tube || 
+|-
+|}
+
+
+{| border=1
+|+ ''' #5 Driver Motor'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || #24.1 X motor cable || 4x0.25 mm2 , length: 115cm 
+|-
+| align=center | 1 || #23.1 Y motor cable || 4x0.25 mm2 , length: 1,75m 
+|-
+| align=center | 1 || #22.1 Z motor cable || 4x0.25 mm2 , length: 60cm 
+|-
+| align=center | 1 || #27.2 EXTRUDER 0 cable with GX16 4 pin || 4x0.25 mm2 , length: 75cm 
+|-
+| align=center | 1 || #26.2 EXTRUDER 1 cable with GX16 4 pin || 4x0.25 mm2 , length: 70cm 
+|-
+| align=center | * || Shrink tube || 
+|-
+|}
+
+Stepper motor wiring scheme:
+
+<table border=1>
+<tr><td>'''MOTOR Cable'''</td><td>'''PANEL CONNECTOR'''</td><td>'''CABLE (LiYY 4x0.25)'''</td><td>'''Phase'''</td></tr>
+<tr><td>RED</td><td align=center>pin 1 </td><td>Yellow</td><td>1A</td></tr>
+<tr><td>BLU</td><td align=center>pin 2</td><td>White</td><td>1B</td></tr>
+<tr><td>GREEN</td><td align=center>pin 3</td><td>Green</td><td>2A</td></tr>
+<tr><td>BLACK</td><td align=center>pin 4</td><td>Brown</td><td>2B</td></tr>
+</table>
+
+
+AdapterStick with external driver:
+
+<table border=1>
+<tr><td>'''Cable color'''</td><td>'''SIGNAL'''</td></tr>
+<tr><td>YELLOW</td><td align=center>GND</td></tr>
+<tr><td>WHITE</td><td align=center>DIR</td></tr>
+<tr><td>GREEN</td><td align=center>STEP</td></tr>
+<tr><td>BROWN</td><td align=center>ENABLE</td></tr>
+</table>
+
+
+Wire the X Y and Z motor:
+
+
+
+
+{| border=1
+|+ ''' #6 Endstop'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || X end stop holder  || [[File:X Endstop holder.stl]]
+|-
+| align=center | 2 || X end stop holder screw  || M3x10 + washer + nut
+|-
+| align=center | 1 || Y end stop holder  || [[File:Y Endstop holder.stl]]
+|-
+| align=center | 1 || Y end stop holder screw || M3x10 + washer + nut
+|-
+| align=center | 1 || z end stop holder || (vedi scheda montaggio supporto z)
+|-
+| align=center | 3 || X/Y end stop || mechanical endstop with lever
+|-
+| align=center | 2 || M5x12 Socket head screw || 
+|-
+| align=center | 2 || M5 post assembly nut || 
+|-
+| align=center | 1 || #13 X Endstop 3x0.15 LiYY cable || length: 140cm
+|-
+| align=center | 1 || #14 Y Endstop3x0.15 LiYY cable || length: 140cm
+|-
+| align=center | 1 || #15 Z Endstop 3x0.15 LiYY cable || length: 120cm
+|-
+| align=center | 3 || 3x1 dupont connector || 
+|}
+
+
+{| border=1
+|+ ''' HOTEND 1 '''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || #19.1 2x0.25 mm2 LiYY cable with GX16-4 panel connector || length: 90cm 
+|-
+| align=center | 1 || #1.1 2x0.25 mm2 termocouple cable || length: 90cm 
+|-
+| align=center | * || Shrink tube || 
+|-
+|}
+
+
+{| border=1
+|+ ''' HOTEND 2'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || 2x0.25 mm2 LiYY cable with GX16-4 panel connector|| length: 90cm 
+|-
+| align=center | 1 || 2x0.25 mm2 LiYY cable termocouple cable|| length: 90cm 
+|-
+| align=center | * || Shrink tube || 
+|-
+|}
+
+
+{| border=1
+|+ ''' HEATBED NTC'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || #4 2x0.15 mm2 cable || length: 100cm 
+|-
+
+|}
+
+{| border=1
+|+ '''#8 HotEnd controller'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 2 || #19 2x0.25 mm cable || length: 115cm 
+|-
+| align=center | 2 || #1 2x0.14 mm2 LiYY cable || length: 95cm 
+|-
+| align=center | 2 || GX16-4 Panel connector || 4 pins
+|-
+| align=center | * || Shrink tube || 
+|-
+|}
+
+
+{| border=1
+|+ '''#9 Hotend Fan (E3D fans)'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || #7 2x0.14 mm2 LiYY cable || length: 120cm 
+|-
+| align=center | 1 || #7.1 2x0.14 mm2 LiYY cable || length: 110cm 
+|-
+| align=center | 1 || GX16-5 Panel connector || 5-pins
+|-
+| align=center | * || Shrink tube || 
+|}
+
+
+
+{| border=1
+|+ '''#11 Cooling Fan '''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || #8 2x0.14 mm2 LiYY cable || length: 115cm 
+|-
+| align=center | 1 || #8.1 2x0.14 mm2 LiYY cable || length: 105cm
+|-
+| align=center | 1 || GX12-2 Panel connector || 2 pins
+|-
+| align=center | * || Shrink tube || 
+|}
+
+====Motor cabling====
+
+
+Stepper motor wiring scheme:
+
+<table border=1>
+<tr><td>'''MOTOR Cable'''</td><td>'''PANEL CONNECTOR'''</td><td>'''CABLE (LiYY 4x0.25)'''</td><td>'''Phase'''</td></tr>
+<tr><td>RED</td><td align=center>pin 1 </td><td>Yellow</td><td>1A</td></tr>
+<tr><td>BLU</td><td align=center>pin 2</td><td>White</td><td>1B</td></tr>
+<tr><td>GREEN</td><td align=center>pin 3</td><td>Green</td><td>2A</td></tr>
+<tr><td>BLACK</td><td align=center>pin 4</td><td>Brown</td><td>2B</td></tr>
+</table>
+
+Wire the X Y and Z motor:
+
+[[File:Hackerbot step 36.2.jpg|600px|thumb|center|HackerBot motor cabling]]
+
+
+
+----
+
+====Extruder cable====
+
+
+Wiring scheme:
+
+<table border=1>
+<tr><td>'''PANEL CONNECTOR'''</td><td>'''CABLE'''</td><td>'''note'''</td></tr>
+<tr><td align=center>1 &laquo;</td><td>SILICON RED</td><td>Extruder power +</td></tr>
+<tr><td align=center>2 &laquo;</td><td>SILICON BLACK</td><td>Extruder power ground</td></tr>
+<tr><td align=center>3 &laquo;</td><td>LiYY BROWN</td><td>NTC / T+</td></tr>
+<tr><td align=center>4 &laquo;</td><td>LiYY WHITE</td><td>NTC / T-</td></tr>
+</table>
+
+
+
+
+{| border=1
+|+ '''DIRECT EXTRUDER motor cable'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || #27.1 4x0.25 mm2 LiYY cable || length: 75cm 
+|-
+| align=center | 1 || GX16-4 Panel connector || 4 pins
+|-
+| align=center | * || Shrink tube || 
+|-
+|}
+
+
+[[File:Hackerbot step 36.jpg|600px|thumb|center|HackerBot cabling]]
+
+
+----
+
+
+
+====Panel connectors====
+
+
+Panel connector layout:
+
+[[File:Hackerbot step 36.1.jpg|600px|thumb|center|HackerBot motor panel connector]]
+
+
+----
+
+
+====Endstop====
+
+[[File:Hackerbot step 38.jpg|600px|thumb|center|HackerBot X Endstop]]
+
+
+* INSERT IMAGE OF ENDSTOP POSITION (endstops are in back-left position)
+
+
+----
+
+
+====LCD Controller====
+
+{| border=1
+|+ '''LCD Controller'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || RepRapDiscount XXL LCD  || 
+|-
+| align=center | 1 || XXL LCD case  || [[File:Bottom_Case_XXL.stl]]
+|-
+| align=center | 1 || XXL LCD case cover  || [[File:Top_Case_XXL.stl]]
+|-
+| align=center | 1 || XXL LCD knob  || [[File:controller_knob_2.stl]]
+|-
+| align=center | 1 || XXL LCD kill button  || [[File:Kill_Button_XXL.stl]]
+|-
+| align=center | 4 || KA20x15  || screws for plastic
+|-
+| align=center | 2 || Velcro strips  || 50x20 mm
+|}
+
+[[File:Hackerbot step 39.jpg|600px|thumb|center|HackerBot XXL LCD]]
+
+[[File:Hackerbot step 39.1.jpg|600px|thumb|center|HackerBot XXL LCD Case]]
+
+
+----
+
+
+====Power supply unit cabling====
+
+{| border=1
+|+ '''Power supply'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 2 || Switching power supply || 12V and 24V
+|-
+| align=center | 4 || M4x10 hex screw + washers|| 
+|-
+|}
+
+[[File:Hackerbot step 39B.jpg|600px|thumb|center|PSU]]
+
+
+
+
+====LED UPGPRADE====
+
+{| border=1
+|+ '''Led kit'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 2 || LED stip with Aluminum casing || 
+|-
+| align=center | 2 || #21 2x014mm cable: 140cm || 
+|-
+|}
+
+
+====5V PSU====
+
+{| border=1
+|+ '''Led kit'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || 4port USB power supply || 
+|-
+| align=center | 1 || 2x0.5mm silicon cable: 40cm || 
+|-
+| align=center | 4 || F-F Nylon 10mm spacer with M3x6 screws || 
+|-
+| align=center | 2 || microusb 15cm cable || power the RPi and LCD
+|-
+|}
+
+
+
+
+
+====Wiring kit====
+
+{| border=1
+|+ '''Wiring kit'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || Hellerman-Tyton cable tube D.25mm L:100mm|| 
+|-
+| align=center | 1 || Hellerman-Tyton cable tube D.10mm L:85mm|| 
+|-
+| align=center | 10 || Nylon Fascette  || 
+|-
+|}
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #FFFBCC; border: 1px solid #FFCC01; text-align:center; font-size:x-large;">'''** ELECTRONICS COMPLETE **</div>
+
+
+
+----
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #00FF00; border: 1px solid #808080; text-align:center; font-size:x-large;">'''** GO TO >> [[HackerBot extruder]] **</div>
+
+[[Category:HackerBot|electronics]]

@@ -1,0 +1,25 @@
+{{RepRapNavigation|name=Lawson}}
+[[Category:Build manuals]]
+
+{{Development
+|name = Lawson
+|status = experimental
+|image = Lawson-wiki-photo.jpg
+|description = Lawson is a 3D printer with accurate linear motion and a mechanically stiff frame.
+|license = [[GPL]]
+|author = Scottlawsonbc
+}}
+
+=Overview=
+The Lawson printer is composed of multiple mechanical assemblies:
+* Metal frame assembly
+* X-axis assembly
+* Y-axis assembly
+* Z-axis assembly
+* Electronics assembly
+
+Construction of each assembly will be covered on this page.
+
+
+=Metal Frame Assembly=
+[[File:Lawson-base-frame-assembly.png|thumb|Metal frame components are highlighted in blue]].

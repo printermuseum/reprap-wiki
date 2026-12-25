@@ -1,0 +1,29 @@
+{{languages}}
+{{RepRapNavigation|name=Mendel}}
+
+{{Mendel Documentation Header}}
+
+[[Image:mendel.jpg|right|x350px]]
+
+Το μοντέλο Mendel είναι η τωρινή και σταθερή έκδοση του RepRap. Όμως η κοινόητα των χρηστών καινοτομεί συνεχώς, κάνοντας το καλύτερο και αυτές οι βελτιώσεις μπορούν να ενσωματωθούν στην σταθερή έκδοση με το χρόνο. Για αυτό το λόγο υπάρχει πιθανότητα οι πληροφορίες στις ακόλουθες σελίδες μπορεί να μην είναι ξεκάθαρες. Σε περίπτωση που χρειάζεστε περισσότερη βοήθεια, υπάρχει μια ενεργή κοινότητα [http://forums.reprap.org forums], [irc://chat.freenode.net/#reprap IRC Channel], και [[email removed] λίστα e-mail]([http://reprap.org/mailman/listinfo/reprap-users εγγραφή]), οι οποίοι είναι διαθέσιμοι να σας βοηθήσουν. Σε αντάλλαγμα για την βοήθεια ζητάμε ένα πράγμα. Ολόκληρο το εγχειρίδιο του μοντέλου Mendel είναι διαθέσιμο για επεξεργασία από οποιονδήποτε (όπως είναι και ολόκληρη η ιστοσελίδα), το μόνο που έχεις να κάνεις είναι [http://reprap.org/mediawiki/index.php?title=Special:UserLogin&type=signup&returnto=Mendel_Build_Manual  Εγγραφή]. Εαν διατρέξετε σε προβλήματα, παρακαλώ ενημέρωστε το wiki για να βεβαιώσουν ότι άλλοι χρήστες δεν θα διατρέξουν τα ίδια προβλήματα. Και τώρα ξεκινά η διασκέδαση:
+
+Υπάρχουν επτά στάδια για να την κατασκευή ενός RepRap έκδοση ΙΙ "Mendel". Τα στάδια είναι:
+
+# [[Planning and preparing for a build|Σχεδιαμός και προετοιμασία για την κατασκευή]]
+# [[Installing RepRap on your computer|Κατέβασμα και εγκατάσταση του RepRap στον τπολογιστή σας]]
+# [[Circuit board construction|Κατασκευή του πλακέτας ολοκληρωμένου κυκλώματος]]
+# [[Microcontroller firmware installation|Εγκατάσταση του firmware για τον μικρο-επεξεργαστή]]
+# [[Mechanical construction|Μηχανική κατασκευή]]
+# [[Electronic wiring|Συνδεσμολογία]]
+# [[Commissioning|Ανάθεση]]
+
+Εαν εκτελέσετε τα παραπάνω βήματα με την σειρα παράταξης τους, θα μπορείτε να χρησιμοποιήσετε αυτά που έχετε κάνει για να βεβωιώσετε κάθε νέο στάδιο. Ακολουθήστε τους συνδέσμους για να βρείτε πως θα γίνει αυτό.
+If you do each in the order above, you will be able to use what you have done so far to test each new stage.  Follow those links to find out how to do each.
+
+<br style="clear:both"/>
+
+
+Θα βρείτε σημειώσεις για το σχέδιο Mendel, το οποίο περιέχει βελτιώσεις και γνωστά προβλήματα, παρακαλώ διαβάστε την σελίδα [[Machine_Issues]].
+
+
+[[Category:How to make Mendel]]

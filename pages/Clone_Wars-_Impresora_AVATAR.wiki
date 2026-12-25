@@ -1,0 +1,111 @@
+[[File:Reprap-gen2.png|right|300px]]
+
+__TOC__ 
+
+==Introducción==
+Impresora 3D construida desde cero siguiendo la '''Guía de montaje de la Prusa Iteration 2 elaborada por <font color="#FF0000">Juan González Gómez (Obijuan)</font>'''[http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2].
+Comentaré un poco el inicio, compra de materiales, donación, montaje, etc etc 
+
+==Ficha==
+{| class="wikitable" style="width:100%"
+|-
+|----------
+
+| <center>[[File:Avatar_jedim.jpg|350px]]</center>
+|
+* '''Nombre:''' <font color="#0000FF">ÁVATAR</font> 
+* '''Familia:''' [http://reprap.org/wiki/Prusa_Mendel Prusa Mendel]  original
+* '''Generación:''' 2
+* '''Material:''' Plástico ABS
+* '''Color:''' Negro
+* '''Impresora progenitora:''' [http://www.reprap.org/wiki/Clone_Wars:_Impresora_GrBot3D Grbot_3D]
+* '''Descendencia:''' [http://reprap.org/wiki/Clone_Wars:_Impresora_NeuroBot Neurobot] (04/05/2013)
+* '''Electrónica:''' [http://reprap.org/wiki/RAMPS_1.4 RAMPS 1.4]  + [http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560]
+* '''Firmware:''' Marlin
+* '''Extrusor:''' [http://reprap.org/wiki/J_Head_Nozzle J-head] con boquilla de 0.5 mm
+* '''Nacimiento''': el 10/02/2013 imprusó su primera pieza... la ficha de casino! a las 10:21 am.
+| <center>[[File:Logoavatar.png|150px]]</center>
+|---------
+
+|}
+
+==Autor==
+'''Juan Robles''' 
+
+==Historia==
+Tras hablar con un compañero que me comenta una noticia vista en la TV sobre algo de impresoras 3D me pongo a investigar con la gran herramienta de Google y llego hasta el flamante proyecto REPRAP, y a los pocos minutos llegaba al proyecto CLONE WARS, me registraba y empezaba a leer los mensajes del grupo.
+En cuanto vi algunos videos que se veían imprimiendo y parte de los tutoriales decidí que tenía que montar yo mismo una de estas maravillosas máquinas.
+Buscando por la Wiki localicé a dos granadinos pruseros y me puse en contacto con ellos. Exodous me dijo que me facilitaría un hobbed bolt hecho por él y Federico Coca me donaba las piezas para mi prusa i2!! pedazo de pruseros granadinos!!
+Comencé como un loco a buscar piezas para conseguir montar la impresora con la mejor relación calidad/precio... y aquí ya empieza el ansia a convertirse en ansia viva y posteriormente el SAV me invade...
+Y tras muchos dolores de cabeza... la Prusa i2 ÁVATAR asciende a la categoría de Jedi el 10 de Febrero de 2013 imprusando su primera ficha de casino!!! 
+
+===<font color="#FF0000">Donación Clon Wars RECIBIDA</font>===
+* '''Jueves 31/1/2013:''' Federico Coca me entrega para la construcción de ÁVATAR
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:JuegoDon1.jpg|300px|thumb|center|'''Juego de piezas donado''']]</center>
+| <center>[[File:CuerpoExtrusorDon1.jpg|300px|thumb|center|'''Me dona también las piezas para construir el cuerpo del extrusor  Jonaskuehling''']]</center>
+| <center>[[File:Donacion.jpg|400px|thumb|center|'''La donación Clon Wars''']]</center>
+|---------
+|}
+===<font color="#FF0000">ÁVATAR se convierte en.... SITH! :P</font>===
+* '''Domingo 10/2/2013:''' Se imprime la ficha de casino... y tras un fin de semana de quebraderos de cabeza de diversos fallos... llega la hora del bautizo... [https://www.youtube.com/watch?v=iwv9mNRzVic Bautizo de ÁVATAR]
+
+===<font color="#FF0000">Donación Clon Wars REALIZADA</font>===
+* '''Lunes 25/2/2013:''' Le entrego sus piezas a Jose María Torralba para construir su Prusa 2
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:Donacion_avatar.JPG|300px|thumb|center|'''Juego de piezas donado''']]</center>
+| <center>[[File:Donacion_avatar2.JPG|400px|thumb|center|'''La donación Clon Wars''']]</center>
+|---------
+|}
+===<font color="#FF0000">Nacimiento de [http://reprap.org/wiki/Clone_Wars:_Impresora_NeuroBot Neurobot], mi primera descendencia</font>===
+* '''Domingo 4/5/2013:''' JMTorralba imprime su primera pieza con Neurobot, que asciende a Jedi, y por tanto ¡¡ ÁVATAR asciende a Consejero Sith !!
+
+== Microtutoriales ==
+
+=== Marlin ===
+==== El homming del eje Z varía de altura cada vez que se ejecuta ====
+Si al hacer homming en el eje Z vemos que cada vez que lo hacemos cambia de altura como [http://www.youtube.com/watch?v=i9-9NZ_L4ds&feature=youtu.be en este video]: 
+
+La solución es ir a la pestaña Configuration_adv.h y cambiar el parámetro siguiente:
+
+define Z_HOME_RETRACT_MM 1
+
+cambiamos el valor 1 por 3 para que quede de la siguiente forma:
+
+define Z_HOME_RETRACT_MM 3
+
+==== Errores a la hora de compilar ====
+# Si has cambiado el valor del puerto en la variable "#define SERIAL_PORT 0" por el puerto COM de tu RAMPS, vuelve a ponerlo a 0 porque ese valor no está relacionado realmente con eso.
+# Si has configurado el LCD y has cambiado el lenguaje a español, hay que añadir la siguiente variable al archivo language.h en la sección español:
+##define MSG_Z_MAX "z_max: " (añadirla debajo de la de Y_MIN por ejemplo)
+
+==== La opción "COOLDOWN" de la pantalla LCD sólo desconecta el hotend y no la heatbed ====
+Este problema es debido a que no se admite el envío de un GCODE múltiple en una sola línea de comandos, la única opción de momento es definir un parámetro para desconectar el hotend y otro la heatbed, para ello:
+# Buscamos en el archivo ultralcd.cpp la siguiente línea: 
+## MENU_ITEM(gcode, MSG_COOLDOWN, PSTR("M104 S0,nM140 S0"));
+# Y la sustituimos por estas dos: 
+## MENU_ITEM(gcode, MSG_COOLDOWN, PSTR("M104 S0"));
+## MENU_ITEM(gcode, MSG_COOLHB, PSTR("M140 S0"));
+# Ahora vamos al fichero language.h y buscamos donde se define MSG_COOLDOWN en el idioma que tengamos configurado y sustituimos esa línea por estas dos:
+##define MSG_COOLDOWN "Cool Hotend" (si lo tienes en español pues ya pones Enfiar hotend o Enfiar HE, al gusto de cada uno, igual con el otro valor)
+##define MSG_COOLHB "Cool Heatbed"
+
+== Enlaces ==
+
+{| class="wikitable"
+|-
+|[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|-
+|[[File:Clone-Wars-granadaimprusa-logo.png|100px|link=:Category:Granada Imprusa]]
+| [[:Category:Granada Imprusa|Granada Imprusa @ RepRap]]
+|}
+
+[[Category:Clone wars/es]]
+[[Category:Granada Imprusa]]
+
+== EN CONSTRUCCIÓN ==

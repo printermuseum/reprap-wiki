@@ -1,0 +1,40 @@
+
+''This article is obsolete. [https://github.com/reprap The latest RepRap source code] is currently hosted at [[GitHub]].''
+
+= Subversion Repository =
+
+The source code for RepRap was once hosted on [https://sourceforge.net/projects/reprap SourceForge]. More information is available from the [https://sourceforge.net/svn/?group_id=159590 SourceForge subversion help page]. Instructions on setting up a development environment on your computer are listed [[RepRapOneDarwin#Software|here]] for various operating systems.
+See [[SubversionCommitGuidelines]] for tips on committing improvements.
+
+'''You can browse the repository via the web:''' <br/>
+[http://reprap.svn.sourceforge.net/viewvc/reprap/ http://reprap.svn.sourceforge.net/viewvc/reprap/]
+
+== Directory Structure ==
+
+The repository is moderately large (40+ MB).  To save bandwidth, please check out directories individually:
+
+'''reprap/host''' - Java sources for the host computer <br/>
+<code>svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/software/host</code>
+
+'''reprap/mechanics''' - Designs for the machine's parts <br/>
+<code>svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics</code>
+
+<code>svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/darwin/mechanics</code>
+
+<code>svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/huxley</code>
+
+'''reprap/electronics''' - Designs for the machine's circuitry <br/>
+<code>svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/electronics</code>
+
+<code>svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/darwin/electronics/</code>
+
+'''reprap/firmware''' - Software that runs on the machine's microcontroller (e.g. Arduino)<br/>
+<code>svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/software/firmware</code>
+
+<code>svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/darwin/firmware/</code>
+
+'''If you must check out the entire repository, use:''' <br/>
+<code>svn co https://reprap.svn.sourceforge.net/svnroot/reprap</code>
+
+
+[[Category:Development software‎]]

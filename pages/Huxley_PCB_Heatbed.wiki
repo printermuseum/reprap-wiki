@@ -1,0 +1,44 @@
+{{Development
+|name = PCB Heatbed for Huxley
+|image = Huxley-pcb-heatbed-photo.jpg
+|status = working
+|description = Release Version 0.1
+|author = Jmgiacalone
+|categories = [[:Category:Heated Bed|Heated Bed]][[Category:Heated Bed| ]], [[:Category:Electronics|Electronics]], [[:Category:Development|Development]], [[:Category:Mendel Development|Mendel Development]][[Category:Mendel Development]]
+|cadModel = gEDA
+|reprap=Electronics
+|url = https://github.com/reprappro/Heatbed}}
+
+==Introduction==
+
+PCB used as heater for build surface. Enables printing of large objects without warping.
+
+The board is designed to fit a standard RepRap Huxley build area, so 140x140mm. This design can be used with a bed mounted Mosfet circuit, allowing the power circuit to by-pass the main electronics, or driven directly from a Mosfet on-board the electronics.
+
+Thermistor is surface mount. The board has been designed to be mounted upside down, sandwiched between an Aluminium build surface and a thermal insulator (such as balsa plywood) underneath. The thermistor sits in a counterbore, so that it measures more directly the temperature of the build surface.
+
+There is also a probing circuit running around the outer perimeter of the board. Contact is made by the heads of the mounting screws (which are spring loaded), three of which are placed in series. This could potentially be used for auto levelling, as well as (crudely) digitising object.
+
+An on-board LED indicates when the heater is powered.
+
+==Board images==
+[[File:Huxley-pcb-heatbed.jpg|400px]]
+
+[[File:Huxley-pcb-heatbed-photo.jpg|400px]]
+
+==Where to get it==
+Available from RepRapPro Ltd [https://reprappro.com/shop/components/huxley-heatbed-pcb/ RepRapPro]
+
+Also available on [http://store.thingibox.com/en/temperature/30-heated_bed.html Thingibox]
+
+==Assembly==
+Oven reflow [http://reprap.org/wiki/Toaster_Oven_Reflow_Technique technique].
+
+Instructions on mounting the heatbed are here: [https://reprappro.com/documentation/huxley/heatbed-assembly/ Heatbed assembly].
+
+And [https://reprappro.com/documentation/huxley/wiring/#Step_7_Heated_bed_control_cable Heated bed control cable] for the wiring.
+
+==Files==
+https://github.com/reprappro/Heatbed
+
+[[Category:Electronics development]]

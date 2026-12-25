@@ -1,0 +1,62 @@
+{{Languages}}
+ 
+{{Prusa_i3_Rework_Sumario_PT}}
+ __FORCETOC__
+
+
+== Base de dados com a Lista dos Materiais ==
+
+[[Media:Prusa i3 Rework BOM.xlsx |Ficheiro Exel com a lista de todos os materiais]]
+
+== Partes Impressas ==
+
+[[Image: Prusa-i3-Nomenclature-pieces-plastiques.jpg|thumb|600px|center|Partes impressas necessárias para montar a Prusa i3 Rework.]]
+
+== Extrusora ==
+
+[[Image: Prusa-i3-Nomenclature-extrudeur-EN_updated.jpg|thumb|600px|center|Partes necessárias para montar a Prusa i3 Rework.]]
+Na versão portuguesa:
++ um ventilado de 4x4 e a seguinte peça:
+[[Image: 40mm fan dust.jpg|thumb|600px|center|Suporte para ventilador da impressão.]]
+[[http://reprap.pt/downloads/40mm_fan_dust.zip Download deste modelo aqui.]]
+
+== Varões roscados e lisos ==
+
+* 2x Varão liso Ø8x320 mm
+* 2x Varão liso Ø8x350 mm
+* 2x Varão liso Ø8x370 mm
+
+* 2x Varão roscado M5x300 mm
+* 4x Varão roscado M10x210 mm
+* 2x Varão roscado M10x380 mm
+
+== Partes Mecânicas ==
+
+[[Image: Prusa-i3-Nomenclature-pieces-mecaniques-EN.jpg|thumb|600px|center|Partes Mecânicas necessárias para montar a Prusa i3 Rework.]]
+
+== Heated bed - Mesa Aquecida ==
+
+[[Image: Prusa-i3-Nomenclature-Plateau-EN.jpg|thumb|600px|center|Partes necessárias para montar a Mesa da Prusa i3 Rework.]]
+
+== Electrónica ==
+
+[[Image: Prusa-i3-Nomenclature-electronique-EN.jpg|thumb|600px|center|Electrónica para a Prusa i3 Rework.]]
+
+== Parafusos, roscas, anilhas ==
+
+[[Image: Prusa-i3-Nomenclature-Vis-English.jpg|thumb|600px|center|Parafusos, roscas, anilhas para a Prusa i3 Rework.]]
+
+Deve ter à mão várias  Abraçadeiras de Plástico pequenas
+[[Image: Zipties.jpg|thumb|300px|center|Abraçadeiras ou braçadeira]]
+Correcção da imagem: Os parafusos 2x M3x60mm devem ser um pouco mais longos para poder inserir no ventilador de refrigeração da impressão. O recomendado é 2x M3x65mm.
+
+Se estiver a usar os fins de curso (endstops) da SainSmart e Makerbot então irá precisar de 2 M3 de cabeça lisa por cada fim de curso. Isto por estar perto da ligação e nestes dois casos pode colidir com os parafusos, impedindo assim que consigamos encaixar a ficha. Ainda assim é possível dobrar ligeiramente a ficha de forma a conectar os pins. O problema é que pode ficar demasiado apertado. Outra possibilidade será cortar com um X-acto a zona de plástico em volta dos parafusos, mas deve fazê-lo com bastante cuidados para não danificar a placa e os seus componentes.
+
+Se tiver dificuldades em encontrar parafusos de M3x60mm pode optar por cortar um varão roscado M3 e prender duas porcas de formas a fixar um dos lados. Utilize depois as molas e uma anilha. Os varões roscados podem ser facilmente encontrados numa drogaria em Portugal.
+
+== Estrutura de Alumínio ==
+
+* 1x Single frame, estrutura vertical
+* 1x Heated bed, base da mesa de impressão
+
+[[Category:Prusa i3 Rework]]

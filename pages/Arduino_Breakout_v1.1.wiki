@@ -1,0 +1,123 @@
+{{Deprecated|Arduino_Breakout_1_4}}
+
+If you have the old version, it still works great! No need to upgrade. The new version is 100% compatible, but has minor incremental upgrades that make it better.  If you don't have a board yet, it is recommended to use the latest version.
+
+= Arduino Breakout Shield v1.1 =
+
+
+
+== Overview ==
+
+The Arduino Breakout Shield is a shield that plugs into an Arduino and provides all the Arduino pins as screw terminals.  It is perfect for semi-permanent Arduino projects, or just general prototyping.  It provides access to all the Arduino pins, as well as providing extra GND, 3.3v, 5v, and Supply voltage pins for convenience.
+
+[http://www.flickr.com/photos/hoeken/2380379544/in/set-72157604345303071/ [[image:cache-2380379544_fdaaa28615.jpg|thumb]]]
+
+* '''You'll need a [[SolderingToolKit|soldering toolkit]] to do most of this.'''
+* '''Read our [[ElectronicsFabricationGuide|Electronics Fabrication Guide]] if you're new.'''
+
+=== Get It! ===
+
+==== Raw Components ====
+
+* [http://store.rrrf.org/product_info.php?products_id=64 Buy this PCB from the RRRF]
+* [http://parts.reprap.org/part/module/Arduino+Breakout+v1.1 Buy the components with ease w/ parts.reprap.org]
+
+==== Full Kit ====
+
+* Buy the full kit from the RRRF (PCB + Components) (soon!)
+
+<br clear="all"/>
+
+== Files ==
+
+You can [http://downloads.sourceforge.net/reprap/reprap-arduino-breakout-1.1.zip?modtime=1206561051&big_mirror=0 download the electronics files from Sourceforge].  
+
+This file contains the following:
+
+* GERBER files for getting it manufactured
+* PDF files of the schematic, copper layers, and silkscreen
+* Eagle source files for modification
+* 3D rendered image as well as POVRay scene file
+* exerciser code to test your board.
+
+== Interface ==
+
+The pins map exactly to the regular Arduino pins.  See the [http://www.arduino.cc/en/Tutorial/Foundations reference on the Arduino site] for more information.
+
+There is a reset button located on the shield which will reset your Arduino when pressed.
+
+== Build It ==
+
+=== Board Bugs (listed by version) ===
+
+* No bugs yet, please report any you find to the [http://forums.reprap.org forums].
+
+=== Printed Circuit Board ===
+[[image:cache-2380377192_c500b8c188.jpg|thumb]]
+
+You can either [http://store.rrrf.org/product_info.php?products_id=64 buy this PCB] from the RepRap Research Foundation, or you can make your own. The image above shows the professionally manufactured PCB ready for soldering.  Its also cheap, only $7.50 USD.
+
+<br clear="both"/>
+
+=== Components ===
+[[image:cache-2380377982_125ea92ee0.jpg|thumb]]
+
+For components, see this [http://spreadsheets.google.com/pub?key=pmEMxYRcQzzATwbOb71BmGA&output=html&gid=35&single=true&widget=true' Google Doc]
+
+==== Soldering Instructions ====
+[[image:cache-2379541911_ed952be746.jpg|thumb]]
+
+'''BUTTON'''
+
+You can insert the button in any orientation.  It snaps into place for easy soldering.
+<br clear="all"/>
+[[image:cache-2379542099_19b4b445a1.jpg|thumb]]
+
+'''Screw Terminals'''
+
+All 3 sets of terminals are the same size.  Make sure the openings are facing outside.
+
+<br clear="all"/>
+
+[[image:cache-2379542679_e20a9aef4b.jpg|thumb]]
+
+'''Arduino Pins'''
+
+Insert the long ends of the pins into the Arduino.  Once you have all of them inserted, flip the board upside down and place it so the pins poke through the board.  Solder all the pins into place.
+
+== Test It ==
+
+[[image:cache-2380380524_5d3c41b973.jpg|thumb]]
+
+Now that you have your Arduino shield tested, you'll want to test it.
+
+=== Wire it up! ===
+
+The wiring is very simple:
+
+# Get an LED
+# Put long end in 5V
+# Put short end in GND
+# Plug Arduino into computer.
+
+The LED should light up and you're done!  It doesn't have a limiting resistor, so it might burn out.  Don't run it for long.
+
+=== Use it! ===
+
+You can wire up anything you like to the breakout board and use it for semi-permanent things (like driving a RepRap machine)
+
+== History ==
+
+=== Previous Versions ===
+
+* A major bugfix on the [[Arduino_Breakout_1_0|Arduino Breakout Shield v1.0]]
+
+=== Changelog ===
+
+* Added ground plane.
+* Added 3rd row of screw terminals (w/ lots of power outputs)
+* Added reset button.
+* Moved D0/D1 back to main screw terminal.
+* Resized board slightly.
+
+[[Category:Deprecated electronics]]

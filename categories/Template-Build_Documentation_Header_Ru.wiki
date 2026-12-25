@@ -1,0 +1,19 @@
+{{notice2|Разработка документации [[{{{1}}}]]
+|<div>{{{2}}}</div>
+<div>{{{{{3}}}/{{{4|}}}}}</div>
+}}
+<br/><noinclude>
+==Примеры==
+===Страница верхнего уровня===
+====Вики-разметка====
+<pre>{{Mendel Documentation Header Ru}}</pre>
+====Результат====
+{{Mendel Documentation Header Ru}}
+===2nd Level Page===
+====Вики-разметка====
+'''''TODO''''' <pre>{{Mendel Documentation Header Ru|Изготовление и сборка механики}}</pre>
+====Результат====
+{{Mendel Documentation Header Ru|Изготовление и сборка механики}}
+
+[[Category:Template:Build Documentation Header Ru]]
+</noinclude>

@@ -1,0 +1,526 @@
+== Introducción ==
+
+[[File:i3-boxframe.jpg|thumb|right|alt=La Prusa i3 con el marco de madera.|La Prusa i3 con el marco de madera.]]
+
+La Prusa i3, al contrario que las versiones anteriores, se ha diseñado de forma paramétrica. Es decir, que no tiene unas medidas fijas, sino que podemos adaptarla a nuestras necesidades cambiando un archivo de configuración y volviendo a generar los ficheros STL. Gracias a esto podemos variar las dimensiones de las varillas, cambiar el tipo de rodamiento, etc. 
+
+Las medidas mostradas en esta página están puestas a modo de orientación. Si vas a imprimir algún STL de esta página asegúrate que corresponde a las medidas correctas.
+
+La Prusa i3 tiene un volumen de impresión de 20x20x20cm (10cm más de altura que la anterior). Además tiene menos piezas, tanto impresas como "vitaminas" (las partes impresas ocupan como 4 ó 5 veces menos de área de impresión que la Prusa 2). También es más estable en el eje X, y se construye el doble de rápido que la Prusa 2.
+
+Existen actualmente dos modelos de prusa i3. La principal diferencia es el tipo de marco que utiliza que puede ser de madera en forma de caja o de algún otro material (aluminio, metacrilato, ...) en forma de lámina. Las piezas impresas de ambos modelos difieren por lo que es importante decidir primero que tipo de marco vamos a montar. La versión que documentaremos aquí es la versión con el '''marco de madera'''.
+
+== Proteínas ==
+
+=== Estructura completa ===
+
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" | Imagen !! scope="col" | Pieza (STL) !! scope="col" | Cantidad !! scope="col" | Tiempo impresión !! scope="col" class="unsortable"| Comentarios
+|- align="center"
+| [[File:Pi3_bearing-guide.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/bearing-guide.stl bearing-guides]
+| 2
+| ¿?
+| Opcionales.
+
+El archivo STL contiene las dos unidades necesarias.
+
+Son 4 piezas que encajan entre sí para formar 2 piezas. Van con los rodamientos.
+
+|- align="center"
+| [[File:Pi3_bushing.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/bushing.stl bushings]
+| 3
+| ¿?
+| El archivo STL contiene las tres unidades necesarias.
+
+Esta pieza sirve para fijar las varillas lisas del eje Y a la cama caliente mediante rodamientos lineales.
+
+|- align="center"
+| [[File:Pi3_x-carriage.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/x-carriage.stl x-carriage]
+| 1
+| ¿?
+| El carro X tiene dos piezas para apretar la correa ("belt clamps") y necesita un cuerpo de extrusor especial de montaje horizontal.
+|- align="center"
+| [[File:Pi3_x-end.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/x-end.stl x-ends]
+
+[https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/x-end-abs.stl x-ends (ABS)]
+
+| 2
+| ¿?
+| El archivo STL contiene las dos unidades necesarias (motor y polea).
+
+Existe una versión especial para imprimir con ABS. La única diferencia es que los agujeros de las varillas tienen un poco más de diámetro. Sólo hay que imprimir uno de los dos archivos.
+|- align="center"
+| [[File:Pi3_y-axis-bracket.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/y-axis-bracket.stl y-axis-brackets]
+| 4
+| ¿?
+| El archivo STL contiene las cuatro unidades necesarias. Estas piezas sirven para fijar las varillas roscadas del eje Y al marco de madera mediante tornillos. Alternativamente se pueden hacer unos agujeros en la madera y fijar con bridas, y colocar tuercas y arandelas en las varillas del eje Y, ajustadas para hacer presión en la madera.
+|- align="center"
+| [[File:Pi3_y-axis-corner.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/y-axis-corner.stl y-axis-corners]
+| 4
+| ¿?
+| El archivo STL contiene las cuatro unidades necesarias.
+|- align="center"
+| [[File:Pi3_y-belt-holder.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/y-belt-holder.stl y-belt-holder]
+| 1
+| ¿?
+| Se atornilla por debajo de la cama caliente y sujeta la correa del eje Y.
+|- align="center"
+| [[File:Pi3_y-drivetrain.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/y-drivetrain.stl y-drivetrain]
+| 2
+| ¿?
+| El archivo STL contiene las dos unidades necesarias (motor y polea).
+|- align="center"
+| [[File:Pi3_z-axis.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa3/STL/z-axis.stl z-axis]
+| 4
+| ¿?
+| El archivo STL contiene las cuatro unidades necesarias (inferiores y superiores).
+|- align="center"
+| [[File:PI2-endstop.png|100px]]
+| [https://github.com/Obijuan/Clone-wars/raw/master/Printers/Prusa2/stl/16-endstop-holder-x3.stl endstop-holder.stl]
+| 3
+| 10 min
+| Soporte para final de carrera
+|- align="center"
+
+|}
+
+=== Piezas Extra ===
+
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" | Imagen !! scope="col" | Pieza (STL) !! scope="col" | Cantidad !! scope="col" | Tiempo impresión !! scope="col" class="unsortable"| Comentarios
+|- align="center"
+| [[File:Pi3_groovemount.png|100px]]
+| [https://github.com/CloneWars/Clone-wars/raw/master/Printers/Prusa3/STL/extras/groovemount.stl groovemount]
+| 1
+| ¿?
+| Pieza que parece haber sido diseñada para ajustar aquellos hotends con un rebaje en la parte del PEEK/PTFE, como por ejemplo el J Head (sin documentación). Para montar Budas o similares no hace falta esta pieza.
+|- align="center"
+| [[File:Pi3_gregs-wade-v3.png|100px]]
+| [https://github.com/CloneWars/Clone-wars/raw/master/Printers/Prusa3/STL/extras/gregs-wade-v3.stl gregs-wade-v3]
+| 1
+| ¿?
+| Extrusor diseñado para ser montado en el carro vertical de la Prusa 3. Tiene dos agujeros pasantes en la base para anclarlo al carro.
+|- align="center"
+| [[File:Jonas-big-gear.png|100px]]
+| [http://www.reprap.org/mediawiki/images/a/a4/Fishbone_Gear.stl Engranaje Grande]
+| 1
+| xxx
+| Engranaje grande
+|- align="center"
+| [[File:Jonas-small-gear.png|100px]]
+| [http://www.reprap.org/mediawiki/images/e/ee/Smallgearmod_fixed.stl smallgearmod_fixed.stl]
+| 1
+| 17 min
+| Engranaje pequeño
+|- align="center"
+|}
+
+=== Piezas Alternativas ===
+
+
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" | Imagen !! scope="col" | Pieza (STL) !! scope="col" | Cantidad !! scope="col" | Tiempo impresión !! scope="col" class="unsortable"| Comentarios
+|- align="center"
+| [[File:z-axis_ball_bearing_socket_preview_card.jpg|100px]]
+| [https://github.com/algspd/3D-Parts/tree/master/Prusa%203%20z%20axis]
+| 2
+| ¿?
+| El archivo STL contiene una unidad superior como alternativa a la original. Esta version registra la varilla roscada del eje Z para mejorar la firmeza de la máquina. Hay que imprimir uno derecho y uno izquierdo.
+|- align="center"
+|}
+
+=== Fotos ===
+
+{|
+|[[File:I3 schweppes.JPG|thumb|left|alt=Juego completo de piezas de la Prusa i3, extrusor incluido.|Juego completo de piezas de la Prusa i3, extrusor incluido.]]
+|[[File:Clon-90-esterpiscole.jpg|thumb|left|alt=Impresora Prusa i3, con el rollo de plástico montado encima.|Impresora Prusa i3, con el rollo de plástico montado encima.]]
+|}
+
+Fotos de una Prusa i3 montada: http://78.47.92.212/i3_pics/
+
+== Actualizaciones ==
+
+== Vitaminas (incompleto) ==
+
+En el ámbito de las impresoras auto-replicantes (repraps) se denominan vitaminas a todas aquellas partes que '''NO SON IMPRIMIBLES''' y que hay que comprarlas.
+{| class="wikitable sortable" 
+
+|- align="center"
+! scope="col" class="unsortable" | Imagen !! scope="col" | Pieza !! scope="col" | Cantidad !! scope="col" | Precio unidad !! scope="col" | Precio total !! scope="col" class="unsortable" | Tiendas !! scope="col" class="unsortable" | Comentarios
+
+|- align="center"
+| [[File:Motor-pap.png|100px]]
+| Motores paso a paso Nema 17
+| 5
+| --
+| --
+| 
+* [http://store.thingibox.com/es/motores/27-stepper_nema17.html#/tipo-un_eje_p_n_tb42ht47_1684ac Thingibox]: 15,73€ la unidad
+* [http://xyzprinters.com/electronics/89-stepper-motor.html xyzprinters]: 16€ la unidad
+* [http://reprapworld.com/?products_details&products_id=94&cPath=1614 RRW]: 12.5€ la unidad (x5)
+* [http://store.bcndynamics.com/es/mecanica/25-motor-paso-a-paso-nema-17.html BCNDynamics]: 14€ la unidad
+* [https://createc3d.com/shop/es/comprar-electronica-impresora-3d/493-comprar-motores-nema-17-32-kg-cm-precio-oferta.html Createc 3D]: 14€ la unidad
+| 1 para el eje x, 1 para el eje y, 2 para el eje z, 1 para el extrusor
+
+|- align="center"
+| [[File:Correas-T2 5.png|100px]]
+| Correas T2.5 o GT2 abiertas, 5mm de ancho. Longitud aproximada: 1 metro cada una.
+| 2
+| --
+| --
+| 
+* [http://store.thingibox.com/es/mecanica/7-correa_gt2.html#/tipo-gt2_ancho_6mm_x_1m Thingibox]: 3,27€ la unidad
+* [http://xyzprinters.com/belts/157-prusa-t25-optimized-belt-kit.html xyzprinters]: 22€
+* [https://shop.grrf.de/timing-belt-kit-t25-p-381.html GRRF]: 20€
+* [http://reprapworld.com/?products_details&products_id=175&cPath=1595_1611 RRW]: 4.16€/m
+* [http://www.menextech.com/prestashop/index.php?id_product=37&controller=product&id_lang=4 Menextech] GT2 6€/m
+* [http://www.cubic-print.com/GT2-open-belt-available-by-meter Cubic-Print.de] GT2 7€/m
+* [http://store.bcndynamics.com/es/mecanica/126-correa-transmision-gt2-de-1-metro.html BCNDynamics] GT2 3.99€/m
+* [http://ifusionshop.com/index.php?id_product=11&controller=product&id_lang=1 iFusionShop] GT2 3,63€/m
+* [https://createc3d.com/shop/es/correas-y-poleas/55-correa-gt2-6mm.html Createc 3D]: 2.50€/m
+| Las correas T5 también son válidas. Son las que se usaban en la Prusa 1, pero con las T2.5 se tiene mayor precisión. GT2 es el ultimo modelo adecuado.
+
+|- align="center"
+| [[File:Polea T2 5.png|100px]]
+| Poleas T2.5 o GT2 metálicas o de SLS
+| 2
+| --
+| --
+| 
+* [http://xyzprinters.com/metals/172-t5-pulley.html xyzprinters]: 9.30€ la unidad
+* [https://shop.grrf.de/alu-pully-t25-p-382.html GRRF]: 9€ la unidad
+* [http://www.reprapbcn.com/catalog/index.php/sls-parts/sls-t2-5-pulley.html Reprapbcn]: 2€ unidad (SLS)
+* [http://www.menextech.com/prestashop/index.php?id_product=36&controller=product&id_lang=4 Menextech]: 8€ unidad (GT2)
+* [http://www.cubic-print.com/GT2-Alupulley-20-teeth Cubic-Print.de]: 8€ unidad
+* [http://store.bcndynamics.com/es/mecanica/127-polea-de-aluminio-gt2.html BCNDynamics]: 3.75€ la unidad
+* [http://ifusionshop.com/index.php?id_product=10&controller=product&id_lang=1 iFusionShop]: 3.51€ la unidad
+* [https://createc3d.com/shop/es/correas-y-poleas/80-comprar-polea-gt2-5mm-prusa-precio-oferta.html Createc 3D]: 3.90€/m
+| También se pueden imprimir, pero tiene que ser con una aguja de 0.35mm
+
+|- align="center"
+| [[File:DSC05575.JPG|100px]]
+| Rodamientos Lineales LM8UU
+| 10
+| --
+| --
+| 
+* [http://www.xyzprinters.com/metals/154-linear-bearing-kit.html xyzprinters]: 20€ el pack de 12 unidades
+* [http://www.menextech.com/prestashop/index.php?id_product=14&controller=product&id_lang=4 Menextech]: 1€ la Unidad
+* [http://store.bcndynamics.com/es/mecanica/26-lm8uu-rodamientos-lineales.html BCNDynamics]: 1.09 la unidad
+* [http://ifusionshop.com/index.php?id_product=3&controller=product&id_lang=1 iFusionShop]: 0,85€ la unidad
+* [https://createc3d.com/shop/es/rodamientos-y-acoples/26-rodamiento-lm8uu.html Createc 3D]: 1.00€/m
+| Se necesitan '''3''' para el '''eje X''', '''3''' para el '''eje Y''', '''4''' para el '''eje Z'''.  Opcionalmente se puede poner uno más en el eje y. Existen también carros del eje x que vienen con 4. Pero no es necesario. Opcionalmente se pueden sustituir por rodamientos LME8UU (es necesario cambiar la configuración y volver a generar los archivos).
+
+|- align="center"
+| [[File:2011-04-11-rodamiento.jpg|120px]]
+| Rodamientos 608 zz blindados
+| 5
+| --
+| --
+| 
+* Rodamientos O.M.3 (Alcobendas): 2€ unidad
+* [http://store.thingibox.com/es/mecanica/20-Rodamientos_Axiales.html#/tipo-608zz_o8_x_o22_x_7mm Thingibox]: 0,73€ unidad
+* [http://es.rs-online.com/web/p/products/6190036/ RS]: 1.9€ unidad
+* [http://www.menextech.com/prestashop/index.php?id_product=13&controller=product&id_lang=4 Menextech]: 0.5€ unidad
+* Decathlon: Pack de 8 a unos 8€
+* [http://xyzprinters.com/metals/57-608zz-bearing.html xyzprinters]: 1€
+* [http://reprapworld.com/?products_details&products_id=24&cPath=1595_1596 reprapworld.com]: 0.25€
+* [http://store.bcndynamics.com/es/mecanica/49-rodamiento-608.html BCNDynamics]: 0.45€ la unidad
+* [http://ifusionshop.com/index.php?id_product=17&controller=product&id_lang=1 iFusionShop]: 0.97€ la unidad
+* [https://createc3d.com/shop/es/rodamientos-y-acoples/22-rodamientos-608zz.html Createc 3D]: 0.65€
+| Son los mismos que se usan en los patines en línea. Se necesitan: '''1''' para el '''eje Y''', '''1''' para el '''eje X''', '''3''' para el [[#Extrusor:_Jonaskuehling_Greg.27s_Wade_Reloaded|extrusor]] (uno menos que en la Prusa 2). Los rodamientos de los ejes X e Y pueden sustituirse por dos rodamientos "624" (es necesario cambiar la configuración y volver a generar los archivos).
+
+|- align="center"
+| [[File:2011-04-11-rodamiento.jpg|90px]]
+| Rodamientos 626 zz blindados
+| 2
+| --
+| --
+| 
+* [http://store.bcndynamics.com/es/rodamientos/172-rodamiento-626zz.html BCNDynamics]: 0.85€ la unidad
+| Se usan para las varillas M5 del eje Z con la pieza alternativa '''z-axis with ball bearing socket'''. Sus dimensiones son 6x6x6mm interior, 19x6x6mm exterior.
+
+|- align="center"
+| [[File:Varilla-roscada-r1.jpg|100px]]
+| Varilla roscada M8 1m largo
+| 2
+| 0.80€
+| 1.60€
+| 
+* Ferreterías 
+* [http://www.pasaisa.com/ Pasai] 1.5€ unidad
+* [http://store.bcndynamics.com/es/tornilleria/111-varilla-roscada-m8-1-metro.html BCNDynamics] : 1.95€ la unidad
+* [https://createc3d.com/shop/es/rodamientos-y-acoples/577-comprar-rodamiento-626zz-precio-oferta.html Createc 3D]: 0.65€
+| Las varillas hay que cortarlas posteriormente. Se necesitan '''4 de 18cm''' y '''2 de 49,2cm''' para el eje Y. No importa si sobrepasan las medidas.
+
+'''Se recomienda cortarlas todas un poco más grandes'''. Ver sección [[#Varillas roscadas|"Varillas roscadas"]] más abajo.
+
+|- align="center"
+| [[File:Varilla-roscada-r1.jpg|100px]]
+| Varilla roscada M5 1m largo
+| 1
+| 0.80€
+| 0.80€
+| 
+* Ferreterías 
+* [http://store.thingibox.com/es/mecanica/115-varilla_roscada.html#/tipo-m5 Thingibox] 0.98€ unidad
+* [http://www.pasaisa.com/ Pasai] 1.5€ unidad
+* [http://store.bcndynamics.com/es/tornilleria/138-varilla-roscada-m5-1-metro.html BCNDynamics]: 1.45€ la unidad
+| Las varillas hay que cortarlas posteriormente. Se necesitan '''2 de 39cm''' para el eje Z. No importa si sobrepasan las medidas.
+
+'''Se recomienda cortarlas todas un poco más grandes'''. Ver sección [[#Varillas roscadas|"Varillas roscadas"]] más abajo.
+
+
+|- align="center"
+| [[File:DSC04769.JPG|100px]]
+| Varillas lisas M8 de acero inoxidable (1m de largo)
+| 3
+| --
+| --
+| 
+* [http://www.novoinox.com/varilla-maciza-redonda/2356-varilla-maciza-8mm-aisi-304l-2b-mate.html Novoinox]: 3.66€ el metro (también las cortan)
+<!-- * [http://www.xyzprinters.com/rods-bars/151-prusa-smooth-rod-kit-c35.html kit xyzprinters ]: 21€, ya cortadas. -->
+* [http://www.pasaisa.com/ Pasai] 2.8€ el metro unidad sin cortar
+* [http://store.bcndynamics.com/es/tornilleria/134-varilla-lisa-m8-15-metros.html BCNDynamics]: 9.75€ 1.5m
+* [https://createc3d.com/shop/es/varillas-barras-husillos/492-comprar-varilla-barra-de-acero-inoxidable-calibrada-precio-oferta.html Createc 3D]: 6€ el metro, cortes gratis.
+| Si se compran por metros, hay que cortarlas posteriormente. Se necesitan '''2 de 49,5cm''' para el eje X, '''2 de 47cm''' para el eje Y y '''2 de 42cm''' para el eje Z. El [[#Extrusor:_Jonaskuehling_Greg.27s_Wade_Reloaded|extrusor]] necesita '''1 de 8mm'''. Hay proveedores que las venden ya cortadas.
+
+|- align="center"
+| [[File:Tuerca-M8.jpg|120px]]
+| Tuercas M8
+| 100
+| --
+| 5€
+| 
+* Ferretería o tornillera
+* [http://www.pasaisa.com/ Pasai] 4.5€ pack de 100
+| Se necesitan menos tuercas, pero mejor que sobren que no que falten. Se usan unas ~36 en función de como montes la estructura, el extrusor y la polea de X.
+
+|- align="center"
+| [[File:Tuerca-M8.jpg|90px]]
+| Tuercas M5
+| 2
+| --
+| 0,10€ c/u
+| 
+* Ferretería o tornillera
+| Para colocar en los x-ends. Conviene comprar algunas más, porque son muy pequeñas y son fáciles de perder
+
+
+|- align="center"
+| [[File:Arandelas-M8.jpg|100px]]
+| Arandelas M8 normales
+| 100
+| --
+| 5€
+| 
+* Se encuentran en cualquier ferretería
+* [http://www.pasaisa.com/ Pasai] 1.05€ pack de 100
+| Se necesitan menos arandelas, pero mejor que sobren que no que falten. Se usan aproximadamente una por tuerca pero puede hacer falta alguna más para alinear el perno del extrusor o para distanciar algún elemento. Hay tuercas en las que se puede prescindir de arandela.
+
+|- align="center"
+| [[File:tornillos_madera3x25.jpg|100px]]
+| Tornillos para madera de 3x25mm.
+| --
+| 1€
+| 
+| * Los puedes encontrar en cualquier ferretería.
+| El número puede variar en función de donde los pongas en tu marco, y de si pones o no la parte de madera superior etc...
+
+|- align="center"
+| 
+| Endstops
+| 3
+| --
+| --
+| 
+* [http://store.bcndynamics.com/es/sensores/80-final-de-carrera-mecanico-micro-switch.html BCNDynamics]: 1€ la unidad
+* [http://ifusionshop.com/index.php?id_product=1&controller=product&id_lang=1 iFusionShop]: 1.09€ la unidad
+* [https://createc3d.com/shop/es/comprar-electronica-impresora-3d/533-comprar-final-de-carrera-mecanico-precio-oferta.html Createc 3D]: 0.75€ la unidad
+| Son los "topes" de los ejes: 1 para eje X, 1 para eje Y, 1 para eje Z
+
+|- align="center"
+| ...
+| ...
+| ...
+| ...
+| ...
+| ...
+| ...
+
+|- align="center"
+| [[File:prusai3_wooden_planks.jpg|100px]]
+| Planchas de madera de 45x10cm y 16mm de grosor.
+| 6
+| --
+| 
+| 
+* Te las hacen en cualquier carpintería.
+* En algunos Leroy Merlín/Bauhaus te las cortan al tamaño que les digas.
+* [http://store.bcndynamics.com/es/2d/149-maderas-para-marco-prusa3.html BCNDynamics]: 12.95€ pack de 6
+| Opcionalmente hace falta también una plancha más de 48.2x10cm (16mm de grosor) para la parte de arriba, pero solo si queremos montarnos en un futuro un carrete portaplásticos. Además queda más estético (subjetivo).
+
+Si queremos usar otro grosor lo podemos hacer, pero hay que volver a generar las piezas de plástico (las piezas de esta página no servirían).
+
+La característica principal que debe tener la madera es que debe ser plana. Tiene que estar también sellada para que no se curve con la humedad. Dos buenas elecciones son madera contrachapada y MDF + barniz o cualquier otro sellador.
+
+|- align="center"
+| 
+| Plancha de madera de 22x22cm y 16mm de grosor.
+| 1
+| --
+| 
+
+| 
+* Te la hacen en cualquier carpintería.
+* En algunos Leroy Merlín/Bauhaus te la cortan al tamaño que les digas.
+* [http://store.bcndynamics.com/es/2d/221-bandeja-madera-dm-v2.html BCNDynamics]: 10.95€ la unidad, agujeros hechos
+| Necesaria para la base de la hotbed.
+|
+|- align="center"
+| [[File:hotend_cw.jpg|100px]]
+| HotEnd
+| 1
+| --
+| --
+| Tienda online especializada 
+* [https://store.thingibox.com/es/busqueda?orderby=position&orderway=desc&search_query=extrusor Thingibox]
+* [https://createc3d.com/shop/es/57-hotends Createc 3D]: E3D V6 original
+| Existen diversos modelos cuyos precios varían ampliamente. Existen hotends de "gama baja" como el V5, "gama media" como el JHead y algún all-metal o "gama alta" como los [http://www.farynozzle.com/ farynozzle], [http://www.leonozzle.com/ leonozzle] o el [http://ifusionshop.com/index.php?id_product=80&controller=product&id_lang=1 Catnozzle](fabricados en España) y los budas
+|
+|- align="center"
+| [[File:Hobbed-bolt.jpg|200px]]
+| Hobbed Bolt (Tornillo con muescas)
+| 1
+| Entre 5-10€
+| ...
+| eBay
+Tiendas especializadas en RepRap`s
+* [https://createc3d.com/shop/es/tornilleria/14-comprar-hobbed-bolt.html Createc 3D]: Hobbed Bolt 2.50€
+| Este tornillo especial, se usa en el extrusor. El motor lo hace girar y el filamento de ABS, PLA,... , aprisionado con las muescas de este tornillo, va siendo introducido hacia el hot-end.
+
+|}
+...
+==== Endstops ====
+
+Se necesitan '''3 endstops holders''' con su respectivo mecanismo endstop. 
+
+- 1 par endstop holder-endstop para el eje Z (por debajo de la estructura del carro X)
+
+- 1 par endstop holder-endstop para el carro X
+
+- 1 par endstop holder-endstop para el desplazamiento de la cama en el eje Y
+
+...
+
+==== Enlaces Vitaminados ====
+
+''Todo modelo se somete a constantes cambios y múltiples partes son a elección de cada uno, por ese motivo te adjuntamos algunas partes muy a tener en cuenta para la elección de algunas piezas de estos enlaces recomendados:''
+
+[[Clone_wars:_Glosario/es#Piezas_de_la_impresora|-Piezas de la Impresora]]: para ver más sobre algunas vitaminas ya vistas y otras nuevas que no aparecen en la lista anterior.
+
+[[Clone_wars:_Glosario/es#Electr.C3.B3nica|-Electrónica:]] encontrarás algunas de las múltiples opciones para poder elegir.
+
+[http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2#Electr.C3.B3nica -Guia de montaje Electrónica de Prusa 2:] aunque no sea tu modelo elegido ni de impresora, ni en componentes, una idea de sus partes te puedes.
+<!-- Aqui más guias y utiles para vitaminas -->
+
+
+[[The_incomplete_reprap_beginner's_guide|-The incomplete reprap beginner's guide:]] Algo así como la guía para novatos inacabada, toda una obra a tener en cuenta (en ingles del "güeno").
+
+
+'''<p align="center" style="color: green"> ... (Siempre en Continua Construcción) ... </p>'''
+
+
+
+----
+
+=== <u>Más sobre Medidas</u> ===
+
+
+==== Varillas roscadas ====
+En total se necesitan '''2 varillas roscadas M8''' de 1m de largo y '''1 varilla roscada M5''' de 1m de largo. Hay que cortarlas de los siguientes tamaños (para obtener las 8 varillas necesarias):
+
+<!-- Lo pongo en formato de tabla porque en la Prusa 3 hay que explicar algunas cosas (es una impresora paramétrica y algunas medidas dependen de otras) -->
+{| class="wikitable sortable"
+|+ Varillas roscadas
+! scope="col" | Largo !! scope="col" | Cantidad !! scope="col" | Tipo !! scope="col" | Eje !! scope="col" class="unsortable" | Cómo calcular el largo !! scope="col" class="unsortable" | Comentarios
+|- align="center"
+| 492 mm || 2 || M8 ver** || Y || Largo de las varillas lisas del eje Y + 22 mm || 22 mm es la altura de 2 tuercas M8 (con sus arandelas) + 2 mm.  <br >***'''Actualmente, para este cometido se usan varillas de M10. Eso si, deben de ser un poquito más largas, porque las tuercas de 10 son más altas.'''
+|- align="center"
+| 390 mm || 2 || M5 || Z || Altura del marco (450 mm) - altura de nuestros motores incluido el eje del motor || '''OJO con esto'''. El estándar NEMA 17 no dice nada de la altura de los motores. Dependiendo de a quién se los compremos éstos pueden tener una altura u otra. Aquí se toma como altura 6 cm, pero existen motores hasta de 3 cm. En ese caso habría que sumar 3 cm al tamaño de la varilla.
+
+Idealmente necesitamos llegar desde el motor hasta lo más alto de nuestro marco. Una varilla muy corta nos impedirá imprimir piezas altas. Una varilla larga puede sobresalir mucho por arriba, pero no afectará al funcionamiento.
+
+|- align="center"
+| 180 mm || 4 || M8 || Y || Separación entre las varillas que sujetan la cama caliente (con rodamientos lineales) + 40 mm || Pueden usarse también varillas de 140 mm (menos es imposible), pero nos quedará un montaje muy apretado. Con varillas de 180 mm la correa del eje Y nos quedará totalmente centrada en la base (cama caliente).
+|}
+
+Estas son medidas mínimas. Si excedemos estos valores nuestra impresora ocupará más espacio, pero funcionará igual.
+
+Es recomendable pasarse un poco de estas medidas por si las moscas, y recortar después si hiciera falta. Podemos cortarlas como 2 de 50 cm, 2 de 40 cm y 4 de 20 cm.
+
+==== Varillas Lisas ====
+
+En total se necesitan '''3 varillas lisas M8''' de 1m de largo, preferentemente de acero inoxidable pulido o cualquier otro metal que permita un desplazamiento suave de los rodamientos lineales. Hay que cortarlas de los siguientes tamaños (para obtener las 6 varillas necesarias + 1 del extrusor):
+
+{| class="wikitable sortable"
+|+ Varillas lisas
+! scope="col" | Largo !! scope="col" | Cantidad !! scope="col" | Tipo !! scope="col" | Eje !! scope="col" class="unsortable" | Cómo calcular el largo !! scope="col" class="unsortable" | Comentarios
+|- align="center"
+| 470 mm || 2 || M8 || Y || Lado de la cama caliente (225 mm) + 200 mm + 40 mm + 5 mm|| Esos 200 mm vienen del volumen de impresión de la Prusa i3 (20 cm en todas las direcciones). 40 mm = Profundidad de inserción de estas varillas en las piezas de plástico "y-axis-corners" (2 cm por cada lado). 5mm = espacio para interruptores fin de carrera.
+|- align="center"
+| 420 mm || 2 || M8 || Z || Altura del marco (450 mm) - altura de nuestros motores '''sin incluir''' el eje del motor || '''OJO con esto'''. El estándar NEMA 17 no dice nada de la altura de los motores. Dependiendo de a quién se los compremos éstos pueden tener una altura u otra. Aquí usamos como altura 3 cm.
+
+|- align="center"
+| 495 mm || 2 || M8 || X || Anchura del marco (16 mm + 450 mm + 16 mm) + 13 mm. ||  Los 16 mm vienen del grosor de la madera. Puede ser más largo sin problemas (sobresaldrá por un costado).
+|- align="center"
+| 20 mm || 1 || M8 || -- || -- || Pequeña varilla necesaria para el [[#Extrusor:_Jonaskuehling_Greg.27s_Wade_Reloaded|extrusor]].
+|}
+
+== Video Tutoriales ==
+*[http://reprap.org/wiki/User:OverCraft3D Vídeo Montaje Completo por partes de la versión del Marco de Aluminio i3] Montaje de OverCraft3D en Español
+*[http://www.youtube.com/user/DonKatieShadow/videos?flow=grid&view=0 '''Video tutorial''' montaje Prusa i3] (Inglés)
+
+== Instrucciones ==
+
+Guía de montaje: (Gracias Ariadna!!) [http://www.reprap.org/wiki/File:Prusai3boxframeconstruction.pdf AQUI]
+
+Enlaces alternativos:
+* Paso 1: [[Clone_wars:_Prusa_iteración_3:_Montaje_del_marco|Montaje del marco]]
+* Paso 2: [[Clone_wars:_Prusa_iteración_3:_Montaje_del_eje_X|Montaje del eje X]]
+* Paso 3: [[Clone_wars:_Prusa_iteración_3:_Montaje_del_eje_Y|Montaje del eje Y]]
+* Paso 4: [[Clone_wars:_Prusa_iteración_3:_Montaje_del_eje_Z|Montaje del eje Z]]
+* Paso 5: [[Clone_wars:_Prusa_iteración_3:_Montaje_de_la_cama_caliente|Montaje de la cama caliente]]
+* Paso 6: [[Clone_wars:_Prusa_iteración_3:_Montaje_del_extrusor|Montaje del extrusor (Jonas)]]
+* Paso 7: [[Clone_wars:_Prusa_iteración_3:_Montaje_de_la_electrónica|Montaje de la electrónica]]
+
+Puedes encontrar una guía fotográfica aquí: http://78.47.92.212/i3_documentation_pics/
+
+Y puedes apoyarte con el manual oficial (en inglés): https://github.com/josefprusa/Prusa3/blob/master/box_frame/doc/manual.txt
+
+== Consejos ==
+
+* [[Clone_wars:_Prusa_iteración_3:Consejos:_tensar_correa_eje_x|Apaño para tensar la correa del eje X]]
+
+== Enlaces ==
+* [https://github.com/josefprusa/Prusa3 Repositorio oficial de la Prusa 3]
+* [http://projects.paulmark.cz/doku.php?id=reprap Fotos de la Prusa I3]
+* [http://reprapsource.com/shop/show/6774 Kit completo de Prusa 3] (este kit usa medidas no estándar para aumentar el volumen de impresión)
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

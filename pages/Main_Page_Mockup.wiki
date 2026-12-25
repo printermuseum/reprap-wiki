@@ -1,0 +1,57 @@
+__NOTOC__
+{|style="margin:0px 0px 0px 0px; background:none;"
+|class="MainPageBG" style="width:50%; border:1px solid #cef2e0; background:#f5fffa; vertical-align:top; color:#000;"|
+{|width="100%" cellpadding="2" cellspacing="5" style="vertical-align:top; background:#f5fffa;"
+! <h2 style="margin:0; background:#cef2e0; font-size:120%; font-weight:bold; border:1px solid #a3bfb1; text-align:left; color:#000; padding:0.2em 0.4em;">Build a RepRap 3D Printer</h2>
+|-
+|style="color:#000;"| 
+[[Image:All 3 axes fdmd sml.jpg|right|200px]]
+; [[Darwin]] : Introduction to the RepRap 3D printer.  The current release version is called "Darwin".
+; [[Darwin/Cartesian_Bot|Cartesian Bot]] : The 3-axis positioning system.
+; [[Darwin/Thermoplast_Extruder|Thermoplast Extruder]] : The plastic extruder that's the heart of the RepRap.  (It's like a motorized glue gun.)
+
+<div style="border-bottom:1px solid #abd5ab; background-color:#f5d0f5; padding:0.2em 0.5em 0.2em 0.5em; font-size:100%; font-weight:bold;">Please Note</div>
+<div style="solid #f5c5f5; padding:0.4em 1em 1em 1em;">
+<!------------------------------------------->
+<!------- Disclaimer Note ------->
+<!------------------------------------------->
+Documentation for the RepRap project is current hosted at [http://www.reprap.org http://reprap.org], and <b>not</b> on this MediaWiki.  While we may be mirroring documentation onto this site, this is not the official documentation website. (Yet.)
+<!-------------------------------------------->
+<!---------- END OF Disclaimer Note ------->
+<!-------------------------------------------->
+</div>
+
+|-
+! <h2 style="margin:0; background:#cef2e0; font-size:120%; font-weight:bold; border:1px solid #a3bfb1; text-align:left; color:#000; padding:0.2em 0.4em;">Make It Better!</h2>
+|-
+|style="color:#000;"| 
+;[[Builders|Builders' Wiki]] : User-submitted changes, patches, and improvements to the RepRap 3D printer.
+|}
+|style="border:1px solid transparent"|<!--
+
+--------------------------------Things to Make------------------------------->
+|class="MainPageBG" style="width:50%; border:1px solid #cedff2; background:#f5faff; vertical-align:top;"|
+{| width="100%" cellpadding="2" cellspacing="5" style="vertical-align:top; background:#f5faff;"
+! <h2 style="margin:0; background:#cedff2; font-size:120%; font-weight:bold; border:1px solid #a3b0bf; text-align:left; color:#000; padding:0.2em 0.4em;">Object Library: Things to Make using a RepRap</h2>
+|-
+|style="color:#000;"|
+[[Image:Shoe-closed.jpg|right|200px]]
+; [[Available Files]] : Download and print objects that have already been designed.
+; [[Uploading Files]] : Use the [[Special:Upload|"Upload file"]] command in the "toolbox" to the left to upload a file.  To create a page, enter that url in the addressbar in your browser.
+; [[Wanted Objects]] : Suggestions for things that a RepRap might usefully make.
+; [[Recommended File Formats|Recommended File Formats]] : While we'll accept any 3D object file formats, or even a cocktail napkin sketch, there are some file formats that we prefer for RepRap.
+; [[Software Tools]] : Software tools to help in the creation and verification of RepRap models.
+
+|-
+! <h2 style="margin:0; background:#cedff2; font-size:120%; font-weight:bold; border:1px solid #a3b0bf; text-align:left; color:#000; padding:0.2em 0.4em;">Support</h2>
+|-
+|style="color:#000;"|
+; [[List of techniques]] : Ideas and techniques relating to RepRap and cheap construction techniques in general.
+; [[List of tutorials]] : Instructional documents - tricks and tips relating to RepRap construction.
+; [[Health and Safety]]
+; [[RepRap Social Contract]]
+; [[Legal and Licensing]]
+; [[Website Terms And Conditions]]
+|}
+
+[[Category:Community]]

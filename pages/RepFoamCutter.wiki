@@ -1,0 +1,44 @@
+{{Development
+|name = RepFoamCutter
+|description = documenting a RepFoamCutter
+|license = [[GPL]]
+|author = Jonathan
+|reprap = ?
+|categories = [[:Category:RepFabLab|RepFabLab]][[Category:RepFoamCutter| RepFoamCutter]]
+}}
+
+=Working Notes!=
+
+=Text=
+How to make a 3D foam cutter (CNC) with reprap Electronics and Software, Using home made CNC 3 Axis table.
+
+=Photos and Drawings=
+<gallery>
+File:Wiki.png
+File:Wiki.png|Captioned
+File:Wiki.png
+File:Wiki.png|[[Help:Contents/Links|Links]] can be put in captions.
+File:Wiki.png
+File:Wiki.png|Full [[MediaWiki]]<br />[[syntax]] may now be used…
+</gallery>
+=Working Notes=
+Project Lead(s): swighton
+Wiki-maintainers and helpers:
+
+=Forum thread?=
+http://dev.forums.reprap.org/
+
+=Files=
+[[Image:uploaded_files.zip]]
+
+=Tooling=
+1. Purchase Stepper Motors, Main Circuit board and stepper drivers from MaketBot.<br>
+2. Download Latest revision of ReplicatorG software.<br>
+3. Build X,Y and Z Axis to suite the requirements of the models you intend making.<br>
+4. Obtain an OLD Computer ATX Power Supply.<br>
+5. Download and install Sketchup, and drivers and mods.<br>
+
+=Process=
+What is making the part like?
+
+=Notes=

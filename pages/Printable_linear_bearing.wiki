@@ -1,0 +1,84 @@
+{{Development
+<!--Header-->
+|name = Printable linear bearing
+|status = working
+<!--Image-->
+|image = Plb2.1.JPG|200px
+<!--General-->
+|description = a printable linear ball bearing
+|license = [[GPL]]
+|author = Emmanuel
+|reprap = 
+|categories = Development
+|cadModel = http://www.thingiverse.com/thing:10859
+|url = 
+}}
+
+[[Category:Printable_bearing]]
+[[Category:development]]
+
+== Inspiration ==
+
+http://forums.reprap.org/read.php?1,34338,34431
+
+http://www.thingiverse.com/thing:10450
+
+== V0.7 ==
+A little big this time, but much better for contact (probably less friction)
+
+<flickr>6071205076|center</flickr>
+
+<flickr>6071204712|center</flickr>
+
+== V1 ==
+Back to the v0.2, but closed on the sides to make some tests : it have some friction but it works :)
+
+It feel smooth (maybe more than the PLA Bushings I used sometimes), and often fall under it's own weight of only 6gr (with 9 balls, three in each line)
+
+(don't know how it will endure times though)
+
+<videoflash type="youtube">GTtfGQe4o7o</videoflash>
+
+
+<flickr>6069945040|center</flickr>
+
+(For the next time : in fact the balls are more sliding than rolling... and 4 balls was better, plus a 2 shells perimeter)
+
+== V0.6 ==
+[[File:Printable_linear_bearing7.JPG]]
+
+all I need to do now is to find the right size to compensate the contraction of the plastic (hmm, maybe with another shape, closing the loop seems to be the hardest part)
+
+== V0.5 ==
+[[File:Printable_linear_bearing6.JPG|500px]]
+
+<flickr>6066444358|center</flickr>
+
+/!\ The tube are not flat but a little curved along the diameter
+
+[[File:Linear_bearing_schematic.jpg|400px]]
+
+== V0.4 ==
+
+<flickr>6066443174|center</flickr>
+
+<flickr>6065897965|center</flickr>
+
+== V0.3 ==
+I finally found how to model that !
+
+[[File:Printable_linear_bearing5.JPG|500px]]
+
+<flickr>6066441564|center|400px</flickr>
+
+== V0.2 ==
+
+<flickr>6059825741|center</flickr>
+
+It works :)
+
+Hmm I need to find how I can close the loop of balls now...
+
+== V0.1 ==
+
+<flickr>6060374584|center</flickr>

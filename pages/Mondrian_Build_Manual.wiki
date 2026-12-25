@@ -1,0 +1,1473 @@
+{{Languages|Mondrian}}
+
+{{RepRapNavigation|name=Mondrian}}
+
+[[Category:Build manuals]]
+
+[[Category:Mondrian]]
+
+[[File:Mondrian_3_couverture-01.png|thumb|right|600px|Mondrian 3.0]]
+
+== Versions précédentes ==
+
+Les manuels d'utilisation des versions précédentes sont accessibles ici :
+*[[Mondrian2.0_Build_Manual|Mondrian 2.0]]
+*[[Mondrian2.1_Build_Manual|Mondrian 2.1]]
+*[[Mondrian2.2_Build_Manual|Mondrian 2.2]]
+
+== Outils ==
+
+=== Outils fournis avec le kit ===
+
+<gallery perrow=5 widths= 200px heights= 150px>
+1-5-hexagonal-wrench.jpg|clé hexagonale de 1,5 mm (pour les vis sans tête M3x6)
+2-0-hexagonal-wrench.jpg|clé hexagonale de 2,0 mm (pour les vis M3 à tête fraisée)
+2-5-hexagonal-wrench.jpg|clé hexagonale de 2,5 mm (pour les vis M3 et les vis M4x8 à tête bombée)
+File-1.jpg|1 lime (pour ajuster éventuellement les pièces imprimées)
+Brucelles.jpg|1 pince brucelles (pour retirer le filament fondu de la buse avant une impression) 
+Thermal-grease.jpg|de la pâte thermique (pour améliorer le contact entre sonde, cartouche et bloc chauffant)
+</gallery>
+
+=== Outils à fournir === 
+
+<gallery perrow=5 widths= 200px heights= 150px>
+Cross-head-screwdriver-1.jpg|1 tournevis cruciforme (pour le bornier de l'alimentation)
+Flat-screwdriver-1.jpg|1 tournevis plat de 2,0 mm (pour ajuster les potentiomètres des drivers)
+Flat-nose-pliers-1.jpg|1 pince plate ou 1 clé de 5,5 mm (pour les écrous M3)
+Wrench-7-0.jpg|1 clé plate de 7,0 mm (pour la buse)
+Cutting-pliers-1.jpg|1 pince coupante (pour couper et dénuder les câbles)
+Lighter-1.jpg|1 briquet (pour chauffer les gaines thermorétractables)
+</gallery>
+
+=== Outils bonus ===
+
+<gallery perrow=5 widths= 200px heights= 150px>
+Automatic-stripper.jpg|1 pince à dénuder
+Soldering-iron-1.jpg|1 fer à souder (pour consolider les éléments sertis et pour le ruban de LEDs)
+Solder-wire-1.jpg|du fil à souder
+Oil-pen.jpg|1 feutre à huile (pour huiler les profilés et faciliter le déplacement des chariots imprimés)
+Drill-holder.jpg|1 porte-foret + jeu de forets (pour ajuster éventuellement les perçages)
+Frein-filet.jpg|du frein filet (pour éviter que les vis sans tête ne se desserrent...)
+Calliper.jpg|1 pied-à-coulisse (pour vérifier les dimensions de la pièce test à imprimer)
+Width-gauges.jpg| 1 jeu de cales pour calibrer la hauteur des buses (option dual)
+</gallery>
+
+== Quelques conseils avant de débuter... ==
+
+*Lisez la totalité du manuel, afin d'avoir un aperçu de l'enchainement des étapes d'assemblage (environ 12h d'assemblage au total).
+*La Mondrian est composée d'une structure de base et de plusieurs sous-ensembles. Certaines étapes peuvent être réalisées en parallèle, n'hésitez pas à vous entourer pour la fabrication.
+*Protégez si possible votre surface de travail (par un tapis de découpe par exemple).
+*Référez-vous au modèle SketchUp de la Mondrian 3.0 (disponible sur la plate-forme GitHub) afin de zoomer sur les éléments vous posant question.
+
+=== Pièces imprimées ===
+
+<gallery perrow=5  widths=200px heights=150px>
+M22-base-corner.png|'''x4''' coin (base)
+M22-top-corner.png|'''x4''' coin (haut)
+M22-z-slider-endstop-holder.png|'''x4''' chariot Z 
+M22-y-slider-left.png|'''x1''' chariot Y (gauche)
+M22-y-slider-right.png|'''x1''' chariot Y (droite)
+M22-x-slider.png|'''x1''' chariot X
+M22-hotend-holder.png|'''x1''' support de tête
+M3-0-extruder-corps.png|'''x1''' extrudeur / corps
+M3-0-extruder-levier.png|'''x1''' extrudeur / levier
+M3-0-extruder-capot1.png|'''x1''' extrudeur / capot 1
+M3-0-extruder-capot2.png|'''x1''' extrudeur / capot 2 (option dual)
+M22-belt-end.png|'''x6''' support de courroie
+Spool-holder.png|'''x1''' support de bobine (option mono)
+M3-0-spool-roller.png|'''x2''' dévidoir (option dual)
+M3-0-capot-tete-ortho.png|'''x1''' capot de tête
+Adjuster-lock-outer-01.png|'''x1''' molette
+M22-noodle-cup.png|'''x1''' coupe
+Endstop-stop.png|'''x1''' support de capteur Z
+Door-lock-outer.png|'''x4''' loquet (extérieur)
+Door-lock-inner.png|'''x4''' loquet (intérieur)
+</gallery>
+
+=== Pièces découpées au laser ===
+
+<gallery perrow=5  widths=200px heights=150px>
+M22-panel-bottom.png|'''x1''' plaque du fond
+M22-panel-back.png|'''x1''' plaque arrière
+M22-panel-z-axis.png|'''x1''' plateau Z
+M22-panel-side.png|'''x2''' panneau latéral
+M22-panel-electronic-cover-1.png|'''x1''' cache électronique (1/2)
+M22-panel-electronic-cover-2.png|'''x1''' cache électronique (2/2)
+M22-panel-door.png|'''x1''' porte
+</gallery>
+
+=== Éléments électroniques ===
+
+<gallery perrow=6  widths=150px heights=100px>
+Nema14.jpg|'''x2''' nema 17
+Nema14.jpg|'''x3''' nema 14
+Micro-switch_with-lever.jpg|'''x3''' capteur de fin de course
+Fan404010.png|'''x3''' ventilateur (tête, carte électronique, turbine)
+FRM-cartridge-heater.png|'''x1''' cartouche chauffante
+FRM-thermistor.png|'''x1''' sonde de température  
+FRM-power-supply-150w.png|'''x1''' alimentation
+C14 CEI male-plug.jpg|'''x1''' prise
+Switch.jpg|'''x1''' interrupteur
+USB-plug.png|'''x1''' prise USB façade
+</gallery>
+
+=== Boite de visserie ===
+
+Les vis sont rangées dans une boite par étape d'assemblage pour faciliter leur identification.
+
+<gallery perrow=3 widths= 800px heights= 600px>
+M3-mono-boite-visserie.png|
+</gallery>
+
+=== Environnement d'utilisation ===
+
+La Mondrian a été conçue pour être utilisée dans certaines conditions :
+*Milieu sec
+*Température ambiante (entre 5°C et 35°C)
+*Protégé de la poussière
+*Sur une surface plane
+*Non-exposé à des substances inflammables
+*Éloigné d'autres appareils électroniques
+Une utilisation hors de ces conditions risque de causer des dommages à la machine...
+
+=== Insérer un écrou-T ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+T-nut_insertion.jpg|
+</gallery>
+
+*Couple de serrage : 2.5 N.m (+/- 5%) 
+*Les dents de l'écrou-T doivent être en contact avec la rainure du profilé aluminium
+*Vérifiez que l'écrou-T a bien pivoté de 90° lorsque la vis est serrée
+*Utilisez le petit coté de la clé hexagonale de 2,5 mm pour obtenir le couple idéal
+
+== Étape 1 - Coins (base) ==
+
+[[File:M22-base-corner.png|250px]] '''x4''' coin (inférieur)
+[[File:Mr105zz.png|120px]] '''x8''' roulement 605zz
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_002.JPG|
+Mondrian3-0_003.JPG|clipsez 2 roulements 605zz dans chacun des 4 coins imprimés
+</gallery>
+
+[[File:Timing_pulley2.png|170px]] '''x4''' poulie
+[[File:FRM-screw_threads_x3.png|50px]] '''x8''' vis sans tête
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_004.JPG|insérez 2 vis sans tête dans la poulie à l'aide de la clé de 1,5
+</gallery>
+
+[[File:230-235mm_threaded-rod.jpg|200px]] '''x4''' tige filetée
+[[File:M3_washer.jpg|100px]] '''x8''' rondelle M5
+[[File:belt-closed.png|250px]] '''x1''' courroie fermée
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_005.JPG|passez une tige filetée à travers un premier roulement... 
+Mondrian3-0_006.JPG|... ajoutez une rondelle...
+Mondrian3-0_007.JPG|
+Mondrian3-0_008.JPG|... puis une poulie maintenue en place (les dents de la poulie sont orientées vers le bas) à l'aide de la courroie fermée...
+Mondrian3-0_009.JPG|... ajoutez une deuxième rondelle...
+Mondrian3-0_010.JPG|(vous pouvez vous aider de la clé de 1,5 pour centrer la rondelle par rapport au deuxième roulement) 
+Mondrian3-0_011.JPG|... serrez la poulie sur la tige filetée à l'aide des 2 vis sans tête...
+Mondrian3-0_012.JPG|... en alignant le bas de la tige filetée avec le bas du deuxième roulement 
+Mondrian3-0_013.JPG|recommencez l'opération avec les 3 coins restants (attention à ne pas vriller la courroie fermée) 
+</gallery>
+
+== Étape 2 - Structure (base) ==
+
+[[File:M4x8_round-head.jpg|100px]] '''x8''' M4x8  
+[[File:T-nut.jpg|80px]] '''x8''' écrou-T
+[[File:20x20_300mm.jpg|200px]] '''x4''' profilé (300 mm) 
+[[File:M22-panel-bottom.png|250px]] '''x1''' plaque du fond
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_014.JPG|reliez 2 coins imprimés à l'aide d'un profilé...
+Mondrian3-0_015.JPG|... verrouillez le profilé sur les coins à l'aide de vis M4x8 et d'écrous-T (cf. paragraphe "comment insérer un écrou-T")... 
+Mondrian3-0_016.JPG|
+Mondrian3-0_017.JPG|... en vérifiant que le profilé est bien en butée dans les pièces imprimées
+Mondrian3-0_018.JPG|continuez de relier les coins entre eux à l'aide des profilés tout en insérant la plaque du fond dans les rainures des profilés
+Mondrian3-0_019.JPG|verrouillez le tout...
+Mondrian3-0_020.JPG|... puis vérifiez l'équerrage de la structure de base... 
+Mondrian3-0_021.JPG|... si besoins, desserrez les vis pour réajuster l'équerrage et revissez-les en position pour obtenir un angle droit à chaque coin
+</gallery>
+
+== Étape 3 - Chariots Z ==
+
+[[File:M22-z-slider-endstop-holder.png|200px]] '''x4''' chariot Z
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_022.JPG|vérifiez que les chariots z coulissent bien sur les profilés aluminium en les déplaçant manuellement sur toute la longueur d'un profilé 
+Mondrian3-0_023.JPG|limez au besoin en prenant garde à ne pas créer de jeu entre les pièces imprimées et les profilés 
+</gallery
+
+[[File:M5-nylon-nut.png|80px]] '''x8''' écrou nylon M5
+[[File:M3_washer.jpg|100px]] '''x8''' rondelle M5
+[[File:Bed_springs_RS751455.jpg|150px]]'''x4''' ressort
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_024.JPG|sur chacune des tige filetée, placez un écrou nylon M5...
+Mondrian3-0_025.JPG|... une rondelle M5...
+Mondrian3-0_026.JPG|... un ressort...
+Mondrian3-0_027.JPG|... une seconde rondelle M5...
+Mondrian3-0_028.JPG|... un second écrou nylon M5
+Mondrian3-0_029.JPG|positionnez le chariot z comme sur la photo...
+Mondrian3-0_030.JPG|... exercez une pression vers le haut...
+Mondrian3-0_031.JPG|... et vissez l'écrou nylon M5 vers le haut...
+Mondrian3-0_032.JPG|... jusqu'à ce que le haut de l'écrou nylon supérieur soit aligné avec le haut du chariot z et le bas de l'écrou nylon inférieur soit aligné avec le bas du chariot z
+</gallery>
+
+[[File:20x20_300mm.jpg|200px]] '''x4''' profilé (300 mm) 
+[[File:M4x8_round-head.jpg|100px]] '''x8''' M4x8  
+[[File:T-nut.jpg|80px]] '''x8''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_033.JPG|positionnez les 4 profilés aux 4 coins de la structure en intégrant les chariots z...
+Mondrian3-0_034.JPG|... et verrouillez ces profilés sur les coins à l'aide des vis M4x8 et des écrous-T (assurez-vous que les profilés sont bien en butée dans les coins imprimés) 
+</gallery>
+
+[[File:M22-top-corner.png|200px]] '''x4''' coin (supérieur)
+[[File:M4x8_round-head.jpg|100px]] '''x8''' M4x8 
+[[File:T-nut.jpg|80px]] '''x8''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_035.JPG|positionnez et verrouillez les 4 coins supérieurs en sommet de chaque profilé
+Mondrian3-0_036.JPG|vérifiez la butée
+Mondrian3-0_037.JPG|
+Mondrian3-0_038.JPG|positionnez les chariots z en contact avec les coins supérieurs en tournant manuellement les tiges filetées
+Mondrian3-0_039.JPG|
+</gallery>
+
+== Étape 4 - Axe Z ==
+
+[[File:20x20_300mm.jpg|200px]] '''x2''' profilé (300 mm) 
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8  
+[[File:T-nut.jpg|80px]] '''x4''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_040.JPG|fixez un profilé entre les coins supérieurs avant...
+Mondrian3-0_041.JPG|... puis un profilé entre les coins supérieurs arrière (référez-vous aus perçages de la plaque du fond pour orienter la structure)
+Mondrian3-0_042.JPG|basculer la structure d'un côté (la structure risque de se déformer si vous la basculez sur l'avant ou sur l'arrière)
+</gallery>
+
+=== Moteur Z ===
+
+[[File:Nema14.jpg|250px]] '''x1''' nema 17
+[[File:M3x10_2.png|100px]] '''x2''' M3x10
+[[File:M3_washer.jpg|100px]] '''x2''' rondelle M3
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_061.jpg|
+Mondrian3-0_044.JPG|fixez un nema 17 sur le dessus de la plaque du fond à l'aide de vis et rondelles sur les filetages situés à l'arrière du moteur 
+Mondrian3-0_043.JPG|(connecteur orienté vers l'arrière de la structure)
+</gallery>
+
+[[File:Timing_pulley2.png|150px]] '''x1''' poulie
+[[File:FRM-screw_threads_x3.png|50px]] '''x2''' vis sans tête
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_045.JPG|fixez la poulie sur l'arbre du moteur à l'aide de vis sans tête en respectant les éléments suivants : (1) les dents de la poulie doivent être orientées vers le moteur (2) le dessus de la poulie doit être aligné avec le bas de la plaque du fond (3) l'une des vis doit être fixée sur le méplat de l'arbre du moteur
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x2''' M3x20
+[[File:M3_washer.jpg|100px]] '''x4''' rondelle M3
+[[File:603zz.png|100px]] '''x4''' roulement 623zz
+[[File:M3_large_washer.png|100px]] '''x2''' rondelle M3 (large)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_062.jpg|
+Mondrian3-0_046.JPG|fixez les vis sur les filetages situés à l'avant du moteur en respectant l'enchainement suivant : 1 vis / 1 rondelle large / 1 rondelle / 2 roulements / 1 rondelle 
+Mondrian3-0_047.JPG|passez la courroie fermée autour de la poulie et des roulements en prenant garde de ne pas bouger les tiges filetées
+</gallery>
+
+=== Molette ===
+
+[[File:adjuster-lock-outer-01.png|250px]] '''x1''' molette
+[[File:M3_nut.jpg|150px]] '''x1''' écrou M3
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_048.JPG|
+Mondrian3-0_049.JPG|insérez l'écrou dans la molette imprimée
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x1''' M3x25
+[[File:603zz.png|100px]] '''x2''' roulement 623zz
+[[File:M3_washer.jpg|100px]] '''x2''' rondelle M3 
+[[File:M3_large_washer.png|100px]] '''x2''' rondelle M3 (large)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_050.JPG|préparez l'enchainement suivant : 1 vis / 1 rondelle large / 1 rondelle / 2 roulements / 1 rondelle / 1 rondelle large
+Mondrian3-0_051.JPG|fixez la molette sur le dessus de la plaque du fond tout en tendant la courroie fermée  
+Mondrian3-0_052.JPG|une fois la courroie tendue, tirez dessus pour abaisser les chariots z et vérifier que ceux-ci coulissent bien sur les profilés
+Mondrian3-0_053.JPG|
+Mondrian3-0_054.JPG|utilisez l'équerre pour vérifier que la hauteur entre les chariots z est toujours la même (attention : l'équerre doit être posée sur les bords des profilés et non pas dans les rainures)
+Mondrian3-0_055.JPG|au besoin, desserrez la courroie à l'aide de la molette et réajustez manuellement la hauteur des chariots z avant de retendre la courroie
+</gallery>
+
+== Étape 5 - Plateau Z ==
+
+[[File:M22-panel-z-axis.png|300px]] '''x1''' plaque plateau Z
+[[File:M3x16.jpg|150px]] '''x4''' M3x16
+[[File:M3_nut.jpg|100px]] '''x4''' écrou M3 nylstop
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_056.JPG|positionnez la plaque plateau z sur les chariots z (partie évidée vers l'arrière de la machine)
+Mondrian3-0_057.JPG|
+Mondrian3-0_058.JPG|
+Mondrian3-0_059.JPG|fixez-la avec les vis et écrous nylstop (aidez-vous d'une clé plate de 5,5)
+Mondrian3-0_060.JPG|testez les déplacements de l'axe z à l'aide de la courroie 
+Mondrian3-0_061.JPG|huilez si besoin les profilés pour faciliter le mouvement des pièces imprimées sur les profilés aluminium
+</gallery>
+
+== Étape 6 - Chariots Y ==
+
+=== Chariot Y (droite) ===
+
+[[File:M22-y-slider-right.png|200px]] '''x1''' chariot Y (droite)
+[[File:20x20_300mm.jpg|200px]] '''x1''' profilé  (300 mm) 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_062.JPG|vérifiez que le chariot y (droite) coulisse bien sur le profilé aluminium en le déplaçant manuellement sur toute la longueur du profilé 
+Mondrian3-0_063.JPG|limez au besoin en prenant garde à ne pas créeer de jeu entre la pièce imprimée et le profilé 
+</gallery>
+
+[[File:FRM-screw_threads_x3.png|50px]] '''x4''' vis sans tête
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_064.JPG|en cas de jeu entre la pièce imprimée et le profilé, insérez 4 vis sans tête dans la pièce imprimée et faites-les appuyer plus ou moins sur la languette en contact avec le profilé 
+Mondrian3-0_065.JPG|
+</gallery>
+
+[[File:Nema14.jpg|250px]] '''x1''' nema 14
+[[File:Timing_pulley2.png|150px]] '''x1''' poulie
+[[File:FRM-screw_threads_x3.png|50px]] '''x2''' vis sans tête
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_066.JPG|fixez la poulie sur l'arbre du moteur (dents de la poulie orientées vers le haut) en laissant un espace d'environ 0,10 mm entre le corps du moteur et le bas de la poulie
+</gallery>
+
+[[File:M3x30_countersunk-head.jpg|150px]] '''x2''' M3x30 tête fraisée
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_067.JPG|fixez le moteur sur la pièce imprimée (connecteur du moteur orienté vers l'arrière)
+Y-sliders_4.png|vérifier l'alignement des dents de la poulie avec le passage de la courroie du chariot Y
+</gallery>
+
+[[File:FR2-5-x-belt-end.png|200px]] '''x2''' support de courroie
+[[File:FRM-belt.png|200px]] '''x1''' courroie (360 mm) 
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_068.JPG|insérez un support de courroie à chaque extrémité du profilé
+Mondrian3-0_069.JPG|fixez une extrémité de la courroie à l'aide d'une vis et d'un écrou-T
+</gallery>
+
+[[File:M3x30_countersunk-head.jpg|150px]] '''x2''' M3x30 tête fraisée
+[[File:603zz.png|100px]] '''x2''' roulement 603zz 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_070.JPG|passez l'autre extrémité de la courroie sur la poulie...
+Mondrian3-0_071.JPG|... puis piégez la courroie de part et d'autre à l'aide des vis à tête fraisée et des roulements
+Mondrian3-0_072.JPG|
+Y-sliders_9.png|
+Mondrian3-0_073.JPG|fixez l'autre extrémité de la courroie à l'aide d'une vis et d'un écrou-T tout en la tendant (attention à ne pas trop la tendre, le moteur risquerait de peiner à déplacer le chariot y)
+Mondrian3-0_074.JPG|
+</gallery>
+
+=== Chariot Y (gauche) ===
+
+[[File:M22-y-slider-left.png|250px]] '''x1''' chariot Y (gauche)
+[[File:Nema14.jpg|250px]] '''x1''' nema 14
+[[File:Timing_pulley2.png|150px]] '''x1''' poulie
+[[File:FRM-screw_threads_x3.png|50px]] '''x6''' vis sans tête
+[[File:20x20_300mm.jpg|200px]] '''x1''' profilé (300 mm) 
+[[File:M3x30_countersunk-head.jpg|150px]] '''x4''' M3x30 tête fraisée
+[[File:603zz.png|100px]] '''x2''' roulement 603zz
+[[File:FRM-belt.png|200px]] '''x1''' courroie (360 mm)
+[[File:FR2-5-x-belt-end.png|200px]] '''x2''' support de courroie
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_129.jpg|répéter les opérations précédentes pour le second chariot Y
+</gallery>
+
+== Étape 7 - Chariot X ==
+
+[[File:M22-x-slider.png|250px]] '''x1''' chariot X
+[[File:20x20_300mm.jpg|200px]] '''x1''' profilé (300 mm) 
+[[File:FRM-screw_threads_x3.png|50px]] '''x6''' vis sans tête
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_076.JPG|vérifiez que le chariot x coulisse bien sur le profilé aluminium et limez si besoin
+Mondrian3-0_077.JPG|en cas de jeu entre la pièce imprimée et le profilé, insérez 6 vis sans tête dans la pièce imprimée et faites-les appuyer plus ou moins sur les languettes en contact avec le profilé 
+</gallery>
+
+[[File:Nema14.jpg|250px]] '''x1''' nema 14
+[[File:Timing_pulley2.png|150px]] '''x1''' poulie
+[[File:FRM-screw_threads_x3.png|50px]] '''x2''' vis sans tête 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_079.JPG|fixez la poulie sur l'arbre du moteur (dents de la poulie orientées vers le haut) en laissant un espace d'environ 0,10 mm entre le corps du moteur et le bas de la poulie
+</gallery>
+
+[[File:FR2-5-x-belt-end.png|200px]] '''x2''' support de courroie
+[[File:FRM-belt.png|200px]] '''x1''' courroie (360 mm)
+[[File:M3x30_countersunk-head.jpg|150px]] '''x4''' M3x30 tête fraisée
+[[File:603zz.png|100px]] '''x2''' roulement603zz
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_080.JPG|appliquez le même système de fixation que pour les chariots y
+Mondrian3-0_081.JPG|
+</gallery>
+
+[[File:M22-hotend-holder.png|200px]] '''x1''' support de tête
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_082.JPG|vérifiez que le chariot x coulisse toujours aussi bien sur le profilé aluminium une fois le support de tête clipsé
+Mondrian3-0_083.JPG|limez si besoin la partie à clipser pour l'affiner
+</gallery>
+
+=== Ruban de LEDs (option) ===
+
+[[File:FRM-heatshrink-tubing.png|100px]] '''x2''' gaine themorétractable large (2 cm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_350.jpg|coupez 60cm d'un fil pré-câblé noir/rouge + connecteur 2-pin et dénudez les extrémités...
+Mondrian-2-2_351.jpg|... les souder sur le ruban de LEDs
+Mondrian-2-2_352.jpg|
+Mondrian3-0_085.JPG|couvrez le tout de gaine thermorétractable 
+Mondrian3-0_086.JPG|glissez le ruban de LEDs dans la rainure basse du profilé de l'axe x
+</gallery>
+
+== Étape 8 - Capteurs ==
+
+=== Capteur Z ===
+
+[[File:Micro-switch_with-lever.jpg|120px]] '''x1''' capteur
+[[File:FRM-ferule.png|80px]] '''x2''' cosse (1 mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_037.jpg|coupez 15 cm d'un fil précâblé rouge/noir + connecteur 2-pin et dénudez les extrémités 
+Mondrian-2-2_039.jpg|glissez 2 cm de gaine thermorétractable sur chaque câble
+Mondrian-2-2_040.jpg|sertissez les câbles sur les pattes extérieures du capteur de fin de course
+Mondrian-2-2_041.jpg|
+Mondrian-2-2_042.jpg|amenez la gaine thermorétractable sur les cosses...
+Mondrian-2-2_043.jpg|... et chauffez-les au briquet
+</gallery>
+
+[[File:M22-z-slider-endstop-holder.png|200px]]'''x1''' chariot Z 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_087.JPG|clipsez le capteur dans le chariot z arrière gauche
+Mondrian3-0_088.JPG|
+</gallery>
+
+[[File:Endstop-stop.png|200px]] '''x1''' support de capteur Z 
+[[File:M4x8_round-head.jpg|100px]] '''x1''' M4x8 
+[[File:T-nut.jpg|80px]] '''x1''' écrou-T 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_269_zoom.jpg|
+</gallery>
+
+=== Capteur Y ===
+
+[[File:Micro-switch_with-lever.jpg|120px]] '''x1''' capteur
+[[File:FRM-ferule.png|80px]] '''x2''' cosse (1 mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_037.jpg|coupez 70 cm d'un fil précâblé rouge/noir + connecteur 2-pin et dénudez les extrémités
+Mondrian-2-2_039.jpg|glissez 2 cm de gaine thermorétractable sur chaque câble
+Mondrian-2-2_040.jpg|sertissez les câbles sur les pattes extérieures du capteur de fin de course
+Mondrian-2-2_041.jpg|
+Mondrian-2-2_042.jpg|amenez la gaine thermorétractable sur les cosses...
+Mondrian-2-2_043.jpg|... et chauffez-les au briquet
+</gallery>
+
+[[File:M22-x-slider.png|200px]] '''x1''' chariot X
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_090.JPG|clipsez le capteur à l'arrière du chariot x
+Mondrian3-0_089.JPG|
+</gallery>
+
+=== Capteur X ===
+
+[[File:Micro-switch_with-lever.jpg|120px]] '''x1''' capteur
+[[File:FRM-ferule.png|80px]] '''x2''' cosse (1 mm)
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_037.jpg|coupez 70 cm d'un fil précâblé rouge/noir + connecteur 2-pin et dénudez les extrémités
+Mondrian-2-2_039.jpg|glissez 2 cm de gaine thermorétractable sur chaque câble
+Mondrian-2-2_040.jpg|sertissez les câbles sur les pattes extérieures du capteur de fin de course
+Mondrian-2-2_041.jpg|
+Mondrian-2-2_042.jpg|amenez la gaine thermorétractable sur les cosses...
+Mondrian-2-2_043.jpg|... et chauffez-les au briquet
+</gallery>
+
+[[File:M22-x-slider.png|200px]] '''x1''' chariot X
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_091.JPG|clipsez le capteur sur le côté du chariot x
+Mondrian3-0_092.JPG|
+</gallery>
+
+== Étape 9 - Structure (supérieure) ==
+
+=== Axe Y ===
+
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_093.JPG|fixez les axes y entre les coins supérieurs avant et arrière de la structure (connecteurs des moteurs orientés vers l'arrière)
+</gallery>
+
+=== Axe X ===
+
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_094.JPG|fixez l'axe x entre les chariots y 
+Mondrian3-0_095.JPG|
+</gallery>
+
+== Étape 10 - Panneau électronique ==
+
+=== Alimentation ===
+
+[[File:M22-panel-back.png|250px]] '''x1''' plaque arrière
+[[File:FRM-power-supply-150w.png|150px]] '''x1''' alimentation
+[[File:M3x8.jpg|150px]] '''x4''' M3x8
+[[File:M3_nut.jpg|100px]] '''x4''' écrou M3
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_096.JPG|
+Mondrian3-0_097.JPG|positionnez l'alimentation sur la plaque arrière et fixez-la à l'aide des vis et des écrous
+Mondrian3-0_098.JPG|
+Mondrian3-0_099.JPG|
+Mondrian3-0_100.JPG|
+</gallery>
+
+=== Interrupteur === 
+
+[[File:Switch.jpg|100px]] '''x1''' interrupteur
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_101.JPG|clipsez l'interrupteur sur la plaque arrière (la position OFF doit être orientée vers le bas)
+Mondrian3-0_102.JPG|
+</gallery>
+
+=== Prise ===
+
+[[File:C14_CEI_male-plug.jpg|100px]] '''x1''' prise
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+[[File:M3_nut.jpg|100px]] '''x2''' écrou M3 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_103.JPG|
+Mondrian3-0_104.JPG|vissez la prise sur la plaque arrière
+Mondrian3-0_105.JPG|
+</gallery>
+
+=== Prise USB de façade ===
+
+[[File:USB-plug.png|150px]] '''x1''' USB port
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_107.JPG|
+Mondrian3-0_106.JPG|vissez la prise USB de façade sur la plaque arrière
+</gallery>
+
+=== Câblage ===
+
+=== Câble 1 (noir) ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' fiche de 4,8 mm (+ isolant)
+[[File:6,35mm-faston-ferule.jpg|150px]] '''x1''' fiche de 6,35 mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_128.JPG|dénudez les extrémités du câble noir de 10 cm
+Mondrian3-0_129.JPG|sertissez les fiches (1 petite et 1 grande) sans oublier de glisser au préalable les isolants sur le câble
+Mondrian3-0_130.JPG|rabattez les isolants sur les fiches
+Mondrian3-0_134.JPG|fixez le câble noir entre la prise et l'interrupteur (comme sur la photo)
+</gallery>
+
+=== Câble 2 (rouge) ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' fiche de 4,8 mm (+ isolant)
+[[File:6,35mm-faston-ferule.jpg|150px]] '''x1''' fiche de 6,35 mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_131.JPG|dénudez les extrémités du câble rouge de 10 cm
+Mondrian3-0_132.JPG|sertissez les fiches (1 petite et 1 grande) sans oublier de glisser au préalable les isolants sur le câble
+Mondrian3-0_133.JPG|rabattez les isolants sur les fiches
+Mondrian3-0_135.JPG|fixez le câble rouge entre la prise et l'interrupteur (comme sur la photo)
+</gallery>
+
+=== Câble 3 (vert) ===
+
+[[File:FRM-end-piece.png|150px]] '''x1''' embout câble (1,5 mm)
+[[File:6,35mm-faston-ferule.jpg|150px]] '''x1''' fiche de 6,35 mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_125.JPG|dénudez les extrémités du câble vert de 20 cm
+Mondrian3-0_126.JPG|sertissez 1 embout câble et 1 grande fiche sans oublier de glisser au préalable l'isolant de la grande fiche sur le câble  
+Mondrian3-0_127.JPG|
+Mondrian3-0_136.JPG|vissez l'embout câble sur le bornier de l'alimentation... 
+Mondrian3-0_137.JPG|... et fixez la fiche sur la prise (comme sur la photo)
+</gallery>
+
+=== Câble 4 (noir) ===
+
+[[File:FRM-end-piece.png|150px]] '''x1''' embout câble (1,5 mm)
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' fiche de 4,8 mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_140.JPG|dénudez les extrémités du câble noir de 20 cm
+Mondrian3-0_141.JPG|sertissez 1 embout câble et 1 petite fiche sans oublier de glisser au préalable l'isolant de la petite fiche sur le câble
+Mondrian3-0_142.JPG|vissez l'embout câble sur le bornier de l'alimentation et fixez la fiche sur l'interrupteur (comme sur la photo)
+</gallery>
+
+=== Câble 5 (rouge) ===
+
+[[File:FRM-end-piece.png|150px]] '''x1''' embout câble (1,5 mm)
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' fiche de 4,8 mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_138.JPG|dénudez les extrémités du câble rouge de 20 cm
+Mondrian3-0_139.JPG|sertissez 1 embout câble et 1 petite fiche sans oublier de glisser au préalable l'isolant de la petite fiche sur le câble
+Mondrian3-0_143.JPG|vissez l'embout câble sur le bornier de l'alimentation...
+Mondrian3-0_144.JPG|... et fixez la fiche sur l'interrupteur (comme sur la photo)
+</gallery>
+
+=== Câbles 6/7/8/9 ===  
+
+[[File:FRM-end-piece.png|150px]] '''x8''' embout câble (1,5 mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_145.JPG|prenez les câbles rouges et les câbles noirs de 25 cm
+Mondrian3-0_146.JPG|dénudez les extrémités et sertissez les embouts câbles  
+Mondrian3-0_147.JPG|vissez une extrémité des câbles rouges et des câbles noirs sur le bornier de l'alimentation
+</gallery>
+
+=== Extrudeur 1 (mono) ===
+
+[[File:Nema14.jpg|250px]] '''x1''' nema 17
+[[File:FRM-insert.png|130px]] '''x1''' insert
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_108.JPG|
+Mondrian3-0_109.JPG|fixez l'insert d'entrainement sur l'arbre du moteur en vous assurant que la vis pointeau est bien bloquée sur le méplat de l'arbre
+</gallery>
+
+[[File:M3-0-extruder-corps.png|210px]]'''x1''' extrudeur / corps
+[[File:M3-0-extruder-levier.png|200px]]'''x1''' extrudeur / levier
+[[File:M3-0-extruder-capot1.png|150px]]'''x1''' extrudeur / capot 1
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_110.JPG|
+Mondrian3-0_111.JPG|à l'aide d'une pince retirez le support de contruction de la pièce imprimée
+</gallery>
+
+[[File:M3x10_2.png|100px]] '''x1''' M3x10
+[[File:603zz.png|100px]] '''x1''' roulement 603zz
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_112.JPG|
+Mondrian3-0_113.JPG|
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x1''' M3x25
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_114.JPG|
+Mondrian3-0_115.JPG|
+Mondrian3-0_116.JPG|
+</gallery>
+
+[[File:Bed_springs_RS751455.jpg|150px]] '''x1''' ressort
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_117.JPG|
+</gallery>
+
+[[File:FRM-pneumatic-fitting-MA1203M5.png|100px]] '''x1''' raccord pneumatique
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_118.JPG|vissez le raccord pneumatique sur le haut de la pièce imprimée
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x3''' M3x25
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_119.JPG|
+Mondrian3-0_120.JPG|
+Mondrian3-0_121.JPG|
+</gallery>
+
+=== Extrudeur 2 (option dual) ===
+
+[[File:M3-0-extruder-corps.png|210px]]'''x1''' extrudeur / corps
+[[File:M3-0-extruder-levier.png|200px]]'''x1''' extrudeur / levier
+[[File:M3-0-extruder-capot2.png|150px]]'''x1''' extrudeur / capot 2
+[[File:Nema14.jpg|250px]] '''x1''' nema 17
+[[File:FRM-insert.png|130px]] '''x1''' insert
+[[File:M3x10_2.png|100px]] '''x1''' M3x10
+[[File:603zz.png|100px]] '''x1''' roulement 603zz
+[[File:M3x25TCHC.jpg|150px]] '''x4''' M3x25
+[[File:Bed_springs_RS751455.jpg|150px]] '''x1''' ressort
+[[File:FRM-pneumatic-fitting-MA1203M5.png|100px]] '''x1''' raccord pneumatique
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_122.JPG|
+Mondrian3-0_123.JPG|
+</gallery>
+
+=== Carte électronique (Megatronics) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_155.JPG|
+Mondrian3-0_154.JPG|fixez les drivers sur la carte électronique
+Mondrian3-0_154_drivers.jpg|le réglage des potentiomètres dépend de votre version de driver ; de plus, d'une carte à l'autre et pour la même orientation des potentiomètres, le courant envoyé aux moteurs peut légèrement varier : par défaut, nous conseillons donc de régler les potentiomètres à une valeur basse de fonctionnement (cf. schémas ci-après), quitte à les réajuster si la première série de test révèle que le courant envoyé n'est pas suffisant  
+</gallery>
+
+==== Version 1 : DRV 8825 - NOIR ==== 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+DRV-8825-noir.jpg|orientez le driver comme sur la photo
+DRV-8825-noir-initial.jpg|identifiez la position initiale du potentiomètre (plat vers la gauche, pointe vers la droite) : dans cette position, le courant envoyé est trop élevé, ce qui risque de faire chauffer le moteur et déformer les pièces imprimées en contact avec le moteur 
+DRV-8825-noir-3-01.png|pour réduire le courant envoyé aux moteurs, à l'aide d'un tournevis de 2,0 mm tournez LENTEMENT et dans le sens ANTI-HORAIRE les potientiomètres des drivers pour les positionner comme sur la photo
+</gallery>
+
+==== Version 2 : DRV 8825 - VIOLET ==== 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+DRV-8825-violet.jpg|orientez le driver comme sur la photo
+DRV-8825-violet-initial.jpg|identifiez la position initiale du potentiomètre (plat vers la gauche) : : dans cette position, le courant envoyé est trop élevé, ce qui risque de faire chauffer le moteur et déformer les pièces imprimées en contact avec le moteur  
+DRV-8825-violet-3-01.png|pour réduire le courant envoyé aux moteurs, à l'aide d'un tournevis de 2,0 mm tournez LENTEMENT et dans le sens HORAIRE les potientiomètres des drivers des moteurs pour les positionner comme sur la photo
+</gallery>
+
+==== Version 3 : A4988 ==== 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+A4988.jpg|orientez le driver comme sur la photo
+A4988_initial.jpg|pour le réglage du driver, référez-vous à la notice de ce driver et du moteur correspondant
+</gallery>
+
+[[File:M3x8.jpg|150px]] '''x8''' M3x8
+[[File:Strut.png|150px]] '''x4''' entretoise
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_150.JPG|
+Mondrian3-0_151.JPG|fixez la carte électronique sur le panneau arrière à l'aide des vis et entretoises
+Mondrian3-0_152.JPG|
+Mondrian3-0_157.JPG|
+</gallery>
+
+== Étape 11 - Câblage (suite) ==
+
+<gallery perrow=3 widths= 1277px heights= 900px>
+M3-0-Megatronics_wiring_step1.jpg|poursuivez le câblage de la carte électronique en respectant les étapes suivantes :
+</gallery>
+
+=== Moteur Z ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_158.JPG|
+Mondrian3-0_159.JPG|
+</gallery>
+
+=== Extrudeur 1 ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_160.JPG|
+Mondrian3-0_161.JPG|
+</gallery>
+
+=== Extrudeur 2 (option dual) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_162.JPG|
+</gallery>
+
+=== Fixation de la plaque arrière ===
+
+[[File:M4x8_round-head.jpg|100px]] '''x5''' M4x8 
+[[File:T-nut.jpg|80px]] '''x5''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_163.JPG|verrouillez la plaque arrière sur les profilés aluminium
+</gallery>
+
+=== Prise USB ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_164.JPG|
+</gallery>
+
+=== Alimentation ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_165.JPG|vissez les câbles rouges et les câbles noirs de l'alimentation sur le bornier de la carte électronique
+</gallery>
+
+=== Moteurs Z/E1/E2 (option dual) === 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_166.JPG|
+</gallery>
+
+=== Moteurs Y1/Y2 ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_167.JPG|
+Mondrian3-0_168.JPG|à l'aide de la pince brucelles, sortez les fiches du boitier à clipser sur la carte électronique
+Mondrian3-0_169.JPG|inversez l'ordre des câbles...
+Mondrian3-0_170.JPG|... et clipsez-les dans ce nouvel ordre dans le boitier (contrôlez l'inversion en vous référant au boitier des câbles du moteur y1)
+Mondrian3-0_171.JPG|
+Mondrian3-0_172.JPG|
+Mondrian3-0_173.JPG|
+Mondrian3-0_174.JPG|
+Mondrian3-0_175.JPG|
+</gallery>
+
+=== Moteur X ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_176.JPG|passez le câble du moteur x à travers la goutte d'eau du panneau arrière
+Mondrian3-0_177.JPG|
+Mondrian3-0_178.JPG|
+</gallery>
+
+=== Capteur X ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_179.JPG|passez le câble du capteur x à travers la goutte d'eau du panneau arrière
+Mondrian3-0_180.JPG|
+</gallery>
+
+=== Capteur Y ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_181.JPG|passez le câble du capteur y à travers la goutte d'eau du panneau arrière
+Mondrian3-0_182.JPG|
+</gallery>
+
+=== Capteur Z ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_183.JPG|
+Mondrian3-0_184.JPG|
+</gallery>
+
+=== Ruban de LEDs (option) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_185.JPG|
+Mondrian3-0_186.JPG|
+</gallery>
+
+== Étape 12 - Tête d'impression ==
+
+=== Bloc chauffant ===
+
+[[File:FRM-heater-block.png|150px]] '''x1''' bloc chauffant
+[[File:FRM-nozzle.png|150px]] '''x1''' buse
+[[File:FRM-barrel.png|150px]] '''x1''' barrel
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_187.JPG|positionnez la buse et le barrel de part et d'autre du bloc chauffant en respectant l'orientation de la photo
+Mondrian3-0_188.JPG|vissez la buse dans le bloc chauffant en lassant un espace d'environ 0,2 mm entre le bloc chauffant et l'origine du filetage de la buse
+Mondrian3-0_189.JPG|vissez le barrel dans le bloc chauffant jusqu'à arriver en butée contre le haut de la buse (par la suite la buse sera serrée à chaud contre le barrel)
+Mondrian3-0_190.JPG|
+Mondrian3-0_191.JPG|
+Mondrian3-0_192.JPG|
+</gallery>
+
+=== Radiateur ===
+
+[[File:FRM-hotend-heatsink.png|200px]] '''x1''' radiateur
+[[File:FRM-pneumatic-fitting-MA1203M5.png|100px]] '''x1''' raccord pneumatique
+[[File:FRM-PTFE-tube.png|250px]] '''x1''' tube PTFE (2-4 mm)
+[[File:FRM-screw_threads_x3.png|50px]] '''x1''' vis sans tête 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_193.JPG|
+Mondrian3-0_194.JPG|
+Mondrian3-0_195.JPG|passez le tube PTFE à travers le raccord pneumatique percé
+Mondrian3-0_196.JPG|vissez le raccord pneumatique dans le radiateur
+Mondrian3-0_197.JPG|
+Mondrian3-0_198.JPG|
+Mondrian3-0_199.JPG|poussez le tube PTFE en butée dans le fond du barrel 
+Mondrian3-0_200.JPG|appuyez sur l'anneau au sommet du raccord pneumatique pour pouvoir remonter tout le bloc dans le radiateur (assurez-vous que le tube PTFE reste bien au fond du barrel pendant l'opération)
+Mondrian3-0_201.JPG|laissez un espace d'environ 5 mm entre le bas du radiateur et le haut du bloc chauffant et verrouillez le bloc en serrant la vis sans tête dans le radiateur contre le barrel en vous assurant que les contours du bloc chauffant sont parallèles aux contours du radiateur
+</gallery>
+
+=== Thermistance ===
+
+[[File:FRM-thermistor.png|150px]] '''x1''' thermistance
+[[File:Mini-fit_fiche-femelle.jpg|150px]] '''x2''' fiche femelle de 2,54 mm 
+[[File:2-pin.png|150px]] '''x1''' boitier 2-pin
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_202.JPG|
+Mondrian3-0_203.JPG|
+Mondrian3-0_204.JPG|sertissez 2 fiches aux extrémités des câbles de la sonde de température
+Mondrian3-0_205.JPG|clipsez les fiches au fond du boitier
+Mondrian3-0_211.JPG|placez de la pâte thermique dans le petit perçage (pour créer un contact entre la capsule en verre et les parois du bloc chauffant) 
+Mondrian3-0_209.JPG|glissez la sonde de température dans le petit perçage
+</gallery>
+
+=== Cartouche chauffante ===
+
+[[File:FRM-cartridge-heater.png|250px]] '''x1''' cartouche chauffante 
+[[File:FRM-screw_threads_x3.png|50px]] '''x1''' vis sans tête
+[[File:FRM-end-piece.png|150px]] '''x2''' embout câble (1,5 mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_211.JPG|placez de la pâte thermique dans le grand perçage...
+Mondrian3-0_212.JPG|... puis y glissez la cartouche chauffante jusqu'au bord du bloc chauffant
+Mondrian3-0_213.JPG|verrouillez la cartouche chauffante en position à l'aide de la vis sans tête et sertissez les embouts aux extrémités des câbles de la cartouche
+Hotend-26.jpg|
+Hotend-27.jpg|dénudez les câbles de la cartouche chauffante...
+Hotend-28.jpg|... et écrasez les embouts-câbles à l'aide d'une pince plate
+</gallery>
+
+=== Bloc chauffant 2 (option dual) ===
+
+[[File:FRM-heater-block.png|150px]] '''x1''' bloc chauffant
+[[File:FRM-nozzle.png|150px]] '''x1''' buse
+[[File:FRM-barrel.png|150px]] '''x1''' barrel
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_214.JPG|réitérez les opérations précédentes en inversant l'orientation du bloc chauffant (le cartouche chauffante du bloc 2 se retrouve en face du la sonde de température du bloc 1)
+</gallery>
+
+[[File:FRM-pneumatic-fitting-MA1203M5.png|100px]] '''x1''' raccord pneumatique
+[[File:FRM-PTFE-tube.png|250px]] '''x1''' tube PTFE (2-4 mm)
+[[File:FRM-screw_threads_x3.png|50px]] '''x1''' vis sans tête 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_215.JPG|
+Mondrian3-0_217.JPG|
+</gallery>
+
+[[File:FRM-thermistor.png|150px]] '''x1''' thermistance
+[[File:Mini-fit_fiche-femelle.jpg|150px]] '''x2''' fiche femelle de 2,54 mm 
+[[File:2-pin.png|150px]] '''x1''' boitier 2-pin
+[[File:FRM-PTFE-tube.png|250px]] '''x1''' tube PTFE (2-3 mm)
+[[File:FRM-screw_threads_x3.png|50px]] '''x1''' vis sans tête
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_218.JPG|
+</gallery>
+
+[[File:FRM-cartridge-heater.png|250px]] '''x1''' cartouche chauffante 
+[[File:FRM-screw_threads_x3.png|50px]] '''x2''' vis sans tête
+[[File:FRM-end-piece.png|150px]] '''x2''' embout câble (1,5 mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_219.JPG|
+Mondrian3-0_220.JPG|
+</gallery>
+
+=== Ventilateur ===
+
+[[File:Fan404010.png|200px]] '''x1''' fan
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_221.JPG|
+Mondrian3-0_222.JPG|
+Mondrian3-0_223.JPG|
+</gallery>
+
+[[File:M3x8.jpg|150px]] '''x4''' M3x12
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_224.JPG|
+Mondrian3-0_225.JPG|fixez le ventilateur sur le radiateur en faisant attention à l'orientation des pales et des câbles (référez-vous à la photo)
+Mondrian3-0_226.JPG|
+</gallery>
+
+[[File:FRM-ferule.png|80px]] '''x2''' cosse (1 mm)
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' gaine thermorétractable (2 cm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_227.JPG|coupez 70 cm d'un fil pré-câblé rouge/noir + connecteur 2-pin et dénudez les extrémités
+Mondrian3-0_228.JPG|
+Mondrian3-0_229.JPG|
+Mondrian3-0_230.JPG|
+Mondrian3-0_231.JPG|
+</gallery>
+
+=== Support de tête ===
+
+[[File:M22-hotend-holder.png|200px]] '''x1''' support de tête
+[[File:M3x8.jpg|150px]] '''x4''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_232-0.JPG|
+Mondrian3-0_232-1.JPG|en vous aidant d'une pince retirez le support d'impression qui obstrue la sortie du bec imprimé 
+Mondrian3-0_232.JPG|
+Mondrian3-0_233.JPG|
+Mondrian3-0_234.JPG|
+Mondrian3-0_235.JPG|vérifiez que le bas du bloc chauffant arrive au milieu de l'ouverture du bec du support de tête (si ça n'est pas le cas, déverrouillez la vis sans tête du barrel et ajustez la hauteur) 
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x2''' M3x25
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_236.JPG|au besoin, ajustez à l'aide d'un foret de 3,0 mm les perçages du chariot x... 
+Mondrian3-0_237.JPG|... et du support de tête
+Mondrian3-0_238.JPG|
+Mondrian3-0_239.JPG|
+Mondrian3-0_240.JPG|fixez le support de tête sur le chariot x à l'aide des vis
+</gallery>
+
+=== Turbine ===
+
+[[File:Fan404010.png|200px]] '''x1''' turbine
+[[File:FRM-ferule.png|80px]] '''x2''' cosse (1 mm)
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' gaine thermorétractable (2 cm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_227.JPG|coupez 70 cm d'un fil pré-câblé rouge/noir + connecteur 2-pin et dénudez les extrémités
+Mondrian3-0_241.JPG|coupez le connecteur de la turbine et dénudez les extrémités
+Mondrian3-0_242.JPG|
+Mondrian3-0_243.JPG|
+Mondrian3-0_244.JPG|
+Mondrian3-0_245.JPG|
+Mondrian3-0_246.JPG|
+Mondrian3-0_247.JPG|
+Mondrian3-0_248.JPG|clipsez la turbine dans le support de tête en faisant attention à l'orientation des pales ainsi qu'au sens du flux (identifié par une flèche sur la turbine)  
+</gallery>
+
+== Étape 13 - Panneau électronique (suite) ==
+
+[[File:M22-panel-electronic-cover-2.png|200px]] '''x1''' cache électronique (2/2)
+[[File:Fan404010.png|200px]] '''x1''' ventilateur
+[[File:M3x16.jpg|150px]] '''x2''' M3x16
+[[File:M3_nut.jpg|100px]] '''x2''' écrou M3 nylstop
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_249.JPG|
+Mondrian3-0_250.JPG|
+Mondrian3-0_251.JPG|fixez le ventilateur du panneau électronique sur le cache électronique (2/2) à l'aide d'une clé plate de 5,5 mm et d'une clé hexagonale de 2,5  mm. 
+Mondrian3-0_252.JPG|
+Mondrian3-0_253.JPG|
+</gallery>
+
+== Étape 14 - Plateau chauffant ==
+
+=== Plateau aluminium ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_089.jpg|
+Mondrian-2-2_090.jpg|collez le film chauffant sur le plateau en aluminium du côté où les perçages sont NON fraisés
+Mondrian-2-2_091.jpg|orientez-le légèrement en biais afin que les câbles ne gênent pas le passage des vis
+</gallery>
+
+[[File:FRM-end-piece.png|150px]] '''x2''' embout câble (1,5 mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_088.jpg|
+Mondrian-2-2_093.jpg|
+Mondrian-2-2_094.jpg|
+Mondrian-2-2_095.jpg|
+</gallery>
+
+[[File:Mini-fit_fiche-femelle.jpg|150px]] '''x2''' fiche femelle de 2,54 mm
+[[File:2-pin.png|150px]] '''x1''' boitier 2-pin 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_096.jpg|
+Mondrian-2-2_097.jpg|
+Mondrian-2-2_098.jpg|
+Mondrian-2-2_099.jpg|
+Mondrian-2-2_100.jpg|
+Mondrian-2-2_101.jpg|
+</gallery>
+
+[[File:M3x30_countersunk-head.jpg|150px]] '''x3''' M3x35 tête fraisée
+[[File:M3_nut.jpg|100px]] '''x3''' écrou M3
+[[File:Bed_springs_RS751455.jpg|150px]] '''x3''' ressort
+[[File:Wingnut-hi-01.png|100px]] '''x3''' écrou-papillon
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_102.jpg|
+Mondrian-2-2_103.jpg|vissez les écrous M3 sur les vis à tête fraisée jusqu'au contact avec le plateau aluminium
+Mondrian-2-2_104.jpg|ajoutez les ressorts sur les vis
+Mondrian-2-2_105.jpg|fixez l'ensemble sur le panneau z en acrylique à l'aide des écrous-papillon
+Mondrian-2-2_105_zoom.jpg|
+Mondrian-2-2_106.jpg|
+</gallery>
+
+[[File:Zipties.jpg|150px]] '''x2''' serre-câble
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian-2-2_108.jpg|faites passer les câbles sous le panneau z en acrylique et fixez-les à l'aide de serre-câbles 
+</gallery>
+
+=== Surface d'impression ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_258.JPG|
+Mondrian3-0_259.JPG|collez la surface d'impression sur le plateau aluminium après avoir retiré le film de protection de l'adhésif (évitez les bulles d'air entre la surface d'impression et le plateau aluminium)
+</gallery>
+
+== Étape 15 - Câblage (suite et fin) ==
+
+<gallery perrow=3 widths= 1277px heights= 1200px>
+M3-0-Megatronics_wiring.jpg|terminez le câblage de la tête d'impression, du ventilateur de la carte électronique, ainsi que du plateau chauffant
+</gallery>
+
+== Étape 16 - Réglages ==
+
+=== Driver ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Ftdi-chip-1.jpg|téléchargez le driver adapté à votre système d'exploitation sur : http://www.ftdichip.com/Drivers/VCP.htm
+Ftdi-chip-2.jpg|
+Ftdi-chip-3.jpg|installez le driver
+Mondrian3-0_262.JPG|branchez en USB la Mondrian sur votre ordinateur
+Ftdi-chip-5.jpg|notez le numéro de port COM sur lequel a été installée la carte électronique
+</gallery>
+
+=== Firmware ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Github-Mondrian-2-X-1.jpg|téléchargez le dossier zippé Mondrian sur le lien suivant : https://github.com/OpenEdge/Mondrian3
+Github-Mondrian-2-X-2.jpg|extrayez les fichiers contenus dans le dossier
+RepRapWorld_software_downloads.jpg|téléchargez Arduino 1.6.3 sur : http://reprapworld.com/?software
+Arduino-1-0-4.jpg|ouvrez Arduino 1.6.3
+Arduino-M222-1.jpg|à partir d'Arduino 1.6.3 ouvrez le fichier .ino : Mondrian > Firmware > Marlin_Mondrian3 > Marlin_Mondrian3.ino
+Arduino-M222-2.jpg|sélectionnez le type de carte électronique > Megatronics
+Arduino-M222-3.jpg|sélectionnez le numéro du port COM sur lequel a été installée la carte électronique
+Arduino-M222-4.jpg|téléversez le firmware sur la carte électronique
+</gallery>
+
+=== Pronterface ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Download-pronterface-1.jpg|téléchargez la dernière version de printrun sur : http://koti.kapsi.fi/~kliment/printrun/
+Download-pronterface-2.jpg|extrayez les fichiers et ouvrez Pronterface
+Download-pronterface-3.jpg|vous trouverez un bref tutoriel de Pronterface sur le lien suivant : http://www.plasticscribbler.com/tutorial/getting-started/item/21-getting-started-with-pronterface#.VZZMAUaVM9p
+FR-options-pronterface-1.jpg|ouvrez le panneau des options (onglet "settings")
+FR-options-pronterface-2.jpg|onglet "printer settings" : entrez les dimensions du plateau : 200 x 200 x 200 mm
+FR-options-pronterface-2.jpg|onglet "printer settings" - option dual : passez le nombre d'extrudeurs à 2 ("extruder count") pour pouvoir basculer d'une tête à l'autre par le biais de la commande "tool"
+FR-options-pronterface-3.jpg|onglet "user interface" : cochez la case "display temperature gauges" pour afficher les jauges de température ; redémarrez Pronterface pour prendre ces modifications en compte
+FR-pronterface-1.jpg|connectez votre Mondrian à une vitesse de 115200 baudrate (@115200) sur le port COM sur lequel a été installée votre carte électronique
+</gallery>
+
+=== Branchement ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_263.JPG|vérifiez que l'interrupteur est en position OFF puis branchez la Mondrian sur le secteur
+Mondrian3-0_264.JPG|passez l'interrupteur en position ON : l'interrupteur doit s'allumer, ainsi que le ruban de LEDs et le ventilateur de tête
+</gallery>
+
+=== Axe X / Capteur X ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-3.jpg|testez le sens de rotation du moteur x : (+)10X déplace la tête d'impression de 10 mm vers la gauche (la chariot se déplace à l'opposé du capteur x) 
+Mondrian3-0_266.JPG|
+Pronterface-home-x.jpg|appuyez sur le bouton "HOME X"...
+Mondrian3-0_267.JPG|... le chariot revient vers la droite jusqu'à actionner le capteur de fin de course
+Mondrian3-0_265.JPG|en cas de doute, le sens de déplacement de l'axe x est gravé sur la plateau en acrylique
+</gallery>
+
+Si le sens de rotation du moteur est inversé, rendez-vous au paragraphe "ré-ajustements".
+
+=== Axe Y / Capteur Y ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-4.jpg|testez le sens de rotation du moteur y : (+)10Y déplace la tête d'impression de 10 mm vers l'avant (la chariot se déplace à l'opposé du capteur y) 
+Mondrian3-0_266.JPG|
+Pronterface-home-y.jpg|appuyez sur le bouton "HOME Y"...
+Mondrian3-0_268.JPG|... le chariot revient vers l'arrière jusqu'à actionner le capteur de fin de course
+Mondrian3-0_265.JPG|en cas de doute, le sens de déplacement de l'axe y est gravé sur la plateau en acrylique
+</gallery>
+
+Si le sens de rotation du moteur est inversé, rendez-vous au paragraphe "ré-ajustements".
+
+=== Axe Z / Capteur Z ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-5.jpg|testez le sens de rotation du moteur z : (+)1Z déplace le plateau de 1 mm vers le bas (le plateau se déplace à l'opposé du capteur z)
+Mondrian3-0_269.JPG|
+Pronterface-home-z.jpg|appuyez sur le bouton "HOME Z"...
+Mondrian3-0_270.JPG|... le plateau remonte jusqu'à actionner le capteur de fin de course
+</gallery>
+
+Si le sens de rotation du moteur est inversé, rendez-vous au paragraphe "ré-ajustements".
+
+=== Extrudeur 1 ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-6.jpg|chauffez la tête d'impression à 230°C et testez le sens de rotation du moteur de l'extrudeur grâce à la commande "extrude" (si la tête d'impression est à une température inférieure à 150°C une sécurité empêche le moteur de tourner)
+Mondrian3-0_271.JPG|le moteur doit tourner dans le sens anti-horaire 
+</gallery>
+
+Si le sens de rotation du moteur est inversé, rendez-vous au paragraphe "ré-ajustements".
+
+=== Extrudeur 2 (option dual) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Tool-1.jpg|basculez sur la seconde tête d'impression (Tool 1) et faites de même avec le moteur de l'extrudeur 2   
+Mondrian3-0_272.JPG|chauffez la seconde tête à 230°C et testez le sens de rotation du moteur (anti-horaire)  
+</gallery>
+
+=== Ajustement de la buse à chaud ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_273.JPG|la tête d'impression étant encore chauffée à 230°C, mettez une paire de gants résistant à la chaleur et retirez les vis du support de tête...
+Mondrian3-0_274.JPG|... et décrochez le support de tête du chariot x
+Mondrian3-0_275.JPG|retirez la tête d'impression du support de tête
+Mondrian3-0_276.JPG|maintenez le bloc chauffant à l'aide d'une pince plate...
+Mondrian3-0_277.JPG|... et vissez d'environ 1/4 de tour la buse à l'aide d'une clé plate de 7,0 mm (le métal chaud se dilatant, le fait de resserrer la buse à chaud permet de maximiser l'étanchéité entre le barrel et la buse) 
+Mondrian3-0_278.JPG|refixez la tête d'impression sur son support...
+Mondrian3-0_279.JPG|... puis le support sur le chariot x
+FR-pronterface-9.jpg|stoppez la chauffe de la tête d'impression (ou des têtes d'impression dans le cas de l'option dual) 
+</gallery>
+
+=== Ré-ajustements ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Arduino-7-FR2-5.jpg|si le sens de rotation des moteurs est inversé, déconnectez l'imprimante 3D de Pronterface et ré-ouvrez le firmware dans Arduino 1.6.3 >> Configuration.h >> paragraphe "Mechanical Settings"
+Arduino-8-FR2-5.jpg|define INVERT_?_DIR false // inscrire "true" au lieu de "false" (et inversement) pour les axes nécessitant d'être inversés ; téléversez la nouvelle version du firmware sur votre carte électronique et testez à nouveau le sens de rotation des moteurs
+</gallery>
+
+=== Calibration du plateau ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-10.jpg|chauffez le plateau à 65°C (la calibration sera plus fiable sur plateau chaud)
+Z-positioning-5.jpg|par le biais de la console Pronterface, augmentez de 3 mm l'écart entre la tête et le plateau (+)3Z... 
+Mondrian3-0_280.JPG|... et amenez la tête d'impression au-dessus de la première vis M3x35 du plateau (+)X et (+)Y
+Pronterface-home-z.jpg|amenez la tête à l'origine "0" (HOME Z) 
+Mondrian3-0_281.JPG|la buse doit toucher le plateau sans exercer de pression dessus... (dans le cas de l'option dual, si une buse est plus basse que l'autre, prenez la buse la plus basse en référence) 
+Mondrian3-0_282.JPG|... si ça n'est pas le cas, ajustez la hauteur du plateau à l'aide de l'écrou-papillon (dans le sens horaire pour lever le plateau et dans le sens anti-horaire pour l'abaisser)...
+Mondrian3-0_283.JPG|... jusqu'à obtenir ce résultat
+Mondrian3-0_284.JPG|par le biais de la console Pronterface, augmentez de 3 mm l'écart entre la tête et le plateau (+)3Z et amenez la tête d'impression au-dessus de la deuxième vis M3x35 du plateau (+)X et (+)Y
+Pronterface-home-z.jpg|amenez la tête à l'origine "0" (HOME Z)...
+Mondrian3-0_285.JPG|... puis ajustez la hauteur du plateau à l'aide de l'écrou-papillon
+Mondrian3-0_286.JPG|
+Mondrian3-0_287.JPG|faites de même au niveau de la troisième vis M3x35
+Mondrian3-0_288.JPG|
+</gallery>
+
+=== Ajustement de la hauteur de la 2nde buse (option dual) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_289.JPG|dans le cas de la double extrusion, il est important que les 2 buses soient situées à la même hauteur (pour éviter que la buse la plus basse accroche la pièce en court d'impression)
+Mondrian3-0_290.JPG|coupez l'alimentation de l'imprimante 3D pour stopper le ventilateur de la tête et desserrez la vis sans tête de la buse la plus basse à l'aide de la clé de 1,5 mm 
+Mondrian3-0_291.JPG|remontez le barrel dans le radiateur en jouant sur la compression du tube PTFE 
+Mondrian3-0_292.JPG|à l'aide d'un jeu de cales, vérifiez la hauteur des buses l'une par rapport à l'autre
+Mondrian3-0_293.JPG|réajustez la hauteur du plateau au niveau des vis M3x35 à l'aide des écrous-papillon
+</gallery>
+
+== Étape 17 - Finitions ==
+
+=== Gaine tressée ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_294.JPG|placez tous les câbles de la tête dans la gaine tressée
+Mondrian3-0_295.JPG|
+</gallery>
+
+=== Fixation tube / gaine tressée ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_296.JPG|fixez ensemble la gaine et le tube PTFE à l'aide des clips 
+</gallery>
+
+=== Capot tête ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_297.JPG|faites glisser le capot de tête sur le support de tête
+</gallery>
+
+=== Accès électronique ===
+
+[[File:M3_nut.jpg|100px]] '''x4''' écrou M3 
+[[File:M3x10_2.png|100px]] '''x4''' M3x10
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_298.JPG|
+Mondrian3-0_299.JPG|
+Mondrian3-0_300.JPG|
+Mondrian3-0_301.JPG|
+Mondrian3-0_302.JPG|
+Mondrian3-0_303.JPG|
+</gallery>
+
+=== Panneaux latéraux ===
+
+[[File:M4x8_round-head.jpg|100px]] '''x8''' M4x8 
+[[File:T-nut.jpg|80px]] '''x8''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_304.JPG|
+Mondrian3-0_305.JPG|
+Mondrian3-0_306.JPG|
+Mondrian3-0_307.JPG|
+Mondrian3-0_308.JPG|
+Mondrian3-0_309.JPG|
+</gallery>
+
+=== Porte ===
+
+[[File:M3x30_countersunk-head.jpg|100px]] '''x8''' M3x10 (tête fraisée)
+[[File:M3_nut.jpg|100px]] '''x8''' écrou nylstop M3 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0 310-1.JPG|
+Mondrian3-0 311-1.JPG|
+Mondrian3-0 312-1.JPG|
+Mondrian3-0 313-1.JPG|
+</gallery>
+
+[[File:M4x8_round-head.jpg|100px]] '''x5''' M4x8 
+[[File:T-nut.jpg|80px]] '''x5''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0 314-1.JPG|
+Mondrian3-0 315-1.JPG|
+Mondrian3-0 316-1.JPG|
+Mondrian3-0 317-1.JPG|
+</gallery>
+
+=== Verrouiller l'extrudeur 1 ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_324.JPG|
+Mondrian3-0_325.JPG|
+Mondrian3-0_326.JPG|
+</gallery>
+
+=== Verrouiller l'extrudeur 2 (option dual) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_327.JPG|
+</gallery>
+
+=== Dévidoirs (option dual) ===
+
+[[File:M3x10_2.png|100px]] '''x8''' M3x16
+[[File:603zz.png|100px]] '''x8''' roulement 603zz
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_314a.JPG|
+Mondrian3-0_315a.JPG|
+Mondrian3-0_316a.JPG|
+Mondrian3-0_317a.JPG|
+Mondrian3-0_318a.JPG|
+</gallery>
+
+=== Charger une bobine de filament ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_328.JPG|
+Mondrian3-0_322.JPG|coupez le filament en biseau (dans le même sens que sur la photo) pour faciliter l'insertion du filament à travers l'extrudeur
+Mondrian3-0_323.JPG|
+Mondrian3-0_329.JPG|
+Mondrian3-0_330.JPG|
+</gallery>
+
+== 1ère impression ==
+
+=== Modélisation ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+1st-printing-1.jpg|dessinez un parallélépipède de 40 x 40 x 5 mm sur un logiciel de conception assisté par ordinateur (CAO) : Blender, 3D Slash, SketchUp, etc.
+1st-printing-2.jpg|exportez le parallélépipède au format .stl et sous l'extension de votre logiciel 
+</gallery>
+
+=== Netfabb Basic ===
+
+Vérifiez la qualité de votre fichier .stl sur Netfabb Basic : "réparez" éventuellement votre fichier ou arrangez-le (orientation, mise à l'échelle, etc.) 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+1st-printing-3.jpg|téléchargez et installez Netfabb Basic : http://www.netfabb.com/downloadcenter.php?basic=1
+1st-printing-4.jpg|ouvrez votre fichier .stl dans Netfabb Basic : si votre fichier est correct toutes les facettes apparaitront en vert et le volume de votre objet sera indiqué dans le panneau de droite (vous pouvez également vérifier les dimensions de votre objet)
+1st-printing-5.jpg|si votre modèle présente un problème, un panneau d'avertissement apparaitra en bas à droite de la fenêtre de visualisation et le volume ne sera pas indiqué 
+1st-printing-6.jpg|pour réparer votre fichier .stl cliquez sur la commande REPAIR indiquée par une croix rouge
+1st-printing-7.jpg|sélectionnez les réparations automatiques
+1st-printing-8.jpg|appliquez ces réparations et écrasez l'ancien fichier
+1st-printing-9.jpg|n'oubliez pas de sauvegarder cette nouvelle version de votre fichier : Part > Export part > as STL
+1st-printing-10.jpg|si vous voulez en savoir plus sur les fonctions proposées par Netfabb Basic, téléchargez les tutoriels sur le lien suivant : http://www.netfabb.com/tutorials.php
+</gallery>
+
+Si les réparations automatiques ne suffisent pas, utilisez la fonction REPAIR pour identifier l'origine des problèmes et ré-ouvrez votre fichier sous l'extension de votre logiciel de CAO ; réparez manuellement votre objet (n'oubliez pas de ré-exporter la nouvelle version de votre objet au format .stl)
+
+=== Slic3r ===
+
+Définissez les paramètres d'impression de votre modèle sur Slic3r
+
+<gallery perrow=3 widths= 400px heights= 300px>
+1st-printing-11.jpg|téléchargez Slic3r : http://slic3r.org/download
+1st-printing-12.jpg|extrayez les fichiers and executez slic3r.exe
+1st-printing-13.jpg|la fenêtre Slic3r s'ouvre sans installation préalable
+1st-printing-14.jpg|changez le mode-utilisateur : File > Preferences > Mode > Expert (redémarrez alors Slic3r pour intégrer cette modification)
+Slic3r_M222_03nozzle-1.jpg|chargez le fichier de configuration Slic3r adapté à votre Mondrian (disponible dans le dossier Mondrian-master téléchargé auparavant sur GitHub): File > Load Config... > Mondrian-master > software > config.ini (pour l'option dual : chargez le lot de configuration "Config Bundle" pour obtenir les profils adaptés aux diverses situations d'usage)
+Slic3r_M222_03nozzle-3.jpg|vérifiez que la configuration a été correctement importée (vous pouvez les enregistrer onglet par onglet pour être certain de les retrouver à votre prochaine utilisation de Slic3r)
+1st-printing-17.jpg|ouvrez le fichier .stl dans Slic3r: Add... > File.stl
+1st-printing-18.jpg|
+1st-printing-19.jpg|exportez le fichier G-code contenant tous les paramètres d'impression concernant : l'objet (Print settings) / le matériau (Filament settings) / l'imprimante (Printer settings)
+1st-printing-20.jpg|référez-vous au manuel d'utilisation de Slic3r pour en savoir plus sur les possibilités qu'offre ce logiciel : http://manual.slic3r.org/
+</gallery>
+
+=== Pronterface (suite) ===
+
+Pilotez votre imprimante 3D avec Pronterface 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-11.jpg|la fenêtre Pronterface est probablement encore ouverte et votre imprimante encore connectée... si non : relancez Pronterface et connectez la Mondrian
+FR-pronterface-10.jpg|chauffez le plateau à 65°C... 
+1st-printing-21-190.jpg|... et la tête d'impression à 195°C 
+1st-printing-28.jpg|chargez le fichier G-code sur Pronterface... 
+1st-printing-30.jpg|... et imprimez : la tête et la plateau vont chercher automatiquement leur origine avant de démarrer l'impression
+Mondrian-2-2_340.jpg|vérifiez la qualité de l'impression : si la tête d'impression est trop haute par rapport au plateau, le filament ne va pas adhérer au plateau (le filament fondu va dessiner de petites vagues sur le plateau)  
+Mondrian-2-2_341.jpg|si la tête d'impression est trop proche du plateau, le filament sera épais, voire ne sera plus extrudé car bloqué par le plateau
+Mondrian-2-2_342.jpg|si vous observez l'une ou l'autre de ces situations, ajustez le niveau du plateau grâce aux écrous-papillon jusqu'à ce que le filament se rapproche de ce que vous voyez sur la photo
+Mondrian-2-2_345.jpg|lorsque l'impression du parallélépipède est terminée, attendez que la température du plateau retombe à 45°C avant de retirer l'objet (autrement, vous risquez de le déformer sous l’effet de la chaleur et il se décollera moins facilement)
+Mondrian-2-2_346.jpg|contrôlez la qualité de l'objet ainsi que la précision des dimensions à l'aide d'un pied à coulisse (+/- 0.05mm)...
+Mondrian-2-2_347.jpg|
+Mondrian-2-2_349.jpg|... et la précision des angles (vous pouvez utiliser l'équerre de calibration fournie dans votre kit) : si la précision n'est pas satisfaisante, il vous faudra certainement réajuster certains éléments de la géométrie de la machine en vérifiant par exemple le parallélisme et la perpendicularité des profilés aluminium entre eux     
+</gallery>
+
+== Entretien ==
+
+Lorsqu'elle est utilisées dans les conditions normales (cf. chapitre 3.5), la Mondrian ne nécessite que peu d'entretien.
+
+=== Nettoyer la surface d'impression ===
+
+Prenez l'habitude de nettoyer la plateau à froid avant chaque impression avec un chiffon sec et propre pour retirer les traces éventuelles de doigts ou de graisse.
+
+=== Huiler les profilés aluminium ===  
+
+Il est conseillé d'huiler les profilés aluminium des axes X, Y et Z tous les mois ; aidez-vous d'un pinceau ou d'un chiffon pour répartir l'huile sur toute la longueur des profilés. Cette fréquence varie en fonction de l'intensité d'utilisation de la machine. Si de l'huile est projetée sur la surface d’impression, nettoyez le plateau à froid avec un chiffon propre et du liquide vaisselle dilué à l'eau, puis repassez un coup de chiffon sec.
+
+== Maintenance ==
+
+Si l'épaisseur de tracé lors de l'extrusion vous semble plus fine qu'au début, il est probable que votre buse soit obturée...
+Voici les actions à réaliser pour tenter de déboucher votre buse :
+
+=== Étape 1 === 
+
+Commencez par chauffer la tête d'impression à une température inférieure de 30°C à la température d'extrusion du matériau que vous souhaitez imprimer (par exemple : T° extrusion PLA = 195°C > chauffez la tête à 165°C); poussez manuellement votre filament (de préférence de couleur claire) à travers le tube PTFE jusqu'à atteindre la buse (du filament fondu peut en sortir) ; retirez le filament en arrière jusqu'à le sortir complètement du tube PTFE et observez l'extrémité : si des particules noires sont visibles, coupez l'extrémité du filament en biseau à l'aide d'une pince coupante et répétez les opérations précédentes jusqu'à ce que plus aucune particule ne subsiste. Coupez l'extrémité du filament en biseau et démarrez un test d'impression. Si le test est concluant, vous pouvez reprendre vos projets ; si le test n'est pas concluant, passez à l'étape 2. 
+    
+=== Étape 2 === 
+
+Chauffez la tête d'impression à 260°C puis poussez manuellement votre filament, jusqu'à remarquer que le passage devient plus aisé (le bouchon devrait sortir à travers la buse). Réalisez un test d'impression ; si le test n'est pas concluant, passez à l'étape 3.
+ 
+Si la tête est encore obturée, il vous faudra démonter votre tête d'impression pour déboucher la buse à l'aide d'une plaque électrique. 
+
+=== Étape 3 === 
+
+Positionnez la buse debout sur la plaque électrique (T° = 300°C) et laissez-la chauffer pendant 30 minutes à 1 heure, le plastique qui obture la buse finira par se sublimer. Placez-vous face à une source de lumière et vérifiez visuellement que le bouchon est bien parti ; remontez la buse sur le bloc tête d'impression une fois le contrôle visuel réalisé.

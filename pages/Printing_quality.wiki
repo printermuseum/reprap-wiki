@@ -1,0 +1,36 @@
+{{Languages|Printing quality}}
+=Prerequisites=
+Anything below requires you to have completed the basics, such as proper [[calibration]]!
+
+=Consumables=
+==Filament==
+
+How is the quality of your [[Printing Material Suppliers| filament]]?
+
+How are you managing your [[Managing Your Filament]]
+
+=== Distortions===
+Certain [[thermoplastic]]s tend to warp if material cools to quickly, especially large parts. One of the commonly used are [[ABS]].
+A build surface that is heated in order to keep the base of an extruded part from cooling (and shrinking) too quickly. Such shrinking leads to warping internal stresses in RP parts. The most common result is corners of parts lifting off the build surface. Heated beds also usually yield higher quality finished builds.
+
+===Possible solutions:===
+Print Troubleshooting Pictorial Guide [[Print_Troubleshooting_Pictorial_Guide]]
+
+=Hardware=
+==Bed==
+* A [[HBP]]!
+===Build surface===
+
+==Further Calibrations==
+* [[Triffid Hunter's Calibration Guide]]
+
+
+
+==Extruder==
+A good [[extruder]] is critical to proper 3D printing quality!
+
+=Ceramics=
+=Metals=
+
+[[Category:3D printing]]
+[[Category:3D model manufacturing]]

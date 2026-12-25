@@ -1,0 +1,69 @@
+{{Languages}}
+
+
+{{Prusa_i3_Rework_Sumario_PT}}
+ __FORCETOC__
+
+
+= Montagem dos Termistor =
+
+Peças necessárias:
+
+* 2x Termistor
+* 2x fio de conexão (2 pinos)
+* Cabo de Teflon (caso não venha incluído no termistor)
+* Fita Polímida 
+
+'''Passo 1'''
+
+Insira dois fios de teflon em ambas as extremidades para proteger os termistores. Deixe as extremidades livres para soldar os fios da ligação (ver fotos abaixo).
+
+[[Image:Protection_thermistances.jpg|center|thumb|400px|Protegendo os termistores com cabo de Teflon.]]
+
+'''Passo 2'''
+
+Solde dois fios de ligação a ambas as extremidades do termistor. Repita este processo para o outro termistor. Recomendo vivamente a proteger a solda com um tubo de plastico isolante ou fita adesiva isolante.
+
+[[Image:Soudage_thermistances.jpg|center|thumb|400px|Termistores soldados e protegidos.]]
+
+= Conjunto de Mesa Aquecida =
+
+Peças necessárias:
+
+* 1x PCB heatbed
+* 1x Vidro 20x20cm e 4 a 6 mm
+* 1x Termistor pronto
+* 4x Grampo
+
+* 4x Parafuso de M3x14mm
+* 4x Porca M3
+* 16x Anilhas Ø3 mm
+
+'''Passo 1'''
+
+Coloque a placa de vidro em cima da heatbed PCB (a face com a escrita) e fixe-o com quatro grampos.
+
+'''Passo 2'''
+
+Use silicone alta temperatura e coloque uma gota no furo central (PCB heatbed lado inferior).
+
+'''Passo 3'''
+
+Coloque a cabeça do termistor no orifício central e certifique-se de que existe um contato com a placa de vidro. Aperte os fios do termistor com alguma fita Polyimid.
+
+<center><gallery>
+Image:Face-sup-PCB.jpg|PCB heatbed vista de cima.
+Image:Face-Inf-PCB.jpg|PCB heatbed vista de baixo.
+</gallery></center>
+
+'''Passo 4'''
+
+Cobrir a placa de vidro com fita Polyimid para melhorar a aderência durante as impressões futuras. Remova o exesso de bolhas de ar durante esta etapa.
+
+'''Passo 5'''
+
+Fixar a montagem na cama aquecida (eixo Y), com três Ø3 mm anilhas entre o suporte e a PCB, uma anilha de Ø3 mm no topo, utilize de seguida um parafuso M3x14 mm e uma porca de M3 em cada esquina.
+
+[[Image:MAP-PCB.jpg|center|thumb|400px|Montagem do eixo Y.]]
+
+[[Category:Prusa i3 Rework]]

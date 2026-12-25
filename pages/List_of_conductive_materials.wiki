@@ -1,0 +1,71 @@
+Conductive material are required for printing anything electrically functional.
+
+==Filament==
+{| class="wikitable"
+|-
+! Material
+! Price <br>
+! Restitivity<br> Filament({{#tag:math|\Omega cm}}) <ref>This is the resistivity of the material in filament form, which is the resistivity specified by most manufacturers. The resistivity of the printed material is likely to be different</ref>
+! Resitivity <br> x/y ({{#tag:math|\Omega cm}}) 
+! Resitivity <br> z ({{#tag:math|\Omega cm}}) 
+! Base<br> material
+! Remarks
+|-
+| Proto pasta Conductive PLA
+| 0.10$/g
+| 15
+| 30
+| 115
+| PLA
+| 
+|-
+| Electrifi
+| 1$/g
+|
+| 0.006
+|
+| Polyester
+| The material stops conducting when it is stretched to much.
+|-
+| Blackmagic 3D Conductive Graphene PLA Filament  
+| 0.7$/g
+| 0.6
+| 
+| 
+| PLA
+| The material becomes brittle after over time.
+|-
+| Blackmagic 3D conductive TPU
+| 0.2$/g
+| 1.25
+| 
+| 
+| TPU
+| Hardness: Shore 90 A. Currently only sold in filament form. The material becomes brittle over time
+|-
+| PI-ETPU 95-250 Carbon Black
+| 0.1€/g
+| 800
+| 
+| 
+| TPU
+| Tensile Modulus: 12 MPa
+|}
+
+<references/>
+
+==Pastes and Inks==
+{| class="wikitable"
+|-
+! Material
+! Price <br>
+! Restitivity<br> Filament({{#tag:math|\mu \Omega m}})
+! Remarks
+|-
+|Voxel8 Silver Conductive Ink
+|25 $/ml
+|0.3
+|
+|}
+
+[[Category:Consumables]]

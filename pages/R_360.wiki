@@ -1,0 +1,68 @@
+{{Languages|R_360}}
+
+{{RepRapNavigation|name=R_360}}
+
+{{Development
+|name = R-360
+|status = working
+|image = R-360.jpg
+|description = R-360 is the first polar printer by Replicator Warehouse.
+|license = [[CC-BY-SA]]
+|author = Kornel Farkas (design),
+|reprap = Mendel
+|categories =
+{{tag|Polar}},
+{{tag|R-360}}
+|cadModel = [https://github.com/kory75/R-360-3D-Printer GitHub]
+|url = [http://replicatorwarehouse.com/r-360-modular-printer-with-rotating-bed/ ReplicatorWarehouse]
+}}All new development is happening in our 2nd Generation printer the R-360 Open
+http://reprap.org/wiki/R_360_Open
+
+3D printer built with the least amount of parts, improving reliability, reducing price. Our unique rotating bed is revolutionary!
+
+Details of this 3D printer
+
+1. Cheap when compared to any other existing printers with a large printing area and speed. This must make more people easier to have it.
+
+2. Our 3D printer consists of far fewer parts. Compared to other printers, it contains only one third of the parts. So it's really easy to build it even if you are a beginner.
+
+3. The bed is a disc and turns 360 degrees. This is unique and fun! Also this keeps the bed perfectly level using a unique leveling system. This bed shape was invented to get rid of extra bearings, belts, rods and plastic parts.
+
+4. The rotating bed makes it ideal for 3D scanning applications. Scanning turntable mode is included (3rd party scanner is required)
+
+5. Light but robust! You can travel with it easily! You can take it apart and build it again easily, folding it up into a small, flat traveling size in minutes.
+
+6. Fully modular, designed to allow very easy changing and upgrading any of its parts.
+
+[[File:R-360.jpg]]
+
+== Specification ==
+
+*Printed Parts: 21
+*Non-Printed Parts: under 100
+** Any RepRap controller compliant with [[RepRap Interface Standard#RIS 1 | RIS 1]].
+** 4x [[NEMA 17]] stepper motors
+*Cost: 250 - 450 GBP depending configuration 
+*Printing Size: ca. 210mm diameter disk x200mm height
+*Precision: 0.01mm (position/printing) 
+*Speed: up to 200mm/s positioning, up to 150mm/s printing
+
+== Development ==
+
+==Printed Parts==
+The development of the R-360 is hosted on [https://github.com/kory75/R-360-3D-Printer github]
+
+== Non Printed Parts ==
+See on [https://github.com/kory75/R-360-3D-Printer github]
+
+== Firmware ==
+The development of the R-360 Firmware is based on Marlin and it is hosted on [https://github.com/kory75/Marlin_360 github]
+
+== Tutorials ==
+
+[link:http://replicatorwarehouse.com/cat-/support/r-360-tutorials/]
+
+== Videos ==
+{{#ev:youtube|aZJg9maTg_w|480x270|left|Printing square base vase}}
+{{#ev:youtube|j6j6BJ4VraA|480x270|left|Printing octopus with support in two colours (one colour at the time)}}
+{{#ev:youtube|lvcS7TT98mA|480x270|left|Printing Kickstarter video}}

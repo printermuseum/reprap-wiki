@@ -1,0 +1,62 @@
+Makerbot is a company that sells their own variant of 3D printers, and owns [[Thingiverse]]. They also have a [http://www.thingiverse.com/makerbot/things thingiverse] and [https://github.com/makerbot github] account. They have at this point not open sourced everything, but it is however also unlikely that list of sources here is complete.
+
+== Cupcake ==
+Their first version, used the RepRap [[Generation_3_Electronics]].
+
+Someone has also built a [[RepStrap]] similar to the old cupcake.  Check out [[Pirated CupCake]] for more details.
+
+=== Sources ===
+[http://www.thingiverse.com/thing:457 physibles of first version].
+
+[http://www.thingiverse.com/thing:2041 Cupcake Heated build platform v2].
+
+[http://www.thingiverse.com/thing:1796 Hive76 Heated Build Platform](no files?)
+
+== Thing-o-Matic ==
+Second version, used used [[Generation_4_Electronics]].
+
+=== Source files ===
+[http://www.thingiverse.com/thing:4973 Thing-O-Matic 3D Printer]
+
+[http://www.thingiverse.com/thing:4056 Automated build platform]
+
+== Makerbot Replicator ==
+[http://store.makerbot.com/replicator.html store link]
+
+=== Sources ===
+[http://www.thingiverse.com/thing:18813 Has source files here].
+
+== Replicator 2 going proprietary Controversy ==
+The company in  question decided to go closed source on this product.<br>
+''[http://feedproxy.google.com/~r/TalesOfAModernLife/~3/JKq8J9UtiFc/occupy-thingiverse.html Time line] & Mainpage; [[Replicator_controversy|Replicator 2 Controversy]].''
+
+''Not'' open sourced (''aka: [[Neutering a RepRap]]''):
+
+* Design files for the Replicator 2 body.
+* The makerware gui
+
+Was/still is open source(d):
+
+* The [https://github.com/makerbot/Miracle-Grue Miracle Grue slicing engine].
+* Makerbot firmware/driver. [http://www.thingiverse.com/thing:4970 this?]
+* Mighty board driver and extruder [https://github.com/makerbot/MightyBoardFirmware on github] (Where is the design of the circuit itself?)
+
+== wiki ==
+
+There have been at least two wiki dedicated to Makerbot, including:
+* The unofficial [http://makerbot.wikidot.com/ MakerbotWiki].
+* An official wiki that used to exist at wiki.makerbot.com . See http://www.makerbot.com/support/archive/. (Broken links)
+
+Several wiki occasionally mention Makerbot, including
+* [http://wiki.hive13.org/MakerBot Hive13: MakerBot]
+* [[Wikipedia: MakerBot Industries]]
+* [http://wiki.hacdc.org/index.php/Makerbot_Howto_/_Tutorial HacDC: Makerbot Howto / Tutorial]
+
+== Uncategorized links to sources==
+If it is not listed above, and it is an important thing to list, but you don't have time/inclination to do it, put in this section.
+
+[http://www.thingiverse.com/thing:11734 MakerBot Stepstruder MK7]
+
+[http://www.thingiverse.com/thing:3290 Plastruder MK5].
+
+[[Category:Makerbot| ]]

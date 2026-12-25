@@ -1,0 +1,34 @@
+{{Development:Stub}}
+{{Development
+|description = 
+|author = 
+|reprap = 
+|categories = 
+|url = 
+}}
+
+This page collects a few ideas on how to enhance Mendel's X carriage.
+
+=Reduce the number of bearings=
+
+The current (August 2010) Mendel X carriage uses no less than 10 ball bearings to move it on two steel rods. This is over-constrained and costs more than neccessary.
+
+The idea is to reduce the number of bearings to make it equal-constrained. A quick sketch on how this could work with 7 bearings is shown here:
+
+[[File:7_bearing_1.png|400px|thumb|center]]
+
+[[File:7_bearing_2.png|400px|thumb|center]]
+
+[[File:7_bearing_3.png|400px|thumb|center]]
+
+[[File:7_bearing_X_carriage.stp]]
+
+[[File:7_bearing_X_carriage.stl]]
+
+[[User:Traumflug|Traumflug]] 10:44, 24 August 2010 (UTC)
+
+=Optimize the belt's point of attack=
+
+Ideally, the belt accelerating and braking the carriage is mounted somewhere near the center of gravity of the carriage. A little bit towards the side with the higher number of bearings, if this number is different from left to right.
+
+Optimizing belt fastening this way should reduce the carriage's tendency to jump off the rods, reduce friction accordingly and enhance precision.

@@ -1,0 +1,47 @@
+{{Development
+|name = Brutstruder
+|image = Brutstruder.JPG
+|status = Experimental
+|description = Gearmotor Extruder
+|license = [[GPL]]
+|author = Spacexula
+|reprap = Makerbot
+|categories = [[:Category:Extruders|Extruders]] [[Category:Extruders]]
+}}
+=Brutstruder=
+The design goal for this extruder was an extremely reliable, no compromise, multi platform extruder, that builds on all the most successful ideas currently available in thermoplastic extrusion. At the same time I wanted an extruder that could easily be printed on a Makerbot build plate with a as large a raft as possible to allow those who do not have a heated build plate to print it easily.
+=Status=
+Released on Thingiverse ([http://www.thingiverse.com/thing:4036 version 1], [http://www.thingiverse.com/thing:4042 smaller version 2]), and uploaded to RepRap
+=Mechanical Construction=
+
+Extruder block & Idler for Brutstruder,
+[[Image:BrutstruderRepRapblock.stl]]
+[[Image:Conservitiveidler.stl‎]]
+
+Non printed parts:
+ * 1 X 608 bearing (Skateboard bearings);
+ * 1 X 606 bearing (Comes with the Mk4 extruder, optional);
+ * 1 x threaded pulley for 6mm motor Shaft, available from Makerbot as Mk5 drive gear or off ebay as 6mm motor shaft.
+ * 2 X M8 washers;
+ * 1 X M8X20 piece of smooth bar, threaded bar or a bolt;
+ * 4 X M4X45 socket caps;
+ * 4 X M4 nuts; 
+ * 6 X M4 washers;
+ * 2 X M3X35 bolts;
+ * 4 X Springs - 4mm ID, 10 mm long, but because you control the tension
+ your spring choice is not critical.  Harder the better.
+ * 1 Kysan 1156006 gearmotor, the one that comes with a Mk4 extruder
+ from Makerbot, also available directly from Kysan;
+
+
+
+
+
+
+[http://repraplogphase.blogspot.com/2010/08/brutis-is-dead-long-live-brutis.html]Blog entries:
+=New Extruder for Brutis=
+It's the Kysan/[[Makerbot]] gearmotor using the MK5 wormgear and a 608 bearing idler like a wades extruder. 
+[[http://1.bp.blogspot.com/_AocYBhgwOeI/TGbWGeRTlSI/AAAAAAAABEM/hIbmT812WXc/s1600/getting+there.JPG]]
+/u/2/rDfqKXrQ0lI]
+
+[[Category:Extruders in development]]

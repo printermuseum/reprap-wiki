@@ -1,0 +1,46 @@
+{{Vitamin}}
+We use small or big fans for all sort of things: from cooling the stepper driver, motors, hotend, or the printed plastic itself...
+
+They are easily salvaged from old computer but here is some, with their suppliers and specs to compare.
+You are welcome to complete the blanks if you know missing information.
+
+== Vendors ==
+{| class="wikitable sortable"
+|- style="background-color:#f0f0f0;"
+! Vendor !! From !! 30 mm !! 40 mm !! 50 mm !! class="unsortable" | Additional notes
+|-
+| [http://www.think3dprint3d.com Think3dPrint3d] || UK 
+| 
+| <!-- 40 mm --> [http://www.think3dprint3d.com/Electronics/fans/40mm-fan 40mm fan]
+|
+| Various connector types. Ships worldwide.
+|-
+| | [https://alfa-tech3d.com/en/ Alfa-Tech3D] || DK
+| <!-- 30 mm --> [https://alfa-tech3d.com/en/fan/30-x-30-x-10-mm-12v-axial-fan-with-ball-bearing-.html 30mm fan 12V]
+| <!-- 40 mm --> [https://alfa-tech3d.com/en/fan/40-x-40-x-10-mm-12v-axial-fan-with-ball-bearing-.html 40mm fan 12V]
+| <!-- 40 mm --> [https://alfa-tech3d.com/en/fan/50-x-50-x-12-mm-12v-axial-fan-with-ball-bearing-.html 50mm fan 12V]
+| All Fan with Ball Bearing, 5V, 12V and 24V, Delivered Worldwide.
+
+|-
+| [http://aus3d.com.au Aus3D] || AU
+| <!-- 40 mm --> [http://aus3d.com.au/printer-parts/cooling/12v-30mm-fan 30mm fan]
+| <!-- 40 mm --> [http://aus3d.com.au/printer-parts/cooling/12v-40mm-fan 40mm fan]
+| <!-- 40 mm --> [http://aus3d.com.au/printer-parts/cooling/12v-50mm-fan 50mm fan]
+| Also other types (blower fan, etc). Ship worldwide.
+|-
+| [http://www.ultibots.com/fans UltiBots LLC] || USA
+| <!-- 30 mm --> [http://www.ultibots.com/3010-ball-bearing-axial-fan-12v 12v & 24v]
+| <!-- 40 mm --> [http://www.ultibots.com/4010-ball-bearing-axial-fan-12v 12v & 24v]
+|
+| 100cm lead wires NO solder/crimping - Blowers ALSO...
+|-
+| [https://threed.com.mx Threed] || MX
+| <!-- 30 mm --> [https://www.threed.com.mx/product/ventilador-3010-12v-impresora-3d-e3dv6-0-1a-30x10-hotend/ 30x10mm fan]
+| <!-- 40 mm --> [https://www.threed.com.mx/product/ventilador-40x10mm-12v-0-11a/ 40x10mm fan]
+|-
+|}
+
+==Related links==
+
+* [http://www.engineeringtoolbox.com/flow-units-converter-d_405.html Flow unit converter] for converting the often mentioned CFM (cubic feet min) in m^3/h
+* [[Heat sink]]

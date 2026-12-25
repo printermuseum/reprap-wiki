@@ -1,0 +1,13 @@
+Impresora desarrollada en Alicante.
+Hija de Nono.
+Problemas encontrados:
+1) La heatbed no calentaba nada en absoluto, la resistencia era de 0,4
+2) La lista de tuercas, tornillos y arandelas variaba con cada nuevo paso.
+
+Mejoras localizadas:
+1) Se puede manejar un motor más desde la RAMPS 1.4
+2) Se puede mejorar la robustez de la estructura.
+3) Se puede mejorar la integración del cableado.
+4) Se puede mejorar la integración de la RAMPS y de la alimentación.
+
+[[Category:Clone wars]]

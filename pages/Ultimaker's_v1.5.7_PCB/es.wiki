@@ -1,0 +1,20 @@
+{{UltimakerPCB}}
+{{Languages|Ultimaker's v1.5.7 PCB}}
+{{Development
+|Nombre = Ultimaker's v1.5.7 PCB
+|Descripción = A 5 axis RepRap ArduinoMega Pololu Shield
+|licencia = [[GPL|GPLv3]]
+|autor = Jan-Jaap Schuurman, Siert Wijnia, ErikDeBruijn]
+|reprap = RAMPS
+|categorías =[[:Category:Electronics|Electronics]]
+|Enlace externo  =[https://shop.ultimaker.com/ Buy it here!]
+|image = ...
+}} 
+Eagle Files and BOM: [[media:Arduino_MEGA_Ultimaker_Shield_v1.5.7.zip]]
+__TOC__
+
+== Versión 1.5.7 de la electrónica. ==
+
+Advertencia: se trata de la versión 1.5.7 de la "PCB Ultimaker". Si usted tiene una versión anterior de este foro, en esta guía no se aplica. La Placa versión 1.5.5 nunca se produjo, por lo que una versión intermedia no se libero debido a su limitada utilidad. La extensión  1.5.7 es un cambio menor de la placa 1.5.6. 
+
+Este es un consejo que es muy similar a otras implementaciones de electrónica con sede en Pololu, incluyendo RAMPAS, pero puede soportar hasta 5 controladores de motor (tres para X, Y, Z, una por una extrusora y otra para cualquier otra función). Puede añadir tantos portadores de controladores paso a paso como usted necesita. Está diseñado para funcionar con tensiones superiores a 12 voltios, Esto le permite poner un MOSFET de 90 Watts y ejecutar sus motores paso a paso con más torques y velocidades máximas más altas. Esta placa también se utiliza en la "Mantis-30" Fresadora y en varios "Mendel" de que la gente ha construido.

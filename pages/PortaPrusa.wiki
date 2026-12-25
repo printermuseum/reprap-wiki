@@ -1,0 +1,205 @@
+{{Languages|PortaPrusa}}
+
+{{RepRapNavigation|name=PortaPrusa}}
+
+{{Development
+|name = PortaPrusa
+|status = experimental
+|image = PortaPrusa.png
+|description = The smallest foldable 3d printer (with a full print volume).
+|license = [[GPL]]
+|author = Cubedparadox
+|reprap = PortaPrusa
+|categories =
+{{tag|Cartesian-XZ-head‎}},
+{{tag|Foldable RepRap}},
+{{tag|PortaPrusa| }}
+|url = N/A
+}}
+==Introduction==
+The PortaPrusa is a foldable briefcase 3d printer inspired by the design of printers like the Prusa i3 and the Mowi Printer. The goal of this printer was to create a printer that could collapse into the smallest possible volume while still maintaining an all-in-one structure, as well as being robust and aesthetically pleasing.
+
+This printer is very much a work in progress, I'm currently working on the 3rd version.
+
+==Specifications==
+
+{| {{table}}
+| Printed Parts||19
+|-
+| Laser Cut Parts||23
+|-
+| Vitamins||a lot
+|-
+| Cost||?
+|-
+| Controller Electronics||I'm using a printrboard
+|-
+| Printing Size||200 x 200 x 180
+|-
+| Motors||5 x NEMA 17 Stepper
+|-
+| Frame Material||5mm Wood
+|-
+| Frame Manufacture||Laser Cutter
+|-
+| Overall Size (Folded)||37x37x8cm
+|-
+| Overall Size (Unfolded)||37x37x37cm
+|-
+| 
+|}
+
+==Development==
+The development of the PortaPrusa is hosted on github: [https://github.com/cubedparadox/PortaPrusa Link]
+
+==Printed Parts==
+The [https://github.com/cubedparadox/PortaPrusa/tree/master/STLs Repo] for the PortaPrusa contains all of the STLs you need in order to make the printer. In addition, it also contains the source blend files.
+
+The following is a list of what needs to be printed:
+
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | STL file
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Picture
+|-
+| 1||X-Big.stl||Holds Motor|| [[File:X-Big.PNG|100px]]
+|-
+| 1||X-Small.stl|||| [[File:X-Small.PNG|100px]]
+|-
+| 1||Extruder.stl|||| [[File:Extruder.PNG|100px]]
+|-
+| 1||Extruder-Arm.stl|||| [[File:Extruder-Arm.PNG|100px]]
+|-
+| 1||Extruder-Plug.stl||Retaining plug for bearing|| [[File:Extruder-Plug.PNG|100px]]
+|-
+| 1||Extruder-Clamp.stl||!!!Update File!!!|| [[File:Extruder-Clamp.PNG|100px]]
+|-
+| 1||Bed-Slide_Double.stl|||| [[File:Bed-Slide_Double.PNG|100px]]
+|-
+| 1||Bed-Slide_Single.stl|||| [[File:Bed-Slide_Single.PNG|100px]]
+|-
+| 1||Bed-BeltMount.stl||Top piece of belt clamp|| [[File:Bed-BeltMount.PNG|100px]]
+|-
+| 1||Bed-Clamp.stl|||| [[File:Bed-Clamp.PNG|100px]]
+|-
+| 2||BasePivot.stl|||| [[File:BasePivot.PNG|100px]]
+|-
+| 1||BaseSlide_In.stl|||| [[File:BaseSlide_In.PNG|100px]]
+|-
+| 1||BaseSlide_Out.stl|||| [[File:BaseSlide_Out.PNG|100px]]
+|-
+| 2||Drive-Gear.stl|||| [[File:Drive-Gear.PNG|100px]]
+|-
+| 2||Idle-Gear.stl|||| [[File:Idle-Gear.PNG|100px]]
+
+|}
+
+==Laser Cut Parts==
+You can find the dxfs on the [https://github.com/cubedparadox/PortaPrusa/tree/master/STLs Github]
+
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | Description
+! scope="col" class="unsortable" | Comments
+|-
+! scope="row" colspan = 3 | 5mm Wood
+|-
+| 1||Front.dxf||The big sheet
+|-
+| 1||Back.dxf||The other big sheet
+|-
+| 2||Left.dxf||Side of box
+|-
+| 2||Right.dxf||Side of box
+|-
+| 1||Top.dxf||Top of box
+|-
+| 1||Bottom.dxf||Bottom of box
+|-
+| ||Whole-Frame.dxf||All of it!
+|-
+! scope="row" colspan = 3 | Acrylic
+|-
+| 1||bedMount.dxf||Goes under heated bed
+|}
+[[File:Whole-Frame.PNG|100px]]
+
+==Non-Printed Parts==
+
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | Description
+! scope="col" class="unsortable" | Comments
+|-
+! scope="row" colspan = 3 | Fasteners
+|-
+| ?||M3 nut||
+|-
+| ?||M3 bolt||?
+|-
+| 2||M5 nut||For Z-Drive
+|-
+| 2||M4 bolt||For Pivot
+|-
+| 2||M4 nut||
+|-
+! scope="row" colspan = 3 | Bearings
+|-
+| 11||LM8UU (Asia) or LME8UU (US, Europe) linear bearings OR||If using linear bearings, don't cut costs here. Cheap ones can damage the smooth rods.
+|-
+| ||8mmx25mm pla bushings||
+|-
+| 2||M4 linear bearings||These will allow the box to slide shut.
+|-
+| 5||Bearings 4X10X4||
+|-
+! scope="row" colspan = 3 | Rods
+|-
+| 2||320mm 8mm smooth rod||X axis
+|-
+| 2||340mm 8mm smooth rod||Y axis
+|-
+| 2||350mm 8mm smooth rod||Z axis
+|-
+| 2||230mm 4mm smooth rod||box slide
+|-
+| 2||320mm M5 threaded rod||z drive
+|-
+| 1||710mm GT2 toothed belt||Y axis
+|-
+| 1||790mm GT2 toothed belt||X axis
+|-
+! scope="row" colspan = 3 | Other
+|-
+| 2||1.5cm vinyl tubing, 6.35mm OD 4.32mm ID (3cm total)||Used to attach motors to the Z axis threaded rods. Can be found at most hardware stores, typically used in toilets to connect refill tube to outlet.
+|-
+| 1||Glass surface||For print bed.
+|-
+| 1||7mm 1.5cm compression spring||Used to tension extruder.
+|-
+| 1||Piano Hinges||Small hinge to hold cover panel on box
+|-
+| 2||Folding Leg Support Hinge||Like this one http://www.amazon.com/Brainerd-Brass-Plated-Folding-Support/dp/B00002N9TI#productDetails to hold open box.
+|-
+| 2||Latches||You need to keep this thing shut somehow.
+|}
+
+==Electronics==
+===Stepper Motors===
+The PortaPrusa uses 5 NEMA17 stepper motors. Two of these motors, the Z axis motors, are connected to the same stepper driver of the electronics, which are typically wired in parallel but some builders wire them in series so that each motor gets the same amps (in case the resistances are not exactly the same).
+
+===Controller Electronics===
+About any RepRap controller works for the PortaPrusa. Required features: 4 stepper drivers, 1 thermistor input and 1 heater output for the extruder and another thermistor/heater pair for the heated bed. Choosing the best one for your printer is mostly a matter of taste. For this build, I used a Printrboard Rev. D. You will need a compact power supply unit (PSU), like a laptop charger. Also remember that some electronics (RAMPS first and foremost) need an Arduino as well.
+
+===Limits===
+Included are mounts for endstops. You will need three standard limit switches.
+
+===Extruder===
+The PortaPrusa supports a couple different extruders. Right now, these are:
+
+J-Head
+?
+
+===Heated Bed===
+The PortaPrusa will support any 200mm heated build platform. I use the Mk2 Heated Bed.

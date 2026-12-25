@@ -1,0 +1,99 @@
+{{Languages}}
+{{merge from | Resources }}
+
+هذه الصفحة تعطي رؤية عامة عن جميع الاجزاء و المكونات و طريقة ربطها للحصول علي الريب راب .
+
+
+[[file:RepRap_Component_Structure.svg|thumb|upright=2.5|RepRap Component Structure.]]
+
+في البداية يجب معرفة انة للحصول علي نظرة عامة ذات مستوي عالي يجب الاطلاع علي عدد من نمازج الريب راب 
+بعد ذلك الزهاب الي المكونات الاربعة الاساسية للريب راب :
+1- الادوات البرمجية .
+2- المكونات الالكترونية .
+3- الهيكل الميكانيكي .
+4- الطارد extruder .
+
+
+
+== النماذج ==
+
+في هذه  الايام هناك عدد متزايد من النماذج الممتازة و بصورة مفصلة للوصول التفاصيل لكل نموزج اضغط الاسم اسفل الصور ادناه للحصول علي مذيد من التفاصيل لكل نموزج.
+إذا وجدت صعوبة في فهم التفاصيل للنماذج ادناه و اردت الحصول علي نموزجك الخاص يمكنك الحصول علية جاهز حيث تتوفر نماذج جاهزة بصورة تجارية.
+
+
+<gallery widths=200 heights=150 perrow=6>
+File:Mendel_Rostock.jpg |[[Mendel Rostock]] (''license: [[GPL]]'')
+File:All 3 axes fdmd sml.jpg|[[Darwin]] (''license: [[GPL]]'')|link=[[Darwin]]
+File:Mendel.jpg|[[Mendel]] (''license: [[GPL]]'')|link=[[Mendel]]
+File:assembled-prusa-mendel.jpg|[[Prusa Mendel]] (''license: [[GPL]]'')|link=[[Prusa Mendel]]
+File:2-i3-Berlin-Perspective-Web-Optimized.jpg|[[i3Berlin]] (''license: [[GPL]]'')|link=i3Berlin
+File:Prusai3-metalframe.jpg|[[Prusa i3]] (''license: [[GPL]]'')|link=[[Prusa i3]]
+File:kunprinter_pro.jpg|[[KunPrinter-K86/zh cn|K86]] (''license: [[CC-BY-NC-SA]]'')|link=[[KunPrinter-K86/zh_cn]]
+File:huxley.jpg|[[Huxley]] (''license: [[GPL]]'')|link=[[Huxley]]
+File:Holliger.jpeg|[[Holliger]] (''license: [[GPL]]'')|link=[[Holliger]]
+File:Wolfy11.jpg|[[Wolfy1.1]] (''license: [[GPL]]'')|link=[[Wolfy1.1]]
+File:Mix-g1.jpeg|[[Mix_g1|Mix G1]] (''license: [[GPL]]'')|link=[[Mix_G1]]
+File:DSC0382-682x1024.jpg|[[RepRap Morgan]] (''license: [[GPL]]'')|link=[[RepRap Morgan]]
+File:Simpson2013.jpg|[[Simpson]] (''license: [[GPL]]'')|link=[[Simpson]]
+File:3DPrintMi.JPG|[[3DPrintMi]] (''license: [[GPL]]'')|link=[[3DPrintMi]]
+File:printrbot.jpg|[[Printrbot]] (''license: [[CC-BY-SA]]'')|link=[[Printrbot]]
+File:Wallace.jpg|[[Wallace]] (''license: [[GPL]]'')|link=[[Wallace]]
+File:Microbot.jpg|[[Tantillus]] (''license: [[GPL]]'')|link=[[Tantillus]]
+File:Tantillus_R_001.jpg|[[Tantillus R]] (''license: [[GPL]]'')|link=[[Tantillus R]]
+File:CartesioW1.jpg|[[Cartesio]] (''license: [[CC-BY-NC-SA]]'')|link=[[cartesio]]
+File:SimpleXL.jpg|[[TowerSimpleXL]] (''license: [[GPL]]'')|link=[[TowerSimpleXL]]
+File:Reprappro-Mendel.jpg|[[RepRapPro_Mendel|RepRapPro Mendel]] (''license: [[GPL]]'')|link=[[RepRapPro Mendel]]
+File:Reprappro-huxley.jpg|[[RepRapPro_Huxley|RepRapPro Huxley]] (''license: [[GPL]]'')|link=[[RepRapPro Huxley]]
+File:Eventorbot_reprap_1.jpg|[[Eventorbot]] (''license: [[CC-BY-SA]]'')|link=[[Eventorbot]]
+File:Kossel.jpg|[[Kossel]](''license:[[GPL]]'')|link=[[Kossel]]
+File:3D_Printer1.jpg|[[3drag]] (''license: [[CC-BY-SA]]'')|link=[[3drag]]
+File:MendelMaxPlaceholder.jpg|[[MendelMax]] (''license: [[GPL]]'')|link=[[MendelMax]]
+File:MendelMax2 front.jpg|[[MendelMax 2.0]] (''license: [[GPL]]'')|link=[[MendelMax 2.0]]
+File:Mendel90_Dibond.jpg|[[Mendel90]] (''license: [[GPL]]'')|link=[[Mendel90]]
+File:Lui.png |[[case-rap 2.0]] (''license: [[GPL]]'')
+File:Open-closed.jpg |[[case-rap]] (''license: [[GPL]]'')
+File:GD01 A.jpg|[[GolemD]] (''license: [[CC-BY-SA]]'')|link=[[GolemD]]
+File:LOGO_D180PIX.jpg|[[Wood3D]] (''license: [[CC-BY-NC-SA]]'')|link=[[Wood3d]]
+File:Foldaslot36.jpg|[[FoldaRap]] (''license: [[GPL]]'')|link=[[FoldaRap]]
+File:AdaptoBIG.jpg|[[Adapto]] (''license: [[GPL]]'')|link=[[Adapto]]
+File:SibRap.jpg|[[SibRap]] (''license: [[GPL|GPLv3]]'')|link=[[SibRap]]
+File:Haeckel1.JPG|[[Haeckel]] (''license: [[GPL]]'')|link=[[Haeckel]]
+File:3DMakerWorld_Artifex_Front.jpg|[[Artifex]] (''license: [[CC-BY-SA]]'')|link=[[Artifex]]
+File:R-360.jpg|[[R_360|R-360]] (''license: [[CC-BY-SA]]'')|link=[[R_360]]
+File:Smartrap 046.jpg|[[Smartrap mini]] (''license: [[GPL]]'')|link=[[Smartrap mini]]
+File:Wilson.jpg|[[Wilson]] (''license: [[GPL]]'')|link=[[Wilson]]
+File:Remix purple fixed smaller.jpg|[[Kiwi remix]] (''license: [[GPL]]'')|link=[[Kiwi remix]]
+File:UDelta.jpg|[[Micro Delta]] (''license: [[CC-BY-NC-SA]]'')|link=[[Micro Delta]]
+File:Ormerod_kit_big1.png|[[Ormerod]] (''license: [[GPL]]'')|link=[[Ormerod]]
+File:sid.jpg|[[Sid]] (''license: [[CC-BY-SA]]'')|link=[[Sid]]
+File:sam-pic_front-iso-1.jpg|[[RepRap_Samuel|Samuel]] (''license: [[GPL]]'')|link=[[RepRap_Samuel]]
+File:Litoneb-2 bd.jpg|[[Litone]] (''license: [[GPL]]'')|link=[[Litone]]
+File:impresoranew.jpg|[[MM1|MM1]] (''license: [[CC-BY-NC-SA|CC-BY-SA-NC]]'')|link=[[MM1]]
+
+File:Ulticampy2-1.jpeg|[[Ulticampy]] (''license: [[CC-BY-NC-SA]]'')|link=[[Ulticampy]]
+File:Atomxfirst.jpg|[[AtomX]] (''license: [[CC-BY-SA]]'')|link=[[AtomX]]
+File:Funbot_i1.jpg|[[Funbot_i1]] (''license: [[CC-BY-SA]]'')|link=[[Funbot_i1]]
+File:Rostock Mini Pro.jpg|[[Rostock Mini Pro]] (''license: [[GPL]]'')|link=[[Rostock Mini Pro]]
+File:Abbas3d.JPG|[[Abbas]] (''license: [[GPL]]'')|link=[[Abbas]]
+File:AdaptoFlex.jpg|[[Adapto Flex]] (''license: [[GPL]]'')|link=[[Adapto Flex]]
+File:0Z3M2ab.jpg|[[E1x]] (''license: [[CC-BY-NC-SA]]'')|link=[[E1x]]
+File:nelu_Delta_robot_v2.png|[[Nelu]] (''license: [[GPL]]'')|link=[[3d_printer_nelu]]
+File:Molestock_S-3D_printer.jpg|[[Molestock]] (''license: [[CC-BY-NC-SA]]'')|link=[[Molestock]]
+File:2015-08-02_ToyREP-Final.jpg |[[ToyREP]] (''license: [[CC-BY-SA]]'')|link=[[ToyREP]]
+File:I3.jpg |[[XI3]] (''license: [[GPL]]'')|link=[[XI3]]
+File:ITopie.png|[[ITopie]] (''license: [[GPL]]'')|link=[[ITopie]]
+File:magikisfabrikis.png|[[Magikis Fabrikis]] (''license: [[CC-BY-SA]]'')|link=[[Magikis_Fabrikis]]
+File:Snappy_small.png|[[Snappy]] (''license: [[GPL]]'')|link=[[Snappy]]
+File:M Prime One FreeCAD iso.png|[[M Prime One]] (''license: [[CC-BY]]'')|link=[[M_Prime_One]]
+File:3DoneP5.jpg|[[3Done]] (''licence: [[CC-BY-NC-SA]]'')|link=[[3Done]]
+File:JennyPrinter_minimalist.jpg|[[JennyPrinter minimalist]] (''licence: [[CC-BY-NC-SA]]'')|link=[[JennyPrinter_minimalist]]
+File:SpatialOne.jpg|[[SpatialOne]] (''license: [[CC-BY-NC-SA]]'')|link=[[SpatialOne]]
+File:Reprap-Intro.jpg|[[RepRap Intro]] (''license: [[GPL]]v2'')|link=[[RepRap Intro]]
+File:Prusa i3 ION.PNG|[[Prusa i3 ION]] (''license: [[GPL]]'')|link=[[Prusa i3 ION]]
+File:I3-2xz.jpg|[[i3 2Xz+]] (''license: [[GPL]]'')|link=[[2xz+]]
+</gallery>
+
+
+
+
+[[Category:RepRap machines| ]]

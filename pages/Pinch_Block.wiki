@@ -1,0 +1,38 @@
+{{Development:Stub}}
+{{Development
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Timschmidt, Sebastien_Bailard
+|reprap = ?
+|image = pinch_block.jpg
+|categories = [[:Category:RBS|RBS]]
+}}
+__TOC__
+
+[[Image:pinch_block.jpg|400px]]
+
+=Files=
+==Parametric==
+*[[File:pinch_block.scad]] - Pinch block parametric bar and bearing mount by [[User:Timschmidt]]
+==With Measurements==
+*[[Image:pinch_block.stl]]
+
+As a gentle style recommendation, it's good to try to keep all your parts and files on the RepRap wiki rather than scattered around so that Mr. Bunny doesn't have to use a scripts and so on to get stuff back onto the wiki.
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?31 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?31,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[Category:RBS]]

@@ -1,0 +1,169 @@
+{{Languages|PiBot for Repetier Motherboard}}
+{{Development
+|name = PiBot for Repetier Motherboard
+|status = working
+|image = PiBotForRepetierMotherBoard.jpg
+|description = Part of PiBot Electronics Motherboard
+|license = [http://creativecommons.org/licenses/by-nc-sa/3.0/ CC BY-NC-SA 3.0 ]
+|author = Panxinlong7373
+|categories = {{tag|Electronics}}, {{tag|electronics development}}, {{tag|PiBot}}, {{tag|Mendel_Development}}
+|cadModel = see files
+|url =[http://www.pibot.com PiBot]
+}}
+:'''PiBot for Repetier Motherboard''' is a part of PiBot electronics. It put forward a easy solution to make your 3D printer and CNC machine. Not only an electronic board, but also [http://www.pibot.com/pibox-for-3d-printer-and-cnc-ele-box-including-mainboard-1-and-step-driver-board-5-lcd-easy-convert-cnc-to-3d-printer.html#.UoHebLJ_s3w   PiBot-box] which with the function similar to computer Host and you can easily handle it only plug few terminals.The technology of grit and black oxide finish dose used in PiBot-box fabrication. 
+
+=Features & Specifications=
+
+==Highlights==
+
+* PiBot-Box development kit Supported. Offer a set of solution to your electronics. Easy use and transplant.
+* IDC & HT-396 cold-pressed terminal,It means these anti-plug linker is very convenience,fast and reliable. 
+* build-in pins assignment silk in the Top Over layer. It more convenience to change or make your own assignment. 
+* Officially authorization to add the Repetier terms on the boards. Support all the function in the [[Repetier-Host]] and [[Repetier-Firmware]].
+* Compatible all of the pins in the [http://arduino.cc/en/Main/ArduinoBoardMega2560 Ardunio Mega 2560] and [http://arduino.cc/en/Main/ArduinoBoardADK Ardunio ADK] 
+* It's flexible! Capability to supply motors and heaters with a different voltage.  
+* The heat bed with independent power source and Self-recovered safety. With two MOSFET parallel solution that can driver more powerful heat bed(optional function, you can use the soldered MOSFET only). 
+* It's affordable! it fit to manufacture [http://www.pibot.com PiBot], RepRap, Mendel, CNC machine or to etch DIY.
+* Heater driver with heat sink,compatible more powerful heated header.
+
+==Details==
+
+* PiBot-Box Size: 273*225*50mm   Technology: Grit Technology，Black Oxide Finish   Color/Colour: Matte Black   Material: Code-Draw Steel
+* [http://reprap.org/wiki/PiBot_for_Repetier_Motherboard Controller] and [http://reprap.org/wiki/PiBot_TB6600_Stepper_Driver motor drive] discrete solutions.
+* Double-sided PCB. [http://reprap.org/wiki/File:PiBotForRepetierboardinfo.png Board Size;99.9*91.2 mm-Rectangle] ;  [http://reprap.org/wiki/File:PiBotForRepetierboardinfo.png mount hole distance; 92.6*75 mm-4xM3 hole]
+* CPU: ATmega2560, ATmega1280 (Atmel Corp.)
+* 4x to 6x [http://reprap.org/wiki/PiBot_TB6600_Stepper_Driver PiBot TB6600 Stepper Driver], exchangeable, up to 4.5A output and 45v input,adjustable microstepping. Using a [[#Ports and Connectors |IDC-24pin port]], neat and dust-free finish.
+* On-board USB-TTL converter.
+* Integrated hardware for a fan, three extruder, a heated bed, 4 temperature sensor, 6 [http://reprap.org/wiki/PiBot_Endstop endstop port].
+* External hand switch [120V-10A]
+* IDC-20pin [[#Ports and Connectors | expand port]], include: SD cards, keys, dispaly LCD (lcd1602 or lcd2004),reset button.
+* Extension Boards for additional extruder, temperature sensor, fans, I2C bus device.
+* Extraction free pins use for whatever is desireable.
+* Single Supply, use the LM317[[File:LM317 for PiBot.pdf]] 3-terminal adjustable regulater, 5v supply solution. So the input can up to 40v.
+
+
+== Design Goals ==
+
+* Designed for [[Repetier-Firmware | Repetier]] and [http://www.pibot.com/pibox-for-3d-printer-and-cnc-ele-box-including-mainboard-1-and-step-driver-board-5-lcd-easy-convert-cnc-to-3d-printer.html#.UoHebLJ_s3w PiBot-box].
+* Offer an easy convert solution that to change your CNC machine into a 3D printer.
+* Easy use for DIY enthusiast, convenience for secondary development.
+* Support more extrude header and more types of machine. 
+* Make it similar to computer host and you can easily handle it only plug few cables.
+
+== How to get it and related products ==
+
+* '''PiBot for Repetier Motherboard''': [http://www.pibot.com/index.php/pibot-for-repetier-motherboard.html#.UmNs17LBjVk http://www.pibot.com/index.php/pibot-for-repetier-motherboard.html#.UmNs17LBjVk]
+
+* [[PiBot TB6600 Stepper Driver]]
+
+* [[PiBot for Repetier SD LCD Controller]]
+
+* [[PiBot Endstop]]
+
+* [http://reprap.org/wiki/Category:PiBot PiBot Box]
+
+== Communication & Contact ==
+* Any idea to develop this motherboard, you can email [[email removed] Pan Xinlong].
+* All parts are licensed under [http://creativecommons.org/licenses/by-nc-sa/3.0/ CC BY-NC-SA 3.0].
+
+== PiBot Box ==
+PiBot Box _an Code-Drawn Steel Box. It can hold 1 PiBot mother Board , 4 PiBot TB6600 stepper driver, 1 manual controller board.
+This Steel Box include many heat sink holes which can continuous work for a few days without heat sink fan.
+Every working part contain the busy Indicator and this box with assorted machine hole.
+[[File:PiBotBox.png|thumb|left|800px ]]
+<br clear="all"/>
+[[File:Pibox1.jpg|thumb|left|800px]]
+<br clear="all"/>
+The second generation will put forward later, it can include 6 PiBot TB6600 stepper driver.
+<br clear="all"/>
+[[File:PIBoxPart1data.jpg|thumb|left|800px]]
+<br clear="all"/>
+
+
+= Ports and Connectors =
+
+*PiBot_for_Repetier_Motherboard 3D PCB integrate
+[[File:PiBotForRepetierboardmotherboard3D.png|PiBotForRepetierboardmotherboard3D.png]]  
+<gallery>
+Image:PiBotForRepetier driver port.png |PiBotForRepetier motor driver port
+Image:PiBotForRepetier endstop max port.png |PiBotForRepetier endstop max port
+Image:PiBotForRepetier endstop min port.png |PiBotForRepetier endstop min port
+Image:PiBotForRepetier Expand port.png |PiBotForRepetier expansion port 
+Image:PiBotForRepetier fan extruders port.png |PiBotForRepetier fan & extruders port
+Image:PiBotForRepetier freepin port.png |PiBotForRepetier freepin port
+Image:PiBotForRepetier heatbed input output port.png |PiBotForRepetier heat bed input & output port
+Image:PiBotForRepetier Poweroutput port.png |PiBotForRepetier Power output port
+Image:PiBotForRepetier Reserved port.png |PiBotForRepetier Reserved port
+Image:PiBotForRepetier reset ISP port.png |PiBotForRepetier reset & ISP port
+Image:PiBotForRepetier Temperature sensor port.png |PiBotForRepetier Temperature sensor port
+Image:PiBotForRepetier usb power port.png |PiBotForRepetier USB & Power input port
+</gallery>
+
+
+= How to Build =
+
+* Related Files
+**[[File:PiBotForRepetierV1.42PCB.pdf]]
+**[[File:PiBotForRepetier-V1.4-2.pdf]]
+
+''This part is only for users who want a empty PCB and weld them.
+The Mother board purchase from PiBot is welded by High-speed SMT machine in PCB process factory.''
+
+*Solder Images
+[[File:PiBotForRepetierMotherBoard Assemble1.jpg|thumb|left|550px|Prepare Components ]]
+*Prepare all of the components to build a PiBot For Repetier Mother Board; 
+*You'll need a [[SolderingToolKit|soldering toolkit]] and [[SMTSolderingToolKit|SMT soldering toolkit]] to finish this board.
+<br clear="all"/>
+[[File:PiBotForRepetierMotherBoard Assemble2.jpg|thumb|left|550px|solder surface mounting components  ]] 
+* Use [[SMTSolderingToolKit|SMT soldering toolkit]] 
+** Apply solder paste to every exposed SMD pad.
+** Place each SMD component on its appropriate pad.
+** Place populated board on a cold hotplate,turn hotplate on,board solders itself!
+** Solder in remaining through hole components.
+* If you without a [[SolderingToolKit|soldering toolkit]], you can also use an tweezers and an soldering iron finish them by manual. All of them are hand solderable!
+<br clear="all"/>
+[[File:PiBotForRepetierMotherBoard Assemble3.jpg|thumb|left|550px|solder through hole components ]] 
+* Use [[SolderingToolKit|soldering toolkit]]
+** Insert through hole components.
+** solder all these pins to the pad.
+<br clear="all"/>
+<gallery>
+Image:PiBotForRepetier_IDC20_connector.jpg‎ | IDC-20pin [[#Ports and Connectors | expand connector]],[http://www.pibot.com IDC cold compression pincers]
+Image:PiBotForRepetier_IDC24_connector.jpg‎‎ | [[#Ports and Connectors |IDC-24pin Driver connector]],[http://www.pibot.com IDC cold compression pincers]
+Image:PiBotForRepetier_HT396_connector.jpg | HT-396 cold-pressed terminal,[http://www.pibot.com HT cold compression pincers]
+</gallery>
+[[File:PiBotForRepetierDebug.jpg|thumb|left|550px| Hardware Test & Debug ]]
+*  Hardware Test & Debug
+** Before plug in the power source and USB cable, you need to check the polarity of electrolytic capacitor, chip and diode.
+** Use an digital multimeter to test the resistance value of the power. Usually, it has a increase resister. Ensure no short cut and insufficient solder.
+** If no problem, you can plug in the USB cable, the power LED (red) lighten. 
+** Plug in IDC-20pin [[#Ports and Connectors | expand connector]],[[#Ports and Connectors |IDC-24pin Driver connector]],temperature sensor.
+** Now, you can open the Repetier Host, click "Connet".  
+** [[#Safety Tip | Notice]] 
+<br clear="all"/>
+
+= Firmware & Host =
+
+* PiBot for Repetier Motherboard V1.4 uses by default [[Repetier host]] and [[Repetier-Firmware | Repetier firmware]].
+** Download the Repetier firmware and Code editor [http://arduino.cc Arduino IDE] or [http://www.sourceinsight.com/update.html Source Insight] 
+** Unzip the Repetier firmware, open your Arduino IDE.
+** Select the Board type "arduino mega 2560" in "Tools\Board\arduino mega 2560" and the "Serial Port" in "Tools\Serial Port\COM**"
+** Open file Repetier.pde or  "Repetier.ino" in "Repetier Unzip file\Repetier-Firmware\src\ArduinoAVR\Repetier\Repetier.pde" or  "Repetier Unzip file\Repetier-Firmware\src\ArduinoAVR\Repetier\Repetier.ino".
+** Select configuration.h  set ''#define MOTHERBOARD '''315''''' (PiBot for Repetier V1.4) or  ''#define MOTHERBOARD ''''314''''' (PiBot for Repetier V1.0-1.3)
+** set'' #define DRIVE_SYSTEM '''0''''' (full cartesian system, xyz have seperate motors.)  & ''#define FEATURE_CONTROLLER '''8'''''( PiBot Display/Controller extension with 20x4 character display) or ''#define FEATURE_CONTROLLER '''9''''' (PiBot Display/Controller extension with 16x2 character display).
+** Click the "Verify" button to compile the code or direct click "Upload" button to compile and upload firmware to PiBot for Repetier mother board.
+* Other firmware maybe compatible too, but you need to configure it. Such as: [[Marlin]] firmware.
+
+= Troubleshooting =
+
+# If part of module can't work, you can easily deal with them by check the connect headers and  the dip Resettable Fuse.
+# If you can't upload the firmware, Please check the Aduino tools setting and press the "reset button" once the compile finished. 
+
+
+= Safety Tip =
+
+[[image:Generation3Electronics-achtung.gif|thumb]]
+
+Once you start putting electricity into your RepRap - even at just 12 volts - you have to take basic, common sense precautions to avoid fires. Just in case these fail, test your workshop [http://en.wikipedia.org/wiki/Smoke_detector smoke detector]. Don't have a smoke detector? Get one!
+
+= enjoy! =

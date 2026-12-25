@@ -1,0 +1,172 @@
+{{RepRapNavigation|name=Lautr3k}}
+[[Category:Lautr3k Development]] 
+[[Category:Build manuals]]
+
+== Tools ==
+* M3 Nut Wrench (or ajustable wrench)
+* M5 Nut Wrench (or ajustable wrench)
+* Framing Square
+
+== Printed Parts ==
+<gallery widths=100px heights=100px>
+Image:Lautr3k_2mm_motor_spacer.png|2mm motor spacer
+Image:Lautr3k_30mm_fan_mount.png|30mm fan mount
+Image:Lautr3k_40mm_fan_mount_-_left.png|40mm fan mount - left
+Image:Lautr3k_40mm_fan_mount_-_right.png|40mm fan mount - right
+Image:Lautr3k_adjustable_z_screw_mount.png|adjustable z screw mount
+Image:Lautr3k_bracket_22°_-_left.png|bracket 22° - left
+Image:Lautr3k_bracket_22°_-_right.png|bracket 22° - right
+Image:Lautr3k_bracket_68°_-_left.png|bracket 68° - left
+Image:Lautr3k_bracket_68°_-_right.png|bracket 68° - right
+Image:Lautr3k_bracket_90°_-_20x20mm.png|<span style="color:red;font-size:150%">''2 x''</span> bracket 90° - 20x20mm
+Image:Lautr3k_bracket_90°_-_40x20mm.png|<span style="color:red;font-size:150%">''6 x''</span> bracket 90° - 40x20mm
+Image:Lautr3k_bracket_90°_-_T.png|<span style="color:red;font-size:150%">''2 x''</span> bracket 90° - T
+Image:Lautr3k_cable_clip.png|<span style="color:red;font-size:150%">''16 x''</span> cable clip
+Image:Lautr3k_extruder_body.png|extruder body
+Image:Lautr3k_extruder_flange_-_dirty_upgrade.png|extruder flange - dirty upgrade
+Image:Lautr3k_extruder_idler_-_dirty_upgrade.png|extruder idler - dirty upgrade
+Image:Lautr3k_x_carriage_-_nut_side.png|x carriage - nut side
+Image:Lautr3k_x_carriage_-_tool_side.png|x carriage - tool side
+Image:Lautr3k_x_end_-_bearing_side_-_in.png|x end - bearing side - in
+Image:Lautr3k_x_end_-_bearing_side_-_out.png|x end - bearing side - out
+Image:Lautr3k_x_end_-_motor_side_-_in.png|x end - motor side - in
+Image:Lautr3k_x_end_-_motor_side_-_out.png|x end - motor side - out
+Image:Lautr3k_x_endstop_mount.png|x endstop mount
+Image:Lautr3k_y_carriage.png|y carriage
+Image:Lautr3k_y_end_-_bearing_side.png|y end - bearing side
+Image:Lautr3k_y_end_-_motor_side.png|y end - motor side
+Image:Lautr3k_y_endstop_mount.png|y endstop mount
+Image:Lautr3k_z_endstop_mount.png|z endstop mount
+Image:Lautr3k_z_motor_mount.png|<span style="color:red;font-size:150%">''2 x''</span> z motor mount
+</gallery>
+
+
+
+== Mini V Wheels ==
+<gallery widths=300px heights=300px>
+Image:Mini_V_Wheel_Assembly.png|We will begin by assembling <span style="color:red;font-size:150%">''16''</span> Mini V wheels.
+</gallery>
+
+
+
+== X Axis ==
+
+
+=== X Carriage ===
+<gallery widths=300px heights=300px>
+Image:X_Carriage_Assembly_1.png|Take the "x carriage - tool side" part.<br/>''Optionally, add two M3 nuts, for future use. Glue, or welding with filament and a hot tip.''
+Image:X_Carriage_Assembly_2.png|Add the four M5x40mm screws.
+Image:X_Carriage_Assembly_3.png|Add the four wheels with spacers.
+Image:X_Carriage_Assembly_4.png|Add the "x carriage - nut side" part.<br/>'''Ensure that all oval holes are face to face and do not overtighten the screws.'''
+Image:X_Carriage_Assembly_5.png|Put the assembly on a flat surface as pictured, with the oval holes at the top.<br/>Tighten the two bottom screws firmly.
+Image:X_Carriage_Assembly_6.png|Two techniques.<br/><br/>1 - Slide the 20x20x426mm V-Slot profile, push the wheels down, and tighten the top screws ... sometimes it works well ...<br/><br/>2 - Push the wheels down, loosely tighten the top screws, and gently slide the 20x20x426mm V-Slot profile. Finally tighten the top screws.<br/><br/>''It is not always perfect, do not despair, and try again.''
+</gallery>
+
+=== X End - Motor side ===
+<gallery widths=300px heights=300px>
+Image:Lautr3k_x_end_motor_side_1.png|Follow the same setup as the x-carriage.
+Image:Lautr3k_x_end_motor_side_2.png|Add the Nema17 motor with four M3x10mm if the shaft is less or equal to 20mm, if greater use M3x12mm and add the "2mm motor spacer" as pictured. (Or cut the shaft)<br/>Add the Z axis ACME nut with three M3x10mm. If it's hard to screw, tap the three holes.
+</gallery>
+
+
+=== X End - Bearing side ===
+<gallery widths=300px heights=300px>
+Image:Lautr3k_x_end_bearing_side_1.png|Follow the same setup as the x-carriage.
+Image:Lautr3k_x_end_bearing_side_2.png|Add the Z axis ACME nut with three M3x10mm. If it's hard to screw, tap the three holes.
+</gallery>
+
+
+=== X Lead Screw ===
+<gallery widths=300px heights=300px>
+Image:Lautr3k_x_lead_screw_1.png|Pay special attention to the orientation of the nut on the Lead Screw, it is important. 
+Image:Lautr3k_x_lead_screw_2.png|Details for mounting bearings.
+</gallery>
+
+=== X Axis Assembly ===
+<gallery widths=300px heights=180px>
+Image:Lautr3k_x_axis_assembly_1.png|Add two T-Nuts on the X-End with two M5x10mm. Slide the X-End on the 20x20x426mm V-Slot profile. Adjust and tighten the screws firmly.
+Image:Lautr3k_x_axis_assembly_2.png|Slide the X-Carriage on the 20x20x426mm V-Slot profile.
+Image:Lautr3k_x_axis_assembly_3.png|Add the lead screw, without securing the nut.
+Image:Lautr3k_x_axis_assembly_4.png|If you do not have a drop in T-Nut, add a T-Nut for the X Endstop. As for the first X-End, add two T-Nuts with two M5x10mm and slide.
+Image:Lautr3k_x_axis_assembly_5.png|Adjust the space between the two X-Ends to 410.2mm and tighten the screws firmly. '''Do not forget to tighten the flexible coupler.'''
+Image:Lautr3k_x_axis_assembly_6.png|Drag the X-Carriage to the bearing side. Fix the nut firmly without forcing.
+Image:Lautr3k_x_axis_assembly_7.png|Turn the lead screw by hand to move the carriage to the opposite side, '''the force must be constant, no stops or catching'''! If all went well, the X Axis is completed.
+</gallery>
+
+== Y Axis ==
+=== Y End - Bearing side ===
+<gallery widths=300px heights=180px>
+Image:Lautr3k_y_end_bearing_side_1.png|Add four T-Nut on the y-end with four M5x8mm.
+Image:Lautr3k_y_end_bearing_side_2.png|Slide the y-end between the two 40x20x480mm V-Slot profile. Adjust and tighten the screws firmly.
+</gallery>
+
+
+
+=== Y Lead Screw ===
+<gallery widths=300px heights=300px>
+Image:Lautr3k_x_lead_screw_1.png|Same as the X axis.
+Image:Lautr3k_x_lead_screw_2.png
+</gallery>
+
+
+
+=== Y End - Motor side ===
+<gallery widths=300px heights=180px>
+Image:Lautr3k_y_end_motor_side_1.png|Fix the Nema17 motor on the y-end with four M3x10mm and add four T-Nut with four M5x8mm on the y-end.
+Image:Lautr3k_y_end_motor_side_2.png|Clip the lead screw assembly in the x-end and slide the motor side. 
+Image:Lautr3k_y_end_motor_side_3.png|Adjust and tighten the screws firmly.
+</gallery>
+
+
+
+=== Y Carriage ===
+<gallery widths=300px heights=180px>
+Image:Lautr3k_y_carriage_assembly_1.png|Take the "y carriage" part. Add four M3 nuts.<br/>Add two wheels with spacers in round holes and tighten the screws firmly.
+Image:Lautr3k_y_carriage_assembly_2.png|Add the two others wheels with spacers in oval holes, push the wheels outwards and do not overtighten the screws.
+Image:Lautr3k_y_carriage_assembly_3.png|Move the nut to the x-end (bearing side). Clip the "y carriage" on the "y assembly". Push the wheels inwards. Tighten the screws by applying pressure inwards. ''(Sorry I can not explain better than that.)''
+Image:Lautr3k_y_carriage_assembly_4.png|Drag the "y carriage" on the bearings side. Fix the nut firmly without forcing.
+Image:Lautr3k_y_carriage_assembly_5.png|Turn by hand the lead screw to move the carriage to the oposite, the force must be constant, no hard point! If all went well, the Y axis is completed.
+Image:Lautr3k_y_carriage_assembly_6.png|(Do not like me.) Do not forget to install the "y endstop mount" ... unless you have a drop-in T-Nut.
+</gallery>
+
+
+
+=== Y Frame ===
+<gallery widths=300px heights=180px>
+Image:Lautr3k_y_frame_0.png|Prepare the two "z motor mount" as pictured.
+Image:Lautr3k_y_frame_1.png|Prepare six 40x20mm 90° brackets with four T-Nut and four M5x8mm.
+Image:Lautr3k_y_frame_2.png|Slide on the 20x20x430mm T-Slot profile four 40x20mm 90° brackets ans four T-Nut as pictured. Currently do not tighten the screws too much, just to keep up. 
+Image:Lautr3k_y_frame_2.1.png|Add five T-Nut at the bottom and one at the top, they serve to cable clip.
+Image:Lautr3k_y_frame_3.png|Working on a flat surface. Add the y-assembly and the two 40x20x520mm T-Slot profile. Adjust the brackets and tighten all screws firmly. Add six T-Nut at the bottom and one at the top, they serve to cable clip.
+Image:Lautr3k_y_frame_4.png|Slide the two z motor mount on the 40x20x520mm T-Slot profile. Slide four T-Nut on the 20x20x430mm T-Slot profile, fix the two 40x20mm 90° brackets. Currently do not tighten the screws too much, just to keep up.
+Image:Lautr3k_y_frame_5.png|Adjust and tighten all screws firmly.
+</gallery>
+
+
+
+== Z Axis ==
+<gallery widths=300px heights=180px>
+Image:Lautr3k_z_axis_1.png|Prepare the two 68° brackets (left and right) with three T-Nut and three M5x8mm.
+Image:Lautr3k_z_axis_2.png|Slide the two 68° brackets and tighten all screws firmly. Add two T-Nut with two M5x8mm in the top holes.
+Image:Lautr3k_z_axis_3.png|Fix the 90° T-Bracket on the 20x20x430mm V-Slot with three T-Nut and three M5x8mm, adjust and tighten all screws firmly. Preload the four other T-Nut with M5x8mm.
+Image:Lautr3k_z_axis_4.png|Slide the two Z axis, not need to be accurate at the moment and do not tighten the screws too much, just to keep up. Add one T-Nut on the right Z Axis for the endstop.
+Image:Lautr3k_z_axis_5.png|Slide the X axis assembly on z axis.
+Image:Lautr3k_z_axis_6.png|Attach the two 20x20mm 90 ° bracket on the 20x20x430mm T-Slot. Slide four T-Nut as pictured and slide the assembly along the z axis. Adjust and tighten all screws firmly.
+Image:Lautr3k_z_axis_7.png|Slide the two 20x20x440mm T-Slot on the back and tighten all screws firmly.Reserve five T-Nut on each side, as pictured.
+Image:Lautr3k_z_axis_8.png|Slide the two 22° brackets by the sides.
+Image:Lautr3k_z_axis_9.png|Use a hex wrench to lock the T-Nut, remove the screws and push the T-Nut in front of the hole, put the screw and do not tighten too much.
+Image:Lautr3k_z_axis_10.png|Voila, everything is in place. I have no particular method to adjust the levels. Normally everything set up automatically, but before tightening all the screws, you must ensure that everything is a right angle. Work on a stable flat surface and set a level.
+</gallery>
+
+
+
+== Videos ==
+Thank you to [https://www.youtube.com/user/hholover1 Carl] for his great videos.
+<videoflash type="youtube">X5bPem2hh_c</videoflash>
+<videoflash type="youtube">kuloG72xqf0</videoflash>
+<videoflash type="youtube">5nwVchJLtB4</videoflash>
+<videoflash type="youtube">ZBfXjolRQyw</videoflash>
+<videoflash type="youtube">A6LyTU46RN0</videoflash>
+<videoflash type="youtube">KSSrlIKi3uw</videoflash>
+<videoflash type="youtube">V7ezXC4jaPw</videoflash>
+<videoflash type="youtube">2b_HYLjOPpw</videoflash>

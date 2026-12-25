@@ -1,0 +1,73 @@
+{{Languages|RepRap}}
+
+
+__NOTOC__
+<div style="border: solid 1px #aaaaaa;">
+<h1 style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">ברוכים הבאים ל<span style="color:#005288;">RepRap.org</span></h1>
+<div style="padding:0px 10px 10px;">
+<div style="float: left;">
+<videoflash type="vimeo" align="left">5202148</videoflash>
+</div>
+
+<div dir="rtl">
+<font size="+2">'''ריפרפ'''</font> היא מכונת הייצור הראשונה לשימוש כללי ושכפול עצמי.
+
+'''ריפרפ''' היא מדפסת תלת-מימדית שולחנית חינמית המסוגלת להדפיס עצמים מפלסטיק. ריפרפ מסוגלת לשכפל את עצמה, וזאת כיוון שהיא מסוגלת להדפיס, בין היתר, את חלקי הפלסטיק שמהם היא עצמה מורכבת. אם יש לך ריפרפ, זה אומר שאתה יכול גם להדפיס הרבה דברים מועילים, וגם להדפיס עוד ריפרפ לחבר!
+
+'''ריפרפ זה עניין של יצירת מכונה המשכפלת את עצמה,''' ולגרום לה להיות נגישה לכולם בחינם. כרגע, אנחנו משתמשים בטכנולוגיית הדפסה תלת-מימדית כדי לעשות זאת. אבל, אם יש לך טכנולוגיה אחרת, אשר יכולה לשכפל את עצמה שיכולה להיות נגישה לכולם בחינם, אז הויקי של ריפרפ הוא המקום גם בשבילך.
+
+
+RepRap.org הוא פרוייקט קהילתי, מה שאומר שאתה מוזמן לערוך את רוב העמודים באתר, או יותר טוב - ליצור עמודים חדשים. האתר, הוא במקור באנגלית, וכל אחד מוזמן לעזור בתרגומו לעברית!
+
+
+'''ריפרפ''' הייתה המדפסת התלת-מימדית הזולה הראשונה, ופרוייקט הריפרפ התחיל את מהפכת ההדפסה התלת-מימדית. ריפרפ הפכה למדפסת בעלת השימוש הרחב ביותר בקהילת המייקרים.
+
+
+{| width="442" align="center"
+| [[File:3D-printing-user-chart.png|center]]
+|-
+| <small>Source: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion ''Statistical Studies of Peer Production''].</small>
+|}
+
+
+
+{| width="80%" align="center"
+| "משפחה המשתמשת בריפרפ בשביל להדפיס רק 20 מוצרים ביתיים בשנה (בערך 0.02 אחוז מהמוצרים האפשריים) יכולה לצפות לחסוך בין 300$ ל- 2000$. המסקנה הבלתי נמנעת ממחקר זה היא שריפרפ היא כבר השקעה כלכלית מושכת למשפחה הממוצעת בארה"ב."
+|-
+| <small>Source: B.T. Wittbrodt ''et al''., Life-cycle economic analysis of distributed manufacturing with open-source 3-D printers, [http://dx.doi.org/10.1016/j.mechatronics.2013.06.002 ''Mechatronics''].</small>
+|}
+
+| <small>Source: B.T. Wittbrodt ''et al''., Life-cycle economic analysis of distributed manufacturing with open-source 3-D printers, [http://dx.doi.org/10.1016/j.mechatronics.2013.06.002 ''Mechatronics''].</small>
+|}
+
+
+
+<center style="font-weight:bold;size=+5px">[[About]]   |   [http://reprap.org/wiki/Printable_part_sources RepRappable Objects]   |   [[Community portal|Community]]   |   [[RepRap help|Help and support]]</center>
+</div>
+</div>
+
+
+[[Image:builder.jpg|800px|frameless|center]]
+
+<center>
+<br><br>
+'''If you want to [[Build A RepRap | Build A RepRap click here]] for details of some of the more popular designs.  There is also a legacy section at the end for our older machines so you can see how the designs have evolved.'''
+</center>
+<br clear="all">
+<br>
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Recent Wiki Changes</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[Category:Community/he| ]]
+[[Category:Categories/he| ]]

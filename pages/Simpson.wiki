@@ -1,0 +1,61 @@
+{{Development
+|name = Simpson
+|status = Kinda Working
+|image = Simpson.JPG
+|description = 
+|license = 
+|author = nicholas.seward
+|reprap = delta
+|categories = 
+|cadModel =
+|url =
+}}
+
+Disclaimer: This printer is very precise but not the most accurate.  There isn't a full featured firmware that will let you do bed leveling and autocalibration.  Assembly is also a trick.  You have been warned.
+
+Simpson refers to a whole category of 3D robots.  [[THOR Simpson|THOR (THe ORiginal) Simpson]] built in 2013 by [[User:nicholas.seward|Nicholas Seward]] in Hot Springs, Arkansas, USA.  The Simpson name comes from George Gaylord Simpson who came up with the idea of Quantum Evolution, the theory that evolution can happen in abrupt burst just like the Simpson robots. Simpson robots are characterized by a [[delta]] infrastructure with only simple revolute joints.  [[GUS Simpson]] and [[LISA Simpson]] are the current models.
+
+[[image: Simpson2013.jpg | thumb | right | A [[GUS Simpson]], printing a part of itself]]
+
+== Typical Characteristics ==
+* No spherical joints
+* Delta arrangement
+* High level of symmetry
+* Minimizes number of components
+
+As a new category of printers it will be awhile until we know exactly what is and what isn't a Simpson.
+
+== Family ==
+* [[THOR Simpson]] obsolete
+* [[GUS Simpson]]
+* [[LISA Simpson]]
+* [[BOB Simpson]]
+* [[STEWIE Simpson]]
+* [http://forums.reprap.org/file.php?178,file=20399,filename=ScreenHunter_211_Oct._26_08.10.jpg Solidus Labs Dogleg grounded delta robot (GDR) 3D Printer]
+
+== Videos ==
+{{#ev:youtube|xrn3XtTlJhU|480x270|left|Early Prototype}}
+{{#ev:youtube|ZXEcocEHfRQ|480x270|left|First [[THOR Simpson]] Print Ever}}
+{{#ev:youtube|uug9d01Yyy8|480x270|left|Bed Leveling for the Win}}
+{{#ev:youtube|IEGTe1G2Gqs|480x270|left|First [[GUS Simpson]] Print}}
+{{#ev:youtube|N7XVxtgHHhY|480x270|left|First Moves of [[LISA Simpson]]}}
+{{#ev:youtube|N7XVxtgHHhY|480x270|left|First Moves of [[LISA Simpson]]}}
+{{#ev:youtube|f9sChfAbNeM|480x270|left}}
+[http://forums.reprap.org/file.php?178,file=20399,filename=ScreenHunter_211_Oct._26_08.10.jpg Solidus Labs Dogleg grounded delta robot (GDR) 3D Printer]<br /><br />
+
+== Future Developments ==
+
+* Six Arm Simpson: A 6 DOF robot.
+* BOB Simpson: A BOltless and Bearingless Simpson.
+
+== Links ==
+
+* [http://forums.reprap.org/read.php?178,206458 RepRap Development Forum "Grounded Experimental Delta Printer"]
+
+* [[TRap]]
+
+* [http://www.adafruit.com/blog/2013/09/26/3d-world-maker-faire-reprap-wally-simpson-and-morgan-oh-my-video-3dthursday-3dprinting/ Adafruit: "3D @ World Maker Faire: RepRap Wally, Simpson, and Morgan! Oh my! (Video) #3DThursday #3DPrinting"]
+
+* Solidus Labs Dogleg grounded delta robot (GDR) 3D Printer: http://forums.reprap.org/file.php?178,file=20399,filename=ScreenHunter_211_Oct._26_08.10.jpg ; http://www.youtube.com/watch?v=f9sChfAbNeM (this really needs its own RepRap wiki page)
+
+[[Category:Delta]]

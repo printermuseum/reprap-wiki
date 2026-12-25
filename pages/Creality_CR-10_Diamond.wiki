@@ -1,0 +1,201 @@
+{{Development
+<!--Header-->
+|name = Creality CR-10 Diamond
+|status = Development
+<!--Image-->
+|image = Diamond_Creality_CR-10.JPG
+<!--General-->
+|description = Creality CR-10 Diamond
+|license = [[CC-BY-NC-SA]]
+|author = RepRap.me
+|reprap = Diamond Hotend
+|categories = RepRap {{tag|Color 3D printing}}
+|url = [http://reprap.me/ www.reprap.me]
+}}
+
+
+
+
+<font size=5>Diamond Hotend upgrade guide for the Creality CR-10 family</font>
+
+
+
+
+This is the official build guide intended for those who wish to modify a Creality CR-10 for the [[Diamond Hotend]].<BR>
+The guide covers the family of Creality CR-10 (CR-10, CR-10S, CR-10 S4, CR-10 S5)<BR>
+A little warning: this procedure will most likely void warranty on your device, so before proceeding please read this guide thoroughly and be sure you know and understand what you are about to do.
+
+
+
+[[Image:Diamond_Creality_CR-10_1.JPG||600px]]
+
+
+== Part list ==
+These are the parts needed for upgrading with the Diamond Hotend.
+For printed parts see the Thingiverse link at the bottom of this page.
+
+Full kit for [https://www.reprap.me/creality-cr-10-diamond-hotend-upgrade.html Creality CR-10 Diamond Hotend Upgrade]
+
+=== Electronics ===
+* 1 x [https://www.reprap.me/stepper-expander-x2.html Stepper Expander X2]
+* 2 x [https://www.reprap.me/stepstick-a4988.html Stepstick]
+* 3 x [https://www.reprap.me/nema17.html Stepper Motor]
+* 2 x [https://www.reprap.me/motor-cable-4-way-with-connector-1200mm.html Stepper Motor Cable 1200mm]
+* 1 x [https://www.reprap.me/fan50x50x15-24v.html Fan 12V]
+* 1 x [https://www.reprap.me/fan-radial-blower.html Blower 12V]
+
+=== 3D printed mount kit ===
+* [https://www.reprap.me/diamond-universal-mount-with-blower-fan.html Diamond Universal mount with Blower fan]
+
+=== Diamond Hotend ===
+* 1 x [https://www.reprap.me/diamond-nozzle-1-75mm.html Diamond Nozzle 1.7 mm version]
+* 3 x [https://www.reprap.me/lite6-heatsink.html E3D Lite6 heatsink with bowden fitting]
+* 1 x [https://www.reprap.me/diamond-hotend-insulator.html Diamond Hotend Insulators]
+* 1 x [https://www.reprap.me/creality-diamond-hotend-upgrade-special-parts.html Creality Diamond Hotend Upgrade Special Parts]
+
+=== Extruders ===
+* 2 x [https://www.reprap.me/creality-3d-upgrade-long-distance-remote-extruder-for-3d-printer-cr-7-cr-8-cr-10.html Creality Extruder]
+* 2 x [https://www.reprap.me/creality-3d-5pcs-40-teeth-5mm-brass-extrusion-wheel-gear-with-m3-screw-for-3d-printer.html Creality Extruder Drive Gear]
+* 3 x [https://www.reprap.me/bowden-4-2.html Bowden tube]
+
+== Assembling ==
+
+=== Hardware ===
+* Dismount the original extruder.
+* Unscrew the fan mount and cut the wires for the fans. Cut them close to the fans as we need the original fan wires to solder onto the new fans. Please make a note of which wires go to the heatsink fan and which go to the print blower.
+* Unscrew the original hotend and release the heater cartridge and thermistor for the hotends heat block. We need the heater cartridge and thermistor to insert into the Diamond Nozzle. Do not cut the wires but if the heater cartridge and thermistor is not fitted with connectors, we recommend to add them for ease of installation, but it's not necessary. 
+[[File:Dismount1.jpg|200px]]
+[[File:Dismount2.jpg|200px]]
+[[File:Dismount3.jpg|200px]]
+
+* Mounting the Diamond Hotend.
+[[File:HotendMount0.jpg|200px]]
+* Insert two M3 nuts into respective slots of the 3D printed mount. One on each side.
+[[File:HotendMount1.jpg|200px]]
+[[File:HotendMount2.jpg|200px]]
+* Feed the heater cartridge through the insulators center hole (you can use all 3pcs insulators for extra insulation, however 1pcs can do it), feed the thermistor through the insulators small hole.
+* Add heat paste to the tip of the thermistor and the sides of the heater cartridge. Do not use too much heat paste, as it can be hard to insert the heater cartridge fully into the nozzle.
+* Insert the heater cartridge fully into the center hole of the nozzle and insert the thermistor all the way into the bottom of the small hole of the nozzle. ''It's important to have the heater cartridge fully inserted or else the heatsinks can't be mounted correctly''
+[[File:HotendMount3.jpg|200px]]
+[[File:HotendMount4.jpg|200px]]
+* Before screwing in the heatsinks, we recommend to use some liquid gaskets or PTFE tape on the threads, to prevent leaking.
+* Carefully put the thread through the insulator and screw it into the nozzle. Make sure each heat sink will not touch the side of the heater cartridge but they will overlap it and prevent it to fall out. If the heatsink touches the side of the heater cartridge, it's because the heater cartridge is not inserted fully into the hole or it's longer than 20mm. Tighten each heatsink with a plier. ''Do not overtighten as it can break the neck of the thread'' 
+* Fix the wires from the thermistor with the wires from the heater cartridge with a zip tie. Make sure the thermistor is fully inserted into the bottom of the nozzle.
+[[File:HotendMount5.jpg|200px]]
+[[File:HotendMount6.jpg|200px]]
+[[File:HotendMount7.jpg|200px]]
+* Feed the wires into the 3D printed mount and carefully slide in the nozzle with heatsinks.
+* The heatsinks will click into the mount with a firm push. It takes quite some force to click the heatsinks into place and i have two techniques i use. You could use the palm of your hand to press on the tip of the nozzle but it is painful. Another technique is to use a large nut or similar item for the nozzle tip, to avoid using force directly onto the tip. ''Never use any force directly on the tip of the nozzle, as it will deform easily''
+* Inspect each heatsink if its fully inserted into the 3D printed mount.
+[[File:HotendMount8.jpg|200px]]
+[[File:HotendMount9.jpg|200px]]
+[[File:HotendMount10.jpg|200px]]
+[[File:HotendMount11.jpg|200px]]
+[[File:HotendMount12.jpg|200px]]
+[[File:HotendMount13.jpg|200px]]
+[[File:HotendMount14.jpg|200px]]
+* Fix each heatsink with a zip tie through the 3D printed mount.
+* Fix the heater cartridge and the thermistor wires with a zip tie through the holes in the 3D printed mount.
+[[File:HotendMount15.jpg|200px]]
+[[File:HotendMount16.jpg|200px]]
+* Use 4pcs M3x20mm countersunk screws to fasten the fan on top of the 3D printed mount. Feed the heater cartridge and thermistor wires out the slot in the back. ''Make sure the fan is oriented as the picture to ensure the airflow to go into the mount''
+* Use 1pcs M3x20mm countersunk screw to fasten the blower to the side of the 3D printed mount.
+[[File:HotendMount17.jpg|200px]]
+[[File:HotendMount18.jpg|200px]]
+[[File:HotendMount19.jpg|200px]]
+* Use 2pcs M3x20mm countersunk screws to fasten the lasercut hotend mount to the 3D printed mount.
+* Use 1pcs M3x10mm screw to fix the complete Diamond Hotend assembly onto the X-carriage.
+* Solder the wires for the fan and the blower. Make sure the wires for the original heatsink fan will connect to the new top mounted fan and the wires for the original side mounted blower, will connect to the blower fan. The red will connect to red wire and the black to black. Sometimes there will be a blue and yellow wire for the blower fan and here the yellow will connect to red and the blue wire to the black. 
+[[File:HotendMount20.jpg|200px]]
+[[File:HotendMount21.jpg|200px]]
+[[File:HotendMount22.jpg|200px]]
+[[File:HotendMount23.jpg|200px]]
+[[File:HotendMount24.jpg|200px]]
+* Dismount the original extruder from the frame and remove the original extruder motor. The motor will be replaced with a more powerful motor.
+* Unmount the drive gear from the original extruder and mount it on one of the new and more powerful motors. Mount the 2pcs extra drive gears on the remaining motors.
+* Mount the 2pcs extruder motors onto the left side of the laser cut extruder mount. Use 1pcs M3x12mm countersunk screw, 1pcs M3x20mm screw and 2pcs M3x12mm screws to fix them.
+* Mount the extruder assembly plate underneath the metal frame and insert the 3. extruder motor from underneath and the extruder from the topside. Use 1pcs M3x16mm countersunk screw, 1pcs M3x25mm screw and 2pcs M3x16mm screws to fix them (please note the screws are longer for this extruder, to compensate for the extra metal frame in between)
+[[File:Extruder1a.jpg|200px]]
+[[File:Extruder2a.jpg|200px]]
+[[File:Extruder3a.jpg|200px]]
+[[File:Extruder4.jpg|200px]]
+
+== Electronics ==
+
+* Put the electronic controller box on it's side and unscrew the 4pcs screws (the screws will fix the power supply inside the box).
+* Flip the box upside down and unscrew the 5pcs screws holding the bottom plate.
+* Release the power supply and move it aside. No need to dismount the wires.
+[[File:Electronic1.jpg|200px]]
+[[File:Electronic2.jpg|200px]]
+[[File:Electronic3.jpg|200px]]
+[[File:Electronic4.jpg|200px]]
+* With the power supply set aside all necessary steps for installing the electronics can be done, without removing the mainboard and you don't risk damaging it or connecting it wrongly. The pictures shows a mainboard completely removed from the box, but it's only done to make better pictures.
+* First insert the special cable onto the 4x3pin connector on the mainboard. Make sure the connector is placed correctly with the soldered wires above the pins.
+* Insert the Stepsticks into the Stepper Expander as the picture illustrate. Make sure you orient the Stepsticks correctly.
+* Add the heatsinks to each chip on the Stepsticks.
+* Screw a piece of red and black wire to the screw terminal of the Stepper Expander.
+* Add the 4pcs PCB standoffs to the Stepper Expander and fasten it to the bottom of the electronic box next to the mainboard.
+* Attach the ribbon cable to the Stepper Expander and connect the red and black wire to the screw connector of the mainboard. Alternatively you can connect the wires directly to the screw terminal of the power supply. 
+[[File:Electronic5.jpg|200px]]
+[[File:Electronic6.jpg|200px]]
+[[File:Electronic7.jpg|200px]]
+[[File:Electronic8.jpg|200px]]
+[[File:Electronic9.jpg|200px]]
+[[File:Electronic10.jpg|200px]]
+[[File:Electronic11.jpg|200px]]
+
+* For the two extra extruders we need two extra motor wires feed into the electronic box. With some skill you can have the feed into the same braided sleeve as the other extruder wire.
+* Use a piece of 3mm filament as a guide wire, to push the motor wires through the braided sleeve.
+* First use a piece of tape to fasten the motor cable connectors to the end of the guide wire.
+* Push the wires through the braided sleeve into the box.
+[[File:Wire1.jpg|200px]]
+[[File:Wire2.jpg|200px]]
+[[File:Wire3.jpg|200px]]
+[[File:Wire4.jpg|200px]]
+[[File:Wire5.jpg|200px]]
+[[File:Wire6.jpg|200px]]
+[[File:Wire7.jpg|200px]]
+* With the wires feed into the electronic box, please make sure the wires in the connectors are mounted correctly. With the motor attached in the other end, you should measure low resistance between pin 1+2 and pin 3+4 of each connector. If not please rearrange the pins in the connector. The pins can be pulled out of the connector by lifting the plastic clip with a needle.
+* Insert both motor wires into the 4pin headers on the Stepper Expander. If it later turns out the extruders turns in the wrong direction, you can just reverse the motor wire connector.
+[[File:Wire8.jpg|200px]]
+[[File:Wire9.jpg|200px]]
+* Adjust the motor current for the three extra extruders.
+* Use a multimeter and connect the GND (Black) to GND on the screw terminal of the main board and measure on the metal dial on both Stepper Drivers on the Stepper Expander. Adjust both to 1.0V
+* Measure the voltage on the metal dial on E1 on the main board and adjust to 1.1V.
+[[File:Adjust1.jpg|200px]]
+[[File:Adjust2.jpg|200px]]
+* Insert the power supply into the electronic box and fasten with the 4 screws on the side.
+* Mount the bottom plate with the 5 screws.
+
+== Firmware ==
+* Before attaching all cables and do any testing, we need to firmware upgrade the electronic.
+* Download Arduino [https://www.arduino.cc/en/Main/Software here]
+* Download firmware for your 3D printer here
+** [https://www.reprap.me/media/firmware/Marlin-2.0-DiamondCR10S.zip Marlin 2.0 Diamond CR-10S] coming later...
+** [https://www.reprap.me/media/firmware/Marlin-2.0-DiamondCR10S4.zip Marlin 2.0 Diamond CR-10S S4] coming later...
+** [https://www.reprap.me/media/firmware/Marlin-2.0-DiamondCR10S5.zip Marlin 2.0 Diamond CR-10S S5]
+* Unzip the firmware and doubleclick the ..\Marlin\Marlin.ino file and Arduino software will launch.
+* Select Tools --> Board: "Arduino/Genuino Mega or Mega 2560" and Processor: "ATmega2560 (Mega 2560)"
+* Select the Port the electronic connects to: COMxx
+[[File:ArduinoFW.png]]
+* Verify/Compile and upload the firmware by pressing Ctrl+R
+* Now you are ready to print.
+* To program your extruders you can setup a script. [https://www.reprap.me/media/support/Repetier%20Diamond%20Hotend%20Color%20scripts.txt Repetier Diamond Hotend Color scripts.txt (Scripts to setup virtual extruders for mix of colors)]
+
+== Sources ==
+=== Part files ===
+* [https://www.thingiverse.com/thing:1370444 Diamond cooler shield PRUSA i3 by Elpo]
+* [http://www.reprap.me/diamond-hotend-insulators.html Diamond Hotend Insulator] - [http://www.thingiverse.com/thing:720520/#files http://www.thingiverse.com/thing:720520/#files]
+** diamond_thermal_isolation.dxf
+
+=== Links ===
+* This guide - [[Creality_CR-10_Diamond| http://reprap.org/wiki/Creality_CR-10_Diamond]]
+* Diamond Hotend general guide - [[Diamond Hotend| http://reprap.org/wiki/Diamond_Hotend]]
+* Stepper Expander - [[Stepper Expander| http://reprap.org/wiki/Stepper_Expander]]
+* Adding more extruders - [[Adding more extruders| http://reprap.org/wiki/Adding_more_extruders]]
+* Current limiting your stepper drivers, see section "current limiting" - [http://reprap.me/pololu.html http://reprap.me/pololu.html]
+
+
+[[Category:RepRapMe]]
+[[Category:Diamond Hotend]]
+[[Category:Color 3D printing]]

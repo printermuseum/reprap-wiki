@@ -1,0 +1,49 @@
+{{Replicape}}
+{{Languages}}
+{{Development
+|image = Replicape_A4A.JPG
+|status = Working
+|name = Replicape
+|description = BeagleBone Black add-on board 
+|license = [[CC BY-SA]]
+|author = Elias Bakken
+|reprap = DRV8825
+|categories = {{tag|Electronics}} {{tag|32-bit board}}
+}}'''Replicape''' is an add-on board (Cape) for [[Wikipedia:BeagleBoard#BeagleBone|Wikipedia:BeagleBone]] and [[Wikipedia:BeagleBoard#BeagleBone_Black|Wikipedia:BeagleBone Black]] enabling [[3D-printing]]. It uses a standard Linux distribution (Ångstrom/Debian) for running the [[Gcode]] daemon ([[Redeem]]) and real-time stepper timings is handled by the two on-chip Programmable Realtime Units (PRU) present on BeagleBone. The 5 stepper motor drivers are Trinamic [[TMC2100]] with programmable microstepping (1-32) handled via SPI and use of serial to parallel chips. They are SMD. Stepper current is programmable with use of a DAC controlled with I2C. Additional capes can be stacked on top for additional functionality, including Reach which extends the number of extruders to 5. 
+
+== Introduction ==
+Replicape Revision A4A is the work of Elias Bakken, with contributions from Stoneshop (Rev A3 complete layout change) and Dirk Eichel (help with heater MosFet EMC considerations and lots of input on DC-DC step down layout etc.)
+The board has been designed for volume production, but can be soldered in a reflow oven. The accompanying firmware is written in Python for easy extendability with the path planner implemented in C and based on the Repetier firmware. 
+{{Clear}}
+
+== Features ==
+* High power stepper drivers (DRV8825 on Rev A, TMC2100 on Rev B)
+* Individually programmable stepper current and microstepping
+* Designed for two extruders and heated bed
+* Based on a powerful development board (BeagleBone Black)
+* Fused at 20A (standard car fuse) for PCB and component protection
+* Expansion connector with 3 DAC channels and 5 PWM channels (used by Reach)
+* All heater MosFets have MosFet drivers for cool runnings. 
+* On board DC-DC voltage regulators for 12V and 5V allows single 24V PSU. 
+* Firmware written in Python, path planner in C, stepper timings in Assembly
+* LEDs for indicating MosFet state, power and fuse blown. 
+
+<videoflash type="youtube">XiHoCD9oeeE</videoflash>
+<videoflash type="youtube">BKb28fJx26I</videoflash>
+<videoflash type="youtube">Jyjv-9uoYqQ</videoflash>
+<videoflash type="youtube">MDHVHWPgsZs</videoflash>
+<videoflash type="youtube">39BD5U12zOQ</videoflash>
+<videoflash type="youtube">1e9eLJxSECs</videoflash>
+
+== Wiring diagram == 
+[[File:Replicape-wire-diagram-a4a.png|500px]] [[File:Replicape_B3_bb.png|500px]]
+
+== Hardware CAD files == 
+Schematics, layout and BOM can be found on Bitbucket: [http://bitbucket.org/intelligentagent/replicape http://bitbucket.org/intelligentagent/replicape] <br>
+For convenience, here they are as PNGs: <br>
+[[File:Replicape-sch-a4a.png|500px]]<br>
+[[File:Replicape-brd-a4a.png|500px]]<br>
+
+== How to get it ==
+An updated guide for Replicape Rev A: [http://wiki.thing-printer.com/index.php?title=Replicape can be found here] and the guide for Replicape Rev B: [http://wiki.thing-printer.com/index.php?title=Replicape_rev_B is located here]
+Assembled boards are available from the thing-printer webshop: [http://www.thing-printer.com/product/replicape/ http://www.thing-printer.com/product/replicape/]

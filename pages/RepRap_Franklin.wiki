@@ -1,0 +1,53 @@
+<includeonly>
+{{#widget:if|a={{{status|Unknown}}}|b=Unknown|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Abandoned|then=<style>.devBox{background-color:#000000;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Obsolete|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Concept|then=<style>.devBox{background-color:#FF9933;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Experimental|then=<style>.devBox{background-color:#00B;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Working|then=<style>.devBox{background-color:#009200;}</style>}}
+
+<div class="devBox" style="float: right; width:240px;color: white; padding-top: 3px; padding-bottom: 5px; font-weight: bold;">
+[[Image:Crystal Clear action run.png|left|40px]] <span style="font-size: 130%;">{{{name|{{PAGENAME}}}}}</span><br />
+Release status: {{{status|unknown}}}[[Category:{{{status|Unknown status}}} developments]]
+<div style="background-color: white; margin-left: 5px; margin-right: 5px; padding-top: 5px; color: black; font-weight: normal;">
+[[Image:{{{image|No image available.png}}}|center|190px]]
+</div>
+</div>
+[[Category:Development]]
+</includeonly><noinclude>
+
+{| style="float: right"
+|{{Development
+<!--Header-->
+|name = RepRap Franklin
+|status = Experimental
+<!--Image-->
+|image = Reprapfranklin.png
+<!--General-->
+|description = A RepRap emulator in software.
+|license = GPL v 2
+|author = joehms22
+|reprap = 
+|categories = 
+|cadModel = 
+|url = http://code.google.com/p/reprap-franklin/
+}}
+|}
+
+==About==
+A RepRap emulator that is written in Python, able to read GCode files, and connect to VirtualBox "serial" ports.  
+
+==Why use it?==
+The emulator is easy to set up and run, can be used to test if new programs are sending proper commands to a fake RepRap, before you destroy your own.  Multiple firmwares are supported, and more can be easily added, allowing you to test on many different versions without flashing firmware between tests.  Plus there is a speed boost as commands can be executed at any speed desired.
+
+==The Future==
+* Add support for multiple toolheads/toolhead creation.
+* Add more firmwares (Gen5/Full supported now)
+* Add support for actual serial ports.
+
+
+==See Also==
+* [[Development]]
+* [[:Category: Development]]
+
+</noinclude>

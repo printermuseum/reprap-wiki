@@ -1,0 +1,15 @@
+= Generating cross-hatch infill =
+
+-- Main.AdrianBowyer - 25 Feb 2008
+
+The [[Java Software Preferences File]] page explains various options that effect cross-hatch infill.
+Hopefully that explains in enough detail that software to implement all that will be relatively self-evident.
+
+The other things that the [[RepRapHostSoftware]] does at this stage
+will hopefully be documented here someday. :-(
+
+Until then, if you want more details I suppose you could read about computeInfill() in the AllSTLsToBuild file:
+* JavaDoc: http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/software/host/doc/org/reprap/geometry/polygons/AllSTLsToBuild.html
+* source: http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/software/host/src/org/reprap/geometry/polygons/AllSTLsToBuild.java?view=log
+
+[[Category:Reprap host software]]

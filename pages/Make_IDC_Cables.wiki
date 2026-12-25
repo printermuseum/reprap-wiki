@@ -1,0 +1,58 @@
+= Howto Make IDC Cables =
+
+== Introduction ==
+
+IDC cables are very awesome, and very easy.  First off, IDC stands for '''Insulation Displacement Connector'''.  These are connectors made from 2 parts:  ribbon cable and an IDC connector.  The IDC connector simply and easily clamps onto the cable, and the connection is formed.
+
+You can read more about this from [http://electusdistribution.com.au/images_uploaded/IDCconnE.pdf Electus] or [http://en.wikipedia.org/wiki/Insulation_displacement_connector Wikipedia].
+
+== Supplies ==
+
+You'll need:
+
+* an IDC connector
+* .050" ribbon cable (red/gray or rainbow)
+* a vise
+
+== Make It ==
+
+=== Step 1: Insert Cable Into Connector ===
+
+[http://flickr.com/photos/hoeken/2528435410/in/set-72157605231276650/ [[image:cache-2528435410_cf9f1b3f37.jpg|thumb]]]
+
+If your connector has fewer pins than the ribbon cable, peel away the extras.  Once you've done that, insert the cable into the connector.  If you're using gray cable with a red index wire, line that index wire up with the Pin 1 indicator.  In this example, that indicator is the manufacturer's mark, 'Berg'.
+
+Also note, the ribbon cable should extend out from the connector away from the polarizing center tab for easy insertion.
+
+Once you have it inserted and lined up properly, gently press down the connector to hold it in place.
+
+<br clear="all"/>
+
+=== Step 2: Compress and Lock IDC Connector ===
+
+[http://flickr.com/photos/hoeken/2528436218/in/set-72157605231276650/ [[image:cache-2528436218_fcd0872027.jpg|thumb]]]
+
+In order to make the connection, the metal forks must be pressed into the ribbon cable, pierce the insulation, and make contact with the wire inside.  This is most easily accomplished with a simple vise.  Place the connector in the vise, and '''gently''' close it until the assembly is pressed together.  Tabs will lock it into place and your IDC header will be functional.
+
+<br clear="all"/>
+
+=== Step 3: Attach Strain Relief (optional) ===
+
+[http://flickr.com/photos/hoeken/2528437562/in/set-72157605231276650/ [[image:cache-2528437562_41f033df82.jpg|thumb]]]
+Some IDC connectors come with strain relief.  This is more common on the connectors with small pin counts.  If your connector has this, its very simple to attach.  First, bend the cable over the top of the connector, then attach the strain relief bracket.  It should snap into place.
+
+<br clear="all"/>
+
+== Rainbow Cables ==
+
+If you happen to have rainbow cable aka 'hippie cable' like the ones provided in the MakerBot kits, here's how you put them together.  The process is identical to the process above, but the most important thing to keep in mind is that Wire 1 aka the Index is the Brown cable.  Below is the same process, but with a rainbow cable:
+
+[http://www.flickr.com/photos/hoeken/3391914203/ [[image:cache-3391914203_622ba79ec5.jpg|thumb]]]
+
+[http://www.flickr.com/photos/hoeken/3392723214/ [[image:cache-3392723214_9b48d75e5b.jpg|thumb]]]
+
+[http://www.flickr.com/photos/hoeken/3391911267/ [[image:cache-3391911267_8f833b2c14.jpg|thumb]]]
+
+[[Category:Electronics development‎]]
+[[Category:Electronics]]
+[[Category:Deprecated electronics]]

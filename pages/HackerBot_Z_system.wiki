@@ -1,0 +1,134 @@
+{{RepRapNavigation|name=HackerBot}}
+
+====Z System assembly====
+
+{| class="wikitable"
+|+ Z System assembly
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Print area support L-shaped || OLD 2.2: [[File:print area support-L-shaped plate.PDF|OLD 2.2]]
+|-
+| align=center | 2 || SC16LUU || 16mm linear bearing with housing
+|-
+| align=center | 2 || 16mm Shafts || length: 350mm
+|-
+| align=center | 8 || M5x20 socket cap hex screw with washers || 
+|-
+| align=center | 1 || Z mechanical endstop || position it with nylon spacers and n.2 M3x5 button hex head screw
+|-
+| align=center | 1 || Trapezoidal screw || 12x2 (MTSBRA12-330-S10-Q8) or 12x3
+|-
+| align=center | 1 || Trapezoidal nut || 12x2 (MTSFR12) or 12x3
+|-
+| align=center | 4 || M4x20 hex screw and nut || Trapezoidal nut screws
+|-
+| align=center | 4 || SK16-kit || Shaft supports + M5x16 screws + HNTF6-5 t-nut
+|-
+|}
+
+
+[[File:Z-system.jpg|600px|thumb|center]]
+
+
+----
+
+====Z stepper motor assembly====
+{| class="wikitable"
+|+ Z motor
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Z Stepper motor support plate || 
+|-
+| align=center | 2 || M6x12 socket head screw || 
+|-
+| align=center | 2 || M6 post assembly nut || Misumi HNTF6-6 or Bosch 3842501753
+|-
+| align=center | 1 || Z Stepper motor || nema 17 1.7A
+|-
+| align=center | 4 || M3x10 hex screws + washer || motor screws
+|-
+| align=center | 1 || Motor-Trapezoidal coupler || flexible coupling 5 mm and 8 mm diameter
+|-
+|}
+
+
+Take the stepper motor for the z-axis and join the motor shaft toward top to stepper plate with the screws and washers (stepper motor kit of this section checklist). 
+
+On the other side of the stepper plate, add the flexible coupling to the motor shaft (5mm of diameter). 
+
+[[File:Hackerbot step 27.jpg|600px|thumb|center|HackerBot step 27]]
+
+
+----
+
+====Print plate (Heatbed)====
+
+{| class="wikitable"
+|+ Print Plate (Heatbed)
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Aluminium BED support || [[File:Aluminium heatbed support.dwg]]
+|-
+| align=center | 5 || M5x20 + washer + nut ||
+|-
+| align=center | 2 || Bed support reinforcement ||
+|-
+| align=center | 4 || M3x14 + washer ||
+|-
+| align=center | 2 || M3x14 ||
+|}
+
+[[File:Hackerbot step 29.jpg|600px|thumb|center|HackerBot step 29]]
+
+
+----
+
+====Z Endstop adjustment====
+
+{| class="wikitable"
+|+ Z Endstop adjustment
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Z endstop tuning support || [[File:Z Endstop tuning.pdf]]
+|-
+| align=center | 1 || Z endstop knob || 
+|-
+| align=center | 1 || Z endstop spring || 
+|-
+| align=center | 1 || M3 threaded rod length 65mm || Only bowden type head
+|-
+| align=center | 1 || M3 threaded rod length 80mm || Only direct type head with Vulcano E3D hotend
+|-
+| align=center | 1 || M5 Socket head screw || M5x16
+|-
+| align=center | 1 || HNTF6-5 || T-nut
+
+|}
+
+Assemble Z endstop knob, M4 threaded rod with a grub screw (or use Loctite 243)
+
+[[File:Hackerbot step 30.1.jpg|600px|thumb|center|HackerBot step 30.1]]
+
+
+
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #FFFBCC; border: 1px solid #FFCC01; text-align:center; font-size:x-large;">'''** Z COMPLETE **</div>
+
+
+----
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #00FF00; border: 1px solid #808080; text-align:center; font-size:x-large;">'''** GO TO: [[HackerBot door]] **</div>
+
+[[category:HackerBot|Z]]

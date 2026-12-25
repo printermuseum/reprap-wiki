@@ -1,0 +1,122 @@
+{{Development
+|image = extstep.jpg
+|status = Working
+|name = External Stepper Driver
+|description = External Stepper driver slot
+|license = [[GPL]]
+|author = brupje
+|reprap = Pololu Electronics
+|categories = [[:Category:Megatronics|Megatronics]][[Category:Megatronics]]
+}}
+
+=Summary=
+
+The Megatronics boards allows you to connect extra stepper drivers to an axis. This board can take advantage of that feature and allows you to run 2 stepper motors on one axis using two stepper drivers. Or 3. Or 4. Or how much you like, they can be connected in series.
+
+=Major features=
+
+#You can connect (theoretically) unlimited amount of stepper motors to one axis.
+#Compatible with [[Megatronics 1.0]] and [[Megatronics 2.0]]
+#Compatible with Pololu 498X, Pololu DRV8825 and Stepstick
+#Easy to assemble and connect
+
+=Connectors=
+[[file:ExtStepConnectors.png|600px]]
+
+Note: Red circles are +
+
+
+{| class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+|Name
+|Description
+|-
+|12V input
+|Power input (12v max) You can connect this to the 12v output of Megatronics, when the megatronics is powered by a 12V power supply.
+|-
+|12V output
+|Power output
+|-
+|Stepper motor output
+|Output connector for stepper motor
+|-
+|5V output
+|5V power output
+|-
+|Data input
+|Input connector (left to right: Enable, Step, Dir, GND)
+|-
+|Data Output
+|Output connector for other external stepper drivers(left to right: Enable, Step, Dir, GND)
+|-
+|}
+
+=Power from 24V=
+When you want to run this board on 24V, you should not place the 7805 component. Instead you can connect the 5V output connector to the Megatronics 5V output.
+
+=Required Components=
+
+{| class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+|Designation(s)
+|Name
+|-
+|U1
+|7805 voltage regulator (Do not place when powered from 24V)
+|-
+|C20,C21,C22
+|100Uf Capacitor
+|-
+|C14
+|100nF capacitor
+|-
+|R63
+|100K Resistor
+|-
+|R90
+|10K resistor
+|-
+|}
+
+=Assembling and connecting the board=
+
+[[File:ExtStep1.jpg|frameless|border]]
+
+First place the headers. The jumpers control the stepsize (MS0, MS1 and MS2). Refer to the stepper driver documentation for details. If you want to use the DRV8825, you should also jumper the 4th pins. 
+
+[[File:ExtStep2.jpg|frameless|border]]
+
+Place the three capacitors. The long lead should be next to the + sign.
+
+[[File:ExtStep3.jpg|frameless|border]]
+
+Place the blue capacitor. Orientation doesn't matter.
+
+[[File:ExtStep4.jpg|frameless|border]]
+
+Place the resistors. Orientation doesn't matter.
+
+[[File:ExtStep5.jpg|frameless|border]]
+
+Place the 7805 like this. If you want to power the board from 24 skip this step.
+
+[[File:ExtStep6.jpg|frameless|border]]
+
+Solder the cables to the board, Red wires on the left.
+
+[[File:ExtStep7.jpg|frameless|border]]
+
+Place the Pololu/Stepstick like this. The Pololu DRV8825 should have the trimpot on the other side.
+
+[[File:ExtStep8.jpg|frameless|border]]
+
+Place a 4 way header on the Megatronics output connector, for each axis you want to connect
+
+[[File:ExtStep9.png|frameless|border]]
+
+Connect the board to the Megatronics
+
+=Sources=
+
+#DesignSpark PCB design [[File:ExtSTepSources.zip]]
+#PCB Design PDF files [[File:ExtStep - PDF.zip]]

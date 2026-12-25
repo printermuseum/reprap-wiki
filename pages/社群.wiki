@@ -1,0 +1,78 @@
+{{Languages|Community portal}}
+
+{{RepRapWiki Meta Header}}
+
+<div style="border-bottom:1px solid #DDD; border-right:1px solid #DDD; margin-right:-1px;">
+<div style="border:1px solid #AAA; background-color:#FFFFFF; padding-left:6px;">
+<div style="float:right; background-color:#F7F7F7; padding:10px; padding-right:20px; border-left:1px solid #CCC; border-bottom:1px solid #DDD; border-right:1px solid #DDD; border-top:1px solid #FAFAFA; margin-left:50px;">
+<div style="font-size:90%; text-align:center;">'''Contents'''</div>
+<div style="text-align:left;">
+[[#開始進入|1 開始進入]]<br />
+[[#尋求幫助|2 尋求幫助]]<br />
+[[#部落格與同好|3 部落格與同好]]
+</div></div>
+<h1 style="margin-top:.1em; padding-left:5px; text-align:left; margin-bottom:.2em; border-bottom:0; font-weight:bold;">
+RepRap社群資訊站
+</h1>
+<div style="font-size:120%; margin-bottom:10px; text-align:left; padding-right:5%; line-height:150%; color:#222; padding-left:5px;">歡迎光臨RepRap(瑞瑞波)社群資訊站. 本資訊站提供您有關RepRap(瑞瑞波)專案的最新消息. 您可以跟RepRappers(瑞瑞波人)保持聯絡, 學習如何分享有關RepRap(瑞瑞波)的消息及各地RepRap(瑞瑞波)的活動.
+</div><div style="clear:both;"></div></div></div>
+__NOTOC__
+==開始進入==
+===網路講堂IRC===
+IRC [irc://chat.freenode.net/#reprap #RepRap] 眾多的瑞瑞波人都聚集在freenode講堂.如果您想找一些同好,網路講堂IRC是您不可錯過的地方.
+
+如果您不熟悉網路講堂IRC,使用瀏覽器直接輸入http://webchat.freenode.net/?channels=reprap 即可進入網路講堂IRC.
+
+* '''Quick Link:''' [irc://chat.freenode.net/#reprap RepRap IRC]
+*[[IRC|詳細資料]]
+
+===社群論壇===
+[http://forums.reprap.org/ RepRap論壇] 瑞瑞波人的第一手報導及RepRap事件簿. 許多瑞瑞波人都在此保持聯絡並協同作業.
+
+* '''Quick Link:''' [http://forums.reprap.org/ RepRap論壇]
+===本地使用者族群與黑客空間===
+Of particular interest for new RepRappers is the [http://forums.reprap.org/index.php?19 RepRap User Group forums (RUG論壇)] 提供了本地RepRap用戶的基本資料. If you are looking to find local help building a RepRap your local [http://forums.reprap.org/index.php?19 RUG 論壇] or [http://hackerspaces.org/wiki/List_of_Hacker_Spaces hackerspace] may be the best place to start.
+
+There are also [[:Category:RUG|RUG wiki pages]] available for some of the RUGs, although many of these are incomplete.
+
+==尋求幫助==
+===Development===
+The RepRap 專案 is 社群 driven so helping out can be as simple as making a new extension and blogging about it or posting it in the [[:Category:Development|Development Catalog]].
+
+Official software and hardware sources are stored on the [http://sourceforge.net/projects/reprap/develop/ RepRap Sourceforge SVN]. If you wish to contribute a patch or bug report the RepRap 專案 uses [http://sourceforge.net/tracker/?group_id=159590 Sourceforge's issue tracker] or you can contact [[User:AdrianBowyer|Adrian]] directly if you are interested in gaining commit access although generally the issue tracker is a much faster route to having your patch accessible.
+
+===Documentation===
+Lets face it, the documentation is sloppy and you've probably got some ideas on how to fix that. Go for it! This mediawiki is open to edit, if you run into troubles or aren't sure how to edit the pages you see here check out the [[RepRap help|help page]] (although that page is also a bit of a mess.. seems a bit of a cyclic problem).
+
+You can find more info on the RepRap documentation and the tasks that need be done at the [[Wiki Administration]] portal.
+
+There is also potentially some interest in doing some RepRap [[Collaborative Publications]] however it might be best to ask around on IRC or the 論壇s to see if anyone is currently interested.
+
+In particular, many people think it would be a wonderful thing to simplify the design and document the design in enough detail that a couple of 13-year-olds could build a RepRap: [[education]].
+
+===Donations===
+Donations are always appreciated and go towards helping out the RepRap Dev Team
+* [http://sourceforge.net/donate/index.php?group_id=159590 RepRap Donation Page]
+* [http://www.cafepress.ca/reprap RepRap CafePress Shop] for mugs, tee shirts, mouse mats and the like
+
+<span id="Guidelines">
+
+== 部落格與同好 ==
+
+=== RepRapper部落格 ===
+* [http://pipes.yahoo.com/davidbuzz/reprap_aggregation_pipe Reprap Aggregation Pipe ( aka部落格)] <- best place to find all the 最新RepRap部落格 
+* [http://部落格.reprap.org/ Core Team 部落格 ] - RepRap核心官方部落格
+* [http://builders.reprap.org/ Builders 部落格 ] - RepRap社群的第二個部落格
+* [[Builders/Links_and_部落格|Links and 部落格]] -  不同瑞瑞波部落格及網站的資訊站
+
+=== 瑞瑞波長老 ===
+* [[Admin]]s consist of active members in the RepRap 社群 that run the server, organize releases, review the documentation and - often as not - design parts of the RepRap machine and its software.
+* RepRap contributors can also be found on the [[Acknowledgments]] page
+
+=== 其它同好 ===
+* [[MediaMain| Press coverage of RepRap]]
+* [http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=117099291054388532447.0004409098b1c5b712553  RepRap World Map]
+* [[RelatedSites | Related sites]]
+* [[Builders/Links and 部落格]]
+
+[[Category:Community/zh cn| ]]

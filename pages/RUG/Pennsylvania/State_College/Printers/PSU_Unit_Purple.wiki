@@ -1,0 +1,127 @@
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|[[File:PSU_unit_Purple.png‎|frameless|x110px]]
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+|[[RUG/Pennsylvania/State_College/Printers/PSU_Unit_Purple | Purple]] <includeonly> <!-- PRINTER'S LOGO --> [[File:PSU_unit_Purple.png|link=RUG/Pennsylvania/State_College/Printers/PSU_Unit_Purple|25px|alt=Purple]] </includeonly> 
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|Purple
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|.35mm
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+|190C
+</onlyinclude>
+|}
+|}
+
+
+This page is for information about the PSU Unit Purple, which is assembled and undergoing testing. This unit will follow the design of the [[Ohm]]. All of the printable parts are printed in PLA and assembled. 
+The purple printer was constructed by Matt R, Deanna M, Bill F, and Yaqi Y. 
+
+=Log=
+{|class="wikitable" border="1" style="border-collapse:collapse;
+!Date
+!Modification / Problem
+|-
+
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+|align="center" |3/20/13
+|The Purple Printer found a new home in Hershey PA. 
+|-
+|align="center" |2/12/14 
+|The carriage was replaced due to bad gear mesh. 
+|-
+|align="center" |12/05/13 
+|The new board is being flashed. Bad RAMPS/Arduino, will not connect.
+|-
+|align="center" |11/16/13 
+|Consitantly printing good prints now. Could possibly use a fan for cooling-Crosby
+|-
+|align="center" |10/11/13 
+|Working pretty good. Table needs leveling and x axis is slightly out of alignment but still does decent prints.-Crosby
+|-
+|align="center" |Unknown 
+|The filament hole in the extruder body needs aligned with the metal plate and hot tip. Disassembly of the extruder will be necessary. 
+|}
+
+=Operating Specifications=
+
+{| class="wikitable" style="text-align: center;"
+!colspan=8 |Operating Specifications
+
+|-
+!Name
+!Status
+!Design
+!Electronics
+!Firmware
+!Extruder
+!Temperature
+!Comments
+|-
+|[[RUG/Pennsylvania/State College/PSU_Unit_Purple|Purple]] [[File:purple_small.png|25px|link=RUG/Pennsylvania/State College/Printers/PSU Unit Purple|alt=Green]]
+|style="background-color: green;"|operational
+|[[Ohm]]
+|[http://reprap.org/wiki/RAMPS Ramps]
+|[http://reprap.org/wiki/Marlin Marlin]
+| style="text-align: left;"|
+* Greg's accessible extruder (is this the same as [[Greg's Hinged Extruder]]?)
+* techzone tip
+* thermocouple
+|190C
+|Extruder motor overheats on longer prints
+|}
+
+=Pictures=
+<gallery>
+File:20131205_202354.jpg | Fall 2013
+File:Yq9.JPG| PSU Unit Purple
+File:308.jpg| PSU Unit Purple
+</gallery>
+
+=Builders=
+{|class="wikitable" border="1" style="border-collapse:collapse;
+|-
+! Build Team
+|-
+|[[User:Wjf5042 | Bill Fabrizi]]
+|-
+|[[User:DM0lition21 | Deanna Moschitta]]
+|-
+|[[User:Mrockar | Matt Rockar]]
+|-
+|[[User:YaqiYang | YaqiYang]]
+|-
+|}
+
+=Maintenance Team=
+{|class="wikitable" border="1" style="border-collapse:collapse;
+|-
+! Maintenance Team
+|-
+|[[User:Zac5060 | Zachary Cameron]]
+|-
+|[[User:Snc5178 | Sam Carroll]]
+|-
+|[[User:Bdg5110 | Benjamin Gorenc]]
+|-
+|[[User:Jlm5940 | Jessica Mewkalo]]
+|-
+|[[User:Npm5073 | Nate Myer]]
+|-
+|}
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

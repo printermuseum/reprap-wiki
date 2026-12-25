@@ -1,0 +1,19 @@
+The type of motor driver you need depends on the type of motor you have. Depending the motor technology, they use different [[motor control loop]].
+
+[[Stepper motor driver]]: lots of choices for all the stepper motors.
+
+Most RepRaps use [[stepper motor]]s.
+
+DC motors are rarely used for RepRap purposes, but There are a [[Motor_control_loop#Servo_controller_projects | few projects]].
+Also thinkable:
+* brushless DC motors
+* servo motor drivers
+
+The different possibilities are exposed in the [[motor FAQ]].
+
+Other kinds of motors and the specific electronics required to drive each kind are listed at
+[http://www.opencircuits.com/Motor_driver Open Circuits: motor driver].
+
+[[category:Electronics]]
+[[category:Electronics development]]
+[[Category:Stepper motor drivers]]

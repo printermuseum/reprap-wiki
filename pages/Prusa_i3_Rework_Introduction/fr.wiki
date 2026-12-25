@@ -1,0 +1,60 @@
+{{Languages}}
+
+{{Prusa i3 Rework Sommaire}}
+
+{{Development
+|name = Prusa i3 Rework
+|status = working
+|image = PRUSA_i3_Front.jpg
+|description = Prusa Iteration 3 rework based on the EiNSTeiN VARIANT.
+|license = [[GPL]]
+|author = eMotion-Tech
+|reprap = Prusa i3
+|categories = [[Category:Prusa Mendel| ]]
+|url = [http://www.thingiverse.com/thing:119616 Thingiverse]
+[https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github]
+}}Ces pages ont pour but de fournir un guide visuel des différentes étapes nécessaires à la construction et à la mise en route d’une imprimante 3D Prusa Mendel itération 3.
+
+La machine ainsi que la notice de montage est régie par une licence GPL comme pour les autres machines RepRap. Les fichiers sont disponibles ici :
+
+* Notice de montage accessible sur [http://www.reprap-france.com/content/25-prusa-i3-notice-de-montage Reprap-France.com]
+* Fichiers .stl disponibles sur [http://www.thingiverse.com/thing:119616 Thingiverse] et [https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github].
+
+== Présentation de la Prusa Mendel i3 Rework ==
+
+La Prusa Mendel Itération 3 est la troisième version de l’imprimante 3D open-source Prusa Mendel. Le modèle que nous allons vous présenter est basé sur un cadre en aluminium réalisé en découpe jet d'eau ainsi qu’un châssis en tiges filetées. Les guidages sont réalisés à l’aide de douilles à billes et la motorisation par des moteurs pas à pas NEMA 17, courroies et système vis-écrou.
+
+== Sommaire ==
+
+[[Image:Visuel_Prusa_i3_Rework.png|right|thumb|400px|Aperçu de la Prusa i3 Rework.]]
+
+# [[Prusa i3 Rework|Introduction]]
+# [[Prusa i3 Rework Nomenclature|Nomenclature]] 
+# [[Prusa i3 Rework Assemblage Axe Y|Assemblage de l'axe Y]] 
+# [[Prusa i3 Rework Assemblage Axe X|Assemblage de l'axe X]]
+# [[Prusa i3 Rework Assemblage Axe X Z|Assemblage de l'axe X et Z]]
+# [[Prusa i3 Rework Assemblage des moteurs|Assemblage des moteurs]]
+# [[Prusa i3 Rework Mise en place courroies|Mise en place du système d'entraînement]]
+# [[Prusa i3 Rework Montage du plateau chauffant|Montage du plateau chauffant]]
+# [[Prusa i3 Rework Montage extrudeur|Montage de l'extrudeur]]
+# [[Prusa i3 Rework Cablage electrique|Câblage électrique]]
+
+== Améliorations apportées ==
+
+* Modification du corps de l’extruder pour supporter un Magma Hotend.
+* Modification du « Fan Duct » pour réaliser un meilleur refroidissement du Magma Hotend.
+* Modification des « Y Corner » pour réaliser l’appui au sol.
+* Modification du « Y Idler » pour ajouter un système de réglage de la tension de la courroie.
+* Modification du « X End Idler », du « Y Motor » pour supporter les endstops (capteur de fin de course). 
+* Mise à jour du « X End Idler » pour supporter un roulement 624.
+* Ajout d’un « Endstop Z holder » permettant de supporter le endstop Z.
+
+== Sources ==
+
+* Prusa Mendel i3 EiNSTeiN VARIANT issue de [[Prusa i3 Build Manual|Prusa i3]]
+* Extrudeur dérivé de celui conçu par ch1t0 sur [http://www.thingiverse.com/thing:76660 Thingiverse]
+* [http://www.replikeo.com/fr/imprimantes-3d/9-prusa-i3-3d-printer-full-kit-.html Kits à partir de 249$]
+
+== Aide et support technique ==
+
+Pour toutes questions, vous pouvez nous contacter via les sites suivants : [http://www.emotion-tech.com/ eMotion Tech] ou [http://www.reprap-france.com/ Reprap-France.com] par le biais de la rubrique Contact.

@@ -1,0 +1,54 @@
+{{Languages}}
+{{Development
+<!--Header-->
+|name = ETSII UPCT Printer
+|status = Working
+<!--Image-->
+|image = ETSII_UPCT_Printer.png
+<!--General-->
+|description = Reprap 3d printer.
+|license = Creative commons atribution.
+|author = Jose David Trapero Díaz (Asociación UPCT Makers)
+|reprap = 
+|categories = {{tag|RepRap machines/es}}
+|cadModel = [http://www.thingiverse.com/thing:735147 Link]
+|url = [http://www.makers.upct.es/ Link]
+}}
+
+=Introducción=
+
+La ''ETSII UPCT Printer'' es una impresora 3D diseñada en la ''Escuela Técnica Superior de Ingeniería Industrial'' de la ''Universidad Politécnica de Cartagena'' por la asociación de estudiantes ''UPCT Makers'' [http://www.makers.upct.es]. 
+
+Pensada para ser económica, robusta, y fácil de cerrar. 
+Es una impresora barata de construir; la madera de la estructura nos sale por menos de 20€, además usamos 4 motores en lugar de 5 porque las varillas que guían al pórtico, estando situadas en el mismo lado (y no en lados opuestos como en las estructuras convencionales tipo Prusa) nos permite tener un pórtico monobrazo que usa un único motor para mover el eje Z.
+
+El montaje es bien sencillo porque las propias piezas te van marcando el montaje.
+
+El cambio de bowden a extrusor normal es de apenas 5 minutos gracias a la pieza de acople.
+El tablero que usamos es contrachapado, de 1200 x 600, que suele costar menos de 20€.
+
+=Galería= 
+
+::<gallery>
+File:ETSII_UPCT_Printer.png
+File:UPCT0001.png
+File:UPCT0002.png
+File:UPCT0003.png
+File:UPCT0004.png
+File:UPCT0005.png
+File:UPCT0006.jpeg
+File:UPCT0007.jpg
+File:UPCT0008.jpg
+</gallery>
+
+=Caracterícticas técnicas=
+==Dimensiones==
+==Pórtico monobrazo==
+[[File:UPCT0002.png|300px||left|]]
+Sobre el diseño con pórtico monobrazo; Se hicieron simulaciones para comprobar la validez del pórtico; los resultados es que aguantaba de sobra el peso y no pandeaba en el plano vertical ni en el horizontal. 
+Una vez construido el primer prototipo se comprobó la robustez de dicho pórtico con resultados muy buenos.
+
+=Piezas=
+Todas las piezas, planos, firmware, relación de materiales lo podemos encontrar en https://github.com/UPCTmakers/ETSII-UPCT-3D-Printer
+
+Repositorio en Thingiverse:

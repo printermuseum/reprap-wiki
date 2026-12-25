@@ -1,0 +1,28 @@
+{{languages}}
+{{RepRapNavigation|name=Mendel}}
+
+{{Mendel Documentation Header}}
+
+[[Image:mendel.jpg|right|x350px]]
+
+Mendel is the current and stable version of RepRap.  However our community of users are always innovating and making it better, and these improvements may be integrated into the stable release over time.   Therefore it is somewhat possible that the information within the following pages may, on rare occasions, be unclear.  In the event you need additional help, there is an active community in our [http://forums.reprap.org forums], [irc://chat.freenode.net/#reprap IRC Channel], and [[email removed] users e-mail list]([http://reprap.org/mailman/listinfo/reprap-users register]) who are always happy to assist.  In return for this help, we ask but one thing.  The entire Mendel build manual is editable by everyone (as is pretty much every page on the site); all you need to do is [http://reprap.org/mediawiki/index.php?title=Special:UserLogin&type=signup&returnto=Mendel_Build_Manual  Register].  Should you run into any issues, please update the wiki to ensure other users don't have the same problems.  Now on to the fun stuff:
+
+There are seven stages to making RepRap Version II "Mendel".  They are:
+
+# [[Planning and preparing for a build]]
+# [[Installing RepRap on your computer|Downloading and Installing RepRap on your computer]]
+# [[Circuit board construction]]
+# [[Microcontroller firmware installation]]
+# [[Mechanical construction]]
+# [[Electronic wiring]]
+# [[Commissioning]]
+
+If you do each in the order above, you will be able to use what you have done so far to test each new stage.  Follow those links to find out how to do each.
+
+<br style="clear:both"/>
+
+
+For notes on desirable Mendel design improvements and known bugs, please read the [[Machine_Issues]] page.
+
+
+[[Category:How to make Mendel]]

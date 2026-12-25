@@ -1,0 +1,74 @@
+{{Languages|Mendel}}
+
+{{RepRap ES|name=Mendel|version=II|image=mendel.jpg|description=
+La máquina a la derecha es una impresora RepRap, que llamaremos "Mendel" [http://es.wikipedia.org/wiki/Gregor_Mendel padre de la genética]. Esta es la segunda y mejorada versión de RepRap: pequeña como para colocarla en el escritorio, pero con un volumen de impresión suficiente para imprimir cosas grandes (ver [[#Especificaciones de Mendel|especificaciones]]). La máquina esta hecha de partes que se pueden adquirir por internet o localmente, y partes que puede hacer por sí misma que son todos los componentes blancos/translucidos que se pueden ver en la estructura.
+
+En la imagen, detrás de la máquina podrá ver el programa que controla RepRap, que puede usarse para imprimir [http://www.thingiverse.com cosas]. El programa y los diseños de la máquina son entregados - todo el código es libre/abierto (GPL 2). Aunque tendrá que comprar algunos componentes de ... bueno, de donde quiera ... que pueden costar hasta 400 euros. La idea de obtener todos los materiales para construir la máquina usted mismo puede ser desalentadora, pero esta wiki esta dedicada a hacerle todo el proceso mas fácil.
+
+Encontrará las instrucciones respectivas en la documentación (barra superior)...
+}}
+
+== Especificaciones de Mendel ==
+
+La tabla a continuación muestra las especificaciones de la maquina.
+
+{| class="wikitable"
+|- align="center" style="background:#999999;"
+!
+! '''Sistema métrico'''
+! '''Sistema imperial US'''
+|-
+| Fabricante
+| colspan="2" style="text-align:center;" | RepRap ( o cualquiera que quiera ... )
+|-
+| Modelo
+| colspan="2" style="text-align:center;" | Mendel
+|-
+| Tecnología||FFF (Fabricación de filamentos fundidos, ''Fused Filament Fabrication'')/Extrusión termoplástica||
+|-
+| Precio revisado||[[Mendel materials procurement#Costing|400&euro;]]||[[Mendel materials procurement#Costing|$520]]
+|-
+| Coste de servicio al año||Lubricante ocasional = £5. Puede imprimir sus propias piezas de recambio a coste de material.||Lubricante ocasional = $10. Puede imprimir sus propias piezas de recambio a coste de material.
+|-
+| Tamaño||500 mm (W) x 400 mm (D) x 360 mm (H)||20” (W) x 16” (D) x 14” (H)
+|-
+| Peso||7.0 kg||15.5 libras
+|-
+| Revestimiento||200 mm (W) x 200 mm (D) x 140 mm (H)||8” (W) x 8” (D) x 5.5” (H)
+|-
+| Materiales||PLA, HDPE, ABS y más. Usa filamentos de ø 3 mm.|| PLA, HDPE, ABS y más. Usa filamentos de ø 1/8” filament.
+|-
+| Coste de los materiales||PLA: £20/kg, HDPE: £10/kg, ABS: £15/kg|| PLA: $14/lb, HDPE: $7/lb, ABS: $10/lb
+|-
+| Velocidad||15.0 cm<sup>3</sup> sólidos por hora (prueba hecha para PLA, es similar para los demás)|| 0.92 pulgadas<sup>3</sup> sólidas por hora (prueba hecha para PLA, es similar para los demás)
+|-
+| Precisión||Resolución del cabezal 0.5 mm, 2 mm tamaño característico mínimo, 0.1 mm posicionamiento de precisión, capa thk 0.3 mm||Resolución del cabezal 0.0196”, 0.0787” tamaño característico mínimo, 0.0039 posicionamiento de precisión, capa thk 0.012”
+|-
+| Acabado|| colspan="2" style="text-align:center;" |Limpio
+|-
+| Volumen de las partes a replicar||1110 cm<sup>3</sup>||67.7 pulgadas<sup>3</sup>
+|-
+|}
+
+(Con los parámetros de relleno comunes el índice de extrusión de 15.0 cm<sup>3</sup> sólidos por hora es equivalente a un índice de volumen de construcción de 19.0 cm<sup>3</sup> por hora.)
+
+== Mendel vs. Darwin ==
+
+
+Mendel es la ultima generación de la maquina RepRap. Mendel sobrepasa la primera versión, llamada Darwin.
+[http://dev.www.reprap.org/bin/view/Main/RepRapOneDarwin Para la versión I de RepRap "Darwin" siga este enlace (información en inglés).]
+
+Mendel tiene las siguientes mejoras sobre Darwin:
+
+* Área de impresión mas grande, detalle de impresión más pequeño
+* Mejora del soporte del eje-z para eliminar trabas
+* Mejor eficiencia en los ejes
+* Ensamblado simple
+* Posibilidad de cambio de cabeza (pronto)
+* Ligero y portable
+
+Este vídeo ilustra las mejoras (en inglés):
+
+<videoflash type="vimeo">6983001|640|480</videoflash>
+
+Para comparaciones numéricas leer esta entrada (en inglés) [http://blog.reprap.org/2009/09/darwin-vs-wedge-numbers.html véase esta entrada en el blog].

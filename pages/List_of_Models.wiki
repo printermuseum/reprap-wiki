@@ -1,0 +1,222 @@
+=== This page is a '''''Work In Progress''''' ===
+{| border="1" class="wikitable sortable" style="width: 100%"
+! Name
+! Image
+! Release Status
+! Description
+! Categories
+! License
+! Based On
+! Link
+|-
+
+
+![[Prusa Mendel]]
+| [[Image:Assembled-prusa-mendel.jpg|100px|thumb|center]]
+| Working
+| Prusa Mendel Iteration 2 is a simpler remix of normal [[Mendel]].
+| [[:Category:Cartesian-XZ-head|XZ-head]]
+| [[GPL]]
+| [[Mendel]]
+| 
+|-
+
+
+![[Prusa i3]]
+| [[Image:Prusai3-metalframe.jpg|100px|thumb|center]]
+| Working
+| Prusa i3 is a redesign by Prusajr.
+| [[:Category:Prusa i3|Prusa i3]],
+[[:Category:Prusa i3 Development|Prusa i3 Development]],
+[[:Category:Prusa Mendel Development|Prusa Mendel Development]],
+[[:Category:Prusa Mendel|Prusa Mendel]],
+[[:Category:Mendel Variations|Mendel Variations]],
+[[:Category:Cartesian-XZ-head|Cartesian-XZ-Head]],
+[[:Category:RepRap machines|RepRap machines]]
+| [[GPL]]
+| 
+| [https://github.com/josefprusa/Prusa3 Github]
+|-
+
+
+![[Huxley]]
+|[[Image:Mini-mendel.jpg|100px|thumb|center]]
+|Working
+|
+| [[:Category:Huxley|Huxley]], [[:Category:Cartesian-XZ-head|XZ-head]]
+| [[GPL 2.0]]
+| Huxley
+| [http://blog.reprap.org/2010/02/mini-me.html Original Blog Post]
+|-
+
+
+![[Holliger]]
+|[[Image:Holliger.jpeg|100px|thumb|center]]
+| Working
+| A Huxley variant that can represent a much higher proportion of itself and is stiff enough to support limited milling.
+| [[:Category:Holliger|Holliger]],
+[[:Category:Huxley Variations|Huxley Variations]],
+[[:Category:RepRap machines|RepRap machines]]
+| [[GPL]]
+| [[Huxley]]
+| 
+|-
+
+
+![[Wolfy1.1]]
+|[[Image:Wolfy11s.jpg|100px|thumb|center]]
+| Working
+| First OpenSource 3Dprinter From China.
+| [[:Category:RepRap machines|RepRap machines]]
+| [[GPL]]
+| [[Wolfy]]
+| [https://github.com/talkingba/3dprinter-WolfWorks Github]
+|-
+
+
+![[Mix g1]]
+|[[Image:Mix-g1.jpeg|100px|thumb|center]]
+|Working
+| Mix G1
+| [[:Category:Cartesian-XZ-head|Cartesian-XZ-head]]
+| [[GPL]]
+| [[Wallace]]
+| [http://www.mixshop.com mixshop.com]
+|-
+
+
+![[RepRap Morgan]]
+|[[Image:Morgan_Pro2.jpg|100px|thumb|center]]
+|Working
+|RepRap and interim GADA prize winner
+|[[:Category:Scara|SCARA]]
+|[[GPL]]
+| Everything / Nothing
+| http://reprap.harleystudio.co.za
+|-
+
+
+![[THOR Simpson]]
+|[[Image:Simpson.JPG|100px|thumb|center]]
+|style="background:grey; color:white;" | Obsolete
+|Grounded Delta Printer
+|[[:Category:Delta|Delta]],[[:Category:RepRap machines|RepRap Machines]]
+|[[GPL]]
+|[[RepRap Morgan]], [[Rostock]], [[Delta]]
+| [http://www.thingiverse.com/thing:104117 Thingiverse]
+|-
+
+
+![[GUS Simpson]]
+|[[Image:Simpson2013.jpg|100px|thumb|center]]
+|style= "background:blue; color:white;" | Experimental
+|Grounded Delta Printer
+|[[:Category:Delta|Delta]],[[:Category:RepRap machines|RepRap Machines]]
+|[[GPL]]
+|[[RepRap Morgan]], [[Rostock]], [[Delta]]
+|[http://conceptforge.org/ ConceptForge.org]
+|-
+
+
+![[LISA Simpson]]
+|
+|style= "background:blue; color:white;" | Experimental
+|Delta Printer
+|[[:Category:Delta|Delta]],[[:Category:RepRap machines|RepRap Machines]]
+|[[GPL]]
+|[[RepRap Morgan]], [[Rostock]], [[Delta]]
+|[http://conceptforge.org/ ConceptForge.org]
+|-
+
+
+![[3DPrintMi]]
+|[[Image:CAD3DPMI.JPG|100px|thumb|center]]
+|Working
+|Open Frame Reprap
+|
+|[[GPL]]
+|[[Printrbot]] [[Wallace]]
+|[http://www.thingiverse.com/thing:95339 Thingiverse]
+|-
+
+
+!Printrbot
+| [[Image:Printrbot.jpg|100px|thumb|center]]
+|Working
+|The simplest, cheapest, RepRap 3D printer in the world.
+|[[:Category:Printrbot|Printrbot]], [[:Category:Foldable RepRap|Foldable RepRap]], [[:Category:Cartesian-XZ-head|XZ-head]]
+|[[Wikipedia:Creative_Commons_license|CC-BY-NC-SA]]
+|???
+|[http://printrbot.com/ printrbot.com]
+|-
+
+
+![[Wallace]]
+|[[Image:Wallace.jpg|100px|thumb|center]]
+|style= "background:blue; color:white;" | Experimental
+|Wallace is a parametric version of the [[Printrbot]] design.
+|[[:Category:Printrbot|Printrbot]]
+|[[GPL]]
+|[[Printrbot]]
+|[http://www.thingiverse.com/thing:14208 Thingiverse]
+|-
+
+
+![[Tantillus]]
+|[[Image:Microbot.jpg|100px|thumb|center]]
+|Working
+|The portable self replicating mini printer
+| [[:Category:RepRap machines|RepRap machines]], [[:Category:Cartesian-XY-head|XY-head]]
+|[[GPLv3]]
+|[[Sui Generis]]
+|[http://www.Tantillus.org/ Tantillus.org]
+|-
+
+
+![[Tantillus R]]
+|[[Image:Tantillus_R_001.jpg|100px|thumb|center]]
+|Working
+|A tiny, highly portable and precise 3D printer
+| [[:Category:RepRap machines|RepRap machines]], [[:Category:Cartesian-XY-head|XY-head]]
+|[[GPL]]
+|[[Tantillus]]
+|[http://www.scheuten.me/ Toolson's blog]
+|-
+
+
+![[Cartesio]]
+|[[Image:Cartesios.jpg|100px|thumb|center]]
+|Working
+|Printed CNC machine
+|[[:Category:Cartesio|Cartesio]] [[:Category:Cartesian-XY-head|XY-head]]
+|Attribution - Non Comercial - ShareAlike
+| 
+|[http://www.mauk.cc MaukCC]
+|-
+
+
+![[RepRapPro Mendel]]
+|[[Image:reprappro-Mendel.jpg|100px|thumb|center]]
+|style="background:grey; color:white;" | Obsolete
+|
+|
+|[[GPL]]
+|[[Prusa Mendel]]
+|[https://reprappro.com/shop/reprap-kits/mendel-full-kit/ reprappro.com]
+|-
+
+
+![[RepRapPro Huxley]]
+| [[Image:Reprappro-huxley.jpg|100px|thumb|center]]
+| Working
+|
+|
+| [[GPL]]
+|
+|http://reprap.org/wiki/RepRapPro_Huxley
+
+
+!
+|}
+
+[[Category:RepRap machines| ]]

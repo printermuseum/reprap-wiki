@@ -1,0 +1,209 @@
+{{languages|PLA}}
+----
+
+''For a list of filament suppliers see -->'' [[Printing Material Suppliers]].<br><br>
+'''Polylactic acid''' ('''PLA''') is a bio-degradable polymer that can be produced from [[lactic acid]], which can be fermented from crops such as maize.  This makes it an ideal candidate for use in certain energy rich, cash poor areas of the world. It is one of the two most common filaments, along with [[ABS]], purchased for use in 3D printers in many western countries. 
+
+PLA is harder than [[ABS]], melts at a lower temperature (around 180&deg;C to 220&deg;C), and has a glass transition temperature between 60-65 °C, so is potentially a very useful material. It does exhibit higher friction than ABS however which can make it difficult to extrude and more susceptible to extruder jams.
+
+
+For more details, see the
+[http://en.wikipedia.org/wiki/Polylactic_acid Wikipedia entry on Polylactic acid]
+===Production===
+Polylactic acid is a cheap, biodegradable polymer, that is produced from [[lactic acid]], which can be obtained from the maceration of starch and sugars in biotanks. Typically it is produced from  Genetically Modified Corn, grown in the United States, then processed as noted.
+===PLA Mechanical Properties===
+Detailed coverage of the mechanical properties of 3-D printed PLA here:
+* [[Mechanical Properties of Components Fabricated with Open-Source 3-D Printers Under Realistic Environmental Conditions]]
+* [[The Effects of PLA Color on Material Properties of 3-D Printed Components]]
+* [[Tensile Strength of Commercial Polymer Materials for Fused Filament Fabrication 3-D Printing]]
+* [[Anisotropic mechanical property variance between ASTM D638-14 type I and type IV fused filament fabricated specimens]]
+
+
+===For Chemists===
+A note from wikipedia:
+<blockquote>The name "polylactic acid" is to be used with caution, not complying to standard nomenclatures (such as IUPAC) and potentially leading to ambiguity (PLA is not a polyacid (polyelectrolyte), but rather a '''polyester''')</blockquote>.
+
+Much has been made of it's decay in a concentrated [[Sodium Hydroxide Ultrasound Bath]] complete with [[ultrasound]]. Search for [http://www.vinland.com/blog/?p=162 vinland], [https://www.youtube.com/watch?v=uWYn5wJ72zY youtube video] [http://forum.makergear.com/viewtopic.php?f=13&t=3306 makergear].
+
+==Usage ==
+
+PLA is the ideal material for a Mendel RepRap. It is dimensionally stable, so there is no need for a heated bed. It is relatively inexpensive, and is not hard to source in filament form.
+
+You can get slightly higher quality surface finish with ABS over PLA, but on the whole PLA works better in the machine, requiring lower temperatures and giving stronger, more hard-wearing products. It does have a slightly higher coefficient of friction in the drive and transport than ABS, but this is more than compensated for by its lower viscosity when molten. This means lower pressure in the melt chamber and hence a lower driving force.
+
+PLA filament can break when stored under stress: 
+* https://plus.google.com/108703936993782616966/posts/SC8PL4Q9NmR 
+* http://elco.crsndoo.com/bfb/www.bitsfrombytes.com:8080/eur/forum/post/pla-breaks-feed-tube-overnight-becomes-brittle  
+* http://forum.velleman.eu/viewtopic.php?f=52&t=9544 
+* http://forums.reprap.org/read.php?1,120309 .  Some recommend unloading PLA from the printer when idle.
+
+== Heater Settings ==
+
+There are different formulations of PLA available. Always check the producers notes on your pack of PLA! Depending on which formulation your filament is made from, you should adjust your heat accordingly.
+
+Below are some suggested heater settings for specific PLA formulations from Natureworks LLC:
+
+* 4032D ([http://www.natureworksllc.com/~/media/Technical_Resources/Technical_Data_Sheets/TechnicalDataSheet_4032D_films_pdf.pdf datasheet]) is a high-temperature PLA. Requires higher temperatures and may need to be set as high as 230&deg;C
+* 4042D ([http://forums.reprap.org/file.php?94,file=4512,filename=TechnicalDataSheet_4042D_pdf.pdf datasheet]) should extrude at 190&deg;C
+* 4043D ([http://www.natureworksllc.com/~/media/Technical_Resources/Technical_Data_Sheets/TechnicalDataSheet_4043D_films_pdf.pdf datasheet]) 160-220&deg;C around 180°C is a good start (see http://ultimachine.com/pla)
+
+== Extrusion width ==
+
+There has been some evidence that pigment may affect extrusion width.  If you are switching plastics a lot, it is a good idea to measure the extrusion before going through the toolpath process.
+
+
+== Limits on Extrusion Speeds ==
+
+The [http://www.extrudable.me/2013/04/18/exploring-extrusion-variability-and-limits/ post] suggests that for PLA at a given nozzle, temperature, there are limits to the feed rate, with the more dramatic underextrusion as the feedrate approaches the limit.
+
+== Build Surface ==
+
+PLA bonds very very firmly to Acrylic, and it is not recommended to print directly on an Acrylic build surface. 
+
+It does stick well and is removed easily from various forms of [[Tape]]. More detailed information here: [[Bed_material#Experiments_with_PLA_on_various_bed_materials]]
+
+===[[Heated Bed]]===
+
+It can also be printed on Polyimide(Kapton) that is pre-heated, but will be hard to remove until both the part and the surface are cooled.
+
+It can also be printed directly on heated glass:
+* http://hydraraptor.blogspot.com/2010/05/pla-on-glass.html
+* http://forums.reprap.org/read.php?214,162258
+* http://www.matterhackers.com/articles/how-to-succeed-when-printing-in-pla
+* http://forums.reprap.org/read.php?4,226613
+
+===[[Polycarbonate]]===
+PLA prints nicely directly to a very lightly oiled sheet of polycarbonate/Lexan. Some tips for printing on Polycarbonate:
+
+* If you have trouble getting it to stick, try raising your extrusion temp a few degrees. At 185C I have no trouble, but at 180C it is almost impossible to get a good first layer. On large prints, bumping the print temp by 5 degrees or so can improve first layer bonding.
+* another method that helps PLA stick to the printing surface that can be used with or without heatbed, is wiping the surface with a bit of lemon juice. the sugars (and?) the acid in lemon juice help PLA stick very well to print surface even with big prints.
+* Use a VERY small amount of oil. Too much and it will not stick, too little and it will stick too well. I wipe a small amount of cooking oil on a a paper towel and wipe that on the surface. it should feel just slightly oily. It takes practice to get it right, but it is not hard.
+* Start your print a bit higher than you would expect. I do about .45-.6mm for .35mm layer height, and the prints just pop off when done.
+* Keep a chisel on hand just in case. If you surface isn't oily enough or you start too low, it will bond pretty tightly. You will need a chisel to remove it and scrape off the remnants. With practice you will rarely need it, but keep it on hand just in case. 
+* No Heated build platform is necessary, and I have not tested it with one. 
+* If you are in the US, Home Depot sells an 8x10x0.093" piece of Polycarbonate for under $4.  It attaches perfectly to the existing bed of your Prusa with double sided tape. It will need to be replaced as it gets scratched up, but it will be usable for many prints, and is far less hassle than blue tape. 
+* Home Depot also sells acrylic and clear styrene sheets for less money. They may work fine, but I have not tested. I know acrylic is not recommended without oil, but I am not sure if anyone has ever tested it with oil.
+* This is tested with PLA only, I have not tried it with ABS.
+
+===PLA on glass===
+
+PLA prints perfectly on glass coated with dilute pva.
+
+* coat 2mm glass with pva and use it on a heated bed at 50C. The print comes of when the glass is cold
+
+== Moisture Issues ==
+
+PLA can absorb moisture from the air.  When it is heated this moisture can turn to steam bubbles which with certain hot end (extruder head) designs can interfere with printing.  The symptom is that when the extruder motor stops the PLA kept coming out. When the stepper starts again there is a significant delay. Occasionally the tip may blow a bubble with a tiny puff of what looked like steam.
+
+Small amounts of PLA filament (Natureworks PLA4043D has been tried) can have some moisture removed by putting it on a piece of aluminum foil in an oven heated to 170F for an hour. The filament in the oven is floppy, but sticks to itself only slightly. Flexing the coils after cooling unsticks them from each other.  Heating a whole spool this way has not been tried, and may result in the spool becoming unusable, so caution is advised.  Be advised that an electric resistance oven is desirable for drying since natural gas fired ovens produce water vapor as a byproduct (Methane is the primary constituent of natural gas, Methane => CO2 + 2 H2O).  Similar issues for propane fired ovens.
+
+Interestingly, a weight change can be seen after baking. One coil went from 120.5 grams to 120.0 grams (almost 1/2%).
+
+Microwaving the whole PLA filament 1 minute had been tried also , but the temperature only raised slightly and start to produce some unusual smell , the reason that microwaving fails to remove moisture might be water molecule bonding in PLA has low absorptivity to microwave, or the percentage of water is too low to sufficiently raise the temperature due to the heat capacity of PLA.
+
+==Color influence==
+It was observed that the color of the PLA (maybe the 4042D from ultimachine) seems to alter some of its properties (from [http://richrap.blogspot.com/2011/06/multicolour-3d-prints-and-3mm-filament.html multicolour prints])
+
+*Black is lovely and glossy about 75% opaque
+*Yellow is clean and precise when extruding at 196°C, it layer bonds very well and the printed parts feel very similar to ABS, being strong but with a little give
+*Black and Yellow don't snap when you bend it, unlikely for blue/green
+*The blue is particularly odd giving micro-bubbles inside the extruded filament if I run it at 196°C, but these are minimized at 187°C.
+*The blue/green is more brittle in its filament form, but produces a very hard part when extruded.
+*Green filament fall between Yellow and Blue, looks really nice when printed, it seems to give the best definition of the printed object.
+*The Red is more 'sticky' and is a little prone to very fine strings, maybe a change in temperature will resolve this
+
+==Availability ==
+''See -->'' [[Printing Material Suppliers]].
+<!--
+=== New Zealand ===
+
+Vik Oliver (His business is [http://www.diamondage.co.nz/pla Diamond Age]) can supply PLA 4042D in 3mm and 1.75mm profiles in NZ. He will also ship global using 'Slow boat' (surface shipping). You can also contact him by email or IRC.
+
+He has natural, black as well as many standard colors (blue, yellow, green) available - see the [http://www.diamondage.co.nz/pla Diamond Age] website for more info.   If you want a custom color, and can meet a minimum order, he can source it locally.
+
+=== USA ===
+
+Several resellers have popped up and are supplying two different varieties of PLA
+
+Ultimachine - http://ultimachine.com/
+Green, Black, Natural 4043D in 5 lb coils
+
+Makerbot - http://store.makerbot.com/
+Natural 4032D in 1 and 5 lb coils.
+
+Makergear - http://makergear.com/
+Stocks a variety of colors of 4043D, mostly in 1Lb rolls and 1.5Lb spools.
+
+ProtoParadigm - https://www.protoparadigm.com/
+Natural, Black, White, Red, Green and Silver 4043D PLA in 1kg spools.
+
+Printer Playground - http://www.printerplayground.com/search/results?keyword=pla
+A wide variety of colors, Glow in the Dark, special PLA Hybrids, 1kg spools, 1.75mm & 3mm available.
+
+=== Europe ===
+Faberdashery - http://www.faberdashery.co.uk/
+PLA in the largest range of colours and sizes, sold by the meter.
+
+Reprapsource - http://reprapsource.com/
+PLA 4043D in different colours
+
+2PrintBeta - http://www.2printbeta.de/
+PLA 4042D in many different colours
+
+German RepRap Foundation - https://shop.grrf.de/
+PLA in many different colours sold on spools. Also sell soft PLA
+
+Ultimaker - https://shop.ultimaker.com/
+PLA available i on spools in different sizes
+
+PrintPlastic - http://www.printplastic.nl/
+PLA in many different colours sold by the meter or 100m spools. Only 3mm for now.
+
+BCNdynamics (Spain) - http://store.bcndynamics.com
+PLA in different colors and sold by kilograms. 3mm diameter.-->
+
+== Engineering Data ==
+
+* [[Media:PLA_SpecificHeat.zip|Specific Heat of PLA]]
+
+== Safety ==
+
+[http://www.natureworksllc.com/~/media/Technical_Resources/Regulatory_Affairs/Material_Safety_Data_Sheets/MSDS_4043D_ansi_english_nw_pdf.pdf MSDS] (4043D)
+
+== Synthesis ==
+
+A crude form of PLA can be produced by simply heating powdered lactic acid with powdered stannous chloride - commonly used in pottery glazes - in a test tube. Extracting it from the test tube afterwards is left as an exercise for the diligent student.
+
+See papers in footnote for further details.
+
+A project to develop [http://opensourceecology.org/wiki/Polylactic_acid open source polylactic acid] is under development on the Open Source Ecology Wiki.
+
+==Papers etc ==
+* [[[[image:PLA-kim-23-2-6-98033.pdf|kim-23-2-6-98033.pdf]]: Synthesis, Characterization and in Vitro Degradation of Poly(DL-Lactide)/Poly(DL-Lactide-co-Glycolide) Films.|thumb]]
+
+* [[[[image:PLA-v30_327_334.pdf|v30_327_334.pdf]]: Synthesis and Characterization of Poly(L-lactide-co-&#949;-caprolactone) Copolymers: Effects of Stannous Octoate Initiator and Diethylene Glycol Coinitiator Concentrations|thumb]]
+
+* [[[[image:PLA-DiscreteYttriumComplexesasLactidePolymerizationCatalysts.pdf|DiscreteYttriumComplexesasLactidePolymerizationCatalysts.pdf]]: Discrete Yttrium(III) Complexes as Lactide Polymerization Catalysts|thumb]]
+
+* [[[[image:Feasibility_study_on_microwave_joining_of_green_composites_.pdf]]: '''Feasibility Study on Microwave Joining of ‘Green Composites’'''
+
+* Stereoselective Ring-Opening Polymerization of meso-Lactide: Synthesis of Syndiotactic Poly(lactic acid) [[[[image:PLA-jamchemsci-121-4072.jpg|Page 1|thumb]], [[%ATTACHURL%/jamchemsci-121-4073.jpg|Page 2]], [[%ATTACHURL%/jamchemsci-121-4072-addendum.pdf|Addendum]]|thumb]]
+
+
+* [http://www.chemsoc.org/networks/learnnet/green/docs/plastics.pdf Plastics from Renewable Materials] A Royal Society of Chemistry educational document giving details of how to synthesise many polymers, including PLA.
+
+
+* [http://www.jimluntllc.com/pdfs/polylactic_acid_technology.pdf Polylactic Acid Technology] - Detailed PLA material properties, e.g. formula for thermal expansion
+
+* [http://pdfsb.com/readonline/59315a4865516c37583352394333316b55513d3d Moldflow Material Testing Report MAT2238 NatureWorks PLA] - PLA material properties characterization: Viscosity, Thermal properties, etc...
+
+== Further reading ==
+
+* [http://www.absplastic.eu 3D Printing and plastic materials blog]
+* [http://www.geeetech.com/blog/2014/08/the-difference-between-abs-and-pla/ Geeetech:The difference between ABS and PLA]
+* [http://3dfilamenta.com/blog/pla-filament-the-plastic-used-for-3d-printing/ What is PLA?]
+
+{{MaterialsDock EN}}
+
+[[Category:Thermoplastic]]
+[[Category:Printing thermoplastic material]]

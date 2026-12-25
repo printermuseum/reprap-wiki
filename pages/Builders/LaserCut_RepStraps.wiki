@@ -1,0 +1,55 @@
+{{MultiDevelopment}}
+{{Development
+|status = Unknown
+|name = Darwin Laser Cut RepStraps
+|description = 
+|license = 
+|author = 
+|reprap = Darwin
+|categories = [[Category:RepStrap]] [[:Category:RepStrap|RepStrap]]
+}}
+__TOC__
+
+
+
+There are a growing number of laser-cut Rep(St)raps being developed.  The (St) is in brackets because, as soon as we put a laser on one of these (which we have every intention of doing), they all immediately convert from being [[RepStraps]] to being RepRaps.
+
+See {{tag|LaserCut}} for another list.
+
+== LaserCut Mendel ==
+
+[[Image:lasercut_mendel.jpg|thumb|left| [[LaserCut Mendel]] ]]
+
+<br style="clear:both"/>
+== RapMan ==
+[[Image:laser-reprap.jpg|thumb|left|Laser Cut [[RapMan]] RepRap]]
+
+[http://www.bitsfrombytes.com/ Bits from Bytes']
+Ian Adkins designed a lasercut version of Darwin, which you can either buy from them or make for yourself.  This design has formed the basis of most of the laser-cut Rep(St)rap Darwin designs.  Follow that link to go to the company's site. 
+
+Click this [[BitsFromBytesRepRap | make the Bits from Bytes Darwin link]] to find out how to make your own Rep(St)rap from the Bits from Bytes design.
+
+<br style="clear:both"/>
+== PonokoRepRap ==
+
+[[Image:PonokoXAxisAssembly-dsc04290.jpg|thumb|left|Laser Cut [[PonokoRepRap]] ]]
+
+[http://ponoko.com Ponoko]
+Vik Olliver has slightly modified Ian's design to print out on the [http://ponoko.com Ponoko] lasercutting service, which requires .EPS files that are edited under [http://www.inkscape.org Inkscape]. This version uses a more limited range of materials (such as ball-chain instead of toothed belt) and does not use rebated parts. It is currently a work-in-progress and can be bought for $20usd [http://www.ponoko.com/showroom/reprap/acrylic-reprap-design-1853 here]. Click this [[PonokoRepRap | make the Ponoko Darwin link]]
+
+
+<br style="clear:both"/>
+==User-submitted Hints, Files and Patches to Lasercut Rep(St)raps==
+
+
+
+[[Builders/Lasercut Hints]]
+
+[[Builders/Lasercut Variations]]
+
+[[Builders/Lasercut Patches]]
+
+<s>[[Builders/Lasercut Improvements]]</s>
+
+[[Category:Laser Cutter]]
+[[Category:RepStrap]]

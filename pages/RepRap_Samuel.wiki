@@ -1,0 +1,353 @@
+{{Languages}}
+
+
+{{Development
+|name = Samuel
+|status = working
+
+|description = Silpstream's Augmented Mendel a.k.a Samuel
+|license = [[GPL]]
+|author = silpstream
+|reprap = Prusa Mendel
+|categories = {{tag|Cartesian-XZ-head}} {{tag|RepRap machines}}
+|url = [https://github.com/silpstream/reprap_samuel GitHub]
+|cadModel = [https://github.com/silpstream/reprap_samuel/tree/master/sketchup_files Sketchup Files]
+|image = sam-pic_front-iso-1.jpg
+}}
+
+== Introduction ==
+RepRap Samuel is designed to reuse the vitamins and some parts from the Prusa Mendel i2, Mendel 1 or RepRapPro Mendel. As such, an owner of either of the RepRaps should be able to print the new parts on their existing 3D printer to rebuild it into Samuel. It's design objectives are:
+* Reuse vitamins and parts from RepRap Mendel
+* Increase build volume in the Z-axis
+* Improve X-motion stability
+* Upgrade X-axis to newer vertical designs
+
+==== FORUM THREAD ====
+[http://forums.reprap.org/read.php?151,418085 RepRap Samuel - A variation on the Mendel]
+
+==== CREDITS ==== 
+The following components were used in this project:
+* Unbreakable Bar Clamp by mikepcw - [https://www.thingiverse.com/thing:156384]
+* Prusa Leveling Vertex by Ahasuerus - [https://www.thingiverse.com/thing:5703]
+* Bed levelling thumb wheel by Wired1 - [https://www.thingiverse.com/thing:29782]
+* 40mm Supportless, Directed Cooling Fan Duct for MendelMax & Prusa by AeroMonkeyDork - [https://www.thingiverse.com/thing:63123]
+* The frame stabiliser was also from Thingiverse, but the thing seems to have been removed.
+
+<gallery widths=160px>
+File:sam-pic_front-iso-1.jpg | Iso view 1
+
+File:sam-pic_front-iso-2.jpg | Iso view 2
+
+File:sam-pic_front.jpg | Front view
+
+File:sam-pic_left.jpg | Left view
+
+File:sam-pic_right.jpg | Right view
+
+File:sam-pic_back.jpg | Back view
+
+File:sam-pic_direct-drive-extruder.jpg | Direct-drive extruder close-up
+
+File:sam-pic_y-motor-mount-1.jpg | Y-Motor mount close-up 1
+
+File:sam-pic_y-motor-mount-2.jpg | Y-Motor mount close-up 2
+
+File:sam-pic_z-motor-mount.jpg | Z-Motor mount close-up
+
+File:sam-pic_z-axis-top-sup.jpg | Z-Axis top support close-up
+</gallery>
+
+== Specification ==
+* Size: 420x420x440mm
+* Build Volume: 196m x 196 mm x 200mm
+* 5 x NEMA 17 motors
+* Electronics: Should work with most RepRap electronics 
+* Structural materials: M8 rods, ABS/PLA
+
+== Parts ==
+==== M8 Rods ====
+The quantity and lengths of the rods are the same as that of the Prusa Mendel i2.
+{| class="wikitable"
+!Quantity
+!Part
+!Comment
+|+
+| 6
+| 370mm M8 threaded rod
+| 2 used at rear of frame. 2 used to connect front and rear of frame. 2 used to create vertical frame. Longer is okay.
+|+
+| 4
+| 294mm M8 threaded rod
+| 2 used at front of frame, and 2 more diagonally to support the vertical frame. Longer is okay.
+|+
+| 3
+| 440mm M8 threaded rod
+| 2 are used to secure the z-motor mount, while one goes across as top support. Longer is okay.
+|+
+| 2
+| 210mm M8 threaded rod
+| Used for the z-axis. Longer is better to give more build height. Can also be replaced with 8mm lead screws or M5/M6 but you'll need to make a nut adaptor.
+|+
+| 2
+| 350mm 8mm smooth rod
+| Used for the z-axis, cannot be shorter than 330mm. Longer is okay.
+|+
+| 2
+| 405mm 8mm smooth rod
+| Used for the y-axis, must not be shorter than 405mm. Longer is okay.
+|+
+| 2
+| 420mm 8mm smooth rod
+| Used for the x-axis, cannot be shorter than 410mm. Longer is okay.
+|}
+
+==== Bearings ====
+{| class="wikitable"
+!Quantity
+!Part
+!Comment
+|+
+| 4
+| 608zz
+| 2 are optional as you only need one in front and 1 in rear. Look at pictures for better understanding.
+|+
+| 5
+| 623z
+| Only need 4 if you choose not to use the direct drive extruder in this project. 2 used of x-idler. 2 used for y-motor mount.
+|+
+| 1
+| 625zz
+| You need this only if you want to support the shaft on the y-motor.
+|+
+| 10
+| LM8UU
+| 3 for print bed, 3 for x-carriage, and 4 for x-ends.
+|+
+| 2
+| F8-19M
+| These are optional trust bearings that are used on the z-axis. The bearing dimensions are 8mmx19mmx7mm.
+|}
+
+==== Printed ====
+You can find all files on [https://github.com/silpstream/reprap_samuel reprap_samuel@GitHub].
+
+{| class="wikitable"
+!Picture
+!Part
+!Comment
+|+
+|[[File:sam_20deg-sup.jpg|100px]]
+|sam_20deg-sup-L.stl<br/>sam_20deg-sup-R.stl
+|1x per side
+|+
+|[[File:sam_20deg-vertex.jpg|100px]]
+|sam_20deg-vertex-L.stl<br/>sam_20deg-vertex-R.stl
+|1x per side
+|+
+|[[File:sam_60deg-vertex.jpg|100px]]
+|third_party/prusa-leveling-vertex-M8-M4.stl
+|1x per side
+|+
+|[[File:sam_vertex.jpg|100px]]
+|sam_vertex-L.stl<br/>sam_vertex-R.stl
+|1x per side
+|+
+|[[File:sam_crossbar-sup.jpg|100px]]
+|sam_crossbar-sup-L.stl<br/>sam_crossbar-sup-R.stl
+|1x per side
+|+
+|[[File:sam_z-axis-top-sup.jpg|100px]]
+|sam_z-axis-top-sup-L.stl<br/>sam_z-axis-top-sup-R.stl
+|1x per side
+|+
+|[[File:sam-3_frame-stabilizer-m.jpg|100px]]
+|third_party/Stabilizer_M_2sides.stl
+|1x per side
+|+
+|[[File:sam_z-motor-mount-top.jpg|100px]]
+|sam_z-motor-mount-top-L.stl<br/>sam_z-motor-mount-top-R.stl
+|1x per side
+|+
+|[[File:sam_z-motor-mount.jpg|100px]]
+|sam_z-motor-mount-btm-L.stl<br/>sam_z-motor-mount-btm-R.stl
+|1x per side
+|+
+|[[File:sam_leveling-foot.jpg|100px]]
+|sam_leveling-foot.stl
+|8x total. 1 per foot. OPTIONAL if you want to have adjustable feet.
+|+
+|[[File:sam_direct-drive-lever.jpg|100px]]
+|sam_direct-drive-parts.stl<br/>sam_direct-drive-parts2.stl
+|1x needed. Extruder part can be replaced with any i3 compatible extruder design you prefer.<br/>Choose either V1 or V2. V2 in sam_direct-drive-parts2.stl is an upgraded lever with a M3 screw for tightening.
+|+
+|[[File:sam_direct-drive-spring-holder.jpg|100px]]
+|sam_direct-drive-parts.stl
+|1x needed. Extruder part can be replaced with any i3 compatible extruder design you prefer.
+|+
+|[[File:sam_extruder-jhead-base.jpg|100px]]
+|sam_extruder-jhead-base.stl
+|1x needed. Extruder part can be replaced with any i3 compatible extruder design you prefer.
+|+
+|[[File:sam_extruder-jhead-clamp.jpg|100px]]
+|sam_extruder-jhead-clamp.stl
+|1x needed. Extruder part can be replaced with any i3 compatible extruder design you prefer.
+|+
+|[[File:sam_x-carriage.jpg|100px]]
+|sam_x-carriage.stl
+|1x needed
+|+
+|[[File:sam_x-belt-clip.jpg|100px]]
+|sam_x-belt-clip.stl
+|1x needed
+|+
+|[[File:sam_fan-arm.jpg|100px]]
+|sam_fan-arm.stl
+|1x needed. Fan part is OPTIONAL.
+|+
+|[[File:sam_fan-mount.jpg|100px]]
+|sam_fan-mount.stl
+|1x needed. Fan part is OPTIONAL.
+|+
+|[[File:sam-3_fanduct-supportless_v2.jpg|100px]]
+|third_party/FanDuct-Supportless_v2.stl
+|1x needed. Fan part is OPTIONAL.
+|+
+|[[File:sam_x-end-clamps.jpg|100px]]
+|sam_x-end-clamps.stl
+|2x needed. 1 per side.
+|+
+|[[File:sam_x-end-idler.jpg|100px]]
+|sam_x-end-idler.stl
+|1x needed
+|+
+|[[File:sam_x-end-motor.jpg|100px]]
+|sam_x-end-motor.stl
+|1x needed
+|+
+|[[File:sam_x-end-pulley-spacer.jpg|100px]]
+|sam_x-end-pulley-spacer.stl
+|2x needed
+|+
+|[[File:sam_x-end-pulley.jpg|100px]]
+|sam_x-end-pulley.stl
+|Not needed. DO NOT PRINT.
+|+
+|[[File:sam_x-end-rod-spacer.jpg|100px]]
+|sam_x-end-rod-spacer.stl
+|4x needed if x-axis rods are a bit short. OPTIONAL.
+|+
+|[[File:sam_x-end-tensioner.jpg|100px]]
+|sam_x-end-tensioner.stl
+|1x needed
+|+
+|[[File:sam-3_unbreakable-bar-clamp.jpg|100px]]
+|third_party/bar-clamp_pinchclamp3.stl
+|4x needed.  You can also choose to reuse the part from the i2.
+|+
+|[[File:sam_y-bed-support.jpg|100px]]
+|sam_y-bed-support-L.stl<br/>sam_y-bed-support-R.stl
+|1x per side. OPTIONAL. Only print if using a 2mm think aluminium plate for hotbed support.
+|+
+|[[File:sam-3_bed-levelling-thumb-wheel.jpg|100px]]
+|third_party/Thumb_wheel_slim.stl
+|3x or 4x needed depending on whether you use 3 or 4 point levelling. You can also choose to reuse the part from the i2.
+|+
+|[[File:sam_y-lm8uu-no-spring.jpg|100px]]
+|sam_y-lm8uu-no-spring.stl
+|2x needed. This is the rigid version to act as main guide on y-axis smooth rod. You can also choose to reuse the LM8UU mount from the i2.
+|+
+|[[File:sam_y-lm8uu-nut-retainer.jpg|100px]]
+|sam_y-lm8uu-nut-retainer.stl
+|3x or 4x needed depending on whether you use 3 or 4 LM8UUs to support your print bed. You can also choose to reuse the part from the i2.
+|+
+|[[File:sam_y-lm8uu-spring.jpg|100px]]
+|sam_y-lm8uu-spring.stl
+|1x or 2x needed depending on whether you use 3 or 4 LM8UUs to support your print bed. This version has a printed spring to allow play on the y-axis smooth rod so that both rods do not fight for control. You can also choose to reuse the LM8UU mount from the i2.
+|+
+|[[File:sam_t25-belt-clamp-block.jpg|100px]]
+|sam_t25-belt-clamp-parts.stl<br/>sam_gt2-belt-clamp-parts.stl
+|2 of these needed. Consolidated in the stl file with other parts. Pick either T25 or GT2.
+|+
+|[[File:sam_t25-belt-clamp-cap.jpg|100px]]
+|sam_t25-belt-clamp-parts.stl<br/>sam_gt2-belt-clamp-parts.stl
+|2 of these needed. Consolidated in the stl file with other parts. Pick either T25 or GT2.
+|+
+|[[File:sam_t25-belt-clamp-nipple.jpg|100px]]
+|sam_t25-belt-clamp-parts.stl<br/>sam_gt2-belt-clamp-parts.stl
+|2 of these needed. Consolidated in the stl file with other parts. Pick either T25 or GT2.
+|+
+|[[File:sam_t25-belt-clamp-nut-retainer.jpg|100px]]
+|sam_t25-belt-clamp-parts.stl<br/>sam_gt2-belt-clamp-parts.stl
+|2 of these needed. Consolidated in the stl file with other parts. Pick either T25 or GT2.
+|+
+|[[File:sam_t25-belt-clamp-rib.jpg|100px]]
+|sam_t25-belt-clamp-parts.stl<br/>sam_gt2-belt-clamp-parts.stl
+|2 of these needed. Consolidated in the stl file with other parts. Pick either T25 or GT2.
+|+
+|[[File:sam_y-motor-mount.jpg|100px]]
+|sam_y-motor-L.stl<br/>sam_y-motor-R.stl<br/>sam_y-motor-pulley-spacer-sml.stl
+|1 x of each stl file needed for L and R parts. 2x of the pulley spacer needed. You can also choose to reuse the y-motor mount from the i2.
+|+
+|
+|sam_fan-holder-m8.stl
+|Optional bracket for mounting a 40mm fan on any of the M8 rods.
+|+
+|
+|sam_electronics-holders-L.stl<br/>sam_electronics-holders-R.stl
+|Optional bracket for mounting Melzi and LCD boards to the front.
+|+
+|
+|sam_m5-m8-nut-adapter.stl<br/>sam_m6-m8-nut-adapter.stl
+|Optional M5 or M6 nut adapters for the z-axis setup using M5 or M6 threaded rods.
+|+
+|
+|sam_z-coupler-m5.stl<br/>sam_z-coupler-m6.stl
+|Optional M5 or M6 z-coupler for the z-axis setup using M5 or M6 threaded rods.
+|+
+|
+|sam_y-lm8uu-spring-dual.stl
+|Optional dual spring version has holders for 2 LM8UUs but uses only one centre mounting point.
+|}
+
+== Build ==
+Detailed pictures to show how the parts go together.
+
+<gallery widths=160px>
+File:sam-asm_frame-front-1.jpg | Front portion of the base. 2 x 608zz bearings were used. 2 x 294mm M8 threaded rod is used for the front.
+
+File:sam-asm_frame-front-2.jpg | Optionally use 2 x 210mm M8 threaded rod instead so that the 294mm ones can be used for z lift. (Picture shows 294mm being used)
+
+File:sam-asm_frame-rear-1.jpg | Rear portion of the base. 2 x 608zz bearings were used.
+
+File:sam-asm_frame-rear-2.jpg | 2 x 370mm M8 threaded rod is used for the rear.
+
+File:sam-asm_frame-fr-join-1.jpg | Front and rear is joined using 2 x 370mm M8 threaded rod.
+
+File:sam-asm_frame-fr-join-2.jpg | Cross-brace should be added at this stage.
+
+File:sam-asm_frame-base-1.jpg | Add the Z-motor mounts on each side using 2 x 440mm M8 threaded rod.
+
+File:sam-asm_frame-base-2.jpg | Ensure that motor mount holes line up with rear vertex holes.
+
+File:sam-asm_frame-vert-1.jpg | 2 x 370mm M8 threaded rod is used for the vertical support. 1 x 440mm M8 threaded rod is used for the horizontal support.
+
+File:sam-asm_frame-vert-2.jpg | 2 x 294mm M8 threaded rod is used for the diagonal support to join the rear vertex to the z-motor mount.
+
+File:sam-asm_frame-with-x-1.jpg | XZ are added on. 2 x 420mm smooth rod is used horizontally (x-motion). 2 x 623zz bearings were used for the x-end idler.
+
+File:sam-asm_frame-with-x-2.jpg | 2 x 3500mm smooth rod is used vertically (z-motion). Add LM8UUs as required.
+
+File:sam-asm_hotend-mount-1.jpg | A J-head hotend is secured using the clamp and 2 x M3 screws.
+
+File:sam-asm_hotend-mount-2.jpg | If J-head has a bolt on top, it will have to be removed and reattached after mounting on the base.
+
+File:sam-asm_hotend-mount-3.jpg | 2 x M3 nuts fit into the side of the base to secure the clamp.
+
+File:sam-asm_y-motor-mount-1.jpg | Completed Y-axis motor mount.
+
+File:sam-asm_y-motor-mount-2.jpg | 4 x M3 screws are used to secure the stepper to both parts of the mount. (Optionally 1 x 625zz bearing can be used to support the stepper shaft. 
+
+File:sam-asm_y-motor-mount-3.jpg | The stepper motor should fit into the mount to provide maximum support.
+
+File:sam-asm_y-motor-mount-4.jpg | Adjust the spacers and 2 x 623zz bearings so that it lines up with the teeth of the gear.
+</gallery>

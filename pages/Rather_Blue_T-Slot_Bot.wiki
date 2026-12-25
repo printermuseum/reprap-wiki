@@ -1,0 +1,73 @@
+{{Development:Stub}}
+
+ These are good resources for creating wiki pages.
+ [[Very Messy Example]] and [[Columbus]] 
+ --[[User:Sebastien Bailard|Sebastien Bailard]] 07:23, 10 September 2010 (UTC)
+
+{{Development
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Have Blue
+|reprap = Sui Generis
+|categories = [[:Category:T-Slot|T-Slot]][[Category:T-Slot]],[[:Category:Has Files|Has Files]][[Category:Has Files]],[[:Category:Files Missing|Files Missing]][[Category:Files Missing]], [[:Category:Needs Render|Needs Render]][[Category:Needs Render|Needs Render]]
+| url = http://haveblue.org/
+}} 
+
+[[Image:rather_blue_bot.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+  Click the red link to upload an image file!    :D
+----
+
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Rather_Blue-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:rather_blue_bot_solid_model.xml.zip|.xml.zip]], [[media:rather_blue_bot_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Rather_Blue-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:rather_blue_bot_many_parts.zip|.xml.zip]], [[media:rather_blue_bot_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Rather_Blue-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:rather_blue_bot_even_more_files.zip|.xml.zip]], [[media:rather_blue_bot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Rather_Blue-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ Please edit this and click the links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+[[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+
+
+=Bill of Materials/Parts List=
+*
+
+=Description=
+I chopped the pieces to rough length on the big horizontal bandsaw at work, and then took them home to machine the ends to the final precise lengths.  After tapping the holes in the ends to 5/16″-18 and drilling access holes in strategic locations (all detailed in the prints contained in the set of plans available on Fine Line’s site), the extrusion pieces were complete. A trip to Speedy Metals netted me the cold rolled steel, which I also drilled out on the mill. With stepper motors on the way from Keling, bearings from VXB, ballnuts and ballscrews from McMaster-Carr and couplers from Enco, it seemed like a good time to at least start assembling the base.
+
+Many of the builds that I’ve seen of this design include additional bracing in corners.  The framing itself is quite stout and I don’t intend to do any metal cutting with the machine, but more rigidity never hurts on a machine tool, so I used some aluminum angle on the inside corners.  I ran out of screws, so the base isn’t yet quite fully assembled, but at least I have a sign of progress.
+
+* photo of the first few pieces of Rather Blue T-Slot Bot: http://haveblue.org/?p=710
+
+=More Examples=
+*[[Flickr Example]]
+*[[Video Example]]
+*[[Very Messy Example]]

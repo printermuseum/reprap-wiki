@@ -1,0 +1,742 @@
+{{Languages|Mendel Build Manual}}
+
+{{RepRapNavigation FR|name=Mendel}}
+
+{{Template:Mendel Documentation Header}}
+
+Cette page est une liste de toutes les cartes ''actives''. Elle est toujours en chantier.
+
+Pour une liste comparative des propriétés des cartes, voir la page de [[Comparison of Electronics|comparaison des éléctroniques]].
+
+Pour une liste des éléctroniques dépassées, voir la page des [[List of Abandoned and Deprecated Electronics | cartes déclassées]].
+
+
+
+= Cartes éléctroniques 32 bits produites, testées et supportées par la communauté =
+
+== [[4pi]] ==
+
+{{electronics|name=4pi
+|author=Kliment
+|status=active
+|description= carte éléctronique RepRap basé sur ARM
+|size=100x80mm
+
+|features=
+* Licence = [[GPL]]
+* Solution simple carte, +/- 4 inches
+* Basée sur microcontrolleur Atmel SAM3U Cortex-M3.
+* Beaucoup de caractéristiques standards sur cette carte, comme la carte microSD, le contrôle digital du courant.
+* 5 Mosfets, 5 drivers d'incrémentation bien ventillés (qui supportent l'extrusion double).
+* Inserface USB High-speed.
+
+|firmware=
+* [https://github.com/kliment/4pi-firmware 4pi-Sprinter]
+* [https://github.com/ambrop72/aprinter Aprinter]
+
+|obtain=
+Voir [https://0xfb.com/shop.html|la boutique en ligne].
+
+|documentation=
+
+* [http://wiki.arcol.hu/blog:4pi|Documentation préliminaire]
+* [https://github.com/kliment/4pi-firmware|Firmware]
+* [https://github.com/kliment/reup|Fichiers Aigle]
+
+}}
+
+== [[Generation 7 Electronics]] ==
+{{electronics|name=Generation 7 Electronics
+|author=[[User:Traumflug | Traumflug]]
+|status=active as of November, 2014
+
+|description=
+Génération 7 a été conçue avec la simplicité et la réplicabilité à l'esprit. Le CPU et les drivers d'incrémentation sont sur la même carte.<br/>
+Les cartes peuvent être coupées, fraisées et gravées sur une RepRap.
+
+|features=
+* License: [http://creativecommons.org/licenses/by-nc/2.0/ CC BY-NC-SA].
+* Conçue pour la réplication.
+* Basé sur NXP LPC1114.
+* Jusqu'à 1/32 micropas (utilisez Pololus/stepSticks).
+* 48&nbsp;MHz CPU clock.
+
+|firmware=
+* [[List of Firmware#Teacup | Teacup]]
+
+|obtain=
+Voir [http://reprap-diy.com RepRap DIY].
+
+|documentation=
+Les détails de fabrication sont sur la page [[Gen7]]. Vous pouvez télécharger les schémas qui sont développés en utilisant [[Useful Software Packages#gEDA.2Fgaf|gEDA]] depuis github. Vous pouvez les télécharger en tapant:
+
+ git clone https://github.com/Traumflug/Generation_7_Electronics.git
+}}
+
+== [[Smoothieboard]] ==
+
+{{electronics|name=Smoothieboard
+|author=Arthur
+|status=active
+|description=carte éléctronique RepRap basé sur ARM
+
+|features=
+* License=[[GPL]]
+* Solution simple carte, 105x105mm
+* Basé sur un LPC1769 ( 120Mhz ) microcontrolleur Cortex-M3 
+* Beaucoup de caractéristiques standards sur cette carte, comme la carte microSD, le contrôle digital du courant.
+* 4 Mosfets 
+* drivers d'incrémentation bien ventillés A4982, 2A (3, 4 or 5 drivers en fonction de la version de la carte)
+* interface USB permettant un stockage de masse ou en série
+* Design centré sur la réduction des coûts et les options de connections
+* Ethernet
+
+|firmware=
+* [[Smoothie]] firmware
+
+|obtain=
+Voir [http://smoothieware.org/getting-smoothieboard Obtenir une smoothieboard].
+
+|documentation=
+* [[Smoothieboard]] sur le wiki RepRap.
+* http://smoothieware.org/ : documentation sur la page de démarrage ( flash, configuration, utilisation )
+* http://smoothieware.org/smoothieboard
+* [https://github.com/arthurwolf/SmoothieBoard fichiers aigle]
+* [https://github.com/arthurwolf/Smoothie Smoothie firmware sur github]
+* [http://hackaday.com/2013/09/30/smoothieboard-the-be-all-end-all-cnc-controller/ "Hackaday: Smoothieboard, The Be-all, End-all CNC Controller"]
+
+}}
+
+== [[Duet]] ==
+
+{{electronics|name=Duet
+|author=Think3dPrint3d et RepRapPro
+|status=active
+|description= 32 bits Arduino Due, compatible à l'électronique intégrée basée sur ARM.
+
+|features=
+* License=[http://www.ohwr.org/documents/294 CERN OHW License 1.2]
+* Solution simple carte 124x100mm, 2 versions (V0.6: 4 drivers, V0.8.5: 5 drivers)
+* Processeur ARM 32 bits SAM3X8E , le même que dans Arduino Due
+* drivers d'incrémentation A4982, avec le contrôle du courant firmware, 2A
+* Connecteurs pour Due x4 extentions de carte ajouttant 4 axes de plus pour 5/6 outils d'impression.
+* Emplacement uSD embarqué conforme à la norme SD 2.0  (support des cartes SDHC) pour une imprimante autonome
+* Port Ethernet  avec une vitesse de transfert jusqu'à 400 kb/s pour une carte SD rapide. MAC address programmable
+* Web server Integré pour le contrôle depuis un navigateur via Ethernet ou le contrôle via USB
+* Supporte les spécifications du RepRap firmware telles que la sonde IR Z, la compensation d'axe, le contrôle digital du courant et les mix multi extruder. Support de la fourche delta DC42, H and CoreXY kinematics.
+* Support de l'interface touchscreen PanelDue
+* Open Source et conçue par KiCAD, software Open Source EDA 
+
+|firmware=
+* [[RepRap Firmware]] 
+* [https://github.com/ambrop72/aprinter Aprinter]
+
+|obtain=
+Voir [http://reprap.org/wiki/Duet#Where_to_get_it RepRap Wiki, Où obtenir Duet].
+
+|documentation=
+* [http://blog.think3dprint3d.com/2013/12/Duet-Arduino-Due-compatible-3DPrinter-controller.html Intro à Duet]
+* [https://github.com/reprappro/RepRapFirmware/tree/duet RepRap Firmware sur Github]
+* [https://reprappro.com/documentation/ormerod/commissioning/ RepRapPro Documentation de la commission Ormerod]
+* [http://blog.think3dprint3d.com/2014/03/Setting-up-Eclipse-for-Arduino-Due-and-Duet.html blog post de Think3dPrint3d sur la compilation de firmware]
+* [https://github.com/T3P3/Duet KiCAD schematic, disposition de la carte et autres fichiers de design]
+* [http://blog.think3dprint3d.com/2013/12/duet-fet-psu-and-stepper-driver-testing.html Résultats de tests thermal de la Duet]
+
+}}
+
+== [[Alligator Board]] ==
+
+{{electronics|name=Alligator Board
+|author=3D Artists
+|status=active
+|description= 32 bit carte éléctronique RepRap basé sur ARM
+
+|features=
+* License=[http://creativecommons.org/licenses/by-nc-sa/4.0/  CC-BY-NC-SA 4.0]
+* '''CPU Cortex M3 Atmel ATSAM3X8EA-AU, Arduino-Due-Compatible'''
+* '''Connecteurs haut voltage pour entrée d'alimentation, chauffage du lit et des hotends'''
+
+* Entrées d'alim filtrées 12-24Vdc
+* 4 drivers de moteur pas à pas basé sur Texas Instrument DRV8825, 1/16 ou 1/32 de micropass, jusqu'à 2.5A en '''configuration du cuurant firmware''' - pas de trimmer
+* 6 Entrées pour les butées compatible aux solutions mechaniques et optiques/magnetiques
+* Sortie haute tension pour le driver du chauffage de Hotend (connecteur haute-tension)
+* Sortie haute tension pour le driver du lit chauffant(connecteur haute-tension)
+* 2 entrée analogique de précision pour la mesure du RTD
+* 2 sorties externes pour FAN (ventillos) avec contrôle de vitesse PWM
+* Mémoire flash externe 32 bits, en plus de la mémoire EEPROM 64Kbit
+* port d'interface USB à Virtual COM  (connecteur micro USB)
+* Port USB natif (micro USB connecteur)
+* Emplacement '''microSD'''
+* Port '''Ethernet''' 10/100 avec puce d'adresse MAC unique pre-programmée 
+* Connecteurs d'expansion avec 2 UART (aussi configurable par firmware comme GPIO)
+* Connecteur d'expansion 26pin compatible  '''Raspberry-PI''' 
+* 3 sorties PWM à drain ouvert pour applications generales  (ex. RGB LED)
+* Connecteurs d'extention pour utilisateur de module customisable piggy
+
+|firmware=
+* [[Repetier-Firmware]] 
+* [[Marlin]] 
+
+|obtain=
+Voir [http://www.3Dartists.org la page officielle].
+
+|documentation=
+* [[Alligator Board]] Wiki de la carte Alligator
+* [http://www.3Dartists.org Page officielle]
+* [https://www.facebook.com/3Dartists.org Page facebook des artistes 3D]
+* [https://github.com/3dartists/AlligatorBoard Dépot GitHub du projet]
+* [https://github.com/MagoKimbra/MarlinKimbra4due Adaptation du Firmware Marlin 32bit pour la carte Alligator]
+* [https://github.com/3Dartists/Alligator-Repetier-Firmware Firmware Repetier pour la carte Alligator sur GitHub]
+
+}}
+
+== [[Replicape]] ==
+
+{{electronics|name=Replicape
+|author=[[User:Eliasbakken | Elias Bakken]]
+|status=active
+
+|description=
+Replicape est un ajout tardif à al carte BeagleBone Black avec 5 controlleurs d'incrémentation DRV8825, 3 MosFets , 3 ventillos and 6 butées. 
+
+|features=
+* License=[[CC-BY-SA]]
+* Drivers d'incrémentation DRV8825 haute tension jusqu'à 1/32 micropas
+* Support pour deux extrudeurs
+* Jusqu'à 3 ventillos/bandes à LED /Solenoids
+* 6 entrées pour butées
+* Connecteur Dallas 1 -pour brancher jusu'à 10 sondes de température.
+* Convertisseur de courant 12 V et 5V DC-DC embarqué
+* Ethernet, USB hôte/client, SPI, I2C, WiFi par dongle
+* Courant et incrémentation programmables pour le moteur pas à pas.
+* Puce CPU 200 MHz dédiée pour le timing d'incrémentation (PRU) 
+* PWM et drivers de MosFet pour tous les MosFets. 
+* 4 GB de flash embarqué et emplacement MicroSD
+* Sortie HDMI pour ecran tactil capacitatif 4.3" [[manga_screen | Manga Screen]]
+* CPU: ARM Cortex-A8 1 GHz
+
+|firmware=
+* [[Redeem]]
+
+|obtain=
+Disponibel par la boutique en ligne:  [http://www.thing-printer.com/product/replicape/ | http://www.thing-printer.com/product/replicape/] 
+
+|documentation=
+Voir le wiki RepRap [http://reprap.org/wiki/Replicape Replicape]
+}}
+
+
+= Cartes éléctroniques 8 bits produites, testées et supportées par la communauté =
+
+== [[Melzi]] ==
+
+{{electronics|name=Melzi
+|author=[[User:Joem | Joem]]
+|status=active
+
+|description=
+Melzi est une carte tout-en-un à bas coût pour les RepRap et autres équipement CNC. Elle fonctionne sur une carte clone Sanguino utilisant ATMEGA644P ou ATMEGA1284P. Ses quatres axes sont alimentés par les drivers d'incrémentation de Pololu à pins compatibles.
+
+|features=
+* License=[[GPL V2]]
+* Drivers d'incrémentation Pololu embarqués.
+* Basé sur l'ATmega.
+* Jusqu'à 1/16 micropas.
+
+
+|firmware=
+* [https://github.com/reprappro/Marlin RepRapPro Marlin]
+* [https://github.com/ambrop72/aprinter Aprinter]
+
+|obtain=
+* [http://www.emakershop.com/browse/listing?l=425 RepRapPro]
+
+|documentation=
+[http://reprap.org/wiki/Melzi Melzi]
+}}
+
+== [[PiBot for Repetier Motherboard]] ==
+{{electronics|name=PiBot pour carte mère Repetier
+|author=[[User:panxinlong7373 | panxinlong7373]]
+|status=active depuis Juillet, 2013
+
+|description=
+Conçue pour [[Repetier-Firmware | Repetier]] et [[PiBot-box]] .
+* Elle offre une solution façile pour convertir votre machine CNC en imprimante 3D.
+* Utilisation façile pour les entousiastes du DIY, et façilite le développement secondaire.
+* Plus de support de têtes d'extrudeur et plus de types de machines supportées.
+* Similaire à l'hôte ordinateur et vous pouvez façilement vous débrouiller en branchant quelques cables.
+
+|features=
+
+* Kit de développement de la PiBot-Box supporté. Offre un ensemble de solutions à vos parties éléctroniques. Facilite l'utilisation et la transplantation.
+* Terminal IDC & HT-396 préssé à froid, ça veut dire que ces liaisons anti branchement sont très pratiques, sures et rapides.
+* Détrompeurs pour l'assignement des fiches pins sur le dessus de la carte. Il est plus pratique de faire des changements ou de faire vos propres assigenements.
+* Autorisation officielle d'ajouter les terms Repetier sur les cartes. Supporte toutes les fonctions de [[Repetier-Host|l'hôte Repetier]] et du [[Repetier-Firmware|firmware Repetier]].
+* Compatible avec tous les pins de l'Arduino Mega 2560 et de l'Arduino ADK
+* C'est flexible! Capable de fournir les moteurs et les organes de chauffe avec différents voltage.
+* Le lit chauffant avec une source indépendante d'alimentation et une sécurité d'autorécupération. Avec une solution à deux MOSFET paralelles qui peuvent diriger un lit chauffant plus puissant (fonction optionnelle: vous pouvez utilisez le MOSFET soudé seul).
+* C'est abordable! Ces PCBs sont façils à acheter ou à faire avec [[PiBot]], RepRap, machine CNC ou à etch DIY.
+* Caloduc à radiateur, compatible avec des corps de chauffe plus puissants.
+* [[PiBot for Repetier Motherboard|Carte mère PiBot pour Repetier]] et [[PiBot TB6600 Stepper Driver|driver d'incrementation Pibot TB6600]] sont des solutions discrètes.
+* Cpu: ATmega2560, ATmega 1280 (Atmel Corp.)
+* Driver d'incrémentation 4x à 6x TB6600, échangeable, jusqu'à 4.5A en sortie et 45v en entrée, avec micropas ajustable, utilise un port IDC-24pin, finition propre et antistatique.
+* Connecteur usb
+* Intégration matériel du ventilateur, trois extrudeurs, du lit chauffant, de 4 senseurs de temperature, 6 [[PiBot Endstop|butées PiBot]].
+* Port d'expension IDC20pins, inclue: carte SD, clés, écran LCD (lcd 1602 ou lcd 2004), boutton reset.
+* Carte fille pour extrudeur additionnel, senseur de température, ventillateur, bus 12C pour périphérique.
+* Pins d'extration libres pour tout autre usage
+* Alimentation simple, utilise le fichier [[File:LM317 for PiBot.pdf]] 3 terminaux ajustables de régulation, solution pour alimentation 5v. donc l'entrée peut aller jusqu'à 40v.
+* Tous les composants sont sous lisence [http://creativecommons.org/licenses/by-nc-sa/3.0/ CC BY-NC-SA 3.0 ].
+
+|firmware=
+* [[List of Firmware#Repetier | Repetier]] (le plus récent est recommandé)
+* [[List of Firmware#PiBot for Repetier | PiBot for Repetier]] (recommandé pour les débutants)
+* [[List of Firmware#Marlin | Marlin]] (recommandé pour les utilisateurs confirmés)
+
+|obtain=
+Voir [http://www.pibot.com PiBot hardware] et [[PiBot_for_Repetier_Motherboard#How to Build |Comment DIY une PiBot pour Repetier]].
+
+|documentation=
+Les détails sont sur la page [http://www.pibot.com|PiBot].  Vous pouvez télécharger les designs et le shémas sur [[PiBot_for_Repetier_Motherboard|PiBot for Repetier motherboard]].  Vous pouvez aussi les télécharger en tappant la ligne:
+ PiBot download URL http://pibot.com/download.htms|https://pibot.com/download.htms
+}}
+
+== [[RAMPS]] ==
+
+{{electronics|name=RAMPS
+|author=[[User:johnnyr | johnnyr]]
+|status=active
+|description=Arduino MEGA based modular RepRap electronics.
+Arduino à base MEGA avec composant éléctroniques pour RepRap modulaires. RAMPS est devenu la plus populaire et la plus utilisée des cartes éléctroniques pour RepRap depuis 2012 jusqu'à aujourd'hui (fevrier 2015). Il partage le concept du circuit (driver d'incrémentation, thermistor, Mosfets, etc.) avec bien d'autres circuits. Notez également que le prix à la fois de RAMPS et d'Arduino Mega 2560, ainsi que les drivers Polopu, ont été revus à la baisse grâce aux manufacturiers de copycat
+made in china (attention: la qualité des pièce de ces clones peuvent beaucoup varier d'un vendeur à un autre et même à l'intérieur d'un lot d'un même vendeur).
+
+|features=
+* License=[[GPL]]
+* Construit sur une base stable d'Arduino.
+* Modulaire - plus façile à réparer.
+* Basé sur l'AT mega
+* Micropas jusqu'à 1/32 (en utilsant des cartes à base de driver DRV8825).
+* Résist d'attaque (gravure) jusqu'à la v1.3, v1.4 est optimisé pour le smd.
+
+|firmware=
+* [[Repetier-Firmware]]
+* [[Marlin]]
+* [[Sprinter]]
+* [[Teacup]]
+* [https://github.com/ambrop72/aprinter Aprinter]
+
+|obtain=
+Voir [[RAMPS#How_to_get_it | RAMPS "Comment l'obtenir"]].
+
+|documentation=
+[[Arduino_Mega_Pololu_Shield | RAMPS]] 
+
+}}
+
+== [[Sanguinololu]] ==
+
+{{electronics|name=Sanguinololu
+|author=[[User:Joem | Joem]]
+|status=active
+
+|description=
+Sanguinololu est une carte tout en un d'entrée de gamme de chez Pololu Electronics pour RepRap et periphériques CNC. Elle embarque un clone de Sanguino utilisant un ATMEGA64P bien qu'un ATMEGA1284 y soit aisemment substituable. Ses quatre axes sont dirigés par un driver d'incrementation Pololu à pins compatibles.
+
+|features=
+* License=[[GPL]]
+* Driver de moteur interchangable Pololu.
+* Basé sur l'ATmega.
+* Jusqu'à 1/16 en micropas.
+
+|firmware=
+* List des Firmware
+
+|obtain=
+Voir [[Sanguinololu#Where_to_get_it.3F.21 | Sanguinololu's "Comment l'obtenir"]] 
+
+|documentation=
+[http://reprap.org/wiki/Sanguinololu Sanguinololu]
+}}
+
+== [[SAV_MKI]] ==
+
+{{electronics|name=SAV MKI
+|author=[[User:FMalpartida | fm]]
+|status=active
+
+|description=
+La SAV MKl est une solution abordable et tout en un de [[Pololu Electronics|Pololu]] pour équiper les imprimante 3D. Cette carte pour imprimante 3D à été conçue en dans toutes les contribution géniales et le feedback apporté par groupe [[Proyecto_Clone_Wars|RepRap CloneWars]] en Espagne.
+
+Elle améliore le set éléctronique précédent en ajoutant des Mosfets d'alimentation, au niveau logique, qui sont mieux dimentionnés; Le support de la carte SD; Ainsi qu'une régulation embarquée du 3.3V pour connecter des périphériques 3.3V comme le bluetooth, mais aussi afin d'améliorer la fiabilité du lien USB et de réduire le coût en supprimant la puce FTDI UART. La SAV Mkl est dérivé de la Teensylu et son circuit intégré, un développement du  circuit AT90USB1286 basé lui sur Sanguinololu. L'Atmel AT90USB1286 MCU possède l'usb graçce à une puce intégrée au circuit, enlevant le besoin de l'entrée FTDI UART (usb en serial). L'USB embarqué signifie que vous obtiendrez un temps plus court pour: l'upload du firmware, les communications, le transfert du gcode et réduira le temps mis pour le transfert de l'hôte à la carte microSD embarquée. L'AT90USB se conecte à n'importe quel débit baud sans qu'il n'y ai besoin de configurer, et fonctionne virtuellement sans erreures/pauses de communication.
+
+|features=
+* License=[[CC-BY-SA]]
+* FETs des Hotend et lit chauffant bien dimmenssionnés de tel sorte qu'un prise en charge de 15A est possible sans prévoir de radiateur.
+* Connexion d'interface native USB HighSpeed allant jusqu'à 12 Mbps donc il n'y a pas d elag lors de vos impressions.
+* Controlleur embarqué de ventillation 12V pour vos ventilos de plateau ou le refroidissement de votre hotend.
+* Lecteur de carte SD autonome pour l'impression autonome.
+* Interface pour Dongle bluetooth adaptée à ses niveaux logiques pour les opération wireless (le dongle n'est pas compris, testé avec HC-05 et HC-06)
+* Bus d'expenssion pour connecter un clavier ou un LCD. Le [[SAV_3D_LCD|SAV 3D LCD]] est son compagnon typique par ailleurs
+* Support pour 4 drivers de moteur incrémentiel compatibles Pololu standards.
+* Micropas jusqu'à 1/32 avec le driver DRV8825.
+* CPU: AT90USB1286 (Atmel Corp.)
+* Hardware intégré pour un ventilateur et 2 sorties dédiées 12V
+* Port d'extention pour module LCD: [[SAV_3D_LCD|SAV 3D LCD]]
+
+|firmware=
+* Marlin (téléchargement recommandé depuis la page wiki de SAV Mkl - [[SAV_MKI]])
+
+|obtain=
+Voir [[SAV_MKI#Where_to_get_one | SAV MkI "Où en obtenir une"]] 
+
+|documentation=
+[http://reprap.org/wiki/SAV_MKI SAV MKI]
+}}
+
+
+= Dérivées de RAMPS (8 bits) =
+ 
+== [[Megatronics]] ==
+
+{{electronics|name=Megatronics
+|author=[[User:brupje | Brupje]]
+|status=active
+|description=
+Electronique RepRap compatible Arduino.
+
+|features=
+* License=[[GPL]]
+* Solution simple carte, +/- 12x12cm
+* Puissant Atmega 2560 embarqué
+* Plein de caractéristiques standards à bord, incluant la carte SD et le support du thermocouple.
+* Compatible avec le programme standard d'Arduino.
+* Solution peu chère car c'est une seule carte.
+* Façilement extensible avec un LCD et un clavier!
+
+|firmware=
+* Marlin
+
+|obtain=
+See [[Megatronics_1.0#Where_to_get_it | Megatronics "Comment l'obtenir"]].
+
+|documentation=
+[[Megatronics_1.0]]
+
+}}
+
+== [[BAM&DICE]] ==
+
+{{electronics|name=BAM&DICE
+|author=[[User:domonoky| Domonoky]]
+|status=active
+|description=
+Electronique RepRap compatible Arduino Mega
+
+|features=
+* License=[[GPL /Cern OHL]]
+* Taille: +/- 6x10 cm
+* Socle Arduino Mega
+* Cinq ports d'extention pour drivers d'incrémentation DICE ou autre.
+* Compatible au programme standard pour Arduino
+* Drivers d'incrémentation très efficaces dispo. Jusqu'à 5A et un micropas de 256x en fonction du DICE choisi.
+* Facilement extensible avec un LCD, un clavier et une carte SD.
+
+|firmware=
+* Marlin
+
+|obtain=
+Voir [http://www.2printbeta.de/Electronics/Controller/BAM-DICE-Arduino-STK-kit::328.html 2PrintBeta]
+
+|documentation=
+[[BAM&DICE]]
+
+}}
+
+== [[BAM%26DICE-DUE]] ==
+
+{{electronics|name=BAM&DICE-DUE
+|author=[[User:domonoky| Domonoky]]
+|status=active
+|description=
+Electronique RepRap compatible Arduino Mega
+
+|features=
+* License=[[GPL /Cern OHL]]
+* Size +- 6x10cm
+* Taille: +/- 6x10 cm
+* Socle Arduino Due - puissance de calcul: 84Mhz 
+* Cinq ports d'extention pour drivers d'incrémentation DICE ou autre.
+* Compatible au programme standard pour Arduino
+* Drivers d'incrémentation très efficaces dispo. Jusqu'à 5A et un micropas de 256x en fonction du DICE choisi.
+* Facilement extensible avec un LCD, un clavier et une carte SD.
+
+|firmware=
+* Marlin
+
+|obtain=
+Voir [http://www.2printbeta.de/Electronics/Controller/BAM-DICE-DUE-kit::396.html 2PrintBeta]
+
+|documentation=
+[[BAM%26DICE-DUE]]
+
+}}
+
+
+
+Il existe deux autres dérivés de RAMPS : 
+* [[RUMBA]]
+* [[Rambo]]
+
+== [[3Drag controller]] ==
+
+{{electronics|name=Controlleur [[3drag]] 
+|author=[[User:Boris Landoni | Boris Landoni]]
+|status=active
+|description=
+Electronique RepRap compatible Arduino Mega
+
+|features=
+* License=[[GPL]]
+* Petit design - la carte fait 110 x 65 mm
+* Puissant Atmega 2560 embarqué.
+* Jusqu'à 4 [[Pololu stepper driver board|drivers d'incrémentation Pololu]] (ou [http://store.open-electronics.org/stepper_driver compatible] pololu) embarqués (extrudeur X,Y,Z)
+* FT232RL embarqué pour la connectivité USB
+* 2 entrées thermistor.
+* 3 N-MOSFETs pour l'extrudeur, le lit chauffant et le ventilateur.
+* Tension selectionnable: 5/12V ou butée mecanique.
+* Extra pins disponibles pour des extensions et le developpement.
+* LED de Communication et LED de driver
+* Composants entierement SMD.
+* Compatible avec le programme Arduino standard.
+* Solution peu chère.
+* Façilement extensible avec un LCD et un clavier.
+
+|firmware=
+* Marlin
+
+|obtain=
+*[http://store.open-electronics.org/3D/3D_electronics open-electronics.org].
+
+|documentation=
+*[[3Drag controller]]
+*[[3drag]]
+
+}}
+
+= Alternatives commerciales  =
+
+== [http://www.facebook.com/AZSMZ AZSMZ Mini (32 bits)] ==
+{{electronics|name=AZSMZ Mini 
+|author=cxandy
+|status=active
+|description=Electronique basé sur l'intégration d'ARM 32 bits, drivers à brancher, compatibilité charmante.
+|features=
+* License: Pas mentionnée sur la carte ni mentionnée sur les documents.
+* Solution simple carte avec drivers à brancher, 104 x 68 mm.
+* 32 bits processeur NPC LPC1768 ARM.
+* Compatible avec les firmwares à base de LPC1768.
+* 5 sockets de drivers pour A4988 (par défaut 1/16 micropas) ou DRV8825 (par défaut 1/32 micropas).
+* 1 Mosfet haute tension pour le contrôle du lit chauffant.
+* 1 Mosfet pour le contrôle du hotend.
+* 1 Mosfet pour le ventilateur.
+* 4 entrées pour les butées et 3 pour les thermistors.
+* Switch d'alimentation super puissant (5v@1A max) à large entrée
+* emplacement de carte microSD embarqué
+* Interface USB exploitant la mémoire de masse et de série
+|firmware=
+* [[Smoothie]] firmware
+|obtain=
+Voir http://www.facebook.com/AZSMZ.
+|documentation=
+http://www.facebook.com/AZSMZ
+}}
+
+== [[CBD-Tech Chitu | CBD-Tech Chitu (32 bits)]] ==
+
+{{electronics|name=Chitu
+|author=Oklok
+|status=active
+|description=
+Electronique RepRap, carte controlleur d'imprimante 3D.
+
+|features=
+* License=[[Closed source]]
+* Solution simple carte avec des modules à ajouter comme le WiFi, module d'alim, usb, lecteur de carte sd etc.
+* Basé sur l'ARM STM32.
+* Plein de caracteristiques standards embarquées, incluant le lecteur de carte SD et un gros écran couleur multitouche.
+* Support de l'extrudeur double.
+
+|firmware=
+* http://3dfilamenta.com/motherboards/290-cbd-chitu-v31-3d-printer-main-board.html
+
+|obtain=
+Voir [http://3dfilamenta.com/motherboards/290-cbd-chitu-v31-3d-printer-main-board.html 3Dfilamenta]
+ou
+Voir [http://trcore.com Tradecore]
+
+|documentation=
+* [http://3dfilamenta.com/motherboards/290-cbd-chitu-v31-3d-printer-main-board.html: Téléchargez le bon package d'instruction, ils sont sur le coté du produit, au fond]
+
+
+}}
+
+== [[R2C2_RepRap_Electronics|R2C2 Electronics (32 bits)]] ==
+{{electronics|name=R2C2
+|author=[http://www.3dprinting-r2c2.com/ bitBOX]
+|status=site dead, no development since 2012
+|description=
+R2C2 est RAPIDE (ARM 32bits tournant à 100MHz!) est la nouvelle vitrine technologique: cutting edge qui porte les imprimantes RepRap à leur vitesse maximum!!! Vous pouvez en lire plus sur la page officielle: [http://www.3dprinting-r2c2.com/?q=content/r2c2-running-reprap-mendel-his-maximum-speed-725mms]!!!
+
+Please read more on the official web page: [http://www.3dprinting-r2c2.com/?q=content/r2c2-documentation www.3DPrinting-R2C2.com]
+
+|features=
+* license=[http://creativecommons.org/licenses/by-nc/2.0/ CC-BY-NC] (You are free: to Share and Remix. Under the following conditions: Attribution and Noncommercial)
+* Carte tout en un, une solution complète pour controller votre imprimante 3D RepRap (peut aussi controller n'importe quelle autre imprimante 3D/lase/broyeur);
+* Plug and print - Vous la recevrez completement assemblée, testée, avec les bonne version de programme et manuels sur carte microSD. Pas besoin de chercher sur le web pour la bonne version!
+* [http://www.3dprinting-r2c2.com/?q=content/r2c2-running-reprap-mendel-his-maximum-speed-725mms Impression haute vitesse] et haute qualité grace à la technologie cutting edge 32 bits sur microcontrolleur ARM tournant à 100 MHz avec controlleur USB intégré rapide;
+* Support du [http://reprap.org/wiki/Heated_Bed lit chauffant];
+* Carte Micro SD pour impression unique (pas besoin d'être connecté à un ordinateur pour imprimer) et pour garder les configurations de cartes sous forme de fichiers texte rédigés en langage humain.
+* Buzzer pour alerter l'utilisateur des différents état du process d'impression 3D, comme la fin de la chauffe, le debut et la fin de l'impression, etc;
+* Bootloader USB marchant comme avec une mémoire de masse (fonctionne sous linux, windows et macos) - Vous aurez juste besoin de copier/coller les nouveaux firmwares à la carte comme si c'était une clé USB.
+* Un support d'extention pour supporter d'autres fonctionnalités comme un second extrudeur pour le support de materiaux, ou le support [http://wiki.makerbot.com/forum/t-283490 d'un laser pour fraiser/couper le papier/bois/ABS/PLA etc}];
+* Entrée 12/24 Volts. A 24v les pertes de tension dans les cables sont atténuées, produisant une chauffe plus rapide et par là un debut plus rapide des impressions;
+* Tous les firmwares ont étés développés avec des outils OpenSource: ARM GCC, ARM GDB? programme/debuggeur OpenOCD JTAG et Eclipse. Nous avons l'intention de continuer à developper le firmware et les modules d'extention pour l'ajout de nouvelles caractéristiques. Nous envisageons le R2C2 comme devenant "l'Arduino" du monde RepRap.
+* Open Source: les fichiers sources du PCB de R2C2 , schémas et firmware sont disponibles sur le compte Github R2C2 et donc chaque utilisateur peut en profiter et améliorer/adapter/hacker R2C2 pour ses propres buts.
+
+|firmware=
+Le firmware R2C2 est un mix su célébre GRBL et du firmware Teacup. Les derniers fichiers binaires stables du firmware peuvent être téléchargés [https://github.com/bitboxelectronics/R2C2_Firmware/tree/master/stable_bins içi] et sont prêt pour le flash par le bootloader USB du R2C2.
+
+Les source du firmware R2C2 sont sur [https://github.com/bitboxelectronics/R2C2_Firmware R2C2 Firmware Github].
+
+|obtain=
+Les kits complets pour imprimantes 3D RepRap faciles et rapides à installer R2C2 sont [http://shop.3dprinting-r2c2.com/ içi].
+
+|documentation=
+Documentation, support et boutique de l'électronique R2C2 sur le site officiel: [http://www.3dprinting-r2c2.com/?q=content/r2c2-documentation www.3DPrinting-R2C2.com]
+* Voir [http://www.3dprinting-r2c2.com/?q=content/development la page de développement] pour savoir comment récuperer les fichiers sources (le lien donné içi pour les sources firmwares est mort, essayez le répertoire parent à  https://github.com/bitboxelectronics/ ) 
+
+}}
+
+== [[CN Controls | CN Controls (8/32 bits)]] ==
+{{electronics|name=CN Controls
+|author=[http://www.cartesio3d.com/ MaukCC]
+|status=active as of November, 2013
+|description= Socle Arduino Mega et Due pour machine CNC.
+Interface utilisateur graphique avec LCD, encodeur et bouttons hardware Toolcontrolleurs.
+
+|features=
+* license=[http://creativecommons.org/licenses/by-nc-sa/4.0/ CC BY-NC-SA 4.0] with waiver.
+
+La CN Controls est une carte mère générique pour tout type de machine CNC.
+
+Il s'agit d'un socle Arduino compatible MEGA ou Due, alimenté en 24V DC.
+
+Les seuls composants actifs sont 5 FET et un lecteur de carte SD normal (pas une de ces peste microSD)
+
+* 2 FET pour 1 sortie de commutation 24V/10A (lit chauffant)
+* 3 FET pour 3 sorties PWM séparées de 24V/2A
+
+Toutes les autres sorties sont gérées par des nappes plates, ce qui minimise le temps d'assemblage:
+
+* 4 sorties pour les outils (extrudeur, broyeur, fraise, pince...)
+* 1 sortie pour moteur xyz (pour les drivers, voir [http://mauk.cc/webshop/electronics/stepper-driver/STK672-080-stepper-driver-high-power drivers d'incrementation]
+* 1 entrée XYZ remise à zéro
+* 1 sortie [http://mauk.cc/webshop/electronics/UI-user-interface/user-interface interface utilisateur]
+* 1 entrée/sortie divers (12C/serie/templitchauf/tempambiant/pause/Z-home)
+
+Tout les outils sont controllées localement par nos toolcontrolleurs.
+
+Les sorties: "Disponibilté, direction et micropas" de l'outil peuvent être permuttés en tâches paralleles pour un traitement de masse de l'impression
+
+|firmware=
+Le firmware pour la CN contrôle est Marlin.
+
+|obtain=
+Vous pouvez obtenir la CN contrôle à: [http://www.cartesio3d.com MaukCC]
+
+|documentation=
+Tout le support et la documentation à: [http://www.cartesio3d.com MaukCC]
+
+}}
+
+== [[Generation 6 Electronics|Generation 6 (8 bits)]] ==
+{{electronics|name=Generation 6
+|author=[[User:Camiel | Camiel]]
+|status=stale as of Oct 2010(?) but still for sale
+|description=
+La Gen6 n'appartient aux cartes GenX que par le nom. C'est une carte simple avec le cpu et les puces du drivers dessus.
+
+|features=
+* license: ?? (un obscur "open souced" pour une carte mère, de plus impossible à fabriquer pour un particulier)
+* Elle a une connexion USB standard (USB A>cable B requis).
+* Elle utilise un micropas de 1/8 pour des opérations plus douces et tranquilles.
+* Elle est moins chère que par exemple la version MakerBot de l'électronique RepRap de 3° génération. (generation 3).
+* Elle utilise des petites prises standards molex pour les moteurs, corps de chauffe, et les optos.
+* Le pcb des optos sont intégrés, vous n'avez donc besoin que des optos sur les cables avec connecteurs Molex 5 tous.
+
+|firmware=
+* [[List of Firmware#Marlin|Marlin]]
+* Une version modifié de [[List of Firmware#FiveD|FiveD]]
+* [[List of Firmware#Sprinter|Sprinter]]
+
+|obtain=
+Achetez à partir de http://www.3dacessorieshub.com/, http://www.reprap-usa.com/, http://www.makemendel.com et http://www.mendel-parts.com bien qu'il semble que mendel-parts.com n'ai plus de stock depuis juin 2010
+
+|documentation=
+Elle semble presque être une carte propriétaire. S'il existe un développement actif sur cette carte je ne peux le trouver. tout développement semble s'être arreté en Octobre 2010.
+
+La documentation est sur la [[Generation 6 Electronics]] page . Les seuls schémas disponibles semblent être dans le fichier zip [[Generation 6 Electronics#Files|içi]].
+
+Içi se trouve des liens vers des .zip contenant les firmwares modifiés:
+* [[Generation 6 Electronics#Files|FiveD]].  
+* [http://www.reprap-usa.com/download/Marlin093_RepRapUSA.zip Marlin (reprap-usa.com)].  
+* [http://www.reprap-usa.com/download/SprinterGen6.zip Sprinter (reprap-usa.com)]
+Il ne semble pas qu'il y ai une BdD ou un dépot pour les schémas ou la documentation.
+
+Parce que la carte utilise des puces pour drivers [http://www.ti.com/product/drv8811 texas instruments DRV8811] plutot que les plus courants [http://www.allegromicro.com/en/Products/Part_Numbers/4983/ Allegro A4983] (Pololu), vous devez utiliser des versions modifiées des firmwares le plus populaires. Ce fait, en combinaison avec la faible disponibilité des sources, ne conviennent pas trop à la communauté des utilisateurs de DIY.
+}}
+
+== [[Generation 4 Electronics|Generation 4 (8 bits)]] ==
+{{electronics|name=Generation 4
+|author=[[Makerbot]]
+|status=active
+|description=
+Cette carte a été utilisé pour les [[Makerbot]]. elles consistent en un socle Arduino Mega (aka  "la carte mère") et quelques autres pour les drivers d'incrémentation. 
+|features=
+* License: ??
+* Supporte jusqu'à 5 moteurs de pas (XYZ + A/B)
+* Se connecte par USB
+* Support optionnel de l'interface LCD
+* Support complet des butées
+* Mosfet haute tension pour gérer le lit chauffant et la les extrudeurs chauffants.
+* Support du thermocouple pour des mesure précises de la température
+* Précision de positionnement X,Y de 0.02mm (20 microns ou 0.0008")
+* Vitesse de déplacement maximum XY jusqu'à 5000mm/minute (grossièrement 200 IPM)
+* Précision de positionnement Z de 0.005 (5 microns ou 0.0002")
+* Vitesse de déplacement maximum Z jusqu'à 1000mm/minute (grossierement 40 IPM)
+
+|firmware=
+* Aucunes certitudes
+|obtain=
+En vente sur le website Makerbot a http://store.makerbot.com/electronics/assembled-electronics.html
+|documentation=
+GROSSE NOTE: Les jours pour les liens ci dessous sont comptés. MakerBot va surement les abattre rapidement car ils sont devenus propriétaires. Je n'ai aucune idée de la façon dont les designs ci dessous ont été mis sous license mais si ça a été sous license GPL-like, ils devraient produire des liens pour ces changement quelque part.
+
+Gen4 eléctronics comprend au moins 5 circuits séparés: le socle Arduino (carte mère), 3 carte pour les drivers et 1 pour l'extrudeur. Pour des informations détaillées et le code source, voir les liens suivants:
+
+* [http://wiki.makerbot.com/thingomatic-doc:makerbot-motherboard-2-4 motherboard v2.4] ou [[Makerbot Motherboard 2.4]]
+* [http://wiki.makerbot.com/thingomatic-doc:extruder-controller-3-6 extruder controller v3.6] ou [[Extruder controller v3.6]]
+* [http://wiki.makerbot.com/thingomatic-doc:stepper-driver-3-3 stepper driver v3.3] ou [[Stepper driver v3.3]]
+* [http://wiki.makerbot.com/thingomatic-doc:mechanical-endstop-1-2 mechanical endstop v1.2] ou [[Mechanical endstop v1.2]]
+
+}}
+
+== Lecture avancée ==
+
+Si vous avez quelques connaissance en électronique et voulez nous aider à faire de meilleurs cartes, montrez vos idées à [[Vaporware Electronics]], [[FuturePlans]], [[FutureToolIdeas]], [[FirmwareWishList]], [[Alternative Electronics]], [[ideas to place]]
+
+[[Category:Electronics| ]]
+[[Category:Electronics development| ]]
+[[Category:RepRap machines]]
+[[Category:How to make Mendel]]

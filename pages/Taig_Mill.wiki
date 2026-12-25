@@ -1,0 +1,30 @@
+=Taig=
+The Taig mill is a medium-heavy duty benchtop mill, heavier and stronger the sherline mill, and we highly recommend its use for RepRaps more than any other mill. While the formal documentation is a little sparse, there is an excellent community of users online which are actually more useful than a dedicated customer support engineer.
+
+==Home Page==
+http://www.taigtools.com/
+==Community==
+http://groups.yahoo.com/group/taigtools/
+
+[http://forums.reprap.org/search.php?0,search=taig,page=1,match_type=ALL,match_dates=730,match_forum=ALL RepRap forums: recent mentions of Taig]
+
+==Suppliers==
+http://www.taigtools.com/dealers.html
+
+==Recommended==
+*CNC-Ready model
+2018CR-ER (Price: USD$999.00)
+
+==Max Traversal Speed==
+
+==Mendel Vertex Print Speed==
+
+==The Taig works well as a Repstrap.==
+
+The Taig works well as a [[EMCRepRap]].
+
+Axes controlled by [[EMC2]] using the 4th axis to drive a Mendel pinch wheel stepper extruder. Chinese micro stepping drives. Standard Mendel electronics running the heater only. Skeinforge used to generate 5D G code. The only issue is the axis maximum speeds are much slower than a Mendel but more than adequate  for building Mendel parts.
+--[[User:IanEagland]]
+
+[[Category:RepStrap]]
+[[Category:MillStrap]]

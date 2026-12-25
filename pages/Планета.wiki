@@ -1,0 +1,60 @@
+{{Languages|Планета}}
+{{Development
+|name = Планета
+|status = Concept
+|image = Планета.png
+|description = На стадии разработки
+|license = [[CC-BY-NC-SA]]
+|author = Mell2010
+|reprap = SCARA
+|categories = [[:Category:Concept developments|В разработке]],[[:Category:3D_printers|3д принтеры]],[[:Category:Categories/ru|Категории]]
+|url = http://reprap-planeta.tk
+
+}}
+
+{{notice2|
+By author|
+Development is the developer of the Russian-speaking, the original on the Russian page. Please make your way to fill the page in their own language}}
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">[http://forums.reprap.org/feed.php?2,510314 Форум/Новостная лента]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?2,510314,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+== Введение ==
+
+Вся характеристика пишется исходя из предположений, не проверена на практике, а там как Бог даст).
+
+=== Достоинства ===
+
+-возможность печатать на 360 градусов
+-большая область печати
+
+=== Недостатки ===
+
+-имеет слепую зону в центре области печати
+
+== Фотографии ==
+
+Пока только концепт, фото еще нету.
+
+== Файлы и детали ==
+
+На стадии разработки, появятся позже.
+
+== Сборка ==
+
+На стадии разработки, инструкции появятся позже.
+
+== Ссылки ==
+
+[http://forums.reprap.org/read.php?2,510314 Обсуждение принтера "Планета"]

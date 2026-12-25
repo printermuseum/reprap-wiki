@@ -1,0 +1,29 @@
+{{Languages|Printanator}}
+
+{{RepRapNavigation|name=Printanator}}
+
+{{Development
+|name = Printanator
+|status = working
+|image = Printanator.png
+|description = Printanator is a new design by OpenHardwarecoza.
+|license = [[CC-BY-NC]]
+|author = peter6960 (design),
+|reprap = Printanator
+|categories =
+{{tag|Extruders}},
+{{tag|Prusa Development}},
+{{tag|Hot End}},
+{{tag|dual extruder}},
+{{tag|Prusa Mendel}}
+|url = [https://wiki.openhardware.co.za]
+}}
+==Introduction==
+The Printanator is a Dual Nozzle 3D Printer nozzle with the following features:
+* All Metal
+* 40x40mm Square Insulator - a drastic improvement on the traditional round insulators on all other hotend designs.  Allows easy fitment of a Fan or a Peltier cooler to allow for a good thermal break
+
+==Design Drawings==
+[[file:Printanator.png]]
+
+[[file:Printanor.png]]

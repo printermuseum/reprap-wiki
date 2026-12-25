@@ -1,0 +1,230 @@
+[[File:5.png]]
+
+
+== Eventorbot! Open source 3D printer. ==
+
+The Mission and challenge behind Eventorbot, was to build a rigid, low cost 3d printer. Using less parts, easy to assemble, and is capable to self replicate most of its parts. It is 100% open source project, and all plans are available for anyone interested. Since 80% of the Eventorbots parts are printable. Once you build your first machine, you can make it even more affordable for friends, family, or the community. With the single solid steel frame, it eliminates 40% of parts and cost that other 3d printers uses for a housing and structure.
+Making it easier and more affordable for anyone to own a 3d Printer ("Lets just start printing our own stuff").
+ 
+The unit is supposed to resemble a robotic arm with hydraulic tubes. It was designed for prints to be less affected by vibrations. With the 1 solid frame, any vibrations of any axis will cause the other axis to move with it. For example: If the X axis causes a slight vibration/1mm movement to the right, the Z and Y axis will also move that 1mm to the right. This will result in a better print as everything will remain squared. 
+
+
+
+For more images and updates like [http://www.facebook.com/pages/Eventorbot/111169638934671 our Facebook page]
+
+
+
+==Specifications==
+*Printed Parts: 37
+*Non-Printed Parts: 2.5" square steel frame (16 gauge/1.5mm/.0598" thick, cost: less then $20.00)
+*Printing Size: 152 x 152 x 152 (mm)
+*Material Cost: $300-$500 (DIY)
+*Costs: $799 (assembled)
+*Precision: .1mm-.5mm nozzle
+
+
+http://www.thingiverse.com/thing:28915#
+
+http://www.rascomras.com/doc/128/eventorbot-reprap-completa.html
+
+Direct download v1.0 Plans: [[File:Blue print.skp]]
+
+
+
+[[File:Eventorbot reprap 1.jpg]]
+
+
+<gallery widths=200px perrow=4 caption="Images of an Eventorbot">
+
+File:Eventorbot reprap 2.jpg
+File:Eventorbot reprap 3.jpg
+File:Eventorbot reprap 4.jpg
+File:Eventorbot reprap 5.jpg
+File:Eventorbot reprap 6.jpg
+File:Eventorbot reprap 7.jpg
+File:Eventorbot reprap 8.jpg
+</gallery>
+
+== '''Video clips''' ==
+[http://www.youtube.com/watch?v=qZsJAchkd6A&feature=plcp 360 Degree Rotating View of an Eventorbot]
+
+[http://www.youtube.com/watch?v=AUZKqjrOeSU&feature=plcp One of Eventorbots first ever test prints]
+
+=== '''Assembly Tutorials''' ===
+
+[http://www.youtube.com/watch?v=XgLoQZsGVb4 1st tutorial, Metal frame]
+
+[http://www.youtube.com/watch?v=evpfwuurSG0&feature=plcp Assembly of Eventorbot. X axis tutorial part 1]
+
+[http://www.youtube.com/watch?v=BKUsRDj9D6s&feature=plcp Assembly of Eventorbot. X axis tutorial part 2]
+
+[http://www.youtube.com/watch?v=TSqShwyFCtg&feature=plcp Assembly of Eventorbot. Z axis tutorial part 3]
+
+[http://www.youtube.com/watch?v=-Hn966fX_pQ&feature=plcp Assembly of Eventorbot. Z axis tutorial part 4]
+
+[http://www.youtube.com/watch?v=Udy_GOt7I3Y&feature=plcp Assembly of Eventorbot. Extruder tutorial part 5]
+
+[http://www.youtube.com/watch?v=JRFLkUnXfQE&feature=plcp Assembly of Eventorbot. Y axis tutorial part 6]
+
+[http://www.youtube.com/watch?v=h4mqcd6UmM0&feature=plcp Assembly of Eventorbot. Y axis tutorial part 7]
+
+[http://www.youtube.com/watch?v=m-9c5vNKFvY&feature=plcp Assembly of Eventorbot. Y axis tutorial part 8]
+
+== '''Frame Construction''' ==
+
+Unlike other 3D printers the Eventorbots frame needs welding. All of the metal components can be produced from 4' long, 2 1/2" metal square tube
+
+=== '''Engineering Drawings''' ===
+
+The plans for the one piece metal frame
+
+[[File:Frame v1,2 Large.jpg|900px]]
+
+=== '''Access Hole''' ===
+
+After you have finished the frame and have welded the corners together, you will also have to cut a 2.5" x 2.5" square on top of the frame. This will allow for the insertion of components into the frame. The optional corner caps will cover this hole if used.
+
+[[File:Last_frame_cut_display_medium.jpg‎|400px]]
+
+== '''Parts list''' ==
+Required quantities are shown in brackets at the beginning of each line
+
+=== '''Hardware''' ===
+
+*(1) 4' long, 2 1/2" metal square tube [http://www.thingiverse.com/download:85781 Diagram]
+
+*(3) Nema 17 stepper motor (at least 3 kg-cm 4 Wire) [http://eventorbot.com/pics/3%20kg-cm%204%20Wire%20NEMA%2017%20Stepper%20Motor.pdf Specs for current motors used]
+
+*(1) Geared stepper motor for extruder. (model: PG35L-048)
+
+*(12) 8mm linear bearings, model: LM8UU. [http://eventorbot.com/pics/LM8UU.jpg Pic]
+
+*(4) 8mm ball bearing, model: 608Z. [http://eventorbot.com/pics/608Z.jpg Pic]
+
+*(1) 9 1/2" long 5/16 threaded rod (for Z axis). Note: Most likely you will have some leftover after your 9 1/2" cut, use that piece to cut a 13mm long piece for [http://eventorbot.com/pics/rod%20for%20extruder%20bearing.jpg this]
+
+*(6) 10.5" long 8mm rod. [http://eventorbot.com/pics/8mm%20linear%20rod.jpg Pic]
+
+*(1) Coupler 5mm to 8mm. [http://eventorbot.com/pics/5mm-8mm%20coupler.jpg Pic]
+
+*(1) Set of printed plastic parts (stl files listed on thingiverse.com)
+
+*(optional) 1 set of printed decorative end caps (stl files listed on thingiverse.com)
+
+*(1) Set of screws. [http://eventorbot.com/hardware.htm  List]
+
+*(1) Sanguinololu 1.3a mother board with ramps. Ramps to be compatible to steppers. [http://eventorbot.com/pics/Sanguinololu%20board.jpg Pic]
+
+*(1) MK7 drive gear (gear to drive the filament)[http://eventorbot.com/pics/mk7_drive_gear.jpg Pic]
+
+*(1) 4 foot of XL timing belt. [http://eventorbot.com/pics/XL%20schematic.pdf PDF]
+
+*(4) Push button momentary end stop switches. [http://eventorbot.com/pics/Push%20button%20momentary%20switch.JPG Pic]
+
+*(1) Bed. Aluminum or pexi-glass 8.5" x 11", ~1/8" thick [http://eventorbot.com/pics/bed%20diagram.skp Diagram]
+
+*(4) Springs for bed
+
+*(8) Rubber feet (bore holes need to be able to allow 10-32 screws) [http://eventorbot.com/pics/rubber%20feet.jpg Pic]
+
+*(1) Roll of 1/4" black poly tubing. Cut to: (1)14" for hothead wires, (1)20" for filament feeder, (1)12" for bed to mother board tray connection [http://eventorbot.com/pics/hose.jpg Pic]
+
+*(6) Air pneumatic tube 6mm push in connector fittings. (Total Size 21mm x 12mm/ 0.82" x 0.47"(L*W) Thread Diameter 9mm/ 0.354) [http://eventorbot.com/pics/hose%20connector.jpg Pic]
+
+*(1) 5.5 mm x 2.1mm DC power jack socket female panel mount connector [http://eventorbot.com/pics/DC%20Power%20Jack.jpg Pic]
+
+*(1) Laptop charger 12 volt DC at least 5 amp (13 amp is using hotbed) [http://eventorbot.com/pics/power%20supply.jpg Pic]
+
+*(1) Hot end assembly: [http://eventorbot.com/files/Diagram%20for%20hotend.zip Diagram] [http://www.youtube.com/watch?v=ahse-027CR4&feature=plcp Video]
+
+===''' Printable plastic parts '''===
+
+*(2) [http://www.thingiverse.com/download:85931 bed A p1 P-022]
+
+*(2) [http://www.thingiverse.com/download:85932 bed A p2 P-023]
+
+*(1) [http://www.thingiverse.com/download:85921 bed carriage p1 P-012]
+
+*(1) [http://www.thingiverse.com/download:85922 bed carriage p2 P-013]
+
+*(1) [http://www.thingiverse.com/download:85924 bed carriage p2 P-015]
+
+*(1) [http://www.thingiverse.com/download:85936 bed carriage p3 P-014]
+
+*(1) [http://www.thingiverse.com/download:85929 bed p1 P-020]
+
+*(1) [http://www.thingiverse.com/download:85930 bed p2 P-021]
+
+*(1) [http://www.thingiverse.com/download:85911 extruder housing P-002]
+
+*(2) [http://www.thingiverse.com/download:85917 footing 1 P-009]
+
+*(4) [http://www.thingiverse.com/download:85918 footing 2 P-010]
+
+*(1) [http://www.thingiverse.com/download:85912  mother board tray P-003]
+
+*(3) [http://www.thingiverse.com/download:85913 motor mount P-005]
+
+*(2) [http://www.thingiverse.com/download:85914 pulley gear P-006]
+
+*(2) [http://www.thingiverse.com/download:85925 rod support p1 P-016]
+
+*(2) [http://www.thingiverse.com/download:85926 rod support p2 P-017]
+
+*(1) [http://www.thingiverse.com/download:85919 spool holder P-011]
+
+*(1) [http://www.thingiverse.com/download:85920 spool holder 2 P-011]
+
+*(1) [http://www.thingiverse.com/download:85915 X carriage P-007]
+
+*(1) [http://www.thingiverse.com/download:85916 X carriage part 2 P-008]
+
+*(1) [http://www.thingiverse.com/download:85927 Z carriage p1 P-018]
+
+*(1) [http://www.thingiverse.com/download:85928 z carriage p2 P-019]
+
+
+===='''Optional Decorative caps'''====
+
+*(2) [http://www.thingiverse.com/download:85933 corner cap P-001]
+
+*(2) [http://www.thingiverse.com/download:85934 end cap P-004]
+
+
+==='''Locations for screws'''===
+
+File: "Hardware.skp" shows the locations of all the screws. Please use the free google sketchup software, to zoom and view in 3D. http://www.thingiverse.com/download:86011
+
+=='''Upgrades'''==
+===''' Dual Extrusion '''===
+
+Thanks to one of the Kickstarter backers: Kyle Kronyak.  A PCB has been created to allow for dual extrusion called [[SLUM]] (Sanguinololu Upgrade Module). 
+
+
+Either Kyle or I will have it available to purchase assembled:
+
+
+== '''Forum''' ==
+Since the lauch of the project a forum has been set up, for help and more information: 
+
+http://eventorbot.com/forum/index.php
+
+
+== '''Eventorbots siblings'''  ==
+==='''Richard Taylor'''===
+
+Very nice alterations.
+
+*Add printed geared extruder to take a NEMA17 stepper.
+
+*Add fan to bottom end cap.
+
+*Make a hot end mount with aluminium L section and printed parts (for J-Head).
+
+*Use $2 plastic shelf mounts from IKEA for feet! (Great idea!)
+
+[http://www2.artaylor.co.uk/eventorbot.html View images]
+
+[http://www.artaylor.co.uk/eventorbot/Blue_print.skp Download blue print]
+
+[[Category:Eventorbot| ]]

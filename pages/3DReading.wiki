@@ -1,0 +1,36 @@
+'''3DReading''' is the first step in the processing done by the [[Reprap host software]].
+
+The 3DReading step reads a source file representing some [[3D object]].
+Such a file can be created by a person using practically any CAD system, such as the ones listed at [[Useful Software Packages#2D and 3D CAD software]].
+
+= 3D object formats =
+
+
+There is a standard format for describing 3D objects that is used by every rapid prototyping system, including RepRap.<br/>
+It is called the [[STL]] format (see the [[Wikipedia: STL (file format)]] Wikipedia article).<br/>
+STL is short for [http://en.wikipedia.org/wiki/Stereolithography STereoLithography], which was the first RP technology.<br/>
+Unfortunately STL files have almost no internal structure, being little more than a list of triangles in space that cover the object to be built.
+
+Note that RepRap knows nothing of STL files other than making calls to org.j3d.loaders.stl, which returns a
+[http://download.java.net/media/java3d/javadoc/1.3.2/javax/media/j3d/BranchGroup.html Java3D BranchGroup].  It is this that RepRap uses internally as its initial store of 3D information.  That means that any file format that Java3D can read into a <nolink>BranchGroup</nolink> can be used by RepRap, just by adding a reader call to org.reprap.gui.STLObject.
+
+We are working on a general file format to represent multi-material objects.  For details see our page on the [[MultipleMaterialsFiles|Multiple Material File Format]].
+
+
+= Reading in 3D objects =
+
+There is a standard Java3D function to read STL files ([http://code.j3d.org/javadoc/overview-summary.html org.j3d.loaders.stl]) and to return them as Java3D objects.<br/>
+This is used by the RepRap class [http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/reprap/host/src/org/reprap/gui/STLObject.java?view=markup org.reprap.gui.STLObject], which 
+#loads STL files given a path to them,
+#attaches attributes to them so that each is made from a known material with which the RepRap machine builds, and
+#allows them to be rotated and translated in space so that they can be placed anywhere in the build area.
+
+After 3D objects have been read they are passed to [[ZSlicing|ZSlicing]].
+
+= links =
+
+* [http://code.j3d.org/javadoc/overview-summary.html org.j3d.loaders.stl]
+* [http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/reprap/host/src/org/reprap/gui/STLObject.java?view=markup SVN org.reprap.gui.STLObject]
+* [[File Formats]]
+
+[[Category:Reprap host software]]

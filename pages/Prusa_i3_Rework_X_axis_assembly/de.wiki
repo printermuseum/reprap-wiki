@@ -1,0 +1,96 @@
+{{Languages}}
+
+{{Prusa_i3_Rework_Sommaire_EN}}
+ __FORCETOC__
+== X-Achsen Führung und X-Achsen Motormontage ==
+
+Benötigte Teile :
+
+* X-Achs Führung
+* X-Achs Schrittmotor
+* 1x 624 Kugellager
+* 4x LM8UU Linearlager
+* 1x Endstopper
+
+* 2x M5 Mutter
+* 1x M4x20 mm Schraube
+* 1x M4 Mutter
+* 2x M3x14 mm Schraube
+* 2x M3 Mutter
+
+
+'''Schritt 1'''
+Bohren sie mit einem 8 mm Bohrer, die in der Zeichnung grün markierten Bereiche der X-Achsen Führung und X-Achs Motorhalterung, ein Loch. Achten sie darauf, dass sie nicht tiefer als 20 mm in die X-Achs Motorhalterung bohren. Bohren sie langsam und vorsichtig.
+
+[[Image:Contre-percage-X.JPG|center|thumb|500px|Bohrung der X-Achs Führung und -Motorhalterung]]
+
+'''Schritt 2'''
+
+Drücken sie je zwei LM8UU Linearlager in die X-Achs Führung und den X-Achs Motorhalterung. Die Lager können mit der Hand eingeführt werden, bei Bedarf kann auch ein Gummihammer verwendet werden. Dosieren sie ihre Kraft vorsichtig, denken sie daran es handelt sich hier um Plastikteile.
+
+[[Image:Insertion-LM8UU-X.JPG|center|thumb|500px|Einabu der LM8UU Linearlager]]
+
+'''Schritt 3'''
+
+Bauen sie ein 624 Kugellager (das kleinste Lager) zwischen die X-Achs Führungen und befestigen sie das Lager mit einer M4x20 mm Schraube.
+
+Sie müssen die Schraube in das Platikteil eindrücken und mit einer M4 Mutter vorsichtig anziehen. Bei zu hoher Kraft bricht das Plastikteil.
+
+[[Image:X-END-IDLER-624.jpg|center|thumb|200px|Einabu des 624 Kugellagers in in die X-Achs Führung.]]
+
+'''Schritt 4'''
+
+Stecken sie zwei M5 Mutern in ihre Markierungen. Dies erreichen sie, indem sie eine M5x300 mm Gewindestange vom anderen Ende einführen. Wenn sie die Mutter mit einem Feuerzeug oder Lötkolben erhitzen, bekommen sie die Mutter passgenau in die Öffnung. Gehen sie bei dieser Verfahrensweise vorsichtig vor.
+
+[[Image:Assemblage-Ecrou-M5-X.JPG|center|thumb|500px|Einbau der M5 Mutter]]
+
+'''Schritt 5'''
+
+Fixieren sie einen der Endstopper auf der X-Achs Führung mit zwei M3x14 mm Schrauben und zwei M3 Muttern.
+
+[[Image:X-END-IDLER-Endstop.jpg|center|thumb|220px|Montage des X-Achs Endstoppers.]]
+
+== X-Achs Führung ==
+
+[[Image:X-Carrage-2.jpg|right|thumb|220px|Einabu der LM8UU Linearführungen in den X-Achs Wagen.]]
+
+Benötigte Teile :
+
+* X-Achs Lagergehäuse
+* 4x LM8UU Linearlager
+* Kabelbinder
+
+Stecken sie vier LM8UU Linearlager in die X-Achs Führung und fixieren sie diese mit acht Kabelbindern. Achten sie darauf, dass sie den Kopf des Kabelbinders auf die Auflagenseite stecken.
+
+== X-Achs Montage ==
+
+[[Image:Assemblage-final-X.JPG|left|thumb|400px|X-Achs Montage.]]
+
+'''Schritt 1'''
+
+Drücken sie zwei glatte Ø8x370 mm Stäbe durch die X-Achs Motorhalterung. Falls notwendig können sie einen Gummihammer verwenden. Die Länge der Stäbe sollte ungefähr 345 mm betragen.
+
+
+
+
+
+'''Schritt 2'''
+
+Führen sie die Stäbe vorsichtig durch das X-Achs Lagergehäuse. 
+
+
+
+
+
+
+
+
+
+'''Schritt 3'''
+
+Montieren sie die X-Achs Führung und justieren sie den Achsabstand auf ca. 362 mm.
+
+
+Das Lagergehäuse sollte sich auf den Stäben leicht bewegen lassen.
+
+[[Category:Prusa i3 Rework]]

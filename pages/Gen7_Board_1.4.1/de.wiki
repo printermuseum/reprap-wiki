@@ -1,0 +1,729 @@
+{{languages}}
+{{Gen7Board/de}}
+
+{{Development
+|name = Generation 7 Electronics Board
+|status = working
+|image = Gen7 Board 1.4.1.jpeg
+|description = Generation 7 Electronics
+|license = [http://creativecommons.org/licenses/by-nc-sa/3.0/ Creative Commons BY-NC-SA 3.0]
+|author = Traumflug
+|categories = [[:Category:Mendel_Development|Mendel Development]]
+[[Category:Mendel_Development]]
+|cadModel = [http://github.com/Traumflug/Generation_7_Electronics GitHub]
+|url = (none)
+}}
+
+=Woher bekomme ich...=
+
+[[File: Gen7 Board 1.4.1 Layout.png | thumb | right | Vorschau Layout]]
+[[Image:Gen7Board 1.4 isolation milled PCB.jpeg | thumb | right | Platine nach dem Isolationsfräsen.]]
+[[Image:Gen7Board 1.4 etched photo-resist PCB.jpg|thumb|right| Geätzte Platine]]
+
+Folgende Shops unterstützen Gen7:
+
+* [http://reprap-diy.com RepRap DIY] &nbsp; ([[User:Traumflug | Traumflug]]'s outlet )
+* [http://paoparts.com Paoparts]
+* [http://reprap-france.com eMotion Tech]
+
+Es gibt die Platine einzeln, als Kit oder nur die Bauteile.
+
+====... die Platine?====
+
+Der Gedanke von Gen7 ist, dass jeder seine Platine selbst und mit einfachen Mittel herstellen kann. Man kann diese konventionell ätzen oder mit seinem RepRap und speziellem Werkzeug fräsen.
+Näheres ist [[Generation_7_Electronics#PCB_Manufacturing | auf der Hauptseite beschrieben]].
+
+Wer die Platine kommerziell anbieten möchte, soll sich direkt an den Autor wenden [[email removed] Traumflug].
+
+====... die Komponenten?====
+
+Wenn die Komponenten nicht im Kit bezogen wurden, lohnt sich ein Blick in die [[#Bauteile | Bauteilliste]].
+
+=Bauteile=
+
+zu beachten:
+
+* Die Pololu Schrittmotortreiber verfügen schon über Stiftleisten. Diese muss man nicht zusätzlich kaufen.
+* Die Platine benötigt zur Einstellung des "Microsteppings" bis zu acht Jumper.
+* 1/4&nbsp;W Widerstände sind nicht verkehrt, auch wenn die Bezeichnungen im Layout 1/8&nbsp;W lautet.
+* Die Pololus können mit einer Spannung bis zu 35&nbsp;V arbeiten. Die Elkos sollte hierfür ausgelegt sein.
+* Vergessen Sie nicht, dass die Kabel auch an das Board angeschlossen werden müssen. Hierfür sind Stecker und gegebenenfalls Crimpkontakte nötig.
+
+==Elektronische Bauteile==
+
+Die Liste ist nach Aufbaureihenfolge geordnet.
+
+{| class="wikitable"
+|-
+! Name
+! Stück
+! Bezeichnung
+! colspan="6" | Verkäufer
+! Bemerkungen
+|-
+! 0.6&nbsp;mm Draht
+| align="right" | 50 cm
+|
+| [http://www.reichelt.de/?ARTICLE=18069 Reichelt]
+| [http://www.voelkner.de/products/71745/Kupferlackdraht-1x0-6-40m-versilbert.html Völkner]
+|
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=C2004B-100-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/Alpha-Wire/3051-1-BK005/?qs=sGAEpiMZZMtW9UaYX5J1tGpfXzFfqoKXP%252b4I3z6GjHU%3d Mouser]
+| für die Drahtbrücken
+|-
+! 10 Ohm Widerstand
+| align="right" | 2
+| R11, R12
+| [http://www.reichelt.de/?ARTICLE=1335 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/p/products/0131019/ RS]
+|
+|
+|
+|-
+! 560 Ohm Widerstand
+| align="right" | 2
+| R14, R22
+| [http://www.reichelt.de/?ARTICLE=1446 Reichelt]
+| [http://www.voelkner.de/products/30424/Kohleschichtwiderstand-0-25W-5-560r-Bf-0207.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=9339590 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=7077644 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=CF14JT560RCT-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/KOA-Speer/MF1-4LCT52R561J/?qs=sGAEpiMZZMtlubZbdhIBIBiU%2fdU%2f2aMBAT%2f85DdqM3U%3d Mouser]
+|
+|-
+! 1 kOhm Widerstand
+| align="right" | 6
+| R2, R6, R8, R10, R16, R18
+| [http://www.reichelt.de/?ARTICLE=1315 Reichelt]
+| [http://www.voelkner.de/products/30427/Kohleschichtwiderstand-0-25W-5-1k-Bf-0207.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=9339051 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=7077666 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=CF14JT1K00CT-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/KOA-Speer/MF1-4LCT52R102J/?qs=sGAEpiMZZMtlubZbdhIBID0wPG5x1SmoxjraoEVRm%252bI%3d Mouser]
+|
+|-
+! 4,7 kOhm Widerstand
+| align="right" | 2
+| RT1, RT2 
+| [http://www.reichelt.de/?ARTICLE=1425 Reichelt]
+| [http://www.voelkner.de/products/30435/Kohleschichtwiderstand-0-25W-5-4k7-Bf-0207.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=9339540 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=7077726 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=CF14JT4K70CT-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/KOA-Speer/MF1-4LCT52R472J/?qs=sGAEpiMZZMtlubZbdhIBIBiU%2fdU%2f2aMBnhLxd2hwVB4%3d Mouser]
+|
+|-
+! 10 kOhm Widerstand
+| align="right" | 1
+| R30
+| [http://www.reichelt.de/?ARTICLE=1338 Reichelt]
+| [http://www.voelkner.de/products/30439/Kohleschichtwiderstand-0-25W-5-10k-Bf-0207.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=1692465 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=7077745 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=CF14JT10K0CT-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/KOA-Speer/MF1-4LCT52R103J/?qs=sGAEpiMZZMtlubZbdhIBID0wPG5x1Smo7s1vIxRENeo%3d Mouser]
+|
+|-
+! Diode 1N4004
+| align="right" | 2
+| D1, D2
+| [http://www.reichelt.de/?ARTICLE=1726 Reichelt]
+| [http://www.voelkner.de/products/25904/Diode-1n4004-400v-1a.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=9565027 Farnell]
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=1N4004DICT-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/Vishay-Semiconductors/1N4004-E3-54/?qs=sGAEpiMZZMtEwUVCuofpuFOn%252bHIvCcyB6OioqsTJAaU%3d Mouser]
+|
+|-
+! 10 µH Spule
+| align="right" | 1
+| L1 
+| [http://www.reichelt.de/?ARTICLE=18192 Reichelt]
+| [http://www.voelkner.de/products/33534/Hf-Induktivitaet-100-h-Smcc-101j-02.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=1800111 Farnell]
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=M8146TB-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/Fastron/SMCC-N-101K-00/?qs=sGAEpiMZZMueR%252blcXtRMwTF%2fyJ2D16pKTneVmYTFiCg%3d Mouser]
+|
+|-
+! 16 MHz / 20 Mhz Quarz
+| align="right" | 1
+| U6 
+| [http://www.reichelt.de/?ARTICLE=32853 Reichelt]
+| [http://www.voelkner.de/products/24861/Quarz-20.000MHz-Hc49-4h30-50-40-18pf-Atf.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=1611779 Farnell]
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=887-1023-ND Digi-Key]
+| [http://www.mouser.com/Search/ProductDetail.aspx?qs=65dIHZNch5tdetNmTbdTNw%3d%3d Mouser]
+|
+|-
+! Reset Taster
+| align="right" | 1
+| RESET 
+| [http://www.reichelt.de/?ARTICLE=27892 Reichelt]
+| [http://www.voelkner.de/products/55632/Tastschalter-Fsm2jh.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=1555981 Farnell]
+| [http://de.rs-online.com/web/p/tastschalter/7581922/ RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=450-1650-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/CK-Components/PTS645SL50-LFS/?qs=sGAEpiMZZMsgGjVA3toVBBpDTNTTW0j3qvz2MTOiS3o%3d Mouser]
+|
+|-
+! Kerkos 0.1µF
+| align="right" | 12
+| C5, C8, C9, C10, C11, C12, C13, C14, C16, C17, C18, C19 
+| [http://www.reichelt.de/?ARTICLE=9265 Reichelt]
+| [http://www.voelkner.de/products/35059/Kondensator-0-1-F-Kdpu-2-54mm.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=9411887 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=2509674900 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=BC1160TR-ND Digi-Key]
+| [http://ca.mouser.com/ProductDetail/Vishay-BC-Components/K104Z15Y5VF5TL2/?qs=sGAEpiMZZMuAYrNc52CMZAyje9dnS1DFG7IHkjrvn4g%3d Mouser]
+|
+|-
+! LED 3&nbsp;mm grün
+| align="right" | 3
+| LED2, LED5, +5V
+| [http://www.reichelt.de/?ARTICLE=6829 Reichelt]
+| [http://www.voelkner.de/products/28131/LED-3mm-Gruen-40mcd-60-Kingbright.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=1461635 Farnell]
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=P607-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/Kingbright/WP34GD/?qs=sGAEpiMZZMs4quMj8r4lmtFxTR1CCxt9q9dPZNJDO1k%3d Mouser]
+|
+|-
+! LED 3&nbsp;mm gelb
+| align="right" | 1
+| Standby
+| [http://www.reichelt.de/?ARTICLE=6830 Reichelt]
+| [http://www.voelkner.de/products/28146/LED-3mm-Gelb-250mcd-60-Kingbright.html Völkner]
+| [http://de.farnell.com/spc-technology/mv5374c/led-t-1-gelb/dp/1611364 Farnell]
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=67-1116-ND Digi-key]
+| [http://www.mouser.com/ProductDetail/Lite-On/LTL-4251N/?qs=sGAEpiMZZMs4quMj8r4lmmTVlWg2gQ9fX98eg7qY2L0%3d Mouser]
+|
+|-
+! Kerko 22&nbsp;pF
+| align="right" | 2
+| C3, C4 
+| [http://www.reichelt.de/?ARTICLE=9281 Reichelt]
+| [http://www.voelkner.de/products/35206/Keramischer-Kondensator-22-Pf.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=9411674 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=2509259100 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=BC1034TR-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/Vishay-BC-Components/K220J15C0GF53L2/?qs=sGAEpiMZZMsh%252b1woXyUXjzGlsfIYJIFq7reT2VSJP%252bY%3d Mouser]
+|
+|-
+! Elko 10&nbsp;uF
+| align="right" | 2
+| CT1, CT2
+| [http://www.reichelt.de/?ARTICLE=23716 Reichelt]
+| [http://www.voelkner.de/products/54434/Elko-radial-Cd110pt-85-10F-35V.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=1236669 Farnell]
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=493-1849-ND Digi-key]
+| [http://www.mouser.com/ProductDetail/Nichicon/UVR1V100MDD1TA/?qs=sGAEpiMZZMtZ1n0r9vR22afkwEr%252bqyzvYXm7KEO4quM%3d Mouser]
+|
+|-
+! Elko 100&nbsp;uF
+| align="right" | 4
+| C1, C2, C6, C7
+| [http://www.reichelt.de/?ARTICLE=15103 Reichelt]
+| [http://www.voelkner.de/products/34639/Elko-radial-Cd110pt-85-100F-35V.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=9451285 Farnell]
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=P10294-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/Nichicon/UVR1V101MED1TA/?qs=sGAEpiMZZMtZ1n0r9vR22XqtLh5sbTzGqwdaoWUIjWs%3d Mouser]
+|
+|-
+! Stiftleisten 2-reihig
+| align="right" | 4 Paar
+| J2/J3, J5/J6, J8/J9, J11/J12
+| [http://www.reichelt.de/?ARTICLE=19488 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=2518216 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=S2012E-36-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/FCI/68021-410HLF/?qs=sGAEpiMZZMtsLRyDR9nM1%252bmbmmVUI0dAJcPi2AFfzEI%3d Mouser]
+| auf 2x2 kürzen
+|-
+! Stiftleiste (ein Paar)
+| align="right" | 2
+| J13, J14
+| [http://www.reichelt.de/?ARTICLE=19504 Reichelt]
+| [http://www.voelkner.de/products/144921/Stiftleiste-1x36-polig-vergoldet-Rm-2-54.html Völkner]
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=2518301 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=S2012E-36-ND Digi-Key]
+| [http://ca.mouser.com/ProductDetail/FCI/68021-410HLF/?qs=sGAEpiMZZMtsLRyDR9nM1%252bmbmmVUI0dAJcPi2AFfzEI%3d Mouser]
+| auf 2 kürzen
+|-
+! Jumper
+| align="right" | 9
+|
+| [http://www.reichelt.de/?ARTICLE=9019 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6705017 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=S9001-ND Digi-Key]
+| [http://www.mouser.com/Search/ProductDetail.aspx?qs=RC2ne4458II9DHSpi4%252b6Xw%3d%3d Mouser]
+|
+|-
+! ICSP
+| align="right" | 1
+| CONN6
+| [http://www.reichelt.de/?ARTICLE=19488 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=2518216 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=S2012E-36-ND Digi-Key]
+| [http://de.mouser.com/ProductDetail/FCI/78548-406HLF/?qs=sGAEpiMZZMtsLRyDR9nM14Vjyw4ze%252bjtWY7pANs9kFQ%3d Mouser]
+| alternativ können auch 2-reihige Stiftleisten verwendet werden.
+|-
+! Pololu Buchsenleisten
+| align="right" | 8 or 4
+| U2, U3, U4, U5 
+| [http://www.reichelt.de/?ARTICLE=119917 Reichelt]
+| [http://www.voelkner.de/products/144917/Buchsenleiste-1x20-vergoldet-Rm-2-54.html Völkner]
+|
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=S7006-ND Digi-Key]
+| [http://de.mouser.com/ProductDetail/3M-Electronic-Solutions-Division/929850-01-08-RB/?qs=sGAEpiMZZMtsLRyDR9nM1xk5n4HpAW44t%2fn3TzUZR%252bY%3d Mouser]
+| auf 8 kürzen
+|-
+! Sockel für ATmega
+| align="right" | 1
+| U1
+| [http://www.reichelt.de/?ARTICLE=8224 Reichelt]
+| [http://www.voelkner.de/products/29838/IC-Fassung-40-polig.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=4285669 Farnell]
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=3M5471-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/FCI/DILB40P-223TLF/?qs=dNsYR%2fH0PyPZ7Cx3x%252bXI2w%3d%3d Mouser]
+|
+|-
+! ATmega 1284P-PU
+| align="right" | 1
+|
+| [http://www.reichelt.de/index.html?ARTICLE=112738 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/p/products/7193932/ RS]
+|
+| [http://de.mouser.com/ProductDetail/Atmel/ATMEGA1284P-PU/?qs=K8BHR703ZXhm9eu3oaOLPZcUMbiBTz4d Mouser]
+|
+|-
+! Alternativ: ATmega 644-20PU (oder 644P-20PU)
+| align="right" | 1
+|
+| [http://www.reichelt.de/?ARTICLE=68173 Reichelt]
+|
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=1288340 Farnell]
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=ATMEGA644-20PU-ND Digi-Key]
+| [http://ca.mouser.com/ProductDetail/Atmel/ATmega644-20PU/?qs=8jWQYweyg6OtmZV4EMC1iQ%3d%3d Mouser]
+|
+|-
+! MOSFET IRFZ 44N
+| align="right" | 1
+| Q1
+| [http://www.reichelt.de/?ARTICLE=8820 Reichelt]
+| [http://www.voelkner.de/products/26195/Transistor-Hexfet-Irfz44n-To-220-Ir.html Völkner]
+| [http://de.farnell.com/international-rectifier/irfz44npbf/mosfet-n-55v-41a-to-220/dp/8650225 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=5409777 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=IRFZ44NPBF-ND Digi-Key]
+| [http://ca.mouser.com/ProductDetail/Fairchild-Semiconductor/HUF75329P3/?qs=sGAEpiMZZMvECErq9cesgMp%2fMKzoj09DV86yXDHPzSQ%3d Mouser]
+|
+|-
+! MOSFET IRLB 8743
+| align="right" | 1
+| Q2
+| [http://www.reichelt.de/?ARTICLE=90380 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/p/products/7259325/ RS]
+|
+| [http://de.mouser.com/ProductDetail/International-Rectifier/IRLB8743PBF/?qs=9%252bKlkBgLFf0SI%252bgMkWN%2fsMIlhC1ATvGCun7mMhjGa5Q%3d Mouser]
+|
+|}
+
+==Stecker und Buchsen==
+
+{| class="wikitable"
+! Name
+! Stück
+! Bezeichnung
+! colspan="6" | Verkäufer
+! Bemerkungen
+|-
+! Molex KK100 2-polig
+| align="right" | 2
+| TEMP_EXT, TEMP_BED
+| [http://www.reichelt.de/?ARTICLE=14907 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795583 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=22-23-2021 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/22-23-2021/?qs=ILqg114nvd4YKlRlbo3yMg%3d%3d Mouser]
+|
+|-
+! Stecker für obige
+| align="right" | 2
+|
+| [http://www.reichelt.de/?ARTICLE=14857 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795284 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=22-01-2027 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/22-01-2027/?qs=mrPiglD9aYJKMlTxBWhA%2fg%3d%3d Mouser]
+|
+|-
+! Crimp-Kontakte für obige
+| align="right" | 4
+|
+| [http://www.reichelt.de/?ARTICLE=14861 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6702266 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=WM2303-ND DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/08-50-0134/?qs=jcz9%252beLWjlgPU98U6bZhqg%3d%3d Mouser]
+|
+|-
+! Molex KK100 3-polig
+| align="right" | 3
+| X_MIN, Y_MIN, Z_MIN
+| [http://www.reichelt.de/?ARTICLE=14462 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795587 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=22-23-203 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/22-23-2031/?qs=sGAEpiMZZMtsLRyDR9nM13kGx0WjOXXXRwi0qcovNz4%3d Mouser]
+| Reichelt PSS sind voll kompatibel
+|-
+! Stecker für obige
+| align="right" | 3
+|
+| [http://www.reichelt.de/?ARTICLE=14858 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795375 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=22-01-3037 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/22-01-3037/?qs=cRUT3GdJqnw5IA1z0J2xqA%3d%3d Mouser]
+|
+|-
+! Crimp-Kontakt für obige
+| align="right" | 9
+|
+| [http://www.reichelt.de/?ARTICLE=14861 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6702266 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=WM2303-ND DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/08-50-0134/?qs=jcz9%252beLWjlgPU98U6bZhqg%3d%3d Mouser]
+| die Gleichen wie für TEMP_EXT, TEMP_BED, siehe unten
+|-
+! Molex KK100 4-polig
+| align="right" | 4
+| X_MOT, Y_MOT, Z_MOT, E_MOT
+| [http://www.reichelt.de/?ARTICLE=696 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/p/header-leiterplattenbuchsen/6795596/ RS]
+|
+| [http://www.mouser.com/Search/ProductDetail.aspx?R=26-48-1025virtualkey53810000virtualkey538-26-48-1025 Mouser]
+|
+|-
+! Buchsen für obige
+| align="right" | 4
+|
+| [http://www.reichelt.de/?ARTICLE=694 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/p/einzeldraht-gehaeuse/6795388/ RS]
+|
+| [http://www.mouser.com/ProductDetail/Molex/22-01-3047/?qs=%2fha2pyFadujVoN8fcIRqZuaRgtnpZIWW4sxgbwFiYNg%3d Mouser]
+|
+|-
+! Crimp-Kontakte für obige
+| align="right" | 16
+|
+| [http://www.reichelt.de/?ARTICLE=14861 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6702266 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=WM2303-ND DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/08-50-0134/?qs=jcz9%252beLWjlgPU98U6bZhqg%3d%3d Mouser]
+|
+|-
+! Molex KK100 6-polig
+| align="right" | 1
+| SERIAL
+| [http://www.reichelt.de/?ARTICLE=14462 Reichelt, 2 x 3-pole]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795593 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=22-23-2061 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/22-23-2061/?qs=ILqg114nvd6YkpLBwrcQsQ%3d%3d Mouser]
+| alternatively, use the same as for Jumper 2&nbsp;Pin
+|-
+! Optional: Cable Header for the above
+| align="right" | 1
+|
+|
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795391 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=22-01-3067 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/22-01-3067/?qs=cRUT3GdJqnx%252bQBgba2oxqQ%3d%3d Mouser]
+| only needed if you intend to solder your own USB-to-TTL cable
+|-
+! Optional: Crimp Contact for the above
+| align="right" | 6
+|
+|
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6702266 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=WM2303-ND DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/08-50-0134/?qs=jcz9%252beLWjlgPU98U6bZhqg%3d%3d Mouser]
+| only needed if you intend to solder your own USB-to-TTL cable
+|-
+! Heater Header Molex 26-48-1045 (2-polig)
+| align="right" | 2
+| HEATER_EXT, HEATER_BED
+|
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795622 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=26-48-1025 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/26-48-1025/?qs=Vtbn2VVmZzHbNAFdpV%2fLOg%3d%3d Mouser]
+|
+|-
+! Stecker für obige
+| align="right" | 2
+|
+|
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795149 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=09-50-8021 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/09-50-8021/?qs=LQQHZ4xw2XA5Y%252bRjNNGkVA%3d%3d Mouser]
+|
+|-
+! Crimp-Kontakt für obige
+| align="right" | 4
+|
+|
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6794717 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=WM2303-ND DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/08-50-0134/?qs=jcz9%252beLWjlgPU98U6bZhqg%3d%3d Mouser]
+|
+|-
+! Alternative für Heater Stiftleiste 2-polige Schraubklemmen
+| align="right" | 2
+| HEATER_EXT, HEATER_BED
+| [http://www.reichelt.de/?ARTICLE=36605 Reichelt]
+|
+|
+|
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=A98333-ND DigiKey]
+| [http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/282834-2/?qs=sGAEpiMZZMvZTcaMAxB2AJ%2f79sE4hFAYo1Yb6cyIxXA%3d Mouser]
+|
+|-
+! Laufwerk-Stromstecker
+| align="right" | 2
+| CONN2, CONN3
+| [http://www.reichelt.de/?ARTICLE=14854 Reichelt]
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6704250 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=15-24-4449 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/15-24-4449/?qs=sGAEpiMZZMv1e%252bSDuCWdWLwq%252bkbXkggAeUHohxwXY68%3d Mouser]
+| also see [[DIY 4 pin molex connector]]
+|-
+! ATX24 Stecker
+| align="right" | 1
+| CONN1
+|
+|
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6705697 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=39-29-9242 DigiKey]
+| [http://www.mouser.com/ProductDetail/Molex/39-29-9242/?qs=DQ3LI50eFWbF7ydl4zmhvg%3d%3d Mouser]
+| Molex Mini-Fit 44206-0007. Also known as VAL-U-LOK (20 or 24 Pins).
+|-
+! Kühlkörper für die Pololus
+| align="right" | 4
+|
+| [http://www.reichelt.de/?ARTICLE=113625 Reichelt]
+| [http://www.voelkner.de/products/47981/Akasa-Grafikkarten-Ram-Speicherkuehler.html Völkner]
+|
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=5040744 RS]
+|
+|
+|
+|-
+! Wärmeleitkleber
+| align="right" | 1
+|
+| [http://www.reichelt.de/?ARTICLE=112269 Reichelt Folie]  [http://www.reichelt.de/?ARTICLE=35418 Reichelt Kleber]
+| [http://www.voelkner.de/products/122335/Waermeleit-Klebefolie-Kl90-20x20.html Völkner]
+|
+|
+|
+|
+| 
+|}
+
+==Verschiedenes==
+
+Gen7 verwendet TTL zur seriellen Kommunikation mit dem Host. Selbst bei Computern, die noch einen seriellen Port haben, benötigt man ein USB-TTL-Kabel:
+
+{| class="wikitable"
+! USB-TTL-Kabel
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=768-1029-ND DigiKey]
+| [http://www.mouser.com/Search/ProductDetail.aspx?qs=OMDV80DKjRorBEBwmlJ4Pg%3d%3d Mouser]
+| [http://www.adafruit.com/index.php?main_page=product_info&cPath=19&products_id=70 Adafruit Industries]
+| [http://www.makershed.com/ProductDetails.asp?ProductCode=TTL232R MAKE Store]
+| [http://store.makerbot.com/cables-and-wires/usb-to-ttl-cable.html MakerBot Industries]
+| [http://www.watterott.com/de/TTL-232R-USB-Serial-Converter Watterott]
+|}
+
+Als Alternative gibt es auch kleine Platinen, die diese Aufgabe erledigen:
+
+{| class="wikitable"
+! USB-TTL Breakout Board
+| [http://www.watterott.com/de/FTDI-Basic-Breakout-5V Watterott]
+| [http://www.sparkfun.com/products/9716 Sparkfun]
+|-
+! Kabel
+| [http://www.watterott.com/de/Kabel-USB-A-mini-USB-B-5-pol-18m Watterott]
+|
+|}
+
+Eine weitere Alternative ist der [http://www.ebay.com/itm/USB-TTL-Converter-Module-buildin-in-CP2102-/200393339984?pt=LH_DefaultDomain_0&hash=item2ea85fb450 E'go USB-TTL adapter], siehe hierfür [[#Using_an_E.27go_USB-TTL_adapter | instructions and limitations]].
+
+Zu guter Letzt benötigt man noch die Pololu-Schrittmotortreiber:
+
+{| class="wikitable"
+! [[Pololu stepper driver board]]s
+| [[Pololu stepper driver board]]s
+|-
+! Open Source Alternative
+| [[StepStick]]
+|}
+
+=Bestückung=
+
+* Das Layout sollte beim Bestücken immer Verfügbar sein. Deshalb entweder ausdrucken oder am Monitor zu Rate ziehen
+* Große Flächen brauchen beim Löten mehr Hitze. 
+* Bestückt wird nach Größe der Bauteile. Begonnen wird mit den flachesten (Drahtbrücken, Widerstände). Die großen Teile zum Schluss (MOSFETS, Stecker, Elkos)
+* Die Bestückungsliste ist nach dieser Reihenfolge sortiert und man kann in dieser Reihenfolge bestücken.
+* Die Spule sieht aus wie ein Widerstand. Sie ist ein bisschen dicker und hat drei Ringe (braun-schwarz-braun)
+* Die Buchsenleiten für die Pololus sind selten, deshalb bietet es sich an die nächstgrößeren zu verwenden und abzuschneiden.
+
+'''Achtung!''': Die MOSFETs und der ATmega sollten zur Sicherheit erst nach Überprüfung der  [[#Power_Supply_Checks | Stromversorgung]] eingesetzt werden.
+
+====Bestückung in Bildern====
+
+Mit einem Klick können die Bilder vergrößert werden.
+
+<gallery widths=200px perrow=3>
+File: Gen7 Board 1.4.1 Layout.png | Im Zweifelsfall hilft dieses Layout weiter. Die Bezeichnungen sind mit denen der Bestückungsliste identisch.
+
+File: Gen7 Board 1.4 Assembly 01.jpeg | Für einfacheres Löten sollten zunächst alle Lötstellen vorverzinnt werden.
+
+File: Gen7 Board 1.4 Assembly 02.jpeg | Zu Beginn werden die sieben Drahtbrücken eingelötet. Im Layout sind diese grün gezeichnet (am Resettaster ist keine Brücke).
+
+File: Gen7 Board 1.4 Assembly 03.jpeg | R11 und R12 haben 10&nbsp;&Omega;, somit den Fabcode '''braun-schwarz-schwarz'''.
+
+File: Gen7 Board 1.4 Assembly 04.jpeg | R14 und R22 haben 560&nbsp;&Omega;, somit den Fabcode '''grün-blau-braun'''.
+
+File: Gen7 Board 1.4 Assembly 05.jpeg | R2, R6, R8, R10, R16 und R18 haben 1&nbsp;k&Omega;, somit den Fabcode '''braun-schwarz-rot'''.
+
+File: Gen7 Board 1.4 Assembly 06.jpeg | Für die Thermistoren sind die Widerstände RT1 und RT2 mit 4.7&nbsp;k&Omega;, und '''gelb-violet-rot''' vorgesehen.
+
+File: Gen7 Board 1.4 Assembly 07.jpeg | Der letzte Widerstand ist R30 mit 10&nbsp;k&Omega;, somit den Fabcode '''braun-schwarz-orange'''.
+
+File: Gen7 Board 1.4 Assembly 08.jpeg | D1 und D2 sind Dioden, deshalb muss hier auf die Polarität geachtet werden. Dioden haben einen weißen Ring auf der Seite, die in Richtung der Platinenkante zeigen muss.
+
+File: Gen7 Board 1.4 Assembly 09.jpeg | L1 aieht aus wie ein Widerstand. ist aber eine Spule.
+
+File: Gen7 Board 1.4 Assembly 10.jpeg | U6 ist das Quarz für den ATmega. Quarze sind empfindlich und sollten beim Löten nicht länger als drei Sekunden erhitzt werden.
+
+File: Gen7 Board 1.4 Assembly 11.jpeg | Der Resettaster kann in zwei verschiedenen Richtungen eingebaut werden. Beide funktionieren.
+
+File: Gen7 Board 1.4 Assembly 12.jpeg | Jetzt ist es an der Zeit die Kondensatoren einzulöten. Die Polarität ist unrelevant.
+
+File: Gen7 Board 1.4 Assembly 13.jpeg | LED2, LED5 und die +5V LED sind grün. Für die richtige Polarität ist die Beinlänge zu beachten. Das längere Bein ist +, das in das obere Loch von LED2 und LED5 gehört. Bei der +5V LED ist es das linke. Siehe [[:File:Gen7_Board_1.4.1_Layout.png | Layout]].
+
+File: Gen7 Board 1.4 Assembly 14.jpeg | Ebenso verhält es sich mit der Standby-LED das längere Bein kommt in das obere Loch.
+
+File: Gen7 Board 1.4 Assembly 15.jpeg | C3 und C4 bringen das Quarz zum Schwingen, die Einbaurichtung ist egal.
+
+File: Gen7 Board 1.4 Assembly 16.jpeg | CT1 und CT2 sind Elektrolytkondensatoren (Elkos). Diese haben eine Polarität. Der weiße Streifen markiert - und gehört in das untere Loch.
+
+File: Gen7 Board 1.4 Assembly 17.jpeg | C1, C2, C6 und C7 sind ebenso Elkos. Der Minusstreifen zeigt in Richtung Platinenrand. Siehe [[:File:Gen7_Board_1.4.1_Layout.png | Layout]].
+
+File: Gen7 Board 1.4 Assembly 18.jpeg | Die Pololu Stiftleisten können beliebig verdreht werden. Sie sind nicht untereinander verbunden.
+
+File: Gen7 Board 1.4 Assembly 19.jpeg | In der unteren rechten Ecke sind zwei Stiftpaare. Direkt hinter dem großen Kondensator.
+
+File: Gen7 Board 1.4 Assembly 20.jpeg | Die Einzige Stiftreihe mit drei Paaren ist der ISP-Header zur Programmierung des ATmegas.
+
+File: Gen7 Board 1.4 Assembly 21.jpeg | Um das Aussehen der Platine schonmal in die richtige Richtung zu bringen kommen jetzt die Buchsenleisten für die Pololus dran. Falls es zu schwierig erscheint die Buchsen gerade einzulöten kann auch ein Pololu aufgesteckt und dann gelötet werden.
+
+File: Gen7 Board 1.4 Assembly 22.jpeg | Der Sockel hält sich von selbst in den Löchern. Dieser hat auf eine Markierung in Form einer Kerbe, die nach links zeigen muss. Für ein einfaches Löten werden die Ecken als erstes eingelötet.
+
+File: Gen7 Board 1.4 Assembly 23.jpeg | Die ersten Stecker sind die 2-poligen für die Thermistoren. Die Raste zeigt in Richtung ATmega-Sockel.
+
+File: Gen7 Board 1.4 Assembly 24.jpeg | Die drei 3-poligen Stecker müssen mit der Raste nach rechts zeigen.
+
+File: Gen7 Board 1.4 Assembly 25.jpeg | Die Stecker für die Motoren sind 4-polig. Durch den hohen Motorstrom sollten die Anschlüsse sorgfältig verlötet werden.
+
+File: Gen7 Board 1.4 Assembly 26.jpeg | Der letzte, 6-polige Stecker ist für die serielle Verbindung.
+
+File: Gen7 Board 1.4 Assembly 27.jpeg | Die Platine wird versorgt über die 4-poligen Laufwerkverbinder. Auch diese sollten sauber verlötet werden.
+
+File: Gen7 Board 1.4 Assembly 28.jpeg | Die dritte Stromversorgung ist der 24-polige ATX-Stecker. Die Raste zeigt in die Mitte der Platine.
+
+File: Gen7 Board 1.4 Assembly 29.jpeg | Der letzte Schritt sind die Verbinder für die Heizungen.
+
+File: Gen7 Board 1.4 Assembly 30.jpeg | Die MOSFETS sind ganz bewusst noch nicht eingelötet! Auch die beiden Stiftleisten für Erweiterungen sind noch nicht eingelötet
+</gallery>
+
+=Setup=
+
+Jetzt fehlen nur noch ein paar Schritte.
+
+==Versorgungsoptionen==
+
+[[File:Gen7_v1.4_Power_Options.jpeg | 500px | center]]
+
+====Option 1====
+
+Die Verwendung wird empfohlen! Hierzu wird der ATX24-Stecker und die beiden Laufwerkstecker eingesteckt. Hierzu sind keine Umbauten am Netzteil nötig! Es befindet sich an einem Strang immer mehrere Stecker. Es ist wichtig, dass man immer Stecker von unterschiedlichen Strängen verwendet, da ein Strang höchstens 10A verträgt.
+Das Netzteil wird vom ATmega gesteuert, also nicht wundern, wenn das Netzteil nicht sofort anläuft, sondern im Standby ist.
+
+'''Anmerkung''': Der ATX24-Anschluss ist rückwärtskompatibel und so kann man auch ein Netzteil mit ATX20-Stecker verwenden:
+
+[[File:Gen7_ATX20_in_ATX24.jpeg | 300px | center]]
+ 
+====Option 2====
+
+Diese Möglichkeit ist nur interessant, wenn Sie kein ATX-Netzteil zur Verfügung haben. Hierzu müssen die Laufwerksstecker mit 12V und 5V versorgt werden und der ATX24-Stecker bleibt leer.
+Der Nachteil ist, dass ATmega, Pololus, und Motoren ständig versorgt werden.
+
+==Auswahl der Spannungsquelle==
+
+[[File: Gen7_v1.4_Power_Selection.jpeg | 500px | center]]
+
+In der unteren rechten Ecke befinden sich zwei Jumper, je nach Auswahl werden diese wie folgt belegt.
+
+* ATX20/24: für Option 1
+* Disk Power: für Option 2
+
+'''Wichtig''': Nur einen Jumper belegen!

@@ -1,0 +1,57 @@
+{{Development:Stub}}
+{{Development
+|image = LaserCut_RepRap_V2.0.jpg
+|description = A commercial version of the [[Darwin]] sold as a kit.
+|author = Bits From Bytes
+|reprap = Darwin
+|categories = 
+|url = http://bitsfrombytes.com
+}}
+
+= The Bits From Bytes version of RepRap =
+[[image:BitsFromBytesCartesianRobot-LC-RepRap-V2.0.jpg|thumb]]
+{{merge from | Darwin/BitsFromBytesRepRap}}
+
+
+The RapMan is a proprietary commercial work based on the [[Darwin]] with
+* Different electronics (no PC required, working with gcode-files off an SD-card utilizing an OLED display as user interface) and
+* The rapid prototyped parts replaced by laser cut acrylic parts, and
+* A different extruder (said to be quite reliable)
+* Electronics, CAD files of acrylic parts and the BOM are mostly closed source
+
+It is sold by [http://BitsFromBytes.com Bits From Bytes] as a kit containing '''all''' required parts and assembly instructons.<br/>
+The new RepMan Pro is even sold pre-assembled and ready to run as an offering mostly to technical, educational institutions.
+
+BitsFromBytes have released some versions of their firmware under a Creative Commons license, but they're almost never current. To reduce the dependence on releases at their discretion, an [[RapManFirmwareDevelopment|open source fork of the firmware]] was proposed.
+
+
+
+
+
+
+The Bits From Bytes instructions for assembling their lasercut Darwin bot 
+[http://bitsfrombytes.com/index.php?option=com_content&task=category&sectionid=5&id=16&Itemid=28 are available here].
+Or perhaps [http://www.bitsfrombytes.com/site-search?keys=RapMan there].
+Or maybe [http://cubify.com/legacy/ over there].
+
+
+The Bits From Bytes version of RepRap is available as a lasercut kit from the company Bits From Bytes.  Go to the [http://www.bitsfrombytes.com Bits From Bytes website] for details of how to buy one.
+
+But - as RepRap is a free project - the Bits From Bytes designs are all available for download so you can make your own too.  You can get them from the [http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/reprap/mechanics/bits-from-bytes-designs/ RepRap Subversion Repository here].
+
+== The Bits from Bytes Polymer Extruder ==
+
+Follow [[BitsfromBytesPolymerExtruder|this link]] For details of how to build the Bits from Bytes Polymer Extruder.
+
+== The Bits from Bytes Cartesian Robot ==
+
+Follow the [[Bits From Bytes Cartesian Robot]] link For details of how to build the Bits from Bytes Cartesian Robot.
+
+<br clear="all">
+
+-- Main.AdrianBowyer - 22 Jul 2008
+
+
+[[Category:RapMan]]
+
+[[Category:Cartesian-XY-head]]

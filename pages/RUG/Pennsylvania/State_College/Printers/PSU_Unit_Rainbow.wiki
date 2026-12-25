@@ -1,0 +1,324 @@
+[[File:Photo4.jpg|right|x142px]]
+
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|[[File:PSU_unit_Rainbow.png|frameless|x110px]]
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+|[[RUG/Pennsylvania/State_College/Printers/PSU_Unit_Rainbow | Rainbow]] <includeonly> <!-- PRINTER'S LOGO --> [[File:PSU_unit_Rainbow.png|link=RUG/Pennsylvania/State_College/Printers/PSU_Unit_Rainbow|25px|alt=Black]] </includeonly> 
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|Rainbow
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|.5mm (TBD since the "new" hot end had filament stuck inside)
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+|203C
+<noinclude>
+|-
+|Design: 
+</noinclude>
+<!-- DESIGN -->
+|Open Hybrid Mendel
+<noinclude>
+|-
+|Electronics: 
+</noinclude>
+<!-- ELECTRONICS -->
+|RAMPS
+<noinclude>
+|-
+|Firmware: 
+</noinclude>
+<!-- FIRMWARE -->
+|Marlin
+<noinclude>
+|-
+|Operation Status:
+</noinclude>
+<!-- Operation Status -->
+| [[File:Thumb uo.png|frameless|25px]]
+</onlyinclude>
+|}
+|}
+
+
+=Introduction=
+This is the page for the State College Rep Rap User Group's (SCRUG) Rainbow 3D printer. The printer was developed, assembled, and is currently operated by students in Penn State's Engineering Design 497J course and members of the 3D printing club. Our goal is to continuously tweak the printer until it is ready for distribution and sale to other departments in the University and local schools and businesses.
+
+'''Post-Final Build Update'''
+The rainbow printer has experience some wear and tear since it's completion. It's currently not operational, but is on it's way to printing again very soon. After a year from the start of its construction, a few of the parts needed to be replaced along with all of the electronics. A few of the wires were missing, the bed was warped and needed replaced, the RAMPS and Arduino were replaced, the Y and X axis needed new belts and new motors. This has been my project for the Fall 2013 semester and in the final week of class it has yet to be complete. After struggling though many of these problems, The rainbow printer is very close to being completely rebuilt. In the printer's current state, it requires a few modifications to its electronics and calibration for when it begins printing again. 
+
+=Log=
+
+{|class="wikitable" border="1" style="border-collapse:collapse;
+!Date
+!Modification / Problem
+|-
+
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+|align="center" |12/06/2013 
+|Extruder tip not working. Axis need to be homed.
+|-
+|align="center" |09/04/2013 
+|Changed Z-Axis / Motor Axis holders
+|}
+
+
+
+Fall 2012 Build Members
+[[http://www.reprap.org/wiki/User:Gmm5136 Greg Mann]]
+[[http://www.reprap.org/wiki/User:Asb5165 Alex Blenheim ]]
+[[http://www.reprap.org/wiki/User:Malcat Mallory Guarino]]
+[[http://www.reprap.org/wiki/User:Djg5125 Dan Guy]]
+[[http://www.reprap.org/wiki/User:Atk5083 Alex Kasinec]]
+
+Fall2013 Build Members
+Josh Beacham
+
+Spring 2014 Build Members
+[[http://reprap.org/wiki/User:Vpi5002 Vincent Iachini]]
+[[http://reprap.org/wiki/User:Keevon7 Kevin Moyer]]
+
+This printer is part of the [[http://www.reprap.org/wiki/RUG/Pennsylvania/State_College PSU]] reprap group
+
+= Build Progress =
+This section includes the progress the build team has made on the rainbow printer on a weekly basis.  We hope that this timeline will help other teams with building their printers.
+
+'''Spring 2014 Update'''
+
+Things that have been done:
+
+1. Wired/made hot end
+
+2. Assembled the entire extruder assembly
+
+3. Rewire several motors
+
+4. Reflash the Arduino Board
+
+
+Things that need to be done:
+
+1: Figure out why it will not connect to the computer
+
+2. Possibly reflash the Arduino
+
+3. Organize wires
+
+4. Test and Tune
+
+
+'''Final Update'''
+
+[[File:Photo4.jpg]]
+
+Things that still need to be done:
+
+1.  Finish assembling the extruder
+
+2.  Solder the thermocouple junction onto the electronics board
+
+3.  Connect all wires to the electronics board
+
+4.  Organize the wires so they will not be in the way while printing
+
+5.  Test.  This printer has not been connected to a computer yet
+
+
+
+
+'''Week 15'''
+
+The wires are all crimped and ready to be connected to the RAMPS board. We also hace all of the end switches mounted on the printer as well as their connections made. The extruder has gears and hot tip with the thermocouple installed as well. The electronics have been programmed with the firmware and we are making final adjustments to the machine to put it into final working order. Of course more tweaking is necessary to determine the step size and speed that the motors drive the different axes with the printer interface program. These adjustments are made in the firmware and once all the parameters are in place, the printer will be ready to go.
+
+'''Week 14'''
+
+The electronics have been mounted and the motor wires attached to the board.  The extruder base has been assembled and placed on its track.  We also installed the pulley system for the print bed.
+
+
+'''Week 13'''
+
+[[File:Week13.JPG]]
+
+We have mounted the print bed and have almost all the parts for the extruder printed out.  We have also attached the piece to mount the electronics to.
+
+
+'''Week 12'''
+
+We have almost finished assembling the x-axis carriage and we are waiting on a few parts to finish. We have mounted the z-motors and are ready to mount the x-motor and y-motor as soon as we get the parts needed. After the carriage is finished we hope to print out more parts for the bed of the printer as well as mounting the x-axis carriage.
+
+
+'''Week 10'''
+
+[[File:Photo_(2).jpg‎]]
+
+
+'''Week 8''' 
+
+All of the X axis parts are printed and waiting to be assembled.  Our next task is to install the smooth rods associated with the X axis.  Also, get the printer ready to be mounted with electronics and motors.
+
+
+'''Week 7'''
+
+[[File:update.JPG]]
+[[File:BraidedWires.JPG]]
+
+We have named our printer and built this page on the wiki.  We have assembled the frame and we have various parts for the x-axis printed.  We also have our motors (the top two are mounted) and have braided all the wires on them.  If you don't know how to do a 4-strand braid click [http://home.zonnet.nl/willeke_igkt/tables/simple-4_table.html here]
+
+=Printer Components=
+
+
+Below is a list of all parts that will need to printed for this specific printer, this table can also be found on the [[http://www.reprap.org/wiki/Ohm OHM]] page. Also included in this table is an inventory column to help the group keep track of what needs to be printed.
+
+
+== Frame and Z Axis Parts ==
+In addition to these printed parts you will also need an assortment of threaded rods and smooth rods. More information on how to build the OHM can be found at this [[http://www.reprap.org/wiki/Ohm/How_to_build_an_OHM Link]]!
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" | File-Name
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Diagram
+! scope="col" |Part Progress
+|-
+| 6 || Camiel_frame_vertex_6off || [http://www.thingiverse.com/thing:4173 Alternative part by Camiel] || [[File:Camiel_frame_vertex_7off.JPG|100px]]  || Printing Complete
+|-
+| 2 || z-prusa-motor-mount_2off ||  || [[File:Pm-z-motor.jpg|100px]]  || Printing Complete
+|-
+| 2 || z-bar-top-clamp_2off ||  || [[File:Z-bar-top-clamp_2off.JPG|100px]]  || Printing Complete
+|-
+| 4 || prusa_bar-clamp_2off ||  || [[file:Pm-bar-clamp.jpg|100px]]  || Printing Complete
+|-
+| 8 || y-bar-clamp_8off ||  || [[File:Y-bar-clamp_4off.JPG|100px]]  || Printing Complete
+|-
+| 1 || y-idler-bracket_1off ||  || [[File:Y-idler-bracket_1off.JPG|100px]]  || Printing Complete
+|-
+| 1 || y-motor-bracket_1off_mod3-15 || Modified by PSU Reprap Collective || [[File:Y-motor-bracket_1off_mod3-15.JPG|100px]]  || Printing Complete
+|-
+|}
+
+== Y Carriage Parts ==
+In addition to these printed parts you will need a print bed. They can be thin aluminum or in our case a strong clear plastic that gives the printer a sharp look.
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" | File-Name
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Diagram
+! scope="col" |Part Progress
+|-
+| 4 || bed-spring_4off ||  || [[File:Bed-spring_4off.JPG|100px]] || Printing Complete
+|-
+| 1 || OpenY_8mm Belt Harness_1off || [[OpenY | Open Y]] by [[User:Buback | Buback]], modified by PSU Reprap Collective || [[File:8mm_Belt_Harness_1off.JPG|100px]] || Printing Complete
+|-
+| 2 || OpenY_8mm Crossbar Mount_2off || [[OpenY | Open Y]] by [[User:Buback | Buback]] || [[File:8mm_Crossbar_Mount_2off.JPG|100px]] || Printing Complete
+|-
+| 2 || OpenY_Arm 90 - 180_2off || [[OpenY | Open Y]] by [[User:Buback | Buback]] || [[File:Arm_90_-_180.JPG|100px]] || Printing Complete
+|-
+| 1 || OpenY_arm45 || [[OpenY | Open Y]] by [[User:Buback | Buback]] || [[File:Arm_210.JPG|100px]] || Printing Complete
+|-
+| 2 || OpenY_Undercarriage_Bracket_1off || [[OpenY | Open Y]] by [[User:Buback | Buback]] || [[File:OpenY_Undercarriage_Bracket.JPG|100px]] || Printing Complete
+|-
+|}
+
+== X Axis Parts ==
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" | File-Name
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Diagram
+! scope="col" |Part Progress
+|-
+| 4 || pla_coupling_nophead-1piece_4off || [http://www.thingiverse.com/thing:9622 Alternative part by Nophead] || [[File:Pla_coupling_nophead.JPG|100px]] ||Printing Complete
+|-
+| 2 || x-180-z-bearing-plate_2off  ||  || [[File:X-180-z-bearing-plate_2off.JPG|100px]] ||Printing Complete
+|-
+| 2 || PSU_x_vert_sideplate_360_end_2off || [[Alternative part to x-ver-drive-side-plate-360-end_2off.stl]] || [[File:PSU_x_vert sideplate_360_end_2off1.JPG|100px]] ||Printing Complete
+|-
+| 2 || x-360-z-bearing-plate_2off ||  || [[File:X-360-z-bearing-plate_2off.JPG|100px]] ||Printing Complete
+|-
+| 2 || x-360-z-bearing-plate-mirror_2off ||  || [[File:X-360-z-bearing-plate-mirror_2off.JPG|100px]] ||Printing Complete
+|-
+| 1 || xaxis-motor-bracket_1off || [http://www.thingiverse.com/thing:4209 Alternative part by Rhys-jones]  || [[File:Xaxis-motor-bracket 1off.JPG|100px]] ||Printing Complete
+|-
+| 4 || x-bar-clamp-m3_4off||  || [[File:X-bar-clamp-m3_6off.JPG|100px]] ||Printing Complete
+|-
+| 4 || x-bar-clamp-m4_4off ||  || [[File:X-bar-clamp-m4_4off.JPG|100px]] ||Printing Complete
+|-
+| 1 || x-end-bracket_1off ||  || [[File:X-end-bracket_1off.JPG|100px]] ||Printing Complete
+|-
+| 4 || x-vert-drive-nut-trap_4off ||  || [[File:X-vert-drive-nut-trap_4off.JPG|100px]] ||Printing Complete
+|-
+| 4 || x-vert-drive-side-plate-180-end_4off ||  || [[File:X-vert-drive-side-plate-180-end_2off.JPG|100px]] ||Printing Complete
+|-
+| 2 || x-axis-side-plate-nut-jig_2off ||  || [[File:X-axis-side-plate-nut-jig_2off.JPG|100px]] ||Printing Complete
+|}
+
+=== X Carriage ===
+Two major issues affected the Open-X carriage: carriages occasionally "walk" up off the tracks, and inconsistent spacing of the undercarriage bracket occasionally allowed the extruder to move/twist laterally. Both of these issues were minimized through modifications by user [[User:Joe_Bartolai|Joe Bartolai]]. The OpenX Arm was shortened and an offset was added so that the bearing attached to it is centered on the rail. The OpenX undercarriage bracket was also modified by making the angle steeper where the lower bearings contact the rail and by increasing the spacing where the undercarriage bracket attaches to the carriage. Part models will be added soon.
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" | File-Name
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Diagram
+! scope="col" |Part Progress
+|-
+| 1 || OpenX_Carriage_1off || [[OpenX | Open X]] by [[User:Buback | Buback]] || [[File:OpenX_Carriage_1off.jpg|100px]] || Printing Complete
+|-
+| 1 || OpenX_Undercarriage_Bracket_1off || [[OpenX | Open X]] by [[User:Buback | Buback]] || [[File:OpenX_Undercarriage_Bracket.JPG|100px]] || Printing Complete
+|-
+| 1 || OpenX_arm_PSU_1off || Modified cut version [[Media:OpenX_arm45_F_cut.STL]] || [[File:OpenX_arm_PSU 1off.jpg|100px]] ||Printing Complete
+|-
+| 1 || OpenXY_bracket |||| [[File:OpenXY_bracket.jpg|100px]] || Printing Complete
+|-
+|}
+
+== Extruder ==
+Currently not included in STL zipfile
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" | File-Name
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Diagram
+! scope="col" |Part Progress
+
+|-
+| 1 || HerringboneDrivenGear || [http://www.thingiverse.com/thing:5111 Alternative part by Rhys-jones] || [[File:HerringboneDrivenGear.JPG|100px]] ||Printing Complete
+|-
+| 1 || HerringboneDriveGear || [http://www.thingiverse.com/thing:5111 Alternative part by Rhys-jones] || [[File:HerringboneDriveGear.JPG|100px]] ||Printing Complete
+|-
+| 1 || Gregs_accessible_wades_v6 || [http://www.thingiverse.com/thing:8252 Alternative extruder by Greg-Frost] || [[File:Gregs_accessible_wades_v6.JPG|100px]] ||Printing Complete
+|-
+| 1 || Gregs_accessible_wades_idler ||  || [[File:Gregs_accessible_wades_idler.JPG|100px]] ||Printing Complete
+|}
+
+=Electronics=
+We will be installing RAMPS onto this printer...more information to follow, for now check out this link to our class electronics page [http://www.reprap.org/wiki/RUG/Pennsylvania/State_College#Electronics Electronics]
+and this link for [http://www.reprap.org/wiki/RAMPS RAMPS link]
+
+After the initial construction of rainbow printer, there were some major issues with the electronics that needed to be addressed. The first of these issues arose during Fall 2013. It had a bad diode that was causing the electronics to overheat. After a week or so of waiting for parts, the solution to this problem was to get entirely new electronics. It seemed that the diode had caused the RAMPS to overheat which may have caused the Arduino to malfunction as well. The next issue was with the drivers. The rainbow printer has had many stepper drivers removed for either being too hot, not functioning properly, or being overpowered and breaking. Finding four operational drivers was difficult in the rebuilding of the rainbow printer. 
+
+This is a picture of a basic RAMPS electronic board and is representative of the one we are using in this project.
+
+[[File:RAMPS1_3.JPG|200px|thumb|left|Picture of a RAMPS board]]
+
+
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

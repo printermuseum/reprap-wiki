@@ -1,0 +1,43 @@
+{{notice2|[[RDB]] Build Documentation|
+<div>
+<i>Generic pages</i>: &#124; [[RDB|Introduction]] &#124; [[RDB_names|Naming convention]] &#124; [[RDB_functions_description|Functions description]] &#124; [[RDB_listings|Listings]] &#124; [[RDB_calibrations| RDB_calibrations ]] &#124; [[ RDB_DIY_tips ]] &#124;
+</div>
+}}
+
+
+To qualify as "RDB", a design must use a commercial development board and the connection to development board's inputs/outputs must be made with wires, cables and connectors of sorts. 
+
+==Current boards==
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Link
+! scope="col" class="unsortable" | Functions provided
+! scope="col" class="unsortable" | Notes
+
+|-
+| [[RDB-STPTS-002-DIY]] || steppers (5 pololu sockets), switches (4 low side mosfets), thermistors (4), endstops (3) || 
+
+|-
+|}
+
+
+==Legacy boards==
+
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Link
+! scope="col" class="unsortable" | Functions provided
+! scope="col" class="unsortable" | Notes
+
+|-
+| [[RDB-STP-001-G-DIY]] || steppers (5 pcs)  || depercated
+
+|-
+| [[RDB-TS-001-G-DIY]] || switches, thermistors, endstops  || depercated
+
+|-
+|}
+
+[[Category:Reprapped Development Board]]

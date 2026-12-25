@@ -1,0 +1,61 @@
+ This sandbox wiki page is a proposed replacement page for [[RepRap Options]]. It is a work in progress.
+
+=Mainstream Machines=
+The '''Mainstream Machines''' are the machines that people are currently printing the most copies of.
+
+<gallery perrow=5>
+File:assembled-prusa-mendel.jpg|[[Prusa]]
+File:huxley.jpg|[[Huxley]]
+File:Mendel.jpg|[[Mendel]]
+</gallery>
+
+* [[Prusa Mendel Assembly|Prusa Mendel]] - This [[Mendel]] variant is cheaper to build and faster to print than the original Mendel, and is currently people's favorite machine to print and build.
+* [[Huxley]] - A travel-sized variation of [[Mendel]], Huxely is smaller than Mendel and slightly less expensive. This machine is handy if you're looking for something to take to a board meeting, conference, and/or party.
+* [[Mendel|Original Mendel]] - The original RepRap Version II design.
+
+=Alternative Machines=
+<gallery perrow=5>
+File:Orca02.jpg|[[Orca]]
+File:Example.jpg|[[Clonedel]]
+File:Lasercut_mendel.jpg|[[LaserCut Mendel]]
+</gallery>
+
+==Mass-Produced==
+* [[Orca]] - A new open source 3D printer derived from Mendel. Cheaper, easier & faster to build & quick to print, this novel machine incorporates lasercut parts along with its printed parts. We currently needs test pilots to buy, assemble, and run this experimental new machine so we can find out just how nice it really is.
+* [[Clonedel]] - This is a version of Mendel optimized to be made in rubber molds.
+* [[LaserCut Mendel]] - This is a popular Mendel variant done up out of lasercut plywood.
+(These are ordered with the newest, most experimental machines listed first.)
+
+==Home Shop-Buildable==
+<gallery perrow=5>
+File:Mrkim-reprap-1X2-Tallcat.JPG|[[1X2 Tallcat]]
+File:Mrkim-reprap-1X2-4676.JPG|[[1X2]]
+File:Wolfstrap.jpg|[[WolfStrap-English]]
+</gallery>
+
+* [[1X2 Tallcat]]
+* [[1X2]]
+* [[WolfStrap-English]]
+(Optimized for woodworking tools and the people that love them.)
+
+==Definition and Rationale==
+The '''Alternative Machines''' include machines which have been just designed, (and probably work great), or very reliable machines which have the sin of being mostly non-printed as opposed to being mostly printed.  (Machine which are mostly non-printed are called RepStraps. Machines with a substantial fraction of printed parts are called RepRaps.) Some people buy or build a "RepStrap", because they want a bootstrap machine to print a RepRap.  Other people just want a nice machine that works, even if it is slightly ideologically impure compared to a full-blooded RepRap. 
+
+For more details, check out [[:Category:RepStrap|the numerous variations of RepStraps]] to get a sense of the numinous complexity lurking just out of view. We've got lots of machines.
+
+Please note that there are a number of RepStrap flavors and RepRap-inspired projects documented outside of the RepRap website which are not represented here in RepRap Options.  These competing projects have been omitted for the sake of clarity and brevity but are thoughtfully (and [[Competing Projects|systematically]]?) advertised elsewhere in the wiki and forum.
+
+==So Many Choices!==
+Q: Which '''Alternative Machine''' should I get? There's so many variations!<br>
+A: Galloping madly in all directions is part of the fun! Ask someone in [[Community portal #Getting involved |irc or our friendly forums]] for help and they'll point you at the machine that's right for you.
+
+=Deprecated=
+These machines aren't as popular as more recent flavors of RepRap and RepStrap.
+
+<gallery perrow=5>
+File:All 3 axes fdmd sml.jpg|[[Darwin]]
+</gallery>
+
+* [[RepRapOneDarwin|Darwin]] - The first RepRap Version I design, which is now legacy.
+
+[[Category:RepRap machines]]

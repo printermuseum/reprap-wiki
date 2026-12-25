@@ -1,0 +1,11 @@
+'''ReplicatorG''' is a machine-controller developed by Makerbot, which integrates Enrique's [[skeinforge]].
+
+[http://blog.erikdebruijn.nl/archives/151-RepRap-and-ReplicatorG-5D.html Initial efforts] to make ReplicatorG work with the RepRap 5D versions of the firmware (vanilla RepRap and Ultimaker) were undertaken by [[ErikDeBruijn]] and D1pl01d. There's now a version that includes checksums and error recovery (D1pl01d's work) and generally has many improvements such as [http://blog.erikdebruijn.nl/archives/152-ReplicatorGs-build-volume.html supporting different build volumes], etc.
+
+ReplicatorG was abandoned shortly before Makerbot was bought by Stratasys.
+[https://github.com/replicatorg/ReplicatorG A fork] is continuing development.
+
+More information:
+* [http://replicat.org Main project's website]
+
+[[Category:Software]]

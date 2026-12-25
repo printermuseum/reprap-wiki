@@ -1,0 +1,61 @@
+{{Languages}}
+
+{{Prusa i3 Rework Sommaire_KR}}
+
+{{Development
+|name = Prusa i3 Rework
+|status = working
+|image = PRUSA_i3_Front.jpg
+|description = EiNSTeiN VARIANT 기반의 Prusa Mendel Iteration 3 rework.
+|license = [[GPL]]
+|author = eMotion-Tech
+|reprap = Prusa i3
+|categories = [[Category:Prusa Mendel| ]] [[:Category:Cartesian-XZ-head|XZ-head]] [[Category:Cartesian-XZ-head]] 
+|url = [http://www.thingiverse.com/thing:119616 Thingiverse]
+[https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github]
+}}이글은 Prusa i3 3D프린터를 제작하는 데 필요한 시각적 도움을 제공하기 위한 글입니다.
+
+기계와 조립절차는 GPL 라이센스를 따릅니다. 파일은 다음에서 구할 수 있습니다.
+
+* STL 파일들은  [http://www.thingiverse.com/thing:119616 Thingiverse] 와 [https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github]에서 얻을 수 있습니다. 
+
+
+== Prusa Mendel i3 소개 ==
+
+[[Prusa_i3|Prusa Mendel i3]]은 공개 소스 3D 프린터 Prusa Mendel의 세번째 버전입니다. 이 버전은 워터젯 절단 공법을 이용한 알루미늄 프레임과 전산볼트(threaded rod)를 기반으로 제작되었습니다. 축의 움직임은 리니어 베어링, 벨트와 풀리 또는 전산볼트, NEMA 17 스테퍼모터를 이용합니다.
+
+== 차례 ==
+
+[[Image:Visuel_Prusa_i3_Rework.png|right|thumb|400px|Prusa i3 Rework 개요.]]
+
+# [[Prusa i3 Rework|Introduction/kr|소개]]
+# [[Prusa i3 Rework Bill of materials/kr|자재명세서]] 
+# [[Prusa i3 Rework Y axis assembly/kr|Y축 조립]] 
+# [[Prusa i3 Rework X axis assembly/kr|X축 조립]]
+# [[Prusa i3 Rework Connecting X axis and Z axis/kr|X축과 Z축의 연결]]
+# [[Prusa i3 Rework Motor assembly/kr|모터 조립]]
+# [[Prusa i3 Rework X and Y axis motions/kr|X축과 Y축 동력]]
+# [[Prusa i3 Rework Heated bed assemblyr/kr|가열판 조립]]
+# [[Prusa i3 Rework Extruder assembly/kr|압출기 조립]]
+# [[Prusa i3 Rework Electronics and wiring/kr|전자부와 배선]]
+
+== 개선사항 ==
+
+* 압출기 업그레이드 : Magma 핫엔드(Trinity Lab 개발) 지원
+* Magma 핫엔드를 위한 새로운 쿨링팬 덕트
+* 텐셔너가 달린 Y 아이들러(idler)
+* 엔드스톱(end stop) 홀더가 달린 X End 아이들러
+* 624베어링을 지원하기 위한 X 엔드 아이들러 업그레이드 : EiNSTeiN VARIANT는 608 베어링으로 대체됩니다. 
+* 엔드스톱 홀더가 달린 Y 모터
+* 제자리에 추가된 Z 엔드스톱 홀더
+
+
+== 소스 ==
+
+* Prusa Mendel i3 EiNSTeiN VARIANT on [http://reprap.org/wiki/Prusa_i3_Build_Manual#EiNSTeiN_VARIANT Reprap.org]
+* Modified extruder designed by ch1t0 on [http://www.thingiverse.com/thing:76660 Thingiverse]
+* [http://www.replikeo.com/en/3d-printer-kits/9-prusa-i3-3d-printer-full-kit-.html $ 249 키트]
+
+== 도움말과 지원 ==
+
+당신은 다음 웹사인트에서 개발자와 컨택할 수 있습니다. : [http://www.emotion-tech.com/ eMotion Tech] ou [http://www.reprap-france.com/ Reprap-France.com]

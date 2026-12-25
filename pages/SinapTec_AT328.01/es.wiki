@@ -1,0 +1,266 @@
+{{SinapTec}}
+{{Languages|SinapTec_AT328.01}}
+
+'''SinapTec AT328.01''' es una placa controladora para impresoras 3D tipo FDM de muy bajo costo, su funcionamiento se basa en un Arduino Nano corriendo con una versión de Teacup_Firmware. El diseño de la placa está pensado para que la misma pueda ser fabricada por cualquier hobbysta,  es una placa simple faz con componentes through-hole.
+
+{{Development
+|image = SinapTec_AT328.01_-_Foto.jpg
+|status = Working
+|name = SinapTec AT328.01
+|description = SinapTec AT328.01
+Placa controladora de impresora 3d basada en Arduino Nano.
+|license = [[GPL]]
+|author = SinapTec
+|reprap = RAMPS_1.4
+|categories = Electronics
+|cadModel = [http://forums.reprap.org/file.php?276,file=54103,filename=PCB.brd PBC (Eagle)]
+|url = 
+}}
+
+=Prestaciones=
+
+* 1 Zócalo para Arduino Nano.
+
+* 4 Zócalos para Pololus (X,Y,Z y E)
+
+* 3 Entradas para X_MIN, Y_MIN y Z_MIN.
+
+* 2 Entradas para sensores de Heater y Bed.
+
+* 3 Salidas mosfet para Heater, Fan y Bed; está última con alimentación independiente.
+
+=Galeria de Imagenes=
+
+<gallery>
+Image:SinapTec_AT328.01_-_Foto.jpg
+Image:SinapTec_AT328.01_2render-_Foto.jpg
+Image:SinapTecAT328.02_3.png
+Image:SinapTecAT328.02_4.png
+Image:SinapTecAT328.02_5.png
+Image:SinapTecAT328.02_6.png
+Image:SinapTecAT328.02_7.png
+Image:SinapTec_AT328.01_8-_Foto.jpg
+Image:SinapTec_AT328.01_9-_Foto.jpg
+Image:SinapTec_AT328.01_10-_Foto.jpg
+Image:SinapTec AT328.01 11- Foto.jpg
+</gallery>
+
+==Videos==
+Primeras Pruebas de Placa Controladora de Impresora 3D SinapTec: https://www.youtube.com/watch?v=ce9a7WTrSbA
+
+Primera Impresión Con Controladora SinapTec: https://www.youtube.com/watch?v=Eok0S3jyTSo
+
+=Archivos Complementarios=
+[http://forums.reprap.org/file.php?276,file=54830,filename=TeaCup_-_CoreXY.zip Firmware TeaCup_-_CoreXY:]
+
+[http://forums.reprap.org/file.php?276,file=54103,filename=PCB.brd PBC (Eagle)]
+
+[http://forums.reprap.org/file.php?276,file=54104,filename=PCB+%28Transferencia+de+Toner%29.pdf PCB diagram for transfer toner]
+
+=Lista de Materiales=
+
+[[File:SinapTecAT328.02 7.png]]
+
+
+=Caracterisitas y configuracion de los drivers=
+
+La siguiente tabla compara driver  A4988 vs los DRV8825 que pueden ser utilizados en esta placa.
+
+[[File:Stepper_drivers_a4988_drv8825_3a.jpg|400px|thumb|A4988 - DRV8825]]
+
+{| class="wikitable" border="1"
+|-
+! scope="col" | Drivers
+! scope="col" | A4988
+! scope="col" | DRV8825
+
+|-
+| Disponibilidad || Muy Comunes || Comunes
+|-
+| Precio Aprox || $6.80 / 5 piezas|| $10 / 5 piezas
+|-
+| Corriente max. Teorica || 2A || 2.5A
+|-
+| Cantidad max de pasos || 16 || 32
+|-
+| Color del PCB|| Verde / Rojo || Purpura
+|-
+| Posibilidad de modificarla corriente || Si || Si
+|-
+| Valores tipicos de Rs || 0.05 Ohm or<br>0.1 Ohm or<br>0.2 Ohm || 0.1 Ohm 
+|-
+| Formula Vref (*) || I_TripMax= Vref/(8*Rs) || I_TripMax= Vref/(5*Rs)
+|-
+| Protección de sobrecarga térmica (**) || Si|| Si
+|-
+| Capas PCB || 2 || 4 
+|-
+| Disipador incluido (***) || Casi siempre || Aveces
+|-
+| Requiere refrigeración activa ? || Recomendado || Recomendado 
+|-
+| IC packaging || 5x5mm 28-lead QFN || 9.7x6.4mm 28HTSSOP
+|-
+ 
+|}
+
+
+(*) Ajuste de la actual controlador paso a paso
+
+Vea estas instrucciones: [[Pololu_stepper_driver_board#Tuning_motor_current]].
+
+(**) Temperatura Protección contra sobrecarga
+
+Es muy importante mantener los circuitos integrados del controlador paso a paso por debajo de una cierta temperatura durante la impresión, ya que ambos circuitos integrados cuentan con protección de sobrecarga térmica que cuando se activa (típicamente cuando la matriz alcanza una temperatura de alrededor de 150 ~ 160 C), apaga las etapas de salida, es decir, se detiene todos los comandos para el paso a paso afectada y, al hacerlo, arruina la parte que se está imprimiendo.
+
+
+(***) Disipadores
+
+Aún no se determina la cantidad de un impacto real los pequeños disipadores de calor de aluminio tienen el enfriamiento de los circuitos integrados, ya que ambos circuitos integrados del controlador paso a paso dependen mucho más de la disposición adecuada de PCB y el contacto de la almohadilla de soldadura (así como el flujo de aire adecuado, recuerde!) Para la disipación de calor , en lugar de en la disipación a través de la parte superior del paquete de IC. Esto se debe a que ambos circuitos integrados del controlador paso a paso tienen una almohadilla de metal expuesto bajo el chip que hace contacto con el PCB y este es el "camino de la menor resistencia" para la disipación de calor. La ruta secundaria para la disipación de calor es a través de los cables de paquetes y en este aspecto la DRV8825 prevé posiblemente ligeramente mejor disipación de energía en comparación con el A4988 sin plomo. Es mi entendimiento de que Disipación a través de la parte superior de los circuitos integrados es casi irrelevante aquí.
+
+==Configuracion de los Jumpers==
+
+
+{| class="wikitable"
+! colspan="4" style="text-align: center; font-weight: bold;" | A4988
+! 
+! colspan="4" style="text-align: center; font-weight: bold;" | DRV8825
+|-
+| style="font-weight: bold;" | Jumper 1
+| style="font-weight: bold;" | Jumper 2
+| style="font-weight: bold;" | Jumper 3
+| style="font-weight: bold;" | Microstep 
+Resolution
+| style="font-weight: bold;" | 
+| style="font-weight: bold;" | Jumper 1
+| style="font-weight: bold;" | Jumper 2
+| style="font-weight: bold;" | Jumper 3
+| style="font-weight: bold;" | Microstep 
+Resolution
+|-
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Full Step
+| 
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Full Step
+|-
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Half Step
+| 
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Half Step
+|-
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | 1/4 Step
+| 
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | 1/4 Step
+|-
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | 1/8 Step
+| 
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | 1/8 Step
+|-
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/16 Step
+| 
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/16 Step
+|-
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| 
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/32 Step
+|-
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| 
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/32 Step
+|-
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| 
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/32 Step
+|}
+
+ '''Notas:'''
+ * Los jumpers deben instalarse en cada controlador paso a paso.
+ * 1/16 Micro pasos es la configuracion utilizada por defecto.
+
+== Hojas de Datos==
+* [http://www.allegromicro.com/en/Products/Motor-Driver-And-Interface-ICs/Bipolar-Stepper-Motor-Drivers/A4988.aspx A4988]
+* [http://www.ti.com/lit/ds/symlink/drv8825.pdf DRV8825]
+
+=Buenas Practicas=
+
+  Una buena práctica es una técnica o metodología que, a través de la experiencia y la investigación, ha demostrado llevar de forma fiable a un resultado deseado.
+
+* Para evitar calentamiento excesivo o el uso de disipador se recomienda cambiar el mosfet para la cama caliente por uno de mejor calidad, como ser un IRBL3034, IRBL8743, o similar. 
+
+* Es altamente recomendable colocar un fusible en la entrada de alimentación de 5A y otro de 10A para la cama.
+
+{|class="wikitable floatright"
+!align="right"|Fusible ATO / ATC
+!align="right"|Fusible Standard
+|-
+|[[File:fusible1.jpg|200px|thumb]]
+|[[File:fusible2.jpg|200px|thumb]]
+|}
+
+<br clear="all"/>
+
+
+*Se recomienda refrigeración activa durante la electrónica con un refrigerador de 80 mm 
+
+
+{|class="wikitable floatright" style="text-align:center;
+
+!align="Middle"|12v 80mm Cooler  
+|-
+|[[File:80mm_Cooler.jpg|200px|thumb]]
+|}
+
+<br clear="all"/>
+
+=Links Externos=
+[http://forums.reprap.org/read.php?276,499849,page=1 Foro de Desarrollo]
+
+[http://reprap.org/wiki/Teacup_Firmware Pagina WIKI oficial del firmware]
+
+[http://www.sinaptec2.blogspot.com.ar/ Blog de SinapeTec]

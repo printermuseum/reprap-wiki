@@ -1,0 +1,152 @@
+                            [[RepRapPro_Mendel/zh_cn|介绍]]|[[搭建框架]]|[[组装Y轴]]|[[组装X轴]]|[[组装Z轴]]|[[组装热床]]|[[挤出机组装]]|[[热端组装]]|[[电源]]|[[布线]]|[[调试]]|[[打印]]
+                                                 [[多颜色/多材料]]|[[彩色切片软件]]|[[维护]]|[[故障排除]]|[[改进]]
+
+=关于本翻译=
+此安装指导由[http://www.zlzdesign.com/ zlz]个人志愿翻译，基于自己组装RepRap的切身体会以及2013年2月英文原版进行翻译，且并不包含多颜色/多材料的相关内容，还望有人能继续翻译。
+另由于个人时间以及能力有限，翻译内容可能存在错误。若发现描述不清或错误的语句，还望查看英文原版，并对此翻译进行修正。
+
+=介绍=
+[[Image:reprappro-Mendel.jpg|thumb|500px|right|使用 [[Melzi|Melzi electronics]]的Reprap Mendel]]
+这些网页包含完整的组装指示、如何调试以及如何使用[http://www.reprappro.com RepRapPro Ltd]的Mendel打印机。
+
+与所有的Reprap机器相似，[[RepRapPro Mendel]]是完全开源的，由GPL授权认证。所有的设计文件以及软件可以从[http://github.com/reprappro RepRapPro Ltd Github]的存档中获得。以及在[http://www.thingiverse.com/thing:20968 Thingiverse]和[http://www.rascomras.com/doc/208/reprappro-mendel.html RAScomRAS]中。
+
+如果你想要为MENDEL打印塑料部分，可以查看,[[How to Print RepRapPro Mendel | wiki页面]]。MENDEL有些部分是基于[[Prusa Mendel]] 的，并且有许多改进和增加。它是为了增加挤出口、实现彩色打印以及打印单个物体（包含多种材料）而设计的。
+
+=基本信息=
+
+给自己足够的空间并且保证你的工作区域是干净的。灰尘是3d打印机最大的敌人。所有被打印的部分来自于供应商以及Reprap团体，尽管这些机器已经被很好的调试好了，一些洞和地方需要完善，为了让MENDEL有最好的表现。尤其是在Z轴使用Igus bushings（易格斯套管）时。这里有一个视频关于如何完善3d打印部件，[http://vimeo.com/14492980 点击从Vimeo观看].
+
+在你开始组建MENDEL之前，请确保你的套件中包含有罗列在发货清单上的所有的部件。如果有任何东西丢失了，请联系： [[File:reprappro-em.png|150px]]
+
+我们理解有些人想要改变一些MENDEL的设计，事实上这也是我们希望的，这也正是开源的好处。在改变你的机器前，请注意，MENDEL是为了最大化打印尺寸而设计的
+同时为了减小机器的成本有关，所以许多部件都很接近。所以在你尝试实施你的想法之前仔细的考虑清楚。当你发现可以改进的地方时，请告诉我们，然后我们可以在将来的套件中进行改进，也让现在的reprap机器使用者可以改进他们的机器。
+
+''在你尝试组建任何MENDEL的零件之前，请阅读完整的组建指示，并且确保你已经明白了''。尽管所有的部件在保修范围之类，但是如果你不跟随这些步骤的话，保修也就不再生效。
+
+一旦组建好，MENDEL是一个坚固的Reprap机器，但是在组建时需要高度小心。如果有疑问的话，暴力不是最好的解决方法，有许多其他的方式得到支持以及建议，以下有许多获得支持的方式。
+
+如果你不能看清图像中的内容，点击图像将会在浏览器中打开新的选项卡，在这个页面中你可以看到高清版本的图像！
+
+组装步骤
+
+# [[搭建框架|搭建框架]]
+# [[组装Y轴|组装Y轴]] 
+# [[组装X轴|组装X轴]] 
+# [[组装Z轴|组装Z轴]] 
+# [[组装热床|组装热床]]
+# [[挤出机组装|挤出机组装]]
+# [[热端组装|热端组装]]
+# [[电源|电源]]
+# [[布线|布线]]
+# [[调试|调试]]
+# [[打印|打印]]
+# [[多颜色/多材料|多颜色/多材料]]
+# [[维护|维护]]
+# [[故障排除|故障排除]]
+# [[改进|改进]]
+
+=获得帮助=
+
+如果你需要关于组装、调试或者使用的帮助或者建议，你有以下几种方式：
+
+* [http://www.emakershop.com/forum?vasthtmlaction=vforum&g=7.0 我们的论坛].  ，这是和eMaker和Huxley的共同的论坛，因为这些机器太相似了。 
+
+* [http://irc.netsplit.de/channels/?net=freenode&chat=emaker  在freenode irc上关于RepRapPro/eMaker的内容]
+
+* [[File:reprappro-gm.png]]
+
+=老版本组装指示存档=
+
+* [http://www.emakershop.com/RepRapPro_Mendel_Instructions-2013-0205.pdf 2013年2月版]
+
+* [http://www.britishideas.com/2012/07/10/reprappro-mendel-instructions-for-july-2012/ 2012年7月版]
+
+=工具表=
+
+==机械工具==
+
+[[File:reprappro-huxley-mechanical.jpg|500px|right]]
+
+
+组装Mendel需要的机械工具：
+
+*2mm,3mm,4mm,5mm,6mm,8mm,10mm钻头
+
+*精密螺丝刀套装
+
+*一套内六角扳手:
+** M3尺寸
+** 一个匹配M3内部尺寸的（比M3尺寸小的）
+
+*13mm扳手 (M8 螺母)
+
+*10mm扳手 (M6 螺母)
+
+*5.5mm扳手 (M3 螺母)
+
+*5mm扳手 (M2.5 螺母)
+
+*15cm可调节扳手
+
+*锉刀
+
+*半圆形锉针
+
+*美工刀
+
+*细镊子
+
+*300mm直尺
+
+*游标卡尺
+
+*直角尺
+
+*细嘴钳
+
+*老虎钳
+
+*台虎钳
+
+*侧铣刀
+
+*对于热端的组装，你还需要一些PTFE（聚四氟乙烯）胶带和喷灯
+
+<br clear="all">
+
+==电子工具==
+
+[[File:reprappro-huxley-electrical.jpg|500px|right]]
+
+组建Mendel需要的电子工具：
+
+*万用表
+
+*电烙铁
+
+*精密螺丝刀
+
+*焊锡丝
+
+*吹风气或者其他热源（用来加热热收缩管套，电烙铁侧面也可以）
+
+*剥线器
+
+*棘轮式端子压接钳
+
+*Molex压接工具(比如 63811-1000,你可能需要额外的11-03-0044,可以查看Molexkits.com)
+
+*剪刀
+
+
+<br clear="all">
+
+=下一步=
+
+[[搭建框架|搭建框架]]
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Mendel/zh cn]]
+[[Category:Mendel_Development]]

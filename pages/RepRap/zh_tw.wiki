@@ -1,0 +1,76 @@
+{{Languages|RepRap}}
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Welcome to <span id="projectName" style="color:#005288;">RepRap.org</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+RepRap 是一種原型製作的 開源 桌上3D印表機. 由於RepRap可以製作 出大部份的原型件,同時還是個只要肯花時間及精力任何人皆可製作出的玩意——傳說中的『自我複製機』. 這表示當你自己做出第一台RepRap後，你除了可以用它輸出任何您想輸出的玩意，你還可以再複製出一個RepRap送給你的朋友...
+
+RepRap 從事於研究自我複製的機器, 致力於使RepRap系列機器“開源”給每一個感興趣的人. 我們雖然使用3D列印的方式進行自我複製, 但如果你用別的技術也可以實現自我複製，並且願意“開源”了你的玩意, 那好嘞，哥們，這裏就有你的地盤。
+
+Reprap.org 是一個wiki社區網站, 意味這你可以編輯大部分網站上的內容, 或還可以, 創建你自己編輯的新內容。如果你想加入我們，這裏的社群(community portal)和最新產品(New Development）鏈結頁面，會給你提供有用資訊。左邊和下邊都有許多網站鏈結。你還可以有幸發現一些內容被翻譯成其他語言, 不過官方語言是英語。
+
+通過右邊的視頻來瞭解RepRap。
+</td>
+<td valign="top">
+<videoflash type="vimeo">5202148</videoflash>
+</td>
+</tr>
+</table>
+
+
+<center style="font-weight:bold;">[[關於我們]]   |   [[The RepRap Object Library|RepRap物件]]   |   [[社群]]   |   [[RepRap help|輔助訊息]]|   [[RepRap用語]]</center>
+</div>
+</div>
+<br/>
+{{Notice2|'''Current Development'''|
+* [[:Category:Development|Development Index]]
+* [[:Category:RepStrap|RepStrap Development]]|align=left|height=110px;padding-top:10px|width=32%;float: left;}}
+{{Notice2|'''RepRap II: Mendel'''|
+* [[Mendel|Overview]]
+* [[Mendel 中文‎]]
+* [[Mendel繁體中文‎]]
+{{RepRap Links|
+* |prefix=* |name=Mendel}}|align=left|height=110px;padding-top:10px|width=32%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''RepRap I: Darwin'''|
+* [[Darwin|Overview]]
+* [[Darwin|概論]]
+{{RepRap Links|
+* |prefix=* |name=Darwin}}|align=left|height=110px;padding-top:10px|width=32%;float: right;}}
+
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?190 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?190,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Recent Wiki Changes</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[Category:Community/zh_tw| ]]
+[[Category:Categories/zh_tw| ]]

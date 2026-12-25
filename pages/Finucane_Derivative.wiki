@@ -1,0 +1,27 @@
+== Design Philosophy ==
+You can make this printer!!!
+
+== Key Features ==
+* Printable
+* Fast
+* Reliable
+* Wifi
+
+=== Interface ===
+* LCD
+* Keypad
+
+=== Mechanical ===
+* 4 Motion Control Steper Motors (1X, 2Y, 1Z)
+* Stepper Extruder (Based on Makerbot Clone)
+
+=== Electrical ===
+* Arduino Mega
+* Pololu Stepper Drivers
+* 20x2 LCD 
+
+
+== Licence ==
+CC By-SA
+
+[[Category:RepRap machines stubs]]

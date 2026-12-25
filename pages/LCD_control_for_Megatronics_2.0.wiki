@@ -1,0 +1,25 @@
+{{Development
+<!--Header-->
+|name = LCD control for Megatronics 2.0
+|status = experimental
+<!--Image-->
+|image = LCD_control_2004_for_Megatronics_2.0.jpg
+<!--General-->
+|description = LCD control for Megatronics 2.0. 
+|reprap = Megatronics 2.0 
+|cadModel = [http://reprap.org/wiki/File:LCD_control_2004_for_Megatronics_2.0.jpg]
+|license = [[GPL]]
+|author = Maker Base
+|categories = {{tag|Electronics interface with display}}
+}}
+
+=Introduction=
+Megatronics has integrated the IC for LCD display, but we find it is still inconvenience. So, we design a PCB which combine digital code switch. It is fit for LCD display 2004 or 12864.,and is easily to connect to Megatronics 2.0.
+<gallery>
+Image:LCD_control_2004_for_Megatronics_2.0.jpg
+Image:LCD control 12864 for Megatronics 2.0.jpg
+Image:LCD control for Megatronics 2.0.jpg
+</gallery>
+
+=How to get it=
+* http://www.makerbase.com.cn

@@ -1,0 +1,93 @@
+{{Development
+<!--Header-->
+|name = Sprinter on Gen3
+|status = working
+<!--Image-->
+|image = Monotronics.jpg
+<!--General-->
+|description = Gudes for how to get Gen 3 electronics to work with the Sprinter FirmWare
+|license = GPL
+|author = ROTORIT
+|reprap = Sprinter
+|categories = CAM_Toolchains
+|cadModel = 
+|url = https://github.com/kliment/Sprinter
+}}
+<br /> <DIV ALIGN=CENTER> <b>Guide for how to get the TechZone Monotronics (Monolithic Electronics) to work with Sprinter FirmWare</b> </DIV> <br />
+
+<DIV ALIGN=CENTER> [[File:Monolithics.jpg]] </DIV>
+
+<br /> <DIV ALIGN=CENTER> The TechZone Monotronics (monolithics electronics) have been around for a while but up until now never got a decent working tool-chain. NOW it works with Kliment`s/caru`s FirmWare Sprinter so it can be used with the Pronterface host software also made by Kliment. </DIV> <br />
+
+
+1: To get this to work you have to get rid of the tip management A/D converter, Thermocoupler and the network cable and in stead use a thermistor connected to the 2 pins right next to the USB connector shown on image below.
+
+
+[[File:thermistorpins.jpg]]
+Polarity is no issue so it doesnt mather what way you put the thermistor connector.
+
+
+
+2: To power the hot end heater you now have to use the fan connector on the motherboard shown on the image below.
+
+
+[[File:Hotendheater.jpg‎]]
+Polarity is no issue here either.
+
+
+
+3: Now for the FirmWare upload... You can use the [http://arduino.cc/en/Main/Software Arduino IDE] to upload the [https://github.com/kliment/Sprinter Sprinter FirmWare] to the board.
+If you need help to upload you can take a look at how it is done in the video below. '''Important!''' There are a few errors you'll probably get while installing, but the following advice should make life easier for you:
+* Download arduino-0023 and sanguino-0023r4 [http://arduino.cc/en/Main/Software Ardunio] [https://code.google.com/p/sanguino/downloads/list Sanguino]
+* Edit arduino-0023/hardware/arduino/cores/arduino/wiring.h and comment out the macro round(x) on line 79
+* Edit arduino-0023/hardware/sanguino/boards.txt and change '''atmega644.upload.speed=57600''' to '''atmega644.upload.speed=38400'''
+* Make sure you use an older version of the Sprinter firmware, especially if using the Techzone Monolithic boards. Because all of the code for Sprinter is available on github, it is easy to get an older version. One such working version can be found [https://github.com/rotorit/Sprinter/tree/98b8a45868ef3b500352bafd4cb0b1ac38d0674d here]
+
+<videoflash>-y0vuhAK0Ew</videoflash>
+
+
+If you want to see the Stepper test watch the video below.
+
+
+<videoflash>WHURp54OdHI</videoflash>
+
+
+
+To be able to print with this setup you can use use [https://github.com/kliment/Printrun Pronterface] or maybe the [http://koti.kapsi.fi/~kliment/printrun/ Precomplied version of Pronterface for Windows with SFACT].
+
+<br /> 
+<br />
+
+
+<DIV ALIGN=CENTER>
+
+== Gen3 + ==
+
+[[File:gen3+schematics.jpg]] </DIV>
+
+Gen3+ is is a daughter card for the generation 3 mainboard which plugs into the sanguino header, and replaces the extruder controller. The stepper hack is replaced with a Pololu header, and mosfets are provided for hot end and print platform. http://koti.kapsi.fi/~kliment/gen3plus/
+<br />
+<br />
+
+== TechZone Gen3 Remix with Gen3+ (and Sprinter FirmWare)  ==
+
+<br />
+To connect the Gen3+ board to the TechZone Gen3 Remix electronics you first have to disconnect the Remix ExtruderContoller board.
+After that you have to connect the boards with wires(rats/birsds-nest method)as shown in the schematics below. 
+To get access to the enable pins you have to split the ribbon cables as shown in the wiring video. The max pins can also be accessed by the ribbon cable or just use the max pins on the stepper drivers as i did... also shown in the wiring video.
+ 
+
+TechZone Gen3 Remix with Gen3+ wiring schematics:<br /> 
+
+[[File:remixGen3plusSchematics.jpg]]<br />
+<videoflash>CKaPTJokG7s</videoflash> <br /> <br />
+<videoflash>sBj1M-lXfQw</videoflash> <br /> <br />
+
+
+The Gen3+ setup works with the [https://github.com/kliment/Sprinter Sprinter FirmWare] [https://github.com/kliment/Printrun Pronterface] SoftWare... or maybe you prefer the [http://koti.kapsi.fi/~kliment/printrun/ Precomplied version of Pronterface for Windows with SFACT] SoftWare
+<br />
+<br />
+You have to set MOTHERBOARD 23 in the Sprinter "Configuration.h" file to use this with TechZone Gen3 remix electronics(as described in the config.h file it self). If you have TechZone Monotronics, set MOTHERBOARD 22.
+<br />
+
+You can use the [http://arduino.cc/en/Main/Software Arduino IDE] to upload the sprinter FW to the Gen3 motherboard.

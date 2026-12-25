@@ -1,0 +1,18 @@
+{{Development
+|name = StepCon
+|status = experimental
+|image = BIQ-StepCon.jpg
+|description = Revision 0.1
+|author = Bodgeit
+|categories = [[:Category:BIQ electronics]]
+
+|cadModel = Eagle
+}}
+
+== Introduction ==
+With many RepRap Controller now using the [[Stepstick]] or [[Pololu stepper driver board]]s. And many RepRappers with the OLD style of stepper controllers using the 10way IDC connector this PCB breaks the dependency on these smaller stepper controllers.
+Making it possible to Drive old style RepRap boards or large high current Stepper controllers for a CNC machine.
+
+It is just a simple connection interface board allowing for RepRap controllers to be more versatile for Bigger machines.
+
+[[Category:BIQ electronics]]

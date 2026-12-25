@@ -1,0 +1,55 @@
+== Overview ==
+
+[[image:UniversalControllerBoard-led-diagnostic-pic.jpg|thumb]]
+
+This is a useful diagnostic device that you can use in place of a stepper motor to test your RepRap controller boards.  It is very simple to solder up and use.
+
+It consists of two green and two red LEDs (though the color scheme is up to you) wired back to back with current limiting resistors.  As the L298N (U2) steps the motor the polarity sent to its two coils changes in sequence.  If you plug this device in to the stepper connector and use the <tt>Step +</tt> and <tt>Step -</tt> buttons on the control window you can see this happening. It works because of the convenient fact that the LEDs don't blow up if you put them in the wrong way round, they just won't glow. Well more correctly they will blow up but need more reverse voltage to breakdown that is available with the other LED clamping the voltage to its forward voltage so the voltage should not rise much over 2V with either polarity drive and most LEDs will not be near reverse breakdown.
+
+* '''You'll need a [[SolderingToolKit|soldering toolkit]] to do most of this.'''
+* '''Read our [[ElectronicsFabricationGuide|Electronics Fabrication Guide]] if you're new.'''
+* '''Refer to the [[StepperTester_1_0_BOM|bill of materials]] for information on parts.'''
+
+<br clear="both"/>
+
+=== Printed Circuit Board ===
+
+
+[http://flickr.com/photos/hoeken/sets/72157600341187195/ [[image:cache-541770203_30eac533ec.jpg|thumb]]]
+
+You can either [http://parts.rrrf.org/product_info.php?products_id=45 buy this PCB] from the RepRap Research Foundation, or you can make your own. The image above shows the professionally manufactured Power Communications v1.2 PCB ready for soldering.  Its also cheap, only $5.00 USD.
+
+'''File Locations'''
+
+You can [http://sourceforge.net/project/showfiles.php?group_id=159590&package_id=233369&release_id=514150 download the electronics files from Sourceforge].  This zip file contains the Kicad files, as well as the GERBER files you can use to [[MakePCBInstructions|build it yourself]] (or have it manufactured).
+
+<br clear="both"/>
+
+=== Build Process ===
+
+# LED's - polarity important. check silkscreen.
+# Resistors - any orientation
+# female header connector - put it on the non-silkscreen (bottom) side, and solder on the silkscreen (top) side.
+
+[http://flickr.com/photos/hoeken/541770567/in/set-72157600341187195/ [[image:cache-541770567_650ec19c20.jpg|thumb]]]
+
+== Diagnostic Usage ==
+
+=== Stepper Controller ===
+
+* Both LEDs off: all L298N outputs at ground.
+* Red: this output goes + -.
+* Green: this output goes - +.
+
+=== Extruder Controller ===
+
+You can also use this to test the extruder board. If you plug it into the same 4-pin header on the board, you can see when the board is turning the motor on/off (and which direction) as well as when it turns the fan on and off.  You can also plug the first two pins onto the 2pin header for the heater, and it will show you when the heater is turned on (with a lit LED.)
+
+== Technical Stuff ==
+
+=== Circuit Diagram ===
+
+[[image:UniversalControllerBoard-led-diagnostic-schematic.jpg|thumb]]
+
+[[Category:Electronics]]
+[[Category:Generation 1 electronics]]

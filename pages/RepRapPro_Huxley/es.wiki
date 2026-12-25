@@ -1,0 +1,70 @@
+{{Languages|RepRapPro_Huxley}}
+{{RepRapPro_Huxley_Contents/es}}
+
+=Introducción=
+
+[[Image:reprappro-huxley.jpg|thumb|500px|right|RepRapPro Huxley con la [[Melzi|electrónica Melzi]]]]
+
+Estas páginas son las instrucciones completas para el montaje, puesta en marcha y uso de la versión [http://reprappro.com/ RepRapPro Ltd] de la impresora RepRap Huxley.
+
+Como todas las RepRap, [http://reprappro.com/Huxley RepRapPro Huxley] es completamente Open Source. Está licenciada bajo GPL.
+Todos los diseños de las piezas y el software están disponibles en el repositorio [https://github.com/reprappro RepRapPro Ltd Github]
+La electrónica específica para esta impresora es la [https://github.com/mosfet/melzi Melzi], pero puede utilizarse cualquier electrónica como RAMPS o Sanguinololu.
+
+Si quieres imprimir las piezas de plástico para una RepRapPro Huxley, [[How_to_Print_RepRapPro_Huxley|ve a esta página de la wiki]].
+
+=Notas generales=
+
+Asegúrate de que dispones de suficiente espacio para montar la impresora, y mantén la zona de trabajo limpia. El polvo y la suciedad son el peor enemigo de las impresoras 3D.
+A lo largo del montaje, es probable que te encuentres con piezas que no encajan perfectamente en su lugar. No tengas miedo en pasar una lima por los agujeros por los que las varillas o tornillos no pasen.
+
+Antes de comenzar a montar, asegúrate de que tienes el [[material necesario y las herramientas]]. 
+
+La impresora RepRapPro Huxley fue diseñada para maximizar el volumen de impresión minimizando el tamaño de la impresora, así que antes de hacer cambios en su diseño asegúrate de que son realizables. 
+
+Antes de intentar montar la impresora es recomendable leer (o echarle un vistazo) al tutorial completo. Si no lo haces es posible que coloques algo mal o que estropees alguna pieza. Si has comprado un kit de RepRapPro y rompes alguna parte por no seguir las instrucciones de montaje, puedes quedarte sin garantía.
+
+La impresora, cuando esté montada, es bastante robusta. in embargo durante el montaje, hay pasos que requieren especial cuidado.
+Si en algún momento dudas, no fuerces las piezas. Hay varias formas de obtener soporte (listas de correos, foros, chats...). Utilízalas.
+
+=Tabla de contenidos=
+
+# [[RepRapPro Huxley materials/es|Materiales y herramientas necesarios]]
+# [[RepRapPro Huxley frame assembly/es|Montaje de la estructura]]
+# [[RepRapPro Huxley y axis assembly/es|Montaje de Y]] 
+# [[RepRapPro Huxley x axis assembly|X axis assembly (inglés)]] 
+# [[RepRapPro Huxley z axis assembly|Z axis assembly (inglés)]] 
+# [[RepRapPro Huxley heatbed assembly|Heated bed assembly (inglés)]]
+# [[RepRapPro Huxley extruder drive assembly|Extruder drive assembly (inglés)]]
+# [[RepRapPro Huxley hot end assembly|Hot end assembly (inglés)]]
+# [[RepRapPro Huxley wiring|Wiring (inglés)]]
+# [[RepRapPro Huxley commissioning|Commissioning (inglés)]]
+# [[RepRapPro_Huxley_printing|Printing (inglés)]]
+# [[RepRapPro Huxley maintenance|Maintenance (inglés)]]
+# [[RepRapPro Huxley troubleshooting|Troubleshooting (inglés)]]
+# [[RepRapPro_Huxley_improvements|Improvements (inglés)]]
+
+=Donde obtener ayuda=
+
+Si en algún momento necesitas ayuda con el montaje, la puesta en marcha o el uso de tu RepRapPro Huxley, puedes pedirla a través de:
+
+* [http://www.emakershop.com/forum?vasthtmlaction=vforum&g=1.0 El foro de emakershop].  Es un foro compartido con eMaker Huxley ya que las máquinas son muy similares.
+
+* [http://irc.netsplit.de/channels/?net=freenode&chat=emaker El canal de IRC de Freenode de RepRapPro/eMaker]
+
+* A través de la [https://groups.google.com/forum/?fromgroups#!forum/asrob-uc3m-impresoras-3d lista de correo de CloneWars] (comunidad en España)
+
+* Por e-mail [[File:reprappro-em.png|150px]]
+
+=Documentos de versiones anteriores=
+
+Si tienes una RepRapPro Huxley antigua y quieres una copia de esta documentación (en inglés) puedes descargarla en :
+
+[[RepRapPro Archived Documentation|Documentación archivada de RepRapPro]]
+
+=Siguiente paso=
+
+[[RepRapPro Huxley frame assembly/es|Montaje de la estructura]]
+
+[[Category:RepRap Releases/es]]
+[[Category:RepRap machines/es]]

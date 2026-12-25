@@ -1,0 +1,96 @@
+{{Languages|Community portal}}
+{{Portal Header RU}}
+
+
+{{RepRapWiki Meta Header}}
+
+<div style="border-bottom:1px solid #DDD; border-right:1px solid #DDD; margin-right:-1px;">
+<div style="border:1px solid #AAA; background-color:#FFFFFF; padding-left:6px;">
+<div style="float:right; background-color:#F7F7F7; padding:10px; padding-right:20px; border-left:1px solid #CCC; border-bottom:1px solid #DDD; border-right:1px solid #DDD; border-top:1px solid #FAFAFA; margin-left:50px;">
+<div style="font-size:90%; text-align:center;">'''Содержание'''</div>
+<div style="text-align:left;">
+[[#Принять участие|1 Принять участие]]<br />
+[[#Помочь проекту|2 Помочь проекту]]<br />
+[[#Блоги и ресурсы|3 Блоги и ресурсы]]
+</div></div>
+<h1 style="margin-top:.1em; padding-left:5px; text-align:left; margin-bottom:.2em; border-bottom:0; font-weight:bold;">
+Портал сообщества
+</h1>
+<div style="font-size:120%; margin-bottom:10px; text-align:left; padding-right:5%; line-height:150%; color:#222; padding-left:5px;">Добро пожаловать на портал сообщества. Здесь вы можете узнать, что происходит в проекте RepRap. Свяжитесь с другими участниками, узнайте, какие задачи необходимо выполнить, и поделитесь новостями о последних событиях или текущих действиях, происходящих во вселенной RepRap.
+</div><div style="clear:both;"></div></div></div>
+__NOTOC__
+
+== Принять участие ==
+
+Существует множество способов для общения в проекте, выбирайте то, что вам больше нравится.
+
+==== Форум ====
+
+'''[http://forums.reprap.org/RepRap_community_forum| Форум сообщества (en.)]''' содержит информацию о текущих событиях проекта. Это подходящее место, чтобы связаться и сотрудничать с RepRapper'ами по всему миру. В форуме и IRC есть определенная избыточность, но, похоже, это работает.
+
+==== Списки рассылки ====
+
+У RepRap есть два списка рассылки, открытых для всех, '''[http://reprap.org/mailman/listinfo/reprap-users| пользователи RepRap]''' и '''[http://reprap.org/mailman/listinfo/reprap-dev| разработчики RepRap] '''.
+
+For more details and backgrounds, see [[Mailing Lists]].
+
+==== Интернет-чат (IRC) ====
+
+IRC-канал сообщества '''[irc://chat.freenode.net/#reprap #RepRap] на freenode''' 
+
+Если вы не знакомы с IRC, вы можете использовать свой веб-браузер. Просто нажмите http://webchat.freenode.net/?channels=reprap, чтобы присоединиться к каналу. На IRC размещается бот '' gthx '', который собирает фрагменты знаний: http://gthx.net/factoids
+
+[[IRC | Подробнее о IRC]], включая каналы для конкретных стран.
+
+==== Локальные группы пользователей и хакерские пространства ====
+
+Особый интерес для новых RepRapper'ов представляют [http://forums.reprap.org/index.php?19 форумы групп пользователей RepRap (RUG)], которые предоставляют локальные хабы для RepRappers. Если вы ищете помощь по созданию RepRap, ваш местный [http://forums.reprap.org/index.php?19 RUG-форум] или [http://hackerspaces.org/wiki/List_of_Hacker_Spaces "хакерское пространство"] может быть лучшим местом для начала.
+
+Для некоторых из RUG также доступны [[: Category: RUG | RUG-вики]], хотя многие из них являются неполными.
+
+==Помочь проекту==
+: ''Главная: [[RepRap help/ru| Помочь RepRap]]''
+===Разработка===
+Проект RepRap поддерживается сообществом энтузиастов, поэтому помощь может быть чем-то простым, вроде создания нового расширения и ведения блога о нем или размещение его в [[: Category: Development| каталоге разработок]].
+
+Официальные чертежи и исходные коды хранятся на [http://sourceforge.net/projects/reprap/develop/ RepRap Sourceforge SVN]. Если вы хотите предложить исправление или отчет об ошибке, проект RepRap использует [http://sourceforge.net/tracker/?group_id=159590 трекер неполадок Sourceforge] или вы можете напрямую связаться с [[User: AdrianBowyer | Адрианом Бойером]], если вы заинтересованы в получении доступа к коммиту, хотя, как правило, средство отслеживания ошибок - гораздо более быстрый путь к доступности вашего патча.
+
+===Документация===
+Посмотрим правде в глаза, документация во многом небрежна, и у вас, вероятно, есть идеи, как это исправить. Действуйте! Этот медиа-вики открыт для редактирования, если у вас возникли проблемы, или вы не знаете, как редактировать страницы, которые вы видите здесь, посмотрите [[RepRap help/ru | страницу справки]] (хотя на этой странице также есть легкий беспорядок... кажется, что это цикличная проблема).
+
+Вы можете найти больше информации о документации RepRap и задачах, которые необходимо выполнить на портале [[Wiki Administration]].
+
+Также потенциально есть некоторый интерес к выполнению некоторых [[Collaborative Publications| совместных публикаций]] о RepRap, однако, может быть, лучше спросить в IRC или на форумах, чтобы узнать, заинтересован ли кто-либо в настоящее время.
+
+В частности, многие думают, что было бы замечательно упростить дизайн и документировать дизайн достаточно подробно, чтобы пара 13-летних могла построить RepRap: [[education]].
+
+===Пожертвования===
+Ваш финансовый вклад поможет команде разработчиков RepRap во многих отношениях; мы всегда с пользой применяем ваши пожертвования. Будь то инвестиции в более совершенные инструменты, новые двигатели или более точно настроенные экструдеры, мы гарантируем, что ваше пожертвование напрямую поддержит наш рост как эффективного сообщества производителей.
+* [http://sourceforge.net/donate/index.php?group_id=159590 Страница пожертвований RepRap]
+* [http://www.cafepress.ca/reprap RepRap CafePress Shop] для кружек и футболок
+
+<span id="Guidelines">
+
+== Блоги и ресурсы ==
+
+=== Блоги RepRapper'ов ===
+* [http://blog.reprap.org/ Core Team Blog ] - Официальный блог команды RepRap Core
+* [http://builders.reprap.org/ Builders Blog ] - (Defunct as of July 2018) A second RepRap blog for the RepRap community
+* [[Builders/Links_and_Blogs|Links and Blogs]] -  коллекция ссылок на различные блоги и веб-сайты, которые имеют непосредственное отношение к RepRap или представляют интерес для RepRapper'ов.
+
+=== Участники ===
+* Пока есть [[Admin|администратор]]ы, мы стараемся не ставить конкретных людей на трон. Это означает, что каждый, кто вносит свой вклад в эту вики или этот проект, является участником. Вы можете посмотреть их [[Special: ActiveUsers | активность]].
+
+=== Другие ресурсы ===
+
+* [[MediaMain | Пресса о RepRap]]
+* [[RelatedSites | Похожие сайты]]
+* [[Builders/Links and Blogs | Ссылки и Блоги]]
+* [[DeveloperBookshelf | Книжная полка разработчика]] - набор электронных книг, в которых отражены некоторые ранние разработки проекта. В настоящее время состоит из коллекций различных сообщений в блоге от основных разработчиков RepRap.
+* [http://reprap.development-tracker.info RepRap Development Tracker] - внешнее веб-приложение, которое призвано стать реестром разработок в области 3D-печати на различных веб-сайтах, таких как github, Thingiverse и эта вики.
+* [https://www.reddit.com/r/reprap / r / RepRap] - RepRap на reddit.
+* [http://8ch.net/reprap/ 8ch.net/reprap/] - Связанная борда на 8chan.
+
+
+
+[[Category:Community/ru| ]]

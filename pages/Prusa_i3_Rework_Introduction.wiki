@@ -1,0 +1,71 @@
+{{Languages|Prusa i3 Rework Introduction}}
+
+{{Prusa i3 Rework Sommaire_EN}}
+
+{{Development
+|name = Prusa i3 Rework
+|status = working
+|image = PRUSA_i3_Front.jpg
+|description = Prusa Mendel Iteration 3 rework based on the EiNSTeiN VARIANT.
+|license = [[GPL]]
+|author = eMotion-Tech
+|reprap = Prusa i3
+|categories = {{tag | Prusa i3 Derivate}}, {{tag | Cartesian-XZ-head}} 
+|cadModel = [https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked gitHub]
+}}The [[Prusa_i3|Prusa Mendel i3]] is the third version of the open source 3D printer Prusa Mendel. Our version is based on an aluminium frame cut by water jet cutter and threaded rods. Axis motion is made on linear bearings, belts and pulleys or threaded rods and NEMA 17 motors.
+
+The purpose of this document is to provide a visual guide needed to build a Prusa Mendel i3 3D Printer.
+
+The machine's design files and the assembly instructions are licensed under the GPL.
+
+'''Note:''' The Prusa i3 Rework now has a version 1.5. The documentation in this wiki is for the original version.
+
+
+
+
+== Assembly instructions ==
+
+[[Image:Visuel_Prusa_i3_Rework.png|right|thumb|400px|Overview of the Prusa i3 Rework.]]
+
+# [[Prusa i3 Rework Bill of materials|Bill of materials]] 
+# [[Prusa i3 Rework Y axis assembly|Y-axis assembly]] 
+# [[Prusa i3 Rework X axis assembly|X-axis assembly]]
+# [[Prusa i3 Rework Connecting X axis and Z axis|Connecting X-axis and Z-axis]]
+# [[Prusa i3 Rework Motor assembly|Motor assembly]]
+# [[Prusa i3 Rework X and Y axis motions|X and Y-axis motions]]
+# [[Prusa i3 Rework Heated bed assembly|Heated bed assembly]]
+# [[Prusa i3 Rework Extruder assembly|Extruder assembly]]
+# [[Prusa i3 Rework CNC Assembly|CNC Assembly]]
+# [[Prusa i3 Rework Electronics and wiring|Electronics and wiring]]
+
+== Parents ==
+
+This design was inspired by older designs:
+
+* Prusa Mendel i3 EiNSTeiN VARIANT on [http://reprap.org/wiki/Prusa_i3_Build_Manual#EiNSTeiN_VARIANT Reprap.org]
+* Modified extruder designed by ch1t0 on [http://www.thingiverse.com/thing:76660 Thingiverse]
+
+== Improvements ==
+
+This design changes several features from its parents.
+
+* Extruder upgrade: Magma Hotend (by Trinity Lab) support.
+* New cooling fan duct for Magma Hotend.
+* Y Idler with a tensioner system.
+* X End Idler with endstop holder.
+* Upgrade X End Idler in order to support 624 bearing.
+* Y Motor with endstop holder.
+* Addition of Z endstop Holder in situ.
+* Addition of a Dremel FlexShaft Attachment for 3 Axis CNC Milling.
+
+== Help and support ==
+
+You can contact us with the following websites : [http://www.emotion-tech.com/ eMotion Tech] or [http://www.reprap-france.com/ Reprap-France.com] par le biais de la rubrique Contact.
+
+==How to get it?==
+
+* Printable STL part files are available on [http://www.thingiverse.com/thing:119616 Thingiverse] and [https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github].
+* The frame DXF files (for laser/waterjet cutting) are available on [https://raw.githubusercontent.com/EiNSTeiN-/Prusa3/master/single_plate/src/frame/6mm/Prusa3ALU-FREZOVANY-v4.dxf Github]. Note: the Rework uses the EiNSTeiN frame, which was adapted from the original Prusa design to accommodate 10mm threaded rods.
+* [http://www.replikeo.com/en/3d-printer-kits/9-prusa-i3-3d-printer-full-kit-.html Kits from 249$]
+
+[[Category:Prusa i3 Rework| ]]

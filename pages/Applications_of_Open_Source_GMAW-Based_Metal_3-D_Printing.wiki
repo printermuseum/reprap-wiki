@@ -1,0 +1,62 @@
+{{MOST}}
+{{MOST-RepRap}}
+==Source==
+* Yuenyong Nilsiam, Paul Sanders, and Joshua M. Pearce. [http://www.mdpi.com/2504-4494/2/1/18 Applications of Open Source GMAW-Based Metal 3-D Printing]. ''Journal of Manufacturing and Materials Processing'' '''2018''', 2(1), 18; doi: https://doi.org/10.3390/jmmp2010018  [https://www.academia.edu/36158649/Applications_of_Open_Source_GMAW-Based_Metal_3-D_Printing open access]
+** These 3-D models as STL files can be found at https://osf.io/bbbtd
+
+*Slicing:
+** Instructions: [[MOST Metal Cura]]
+** Source code: https://github.com/mtu-most/MOSTMetalCura
+** original source: Ultimaker/CuraEngine (2015) https://github.com/Ultimaker/CuraEngine and Ultimaker/CuraEngine (2015) https://github.com/Ultimaker/CuraEngine 
+** MOST metal slicing examples https://osf.io/6u5sp/
+
+==Abstract==
+
+[[image:Metal3dp-burner.jpg|right|300px]]
+The metal 3-D printing market is currently dominated by high-end applications, which make it inaccessible for small and medium enterprises, fab labs, and individual makers who are interested in the ability to prototype and additively manufacture final products in metal. Recent progress led to low-cost open-source metal 3-D printers using a gas metal arc welding (GMAW)-based print head. This reduced the cost of metal 3-D printers into the range of desktop prosumer polymer 3-D printers. Consequent research established good material properties of metal 3-D printed parts with readily-available weld filler wire, reusable substrates, thermal and stress properties, toolpath planning, bead-width control, mechanical properties, and support for overhangs. These previous works showed that GMAW-based metal 3-D printing has a good adhesion between layers and is not porous inside the printed parts, but they did not proceed far enough to demonstrate applications. In this study, the utility of the GMAW approach to 3-D printing is investigated using a low-cost open-source metal 3-D printer and a converted Computer Numerical Control router machine to make useful parts over a range of applications including: fixing an existing part by adding a 3-D metal feature, creating a product using the substrate as part of the component, 3-D printing in high resolution of useful objects, near net objects, and making an integrated product using a combination of steel and polymer 3-D printing. The results show that GMAW-based 3-D printing is capable of distributed manufacturing of useful products for a wide variety of applications for sustainable development. 
+
+
+==Keywords==
+[[3-D printing]], [[gas metal arc weld]], GMAW, metal inert gas welding, [[MIG welding]], [[additive manufacturing]];metal printing;[[open-source hardware]]; [[RepRap]];  welder;welding;  Metal 3-D printing, Low cost metal 3-D printer, Open-source metal 3-D printer, GMAW 3-D printing
+
+==See also==
+[[image:Cncrparts-horseshoe.jpg|right|300px]]
+* [[Open-source metal 3-D printer]]
+* [[Integrated Voltage—Current Monitoring and Control of Gas Metal Arc Weld Magnetic Ball-Jointed Open Source 3-D Printer]]
+* [[Low-cost Open-Source Voltage and Current Monitor for Gas Metal Arc Weld 3-D Printing]]
+* [[Slicer and process improvements for open-source GMAW-based metal 3-D printing]]
+* [[MOST open-source metal 3-D printer v2]]
+* [[Substrate Release Mechanisms for Gas Metal Arc Weld 3D Aluminum Metal Printing]] - how to get your print off the substrate with a hammer
+* [[In Situ Formation of Substrate Release Mechanisms for Gas Metal Arc Weld Metal 3-D Printing]]
+* [[Open-source Lab]]
+* [[Open source 3-D printing of OSAT]]
+* [[Applications of Open Source 3-D Printing on Small Farms]]
+* [[Building research equipment with free, open-source hardware ]]
+* [http://metal2014.weblog.tudelft.nl/ Delft University of Technology - MIG+ Prusa I3]
+* [http://www.weld3d.com/ Weld 3D] - 1st commercial spin off
+* see literature on "wire arc additive manufacturing" (WAAM)
+
+==Media==
+* Open Source Advocate Dr. Joshua Pearce Publishes Paper on Inexpensive GMAW Metal 3D Printing [https://3dprint.com/207034/joshua-pearce-gmaw-paper/ 3D Print], [http://badbluetech.bitnamiapp.com/p.php?sid=99281372 Bad Blue Tech]
+* Michigan Tech engineers develop open-source GMAW metal 3D printer for only $1,200 [http://www.3ders.org/articles/20180316-michigan-tech-engineers-develop-open-source-gmaw-metal-3d-printer-for-only-1200.html 3Ders], [http://tuxmachines.org/node/109902?quicktabs_authors=0 Tux Machines], [https://futurelab3d.com/michigan-tech-engineers-develop-open-source-gmaw-metal-3d-printer-for-only-1200/ FutureLab 3D]
+* La stampante 3D in metallo GMAW tecnologia di stampa 3D in metallo a basso costo e open source [http://www.stamparein3d.it/la-stampante-3d-in-metallo-gmaw-tecnologia-di-stampa-3d-in-metallo-a-basso-costo-e-open-source-19677-2/ Stampare in 3D]
+* 密歇根工程师开发只需1200美元的开源GMAW金属3D打印机 [http://www.3ddayin.net/3ddayinjibaojia/34474.html 3D Day In]
+* 工程师开发出只需1200美元的开源GMAW金属3D打印机 [http://www.3dhoo.com/news/guowai/39888.html 3D Hoo]
+* 工程师开发出只需1200美元的开源GMAW金属3D打印机 [http://3dprint.ofweek.com/2018-03/ART-132101-8140-30211020.html 3D Print of the Week (9,830)]
+* 工程师开发出只需1200美元的开源GMAW金属3D打印机 [https://kd.youth.cn/news/detail2?id=1850578 KD Youth (97)]
+* 仅需1200美元！工程师开发开源GMAW金属3D打印机 [http://www.xincailiao.com/news/news_detail.aspx?id=157198 Xincailiao]
+* 仅需1200美元！工程师开发开源GMAW金属3D打印机 [http://www.tdcheml.com/article-499100.html Today Chemical]
+* 工程师开发开源GMAW金属3D打印机，仅需1200美元  [http://maker8.com/article-9851-1.html Maker8]
+* 美国新的开源金属3D打印机，成本低至1200美元 [https://www.i3dpworld.com/techzone/view/4895 3D Printing World]
+* 工程師開發出只需1200美元的開源GMAW金屬3D印表機 [https://read01.com/4DyOaD4.html Read 01 (3,313)]
+* 開源金屬3D印表機只需1200美元，密西根理工學院的工程師開發 [https://kknews.cc/tech/mqm9qq9.html KK News (1,396)]
+* 工程师开发出只需1200美元的开源GMAW金属3D打印机 [http://www.itmsc.cn/m/view.php?aid=211334 ITMSC]
+* Джошуа Пирс опубликовал проект недорогого 3D-принтера для печати металлами [http://3dtoday.ru/blogs/news3dtoday/joshua-pearce-published-its-draft-budget-3d-printer-metals/ 3D Today (26,642)]
+* [https://hackaday.com/2018/04/06/can-you-3d-print-an-axe/#comment-4464983 Can You 3D Print an Axe?] - Hack A Day (9173)
+
+
+
+[[Category:3D printing]]
+
+[[Category:Open source scientific hardware]]
+[[Category:Metal 3D printing]]

@@ -1,0 +1,22 @@
+{{RepRapNavigation ES|name=Mendel}}
+
+== General ==
+* [[Builders/Config/Getting Started|Encendiendo la RepRap(en inglés)]]
+
+== Mecánica ==
+* [[Mendel User Manual: Extruder|Ayuda del Extrusor(en inglés)]]
+
+==Software y Firmware==
+{{notice|Las páginas listadas aquí desafortunadamente contienen materiales y temas duplicados. Por favor ayúdanos a arreglarlo.}}
+* [[Instalando_RepRap_en_tu_computador|Instalando el software anfitrión RepRap]]
+* [[Builders/Config_Methods|Configurando tu RepRap(en inglés)]]
+* [[Mendel User Manual: Firmware Software|Ayuda del Firmware(en inglés)]]
+* [[Mendel User Manual: Host Software|Como imprimir las piezas(en inglés)]]
+* [[User Manual: Host Software|Ayuda del software anfitrión(en inglés)]]
+
+=== Archivos y formatos ===
+* [[Mendel User Manual: RepRapGCodes|Códigos G de RepRap(en inglés)]] - Esto define todos los códigos G usados en la comunicación desde el computador anfitrión a la máquina RepRap.
+* [[Java Software Preferences File|Archivo de preferencias del software de Java(en inglés)]]
+* [[MultipleMaterialsFiles| formato de archivos RFO(en inglés)]] - Cargando y guardando múltiples objetos en la base de construcción de RepRap.
+
+[[Category:Mendel/es]]

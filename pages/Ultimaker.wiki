@@ -1,0 +1,208 @@
+{{Development
+|name = Ultimaker
+|image = UltimakerRev3-thumb.jpg
+|description = documenting a generic tool/artpiece
+|license = Creative Commons
+|author = ErikDeBruijn
+|url = https://community.ultimaker.com/
+|status = Working
+|cadModel = https://www.thingiverse.com/thing:8563
+|categories = }} 
+
+{|
+|- style="vertical-align:top;"
+| [[Image:UltimakerRev3.jpg|400px]]
+
+||
+The Ultimaker is a [[RepStrap]] with the following key features:
+* Moving [[Erik's Bowden Extruder|Bowden extruder]], allowing tall models to be printed very fast.
+* Parallel kinematics, all motors are stationary, moving mass is very low, allowing for 500mm/s travel rates.
+* Largest build envelope for its footprint (210*210*220mm print volume, single toolhead mode).
+* Easy to assemble.
+* High accuracy printing (down to about 50 micron in every direction)
+* Well thought out, production ready design.
+* Ships with official Arduino Mega 2560. Soon to ship with Open Source Pololu stepper driver replacement (open source upon first shipping).
+|}
+
+
+= High accuracy =
+Because of the bowden system and low-mass moving parts, the same amount of layers can be printed as is common. This means that the Z-resolution can be the same, e.g. all the way down to a 10 micron layer height as any other printer.
+
+[[File:UltimakerPrint1.jpg|300px]]
+
+=Documentation=
+Ultimaker used to have its own Wiki. By 2020 the information about the Ultimaker Original is however no longer to be found on the Ultimaker Wiki. So documentation can now be done on this RepRap wiki.
+
+Ultimaker/MakerBot (as of [https://community.ultimaker.com/topic/41563-ultimaker-and-makerbot-announce-closing-of-merger/ September 2022 Ultimaker and MakerBot merged]) does however still have some '''support pages''' available about the [https://support.makerbot.com/s/topic/0TO5b000000Q4w8GAC/ultimaker-original Ultimaker Original] and the [https://support.makerbot.com/s/topic/0TO5b000000Q4w9GAC/ultimaker-original Ultimaker Original +]
+
+Drawings of the laser cut files are available on Thingiverse
+* [http://www.thingiverse.com/thing:8563 Original files as published by Ultimaker]. 
+* A couple of [https://www.thingiverse.com/thing:8563/remixes remixes] are also available on Thingiverse. Like [https://www.thingiverse.com/thing:596868 this one] where the "basement" is increased to allow space for a RAMPS 1.4 board, and a 24V power supply.
+* [https://www.thingiverse.com/thing:174416 DXF files], so a CNC can be used rather than laser cutting
+* Files in [https://www.thingiverse.com/thing:40865 SketchUp format]
+
+Parts lists can be found on [https://github.com/Ultimaker Github]. 
+* For [https://github.com/Ultimaker/UltimakerOriginal Ultimaker Original]
+* For the [https://github.com/Ultimaker/HeatedBedUpgrade Heated Bed Upgrade]
+* For [https://github.com/Ultimaker/Ultimaker-Original-Plus Ultimaker Original +]
+
+Assembly manual for Ultimaker Original
+* [https://support.makerbot.com/s/article/1667337616710 Web page] - [https://makerbot.my.salesforce.com/sfc/p/#j0000000HOnW/a/5b000004VUDE/4BMFxDqG3WB3lzOw8v1Pz_te0Ugy1uswcaDb_f4m_Rk Direct link to Assembly PDF file ]
+
+Assembly manual for Ultimaker Original +
+* [https://support.makerbot.com/s/article/1667337895706 Web page] - [https://makerbot.my.salesforce.com/sfc/p/#j0000000HOnW/a/5b000004VSUi/.jsP1AQoODwCn0dlzUNdre6jioyQJufG8LPSseDQiQc Direct link to Assembly PDF file]
+
+=Support=
+See the [https://support.ultimaker.com/hc/en-us/articles/360017922379-End-of-Life-policy Ultimaker End-of-Life-policy page], for details about products that are no longer supported by Ultimaker. 
+
+First end-of-life statement was published on Oct 6th, 2020, and some Ultimaker products will no longer be supported by Ultimaker, from Oct, 6th, 2021
+
+===3-Party support===
+Because Ultimaker is however also still true to their commitment to open source, then support and parts may be available from 3-party sellers and supporters.
+* For help on assembly, troubleshooting, spare parts or modifications contact Sam Bianchi Bazzi at: http://manufat.com/ultimaker-italia
+* [https://fbrc8.com/collections/ultimaker-original-spare-parts fbrc8] also offers support and parts
+
+=Electronics=
+CAD files for the electronics are up at:
+* [[Ultimaker's v1.1 PCB]].
+* [[Ultimaker's v1.2 PCB]].
+* [[Ultimaker's v1.3 PCB]].
+* [[Ultimaker's v1.5.3 PCB]].
+* [[Ultimaker's v1.5.4 PCB]].
+* [[Ultimaker's v1.5.6 PCB]].
+* [[Ultimaker's v1.5.7 PCB]].
+* [https://github.com/Ultimaker/Ultimaker-Original-Plus/tree/master/1091_Main_board_v2.1.1_(x1) Ultimaker's 2.1.1 PCB] (UMO+ electronics board)
+* [https://github.com/Ultimaker/Ultimaker2/tree/master/1546%20ultimainboard%20V2.1.4 Ultimaker's 2.1.4 PCB]
+
+=Firmware=
+== Version 15.04.6 (Ultimaker Marlin)==
+Ultimaker makes it own host and slicer software, called [https://ultimaker.com/software/ultimaker-cura Cura]. This host software can also upload the latest official version of firmware for your printer. 
+
+Currently the latest official update of firmware for the Ultimaker Original is version 15.04.6 <br>
+This version of the firmware is also available on [https://github.com/Ultimaker/Marlin/tree/Marlin_v1 Github]
+
+Versions of the 15.04.x firmware, that include the [https://github.com/Ultimaker/Marlin/tree/Marlin_UM_HeatedBedUpgrade heated bed upgrade] (and for [https://github.com/Ultimaker/Marlin/tree/Marlin_UM_Original_Plus UMO+] and more) are also available at Github. Select a different branche (other than 'Master') in order to get/download those versions of the firmware.
+
+== Version 17.12 (a fork of Ultimaker Marlin)==
+AmedeeBulle (Philippe Vanhaesendonck) has made a website that can compile versions of the Ultimaker Marlin firmware, for upgrades (and/or variations) of the 'Ultimaker Original', and the 'Ultimaker Original+'. Options also include the 'Ultimaker Original Heated Bed Kit (HBK)', as well as DIY Heated Bed builds.
+
+For the online compiler website see: [https://bultimaker.bulles.eu/ bultimaker.bulles.eu] 
+
+For 17.12 source code see: [https://github.com/AmedeeBulle/Marlin github.com/AmedeeBulle/Marlin]
+
+==Marlin 2.0.x==
+It is possible to upgrade the firmware to the latest version 2.0.x of Marlin. 
+
+You need to download two items, in order to compile the Marlin Firmware: 
+: a) The [https://github.com/MarlinFirmware/Marlin Firmware source code files]
+: b) The [https://github.com/MarlinFirmware/Configurations configuration example files] 
+
+Replace the configurations files in the downloaded Marlin Firmware source code files, with the configuration files from the Ultimaker folder in the downloaded 'configuration example files'. Then compile and upload. 
+
+: The path to Ultimaker examples of the 'Marlin configuration example files' are located at: <code>Configurations/config/examples/Ultimaker/</code>
+
+: When downloading the [https://github.com/MarlinFirmware/Marlin Firmware source code files], you can select the desired Marlin Firmware release, from github, by clicking [[image:github-branch-select-button.jpg|80px]] (branch select button) - and then picking the ''Tags'' tab.  <br>
+As of this writing (May 2021) the latest release version was 2.0.8.2
+
+
+See below for links about: 'How to compile and upload the Firmware to the controller board'
+
+==How to compile and upload the Firmware to the controller board==
+If you do not use [https://ultimaker.com/software/ultimaker-cura Cura] to upload firmware to the controller board, then you can use Arduino IDE or PlatformIO in order to compile and upload the firmware you get from Github.
+
+'''Arduino IDE'''
+
+When using Arduino IDE, you also need to have some 3rd-party libraries installed. Some (or all) of these libraries can be installed in the Arduino IDE by using the library manager, included in the Arduino IDE. Arduino IDE can be downloaded from the [https://www.arduino.cc/en/Main/Software Arduino site] <br> 
+- by Mid 2021 it is uncertain if the latest versions of Marlin 2.0.x can still be compiled using the Arduino 1.x IDE. You should rather use the PlatformIO option described below.
+
+'''PlatformIO'''
+
+If you choose to use platformIO, then the Marlin.org web site has a good [https://marlinfw.org/docs/basics/install.html install guide]. The platformIO system will automatically manage libraries.
+
+=Parts=
+==Thermocouple for UMO==
+The ''Ultimaker Original'' (UMO) uses a K-type Thermocouple as the temperature sensor for the hot-end. 
+
+[[File:UMO-K-type-Thermocouple.png|150px]]
+
+On the hot-end assembly there is a small PCB with an AD597 thermocouple sensor chip, which is specifically designed (and laser trimmer), to work well with a K-type sensor.  The AD597 chip amplifies the very low-voltage signal (mV range) to the 0-5V range, that is better suited for sensing by an analog pin on the Arduino 2560 chip used on the electronics.
+
+For design files see: [[Ultimaker%27s_v1.5.7_PCB#Prototype_.2F_Design|Ultimaker's v1.5.7 PCB - Thermocouple]]
+
+Please note that the AD597 chip is a SMD version of the similar AD595 DIL chip. 
+
+
+Learn more about Thermocouples her: 
+* [[Thermocouple_Sensor_v1.0]] (AD595)
+* [[ExtThermoCouple_1.0]] (AD597)
+* [https://learn.adafruit.com/thermocouple learn.adafruit.com Thermocouple] (MAX31855 - SPI)
+* [https://www.instructables.com/id/How-to-use-MAX6675-Thermocouple-Amplifier-with-RAM/ Instructable about RAMPS, Marlin, Max6675 and Thermocouple] (Max6675 - SPI)
+
+
+UMO sources:
+* https://www.reprap.me/ad597-k-type-thermocouple-sensor-board.html
+* [https://www.aliexpress.com/w/wholesale-ad597-ultimaker.html Aliexpress search]
+
+==Temperature sensor on the UMO+==
+The ''Ultimaker Original Plus'' (UMO+) changed electronics (to ver 2.x.x), and also changed to a different type of temperature sensor. The new type of temperature sensor is a PT100B type sensor.  
+
+The cable on the temperature sensor for the UMO+ is 1.5 meters long
+
+== Belts == 
+The UMO and UMO+ uses MXL belts, that has a pitch of 2.032mm. The belts are 6mm wide.
+
+The belts for X and Y movement has 300 teeth (B300MXL), and thus a length of 609.600mm.
+
+The belts that reach between the steppers and the X/Y axis have 100 teeth (B100MXL), and thus a length of 203.2mm
+
+MXL tooth profile: [[File:MXL-belt-profile.jpg|80px]]
+
+
+It is also possible to use GT2 belts on the UMO and UMO+. GT2 belts have a pitch of 2.0mm
+
+GT2 tooth profile: [[File:GT2-belt-profile.jpg|80px]]
+
+
+Both types of belts work well on the UMO and UMO+. See also this [https://community.ultimaker.com/topic/2152-changing-from-mxl-to-gt2-belts-and-other-xy-goodness/?do=findComment&comment=34069 Ultimaker forum discussion]
+
+
+Read more about belts and pullies here: 
+* [[GT2_Timing_Belt]] 
+* [[Belts_and_Pulleys]]
+* [https://www.sdp-si.com/products/details/timing-belt-detail.php SDP/SI Timing Belt Information]
+* [https://www.robotdigg.com/category/29/MXL-Endless-Belt MXL Belts]
+
+=Upgrades and additions=
+* [[Ultimaker#UltiController_LCD|UltiController a LCD display for Ultimaker Original]]
+* [[Ultimaker#Ultimaker_Spacer|Ultimaker Spacer]]
+* [[Ultimaker#Heated_Bed_Upgrade|Ultimaker's Heated Bed Upgrade]]
+* [[Ultimaker_Diamond|Diamond Hotend for Ultimaker]]
+* [https://www.youmagine.com/search/collections?search=ultimaker+original YouMagine.com collections on Ultimaker Original]
+* [https://www.youmagine.com/ultierik/collections/ultimaker-2-upgrades-8ee70490-39ee-4a21-8b51-a9de8d7f4aa5 YouMagine.com collection of Ultimaker2 Upgrades by Erik de Bruijn]
+* [https://www.printables.com/search/models?q=ultimaker Printables Ultimaker Search]
+
+
+==UltiController LCD==
+The UltiController is an LCD and SCcard option for the Ultimaker Original. With the UltiController it became possible to print directly from a gcode file on a SDcard. 
+
+[[File:UltiController10.jpg]]
+
+Source files for the [https://www.thingiverse.com/thing:27039 UltiController PCB on Thingiverse]
+
+Source files for the [https://www.thingiverse.com/thing:373043 Laser cut case parts on Thingiverse]
+
+==Ultimaker Spacer==
+The Ultimaker cabinet is designed so they can be stacked. Because of the bowden tube, there is however a need for some space between any two stacked Ultimaker printers. This is where the ''Ultimaker Spacer'' comes into play. 
+
+[[File:UltimakerSpacer.jpg|250px]]
+
+Source files for the [https://www.thingiverse.com/thing:39452 Ultimaker Spacer on Thingiverse]
+
+== Heated Bed Upgrade ==
+[[File:UltimakerHeatBedUpgrade.jpg|250px]] 
+
+* [https://support.ultimaker.com/hc/en-us/articles/360012097819 Upgrade Kit web page]
+* [https://github.com/Ultimaker/HeatedBedUpgrade Sources for the Heated Bed Upgrade on Github]
+* [https://www.youtube.com/watch?v=OWZi_rvBJ6o&t=2s&ab_channel=Ultimaker Ultimakers video introduction of the UMO+ with the Heated Bed, on Youtube]
+
+[[Category:Ultimaker| ]]

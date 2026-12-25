@@ -1,0 +1,288 @@
+{{Deprecated/de|Gen7 Board-ARM 2.0}}
+
+{{Languages|Gen7 Board-AVR 1.5}}
+{{Gen7Board/de}}
+{{Development
+|name = Generation 7 Electronics Board
+|status = working
+|image = Gen7 v1.5 Preassembled.jpeg
+|description = Generation 7 Electronics
+|license = [http://creativecommons.org/licenses/by-nc-sa/3.0/ Creative Commons BY-NC-SA 3.0]
+|author = Traumflug
+|categories = [[:Category:Mendel_Development|Mendel Development]]
+[[Category:Mendel_Development]]
+|cadModel = [http://github.com/Traumflug/Generation_7_Electronics GitHub]
+|url = (none)}}
+
+
+=Woher bekomme ich...=
+
+[[File: Gen7 Board 1.5 Layout.png | thumb | right | Vorschau Layout]]
+[[Image:Gen7Board 1.4 isolation milled PCB.jpeg | thumb | right | Platine nach dem Isolationsfräsen. (v. 1.4)]]
+[[Image:Gen7Board 1.4 etched photo-resist PCB.jpg|thumb|right| Geätzte Platine (v. 1.4)]]
+
+====...Kits?====
+
+* [http://reprap-diy.com RepRap DIY] &nbsp; ([[User:Traumflug | Traumflug]]'s outlet )
+
+Es gibt die Platine einzeln, Bauteilesets einzeln oder als alles als Kit.
+
+====... die Platine?====
+
+Der Gedanke von Gen7 ist, dass jeder seine Platine selbst und mit einfachen Mittel herstellen kann. Man kann diese konventionell ätzen oder mit seinem RepRap und speziellem Werkzeug fräsen.
+Näheres ist [[Generation_7_Electronics#PCB_Manufacturing | auf der Hauptseite beschrieben]].
+
+Wer die Platine kommerziell anbieten möchte, soll sich direkt an den Autor wenden [[email removed] Traumflug].
+
+====... die Komponenten?====
+
+Wenn die Komponenten nicht im Kit bezogen wurden, lohnt sich ein Blick in die [[#Bauteile | Bauteilliste]].
+
+=Bauteile=
+
+zu beachten:
+
+* Die Pololu Schrittmotortreiber verfügen schon über Stiftleisten. Diese muss man nicht zusätzlich kaufen.
+* Die Platine benötigt zur Einstellung des "Microsteppings" bis zu acht Jumper.
+* 1/4&nbsp;W Widerstände sind nicht verkehrt, auch wenn die Bezeichnungen im Layout 1/8&nbsp;W lautet.
+* Die Pololus können mit einer Spannung bis zu 35&nbsp;V arbeiten. Die Elkos sollte hierfür ausgelegt sein.
+* Vergessen Sie nicht, dass die Kabel auch an das Board angeschlossen werden müssen. Hierfür sind Stecker und gegebenenfalls Crimpkontakte nötig.
+
+==Elektronische Bauteile==
+
+Die Liste ist nach Aufbaureihenfolge geordnet.
+
+{| class="wikitable"
+|-
+! Name
+! Anzahl
+! Bezeichner
+! Bemerkungen
+|-
+! MCP2200 I/SO
+| align="right" | 1
+| U2
+| Das ist der USB-TTL Adapter.
+|-
+! 0.6&nbsp;mm Draht
+| align="right" | 50 cm
+|
+| Für die Drahtbrücken auf einseitigen Platinen.
+|-
+! Resistor 10&nbsp;Ohms
+| align="right" | 2
+| R11, R12
+
+|
+|-
+! Resistor 560&nbsp;Ohms
+| align="right" | 2
+| R14, R22
+|
+|-
+! Resistor 1&nbsp;kOhms
+| align="right" | 8
+| R1, R2, R4, R6, R8, R10, R16, R18
+|
+|-
+! Resistor 4.7&nbsp;kOhms
+| align="right" | 2
+| RT1, RT2
+|
+|-
+! Resistor 10&nbsp;kOhms
+| align="right" | 2
+| R3, R30
+|
+|-
+! Diode 1N4004
+| align="right" | 2
+| D1, D2
+|
+|-
+! Coil 10&nbsp;uH
+| align="right" | 1
+| L1
+|
+|-
+! Crystal 12&nbsp;MHz
+| align="right" | 1
+| U7
+| Same housing as the one below, the number on the part reads the frequency.
+|-
+! Crystal 16&nbsp;MHz or 20&nbsp;MHz
+| align="right" | 1
+| U6
+|
+|-
+! Reset Switch
+| align="right" | 1
+| RESET
+|
+|-
+! Ceramic Capacitor 0.1&nbsp;uF
+| align="right" | 13
+| C8, C9, C10, C11, C12, C13, C14, C16, C17, C18, C19, C20, C21
+|
+|-
+! LED 3&nbsp;mm Green
+| align="right" | 5
+| RxLED, TxLED, LED2, LED5, +5V
+|
+|-
+! LED 3&nbsp;mm Yellow
+| align="right" | 1
+| Standby
+|
+|-
+! Ceramic Capacitor 22&nbsp;pF
+| align="right" | 4
+| C3, C4, C5, C15
+|
+|-
+! Electrolytic Capacitor 10&nbsp;uF
+| align="right" | 2
+| CT1, CT2
+|
+|-
+! Electrolytic Capacitor 100&nbsp;uF
+| align="right" | 4
+| C1, C2, C6, C7
+|
+|-
+! Jumper Header 2&nbsp;Pin Pairs
+| align="right" | 4 pair
+| J2/J3, J5/J6, J8/J9, J11/J12
+| cut them into appropriate pieces
+|-
+! Jumper Header 2&nbsp;Pin
+| align="right" | 2
+| J13, J14
+| cut them into appropriate pieces
+|-
+! Jumper for the two above
+| align="right" | 9
+|
+|-
+! ICSP Header
+| align="right" | 1
+| CONN6
+| alternatively, assemble this out of the remainings of the Jumper 2&nbsp;Pin Headers
+|-
+! Pololu Header
+| align="right" | 8 or 4
+| U2, U3, U4, U5
+| cut them to appropriate length if needed, you want 8x 8&nbsp;pins
+|-
+! Socket for the ATmega
+| align="right" | 1
+| U1
+|
+|-
+! ATmega 1284P-PU
+| align="right" | 1
+|
+|
+|-
+! Alternative: ATmega 644-20PU (or 644P-20PU)
+| align="right" | 1
+|
+|
+|-
+! MOSFET IRLB 8743
+| align="right" | 2
+| Q1, Q2
+|
+|}
+
+==Connectors==
+
+{| class="wikitable"
+|-
+! Name
+! Anzahl
+! Bezeichner
+! Bemerkungen
+|-
+! Molex KK100 2&nbsp;Pin Header
+| align="right" | 2
+| TEMP_EXT, TEMP_BED
+|
+|-
+! Cable Connector for the above
+| align="right" | 2
+|
+|
+|-
+! Crimp Contact for the above
+| align="right" | 4
+|
+|
+|-
+! Molex KK100 3&nbsp;Pin Header
+| align="right" | 3
+| X_MIN, Y_MIN, Z_MIN
+| Reichelt are tested to be fully compatible with Molex
+|-
+! Cable Connector for the above
+| align="right" | 3
+|
+|
+|-
+! Crimp Contact for the above
+| align="right" | 9
+|
+| same as for TEMP_EXT, TEMP_BED above
+|-
+! Molex KK100 4&nbsp;Pin Header
+| align="right" | 4
+| X_MOT, Y_MOT, Z_MOT, E_MOT
+|
+|-
+! Cable Connector for the above
+| align="right" | 4
+|
+|
+|-
+! Crimp Contact for the above
+| align="right" | 16
+|
+|
+|-
+! USB-B Connector
+| align="right" | 1
+| CONN1
+|
+|-
+! Heater Header Molex 26-48-1045 (2&nbsp;Pin)
+| align="right" | 2
+| HEATER_EXT, HEATER_BED
+|
+|-
+! Cable Connector for the above
+| align="right" | 2
+|
+|
+|-
+! Crimp Contact for the above
+| align="right" | 4
+|
+|
+|-
+! Alternative to Heater Header: 2&nbsp;Pin Screw Terminal
+| align="right" | 2
+| HEATER_EXT, HEATER_BED
+|
+|-
+! Disk Power Header
+| align="right" | 2
+| CONN2, CONN3
+| also see [[DIY 4 pin molex connector]]
+|-
+! ATX24 Power Connector
+| align="right" | 1
+| CONN1
+| Molex Mini-Fit 44206-0007. Also known as VAL-U-LOK (20 or 24 Pins).
+|}
+
+[[Category:Generation 7 electronics]]

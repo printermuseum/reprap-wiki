@@ -1,0 +1,104 @@
+{{Languages|RepRap Options}}
+{{merge from | Resources }}
+
+== Vista complessiva di una RepRap ==
+(****10/09/2022 IN COSTRUZIONE ****)
+
+Questa pagina offre una visione generale delle parti che compongono una RepRap.
+
+Tuttavia se si desidera passare immediatamente alla costruzione si possono visitare, per maggiori informazioni, le pagine  "[[The incomplete RepRap beginner's guide]]" e "[[Build_instructions]]". Per ulteriori informazioni si possono anche visitare le pagine accessibili attraverso i link riportati nella sezione [[RepRap Options/it#Modelli|Modelli]] presente in questa pagina.
+
+[[File:Struttura RepRap.svg|thumb|upright=2.5|Moduli di una RepRap.]]
+
+Per avere una visione generale di una stampante RepRap è utile dare uno sguardo ai vari modelli riportati più avanti nella pagina per poi esaminare più in dettaglio i quattro moduli principali.
+
+* Gli strumenti software.
+* I componenti elettronici.
+* Le parti meccaniche.
+* L'estrusore.
+
+== Modelli ==
+
+L'universo RepRap è in costante espansione, di seguito sono riportati alcuni modelli. 
+Fate click sul nome del modello scelto, riportato sotto l'immagine, per aprire una pagina dove è viene descritto in modo approfondito.
+
+<gallery widths=200 heights=150 perrow=6>
+File:All 3 axes fdmd sml.jpg|[[Darwin]] (''licenza: [[GPL]]'')|link=[[Darwin]]
+File:Mendel.jpg|[[Mendel]] (''licenza: [[GPL]]'')|link=[[Mendel]]
+File:assembled-prusa-mendel.jpg|[[Prusa Mendel]] (''licenza: [[GPL]]'')|link=[[Prusa Mendel]]
+File:Prusai3-metalframe.jpg|[[Prusa i3]] (''licenza: [[GPL]]'')|link=[[Prusa i3]]
+File:huxley.jpg|[[Huxley]] (''licenza: [[GPL]]'')|link=[[Huxley]]
+File:Holliger.jpeg|[[Holliger]] (''licenza: [[GPL]]'')|link=[[Holliger]]
+File:Wolfy11.jpg|[[Wolfy1.1]] (''licenza: [[GPL]]'')|link=[[Wolfy1.1]]
+File:Mix-g1.jpeg|[[Mix_g1|Mix G1]] (''licenza: [[GPL]]'')|link=[[Mix_G1]]
+File:DSC0382-682x1024.jpg|[[RepRap Morgan]] (''licenza: [[GPL]]'')|link=[[RepRap Morgan]]
+File:Simpson2013.jpg|[[Simpson]] (''licenza: [[GPL]]'')|link=[[Simpson]]
+File:3DPrintMi.JPG|[[3DPrintMi]] (''licenza: [[GPL]]'')|link=[[3DPrintMi]]
+File:printrbot.jpg|[[Printrbot]] (''licenza: [[CC-BY-SA]]'')|link=[[Printrbot]]
+File:Wallace.jpg|[[Wallace]] (''licenza: [[GPL]]'')|link=[[Wallace]]
+File:Microbot.jpg|[[Tantillus]] (''licenza: [[GPL]]'')|link=[[Tantillus]]
+File:Tantillus_R_001.jpg|[[Tantillus R]] (''license: [[GPL]]'')|link=[[Tantillus R]]
+File:CartesioW1.jpg|[[Cartesio]] (''licenza: [[CC-BY-NC-SA]]'')|link=[[cartesio]]
+File:Towersimple.jpg|[[TowerSimple]] (''licenza: [[GPL]]'')|link=[[TowerSimple]]
+File:Reprappro-Mendel.jpg|[[RepRapPro_Mendel|RepRapPro Mendel]] (''licenza: [[GPL]]'')|link=[[RepRapPro Mendel]]
+File:Reprappro-huxley.jpg|[[RepRapPro_Huxley|RepRapPro Huxley]] (''licenza: [[GPL]]'')|link=[[RepRapPro Huxley]]
+File:Eventorbot_reprap_1.jpg|[[Eventorbot]] (''licenza: [[CC-BY-SA]]'')|link=[[Eventorbot]]
+File:Kossel.jpg|[[Kossel]](''licenza:[[GPL]]'')|link=[[Kossel]]
+File:3D_Printer1.jpg|[[3drag]] (''licenza: [[CC-BY-SA]]'')|link=[[3drag]]
+File:MendelMaxPlaceholder.jpg|[[MendelMax]] (''licenza: [[GPL]]'')|link=[[MendelMax]]
+File:MendelMax2 front.jpg|[[MendelMax 2.0]] (''licenza: [[GPL]]'')|link=[[MendelMax 2.0]]
+File:Mendel90_Dibond.jpg|[[Mendel90]] (''licenza: [[GPL]]'')|link=[[Mendel90]]
+File:Open-closed.jpg |[[case-rap]] (''licenza: [[GPL]]'')
+File:GD01 A.jpg|[[GolemD]] (''licenza: [[CC-BY-SA]]'')|link=[[GolemD]]
+File:LOGO_D180PIX.jpg|[[Wood3D]] (''licenza: [[CC-BY-NC-SA]]'')|link=[[Wood3d]]
+File:Foldaslot36.jpg|[[FoldaRap]] (''licenza: [[GPL]]'')|link=[[FoldaRap]]
+File:AdaptoBIG.jpg|[[Adapto]] (''licenza: [[GPL]]'')|link=[[Adapto]]
+File:SibRap.jpg|[[SibRap]] (''licenza: [[http://www.gnu.org/licenses/gpl-3.0.html GPLv3]]'')|link=[[SibRap]]
+File:Haeckel1.JPG|[[Haeckel]] (''licenza: [[GPL]]'')|link=[[Haeckel]]
+File:3DMakerWorld_Artifex_Front.jpg|[[Artifex]] (''licenza: [[CC-BY-SA]]'')|link=[[Artifex]]
+File:R-360.jpg|[[R_360|R-360]] (''licenza: [[CC-BY-SA]]'')|link=[[R_360]]
+File:Smartrap 046.jpg|[[Smartrap mini]] (''licenza: [[GPL]]'')|link=[[Smartrap mini]]
+File:Wilson.jpg|[[Wilson]] (''licenza: [[GPL]]'')|link=[[Wilson]]
+File:Remix purple fixed smaller.jpg|[[Kiwi remix]] (''licenza: [[GPL]]'')|link=[[Kiwi remix]]
+File:UDelta.jpg|[[Micro Delta]] (''licenza: [[CC-BY-NC-SA]]'')|link=[[Micro Delta]]
+File:Ormerod_kit_big1.png|[[Ormerod]] (''licenza: [[GPL]]'')|link=[[Ormerod]]
+File:sid.jpg|[[Sid]] (''licenza: [[CC-BY-SA]]'')|link=[[Sid]]
+File:sam-pic_front-iso-1.jpg|[[RepRap_Samuel|Samuel]] (''licenza: [[GPL]]'')|link=[[RepRap_Samuel]]
+File:Litoneb-2 bd.jpg|[[Litone]] (''licenza: [[GPL]]'')|link=[[Litone]]
+File:impresoranew.jpg|[[MM1|MM1]] (''licenza: [[CC-BY-SA-NC]]'')|link=[[MM1]]
+File:KunPrinter-K86.jpg|[[KunPrinter-K86/zh cn|K86]] (''licenza: [[CC-BY-NC-SA]]'')|link=[[KunPrinter-K86/zh_cn]]
+File:Ulticampy2-1.jpeg|[[Ulticampy]] (''licenza: [[CC-BY-NC-SA]]'')|link=[[Ulticampy]]
+File:Funbot_i1.jpg|[[Funbot_i1]] (''licenza: [[CC-BY-SA]]'')|link=[[Funbot_i1]]
+File:Rostock Mini Pro.jpg|[[Rostock Mini Pro]] (''licenza: [[GPL]]'')|link=[[Rostock Mini Pro]]
+File:Abbas3d.JPG|[[Abbas 3D Printer]] (''licenza: [[GPL]]'')|link=[[Abbas]]
+File:M Prime One FreeCAD iso.png|[[M Prime One]] (''licenza: [[CC-BY]]'')|link=[[M_Prime_One]]
+</gallery>
+
+== '''Strumenti software''' ==
+
+I software necessari all'uso di una RepRap possono essere suddivisi in tre gruppi:
+
+# Strumenti CAD
+# Strumenti CAM
+# Firmware di controllo per i componenti elettronici
+
+
+'''== Strumenti CAD =='''
+
+Con l'acronimo C.A.D. (Computer Aided Design) si identificano tutti quei programmi che mettono a disposizione gli strumenti necessari alla realizzare dei disegni tecnici degli oggetti da stampare.
+
+== Software ==
+Per [[Wikipedia:Computer-aided_design|Strumenti CAD]] si intendono tutti quei programmi che permettono di creare o modificare il progetto di un oggetto, o parti di esso, per mezzo di strumenti grafici definiti all'interno dei programmi stessi. Il metodo di rappresentazione più comunemente usato è il C.S.G. o [[Wikipedia:Constructive solid geometry|Geometria Solida Costruttiva]]. Utilizzando questo metodo gli oggetti possono essere rappresentati come una sequenza di operazioni booleane eseguite su forme geometriche semplici, dette primitive, come cubi, sfere, cilindri, piramidi, etc...
+
+I programmi CAD si dividono in due principali categorie:
+
+Free/Libre/Open Source Software (F.L.O.S.S Software).
+Tra i programmi che ricadono in questa categoria possiamo citare OpenSCAD, FreeCAD, HeeksCAD e molti altri.
+
+Proprietari e totalmente parametrici. 
+In questa categoria possiamo citare PTC Creo (precedentemente chiamato PTC Pro/Engineer), Dassault Solidworks, Autodesk Inventor e molti altri.
+
+Normalmente in questi programmi le caratteristiche geometriche di un'oggetto sono memorizzate in una struttura ad albero dove i valori numerici delle singole proprietà possono essere modificate dall'operatore: una volta modificate l'oggetto è ridisegnato nuovamente dal programma mantenendo sempre la massima precisione. Per rappresentazione geometrica si intende un modo di rappresentare l'oggetto in modo matematico, per esempio di un disco vengono memorizzate le coordinate del centro, la dimensione del raggio, il tipo di linea, lo spessore ed il colore della linea che deliminta la circonferenza ecc. ecc. Da questo modo di descrivere gli oggetti deriva l'aggettivo "parametrico". Non importa quanto ingrandiamo o riduciamo le dimensioni dell'oggetto perchè il programma lo rappresenterà sempre con la massima pecisione, il cerchio creato dai parametri descrittivi avrà le stesse caratteristiche del cerchio originale ed il programma CAD non avrà problemi a trovare il suo centro quando si fa click su di esso. Questa caratteristica risulta molto utile per esempio quando si devono rimuovere delle sezioni concentriche da un cerchio disegnato.
+Un'altra ampia categoria di strumenti CAD sono tutti quei programmi che permettono di rappresentare in 3D gli oggetti disegnati. Queste applicazioni tipicamente sono usate per rappresentare in 3D oggetti non ancora esistenti, per esempio per vedere come verrà il progetto di una casa o di un'auto o per realizzare effetti speciali e opere artistiche. Tra i programmi che appartengono alla categoria "F.L.O.S.S." possiamo citare Blender e Art of Illusion, mentre della categoria "proprietari" possiamo citare Autodesk 3D Studio Max, Autodesk Alias, Google SketchUP e molti altri.
+
+[[Category:RepRap machines/it]]

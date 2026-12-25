@@ -1,0 +1,65 @@
+== Ficha ==
+<table style="width:95%;text-align:center;margin:5px auto;border-width:1px 10px;border-style:solid;border-color:#AAA #0067ce;background:#fafafa;border-radius:5px;-moz-border-radius:10px;">
+ <tr>
+  <td style="width:154px;">[[File:ClonTron.jpg|300px]]</td>
+  <td style="margin:10px 0;padding:4px 5px;border-left:1px solid #ddd;text-align:left">
+    <div style="font-size:132%;font-weight:700;border-bottom:1px solid #fc0">Impresora Tron (hija de [[Clone_wars:Impresora_Death_Star|Death Star]])<small><small>  (Ramón Rivas, Edgar Salas y Guillermo Welch)</small></small></div>
+<div style="float:right">[[File:TronLogo.png|200px]]</div>
+* '''Nacimiento''': Martes 4 de Septiembre de 2012
+* '''Modelo''': Prusa Iteración 2 (ABS Negro)
+* '''Electrónica''': [[Sanguinololu|Sanguinololu 1.3b]] (montada sobre una placa de madera en la parte de atrás)
+* '''Firmware''': [https://github.com/gwelchc/Marlin_mods Marlin modificado]
+* '''Motores''': NEMA 17 de 27Ncm (0.4A) (ejes) y 42Ncm (2.5A) (extrusor)
+* '''Correas''': T2.5 y poleas de SLS (plástico formado por láser)
+* '''Fuente de alimentación''': ATX-400 (400W) modificada con bornes.
+* '''Rodamientos''': Radiales (608) y lineales (lm8uu)
+* '''Placa caliente''': MK2 con cristal (cortado a medida)
+* '''Extrusor''': Jonas con hotend no estándar (adaptado al Jonas)
+* '''Acoplamiento eje Z''': acopladores metálicos
+* '''Añadidos''': controlador de los ventiladores [http://www.thingiverse.com/thing:28505 TinyFan], con un ventilador en la Sanguinololu y un ventilador bajo la placa caliente llamado ''las fauces de Sarlacc''.
+* '''Estado''': ''Maestro Jedi''
+  </td>
+ </tr>
+</table>
+
+== Fotos ==
+
+===Impresora===
+<gallery widths="220px" heights="160px" perrow="3">
+File:TronFuenteDeAlimentacion.JPG|Fuente de alimentación modificada de Tron.
+File:TronExtrusor.JPG|Extrusor de Tron con adaptador (y aislante al parecer) de madera.
+File:TronElectronicsFan.JPG|Electrónica con el ventilador y la protección de madera.
+File:TronPlacaCaliente.jpeg|Placacaliente MK2 con cristal 210x210 con chaflán 10x45º (3€)
+File:TronMotorPequeño.jpeg|Motor pequeño (0.4A). Tiene un disipador de calor en la espalda.
+File:TRONFanDriver.JPG|Placa TinyFan al lado de la Sanguinololu de Tron.
+File:TRONAmperimetro.JPG|Amperímetro (en la línea de 12V) de Tron.
+File:TronSarlacc.JPG|Tron tras la impresión de la primera pieza, mostrando las ''fauces de Sarlacc'' enfriando el extrusor.
+File:TronPrimeraImpresion.jpg|Primera impresión (completa) de Tron (el cubo de calibración).
+File:TronRuedas.JPG|[http://www.thingiverse.com/thing:29517 Ruedas para nivelar la base (de Obijuan)]
+File:TronSerpientedeCables.jpg|[http://www.thingiverse.com/thing:31923 Serpiente de cables] para tenerlo todo organizado
+File:TronOjodeAngel.jpg|Anillo LED (Ojo de Ángel) que ilumina la impresión
+</gallery>
+
+===Impresiones===
+<gallery widths="220px" heights="160px" perrow="3">
+File:TronPrimerCuboCalibracion.jpg|Primer cubo de calibración de Tron.
+File:TronImpresion2.JPG|Segunda impresión de Tron: ruedas para ajustar la base caliente.
+File:TronGoodImpresions.JPG|Tras la experiencia de la OSHWCON finalmente calibrada.
+File:Tron_Impresion_PocketTactis.jpg|Parte del juego [http://www.thingiverse.com/thing:27257 Pocket Tactics]
+File:Tron_Impresion_fan.jpg|[http://www.thingiverse.com/thing:31213 Ventilador de piezas] de Tron
+File:Tron_Impresion_ganchocortinas.jpg|Gancho para las cortinas de mi casa
+File:Tron_Impresion_Atril.jpg|[http://www.thingiverse.com/thing:32376 Atril para estudiar]
+File:Tron_Impresion_CopadePitagoras.JPG|[http://www.thingiverse.com/thing:37153 Copa de Pitágoras]
+File:Tron_Impresion_Contraestampa.jpg|Contra estampa con un dibujo de una rosa para mi abuelita
+File:Tron_Impresion_TrainSet.JPG|[http://www.thingiverse.com/thing:11101 Juego de Trenes para los niños del Olivo]
+</gallery>
+
+===Donaciones===
+<gallery widths="220px" heights="160px" perrow="3">
+File:Tron_DonacionGhosthawk.JPG|Primera Donación de Tron a Ghosthawk el 19 de Noviembre de 2012, de una Printrbot v2 de PLA rojo
+</gallery>
+
+[https://plus.google.com/photos/101232926728463427403/albums/5752845273504619937 Ver galería en Google+]
+
+
+[[Category:Clone wars/es| ]]

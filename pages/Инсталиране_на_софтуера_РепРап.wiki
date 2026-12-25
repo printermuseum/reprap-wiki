@@ -1,0 +1,35 @@
+[[File:РепРап_конзола.png|right|400px|РепРап конзола]]
+
+[[Installing RepRap on your computer|Оригинален вариант на английски]]
+
+<nowiki>[</nowiki> [[Изработване на РепРап принтер|Списък на стъпките]] <nowiki>]</nowiki>
+<nowiki>[</nowiki> [[Изработване на РепРап електроника|Следваща стъпка]] <nowiki>]</nowiki>
+
+== Приготволения за зареждане от флашка ==
+[[Portable USB Ubuntu RepRap Host|Инсталиране на РепРап върху USB флаш памет]]
+
+== Инсталиране на РепРап на компютър с операционна система ==
+'''Операционна система:''' [http://debian.org/ Дебиан] Squeeze / [http://ubuntu.com/ Убунту] Maverick Meerkat / производна
+
+'''Страница за пакети със софтуера:''' https://edge.launchpad.net/~jmarsden/+archive/reprap
+
+'''Команди за инсталиране на пакетите на Убунту:'''
+ sudo add-apt-repository ppa:jmarsden/reprap && sudo apt-get update
+ sudo apt-get -y install reprap-mendel-host reprap-mendel-electronics reprap-mendel-firmware reprap-mendel-mechanics reprap-utils
+
+Добавяне на софтуера за зареждане на фърмуер в чипа на [http://sanguino.cc Сангуино] (не е необходимо, ако вече е зареден):
+ sudo apt-get -y install arduino
+ sudo wget --continue --directory-prefix=/tmp <nowiki>http://sanguino.googlecode.com/files/Sanguino-0018r2_1_4.zip</nowiki>
+ sudo unzip -o /tmp/Sanguino-0018r2_1_4.zip Sanguino/* -d /usr/share/arduino/hardware
+
+==  Команда за стартиране на програмата РепРап ==
+ reprap
+
+[[File:РепРап.png|center|720px|РепРап]]
+
+
+Следваща стъпка: [[Изработване на РепРап електроника|Изработване на електрониката]]
+
+[[Изработване на РепРап принтер|Списък на стъпките]]
+
+[[Category:Categories/bg]]

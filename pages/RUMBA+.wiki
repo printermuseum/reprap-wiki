@@ -1,0 +1,24 @@
+{{Development
+|status = working
+|author=
+|name = RUMBA+
+|reprap = RAMPS
+|categories = {{tag|Electronics}}; {{tag|8/16-bit board}}
+}}
+
+== RUMBA+ ==
+===Summary===
+The RUMBA+ is a motherboard for 3D printer or similar applications. It is a new variant of the [[RUMBA]].
+It was developed by Makerbase.
+It adds Touchscreen (TFT) controller capability to the RUMBA.
+The TFT makes it possible to add power loss and resume detection, wi fi capability, filament detection, and filament load /unloading.
+
+The RUMBA+ is compatible with most RepRap firmware
+-- [[Sprinter]], [[Repetier-Firmware]], [[Marlin]], [[Teacup Firmware]], etc.
+
+RUMBA+ is fully open source -- the source is available on GitHub.
+(-- [https://blog.aus3d.com.au/rumba-control-board/ "RUMBA+ Control Board"])
+
+* github: https://github.com/Aus3D/RUMBA-Plus
+* [https://wiki.aus3d.com.au/RUMBA_Plus "Aus 3D wiki: RUMBA Plus"]
+* [https://chrisbarrbuilds.com/rumba-vs-ramps-a-thermal-analysis/ "RUMBA+ vs RAMPS: A Thermal Analysis"]

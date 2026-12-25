@@ -1,0 +1,180 @@
+{{Languages|ecksbot}}
+
+{{RepRapNavigation|name=ecksbot}}
+
+{{Development
+|name = ecksbot
+|status = working
+|image = ecksbot_Fully_Assembled.jpg
+|description = ecksbot sturdier and sleeker derivative of the Prusa 2.
+|license = [[GPL]]
+|author = eckertech 
+|reprap = Prusa
+|categories = [[Category:ecksbot| ]]
+|url= [http://www.eckertech.com eckertech.com]
+}}
+
+==Introduction==
+The ecksbot design is a sturdier and sleeker derivative of the Prusa 2 built on EckerTech innovations and putting a little more Sells Mendel back into the mix, making it a true and evolutionary RepRap.
+
+We do not claim this as our own new design but rather another small step in the evolution of the RepRap hobby printer. It is designed around the concepts and efforts of the RepRap core team and should be considered as an extension of the project.
+
+We would like to thank the RepRap core team for inspiring not just us but the entire RepRap community to design, redesign, innovate and think outside the box. Without the core team none of this would be possible.
+
+Keeping with RepRap tradition the ecksbot is released on the GPL license making this a true RepRap 3D printer.
+
+==Video Clip==
+<videoflash>b88uoyQ6-W8</videoflash>
+
+== Development ==
+The development of the ecksbot is hosted on github: http://github.com/eckertech/ecksbot.
+
+You can follow the changes on [https://github.com/eckertech/ecksbot/commits/master Changelog].
+
+You can sign up for github for free and fork the project to begin working on it.
+
+You can also join our forum @ [http://forum.eckertech.com http://forum.eckertech.com] for updates, a complete construction manual, Q&A and general topic discussion.
+
+== Bill of Materials ==
+
+=== Printed Parts ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" | Description
+! scope="col" | Type
+! scope="col" class="unsortable" | Diagram
+|-
+| 1 || X - Carriage || RP || [[File:ecksbot_X_Carriage.jpg|50px]]
+|-
+| 1 || X - Motor Bracket || RP || [[File:ecksbot_X_Motor.jpg|50px]]
+|-
+| 1 || X - Idler Bracket || RP || [[File:ecksbot_X_Idler.jpg|50px]]
+|-
+| 2 || X - Belt Clamps || RP || [[File:ecksbot_X_Belt_Clamp.jpg|50px]]
+|-
+| 1 || Y - Motor Mount|| RP || [[File:ecksbot_Y_Motor_Mount.jpg|50px]]
+|-
+| 1 || Y - Idler Bracket Left || RP || [[File:ecksbot_Y_Idler_Left.jpg|50px]]
+|-
+| 1 || Y - Idler Bracket Right || RP || [[File:ecksbot_Y_Idler_Right.jpg|50px]]
+|-
+| 1 || Y - Bearing Plate || RP || [[File:ecksbot_Y_Bearing_Plate.jpg|50px]]
+|-
+| 2 || Y - Belt Clamps || RP || [[File:ecksbot_Y_Belt_Clamp.jpg|50px]]
+|-
+| 2 || Z - Motor Mounts || RP || [[File:ecksbot_Z_Motor_Mount.jpg|50px]]
+|-
+| 2 || Z - Motor Bar Clamps || RP || [[File:ecksbot_Z_Bar_Clamp.jpg|50px]]
+|-
+| 2 || Z - Motor Mount Spacers || RP || [[File:ecksbot_Spacer.jpg|50px]]
+|-
+| 2 || Z - Coupler Left || RP || [[File:ecksbot_Coupler_Left.jpg|50px]]
+|-
+| 2 || Z - Coupler Right || RP || [[File:ecksbot_Coupler_Right.jpg|50px]]
+|-
+| 1 || eckstruder Block || RP || [[File:eckstruder_Block.jpg|50px]]
+|-
+| 1 || eckstruder Idler Block || RP || [[File:eckstruder_Idler.jpg|50px]]
+|-
+| 1 || eckstruder Small Gear || RP || [[File:eckstruder_Small_Gear.jpg|50px]]
+|-
+| 1 || eckstruder Big Gear || RP || [[File:eckstruder_Big_Gear.jpg|50px]]
+|-
+| 1 || eckstruder Fan Cowl || RP || [[File:ecksbot_Fan_Cowl.jpg|50px]]
+|-
+| 4 || Frame Vertices with feet (left) || RP || [[File:ecksbot_Vertex_Footed.jpg|50px]]
+|-
+| 2 || Frame Vertices without feet || RP || [[File:ecksbot_Vertex.jpg|50px]]
+|-
+| 8 || Bar Clamps || RP || [[File:ecksbot_Bar_Clamp.jpg|50px]]
+|-
+| 3 || Bearing Guide (Outer) || RP || [[File:ecksbot_Bearing_Guide_Outer.jpg|50px]]
+|-
+| 3 || Bearing Guide (Inner) || RP || [[File:ecksbot_Bearing_Guide_Inner.jpg|50px]]
+|-
+| 4 || Bearing Guide Hubs || RP || [[File:ecksbot_Bearing_Guide_Hub.jpg|50px]]
+|-
+| 2 || Drive Pulleys || RP || [[File:ecksbot_Drive_Pulley.jpg|50px]]
+|-
+| 3 || Micro Switch Brackets || RP || [[File:ecksbot_Micro_Switch_Brackert.jpg|50px]]
+|-
+|}
+
+=== Hardware ===
+{| class="wikitable sortable" border="1"
+|+Required
+|-
+! scope="col" | Quantity
+! scope="col" | Description
+! scope="col" | Type
+! scope="col" class="unsortable" | Comments
+|-
+| 80 || M8 nut || Fastener || 
+|-
+| 76 || M8 washer || Fastener || 
+|-
+| 3 || M4×40mm bolts || Fastener || 
+|-
+| 1 || M4×40mm fully threaded bolt || Fastener || eckstruder idler bolt
+|-
+| 13 || M4x20mm bolts || Fastener ||
+|-
+| 4 || M4x16mm bolts || Fastener || 
+|-
+| 23 || M4 nuts || Fastener ||
+|-
+| 20 || M4 washers || Fastener || 
+|-
+| 12 || M3×20mm bolts || Fastener ||
+|-
+| 18 || M3x10mm bolts || Fastener || stepper motor bolts
+|-
+| 12 || M3 nuts || Fastener || 
+|-
+| 32 || M3 washers || Fastener || 
+|-
+| 1 || Hobbed Bolt || Fastener || 
+|-
+| 1 || M8×450mm || Threaded rod || 
+|-
+| 3 || M8×435mm || Threaded rod || top / bottom
+|-
+| 6 || M8×370mm || Threaded rod || 3 per side (triangle frames)
+|-
+| 4 || M8×290mm || Threaded rod || front / rear
+|-
+| 2 || M8×210mm || Threaded rod || Z-leadscrew
+|-
+| 2 || 8mm×425mm || Smooth rod || X-bar
+|-
+| 2 || 8mm×406mm || Smooth rod || Y-bar
+|-
+| 2 || 8mm×330mm || Smooth rod || Z-bar
+|-
+| 1 || 8mm×28mm || Smooth rod or Threaded rod || eckstruder Idler
+|-
+| 2 || 1,000mm×5mm T5 pitch timing belt || Belt || X & Y axis
+|-
+| 11 || LM8UU linear motion bearings || Bearings || 
+|-
+| 6 || 608 bearings || Bearings || 
+|-
+| 5 || NEMA 17 bipolar stepper motor  || Motor || We recommend using stepper motors with at least a Maximum Holding Torque of 60 oz-in
+|-
+| 34 || Zip Ties || Consumables || 
+|-
+| 3 || Microswitches || End Stop || 
+|-
+| 2 || springs || Spring || one each, for the X-Idler and X-Motor mount
+|-
+| 2 || Rubber bushings || bushings || rubber bushings for attaching the Z stepper motors to the couplers
+|-
+| 1 || Rubber dust guard || Consumables || rubber dust guard for the filament
+|-
+| 1 || eckstruder rubber grommet || Consumables || Rubber grommet or spring for eckstruder
+|-
+| 1 || extruder fan || Fan|| 
+|-
+
+|}

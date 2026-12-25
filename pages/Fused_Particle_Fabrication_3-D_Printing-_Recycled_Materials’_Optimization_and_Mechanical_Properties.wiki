@@ -1,0 +1,54 @@
+{{MOST}}
+
+
+==Source==
+* Woern, A.L.; Byard, D.J.; Oakley, R.B.; Fiedler, M.J.; Snabes, S.L.; Pearce, J.M. Fused Particle Fabrication 3-D Printing: Recycled Materials’ Optimization and Mechanical Properties. ''Materials'' '''2018''', 11, 1413. doi: https://doi.org/10.3390/ma11081413   [https://www.academia.edu/37223823/Fused_Particle_Fabrication_3-D_Printing_Recycled_Materials_Optimization_and_Mechanical_Properties open access]
+** Just the code: https://osf.io/fsjk9/
+** https://re3d.org/ 
+
+==Abstract==
+[[image:Gigarecycle.png|right|600px]]  Fused particle fabrication (FPF) (or fused granular fabrication (FGF)) has potential for increasing recycled polymers in 3-D printing. Here, the open source Gigabot X is used to develop a new method to optimize FPF/FGF for recycled materials. Virgin polylactic acid (PLA) pellets and prints were analyzed and were then compared to four recycled polymers including the two most popular printing materials (PLA and acrylonitrile butadiene styrene (ABS)) as well as the two most common waste plastics (polyethylene terephthalate (PET) and polypropylene (PP)). The size characteristics of the various materials were quantified using digital image processing. Then, power and nozzle velocity matrices were used to optimize the print speed, and a print test was used to maximize the output for a two-temperature stage extruder for a given polymer feedstock. ASTM type 4 tensile tests were used to determine the mechanical properties of each plastic when they were printed with a particle drive extruder system and were compared with filament printing. The results showed that the Gigabot X can print materials 6.5× to 13× faster than conventional printers depending on the material, with no significant reduction in the mechanical properties. It was concluded that the Gigabot X and similar FPF/FGF printers can utilize a wide range of recycled polymer materials with minimal post processing. 
+
+==Keywords==
+ [[Circular economy]]; Distributed recycling; [[Energy conservation]]; Polymer recycling; [[Sustainable development]]; [[distributed manufacturing]]; [[life cycle analysis]]; [[recycling]]; [[recyclebot]]; [[3-D printing]]; [[Open source hardware]]; [[Open hardware]];  [[RepRap]]; Recycling; Polymers; Plastic; [[Recyclebot]]; Waste plastic; Composites; Polymer composites; Extruder; Upcycle;  Materials science;additive manufacturing; distributed manufacturing; open-source; waste plastic; extruder; upcycle
+
+==See Also==
+
+* [[Recyclebot]]
+** [[RepRapable Recyclebot: Open source 3-D printable extruder for converting plastic to 3-D printing filament]]
+** [[Improving recyclebot concepts]]
+* [[3-D Printable Polymer Pelletizer Chopper for Fused Granular Fabrication-Based Additive Manufacturing]]
+* [[Tightening the loop on the circular economy: Coupled distributed recycling and manufacturing with recyclebot and RepRap 3-D printing]]
+* [[Energy Payback Time of a Solar Photovoltaic Powered Waste Plastic Recyclebot System]]
+* [[Wood Furniture Waste-Based Recycled 3-D Printing Filament]]
+* [[Life cycle analysis of distributed recycling of post-consumer high density polyethylene for 3-D printing filament]]
+* [[Evaluation of Potential Fair Trade Standards for an Ethical 3-D Printing Filament]]
+* [[Mechanical Properties of Components Fabricated with Open-Source 3-D Printers Under Realistic Environmental Conditions]]
+* [[Mechanical testing of polymer components made with the  RepRap 3-D printer]] 
+* [[Development and feasibility of applications for the RepRap 3-D printer]] 
+* [[Life cycle analysis of distributed polymer recycling]]
+* [[Solar powered distributed customized manufacturing]]
+* [[Distributed recycling of post-consumer plastic waste in rural areas]]
+* [[Ethical Filament Foundation]]
+* [http://www.economist.com/news/science-and-technology/21565577-new-manufacturing-technique-could-help-poor-countries-well-rich-ones Economist article on U. of Washington's HDPE boat], [http://open3dp.me.washington.edu/2012/07/woof-rocks-the-boat/ Oprn3dp.me]
+----
+* Cruz, F., Lanza, S., Boudaoud, H., Hoppe, S., & Camargo, M. Polymer Recycling and Additive Manufacturing in an Open Source context: Optimization of processes and methods. http://sffsymposium.engr.utexas.edu/sites/default/files/2015/2015-127-Cruz.pdf
+* https://ultimaker.com/en/resources/52444-ocean-plastic-community-project
+
+==Literature Reviews==
+*[[Waste plastic extruder: literature review]]
+*[[Life cycle analysis of polymer recycling literature review]]
+
+==In the news==
+* Optimizing the Properties of Recycled 3D Printing Materials [https://3dprint.com/223571/optimizing-recycled-materials/ 3D Print 40.1k]
+* re: 3D GIgabot X ottimizzazione delle proprietà dei materiali di stampa 3D riciclati [http://www.stamparein3d.it/re-3d-gigabot-x-ottimizzazione-delle-proprieta-dei-materiali-di-stampa-3d-riciclati/ Stampare in 3D]
+* Gigabot X: Optimierung von recycelten Filamenten [https://3druck.com/3d-druckmaterialien/gigabot-x-optimierung-von-recycelten-filamenten-3774738/ 3DRuck]
+
+[[Category:Polymer recycling]]
+[[Category:MOST completed projects and publications]]
+[[Category:3D printing]]
+[[Category:Recycling]]
+[[Category:Rural community development]]
+[[Category:Polymers]]
+[[Category:Plastic]]
+[[Category:Plastic bottles]]

@@ -1,0 +1,16 @@
+== Introduction ==
+Skeinforge allows for custom python scripts to be added into the command chain. This allows for custom functionality to be added to the printing procedure. The script can be executed at any particular time before the GCode is generated.
+
+== Installation Example ==
+We will use an example found on [http://www.thingiverse.com/thing:4918 Thingiverse]. Follow the directions for printing out the appropriate file for your Skeinforge version. This script prints a small perimeter around the first layer of your print. From here on out know that ''SKEINFORGE DIRECTORY'' is the directory where you have unzipped the program. Once you have the file downloaded, do the following :
+# Rename the file to outline.py
+# Copy the file to ''SKEINFORGE DIRECTORY''\skeinforge_plugins\craft_plugins\
+# Then locate the file ''SKEINFORGE DIRECTORY''\skeinforge_plugins\profile_plugins\extrusion.py
+# Open this file in your preferred text editor
+# In the '''getCraftSequence()''' function, add the word 'outline' to list just before the dimension step. This list is the order in which skeinforge will execute the scripts
+# Save the file and close the editor
+# Start up Skeinforge and you should see an '''Outline''' button added as an option in the craft menu
+# Make sure to check the '''Activate Outline''' option in the '''Outline''' menu
+# You can now generate the GCode and should see an outline added to the print
+
+[[Category:3D model manufacturing software]]

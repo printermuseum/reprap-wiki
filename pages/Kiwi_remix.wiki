@@ -1,0 +1,234 @@
+{{Development:Stub}}
+{{Development
+|name = Kiwi remix 3D Delta Printer
+|description = 3D Delta Printer, with a wooden frame
+|license = [[GPL]]
+|author = Brook Smith
+|reprap = Delta
+|image = Remix purple fixed smaller.jpg
+|status=working
+|url = [http://3dprinter.kiwi.nz 3dprinter.kiwi.nz] (did not work 30-12-2014)
+|cadModel = [http://www.thingiverse.com/thing:274408 thingiverse.com]
+|categories = [[:Category:Delta|Delta]][[Category:Delta]], [[:Category:RepRap machines|RepRap machines]][[Category:RepRap machines]], [[:Category:Kiwi|Kiwi]], [[:Category:Needs Parts List|Needs Parts List]], [[:Category:Needs Build Instructions|Needs Build Instructions]],
+{{tag|Needs Render}}
+}} 
+
+
+The Kiwi Remix is a Delta printer with a wooden frame, which can be cut on a CNC machine or Laser cutter.
+
+
+== Features include: ==
+* Uses 3mm threaded rod cut to size for the platform bolts, carriage bots and connector rods.
+* 8mm smooth rod and LM8UU bearings, 3 per carriage for added stability.
+* Z min probe for auto bed leveling
+* Z min probe is activated by a servo mounted on the frame
+* LCD control panel
+* Tidy and compact
+* Small foot print
+* Heated bed to enable both ABS and PLA
+* 170 x 170 x 170 (mm) print volume
+* 3mm filament
+* Handy reel holder 
+
+
+== Background ==
+Why design another Delta printer, in my part of the world where there is no heavy industry, in fact industry is farming, getting even the simplest nuts and bolts common in other regions can be problematic, so the design is based around very basic commonly available nuts and bolts. The retainers for the Carriage, platform and the connecting rods are cut to length M3 threaded rod (if I could have got a piece of high tensile 2.5mm fencing wire straight enough I would have used that for the connecting rods. I do use cut up gumboot for the rubber stoppers on the base though). Also the Greg wades extruder has been updated to take 4mm bolts instead of 3mm (I couldn't get 3mm long enough), also sized to accept 3mm filament.
+
+One of the interesting features and innovations is the servo controlled z-min probe, the servo is mounted on the frame and uses a standard bicycle brake cable to connect to a hinged end-stop on the hot end platform.
+
+The reason for the 3 LM8UU's per carriage is histoical now - New Zealand has been metric for years - decades but for what ever reason it doesn't matter what steel place you ring they only supply 8mm rod in imperial size's no true 8mm its 7.68mm which has a little bit of bearing play and is also noisy (bearing slap), but I have managed to find one locally now which does supply metric rod (Tata steel in Petone 3m lengths) so it could go back down to 2 bearings per carriage in future revisions.
+
+== Assembly guides ==
+
+Currently there is not a full assembly guide only the wooden parts assembly guide
+
+[[file:Kiwi_remix_wooden_parts_assemply_guide.pdf]]
+
+== Kit Sets ==
+* Kit Set A, Wooden and plastic parts
+
+** All 5mm MDF precison CNC machined parts
+** All 9mm ply precision CNC machined parts
+** Hobbed bolt - for extruder
+** 2 Part Extruder - printed on a Kiwi Remix printer
+** 2 Herringbone gears for the extruder
+** Dial knob for the controller
+** Small cable holder
+** 32mm dowel reel holder 
+
+* Kit Set B, Mechanical Parts
+
+{|  class="wikitable"
+! style="text-align:left;"| Type
+! Item
+! Quantity
+|- 
+!rowspan="6" |Nuts
+| M3 
+| style="text-align:right;" | 36 
+|- 
+| M3 
+| style="text-align:right;" | 36 
+|- 
+| M4 
+| style="text-align:right;" | 5 
+|- 
+|M3 Nyloc 
+| style="text-align:right;" | 12 
+|- 
+|M8 
+| style="text-align:right;" | 5 
+|- 
+|M8 nyloc 
+| style="text-align:right;" | 3 
+|- 
+!rowspan="6"|Bolts
+| M3 x 10 (Stepper)
+| style="text-align:right;" | 12 
+|- 
+| M4 x 10
+| style="text-align:right;" | 5 
+|- 
+| M4 x 25
+| style="text-align:right;" | 15 
+|- 
+| M4 x 40
+| style="text-align:right;" | 2
+|- 
+| M8 x 40 (Half thread)
+| style="text-align:right;" | 3
+|- 
+| M4 x 20
+| style="text-align:right;" | 4 
+|- 
+!rowspan="2"|M3 Stainlesss threaded rod
+| Cut to 70mm
+| style="text-align:right;" | 6 
+|- 
+| Cut to 230mm
+| style="text-align:right;" | 6 
+
+|- 
+!rowspan="3" |Washers
+| M3
+| style="text-align:right;" | 48 
+|- 
+| M4 
+| style="text-align:right;" | 7 
+|- 
+| M8
+| style="text-align:right;" | 15 
+|- 
+!Bearings
+| ZZ608 (Skate board)
+| style="text-align:right;" | 3 
+|-
+!GT2 Belt 5mm
+| Cut to 1340mm
+| style="text-align:right;" | 3 
+|-
+!M8 Smooth Rod
+| Cut to 550mm
+| style="text-align:right;" | 6 
+|-
+!PTFE tube ID=3.25mm OD=6mm
+| Cut to 80mm
+| style="text-align:right;" | 1 
+|-
+!Standard Bycycle Brake Cable (z-probe)
+| Cut to 80mm
+| style="text-align:right;" | 1 
+|-
+! Wire Ties
+| 100mm
+| style="text-align:right;" | 32 
+|-
+! GT2 5mm Pulley
+| 16 tooth
+| style="text-align:right;" | 3 
+|-
+! Traxxas #1942 Rod end
+| UVJ
+| style="text-align:right;" | 12 
+|}
+
+* Kit Set C, Electronic Parts
+
+{|  class="wikitable"
+! style="text-align:left;"| Type
+! Item
+! Quantity
+|- 
+! Controller 
+| Arduino Mega 2560 
+| style="text-align:right;" | 1 
+|- 
+! Ramps 1.4
+| 
+| style="text-align:right;" | 1 
+|- 
+! Mechanical endstops
+| 3 towers
+| style="text-align:right;" | 3 
+|- 
+! Micro switch
+| z-probe
+| style="text-align:right;" | 1
+|- 
+! Stepper Motors
+| Nema 17
+| style="text-align:right;" | 4
+|- 
+! Stepper Drivers
+| Pololu A4988 
+| style="text-align:right;" | 4
+|- 
+! 12v Power Supply
+| 30 amp
+| style="text-align:right;" | 1
+|- 
+! Z-probe servo
+| Standard servo
+| style="text-align:right;" | 1
+|- 
+! Power On off switch
+| + Cable 
+| style="text-align:right;" | 1
+|- 
+! Reprap discount controller
+|
+| style="text-align:right;" | 1
+|- 
+! Heated Bed
+| (link to heated bed)
+| style="text-align:right;" | 1
+|- 
+! Hot end
+| (link to hot end)
+| style="text-align:right;" | 1
+|- 
+! 5v Regulator (power for the servo)
+| LM 7805
+| style="text-align:right;" | 1
+|- 
+! Dupont connector
+| for stepper motors
+| style="text-align:right;" | 4
+|- 
+!rowspan="3"| Misc wires
+| extend servo wire
+|
+|-
+|end stop wires
+|
+|-
+|extend extruder stepper 
+| 
+|}
+
+
+== Design files ==
+
+The DXF, STL and scad files can be found on [http://www.thingiverse.com/thing:274408 Thingiverse]
+
+web site [http://3dprinter.kiwi.nz 3dprinter.kiwi.nz]

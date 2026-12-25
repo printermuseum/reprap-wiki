@@ -1,0 +1,33 @@
+{{MOST}}
+{{MOST-RepRap}}
+
+==Source==
+* John Laureto, Julie Tomasi, Julia A. King, Joshua M. Pearce. [http://rdcu.be/q7Zm Thermal properties of 3-D printed polylactic acid-metal composites], ''Progress in Additive Manufacturing'' 2(1), 57-71 (2017).  doi:10.1007/s40964-017-0019-x [https://www.academia.edu/32980462/Thermal_Properties_of_3-D_Printed_Polylactic_Acid_-Metal_Composites open access]
+
+==Abstract==
+[[image: metalpla.jpg|right]] 
+Standard fused filament fabrication (FFF)-based 3-D printers fabricate parts from thermopolymers, such as polylactic acid (PLA). A new range of metal based PLA composites are available providing a novel range of potential engineering materials for such 3-D printers. Currently, limited material data, specifically thermal property characterization is available on these composites. As a result, the application of these materials into functional engineered systems is not possible. This study aims to fill the knowledge gap by quantifying the thermal properties of copperFill, bronzeFill, magnetic iron PLA, and stainless steel PLA composites and provide insight into the technical considerations of FFF composite 3-D printing. Specifically, in this study the correlation of the composite microstructure and printing parameters are explored and the results of thermal conductivity analysis as a function of printed matrix properties are provided. Considering the relative deviation from the filament raw bulk analysis, the results show the printing operation significantly impacts the resultant component density. Experimentally collected thermal conductivity values, however, do not correlate to the theoretical models in the literature and more rigorous quantitative exercises are required to determine true percent porosity to accurately model the effect of air pore volume fraction on thermal conductivity. Despite this limitation, the thermal conductivity values provided can be used to engineer thermal conductivity into 3-D printed parts with these PLA-based composites. Finally, several high-value applications of such 3-D printed materials that look metallic, but have low thermal conductivity are reviewed.
+
+==Keywords==
+[[Additive manufacturing]], [[3-D printing]], Thermal conductivity, Polylactic acid, [[RepRap]], Composite 
+
+==See Also==
+
+* [[Mechanical Properties of Components Fabricated with Open-Source 3-D Printers Under Realistic Environmental Conditions]]
+* [[The Effects of PLA Color on Material Properties of 3-D Printed Components]]
+* [[Viability of Distributed Manufacturing of Bicycle Components with 3-D Printing: CEN Standardized Polylactic Acid Pedal Testing]]
+* [[Environmental life cycle analysis of distributed 3-D printing and conventional manufacturing of polymer products]] 
+* [[Recyclebot]]
+* [[Tensile Strength of Commercial Polymer Materials for Fused Filament Fabrication 3-D Printing]]
+* Thermal characterization of three-dimensional printed components for light-emitting diode lighting system applications [https://www.spiedigitallibrary.org/journals/Optical-Engineering/volume-57/issue-4/041411/Thermal-characterization-of-three-dimensional-printed-components-for-light-emitting/10.1117/1.OE.57.4.041411.short?SSO=1]
+
+== In the News==
+* [https://3dprintingindustry.com/news/michigan-tech-studies-3d-printing-metal-composites-lulzbot-colorfabb-proto-pasta-111817/ Michigan Tech studies 3D printing metal composites with Lulzbot, ColorFabb and Proto Pasta] - 3D Printing Industry
+* [http://www.machinedesign.com/3d-printing/quest-3d-printing-material-data  The Quest for 3D Printing Material Data] - Machine Design
+
+[[Category:MOST completed projects and publications]]
+[[Category:3D printing]]
+[[Category:DIY]]
+[[Category:Distributed manufacturing]]
+[[Category:Polymers]]
+[[Category:Plastic]]

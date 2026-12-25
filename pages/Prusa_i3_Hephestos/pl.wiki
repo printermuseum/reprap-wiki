@@ -1,0 +1,370 @@
+
+{{Warning| To tłumaczenie nie jest zakończone! Zaawansowanie: 14%.<br />This translation is still "Work In Progress". Currently 14% complete. }}
+
+{{Languages}}
+
+{{Development
+<!--Header-->
+|name = Prusa i3 Hephestos
+|status = working
+<!--Image-->
+|image = HEPHESTOS.png
+<!--General-->
+|description = 
+|reprap = Prusa i3
+|license = [[GPL]]
+|author = bq
+|categories = {{tag | bq Prusa i3 Derivate}}
+|url = [https://github.com/bq/prusa-i3-hephestos/ github: bq: Code]
+}}
+
+
+
+= Wprowadzenie = 
+Ułatwienia instalacji i konfiguracji drukarki.
+:: Drukarka Prusa 3D Hephestos to otwarto-źródłowa drukarka 3D '''zaprojektowana i opracowany przez Departament Innowacji i Robotyki bq'''. Hephestos bazuje na Prusa i3 i dodaje kilka usprawnień do innych drukarek, takich jak PowerCode. Części zostały opracowane przez społeczność RepRap z modyfikacjami i nowymi częściami dodanymi przez bq. 
+
+:: Projekt ten stara się oferować solidną konstrukcję drukarki, rozwiązując wiele wad wcześniejszych wzorów, takich jak pozycjonowanie koniec-stop i prowadzenia przewodów. Szczególny nacisk położyliśmy na zapewnienie dobrej dokumentacji, aby ułatwić montaż drukarki.
+
+:: Gdzie kupić
+  - [http://orballoprinting.com/en/home/35-kit-prusa-i3-steel.html Orballo Printing] (Prusa Steel)
+  - [http://www.bqreaders.com/productos/prusa-hephestos.html bq] Hiszpania - (twórcy) - darmowa dostawa
+  - [http://www.iberobotics.com/shop/product_info.php?cPath=94&products_id=397&language=en IBEROBOTICS Shop] - Optional mounting service. 
+  - [http://ledsandchips.com/3D-Printer/Printers/427 Leds & Chips] Złożona - Portugalia
+  - [http://ledsandchips.com/3D-Printer/Printers/304 Leds & Chips] Portugalia
+  - [http://www.iniciativas3d.com/Iniciativas3D/prusa-i3-hephestos Iniciativas 3D] Hiszpania
+  - [http://www.wi3dprint.com/Prusa-i3-Hephestos wi3d Print] Hiszpania
+  - [http://3dproditive.com/market_place/78/impresoras-3d/prusa-i3-hephestos 3D Proditive Shop] Hiszpania
+  - [http://www.simac.es/index.php/tienda/impresion-3d/impresoras-3d/kit-prusa-i3-hephestos-detail Simac] Hiszpania
+  - [http://www.crea3dstore.com/index.php?route=product/category&path=83 Crea3D] Włochy
+  - [http://www.3d-printerstore.ch/3D-Printer/bq-witbox/PRUSA-i3-Hephestos-red::509.html?language=en 3DPrinter Store] Szwajcaria
+
+
+[[File:Hephestos 3 Colores 1024x683.jpg]]
+
+
+Instrukcja budowy (YouTube): 
+
+
+<videoflash type="youtube">nvTeJvRi8Bo</videoflash>
+
+
+Prusa i3: Rozpakowywanie (Youtube):
+
+<videoflash type="youtube">c_TUTrBQ2XU</videoflash>
+
+=Galeria=
+
+::<gallery>
+File:IMG 0053.jpg
+File:IMG 0056.jpg
+File:IMG 0067.jpg
+File:IMG 0073.jpg
+File:IMG 0076.jpg
+File:IMG 0080.jpg
+</gallery>
+
+::<gallery>
+File:IMG 0091.jpg
+File:IMG 0098.jpg
+File:IMG 0099.jpg
+File:IMG 0107.jpg
+File:IMG 0109.jpg
+</gallery>
+
+= Dane techniczne = 
+
+== Wymiary == 
+
+::-Wymiary Drukarki: 460 (X) x 370 (Y) x 510 mm (Z bez rolki) 583 mm (Z z rolką)
+::-Wymiary obszaru wydruku: 215 (X) x 210 (Y) x 180 mm (Z) 
+::-Wymiary pudełka: 400 (X) x 400 (Y) x 250 mm (Z)
+
+== Konstrukcja == 
+
+::-Malowana proszkowo rama aluminiowa i baza 
+::-Gładkie pręty chromowane na oparcie wózków X, Y, Z 
+::-Liniowe łożyska kulowe LM8UU dla X, Y, Z 
+::-Osiowe łożyska kulowe koła pasowego B623ZZ dla X, Y 
+::-Prowadnica łańcuchowa kabli Igus 
+::-Elastyczny łącznik aluminiowy do prętów gwintowanych osi Z
+::-4 punktowy system poziomowania podstawy z amortyzacją 
+::-System szybkiej zmiany podstawy z użyciem klipsów 
+::-Bez-szczotkowe wentylatory z osiowymi łożyskami kulowymi.
+
+== Rozdzielczość druku ==
+
+::-Bardzo wysoka: 60 mikronów 
+::-Wysoka: 100 mikronów 
+::-Średnia: 200 mikronów 
+::-Niska: 300 mikronów
+
+== Konstrukcja wytłaczarki == 
+
+::-Niestandardowy projekt wytłaczarki (Witbox)
+::-Dysza 0.4mm
+::-Radiatory Fin z wentylatorem osiowym 
+::-Dysza chłodząca wydruk
+
+== Prędkość druku == 
+
+::-Zalecana prędkość: 50 mm / s 
+::-Maksymalna prędkość: 80 mm / s 
+
+== Elektronika == 
+
+::Wszelka elektronika RepRap zgodna z [[RepRap Interface Standard]] RIS 1.
+::-LCD z obrotowym "enkoderem" i przyciskiem nawigacji 
+::-Podstawa "zimno szkło" (rozmiar: 220 x 220 x 3 mm) 
+::-Zasilanie: 220 AC 12 DC 100W 
+::-Wytłaczarka - termistor 100k 
+::-Grzałki: 12V 40W
+
+== Oprogramowanie == 
+
+::-Firmware jest pochodną Marlin 
+::-Zalecane środowisko: Cura Software 
+::-Obsługiwane pliki: Gcode 
+::-Obsługiwane systemy operacyjne: 
+::::Windows XP i nowsze
+::::Mac OS X i nowsze 
+::::Linux 
+
+== Komunikacja == 
+
+::-Standardowy czytnik kart SD 
+::-Port USB typu B
+
+== Materiały == 
+
+:: Filament PLA 1.75 mm
+
+= Zmiany w stosunku do innych modeli Prusa i3 = 
+
+
+::'''Wyłącznik krańcowy zamknięcia:''' 
+:::: Zaprojektowane specjalnie dla tego modelu. 
+
+:: '"Napinacze pasów''' 
+
+:::: Napinacz osi X identyczne do Power Code. Napinacz osi Y pobrany z Thingiverse. http://www.thingiverse.com/thing:68185 
+
+::'''Wspornik dla RAMPS''' 
+
+:::: Zaprojektowane specjalnie dla tego modelu. Zawiera trzy uchwyty aby zebrać przewody po jednej stronie z użyciem opasek zaciskowych. Prowadzenie kabli zapewnia, że radiatory sterownika nie są przykryte. 
+
+::'''Wspornik LCD''' 
+
+:::: Zaprojektowane specjalnie dla tego modelu. Wzór został zainspirowany http://www.thingiverse.com/thing:121640 
+
+::'''Wspornik dla wentylatorów'''  
+
+:::: Zaprojektowane specjalnie dla tego modelu. 
+
+::'''Prowadnica kabli''' 
+
+:::: Części zmodyfikowane tak aby prowadnica kabli znajdowała się na każdej osi, unikając uszkodzeń, cięć i łapania kabla podczas ruchu osi. 
+
+::'''Zasilanie''' 
+
+:::: Zasilacz laptopa
+
+::'''Wytłaczarka''' 
+
+:::: Wytłaczarka Witbox.
+
+::'''Rama''' 
+
+:::: Oficjalny projekt Prusa zmodyfikowano. Dodano wgłębienie do obszaru osi Y, aby uniknąć tarcia, które dotychczas istniało podczas wyrównywania płyty bazowej spowodowanego przez wysuwanie się śruby. [[File:Frame&base Hephestos.dxf.zip]]
+
+::'''Objętość druku''' 
+
+:::: 215x210x180 mm
+
+= Drukowane części =
+
+Strona Thingiverse: http://www.thingiverse.com/thing:371842
+
+
+== Własne projekty ==
+
+=== Łącznik prowadnicy kabli dla osi X ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Part
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Acople cadeneta Eje X.png|100px|]]|| [[File:Acople cadeneta Eje X.zip]]
+|-
+|}
+
+=== Zacisk mechanicznego wyłącznika krańcowego osi X ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Part
+! scope="col" class="unsortable" | Downloads
+
+
+|-align="center"
+| [[File:Sujecion para final X.PNG|100px|]]|| [[File:EjeX final de carrera.zip]]
+|-
+|}
+
+=== Zacisk mechanicznego wyłącznika krańcowego osi Y ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" |Parts
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Sujecion para ele final Y marco.PNG|100px|]]|| [[File:EjeY final carrera marco.zip]] 
+|-align="center"
+| [[File:Sujecion para ele final Y base.PNG|100px|]]|| [[File:EjeY final carrera base.zip]] 
+|-
+|}
+
+=== Zacisk mechanicznego wyłącznika krańcowego osi Z ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Part
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Sujecion para final Z.PNG|100px|]]|| [[File:Eje Z final carrera.zip]]
+|-
+|}
+
+=== Zabezpieczenie "Gorącej Końcówki" ===
+
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Part
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Seguridad Hot End.PNG|100px|]]|| [[File:Seguridad Hot end.zip]]
+|-
+|}
+
+=== Narzędzia ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Part
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Llave fija impresa render.PNG|100px|]]|| [[File:Llave fija impresa archivos.zip]]
+|-
+|}
+
+=== Wspornik LCD ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Part
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte LCD.PNG|100px|]]|| [[File:Soporte lcd.stl]]
+|-align="center"
+| [[File:Bisagra soporte LCD.PNG|100px|]]|| [[File:Bisagra lcd.stl]]
+|-
+|}
+
+=== Wspornik wentylatora ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Part
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte para el ventilador.PNG|100px|]]|| [[File:Soporte ventilador archivos.zip]]
+|-
+|}
+
+===Uchwyt Filament-u===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Part
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte filamento derecha.PNG|100px|]]|| [[File:Soporte filamento derecha archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento izquierda.PNG|100px|]]|| [[File:Soporte filamento izquierda archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento union.PNG|100px|]]|| [[File:Soporte filamento union archivos.zip]]
+|-
+|}
+
+== Modyfikacje ==
+
+=== Wózek osi X ===
+
+:: Następujące zmiany zostały wprowadzone do oryginalnego wózka:
+
+::::-Dodatek aby przewinąć prowadnicę kabli Igus na górze (ponad łożyskami).
+::::-Dodanie małej nasadki, aby zapewnić kontakt z końcówką osi X (z boku, obok liniowego łożyska wózka poniżej)
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modified
+
+|-align="center"
+| X Axis carriage ([[PowerCode]])|| X Axis carriage (Hephestos)
+|-align="center"
+| [[File:Eje X Carro A Power CODE.PNG|100px|]]|| [[File:Eje X Carro A Hephestos.PNG|100px|]]
+|-align="center"
+| || [[File:Eje X carro A archcivos.zip]]
+|-
+|}
+
+=== Lewostronne mocowanie silnika dla osi Z ===
+
+::::-Zespolone złącze dla wózka kabli.
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modified
+
+|-align="center"
+| Left side motor mounting for Z-Axis ([[PowerCode]])|| Left side motor mounting for Z-Axis (Hephestos)
+|-align="center"
+| [[File:Eje Z soporte inferior izquierdo Prusa i3.PNG|100px|]]|| [[File:Eje Z soporte inferior izquierdo Hephestos.PNG|100px|]]
+|-align="center"
+| [[File:I3-zbottom_izq.stl]] || [[File:Eje Z soporte inferior izquierda archivos.zip]]
+|-
+|}
+
+=== Silnik końcowy osi X ===
+
+:: Dodano wspornika dla śruby, która reguluje wysokość osi Z.
+
+::::-Baza została wydłużona w celu zmniejszenia luzu nakrętki, co zapobiega przesuwaniu się śruby.
+::::-Otwór na wkręt został przesunięty na zewnątrz, aby poprawić dokładność aktywacji mechanicznego wyłącznika krańcowego.
+
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modified
+
+|-align="center"
+| X Axis left ([[PowerCode]])||X Axis left (Hephestos)
+|-align="center"
+| [[File:Eje X izquierda (Power CODE).PNG|100px|]]|| [[File:CaEje X izquierda(Hephestos).PNG|100px|]]
+|-align="center"
+| || [[File:EjeX izquierda.zip]]
+|-
+|}

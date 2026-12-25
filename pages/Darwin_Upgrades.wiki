@@ -1,0 +1,50 @@
+{{Development:Stub}}
+{{Development
+|name = Darwin Upgrades
+|description = neoDarwin
+|license = [[GPL]]
+|author = Bogdan.kecman
+|reprap = Darwin
+|categories = [[:Category:Darwin|Darwin]]
+}}
+
+=Files=
+* [[file:extrudermount.zip]]
+* [[file:slider.zip]]
+* [[file:xcarr.zip]]
+* [[file:zmotor_panel.zip]]
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:darwin_upgrade_solid_model.xml.zip|.xml.zip]], [[media:darwin_upgrade_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:darwin_upgrade_many_parts.zip|.xml.zip]], [[media:darwin_upgrade_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:darwin_upgrade_even_more_files.zip|.xml.zip]], [[media:darwin_upgrade_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ Please edit this and click the links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)

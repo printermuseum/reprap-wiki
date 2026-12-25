@@ -1,0 +1,51 @@
+{{Development
+<!--Header-->
+|name = RepRapDiscount.com Smart Controller XXL
+|status = working
+<!--Image-->
+|image = RRD SMART CONTROLLER XXL INFO.JPG
+<!--General-->
+|description = Run your RAMPS without a computer just with a SD card!
+|license = GPL
+|author = RepRapDiscount.com
+|reprap = http://www.thingiverse.com/thing:15081 bkubicek idea
+|categories = Electronics
+}}
+
+==Smart Controller XXL==
+Based on '''[http://www.thingiverse.com/thing:15081 bkubicek idea]''', we realized this smart controller.
+
+There is a normal size display version available here: [http://reprap.org/wiki/RepRapDiscount_Smart_Controller]
+
+===Description===
+
+This Smart Controller XXL contains a SD-Card reader, an rotary encoder and a *very large* 20 Character x 4 Line LCD display. 
+You can easy connect it to your Ramps board using the "smart adapter" included.
+
+After connecting this panel to your Ramps you don't need your pc any more, the Smart Controller supplies power for your SD card. Further more all actions like calibration, axes movements can be done by just using the rotary encoder on the Smart Controller. Print your 3D designs without PC, just with a g-code design  stored on the SD card.
+
+===More information===
+
+This version is 100% compatible to the normal size Smart Controller. Have a look here for more details: [http://reprap.org/wiki/RepRapDiscount_Smart_Controller]
+
+===Pictures of a Smart Controller XXL made by RepRapDiscount.com===
+
+<gallery>
+Image:Smart_Adapter_1.jpg
+Image:RRD SMART CONTROLLER XXL INFO.JPG
+Image:RRD SMART CONTROLLER XXL MENU.JPG
+Image:RRD SMART CONTROLLER XXL BACKSIDE.JPG
+Image:RRD SMART CONTROLLER XXL COMPARE TO NORMAL.JPG
+</gallery>
+
+===Open Source Files===
+You can find the open source files here: https://web.archive.org/web/20191230213925/http://forum.reprapdiscount.com:80/forums/oss/
+
+===Where to get it?===
+If you don't have the mood to build it yourself you can just buy direct from our [http://www.reprapdiscount.com ReprapDiscount Online Shop]
+
+All parts are licensed under Attribution - ShareAlike.
+
+[[Category:Electronics]]
+[[Category:RepRapDiscount]]
+[[Category:RRD Smart controller XXL| ]]

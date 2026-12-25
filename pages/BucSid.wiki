@@ -1,0 +1,90 @@
+This page shows the steps in modifying the Pirate3D's Buccaneer. It uses much of the brains from [[Sid]].
+
+You will need a RAMPS1.4 board, a metre of high temperature wire for the heating element, some wires for the thermistor and limit switch. You can also reuse some of the wires that we will no longer be using (eg. fan wires)
+
+We will bypass the auto bed levelling as it does not work well on different surfaces.
+
+== Modifying hardware ==
+Steps to convert the hardware for connecting to a RAMPS 1.4
+* Cut the connections on the heating block between the heating resistor and the electronic board on the head. Solder on high temperature wires.
+* Cut thermistor connections and solder on wires
+
+{| width="100%" align="center"
+[[File:BucSid_heater.jpg|500px|thumb|left|Heater connections]]
+|}
+* Cut print head limit switch from the board and solder on wires
+{| width="100%" align="center"
+[[File:BucSid_limit_sw.jpg|500px|thumb|left|Head limit switch connection]]
+|}
+* Cut head fan wires and solder on wires
+{| width="100%" align="center"
+[[File:BucSid_fan.jpg|500px|thumb|left|Head fan rewired]]
+|}
+* Extruder motor connections remain. We will use the original connector wires. See picture for pins.
+{| width="100%" align="center"
+[[File:BucSid_extruder.jpg|500px|thumb|left|Extruder motor]]
+|}
+{| width="100%" align="center"
+[[File:BucSid_extruder_wire.jpg|500px|thumb|left|Extruder motor wires]]
+|}
+* We will not be using the lights and big fan on the cover. Remove the microprocessor board and power supply board. We will not be using the original power supply.
+
+== Electronics connections ==
+Please refer to [[Sid]]'s electronic connections when in doubt
+* Heater and head fan connections:
+{| width="100%" align="center"
+[[File:BucSid_heater_connection.jpg|500px|thumb|left|Heater and head fan connection]]
+|}
+* Thermistor connection
+{| width="100%" align="center"
+[[File:BucSid_thermistor_connection.jpg|500px|thumb|left|Thermistor connection]]
+|}
+* X, Y, Z motor connections
+{| width="100%" align="center"
+[[File:BucSid_XYZ_connection.jpg|500px|thumb|left|XYZ motor connections]]
+|}
+* Extruder motor connection
+{| width="100%" align="center"
+[[File:BucSid_extruder_connection.jpg|500px|thumb|left|Extruder motor connection]]
+|}
+* Endstops position
+{| width="100%" align="center"
+[[File:BucSid_endstops_position.jpg|500px|thumb|left|Endstops position]]
+|}
+* Endstops connection
+{| width="100%" align="center"
+[[File:BucSid_endstops_connection.jpg|500px|thumb|left|Endstops connection]]
+|}
+
+== Modifying firmware ==
+Download Marlin firmware [[https://drive.google.com/file/d/0B5oX_wyS78i0bGd0czh1MTBsdFE/view?usp=sharing]] for BucSid
+ 
+At Line 384 of Configuration.h:
+ #define Z_MAX_POS 157.08
+Change the value "157.08" to suit your required bed level height. This will require some experimentation.
+Upload the firmware onto the controller board.
+
+----
+'''This firmware was tested to compile and upload using Arduino IDE v1.0.5''' [[https://drive.google.com/open?id=0B5oX_wyS78i0NjNqR2gwbkk3VlE]] Try this version if the later IDE versions do not work
+----
+
+== Setting up Cura ==
+Add a new machine with the following settings:
+
+{| width="100%" align="center"
+[[File:BucSid_settings.png|500px|thumb|left|Settings]]
+|}
+Download the slicing settings from [[https://drive.google.com/file/d/0B5oX_wyS78i0RlJCa2hibUdlYlU/view?usp=sharing]] and open profile.
+
+== Additional notes ==
+* Don't use the guide tube. It causes filament breakage and adds unnecessary friction. Feed filament directly into extruder
+* I use Kapton tape on blue tape on the bed:
+{| width="100%" align="center"
+[[File:BucSid_print1.jpg|500px|thumb|left|Print of Pieta]]
+|[[File:BucSid_print2.jpg|500px|thumb|left|Print of Pieta]]
+|}
+Model of Pieta can be downloaded from [[https://www.myminifactory.com/object/pieta-in-st-peter-s-basilica-vatican-3796]]
+* Some accessories can be downloaded from: [[http://www.thingiverse.com/thing:1209442]]
+
+== Contact us ==
+For any queries, please email weiin[AT]simplifi3d[DOT]asia

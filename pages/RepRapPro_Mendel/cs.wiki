@@ -1,0 +1,138 @@
+{{Languages|RepRapPro_Mendel}}
+
+{{RepRapPro_Mendel_Contents}}
+
+=Úvod=
+[[Image:reprappro-Mendel.jpg|thumb|500px|right|RepRapPro Mendel fitted with [[Melzi|Melzi electronics]]]]
+
+Tyto stránky slouží jako kompletní návod pro sestavení, uvedení do provozu a použivání [http://reprappro.com/ RepRapPro Ltd] verze RepRap Mendel
+
+Jako všechny zařízení RepRap, [http://reprappro.com/Mendel RepRapPro Mendel] je plně open-source.  Je licencováno pod GPL.  Všechny konstrukční soubory a software je dostupná na [https://github.com/reprappro RepRapPro Ltd Github] a [http://www.thingiverse.com/thing:20968].
+
+Pokud chcete vytisknou plastikové části pro RepRapPro Mendel,  [[How_to_Print_RepRapPro_Mendel|podívejte se na tuto wiki stránku]].
+
+RepRapPro Mendel je dílem [[Prusa Mendel]] mnoha modifikací a doplňků.  Od začátku byl stavěn tak aby byl umožněn barevný tisk. Dále také tisk jednotlivých částí z několika různých materiálů.
+
+=Obecné poznámky=
+
+Přípravte si pro svoji práci dostatek místa a ujistěte se že je čisté. Špína a prach jsou nejhoršími nepřáteli 3D tiskárny.
+Všechny části lze vytisknou na jakémkoliv RepRap přístroji v rámci RepRap komunity. Přestože jsou tyto stroje vyladěné, některé otvory a prvky můžou potřebovat trochu dočistit aby se dosáhlo co nejlepšího výsledku. Toto platí zejména pro Igus pouzdro používané ve směru osy Z. Zde je video jak očistit 3D části [http://vimeo.com/14492980 here on Vimeo].
+
+
+Table of Contents
+
+# [[RepRapPro Mendel frame assembly|Frame assembly]]
+# [[RepRapPro Mendel y axis assembly|Y axis assembly]] 
+# [[RepRapPro Mendel x axis assembly|X axis assembly]] 
+# [[RepRapPro Mendel z axis assembly|Z axis assembly]] 
+# [[RepRapPro Mendel heatbed assembly|Heated bed assembly]]
+# [[RepRapPro Mendel extruder drive assembly|Extruder drive assembly]]
+# [[RepRapPro Mendel hot end assembly|Hot end assembly]]
+# [[RepRapPro Mendel power supply|Power supply]]
+# [[RepRapPro Mendel wiring|Wiring]]
+# [[RepRapPro Mendel commissioning|Commissioning]]
+# [[RepRapPro_Mendel_printing|Printing]]
+# [[RepRapPro Mendel maintenance|Maintenance]]
+# [[RepRapPro Mendel troubleshooting|Troubleshooting]]
+# [[RepRapPro_Mendel_improvements|Improvements]]
+
+=Podpora=
+
+POkud potřebujete pomoc nebo radu s montáží, uvedením do provozu nebo s použitím 3D tirkárny RepRapPro Mendel, můžete použít následující odkazy:
+
+
+* [http://www.emakershop.com/forum?vasthtmlaction=vforum&g=1.0 Our Forum].
+
+* [http://irc.netsplit.de/channels/?net=freenode&chat=emaker RepRapPro/eMaker channel on freenode irc]
+
+* [[File:reprappro-gm.png]]
+
+=Archived documents for older versions=
+
+* [http://www.britishideas.com/2012/07/10/reprappro-mendel-instructions-for-july-2012/ July 2012 Version in PDF format]
+
+=Seznam potřebného náčiní=
+
+==Mechanická část==
+
+[[File:reprappro-huxley-mechanical.jpg|500px|right]]
+
+Nářadí potřebné pro sestavení mechanických částí 3D tiskárny RepRapPro Mendel:
+
+*Sada bitů velikosti 2mm, 3mm, 4mm, 5mm, 6mm, 8mm, 10mm
+
+*Sada drobných šroubováků
+
+*Sadu metrických klíčů obsahujících
+** Velikost M3
+** one that fits inside a M3 set screw (allen key is smaller than M3 size)
+
+*Sada francouzských klíčů
+
+**13mm klíč (M8 matka)
+**10mm klíč (M6 matka)
+**5.5mm klíč (M3 matka)
+**5mm klíč (M2.5 matka)
+
+*Nastavitelný francouzský klíč 15cm
+
+*Pilník
+
+*Jehlový pilník - půlkulatý
+
+*Obratný nůž
+
+*Jemnou pinzetu
+
+*Pravítko 300mm
+
+*Posuvné měřítko(šuplera)
+
+*Podložku
+
+*Úzké kleště
+
+*Kleště
+
+*Stolní svěrák
+
+*Srážeč hran
+
+*Na horký konec budeme potřebovat PTFE instalatérskou pásku a letovací lampu
+
+<br clear="all">
+
+==Elektrotechnika==
+
+[[File:reprappro-huxley-electrical.jpg|500px|right]]
+
+Nářadí potřebné pro sestavení elektrických částí 3D tiskárny RepRapPro Mendel: 
+*Digitální multimetr
+
+*Pájecí drát
+
+*Jemné šroubováčky
+
+*Páječka (je vhodná také pájecí pasta)
+
+*Fén na vlasy (nebo nějaký jiný zdroj tepla)
+
+*Odstraňovač izolace z drátu
+
+*Ratchet crimp tool
+
+*Molex crimp tool (such as the 63811-1000, you may also want the extraction tool 11-03-0044, Molexkits.com)
+
+*Nůžky
+
+
+<br clear="all">
+
+=Další krok=
+
+[[RepRapPro Mendel frame assembly|Frame assembly]]
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Mendel/cs]]
+[[Category:Mendel_Development]]

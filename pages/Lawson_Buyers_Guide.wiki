@@ -1,0 +1,205 @@
+{{RepRapNavigation|name=Lawson}}
+
+
+{{Development
+|name = Lawson
+|status = working
+|image = Lawson-wiki-photo.jpg
+|description = Lawson is a 3D printer with accurate linear motion and a mechanically stiff frame.
+|license = [[GPL]]
+|author = Scottlawsonbc
+|categories = {{tag|RepRap machines}}
+|cadModel = [https://github.com/scottlawsonbc/Lawson-Printer GitHub scottlawsonbc/Lawson-Printer]
+}}
+''Entries on this page are in no way an endorsement of quality of goods or service. Do your research by Googling <company_name RepRap forum> before you buy. This will usually find other Reprappers' experience with a given company on our forums.''
+
+==Component Sourcing==
+===Design Goals===
+* Simple part sourcing. The number of different suppliers needed to obtain all of the Lawson parts is minimized. Users can obtain 95% of the components from as few as two suppliers.
+* Printable parts also have purchasable counterparts. The Lawson printer, unlike most printer designs, has no components which ''must'' be 3D printed, although many of the parts ''can'' be 3D printed. This design is accessible to users without access to 3D printers, or who prefer to use metal components instead of plastic ones.
+
+===Suppliers===
+To simply part sourcing, 95% of Lawson components can be obtained from two suppliers, Misumi and OpenBuilds Parts Store. A large number of alternative suppliers can be found in the [[RepRap Buyers' Guide]].
+
+====Misumi====
+{| class="wikitable"
+! Description
+! Part Number
+! Quantity
+|-
+|Black 2020 400mm
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HFSB5-2020-400 HFSB5-2020-400]
+| style="text-align:right;" |2
+|-
+|Black 2020 380mm
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HFSB5-2020-380 HFSB5-2020-380]
+| style="text-align:right;" |2
+|-
+|Black 2020 180mm
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HFSB5-2020-180 HFSB5-2020-180]
+| style="text-align:right;" |1
+|-
+|Black 2020 60mm
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HFSB5-2020-60 HFSB5-2020-60]
+| style="text-align:right;" |1
+|-
+|Black 2020 50mm
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HFSB5-2020-50 HFSB5-2020-50]
+| style="text-align:right;" |1
+|-
+|Black 2040 380mm
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HFSB5-2040-380 HFSB5-2040-380]
+| style="text-align:right;" |1
+|-
+|Black 2040 460mm
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HFSB5-2040-460 HFSB5-2040-460]
+| style="text-align:right;" |2
+|-
+|Heavy duty bracket
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HBLTDW5 HBLTDW5]
+| style="text-align:right;" |2
+|-
+|GT2 Pulley
+|[http://us.misumi-ec.com/vona2/result/?Keyword=GPA22GT2060-B-H4 GPA22GT2060-B-H4]
+| style="text-align:right;" |1
+|-
+|Shaft collar
+|[http://us.misumi-ec.com/vona2/result/?Keyword=SDSJ16-8 SDSJ16-8]
+| style="text-align:right;" |1
+|-
+|2-hole Thin bracket
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HBLSS5 HBLSS5]
+| style="text-align:right;" |4
+|-
+|4-hole bracket
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HPTSSL5 HPTSSL5]
+| style="text-align:right;" |2
+|-
+|8-hole L bracket
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HPTLD5 HPTLD5]
+| style="text-align:right;" |2
+|-
+|4-hole L bracket
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HPTLS5 HPTLS5]
+| style="text-align:right;" |4
+|-
+|4-hole T bracket
+|[http://us.misumi-ec.com/vona2/result/?Keyword=HPTTS5 HPTTS5]
+| style="text-align:right;" |2
+|-
+|Precision lead screw
+|[http://us.misumi-ec.com/vona2/result/?Keyword=MTSRA10-345-S12-Q6 MTSRA10-345-S12-Q6]
+| style="text-align:right;" |2
+|-
+|Lead screw nut
+|[http://us.misumi-ec.com/vona2/result/?Keyword=MTSNR10 MTSNR10]
+| style="text-align:right;" |2
+|-
+|430mm steel slide
+|[http://us.misumi-ec.com/vona2/result/?Keyword=BJKSW20-430 BJKSW20-430]
+| style="text-align:right;" |1
+|}
+
+====OpenBuilds====
+{| class="wikitable"
+! Description
+! Quantity
+|-
+|[http://openbuildspartstore.com/black-v-slot-20-x-40mm/ Black v-slot 2040 1000mm]
+| style="text-align:right;" | 1
+|-
+|[http://openbuildspartstore.com/openrail-black-anodized/ OpenRail 1000mm]
+| style="text-align:right;" | 1
+|-
+|[http://openbuildspartstore.com/tee-nuts-25-pack/ 25-pack T-nuts]
+| style="text-align:right;" | 5
+|-
+|[http://openbuildspartstore.com/smooth-idler-pulley-kit/ Smooth idler pulley kit]
+| style="text-align:right;" | 3
+|-
+|[http://openbuildspartstore.com/openbuilds-solid-v-wheel-kit/ Solid V Wheel kit]
+| style="text-align:right;" | 8
+|-
+|[http://openbuildspartstore.com/openbuilds-dual-v-wheel-kit-metal/ Dual V Wheel kit]
+| style="text-align:right;" | 4
+|-
+|[http://openbuildspartstore.com/2-hole-joining-strip-plate/ 2-hole joining plate]
+| style="text-align:right;" | 6
+|-
+|[http://openbuildspartstore.com/build-plate/ Build plate]
+| style="text-align:right;" | 1
+|-
+|[http://openbuildspartstore.com/motor-mount-plate/ Motor mount plate]
+| style="text-align:right;" | 1
+|-
+|[http://openbuildspartstore.com/threaded-rod-plate/ Threaded rod plate]
+| style="text-align:right;" | 2
+|-
+|[http://openbuildspartstore.com/openrail-gantry-plate/ 20mm gantry plate]
+| style="text-align:right;" | 1
+|-
+|[http://openbuildspartstore.com/90-degree-angle-corner-connector-v-slot/ 90deg vslot corner connector]
+| style="text-align:right;" | 8
+|-
+|[http://openbuildspartstore.com/5mm-x-6mm-flexible-coupling/ 5mm x 6mm coupler]
+| style="text-align:right;" | 2
+|-
+|[http://openbuildspartstore.com/precision-shim-10x5x1mm/ Precision 1mm shim]
+| style="text-align:right;" | 16
+|-
+|[http://openbuildspartstore.com/aluminum-spacers/ 20mm aluminium spacer]
+| style="text-align:right;" | 6
+|-
+|[http://openbuildspartstore.com/aluminum-spacers/ 0.25in aluminium spacer]
+| style="text-align:right;" | 6
+|-
+|[http://openbuildspartstore.com/nylon-spacer/ 0.25in nylon spacer]
+| style="text-align:right;" | 4
+|-
+|[http://openbuildspartstore.com/eccentric-spacers/ Eccentric spacers]
+| style="text-align:right;" | 6
+|-
+|[http://openbuildspartstore.com/belt-crimp-clamp/ Belt crimp clamp]
+| style="text-align:right;" | 4
+|-
+|[http://openbuildspartstore.com/gt2-2mm-aluminum-timing-pulley-20/ GT2 timing pulley]
+| style="text-align:right;" | 1
+|-
+|[http://openbuildspartstore.com/gt2-2mm-timing-belt/ GT2 belt (1-foot)]
+| style="text-align:right;" | 8
+|-
+|[http://openbuildspartstore.com/nema-17-stepper-motor/ NEMA 17 motor]
+| style="text-align:right;" | 4
+|-
+|[http://openbuildspartstore.com/nema-23-stepper-motor/ NEMA 23 motor]
+| style="text-align:right;" | 1
+|-
+|[http://openbuildspartstore.com/micro-limit-switch-kit-with-mounting-plate/ Endstop + mounting plate kit]
+| style="text-align:right;" | 3
+|}
+
+====RepRap Discount====
+{| class="wikitable"
+! Description
+! Quantity
+|-
+|[http://www.reprapdiscount.com/electronics/54-rumba-board-incl-6-a4988-driver.html RUMBA electronics kit]
+| style="text-align:right;" | 1
+|-
+|[http://www.reprapdiscount.com/electronics/73-aluminium-mk2a-heated-bed.html MK2A Aluminium heat bed]
+| style="text-align:right;" | 1
+|}
+Also refer to the [[Comparison_of_Electronics]] page for alternatives.
+
+====E3D====
+{| class="wikitable"
+! Description
+! Quantity
+|-
+|[http://www.e3d-online.com E3D 1.75mm bowden]
+| style="text-align:right;" | 1
+|}
+Also refer to the [[Hotend_Comparison]] page for other hotends
+
+==Additional Resources==
+* [[RepRap Buyers' Guide]]

@@ -1,0 +1,80 @@
+{{Languages|Community portal}}
+
+{{RepRapWiki Meta Header}}
+
+<div style="border-bottom:1px solid #DDD; border-right:1px solid #DDD; margin-right:-1px;">
+<div style="border:1px solid #AAA; background-color:#FFFFFF; padding-left:6px;">
+<div style="float:right; background-color:#F7F7F7; padding:10px; padding-right:20px; border-left:1px solid #CCC; border-bottom:1px solid #DDD; border-right:1px solid #DDD; border-top:1px solid #FAFAFA; margin-left:50px;">
+<div style="font-size:90%; text-align:center;">'''Tartalom'''</div>
+<div style="text-align:left;">
+[[#Bekapcsolódás|1 Bekapcsolódás]]<br />
+[[#Segítség|2 Segítség]]<br />
+[[#Blogok és erőforrások|3 Blogok és erőforrások]]
+</div></div>
+<h1 style="margin-top:.1em; padding-left:5px; text-align:left; margin-bottom:.2em; border-bottom:0; font-weight:bold;">
+Közösségi portál
+</h1>
+<div style="font-size:120%; margin-bottom:10px; text-align:left; padding-right:5%; line-height:150%; color:#222; padding-left:5px;">Üdvözöljük a közösségi portálon. Ez az a hely, ahol megtudhatja mi történik a RepRap projekttel. Kapcsolatba léphet RepRap tagokkal, tudomást szerezhet a feladatokról, megoszthat híreket a közelmúlt eseményeiről vagy megismerheti a jelenlegi tevékenységeket a RepRap univerzumban.
+</div><div style="clear:both;"></div></div></div>
+__NOTOC__
+
+==Bekapcsolódás==
+===Internet relay chat csatorna===
+Az internet relay chat (IRC) csatorna [irc://chat.freenode.net/#reprap #RepRap] freenode-ján van egy meglehetősen aktív közösség RepRapper-eknek. Ha konkrét segítségre van szüksége vagy bekapcsolódna az IRC csatornára, ami egy igen jó hely.
+
+Ha nem ismer IRC programot, akkor használhatja böngészőből is.  Csak klikkeljen a http://webchat.freenode.net/?channels=reprap linkre és máris rákapcsolódik a csatornára.
+
+* '''Gyors link:''' [irc://chat.freenode.net/#reprap RepRap IRC]
+*[[IRC|Részletek]]
+
+===Közösségi fórum===
+A [http://forums.reprap.org/ RepRap közösségi fórumon] rengeteg információ van az aktuális RepRap közösségi eseményekről. Ez egy jó hely, hogy a RepRapperek kapcsolatba lépjenek vagy együttműködjenek egymással bárhol a világon. Van némi redundancia a fórumon és az IRC-én, de ennek ellenére úgy tűnik működik.
+
+* '''Gyors link:''' [http://forums.reprap.org/ RepRap Forums]
+
+===Helyi felhasználói csoportok és Hackerhelyek===
+Az új RepRappereknek különösen érdekes a [http://forums.reprap.org/index.php?19 RepRap Felhasználói Csoport (RUG) fórum], mert a helyi csoportokat gyűjti. Ha RepRap építéshez keres segítséget, Önnek a legjobb kiindulási pont a [http://forums.reprap.org/index.php?19 RUG fórum] vagy a [http://hackerspaces.org/wiki/List_of_Hacker_Spaces hackerhely].
+
+A [[:Category:RUG|RUG wiki oldalakról]] szerezhetők információk, de elég hiányosak.
+
+==Segítség==
+===Fejlesztés===
+A RepRap projekt közösségi indittatású, segíteni lehet például egy új kiterjesztés készítésével és utána blogolhat vagy posztot készíthet róla a [[:Category:Development|Fejlesztése katalógusban]].
+
+A hivatalos szoftver és hardver források a [http://sourceforge.net/projects/reprap/develop/ RepRap Sourceforge SVN-en vannak]. Ha hibát javítana vagy jelentene a RepRap projekttel kapcsolatban használja a [http://sourceforge.net/tracker/?group_id=159590 Sourceforge változás követőjét] vagy közvetlen kapcsolatba léphet [[User:AdrianBowyer|Adrian-nal]] ha fontos a gyorsabb változtatás, mint ahogyan a változás követővel menne.
+
+===Dokumentáció===
+Bármennyire is fura, a dokumentáció rendezetlen. Lehetséges, hogy már van ötlete a rendbetételére? Hajrá! A mediawiki szabadon szerkeszthető, ha valamilyen gond van vagy nem biztos benne hagyan szerkessze az oldalakat válassza a [[RepRap help|súgó oldalt]] (bár ez az oldal is elég rendetlen. Úgy tűnik ez a probléma folytonosan előjön.).
+
+A RepRap dokumentációjában szükséges javításokról a [[Wiki Administration]] portálon talál több információt.
+
+Esetleg ha van egy jó ötlete egy [[Collaborative Publications|Kollaboratív publikációhoz]], akkor a legegyszerűbb, ha IRC-n vagy a fórumokon feldobja az ötletet, hátha mást is érdekel.
+
+Különösen csodálatos lenne, ha a dokumentáció olyan egyszerűvé válna, hogy egy 13 éves gyerek is tudna építeni egy RepRap-et. Nézze meg az [[education|oktatás]] részt!
+
+===Támogatás===
+Adományokkal is segítheti a RepRap Fejlesztési Csapatot.
+* [http://sourceforge.net/donate/index.php?group_id=159590 RepRap Adomány Oldal]
+* [http://www.cafepress.ca/reprap RepRap CafePress Shop-ban] vásárolhat bögréket, pólókat, egér alátéteket és hasonlókat
+
+<span id="Guidelines">
+
+== Blogok és erőforrások ==
+
+=== RepRapper Blogs ===
+* [http://pipes.yahoo.com/davidbuzz/reprap_aggregation_pipe Reprap Aggregation Pipe ( vagyis a szakmai blog )] <- a legjobb hely, ha a legfrissebb RepRap fejlesztéseket akarja nyomon követni
+* [http://blog.reprap.org/ Core Team Blog ] - A RepRap Core Team hivatalos blogja
+* [http://builders.reprap.org/ Builders Blog ] - A RepRap közösség másik blogja
+* [[Builders/Links_and_Blogs|Links and Blogs]] -  Linkgyűjtemény különböző blogokhoz és website-okhoz, ahol RepRap-pel foglalkoznak
+
+=== Közreműködők ===
+* While there are [[Admin]]s, we try to not put specific people onto a throne. That means: everybody doing a contribution to this wiki or this project is a contributor. You can look at their [[Special:ActiveUsers|activity]].
+
+=== További erőforrások ===
+
+* [[MediaMain|A RepRap megjelenése különböző helyeken (újságcikkek, stb.)]]
+* [http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=117099291054388532447.0004409098b1c5b712553  RepRap Világtérkép]
+* [[RelatedSites | Kapcsolódó oldalak]]
+* [[Builders/Links and Blogs|Építők/Linkek és blogok]]
+
+[[Category:Community/hu| ]]

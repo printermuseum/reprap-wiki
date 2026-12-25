@@ -1,0 +1,50 @@
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?198 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?198,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=Translation=
+*[[RepRap latviešu valodā - RepRap in Latvian]]
+*[[RepRap по-русски - RepRap in Russian]]
+
+=Meetings=
+Мы встретимся. Мы обязательно встретимся! :)
+==Location==
+To be determined.
+
+==Time==
+To be determined.
+
+=Official RepRap Suppliers=
+* There could be a link to your company! :)
+* Здесь может быть ссылка на вашу фирму! :)
+* Šeit var būt saite uz jūsu uzņēmuma! :)
+
+=Local Suppliers=
+* [http://www.salvats.lv/ "Salvats" SIA]
+* [http://www.argus.lv/ Argus Radiodetaļu Tirdzniecība SIA]
+* [http://www.elfa.lv/ ELFA Elektroonika AS]
+* [http://www.ormix.lv/ Ormix SIA]
+* [http://www.lemona.lv/ „Lemona Latvija" SIA]
+* [http://lv.farnell.com/ Premier Farnell UK Limited]
+* [http://www.depo.lv/ DEPO DIY SIA]
+* [http://www.kruza.lv/ "Krūza" SIA]
+* [http://www.k-rauta.lv/ K-rauta]
+* There could be a link to your company! :)
+* Здесь может быть ссылка на вашу фирму! :)
+* Šeit var būt saite uz jūsu uzņēmuma! :)
+
+=Members=
+*[[User:Sergey]]
+
+[[Category:RUG]]

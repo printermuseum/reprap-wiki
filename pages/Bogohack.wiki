@@ -1,0 +1,98 @@
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaa;">
+<h1 id="mainPage.title" style="background:#eee; color:#cf7606; padding:0.4em; font-weight700; font-size:2em;">Bienvenido a <span id="projectName" style="color:#005288;">Bogohack</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+
+'''Bogohack''' es un laboratorio de innovación donde cualquier persona recibe conocimientos, capacitación, además de herramientas de trabajo para desarrollar sus ideas.Somos más que una tienda o taller de alquiler de herramientas, más que un asesor en tecnología o incluso una institución educativa, somos una comunidad que crece, que hace y vende sus propios productos, que comparte su conocimiento y derrota a diario el miedo a construir, inventar y hacer. Somos una empresa que crece llena de confianza en sí misma con identidad. Nuestra máxima ventaja y nuestro objetivo más importante es convencer a cada persona de que puede Aprender, Hacer y Compartir. 
+
+
+<div style="text-align:center">[[File:Logo reprap bogohack 1.png|200px]]</div>
+
+"''Aprender, Hacer y Compartir''"-- Bogohack 
+</td>
+<td valign="top"><videoflash type="youtube">OYtJhmyRNZw</videoflash></td>
+</tr>
+</table>
+
+<center style="font-weight:bold;">[[About|Acerca de RepRap]]   |   [[Community portal|Comunidad RepRap]]   |   [https://groups.google.com/forum/#!forum/bogohack Comunidad Bogohack]</center>
+</div>
+</div>
+
+<div>
+<table align="center">
+<tr>
+   <td colspan="2" align="center">[[File:ProcesoFigure.png|link=http://es.wikipedia.org/wiki/Impresión_3D|300px]]</td>
+</tr>
+<tr>
+   <td colspan="2" align="center">[[File:Down.png|100px]]</td>
+</tr>
+<tr>
+   <td colspan="2" align="center">[[File:ModelosFigure.png|link=Generación Modelos de Impresión|200px]]</td>
+</tr>
+<tr>
+   <td align="center">[[File:DownLeft.png|100px]]</td>
+   <td align="center">[[File:DownRight.png|100px]]</td>
+</tr>
+<tr>
+   <td align="center">[[File:SoftwareFigure.png|link=Software para generar modelos en 3D|200px]]</td>
+   <td align="center">[[File:DescargaFigure.png|link=Descarga de modelos |200px]]</td>
+</tr>
+<tr>
+   <td align="center">[[File:DownRight.png|100px]]</td>
+   <td align="center">[[File:DownLeft.png|100px]]</td>
+</tr>
+<tr>
+   <td colspan="2" align="center">[[File:EvalFigure.png|link=Evaluación de modelos|200px]]</td>
+</tr>
+<tr>
+   <td align="center">[[File:DownLeft.png|100px]]</td>
+   <td align="center">[[File:DownRight.png|100px]]</td>
+</tr>
+<tr>
+   <td align="center">[[File:Down.png|100px]]</td>
+   <td align="center">[[File:TransformFigure.png|link=Operaciones de transformación básica|200px]]</td>
+</tr>
+<tr>
+   <td align="center">[[File:IdeFigure.png|link=Entorno de impresión integrado|200px]]</td>
+   <td align="center">[[File:SlicerFigure.png|link=Proceso de rebanado |200px]]</td>
+</tr>
+<tr>
+   <td align="center">[[File:Down.png|100px]]</td>
+   <td align="center">[[File:ControlFigure.png|link=Gestión de impresora |200px]]</td>
+</tr>
+<tr>
+   <td align="center">[[File:DownRight.png|100px]]</td>
+   <td align="center">[[File:DownLeft.png|100px]]</td>
+</tr>
+<tr>
+   <td colspan="2" align="center">[[File:MachineFigure.png|link=Impresora 3D i3b|200px]]</td>
+</tr>
+
+</table>
+</div>
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://http://forums.reprap.org/list.php?114 Foro]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?114,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+
+=Miembros=
+*[[User:bogohack]]
+*
+*
+
+[[Category:Bogohack/col]]

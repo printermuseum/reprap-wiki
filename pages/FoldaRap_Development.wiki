@@ -1,0 +1,143 @@
+{{Languages|FoldaRap}}
+
+{{RepRapNavigation|name=FoldaRap}}
+
+See also [http://reprap.org/wiki/Category:FoldaRap_Development Category:FoldaRap_Development]
+
+==R&D==
+Some other ideas I wanted to try, or may try some days :
+
+===[[RepRapPro_Dual_Hotend|Dual hotend]]===
+[[File:Foldaslot_double-bowden_3.jpg|200px]]
+
+===FoldaRap 3 (in progress)===
+[[File:Foldarap3_00.jpg|300px]][[File:FR4_02.jpg|300px]]
+
+*Y-gliders on the base frame ! (as tried a little before)
+**2 RP parts in addition
+**remove the last 2 smooth rods and 3 lm6uu
+*belt driven Z-axis
+
+==Versions==
+
+===FoldaRap 2.5===
+[[File:Foldarap2-5.png|300px]]
+
+*same as 2.2 but with the same spacing between the vertical profiles and the base, for future compatibility with the 3.0
+*new build order and documentation
+
+===FoldaRap 2.2===
+*integrated endstop holder for X, Y, Z
+
+===FoldaRap 2===
+[[File:Folda2.0_vecto.jpg|300px]][[File:Folda2.1_vecto.jpg|300px]]
+
+*major changes
+**X-axis use a PLA glider x-carriage (new x-carriage, x-ends, z-top, z-motor more rigid)
+**remove 2 smooth rods and 3 lm6uu
+
+*minor changes
+**threaded rods Z axis are now in the same plane than the Z gliders
+**endstop holder for t-slot = glue gun no longer needed for the Z stop
+**stronger hinges and z-motor-holder
+**save few vitamins
+
+Vitamins :
+ 5 m4x8 / x-belt-clamp (2), z-slider (2), z-endstop-holder (1)
+ 5 m4 Tnut / x-belt-clamp (2), z-slider (2), z-endstop-holder (1)
+
+====Endstop holder====
+[[File:Foldarap_1.2_endstop-holder.jpg|200px]]
+[[File:Foldarap2_endstop-holder_Z_0.jpg|200px]]
+[[File:Foldarap2_endstop-holder_Z_1.jpg|200px]]
+[[File:Foldarap2_endstop-holder_Z_2.jpg|200px]]
+[[File:Foldarap2_endstop-holder_Z_3.jpg|then you can position it in Z|200px]]
+
+===FoldaRap 1.1===
+[[File:Folda11vecto.jpg|400px]]
+
+*major changes
+**y-carriage is now lasercutted instead of printed (stop loosing the linear bearing, perfect distance, but no more nut trap)
+**extruder motor is now fixed to nema14 while a PG35L was used before
+*minor change
+**printed parts have been simplified (removed the arrow shape that was hard to print with good tolerance to fit the extrusion channel, also more universal now), and reduced in volume (3mm general thickness, was 4mm)
+**and a lot of little things [http://watsdesign.blogspot.fr/2013/04/foldarap-11-changelog.html]
+
+====[http://forums.reprap.org/read.php?283,206475 Printed Handle]====
+Something I was reluctant to adopt since many handles for Ultimaker led to bad things, but after several request here is one ! Larger than the KJN injected handle (more comfort) and seems quite sturdy. It is derived from the [http://www.thingiverse.com/thing:40263 FreeDeePee] handle.
+
+[[File:FoldaRap_printed-handle.jpg|200px]]
+
+====Store basic tools in the frame====
+Would be convenient
+
+[[File:Foldarap_tools-foot.jpg|200px]] [[File:Foldarap_hex-key-slots.jpg|200px]][[File:Foldarap_hex-key-slots_01.jpg|200px]] (using a lighter)
+
+===FoldaRap 1.0===
+[[File:Foldarap_NB_409x453.jpg|400px]]
+
+Little things tried along the way :
+
+==== Use plastic tubing for Z-coupling : adopted ====
+[[File:Foldarap_vinyl-coupling.jpg|200px]]
+
+http://forums.reprap.org/read.php?283,151801,151837
+
+Pro : cheap, 2 printed part in less, also 8 m3x20, 8 m3 washer and 8 m3 nut in less... interesting !
+
+Cons : 2 more non-printed-part (you are still free to choose what you prefer)
+
+==== Replace the M6 Z-threaded rods by M5 : adopted ====
+[[File:Foldaslot_x-ends_with_threaded-rods.jpg|200px]]
+
+With the above flexible coupling you can choose M5 or M6 with the same coupling.
+
+Pros : use the same M5 nuts as on the pneumatic fittings (less different parts), finer z-step-mm, also easier to put in the tubing (-> maybe less grip on it).
+
+Cons : M6 = faster z-speed (maybe less blobs at layer change ?)
+
+====Replace the steel stubs by aluminium plain rods : working ====
+[[File:FoldaRap_aluminium-rods.jpg|200px]]
+
+Cons : more prone to bend (but at 300mm and with our light loads...), need bushings
+
+Pros : cheaper, lighter, easier to source, easier to cut, bushings makes less noise than lm6uu
+
+====Motor cooling====
+Add 30mm heatsinks :)
+
+[[File:Foldarap_motor-heatsink_X.jpg|200px]][[File:Foldarap_motor-heatsink_Y.jpg|200px]][[File:Foldarap_motor-heatsink_E.jpg|200px]][[File:FoldaRap_extruder_passive-cooling.jpg|200px]]
+
+====[http://forums.reprap.org/read.php?283,179228,179228 Print Cooling : working]====
+
+*[[File:bowden-cooling_01.jpg|200px]] Active cooling with a bowden tube pointing on the x-carriage and the print (e.g.: [http://www.thingiverse.com/thing:4881 CDrom-motor-pump] + [http://www.thingiverse.com/thing:19224 cooling nozzle]
+**Pros : very compact and very precise cooling, just another tube using the second head slot in a modified reprappro hotend
+**Cons : maybe easier to put a fan on the x-carriage
+
+*Have a look at this solution by Okatake : [http://www.thingiverse.com/thing:47573 thing47573]
+*[[File:Foldarap_passive-cooling_01.jpg|200px]] I finally implemented a passive cooling : [http://www.thingiverse.com/thing:52240 thing52240]
+*[[File:FoldaRap_active-cooling04.jpg|200px]] maybe a simpler solution for an active cooling [http://www.thingiverse.com/thing:84345 thing84345]
+
+====Replace the 6.8 ohm resistor (=20W@12v) : working====
+[[File:cartridge-heater-reprappro.jpg|200px]]
+
+By one with a lower ohm (e.g 3 ohm) or even a cartridge heater (12v-40w)
+
+Pro: faster heat-up, allow higher temp (for abs)
+
+Cons: more power consumption
+
+[[File:Foldarap-hotend_cartridge-heater.jpg|200px]] ([http://www.flickr.com/photos/watsdesign/8495242827 video] using a 03mm nozzle)
+
+====[http://www.thingiverse.com/thing:53540 Adding two LED stripes]====
+Good for taking pictures or to print at a party
+
+[[File:FoldaRap_LED-stripe_01.jpg|200px]][[File:FoldaRap_LED-stripe_02.jpg|200px]]
+
+====Autonomous printing====
+*Solar Powered Printing System [http://www.thingiverse.com/thing:74671][http://www.appropedia.org/Mobile_Solar_Powered_3D_Printer_V2.0]
+
+*Battery powered
+**http://www.ebay.com/itm/171015133880
+
+[[Category:Working developments]]

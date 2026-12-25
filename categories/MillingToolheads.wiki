@@ -1,0 +1,38 @@
+[[Category:Toolheads]]
+{{merge to | Milling and Drilling Head }}
+
+Toolheads used for milling, to make the Reprap a [[CNC Router]].
+
+== Overview==
+
+A small handheld Dremel-like rotary tool is a popular [[Milling and Drilling Head]] for RepRap.
+
+
+There have been two approaches to combining a RepRap with a Dremel-like multitool:
+* Attach the Dremel directly on the tool head. Move the whole thing around.
+* Attach the Dremel to a flex shaft. Attach only the tip of a flex shaft on the tool head and mount the Dremel itself at some other convenient stationary location.
+
+
+* [[FlexShaftHolder]] thing:1832 ''(designed for the [[Mendel]])''
+* [[DremelFlexShaftHolder]] thing:1703 ''(designed for [[RepMan]], not yet converted to Darwin or Mendel)''
+* [[Flex Shaft milling-toolhead]] thing:1832  ''(designed for the [[Mendel]])''
+* [http://www.thingiverse.com/thing:1767 thing:1767 Dremel holder by laszlo]: moves the entire Dremel around (not merely the end of the flex shaft) ''(Only works on a RepMan, not the Mendel, right?)''
+
+== Challenge ==
+
+The [[DremelFlexShaftHolder]] was
+Developed for the RepMan, Marcus posted a [http://www.bitsfrombytes.com/wiki/index.php?title=User:MarcusWolschon/Challenges design challenge] to convert this reliably working toolhead to the RepRap [[Mendel]].<br/>
+He discontinued that challenge when Bogdan Kecman posted his [[FlexShaftHolder]] on [http://www.thingiverse.com/thing:1832 Thingiverse] after a [http://www.bitsfrombytes.com/fora/user/index.php?topic=517.45 discussion in the BitsFromBytes forum].<br/>
+
+It is still to be converted to the limited space of the RepRap Mendel or Darwin compared to the [[RepMan]].
+
+There was a [http://www.bitsfrombytes.com/wiki/index.php?title=User:MarcusWolschon/Challenges design contest] going on to adapt an [http://www.thingiverse.com/thing:1703 existing Dremel Holder] from Marcus that was designed for the [http://www.bitsfrombytes.com/ RepMan] to the RepRap "[[Darwin]]" or RepRap [[Mendel_Build_Manual|"Mendel"]].<br/>
+It was closed after Bogdan [http://www.bitsfrombytes.com/fora/user/index.php?topic=548.msg4992#msg4992 designed] such a toolhead.
+
+== unanswered questions ==
+
+A few people suggested that perhaps it would be better to make the horizontal smooth bars of the [[Mendel X-axis]] further apart, so it would be easier to put the entire Dremel and other larger, more powerful toolheads between those bars.
+''How difficult would that be?''
+
+See also:
+* [[:Category:Spindle]]

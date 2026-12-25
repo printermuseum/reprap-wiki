@@ -1,0 +1,27 @@
+To make a [[CNC]] machine, you could use  [[Extruded Aluminum|V Slot]] [[openbuild]] [[extrusion]].<br />
+It uses V Slot, commonly used in 3D printers.<br />
+It uses 3 [[NEMA_Motor|motors]], at least.<br />
+It has a [[toolhead]], which should be replaceable/removable/interchangeable.<br />
+<br />
+<br />
+Size can be planned upto 4 by 8 foot
+
+== Toolheads ==
+
+[[Dremel]] type [[multitool]]<br />
+[[Laser]]<br />
+[[hotend|Plastic extruder]].<br />
+[[Spindle]] motor for attaching your own drill or carving head.<br />
+
+'''Wanted'''
+
+Angle grinder mount, for precise cutting of metal <br />
+Drill holder, for more precise drilling, vertically and at angles<br />
+
+== Linking, to sort ==
+
+[https://openbuilds.com/builds/openbuilds-ox-cnc-machine.341/m OpenBuilds Ox CNC]<br />
+[http://www.openbuilds.com/resources/oxcalculator-bill-of-material-and-cost-calculator.68/ Ox CNC CNC parts and cost calulator]
+
+[[Category:CNC Mill]]
+[[Category:CNC machines]]

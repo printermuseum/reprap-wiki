@@ -1,0 +1,279 @@
+{{Languages|RepRap}}
+
+'''RepRap''' insanlığın ilk genel amaçlı kendini kopyalayabilen üretim makinesidir.
+
+RepRap masa üstü kullanımı için serbest bir plastik obje yazıcısıdır. Zaten RepRap'te bir çok plastik parçadan oluşmaktadır ve RepRap yine kendisi bu parçaları ve kendi RepRap oluşturma kitini yazdırabilir. Parçaları birleştirip yine bir RepRap yazıcı elde edebilirsiniz bir arkadaşınıza verebilirsiniz. Ayrıca kullanışlı bir çok materyal yazdırabilirsiniz.
+RepRap bir türetim makinasıdır, ve her kesim için çok faydalı olabilir. Siz de kendinize hitap eden bir çok şeyi bu yazıcı ile üretebilirsiniz.
+
+RepRap.org bir topluluk projesidir. Bunun anlamı bu site de dahil herşeyi düzenleyebilirsiniz, daha iyi hale getirebilirsiniz, kendinize ait yeni sayfalar oluşturabilirsiniz.
+
+Topluluk portalımızda daha fazla bilgi bulablir ve girişimimize siz de dahil olabilirsiniz. Aşağıdaki linkleri kullanabilirsiniz, sol tarafta bulunan İçerik listesinden daha fazlasını keşfedebilirsiniz. Diğer dillerde hazırlanmış içerikleri görebilirisinz.
+RepRap ilk düşük maliyetli 3B (3 boyutlu) yazıcı projesidir ve açık kaynak (içerik) olarak oluşturulmuştur, çok geniş çapta üne ve üyeye sahiptir.
+
+==Modeller==
+Sürekli yeni modeller ve yeni teknikler ekleniyor, aşağıda bazı örnekleri görüyorsunuz.
+
+<gallery perrow=4>
+File:assembled-prusa-mendel.jpg|[[Prusa Mendel|Prusa]] (''license: [[Wikipedia:GNU_General_Public_License|GPL]]'')
+File:All 3 axes fdmd sml.jpg|[[Darwin]] (''license: [[Wikipedia:GNU_General_Public_License|GPL]]'')
+File:Mendel.jpg|[[Mendel]] (''license: [[Wikipedia:GNU_General_Public_License|GPL]]'')
+File:huxley.jpg|[[Huxley]] (''license: [[Wikipedia:GNU_General_Public_License|GPL]]'')
+File:DSC0382-682x1024.jpg|[[RepRap Morgan]] (''license: [[Wikipedia:GNU_General_Public_License|GPL]]'')
+File:printrbot.jpg|[[Printrbot]] (''license: [[Wikipedia:Share-alike|CC-BY-SA]]'')
+File:Cartesios.jpg|[[Cartesio]] (''license: [[Wikipedia:Share-alike|CC-BY-SA]]'')
+File:Reprappro-Mendel.jpg|[[RepRapPro_Mendel|RepRapPro Mendel]] (''license: [[Wikipedia:GNU_General_Public_License|GPL]]'')
+File:Reprappro-huxley.jpg|[[RepRapPro_Huxley|RepRapPro Huxley]] (''license: [[Wikipedia:GNU_General_Public_License|GPL]]'')
+File:Eventorbot_reprap_1.jpg|[[Eventorbot]] (''license: [[Wikipedia:Share-alike|CC-BY-SA]]'')
+File:3D_Printer1.jpg|[[3drag]] (''license: [[Wikipedia:Share-alike|CC-BY-SA]]'')
+File:Visuel Prusa i3 Rework.png|[[Prusa i3 Rework Introduction]] (''license: [[Wikipedia:GNU_General_Public_License|GPL]]'')
+</gallery>
+
+
+
+== Yazılım Paketleri ==
+
+Yazılım Paketleri 3 kısıma ayıralım.
+
+# Bilgisayar Destekli Tasarım araçları. (CAD)
+# Bilgisayar Destekli Üretim araçları. (CAM)
+# Donanım Yazılımı (Firmware).
+
+=== Bilgisayar Destekli Tasarim (CAD) ===
+Bilgisayar ile 3B parçaları çizmek için kullanılan yazılımlar.
+
+
+==== Yazılım ====
+[[Wikipedia:Computer-aided_design|CAD araclari]] size kolay ve etkin bir düzenleme imkani sunar. Bazen CAD dosyaları ''parametric'' dosyalar diye de geçer. İçeriğinde Yapısal geometrik kalıplar vardır (CSG)[[Wikipedia:Constructive solid geometry|Constructive Solid Geometry]]. CSG'ler ikilik (boolean) ağaç yapısı içerisindeki işlemler ile ilkel şekiller barındır, misalen küp, küre, silindir, piramit vb.
+[[Wikipedia:Free_and_open_source_software|Free/Libre/Open Source Software]] (''[[Wikipedia:Alternative_terms_for_free_software|FLOSS]]'') programlari bu katagoriye girebilir.
+
+==== Dosyalar ====
+Çoğu zaman 3B uygulamalar içeriklerini özel biçimde saklarlar. Böylece CAD ile yapılan çizimler sıkça değiştirilerek ticari gizlilik sağlanır.
+
+Çok az değiştirilebilir CAD dosyası vardır [[File Formats|file formats]]. Değiştirilebilir türde iki geniş kullanımlı CSG dosyası: [[File Formats|STEP]] ve [[File Formats|IGES]]. İkiside doğruların geometrisini parametrik verilerden alır ve yalnızca "ölü" katılar vadır. Özellik eklenip çıkartilabilir ama temel şekil kilitlidir.
+
+[[File Formats|STL]], en geniş kullanımlı değiştirilebilir kafes(Mesh) formatıdır. STL dosyaları önemlidir çünkü aşağıda da gördüğümüz gibi CAM araçları olarak kullanılmaktadır.
+
+Kafes dosyaları CSG formatına çevirilemez, çünkü parametrik veri içermezler - yalnızca poligon vertikallerin koordinatlarını barındırır bu da katı hacim oluşturur. Ancak CSG dosyaları Kafes formatına dönüştürülebilir.
+
+Eğer bir parça dizayn ediyorsanız CSG CAD uygulaması kullanmak iyi bir fikirdir ve size orijinal parametrik dosyası yanında STL dosyası da üretir.
+
+<gallery>
+File:PRT.png|Paremetrik dosya formatı
+File:STEP.png|STEP export formatı
+File:STL.png|STL kafes formatı
+</gallery>
+
+=== Bilgisayar Destekli Üretim (CAM) ===
+Bilgisayar Destekli Üretim veya CAM araçlari CAD dosyalarını anlar ve onları RepRap elektroniğin anlayabileceği makine-dostu bir formata çevir.
+
+==== Yazılım ====
+
+===== Dilimleme Yazilimlari (Slicing Software) =====
+3B bir veriyi makine-dostu formata çevirmek için CAM yazılımının [[File Formats|STL]] dosyaya ihtiyaci vardır.
+Makine-dostu formata [[G-code]] {Geometrik Kodlar} diyoruz. Daha önceki nesil RepRap'ler [[SNAPComms|SNAP]] protokolünü kullanıyordu ama günümüz endüstri standartı şu anda G-Code'larıdır. STL dosyalarını G-kodlarına çevirmek için aşağıdaki programları kullanabilirsiniz.
+
+
+# [[Skeinforge]]
+# [[RepSnapper]]
+# [[Mendel User Manual: Host Software|RepRap Host Software]]
+# [[Slic3r]]
+# [[X2sw]]
+# [[SuperSkein]]
+
+STL dosyalarını G-Kodlarına çevirmek bir salamı dilimlemek gibidir, ve her dilim için Kafa: güzergah, gereken plastik kadar filament beslemesi ve mesafedeki durumu belirlemelidir.
+(Normalde STL dosyalarını tamire, düzenlemeye ve manpülasyona gerek yoktur ama yinede isterseniz kullanışlı bir araç olarak: [[Useful Software Packages#Software for dealing with STL files]])
+
+===== G-Kod yorumlayıcılar (G-code interpreter) =====
+G-Kodlarınızı oluşturduktan sonra onları G-Kod yorumlayıca iletebilirsiniz. Yorumlayıcı tüm satırları okuyup gerekli hareket için elektronik sinyalleri RepRap motorlarina iletecektir. Genel olarak iki tür G-Kod seçenegi vardır:
+
+# Çalışma istayonu programı [[EMC]] (veya başka CAM yazılımı) donanımı direkt kontrol eder veya
+# RepRap elektronik platformunun üzerindeki donanım yazılımı (firmware) G-Kodları yorumlayacak arayüze sahiptir.
+
+===== G-Kod gönderici (G-code sender) =====
+G-Kod dosyalarını yorumlayıcı donanıma göndermek için şunlardan birine ihtiyacınız olacak:
+
+# G-code dosyanızı bir hafıza kartına yükleyin (genellikle SD kart eğer sisteminiz destekliyorsa!)
+# RS-232, TTL level ve genellikle USB üzerinden G-code'larınızı damardan besleyebilirsiniz (Drip-feed) (genelde satır satır işlenir). Başarılı bir bağlantıdan sonra bu programlar ile işinizi görebilrisiniz:
+
+:* [[ReplicatorG]]
+:* [[RepSnapper]]
+:* [[Mendel User Manual: Host Software|RepRap Host Software]]
+:* [[ArduinoSend|send.py]]
+:* [[reprap-utils]]
+:* [[Printrun]]
+:* [[RebRep]]
+:* [[Repetier-Host]]
+:* [[X2sw]]
+
+Bazı donanım yazılımları (firmware) çapraz platform çalışırken bazıları yalnızca belirli platformlarda çalışmaktadır.
+
+==== Dosyalar ====
+CAM araçlarının kullandığı genel dosyalar şunlardır: [[File Formats|STL]] ve [[File Formats|G-code]]. [[Mendel]] için geçerli STL dosyaları RepRap'te saklanmaktadır [[Wikipedia:Apache Subversion|subversion]]. Bu kopyaları almak için Ubuntu'da şu komutları çalıştırın:
+
+ sudo apt-get install subversion
+ svn co https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/
+
+Böylece tam STL dosyaları setine sahip olursunuz. Ayrıca dikkat ederseniz bu dizin içinde [[File Types|AoI files]] vardır. Bu dosyalar [[AoI|Art of Illusion]] içindir. Bu CAD uygulaması parçalarin orijinal dizayninda kullanılmıştır ve STL dosyası olarak saklanmiştır.
+
+=== Ürün Donanım Yazılımları (Firmware) ===
+Reprap elektronik genelde pahalı olmayan Atmel AVR gibi işlemciler ile kullanılır. Bu işlemciler ilkel yazılımları çalıştırabilecek güce sahiptir.
+Doğru ürün yazılımlarını yükleyebilmek genel olarak şu adımlardan oluşur:
+Ürün Donanım Yazılımı bazen bellenim diye telaffuz edilir.
+
+# Bu arayüzü bilgisayarınıza yükleyin [http://arduino.cc/en/Main/Software Arduino IDE].
+# Internetten bir kaç tane ürün yazılımı kodu indirin.
+# Donanımınız için gereken küçük kod değisikliklerini yapın.
+# Kodunuzu Arduino ile derleyin [[Wikipedia:Integrated development environment|IDE]].
+# Kontrolcünüzü bilgisayarinıza USB kablo ile bağlayın.
+# Ürün yazılımını kontröcünüze yükleyin.
+
+==== G-Kodları ====
+Mikro kontröcünüzün ürün yazılımını yükledikten sonra cihazınız (USB veya COM port üzerinden)[[G-code]]'ları kabul etmeye hazırdır. Bu kodları elle yazarak girebileceğiniz gibi bir terminal veya port ile de gönderebilirsiniz. Eğer program kullaniyorsanız genel formatlar şunlardır [[File Formats|gcode]].
+
+Güncel kullanılan ürün yazılımları bkz: ''[[List of Firmware]]''. En günceller:
+
+* [[List of Firmware#Sprinter|Sprinter]]
+* [[List of Firmware#Marlin|Marlin]]
+* [[List of Firmware#Teacup| Teacup]]
+* [[List of Firmware#Repetier| Repetier]]
+
+==== Yazılım ====
+Ürün yazılımını derlemek ve arduino-temelli elektronik cihazınıza yüklemek için arduino IDE'yi web sitesinden indirebilirsiniz.
+
+
+==== Dosyalar ====
+Ürün yazılım dosyaları genellikle Arudino için kaynak kodları projeleri şeklindedir [[Wikipedia:Integrated development environment|IDE]].
+Arduino kaynak kodları şunlar olabilir [[File Formats|PDE]] (veya Arduino ver 1.0 için, [[File Formats|INO]]) bazen de yanlarında <tt>.cpp</tt> and <tt>.h</tt> dosyaları olur. Arduino IDE derlemede tek bir <tt>.hex</tt> dosyası oluşturur. Eğer Arduino IDE'ye yükle/gönder (upload) yaparsanız bu .hex dosyasını elektronik sisteme yükler.
+
+== Daha Fazlası ==
+
+Genel olarak şu şekilde değerlenedirilebilir (CAD yazılım kısmı hariç)
+[[File:RepRap Toolchain.jpg|1024px]]
+
+== Elektronik ==
+
+=== Genel bakış ===
+Genel olarak reprap elektronik 5 alana bölünür.
+
+==== Kontrolcü ==== 
+Kontrolcü reprap'in beynidir. Neredeyse tüm reprap kontrolcüler bu temel çalışmadan gelir [[Wikipedia:Arduino|Arduino]]. Bir çok varyasyon mevcuttur ama aşağı yukarı temelde prensipleri aynıdır. Bazen kontrölcüler tamamen yekpare devre olarak tasarlanır, bazen de böyle [http://www.arduino.cc/en/Main/ArduinoBoardMega Arduino Mega] eklenti olarak ('shield') tasarlanır. Daha fazlasi [[List of electronics]].
+
+==== Adım motorları / Step Motor ==== 
+Bir [[Adım motoru]] elektrik motorudur ve kontrölcü ile tam olarak kontrol edilir. Bir çok reprap 4, 5 adet adım motoru kullanır: birer adet x/y/z eksen hareketleri için (bazen z eksenleri için 2 adet) ve 1 adette [[extruder]] (itici) için.
+
+==== Adım sürücü ====
+Bir [[stepper motor#Driving stepper motors|stepper driver]] çip ile adım motoru arasında anlaşma sağlayan adam gibidir. Adım motora doğru hareket etmesi için gerekli sinyalleri iletir. Bazen adım motorlar devreye ek olarak bazen entegre olarak devre ile bağlanır. Her bir motor için bir sürücü/devreye ihtiyaç vardır. Bazen direkt olarak kontrölcüde sürebilir.
+
+
+==== Son Durak ==== 
+Bir [[end stop]] çok küçük ve basit bir anahtar düğmesidir ve reprap'e izin verilen sınıra geldigini gösterir. Her eksen için başlangıç ve bitiş olmak üzere 2, toplam 6 tane vadır. Bağlantı şunlardan birine yapılır:
+# Kontröcüye. 
+# Adım sürücü devresine.
+
+==== Isıtmali yatak (print bed) ==== 
+Bir ısıtmalı yatak reprap itici (extruders) modülünün plastiği basacağı, yani inşanın gerçekleşeceği yerdir.
+
+Isıtmalı yatak reprap için birer opsiyondur. Uzun vadeli kullanımda bir ihtiyaç haline dönüşebilir, çünkü yazdırılan parçalar ısıtmalı yatak olmadan çok çabuk soğurlar. Bunun sonucu olarak köşelerde büzüşme meydana gelir (plastik sogudukça çeker) veya parca yatağından tutunamayıp erken ayrılabilir, çıktı bozulabilir.
+
+Isıtmalı yatak çalışması temel olarak tost makinesi ile aynıdır. İçinde dev ısıtıcılar olan ısı ölçerli bir sensörden oluşur. Ayrıca bkz:
+
+* [[PCB Heatbed]]
+* [http://2.bp.blogspot.com/-L9q_ScmVcVI/UYFUGYXK-FI/AAAAAAAABUg/0AOrsgd88uY/s1600/RepRapWiringDiagram.jpg RAMPS 1.2 Kablo diyagramı].
+* [http://reprap.org/wiki/RepRapPro_Mendel_heatbed_assembly Prusa Mendel ısıtmalı yatak yapım makalesi]
+
+=== Daha fazlası ===
+Reprap elektronik hakkında daha fazla bilgi için [[List of electronics]].
+
+== Mekanik Gövde ==
+Mekanik gövde genellikle iki parçadan oluşur:
+# x/y/z eksenleri boyunca hareket.
+# Yazdırma yatağı.
+
+=== X/Y/Z Eksen Hareketleri ===
+Reprap size doğru bakarken X ekseni sol/sağ, Y ekseni ileri/geri ve Z ekseni yukarı/aşağı doğru dikey hareket ederler.
+Doğrusal hareketin genel 2 metodu:
+
+# Kayış ve dişliyle hareket.
+# Dişli pim veya adımlı vidayla hareket.
+
+Kayış ve dişli hız ve hafiflik bakımından üstündür buna rağmen dişli pim ve adımlı vida yavaş hareket eder fakat daha güçlüdür. Çogu reprap X/Y ekseni için kayış ve Z ekseni için dişli pim kombinasyonu kullanır.
+
+==== Kayış ve Dişli ====
+Söz konusu hassaslık ise reprap üzerindeki en önemli kısım kayış/dişli kombinasyonudur. Şu an en ideal kayış adımlı motorunuzun genişliği için GT2'dir. (normalde 5mm)
+
+An itabiriyle bir çok kayış/dişli kombinasynou bulunmaktadır. En çok kullanılanlar:
+;T5: asenkron metrik kayış. Trapez dişli yapısından dolayı boşluğu azdır, eskime ve gürültü oranı düşüktür. Reprap ile bu dişliyi kendiniz de yazdırabilirsiniz.
+;T2.5: Aynı T5 gibi asenkron ve metrik kayış/dişli kombinasyonudur, çapı aynıdır ama daha iyi kavrar. Reprap ile 2.5mm adımlı dişlileri de yazdırabilirsiniz.
+;MXL: "mini extra-light"T5 ve T2.5 gibi asenkron kayıştır. 
+;GT2: PowerGrip® GT®2 endüstriyel senkron kayıştır. MXL ve T5 kayışlarının aksine çok düşük boşluk vardır.
+
+Daha fazlası için: [[Choosing Belts and Pulleys]]
+
+==== Dişli pim ====
+Neredeyse tüm reprapler Z ekseni icin dişli pim kullanır. Z eksenin çok hızlı olmasına gerek yoktur. Dişli pim, iş hassasiyete gelince çok iyidir bunun yanında çok güçlüdür. (Aslen reprap çok güce ihtiyaç duymaz, daha çok CNC uygulamarının ihtiyacıdır güç [[Wikipedia:CNC|CNC]])
+
+==== Boşluk üzerine ====
+Boşluk (''backlash'') tüm kayış/dişli çark/dişli pim sistemler arasında bulunan ve yön değiştirdiğinizde ortaya çıkan atlama/duraksama olarak yansır. Hassasiyeti bozar.
+
+Yukarıda bahsettiğimiz T5 ve MXL aslında triger kayışları olarak dizayn edilmişlerdir. Triger kayişları normalde tek yönde hareket ederler ve boşluk probleminden söz etmek mümkün olmaz. Bu yüzden GT2 iki yönlü dizayn edilmiştir çok daha hassastır.
+
+Normalde bu boşluğu absorve etmek için dişli çarkı sürekli iten bir yay kullanılır.
+
+=== Yazdırma yatağı ===
+Yazdırma yatağı üzerine baskı alınan kısımdır. Çoğu reprap modelinde yazdırma yatağı hareketli Y ekseni olarak kullanılır. (Yazdırma yatağı sabit veya Z ekseni hareketli modellerde vardır)
+
+Yatak iki parçadır: Üst tepsi ve alt tepsi.
+
+==== Üst Tepsi ====
+Üst tepsi yaylar ile alt tepsiye montedir. Yaylar vida ile yüzeyin düz olmasını ayarlamak için kullanılır. (ayrıca bu yapısal küçük hatalarıda örtmede de işe yarayabilir)
+
+Üst tepsi normal veya ısıtmalı olabilir. Genelde PCB kartı veya metalden yapılırlar.  Isıtmali üst tepsilerde genellikle cam kullanılır ve klips ile tutturulur.
+
+Üst tepsiye yazdirmadan önce genelde teyp/bant uygulaması yapılır. Böylece itilen plastik yüzeyi daha çabuk tutar ve bittiğinde sökmesi daha basit olur. Genellikle bu iş için mavi boyacı banti veya kapton teyp kullanılır.
+
+==== Alt Tepsi ====
+
+Üst tepsiyi tutan kısımdır. Reprap jargonunda frog diyede geçer. Hareketli mekanizmaya bağlı olan yataktır. Genellikle Y ve Z ekseni olarak kullanılır.
+
+== İtici (Ekstruder) ==
+İtici [[filament]]'in eriritilip yatağa itilmesinden sorumludur.
+
+İticie parcalari:
+# Soguk uç "Cold End"
+# Sıcak uç "Hot End"
+
+Normalde sıcak uç bir izalasyon ile soğuk uca bağlıdır. Bu yalıtım rijit ve yeterli hassaslıkta filementin bir yandan diğer yana geçmesini sağlar.
+Kullanılan malzemeler gennelikle PEEK plastik ile hatlı PFTE veya paslanmaz çelik veyahutta bunların kombinasyonu, bir de [[Erik's_Bowden_Extruder|Bowden Extruders]] vardır ki sıcak uç ile soğuk uç arasında bir boru vardır, bu yüzden daha hafif ve daha hızlıdır.
+
+==== Soğuk Uç ====
+Burada kafalar karışmaktadır. Insanlar soğuk uç deyinde iticiyi anlıyorlar oysa bu itişin yarı mekanizmasidir. Soğuk uç eritilecek materyali sicak uca ileten kısımdır.
+
+Popüler soğuk uçlar:
+* [[Wade's Geared Extruder]]
+* Greg's hinged extruder (Greg menteşeli püskütrücü)
+
+==== Sıcak Uç ====
+Sıcak uç materyal (genelde PLA veya ABS) itilen materyalin eritildiği yerdir. Genel olarak sıcak uç metal bir parçadır ve
+# Çılgın gibi ısınan bir resistör  (genelde 180C gibi yüksek bir sıcaklıkta)
+# Aynı plakanın içinde ısıyı ölçen bir termistör (ısı ölçer)
+meydana gelir. Elektronik mantıgı; temelde ısıyı termistör ile ölçer ve plastiğin eriyip akacağı kıvama kadar ısıtır.
+
+
+Popular sıcak uçlar:
+* [[J-head]]
+* [[LulzBot/Budaschnozzle|Budaschnozzle]]
+
+==== Filament ====
+İnsanlar genelde iki tür filament kullanıyorlar: ABS ve PLA. ABS eriyince kokar ve büzüşür ama nispeten LEGO gibi güçlü parçaları meydana getirir, PLA ise waffle gibi kokar ve biyolojik olarak ayrışabilir.
+
+=== PID Üzerine ===
+Bazen insanların itici üzerine konuştuklarında [[Wikipedia:PID_controller|PID]] dediklerini duyarsınız.
+PID (proportional-integral-derivative: oransal-integral-türev) mühendislikte uzun yıllardır kullanılmaktadır.
+
+Örneğin otobanda araba kullanıyorsanız sizde PID yapıyorsunuz. Direksiyonu hafif çevirirseniz bir süre normal gidersiniz ama daha sonrasında şeritlerin üzerine çıkarsınız. Belki biraz salınarak gidebilirsiniy ama yinede gitmek istediğiniz yere varırsınız.
+
+PID ile ilgili daha fazla bilgi için [http://tr.wikipedia.org/wiki/PID]
+
+[[file:RepRap_Component_Structure.svg|thumb|upright=2.5|RepRap Şeması.]]
+
+[[Category:RepRap machines/tr]]

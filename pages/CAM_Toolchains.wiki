@@ -1,0 +1,444 @@
+{{Languages}}
+{{Alt Build Documentation Header}}
+[[Image:eclipse-screenshot.png|right|thumb|300px|Java development]]
+{{merge from |Builders/Alternative host software}}
+
+{{merge from | Host software Variations }}
+
+{{merge|Firmware/Alternative}}
+
+{{Languages|CAM Toolchains}}
+__TOC__
+
+=Overview=
+The software used for RepRap can be divided into two categories: CAD ([http://en.wikipedia.org/wiki/Computer-aided_design Computer Aided Design]) and CAM ([http://en.wikipedia.org/wiki/Computer-aided_manufacturing Computer Aided Manufacturing]). Once you have created or downloaded a CAD file (in .stl file format), you will use some combination of CAM software to print it. A complete RepRap CAM toolchain consists of all the software elements needed to create printed 3d models from CAD models to firmware.  To help visualize this for new users, consider the flow chart below:
+
+[[File:CAM flow.png|650px|center|CAM toolchain]]
+
+A hypothetical [[RepRap_Options#Software_Toolchain|software toolchain]] process for a new design would be:
+
+# Design a new 3D model in a [[Software_Tools#2D_and_3D_CAD_software|CAD package]]  (ex: [[Software_Tools#OpenSCAD|OpenSCAD]], [[Software_Tools#FreeCAD|FreeCAD]], ProEngineer, [[Software_Tools#SolidWorks|SolidWorks]])
+# Export the design's geometry to a .stl file
+# Generate motion paths & extruder commands in GCODE format by means of a [[Software_Tools#Software_for_dealing_with_STL_files|"slicing" program]] (ex: [[skeinforge]], [[repsnapper]], [[SFACT]])
+# Use a [[List_of_software_tools#Software_for_sending_G-code_to_the_printer|host software package]] to communicate the GCODE to the printer  (ex: [[printrun]], [[repsnapper]], [[replicatorG]], [[Repetier-Host]])
+# The [[firmware]] installed on your printer determines how the printer controller reacts to the GCODE you send it. (ex. [[Sprinter]], [[Teacup]], [[Marlin]], or your very own!)
+
+
+The lists below contain various toolchain components available and provides a comparison of their features, compatible components and how to get them.
+
+It should be noted that a comparison of CAD modeling programs is outside of the scope of this article. CAM toolchains are generally CAD program agnostic because they can accept standard STL models as input which almost all CAD programs can export directly or through plugins.  See [[Useful Software Packages]] for a list of various CAD related software
+
+<br style="clear:both"/>
+
+== G-code, Etc. Compilers ==
+
+A slicer takes a 3D CAD model, usually in the form  of an STL file, and creates the toolpaths neccessary to print this model. RepRap uses G-code as the standard format for toolpath information.
+
+{|border="1" cellpadding="5" cellspacing="0" class="wikitable sortable"
+! Compiler
+! Author(s)
+! Compatible firmware features
+! Input
+! Output
+! Dual extruder support?
+! Compilation Speed
+!class="unsortable"| Documentation
+!class="unsortable"| Download
+
+|-
+| [[Cura]]
+| daid
+| 5D
+| Multiple .stl
+| G-code
+| {{false}}
+| fast
+| (manual is offline right now)
+| [http://software.ultimaker.com/ releases]
+
+|-
+| MatterSlice
+| MatterHackers
+| 5D
+| Multiple .stl
+| G-Code, X3G
+| {{true}}
+| fast
+| 
+| part of MatterControl
+
+|-
+| Netfabb Engine
+| Netfabb
+| 
+| Multiple .stl
+| G-code, .bgc, .bfb 
+| {{true}}
+| very fast
+| 
+| [http://www.netfabb.com/engines.php latest release]
+
+|-
+| [[Repetier-Host]]
+| repetier
+| Modern RepRap, extra features with [[Repetier-Firmware]]
+| Single(?) .stl
+| G-code(?) 
+| {{true}}
+| 
+| [https://github.com/repetier/Repetier-Host/wiki User manual]
+| [https://github.com/repetier/Repetier-Host/raw/master/setupRepetierHost.exe Windows] [https://github.com/repetier/Repetier-Host/raw/master/repetierHostLinux.tgz Linux] [https://github.com/repetier/Repetier-Host/raw/master/RepetierHostMacOSX.dmg Mac OS X]
+
+|-
+| [[ReplicatorG]]
+| [[RRRF]]
+| Makerbot, [http://github.com/D1plo1d/ReplicatorG/tree/feature-5d-checksums 5D]
+| Single .stl
+| G-code(?)
+| {{true}}
+| 
+| [http://replicat.org/installation install guide], [http://replicat.org/usage user manual]
+| [http://replicat.org/download stable]
+
+|-
+| [[Reprap host software]]
+| [[Main Page|RepRap.org]]
+| 5D
+| Multiple .stl, .rfo
+| G-code, .rfo
+| {{false}}
+| average
+| [[Installing_RepRap_on_your_computer|install guide]], [[User_Manual:_Host_Software|user manual]]
+| [http://sourceforge.net/projects/reprap/ dev]
+
+|-
+| [[RepSnapper]]
+| Kulitorum et al.
+| 5D, 3D
+| Multiple .stl
+| G-code
+| {{false}}
+| fast
+| [https://github.com/timschmidt/repsnapper/blob/master/doc/manual.asciidoc manual]
+| [https://github.com/timschmidt/repsnapper/downloads windows], [http://github.com/timschmidt/repsnapper src]
+
+|-
+| [[SkeinForge]]
+| [http://fabmetheus.crsndoo.com Enrique]
+| 5D, 3D
+| Single .stl
+| G-code
+| technically true, [http://forums.reprap.org/read.php?154,87209,87233 via start and end support alteration files]
+| average
+| [http://www.bitsfrombytes.com/wiki/index.php?title=Skeinforge manual]
+| [http://fabmetheus.crsndoo.com/ latest builds]
+
+|-
+| [[Slic3r]]
+| alexj
+| 5D, 3D
+| Single .stl
+| G-code
+| {{true}}, and now supports more than two
+| fast
+| [https://github.com/alexrj/Slic3r/blob/master/README.markdown manual]
+| [http://slic3r.org/ latest builds]
+
+|-
+| [[SuperSkein]]
+| [[User:MaskedRetriever|MaskedRetriever]]
+| 
+| Single .stl
+| G-code
+| {{false}}
+| fast
+| 
+| [http://github.com/MaskedRetriever/SuperSkein/ src], [http://github.com/MaskedRetriever/SuperSkein/downloads downloads]
+
+|-
+| [[Yet Another RepRap Host]] (YARRH)
+| [https://github.com/wuflnor wulfnor] (Arkadiusz Śpiewak)
+| 5D, 3D
+| Multiple .stl
+| G-code
+| {{true}}
+| fast
+| [https://github.com/wuflnor/YARRH GitHub]
+| [https://github.com/wuflnor/YARRH GitHub]
+
+|-
+| [[X2sw|X2SW]]
+| [https://github.com/dob71 dob71] (Denis Bakin)
+| 5D, 3D
+| Single .stl
+| G-code
+| {{true}}
+| 
+| [https://github.com/dob71/x2swn/wiki GitHub Wiki]
+| [https://github.com/dob71/x2swn/wiki/Downloads Github]
+
+|-
+|}
+
+'''Note''': "Host" drivers such as the [[User Manual: Host Software|RepRap Host Software]] are listed here and under RepRap Drivers below, as they serve both functions. For comparison purposes however, their features have been split into the relevant tables.
+
+== RepRap Drivers ==
+
+A RepRap Driver (also called a controller or G-code sender) is the program which sends G-code commands to the firmware installed on the printer. The driver serves as the user interface for the printer.
+
+{|border="1" cellpadding="5" cellspacing="0" class="wikitable sortable"
+! Driver
+! Author(s)
+! Compatible firmware(s)
+! Manual control options
+! SD card upload?
+! Input
+! Dual extruder support?
+! Integrated GCode compiler?
+!class="unsortable"| Documentation
+!class="unsortable"| Download
+
+|-
+| [[3DFox]]
+| [[User:Paolo | Paolo]]
+| Modern RepRap
+| XYZE movement, Extr1-2 and Bed T, Stepper disable, G-code terminal, Macros, Webserver
+| {{true}}
+| G-Code
+| Can be done with macros
+| {{false}}
+| 
+| [https://play.google.com/store/apps/details?id=com.fox3d.controller Android]
+
+|-
+| [[CNCGcodeController]]
+| [[pknoe3lh]]
+| Modern RepRap
+| XYZ movement, G-code terminal
+| {{false}}
+| G-code (used for Milling, PCB, ..)
+| Maybe. Has toolchange support
+| {{true}} 
+(Postprocessor for Transforming, Autoleveling ....)
+| [https://github.com/pknoe3lh/cncgcodecontroller/wiki/CNC-GCODE-Controller link]
+| [https://github.com/pknoe3lh/cncgcodecontroller/releases link]
+
+|-
+| 3Δ Control
+| [[User:minad|minad]]
+| Modern RepRap, extra features with Smoothie
+| XYZ movement especially suited for deltas, Extruder, Bed temp, Stepper disable, G-code terminal
+| {{true}}
+| G-code
+| {{false}}
+| {{false}} 
+| [https://github.com/minad/3delta github]
+| [https://github.com/minad/3delta github]
+
+|-
+| [[EMCRepRap]]
+| [http://linuxcnc.org EMC] and [[Main Page|RepRap.org]]
+| EMC
+| XYZ movement, Extruder, Bed temp, Stepper disable, G-code terminal
+| {{false}}
+| 
+| {{false}}
+|{{false}}
+| [[EMCRepRap|wiki page]]
+| [[EMCRepRap|wiki page]]
+
+|-
+| [http://3dprintapps.de/ GCodePrintr]
+| [[User:mdietz | mdietz]]
+| Modern RepRap
+| Android version has XYZ movement, Extruder, Bed temp, Stepper disable, G-code terminal, Macros, Webserver
+| {{true}}
+| G-Code
+| {{true}}
+| {{false}}
+| [http://3dprintapps.de/ Website]
+| [http://3dprintapps.de/#Download PC Version] [https://play.google.com/store/apps/details?id=de.dietzm.gcodesimulator Android] [https://github.com/dietzm/GCodeInfo Github]
+
+|-
+| GCode-utils
+| Ralith
+| ?
+| XYZ movement, G-code terminal
+| 
+| G-code
+| {{false}}
+| {{false}}
+| [http://ralith.github.com/reprap-utils/ Website]
+| [http://github.com/Ralith/reprap-utils src], [http://ralith.github.com/reprap-utils/reprap-utils.tar.bz2 linux binaries]
+
+|-
+| [[MatterControl]]
+| MatterHackers
+| Modern RepRap, Sailfish
+| XYZ movement, Extruder, Bed temp, Stepper disable, G-code terminal, Fan, Macros, Tuning feedrates while printing
+| {{true}}
+| G-Code
+| {{true}}
+| {{true}}
+| 
+| 
+
+|-
+| [[OctoPrint]]
+| [[User:Foosel | foosel]]
+| Modern RepRap
+| XYZ movement, Extruder, Bed temp, Stepper disable, G-code terminal, custom controls
+| {{true}}
+| G-code 
+| {{true}} (devel branch only so far)
+| experimental integration of slicing via Cura SteamEngine
+| [http://www.octoprint.org Website]
+| [https://github.com/foosel/OctoPrint Github]
+
+|-
+| [[Printrun]] AKA Pronterface
+| [[User:Kliment | Kliment]]
+| Modern RepRap
+| XYZ movement, Extruder, Bed temp, Stepper disable, G-code terminal
+| {{True}}
+| G-code
+| false, but [http://www.thingiverse.com/thing:124448/ it can be done with two 3-line macros]
+| {{false}}
+| [https://github.com/kliment/Printrun Github]
+|
+
+|-
+| [http://rebrep.blogfree.net RebRep]
+| RebRep
+| Modern RepRap
+| XYZ movement, Extruder, G-code terminal
+| {{false}}
+| G-code
+| {{false}}
+| {{false}}
+| [http://rebrep.blogfree.net/?pag=2 Docs]
+| [http://www.webalice.it/luce80/RebRep.exe Windows] [http://rebrep.blogfree.net/?pag=3#downlinux Linux]
+
+|-
+| [[Repetier-Host]]
+| repetier
+| Modern RepRap, extra features with [[Repetier-Firmware]]
+| XYZ movement, Extruder, Bed temp, Stepper disable, G-code terminal
+| {{true}}
+| G-code
+| {{false}}
+| {{true}}
+| see table above
+| see table above
+
+|-
+| [[ReplicatorG]]
+| [[RRRF]]
+| Makerbot, [http://github.com/D1plo1d/ReplicatorG/tree/feature-5d-checksums 5D]
+| XYZ movement, Extruder, Bed temp, Stepper disable
+| {{true}}
+| G-code
+| {{true}}
+| {{true}}
+| see table above
+| see table above
+
+|-
+| [[Mendel_User_Manual:_Host_Software|RepRap Host Software]]
+| [[Main Page|RepRap.org]]
+| [[FiveD]], [[Teacup]]
+| XYZ movement, Extruder, Bed temp,
+| 
+| G-code
+| {{false}}
+| {{true}}
+| see table above
+| see table above
+
+|-
+| [[RepSnapper_Manual:Introduction|RepSnapper]]
+| Kulitorum et al.
+| [[FiveD]], 3D GCode Interpreter
+| XYZ movement, Extruder, G-code terminal (Bed temp & Stepper disable possible with custom button)
+| 
+| G-code
+| {{false}}
+| {{true}}
+| see table above
+| see table above
+
+|-
+| send.py (bundled with SkeinForge)
+| Brendan Erwin and John Gilmore
+| [[FiveD]], 3D GCode Interpreter
+| 
+| {{false}}
+| G-code
+| technically true, [http://forums.reprap.org/read.php?154,87209,87233 via start and end support alteration files]
+| false, but it is bundled with SkeinForge
+| [[ArduinoSend|user manual]]
+| [http://fabmetheus.crsndoo.com/latest builds]
+
+|-
+| [[Yet Another RepRap Host]] (YARRH)
+| [https://github.com/wuflnor wulfnor] (Arkadiusz Śpiewak)
+| Modern RepRap, ???
+| 
+| {{true}}
+| G-code
+| {{true}}
+| {{true}}
+| see table above
+| see table above
+
+|-
+| [[X2sw|X2SW]]
+| [https://github.com/dob71 dob71] (Denis Bakin)
+| Modern RepRap
+| XYZ movement, Extruder, Bed temp, Stepper disable, G-code terminal
+| {{True}}
+| G-code
+| {{true}}
+| {{true}}
+| see table above
+| see table above
+
+|-
+|}
+
+'''Note''': Drivers with ''Modern RepRap'' listed under ''Compatible Firmware(s)'' are all firmwares which do acceleration on the controller, like [[Sprinter]], [[Marlin]], [[Teacup]], [[Repetier-Firmware|Repetier]], [[Smoothie]], ...
+
+'''Note''': "Host" drivers such as the [[User Manual: Host Software|RepRap Host Software]] are listed here and under GCode compilers above as they serve both functions. For comparison purposes however, their features have been split into the relevant tables.
+
+== Firmware ==
+
+Firmware is installed on printer itself. It controls the motors and heating elements, and monitors the thermistors and endstops. Here is a brief list of active firmware for RepRaps:
+
+* [[Sprinter]]
+* [[Marlin]]
+* [[Teacup Firmware]]
+* [[Makerbot]]
+
+For more details, see [[List of Firmware]]
+
+'''Note''': ''Modern RepRap'' firmwares are all firmwares which do acceleration on the controller, like [[Sprinter]], [[Marlin]], [[Teacup]], [[Repetier-Firmware|Repetier]], [[Smoothie]], ...
+
+=Working Configurations=
+There are a number of [[:Category:Working Configuration|working configurations]] for RepRap.
+Please do yours up in a new wiki page, and then add the text 
+ <nowiki>[[Category:Working Configuration]]</nowiki>
+to that page to add it to the existing list.
+
+=Related=
+*[[Template:My_Toolchain]]
+* [[x2sw]] is a host software toolchain bundle -- including Slic3r, Skeinforge, and Printrun -- packaged together in a Windows installer.
+* [[Firmware FAQ]]
+* [[G-code]]
+
+
+[[Category:Software| ]]
+[[Category:Firmware| ]]
+[[Category:Firmware development| ]]
+[[Category:Working Configuration]]
+[[Category:3D model manufacturing software| ]]
+[[Category:How to make Mendel]]

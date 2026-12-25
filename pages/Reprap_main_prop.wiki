@@ -1,0 +1,56 @@
+{{Languages|RepRap}}
+<font size="+1">'''<center style="font-weight:bold;size=+5px">[[About]]   |   [[Development]]   |   [[Community portal|Community]]   |   [[ReprapMachines |RepRap Machines]] | [[Resources]] </center>
+'''</font>
+__NOTOC__
+<div style="border: solid 1px #aaaaaa;">
+<h1 style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Welcome to <span style="color:#005288;">RepRap.org</span></h1>
+<div style="padding:0px 10px 10px;">
+<div style="float: right;">
+<videoflash type="vimeo" align="right">5202148</videoflash>
+</div>
+
+
+
+
+
+<font size="+2">'''RepRap'''</font> is humanity's first general-purpose [[wikipedia:Self-replicating machine|self-replicating manufacturing machine]].
+
+'''RepRap''' takes the form of a [[wikipedia:Free_software|free]] [[wikipedia:3D printing|desktop 3D printer]] capable of printing plastic objects. Since many parts of RepRap are made from plastic and RepRap prints those parts, RepRap self-replicates by making a kit of itself  - a kit that anyone can assemble given time and materials.  It also means that - if you've got a RepRap - you can print [http://reprap.org/wiki/Printable_part_sources lots of useful stuff], and you can [[Media:Three_mendels_parent_children.jpg|print another RepRap]] for a [[Loaner Program|friend]]...
+
+'''RepRap is about making self-replicating machines''', and making them freely available for the benefit of everyone.  We are using 3D printing to do this, but if you have other technologies that can copy themselves and that can be made freely available to all, then this is the place for you too.
+
+'''Reprap.org is a community project''', which means you are welcome to edit most pages on this site, or better yet, create new pages of your own.  Our [[community portal]] and [[Development|New Development]] pages have more information on how to get involved.  Use the links below and on the left to explore the site contents. You'll find some content [[Translations|translated into other languages]].
+
+'''RepRap''' was the first of the low-cost 3D printers, and the RepRap Project started the open-source 3D printer revolution.  It has become the most widely-used 3D printer among the global members of the [[wikipedia:Maker_culture|Maker Community]].
+
+
+
+<font size="+1">'''<center style="font-weight:bold;size=+5px">[[About]]   |   [[Development]]   |   [[Community portal|Community]]   |   [[ReprapMachines |RepRap Machines]] | [[Resources]] </center>
+'''</font>
+
+
+
+
+<br clear="all">
+<br>
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]]News Feed</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://blog.reprap.org/rss.xml
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+
+
+For the full history see [http://blog.reprap.org/ The Core Team Blog].
+
+See also the [http://pipes.yahoo.com/pipesadrian_reprap_pipe/reprap Rep Rap Blog Aggregator] and the [http://planet.arcol.hu/ Planet Reprap - A RepRap blog aggregator].
+</div>
+</div>
+
+[[Category:Main and RepRap page propositions]]

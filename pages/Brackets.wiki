@@ -1,0 +1,40 @@
+{{Development
+|name = Brackets
+|description = [[RBS]] Brackets
+|license = [[GPL]]
+|author = Timschmidt
+|reprap = Sui Generis
+|categories = [[:Category:RBS|RBS]][[Category:RBS]],[[:Category:Needs Render|Needs Render]] [[Category:Needs Render|Needs Render]], [[:Category:Files Missing|Files Missing]][[Category:Files Missing|Files Missing]]
+}}
+
+
+__TOC__
+
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| corner_bracket.scad
+| PARAMETRIC CORNER BRACKET
+| OpenSCAD file for a parametric corner bracket.
+| [[media:corner_bracket.scad|.scad]] 
+| [[User:Timschmidt|--Timschmidt]] 12:00, Today's Date 20xx (UTC)
+|-
+| t_bracket.scad
+| PARAMETRIC T-BRACKET
+| OpenSCAD file for a parametric T-bracket.
+| [[media:t_bracket.scad]] 
+| [[User:Timschmidt|--Timschmidt]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:your_bot_even_more_files.zip|.xml.zip]], [[media:your_bot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|}

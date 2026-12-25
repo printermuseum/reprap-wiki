@@ -1,0 +1,57 @@
+{{Template:Mendel Documentation Header ES|Mechanical Construction}}
+
+Esta sección no es imprescindible para el montaje, sin embargo a veces la gente pregunta por los archivos de modelado de Mendel del montaje mecánico.
+
+El modelo está disponible en los siguientes formatos:
+
+== Cuña ==
+Los archivos CAD para el armazón con forma de cuña usado en Mendel.
+=== Solid Edge ===
+
+''¡Fíjate que este no es lo mismo que el SolidWorks!''
+
+Disponible en Versión 20, licencia académica
+
+Todos los archivos de las piezas para el robot cartesiano ('cartesian-robot-m4') están disponibles [https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models aquí]. Necesitarás descargar 'cartesian-robot-m4' completo, y luego buscar _SOLIDEDGE_README.txt para las instrucciones del montaje general.
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models Mendel en formato Solid Edge]
+
+(Nota del traductor: Solid Edge es el nombre un software tipo CAD, y como todo nombre NO se traduce)
+
+=== AOI ===
+
+[http://www.artofillusion.org/ AOI] es un paquete de modelado libre y de código abierto. Los archivos de modelado solo han sido diseñados para las piezas impresas individuales, que pueden ser encontradas [https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/ aquí]. Estas piezas son editables en AOI. No hay montaje general en este formato. Los consejos de como usar los AOI para RepRap se pueden encontrar [http://www.reprap.org/bin/view/Main/AoI aquí].
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/ Mendel en formato AOI]
+
+=== STL ===
+
+Los archivos de modelado solo han sido incluidos para las piezas impresas individuales. Estas piezas no son editables (de ninguna forma). No hay montaje general en este formato.
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/ Mendel en formato STL oficial]
+
+Mucha gente ha hecho conjuntos de piezas de mendel en Thingiverse que pueden imprimirse de una vez. Algunos con las piezas más pequeñas sujetando las grandes para evitar la deformación. Dos ejemplos son [http://www.thingiverse.com/thing:1884 este] y [http://www.thingiverse.com/thing:1884 este].<br/>
+También hay un montón de [http://www.thingiverse.com/tag:reprap piezas mejoradas y corregidas] (extra-oficiales) que pueden encontrarse en Thingiverse.
+
+==== Thingiverse ====
+Thingiverse es EL sitio para compartir los diseños 3D para imprimir, fresar, cortar o fabricados en caja.
+
+* [http://www.thingiverse.com Thingiverse.com]
+* [http://blog.thingiverse.com/ Thingiverse Blog]
+
+
+=== SolidWorks ===
+
+Idaholion ha traducido Mendel al formato SolidWorks 2010:
+
+Descarga esta versión de los archivos de piezas de Mendel, traducida a Solidworks 2010.
+
+[[Image:MendelSolidworks.zip]]
+
+
+== Extrusor ==
+Los archivo CAD para la rueda estrujadora del extrusor de Mendel están almacenados separadamente (mira el enlace siguiente). <b>Para fabricar Mendel, se necesitan estos junto con los archivos CAD del armazón con forma de cuña.</b>
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/extruders/pinch-wheel/wedge-604/ Archivos CAD de la rueda estrujadora del extrusor de Mendel]
+
+[[Category:Mendel/es]]

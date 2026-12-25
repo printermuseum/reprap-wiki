@@ -1,0 +1,532 @@
+{{Languages|Smartrap mini}}
+[[Category:Build manuals]]
+
+<div style="font-size:120%">
+<center>
+[[Smartrap_mini| Smartrap Mini]]
+|
+[[Get_Smartrap| How to Get Smartrap]]
+|
+[[Smartrap_Build_Manual | Smartrap Build Manual]]
+|
+[[Use_Smartrap | How to Use Smartrap]]
+|
+[[Smartrap_Improvements | Smartrap Improvements]]
+</center>
+</div>
+
+
+Welcome to the official document of the Smartrap's assembly.
+
+'''This is the assembly manual for the Smartrap V 0.4.9 serie. For little changes between versions, we add extra steps.''' 
+
+Each step of building should take around one minute.
+
+{{merge from | Smartrap assembly049}}
+
+==Tools you need:==
+*Small screwdriver plate for M3
+*Bigger screwdriver for M6
+*Allen key 1mm
+
+==Printed parts==
+{| class="wikitable"
+| [[File:plate_base.jpg|frameless|border|250px|plate_base]]
+| plate_base 049
+|
+| [[File:plate_x.jpg|frameless|border| 300px |plate_x]]
+| plate_x 049
+|
+| [[File:plate_y.jpg|frameless|border| 300px |plate_y]]
+| plate_y
+|-
+| [[File:bottom.jpg|frameless|border| 300px |bottom]]
+| bottom 049
+|
+| [[File:endx_huxley.jpg|frameless|border| 300px |endx_huxley]]
+| endx_huxley
+|
+| [[File:endx_back.jpg|frameless|border| 300px |endx_back]]
+| endx_back
+|-
+| [[File:glassholders.jpg|frameless|border| 300px |glass_holder]]
+| glass_holder
+|
+| [[File:glass_support.jpg|frameless|border| 300px |glass_support]]
+| glass_support
+|
+| [[File:z_coupler.jpg|frameless|border| 300px |z_coupler]]
+| z_coupler 049
+|-
+| [[File:directdrive.jpg|frameless|border| 300px |direct_drive]]
+| direct_drive
+|
+| [[File:beltaxis.jpg|frameless|border| 300px |belt_axis]]
+| belt_axis
+|
+| [[File:belttensioner.jpg|frameless|border| 300px |belt_tensioner]]
+| belt_tensioner
+|-
+|}
+
+== Updated parts 0.4.9.2 ==
+
+{| class="wikitable"
+| [[File:plate_base0492.jpg|frameless|border|250px|plate_base]]
+| plate_base 0492 with integrated bearing support
+|
+| [[File:plate_x0492.jpg|frameless|border| 300px |plate_x]]
+| plate_x 0492 with integrated bearing support
+|-
+| [[File:endxjheadlite0492.jpg|frameless|border| 300px |plate_y]]
+| endx jhead lite with arm for mechanical switch
+|
+|-
+| [[File:endy0492.jpg|frameless|border| 300px |endx_huxley]]
+| endy with window for gt2 tensioners
+|
+|-
+|}
+
+'''NOTE :'''
+- Z coupler is replaced with vinyl tube . Integrated in screws plastic bag
+
+==Non printed parts==
+
+notes for 0492:
+
+- electronic fan is not shipped anymore. We went back to heaters on pololus.
+
+==Pre-assemble the Huxley head 049==
+
+If you received a jhead lite, please jump this step.
+
+{| class="wikitable"
+
+| [[File:049_head_1.jpg|frameless|border|300px|head 1]]
+| 1
+
+| [[File:049_head_2.jpg|frameless|border|300px| head 2]]
+| 2
+
+| [[File:049_head_3.jpg|frameless|border|300px| head 3]]
+| 3
+|-
+| [[File:049_head_4.jpg|frameless|border|300px| head 4]]
+| 4
+
+| [[File:049_head_5.jpg|frameless|border|300px| head 5]]
+| 5
+
+| [[File:049_head_6.jpg|frameless|border|300px| head 6]]
+| 6
+|-
+| [[File:049_head_7.jpg|frameless|border|300px| head 7]]
+| 7
+
+| [[File:049_head_8.jpg|frameless|border|300px| head 8]]
+| 8
+
+| [[File:049_head_9.jpg|frameless|border|300px| head 9]]
+| 9
+|-
+| [[File:049_head_10.jpg|frameless|border|300px| head 10]]
+| 10
+|}
+
+== Bottom / base ==
+
+{| class="wikitable"
+| [[File:base1.jpg|frameless|border|300px|base 1]]
+| 1
+| [[File:base2.jpg|frameless|border|300px|base 2]]
+| 2
+| [[File:base3.jpg|frameless|border|300px|base 3]]
+| 3
+|-
+| [[File:base4.jpg|frameless|border|300px|base 4]]
+| 4
+| [[File:base5.jpg|frameless|border|300px|base 5]]
+| 5
+| [[File:base6.jpg|frameless|border|300px|base 6]]
+| 6
+|-
+| [[File:base7.jpg|frameless|border|300px|base 7]]
+| 7
+| [[File:base8.jpg|frameless|border|300px|base 8]]
+| 8
+| [[File:base9.jpg|frameless|border|300px|base 9]]
+| 9
+|-
+| [[File:base10.jpg|frameless|border|300px|base 10]]
+| 10
+| [[File:base11.jpg|frameless|border|300px|base 11]]
+| 11
+| [[File:base12.jpg|frameless|border|300px|base 12]]
+| 12
+|-
+| [[File:base13.jpg|frameless|border|300px|base 13]]
+| 13
+|}
+
+== Y axis ==
+
+'''NOTE 0.4.9.2 :''' 
+* steps 4 and 5 are not necessary anymore. The bearing support is integrated on the plate.
+* step 19 : there's no need for screw anymore. Pass the belt in the small window and attach a tensioner. It will be straighten by the other side with the M3x25.
+
+{| class="wikitable"
+| [[File:y1.jpg|frameless|border|300px|y 1]]
+| 1
+| [[File:y2.jpg|frameless|border|300px|y 2]]
+| 2
+| [[File:y3.jpg|frameless|border|300px|y 3]]
+| 3
+|-
+| [[File:y4.jpg|frameless|border|300px|y 4]]
+| 4
+| [[File:y5.jpg|frameless|border|300px|y 5]]
+| 5
+| [[File:y6.jpg|frameless|border|300px|y 6]]
+| 6
+|-
+| [[File:y7.jpg|frameless|border|300px|y 7]]
+| 7
+| [[File:y8.jpg|frameless|border|300px|y 8]]
+| 8
+| [[File:y9.jpg|frameless|border|300px|y 9]]
+| 9
+|-
+| [[File:y10.jpg|frameless|border|300px|y 10]]
+| 10
+| [[File:y11.jpg|frameless|border|300px|y 11]]
+| 11
+| [[File:y12.jpg|frameless|border|300px|y 12]]
+| 12
+|-
+| [[File:y13.jpg|frameless|border|300px|y 13]]
+| 13
+| [[File:y14.jpg|frameless|border|300px|y 14]]
+| 14
+| [[File:y15.jpg|frameless|border|300px|y 15]]
+| 15
+|-
+| [[File:y16.jpg|frameless|border|300px|y 16]]
+| 16
+| [[File:y17.jpg|frameless|border|300px|y 17]]
+| 17
+| [[File:y18.jpg|frameless|border|300px|y 18]]
+| 18
+|-
+| [[File:y19.jpg|frameless|border|300px|y 19]]
+| 19
+| [[File:y20.jpg|frameless|border|300px|y 20]]
+| 20
+| [[File:y21.jpg|frameless|border|300px|y 21]]
+| 21
+|-
+| [[File:y22.jpg|frameless|border|300px|y 22]]
+| 22
+|}
+
+== Extruder ==
+
+{| class="wikitable"
+| [[File:srextruder1.jpg|frameless|border|300px|y 1]]
+| 1
+| [[File:srextruder2.jpg|frameless|border|300px|y 2]]
+| 2
+| [[File:srextruder3.jpg|frameless|border|300px|y 3]]
+| 3
+|-
+| [[File:srextruder4.jpg|frameless|border|300px|y 4]]
+| 4
+| [[File:srextruder5.jpg|frameless|border|300px|y 5]]
+| 5
+| [[File:srextruder6.jpg|frameless|border|300px|y 6]]
+| 6
+|-
+| [[File:srextruder7.jpg|frameless|border|300px|y 7]]
+| 7
+|}
+
+== X axis ==
+
+NOTES 0.4.9.2:
+
+* steps 3 and 4 are not necessary anymore. The bearing support is integrated on the plate.
+
+{| class="wikitable"
+| [[File:xx1.jpg|frameless|border|300px|x 1]]
+| 1
+| [[File:xx2.jpg|frameless|border|300px|x 2]]
+| 2
+| [[File:xx3.jpg|frameless|border|300px|x 3]]
+| 3
+|-
+| [[File:xx4.jpg|frameless|border|300px|x 4]]
+| 4
+| [[File:xx5.jpg|frameless|border|300px|x 5]]
+| 5
+| [[File:xx6.jpg|frameless|border|300px|x 6]]
+| 6
+|-
+| [[File:xx7.jpg|frameless|border|300px|x 7]]
+| 7
+| [[File:xx8.jpg|frameless|border|300px|x 8]]
+| 8
+| [[File:xx9.jpg|frameless|border|300px|x 9]]
+| 9
+|-
+| [[File:xx10.jpg|frameless|border|300px|x 10]]
+| 10
+| [[File:xx11.jpg|frameless|border|300px|x 11]]
+| 11
+| [[File:xx12.jpg|frameless|border|300px|x 12]]
+| 12
+|-
+| [[File:xx13.jpg|frameless|border|300px|x 13]]
+| 13
+| [[File:xx14.jpg|frameless|border|300px|x 14]]
+| 14
+| [[File:xx15.jpg|frameless|border|300px|x 15]]
+| 15
+|-
+| [[File:xx16.jpg|frameless|border|300px|x 16]]
+| 16
+|}
+
+== 0.4.9.2 : jhead lite assembly ==
+
+{| class="wikitable"
+| [[File:smjhl1.jpg|frameless|border|300px|z 1]]
+| 1
+| [[File:smjhl2.jpg|frameless|border|300px|z 2]]
+| 2
+| [[File:smjhl3.jpg|frameless|border|300px|z 3]]
+| 3
+|-
+| [[File:smjhl4.jpg|frameless|border|300px|z 4]]
+| 4
+| [[File:smjhl5.jpg|frameless|border|300px|z 5]]
+| 5
+| [[File:jsmhl6.jpg|frameless|border|300px|z 6]]
+| 6
+|-
+| [[File:smjhl7.jpg|frameless|border|300px|z 6]]
+| 7
+
+|}
+== Z axis ==
+
+NOTE 0.4.9.2 :
+
+* the zcoupler has been replaced by a 3cm long vinyl tube. There is no need for steps 4 5 6  . Juste insert the tube in the stepper shaft and the M5 thread .
+
+{| class="wikitable"
+| [[File:zz1.jpg|frameless|border|300px|z 1]]
+| 1
+| [[File:zz2.jpg|frameless|border|300px|z 2]]
+| 2
+| [[File:zz3.jpg|frameless|border|300px|z 3]]
+| 3
+|-
+| [[File:zz4.jpg|frameless|border|300px|z 4]]
+| 4
+| [[File:zz5.jpg|frameless|border|300px|z 5]]
+| 5
+| [[File:zz6.jpg|frameless|border|300px|z 6]]
+| 6
+|-
+| [[File:zz7.jpg|frameless|border|300px|z 7]]
+| 7
+| [[File:zz8.jpg|frameless|border|300px|z 8]]
+| 8
+| [[File:zz9.jpg|frameless|border|300px|z 9]]
+| 9
+|-
+| [[File:zz10.jpg|frameless|border|300px|z 10]]
+| 10
+|}
+
+== Wiring ==
+
+First , here is the electronics card mapping.
+
+[[File:smartraprampscablage.jpg]]
+
+'''NOTES''': if using a huxley , please use the D9 connection for the fan . If using a jhead lite, please use the two first pins of Zmax stop. It is used for +5v and ground. It will then turn to the right speed , always ( no need to control in software).
+
+We use the most standard controler in the reprap world because you can find a lot of documentation about it :  look for ramps 1.4 in your search and you will find tons of infos, forum, trics..etc.
+
+
+{| class="wikitable"
+| [[File:swire1.jpg|frameless|border|300px|wire 1]]
+| 1
+| [[File:swire2.jpg|frameless|border|300px|wire 2]]
+| 2
+| [[File:swire3.jpg|frameless|border|300px|wire 3]]
+| 3
+|-
+| [[File:swire4.jpg|frameless|border|300px|wire 4]]
+| 4
+| [[File:swire5.jpg|frameless|border|300px|wire 5]]
+| 5
+| [[File:swire6.jpg|frameless|border|300px|wire 6]]
+| 6
+|-
+| [[File:swire7.jpg|frameless|border|300px|wire 7]]
+| 7
+| [[File:swire8.jpg|frameless|border|300px|wire 8]]
+| 8
+| [[File:swire9.jpg|frameless|border|300px|wire 9]]
+| 9
+|-
+| [[File:swire10.jpg|frameless|border|300px|wire 10]]
+| 10
+| [[File:swire11.jpg|frameless|border|300px|wire 11]]
+| 11
+| [[File:swire12.jpg|frameless|border|300px|wire 12]]
+| 12
+|-
+| [[File:swire13.jpg|frameless|border|300px|wire 13]]
+| 13
+| [[File:swire14.jpg|frameless|border|300px|wire 14]]
+| 14
+| [[File:swire15.jpg|frameless|border|300px|wire 15]]
+| 15
+|-
+| [[File:swire16.jpg|frameless|border|300px|wire 16]]
+| 16
+| [[File:swire17.jpg|frameless|border|300px|wire 17]]
+| 17
+| [[File:swire18.jpg|frameless|border|300px|wire 18]]
+| 18
+|-
+| [[File:swire19.jpg|frameless|border|300px|wire 19]]
+| 19
+| [[File:swire20.jpg|frameless|border|300px|wire 20]]
+| 20
+| [[File:swire21.jpg|frameless|border|300px|wire 21]]
+| 21
+|-
+| [[File:swire22.jpg|frameless|border|300px|wire 22]]
+| 22
+| [[File:swire23.jpg|frameless|border|300px|wire 23]]
+| 23
+| [[File:swire24.jpg|frameless|border|300px|wire 24]]
+| 24
+|-
+|}
+
+== Finishing ==
+
+{| class="wikitable"
+| [[File:sfinish1.jpg|frameless|border|300px|finish 1]]
+| 1
+| [[File:sfinish2.jpg|frameless|border|300px|z 2]]
+| 2
+| [[File:sfinish3.jpg|frameless|border|300px|z 3]]
+| 3
+|-
+| [[File:sfinish4.jpg|frameless|border|300px|z 4]]
+| 4
+| [[File:sfinish5.jpg|frameless|border|300px|z 5]]
+| 5
+| [[File:sfinish6.jpg|frameless|border|300px|z 6]]
+| 6
+|}
+
+==Setup and first print==
+
+Now we have our assembly ready, we can start to test and setup the softwares.
+
+Softwares you will need to control and update your Smartrap:
+
+Arduino software :  Your electronic card is made of 2 cards. One ( bottom card) is the most standard open source control card , used in thousands of projects : the arduino card ( mega 2560 rev3). It’s a very good idea to download the software and install it on your computer. You will maybe don’t use it immediately , as we pre-installed the firmware , but there’s a big chance you will need it soon.  A good side effect is that it installs the good driver on your computer.
+
+Repetier host :  Used to Control the printer . This software include another open source project :
+
+slic3r:   which is used to slice the 3d models to be ready for printing. Almost all parameters for the Smartrap are adjusted for this software.
+
+ 
+
+==Installation==
+
+Download and install [http://arduino.cc/en/Main/Software Arduino software].
+
+Download and install [http://www.repetier.com/download/ Repetier host].
+
+Download the configuration file from [https://github.com/smartfriendz/smartrap Smartfriendz github] repository. ( file : smartrap_slic3r_config.ini )
+
+Initialize
+
+Connect the usb cable between your computer and the Smartrap.
+
+Open Repetier host
+
+Go to “printer settings” , then select the right port (if not already selected) and choose 250000 for bitrate ( speed communication between computer and printer).
+
+[[File:rhprinterconfig.png]]
+
+Try to connect clicking the connect button.  You should read some feedback in the log panel.  The important information to check is the temp. It should indicate the room temp ( 15-25 degrees) and not zero. If you read zero, there is a connection problem on the Smartrap with the thermistor connector.
+
+[[File:rhlog.png]]
+
+Plug the power supply.
+
+Go to print panel . Try to move X motor by 1mm and check if it goes to the right direction
++ 1  X should make the X axis coming to you.
++1 Y should make the plate going to the left.
++1 Z should make the head going up.
+
+If a motor is going the wrong direction, you can unplug the power , reverse the motor connector on the electronic board and plug back the power.
+
+Now , select the “slicer” panel.
+
+click “configure” button in the slic3r part. It should open a new window with the integrated slic3r software .
+
+[[File:slic3rconf.png]]
+
+Select file->Load config , and choose the configuration file you downloaded from smartfriendz.  You can close slic3r. It should give you a smartrap selection in repeater host .
+
+If you have problem to load the config file ( could be that there is a new software version and our config file is obsolete) you can see the settings on this page : 
+
+http://reprap.org/wiki/Smartrap_Build_Manual_screenshot_repetier_config 
+
+
+Setup head offset with autolevel
+
+The last thing to check and setup before printing is the head placement on the glass plate for the first printing layer. It’s very important because all the part will depend on the qualiy of this layer . It needs to be flat, consistent and well sticking to the glass ( or the part would go away during the print).
+
+The autolevelling system will check the height of the glass ( on the Z axis) on 3 points and will calculate the real plane of the glass, so it will stay at the same distance from the glass at any time.
+
+Unfortunately, as the Smartrap is a kit, every assembly will bring some small differences . One concerning us here is the distance between the plane and the head at the first layer.  we need to make a little operation to mesure this distance and give this information to the system . To do that  , we will :
+
+Do a home X and Y by clicking on the respective home button for each axis.
+
+Enter a command in the command line . For now, we will test if it does what it should :
+
+
+
+G29 (enter)
+
+Now it should up a little, go to first point (20,20) go down until the head touches the bed and activate the Z-stop. It will do three points this way and stop at the third point, head on the glass !  At this point, you can  manually move the head up with +Z button. To win time, you can go 1mm , then going by 0.1mm steps until the head is right on top of the glass , counting how much you travelled ( normally, repeater host will show the right value for Z , as we started right after a z-stop that reset the Z value).
+
+This value will be used to tell the Smartrap how height you want the head from the last probe point. To do this you will enter another command :
+
+M555  Z(your value) .  The log should tell that you just set a new value for the offset.
+
+Now we need to keep this value after we turned off the power . We will save it to the card with a general command to save all values :
+
+M500.
+
+That’s it. Setup is finished.  IF the value is not good, you don’t need to redo all the process. You can simply change the offset value by 0.1 or 0.2 mm :  M555 Z1.5  for example.
+
+Now it’s time to test if all is right.
+
+print ! ( at last)
+
+You will download an stl model in repeater host, slice the model and just click the play button. IT should heat the head , then probe the three points, go up a little, go back to point 10.10, then start printing !
+
+[[Category:Smartrap]]

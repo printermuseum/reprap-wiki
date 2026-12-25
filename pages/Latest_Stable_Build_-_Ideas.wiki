@@ -1,0 +1,151 @@
+==Frame==
+<div align=left>
+{| cellpadding="5px"
+|{{Notice2 | '''Prusa Mendel V2'''|width=360px|height=155px;padding:10px 20px;|
+[[File:Assembled-prusa-mendel.jpg|thumb|Prusa Mendel V2|x120px]]
+An inexpensive frame that can be assembled from common rods easily found at hardware stores
+
+[[Prusa_Mendel|Prusa Mendel V2]]
+}}
+
+
+|{{Notice2|'''MendelMax'''|width=360px|height=155px;padding:10px 20px;|
+[[File:Mendelmax.jpg|x120px|thumb|MendelMax]]
+A strong and rigid frame that enables high-speed printing
+
+* [[MendelMax]]
+* [https://docs.google.com/file/d/0B7ixiryswbHETnZnRkJ3SUdsclk/edit# TrinityLabs MendelMax assembly instructions]
+}}
+
+|}
+</div>
+
+
+
+==Build Platform==
+<div align=left>
+{| cellpadding="5px"
+|{{Notice2 | '''Heated build platform'''|width=360px|height=155px;padding:10px 20px;|
+[[File:PCB_HEATBED.jpg|thumb|Heated build platform|x120px]]
+A heated build platform keeps prints securely anchored to the surface
+
+[[PCB_Heatbed|Heated build platform]]
+}}
+</div>
+
+
+==Electronics==
+<div align=left>
+{| cellpadding="5px"
+|{{Notice2 | '''RAMPS'''|width=360px|height=155px;padding:10px 20px;|
+[[File:RAMPS1-3_fin.JPG|thumb|RAMPS 1.4|x120px]]
+Powerful, expandable electronics
+
+[[Ramps|RAMPS 1.4]]
+}}
+
+
+|{{Notice2|'''Azteeg'''|width=360px|height=155px;padding:10px 20px;|
+[[File:Azteeg_x3.jpg|x120px|thumb|Azteeg X3]]
+Compact, modern electronics
+
+[[Azteeg_X3|Azteeg X3]]
+}}
+
+|}
+</div>
+
+
+
+==Firmware==
+<div align=left>
+{| cellpadding="5px"
+|{{Notice2 | '''Marlin'''|width=360px|height=55px;padding:10px 20px;|
+Fast, feature-packed firmware
+
+[[Marlin]]
+}}
+</div>
+
+
+
+==Extruder==
+====Hot End====
+<div align=left>
+{| cellpadding="5px"
+|{{Notice2 | '''J-head'''|width=360px|height=155px;padding:10px 20px;|
+[[File:Jhn_mk5.jpg|thumb|J-Head MK IV|x120px]]
+Inexpensive, easy-to-assemble hot end
+
+[[J_Head_Nozzle|J-Head]]
+}}
+
+
+|{{Notice2|'''Budaschnozzle'''|width=360px|height=155px;padding:10px 20px;|
+[[File:Budaschnozzle1-1_001.jpg|x120px|thumb|Azteeg X3]]
+Reliable, pre-assembled hot end
+
+* [[LulzBot/Budaschnozzle|Budaschnozzle]]
+}}
+
+|}
+</div>
+
+====Cold End====
+<div align=left>
+{| cellpadding="5px"
+|{{Notice2 | '''Wade's geared Extruder'''|width=360px|height=155px;padding:10px 20px;|
+[[File:M8_2gears.jpg|thumb|Wade's geared extruder|x120px]]
+The granddaddy of most modern extruder designs
+
+[[Wade%27s_Geared_Extruder|Wades Geared Extruder]]
+}}
+
+
+|{{Notice2|'''Jonas Kuehling's extruder'''|width=360px|height=155px;padding:10px 20px;|
+[[File:Jonas_Extruder.jpg|x120px|thumb|Jonas Kuehling's extruder]]
+Modern, extruder with herringbone gears, a hinged idler, and a guided filament feed
+
+[http://www.thingiverse.com/thing:18379 Thingiverse page]
+}}
+
+|}
+</div>
+
+
+
+==Interface Software==
+<div align=left>
+{| cellpadding="5px"
+|{{Notice2 | '''Printrun'''|width=360px|height=155px;padding:10px 20px;|
+[[File:Pronterface.png|thumb|Pronterface GUI app|x120px]]
+Simple host software with both GUI and CLI interfaces
+
+[[Printrun]]
+}}
+
+
+|{{Notice2|'''Repetier-Host'''|width=360px|height=155px;padding:10px 20px;|
+[[File:RepetierHostStartpage.png|x120px|thumb|Repetier-Host]]
+Modern all-in-one GUI app with tight [[Slic3r]] integration
+
+* [[Repetier-Host]]
+* [http://www.repetier.com/ Repetier-host homepage]
+}}
+
+|}
+</div>
+
+==Slicing Software==
+<div align=left>
+{| cellpadding="5px"
+|{{Notice2 | '''Slic3r'''|width=360px|height=155px;padding:10px 20px;|
+[[File:Slic3r_screenshot_092.png|thumb|Slicer 0.9.2|x120px]]
+Fast, high-quality slicing software with multi-object positioning features
+
+* [[Slic3r]]
+* [http://slic3r.org/ Slic3r homepage]
+}}
+</div>
+
+[[Category:RepRap machines]]

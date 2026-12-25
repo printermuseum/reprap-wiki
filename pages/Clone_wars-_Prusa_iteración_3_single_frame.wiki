@@ -1,0 +1,529 @@
+{{Wip_ES}}
+
+== Introducción ==
+
+[[File:prusa3front.png|thumb|right|alt=La Prusa i3 con marco simple.|La Prusa i3 con marco simple.]]
+
+La Prusa i3, al contrario que las versiones anteriores, se ha diseñado de forma paramétrica. Es decir, que no tiene unas medidas fijas, sino que podemos adaptarla a nuestras necesidades cambiando un archivo de configuración y volviendo a generar los ficheros STL. Gracias a esto podemos variar las dimensiones de las varillas, cambiar el tipo de rodamiento, etc. 
+
+Las medidas mostradas en esta página están puestas a modo de orientación. Si vas a imprimir algún STL de esta página asegúrate que corresponde a las medidas correctas.
+
+La Prusa i3 tiene un volumen de impresión de 20x20x20cm (10cm más de altura que la anterior). Además tiene menos piezas, tanto impresas como "vitaminas" (las partes impresas ocupan como 4 ó 5 veces menos de área de impresión que la Prusa 2). También es más estable en el eje X, y se construye el doble de rápido que la Prusa 2.
+
+Existen actualmente dos modelos de prusa i3. La principal diferencia es el tipo de marco que utiliza que puede ser de madera en forma de caja o de algún otro material (aluminio, metacrilato, ...) en forma de lámina, versión que se conoce como '''marco simple'''. Las piezas impresas de ambos modelos difieren por lo que es importante decidir primero que tipo de marco vamos a montar. La versión que documentaremos aquí es la versión '''marco simple'''.
+
+== Piezas imprimibles ==
+
+=== Estructura completa ===
+
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" | Imagen !! scope="col" | Pieza (STL) !! scope="col" | Cantidad !! scope="col" | Tiempo impresión !! scope="col" class="unsortable"| Comentarios
+|- align="center"
+| [[File:Belt-guide.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/belt-guide.stl belt guide]
+| 4
+| 00:15:02 a 0.35 los 4
+| Opcionales.
+
+Guías para rodamientos 623zz. Para utilizar los 624zz ir a la sección de Mejoras.
+
+|- align="center"
+| [[File:Prusai3 X-carriage.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/x-carriage.stl X carriage]
+| 1
+| ¿?
+| Carro del eje X. 
+
+La correa va insertada en una ranura especial para alojarla por lo que no necesita piezas 
+
+extra para retenerla. Necesita un cuerpo de extrusor especial de montaje horizontal. 
+
+|- align="center"
+| [[File:Prusai3_x-end-idler.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/x-end-idler.stl X end idler]
+| 1
+| 1h.31m. a 0.35 y 30mm/sec.
+| Xend. Extremo de la polea, diseñado para rodamientos 623zz. También válido para 624zz
+
+|- align="center"
+| [[File:Prusai3_X-end-motor.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/x-end-motor.stl X end motor]
+| 1
+| 2h.24m. a 0.35 y 30mm/sec.
+| Xend. Extremo del motor.
+
+|- align="center"
+| [[File:Prusai3_y-belt-holder.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/y-belt-holder.stl Y belt holder]
+| 1
+| 00h.35m. a 0.35 y 30mm/sec.
+| Alojamiento de la correa del eje Y. , diseñado para rodamientos 623zz. También válido para 624zz
+
+La correa va insertada en una ranura especial para alojarla por lo que no necesita piezas 
+
+extra para retenerla.
+
+|- align="center"
+| [[File:Prusai3 y-corners.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/y-corners.stl Y corners]
+| 4
+| 2h.37m. a 0.35 los 4 y 30mm/sec.
+| Pieza de la base del eje Y. 
+
+El STL contiene una unidad por lo que habrá que imprimir 4.
+
+|- align="center"
+| [[File:Prusai3 y-idler.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/y-idler.stl Y idler]
+| 1
+| 00h.22m. a 0.35 y 30mm/sec.
+| Pieza de sujección de la polea libre del eje Y. Pensada para rodamientos 623zz
+
+También válida para 624zz.
+
+|- align="center"
+| [[File:Prusa3 y-motor.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/y-motor.stl Y motor]
+| 1
+| 00h.22m. a 0.35 y 30mm/sec.
+| Pieza de sujección del motor del eje Y. 
+
+|- align="center"
+| [[File:Prusai3 z-axis-bottom.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/z-axis-bottom.stl Z axis bottom]
+| 1
+| 1h29m. a 0.35 y 30mm/sec.
+| Piezas de sujección para los motores y las barras lisas del eje Z. 
+
+|- align="center"
+| [[File:Prusai3 z-axis-top.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/z-axis-top.stl Z axis top]
+| 1
+| 00h.42m. a 0.35 y 30mm/sec.
+| Piezas superiores de sujección para las barras lisas del eje Z. 
+
+|}
+
+=== Extrusor oficial ===
+
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" | Imagen !! scope="col" | Pieza (STL) !! scope="col" | Cantidad !! scope="col" | Tiempo impresión !! scope="col" class="unsortable"| Comentarios
+|- align="center"
+| [[File:Prusai3 Compact-extruder.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/compact-extruder.stl compact extruder]
+| 1
+| ¿?
+| Extrusor compacto. Direct Drive.
+
+Utiliza un motor paso a paso con caja reductora para empujar el filamento.
+
+
+|- align="center"
+| [[File:Prusai3 Dual-extruder.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/dual-extruder.stl dual extruder]
+| 1
+| ¿?
+| Extrusor dual. Direct Drive.
+
+Utiliza motores paso a paso con caja reductora para empujar el filamento.
+
+|}
+
+=== Mejoras y alternativas ===
+
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" | Imagen !! scope="col" | Pieza (STL) !! scope="col" | Cantidad !! scope="col" | Tiempo impresión !! scope="col" class="unsortable"| Comentarios
+|- align="center"
+| [[File:Prusai3 Gregs-wade-v4.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/gregs-wade-v4.stl Jonas's extruder]
+| 1
+| 03:04:43 a 0.35
+| Extrusor Jonas modificado para poderlo ensamblar en el carro del eje X (a continuación)
+
+
+|- align="center"
+| [[File:X-carriageV2.png|100px]]
+| [http://www.rovit.ua.es/dataset/3dsets/prusa3/x-carriageV2.stl X carriage]
+| 1
+| 1h.15m. a 0.35 y 30mm/sec.
+| Carro del eje X. 
+
+La correa va insertada en una ranura especial para alojarla por lo que no necesita piezas 
+
+El hueco de la correa está modificado para conseguir un alineado paralelo de la correa
+
+El anclaje del extrusor está diseñado para usarse con una versión del Jonas compatible (Pieza anterior)
+
+
+|- align="center"
+| [[File:X-end-motor-Zadjust.jpg|100px]]
+| [http://www.thingiverse.com/download:160169 X end motor]
+| 1
+| 
+| X end motor con ajuste Z. 
+
+Añadido un tornillo M3 para poder ajustar la altura del endstop del eje Z
+
+
+|- align="center"
+| [[File:Y-corners SmoothBar 10mm v3 preview featured.jpg|100px]][[File:Y-corners SmoothBar 10mm v3 foto.jpg|100px]]
+| [http://www.thingiverse.com/thing:71775 Y-Corners SmoothBar 10mm]
+| 4
+| 2h.37m. a 0.35 los 4 y 30mm/sec.
+| Pieza de la base del eje Y modificado para barras lisas de 10mm de diametro.
+El STL contiene una unidad por lo que habrá que imprimir 4.
+
+|- align="center"
+| [[File:Y-motor_preview_featured.jpg|100px]]
+| [http://www.thingiverse.com/download:193108 Y motor]
+| 1
+| 
+| Pieza para el motor del eje Y, para proporcionar más agarre
+|}
+
+=== Fotos ===
+{|
+|[[File:Juego i3.jpg|thumb|left|alt=Juego completo de piezas de la Prusa i3 versión marco simple, sin piezas del extrusor.|Juego completo de piezas de la Prusa i3 versión marco simple, sin piezas del extrusor.]]
+|
+|}
+
+=== Extrusor i3ext ===
+<br/>
+Este cold end tiene varias versiones. Lo primero decir que hay 4 usuarios que han modificado este cold end (que yo haya encontrado):
+*[https://github.com/kliment/i3ext Kliment]
+**Los archivos que encuentras en su github es de un cold end que puede alojar dos hot ends.
+*[https://github.com/sgraber/i3ext Sgraber] - En su github encuentras varias versiones de este cold end:
+**Cold ends de dos fusores
+**Dobles extrusores sin pletina
+*Misan
+**En esta [http://www.thingiverse.com/thing:80884 página] tiene agrupados en un stl el conjunto de piezas del extrusor. El cold end es para hot ends sin pletinas y tiene posibilidad para dos hot ends
+**Tiene colgada otra versión en [http://www.thingiverse.com/thing:100982 thingiverse] con agujeros simétricos, para hot ends con pletina y que caben drive gear tipo MK7 (ha ensanchado el hueco del drive gear)
+*[https://github.com/josefprusa/Prusa3-vanilla Prusa]
+**La versión de prusa esta en el repositorio vanilla. Decir que este repositorio es de las piezas que usa en sus cursos.
+**En esta versión se distingue en que es para hot end con pletina, como el prusanozzle, y no puedes poner hot end sin pletina, como el j-head, a no ser que utilizes esta [http://www.thingiverse.com/thing:74233 pieza by labsud] para poder adaptarlo.
+**También hay dos versiones diferentes del prusa vanilla, los que tienen los agujeros simétricos y los que no tienen los agujeros simétricos. Por lo que he leido se ve que las primeras versiones del prusanozle los agujeros de la pletina no eran simétricos, pero cuando saco a la venta el prusanozzle lo saco con los agujeros de la pletina simétricos.
+**La pieza que encuentras en el repositorio del github de prusa vanilla es el de los agujeros no simétricos.
+**También destacar que el hueco donde se aloja el drive gear es para un drive gear más pequeño que un MK7 o similar (el hueco mide 11.7 mm).
+*yOPERO
+**Tiene hecha una modificacion del extrusor compacto de prusa vanilla para poder poner el prusanozzle. Se ve que los agujeros de la pletina del prusanozzle son simetricas y en la version de prusa vanilla no lo son.
+<br/>
+<br/>
+Esta la información que he encontrado en el grupo de google de clone wars. Las dos versiones que voy a poner aquí son:
+*La que tiene misan recopilada en una página de Thingiverse y corresponde al cuerpo preparado para hot ends sin pletina
+*La que el cuerpo tiene los agujeros simétricos, es para hot ends con pletinas y tiene el alojamiento del drive gear ensanchado
+<br/>
+Para el montaje del extrusor podeis mirar la [http://www.reprap.org/wiki/File:Piezasit2-arandelaM4.jpg guia interactiva de Carlos Sánchez] y las fotos que tiene Misan en sus páginas de Thingiverse ([http://www.thingiverse.com/thing:80884 cuerpo para sin pletina ] y [http://www.thingiverse.com/thing:100982 cuerpo para pletina])
+<br/>
+==== Versión para Hot Ends con pletina ====
+{| class="wikitable"
+! Imagen !! Pieza (STL) !! Cantidad !! Tiempo impresión !! Comentarios
+|- align="center"
+| [[File:I3ext-con-pletina.png|100px]]
+| [http://www.thingiverse.com/download:231571 Prusa compact i3 extruder]
+| 1
+|
+| Cuerpo cold end con agujeros simétricos para hot end con pletina (estilo prusanozzle). Añade agujeros para soporte de un ventilador y el alojamiento del drive gear ensanchado para un mk7.<br/>Revisar la distancia de los agujeros para sujetar el cuerpo extrusor al carro x porque Misan en esta página de Thingiverse tiene varias versiones del cuerpo extrusor (con 30mm o 40mm de separación).<br/>También recordar que gracias a esta [http://www.thingiverse.com/thing:74233 pieza by labsud] se puede adaptar este cuerpo extrusor para que pueda utilizar hot end sin pletina. Si no os la pueden imprimir podeis comprar esta pieza en la tienda [http://www.imprimiendoen3d.es/index.php?id_product=25&controller=product&id_lang=1 Imprimiendo en 3d].
+|- align="center"
+| [[File:I3ext-idler.png|100px]]
+| [http://www.thingiverse.com/download:216756 i3xt-idler.stl]
+| 1
+|
+|
+|- align="center"
+| [[File:I3ext-big-gear.png|100px]]
+| [http://www.thingiverse.com/download:216755 i3xt-big-gear.stl]
+| 1
+|
+|
+|- align="center"
+| [[File: I3ext-small-gear.png|100px]]
+| [http://www.thingiverse.com/download:216754 i3ext-small-gear.stl]
+| 1
+|
+| Notar que este engranaje pequeño es diferente al engranaje pequeño de la versión sin pletina. Se puede utilizar cualquiera de las dos versiones.
+|- align="center"
+| [[File: I3ext-ventilador.png|100px]]
+| [http://www.thingiverse.com/download:233394 i3xt-ventilador.stl]
+| 1
+|
+| Esta pieza sirve para focalizar mejor el aire al hot end. En el repositorio vanilla de prusa hay dos piezas mas que se llaman fan, que no se si son necesarias si imprimes este cuerpo extrusor, yo creo que no, pero no estoy sguro.
+|}
+<br/>
+===== Vitaminas =====
+Solo pongo las vitaminas de la versión con pletina porque es la que yo tengo y se cuales son las vitaminas necesarias.<br/>
+{|class="wikitable"
+! Imagen !! Pieza !! Cantidad !! Comentarios
+|- align="center"
+| [[File:Motor-pap.png|100px]]
+| Motores paso a paso Nema 17
+| 1
+|
+|- align="center"
+| [[File:2011-04-11-rodamiento.jpg|100px]]
+| Rodamiento 625 ZZ blindado
+| 2
+| Se usaran para el eje donde irá collado el drive gear y la  big gear
+|- align="center"
+| [[File:M3x10.png|100px]]
+| Tornillos M3 x 10mm
+| 3
+| Se usan para collar el motor al cuerpo extrusor
+|- align="center"
+| [[File:M3-nut.png|100px]]
+| Tuerca M5
+| 1
+| Esta tuerca se introduce en el big gear y sirve para enroscar la varilla roscada M5 que pasara por los rodamientos 625 zz blindados y el drive gear
+|- align="center"
+| [[File:Varilla-roscada-r1.jpg|100px]]
+| Varilla roscada M5
+| 66 mm
+| El eje donde va el drive gear
+|- align="center"
+| [[File:2011-04-11-rodamiento.jpg|100px]]
+| Rodamiento 608 ZZ blindado
+| 1
+| Rodamiento para el idler
+|- align="center"
+| [[File:DSC04769.JPG|100px]]
+| Varilla lisa M8
+| 23 mm
+| Es el eje del rodamiento 608 ZZ blindado
+|- align="center"
+| [[File:Piezasit2-tornilloM3x40.jpg|100px]]
+| Tornillos M3 x 40mm
+| 2
+| Son los tornillos que van al idler y lo presionan hacia el cuerpo extrusor
+|- align="center"
+| [[File:I3ext-muelles.jpg|100px]]
+| Muelles para tornillos M3 x 40mm
+| 2 de diámetro interior para tornillo M3
+| Estos muelles ajustan la presión que hace el idler. Yo he comprado una tira larga de muelle y luego he cortado lo que he necesitado.
+|- align="center"
+| [[File:Piezasit2-arandelaM4.jpg|100px]]
+| Arandelas M3
+| 4
+| Arandelas para colocrlas en los tornillos del idler
+|- align="center"
+| [[File:M3-nut.png|100px]]
+| Tuercas M3
+| 4
+| 2 tuercas sirven para los tornillos M3 del idler y las otras 2 sirven para los tornillos que collen la pletina del hot end
+|}
+
+==== Versión para Hot Ends sin pletina ====
+{| class="wikitable" 
+! Imagen !! Pieza (STL) !! Cantidad !! Tiempo impresión!! Comentarios
+|- align="center"
+| [[File:I3ext-sin-pletina.png|100px]]
+| [http://www.thingiverse.com/thing:80884 Prusa compact i3 extruder]
+| 1
+|
+|Conjunto de cuerpo cold end, piñon motor, pinñon grande e idler. Como explica misan es el recopilatorio de todas las piezas necesarias (no vitaminas) para tener el cold end i3 ext para hot end sin pletina (estilo J-Head).<br/>Comentar también que el alojamiento para el drive gear (o hobbed pulley) es para un mk7 (el original de prusa solo cabian los drive gear de menos de 11,6mm de diámetro exterior, mk8, el drive de prusa, ...) 
+|}
+
+== Actualizaciones ==
+
+== Vitaminas (incompleto) ==
+
+En el ámbito de las impresoras auto-replicantes (repraps) se denominan vitaminas a todas aquellas partes que '''NO SON IMPRIMIBLES'''.
+
+{| class="wikitable" 
+|- align="center"
+! Imagen !! Pieza !! Cantidad !! Comentarios
+
+|- align="center"
+| [[File:Motor-pap.png|100px]]
+| Motores paso a paso Nema 17
+| 5
+| 1 para el eje x, 1 para el eje y, 2 para el eje z, 1 para el extrusor (en vez de un NEMA 17 se puede utilizar un [http://www.2engineers.com/shop/geared150/ Geared stepper motor 1:50]
+
+|- align="center"
+| [[File:Correas-T2 5.png|100px]]
+| Correas T2.5 o GT2 abiertas, 5mm de ancho. Longitud aproximada: 1 metro cada una.
+| 2
+| Las correas T5 también son válidas. Son las que se usaban en la Prusa 1, pero con las T2.5 se tiene mayor precisión. La ultima en entrar la GT2. 
+
+|- align="center"
+| [[File:Polea T2 5.png|100px]]
+| Poleas T2.5 o GT2 metálicas o de SLS
+| 2
+| También se pueden imprimir, pero tiene que ser con una aguja de 0.35mm
+
+|- align="center"
+| [[File:DSC05575.JPG|100px]]
+| Rodamientos Lineales LM8UU
+| 10
+| Se necesitan '''3''' para el '''eje X''', '''3''' para el '''eje Y''', '''4''' para el '''eje Z'''.  Opcionalmente se puede poner uno más en el eje y. Existen también carros del eje x que vienen con 4. Pero no es necesario. Opcionalmente se pueden sustituir por rodamientos LME8UU (es necesario cambiar la configuración y volver a generar los archivos).
+
+|- align="center"
+| [[File:2011-04-11-rodamiento.jpg|100px]]
+| Rodamientos 623 zz blindados
+| 2
+| Se necesitan: '''1''' para el '''eje Y''' y '''1''' para el '''eje X'''. Pueden sustituirse por dos rodamientos "624" haciendo los agujeros pasantes de los idlers de métrica M4.
+
+|- align="center"
+| [[File:2011-04-11-rodamiento.jpg|100px]]
+| Rodamientos 608 zz blindados
+| 3
+| Son los mismos que se usan en los patines en línea. Se necesitan '''3''' para el [[#Extrusor:_Jonaskuehling_Greg.27s_Wade_Reloaded|extrusor]] (uno menos que en la Prusa 2). 
+
+|- align="center"
+| [[File:Varilla-roscada-r1.jpg|100px]]
+| Varilla roscada '''M10''' 1m largo
+| 1
+| Las varillas hay que cortarlas posteriormente. Se necesitan '''2 de 350mm''' para el eje Y. No importa si sobrepasan las medidas.
+
+'''Se recomienda cortarlas todas un poco más largas'''. Ver sección [[#Varillas roscadas|"Varillas roscadas"]] más abajo.
+
+|- align="center"
+| [[File:Varilla-roscada-r1.jpg|100px]]
+| Varilla roscada '''M8''' 1m largo
+| 1
+| Las varillas hay que cortarlas posteriormente. Se necesitan '''4 de 205mm''' para el eje Y. No importa si sobrepasan las medidas.
+
+'''Se recomienda cortarlas todas un poco más largas'''. Ver sección [[#Varillas roscadas|"Varillas roscadas"]] más abajo.
+
+|- align="center"
+| [[File:Varilla-roscada-r1.jpg|100px]]
+| Varilla roscada '''M5''' 1m largo
+| 1
+| Las varillas hay que cortarlas posteriormente. Se necesitan '''2 de 295mm''' para el eje Z. No importa si sobrepasan las medidas.
+
+'''Se recomienda cortarlas todas un poco más largas'''. Ver sección [[#Varillas roscadas|"Varillas roscadas"]] más abajo.
+
+
+|- align="center"
+| [[File:DSC04769.JPG|100px]]
+| Varillas lisas '''M8''' de acero inoxidable (1m de largo)
+| 3
+| Si se compran por metros, hay que cortarlas posteriormente. Se necesitan '''2 de 380mm''' para el eje X, '''2 de 330mm''' para el eje Y y '''2 de 320mm''' para el eje Z. El [[#Extrusor:_Jonaskuehling_Greg.27s_Wade_Reloaded|extrusor]] necesita '''1 de 20mm'''. Hay proveedores que las venden ya cortadas.
+
+|- align="center"
+| [[File:Tuerca-M8.jpg|100px]]
+| Tuercas M8
+| 22
+| 
+|- align="center"
+| [[File:Arandelas-M8.jpg|100px]]
+| Arandelas M8 normales
+| 22
+| Se usan una por tuerca aunque hay tuercas en las que se puede prescindir de arandela.
+|- align="center"
+| [[File:Tuerca-M8.jpg|100px]]
+| Tuercas M10
+| 12
+| 
+|- align="center"
+| [[File:Arandelas-M8.jpg|100px]]
+| Arandelas M10 normales
+| 12
+| Se usan una por tuerca.
+
+Las 4 que sujetan el marco pueden ser de mayor dimensión para ganar rigidez.
+|- align="center"
+| [[File:M3-nut.png|100px]]
+| Tuercas M5
+| 2
+| 
+|- align="center"
+| ...
+| ...
+| ...
+| ...
+|}
+...
+(en construcción)
+...
+
+=== Varillas roscadas ===
+
+
+En total se necesitan '''1 M10,1 M8 y 1 M5''' de 1m de largo. Hay que cortarlas de los siguientes tamaños (para obtener las 8 varillas necesarias):
+
+<!-- Lo pongo en formato de tabla porque en la Prusa 3 hay que explicar algunas cosas (es una impresora paramétrica y algunas medidas dependen de otras) -->
+{| class="wikitable sortable"
+|+
+! scope="col" | Largo !! scope="col" | Cantidad !! scope="col" | Tipo !! scope="col" | Eje !! scope="col" class="unsortable" | Cómo calcular el largo !! scope="col" class="unsortable" | Comentarios
+|- align="center"
+| 205 mm || 4 || M8 || Y || Separación entre los ejes del hueco de sujeción de las varillas del eje Y (170 mm) + 2 x longitud del hueco de inserción en las piezas de esquina / 2 (2 x 18mm / 2) + 2 x alto de la tuerca M8 y su arandela (2 x 8.5 mm) || Una varilla más larga sobresaldrá por el lateral, pero no afectará al funcionamiento ni incrementará el área total de impresión.
+|- align="center"
+| 350 mm || 2 || M10 || Y || Recorrido mínimo de la base en el eje Y (200 mm) + distancia entre los rodamientos lineales de la base (90 mm) + 2 x longitud del hueco de inserción en las piezas de esquina (2 x 20 mm) + 2 x alto de la tuerca M10 y su arandela (2 x 10 mm) || Se asumen '''200 mm''' de recorrido mínimo en el eje Y.
+
+Una varilla más larga permitirá mayor recorrido en el eje Y con lo que incrementará el área total de impresión.
+|- align="center"
+| 295 mm || 2 || M5 || Z || Distancia entre los taladros de las piezas de sujeción del eje Z (320 mm) - longitud del eje del motor|| Se asumen '''25 mm''' para la longitud del eje del motor.
+
+Una varilla más larga sobresaldrá por arriba, pero no afectará al funcionamiento ni incrementará el área total de impresión.
+|}
+
+<!-- Estas son medidas mínimas. Si excedemos estos valores nuestra impresora ocupará más espacio, pero funcionará igual.
+
+Es recomendable pasarse un poco de estas medidas por si las moscas, y recortar después si hiciera falta. Podemos cortarlas como 2 de 50 cm, 2 de 40 cm y 4 de 20 cm. -->
+
+=== Varillas Lisas ===
+
+
+
+En total se necesitan '''3 varillas lisas M8''' de 1m de largo, preferentemente de acero inoxidable pulido o cualquier otro metal que permita un desplazamiento suave de los rodamientos lineales. Hay que cortarlas de los siguientes tamaños (para obtener las 6 varillas necesarias + 1 del extrusor):
+
+{| class="wikitable sortable"
+|+
+! scope="col" | Largo !! scope="col" | Cantidad !! scope="col" | Tipo !! scope="col" | Eje !! scope="col" class="unsortable" | Cómo calcular el largo !! scope="col" class="unsortable" | Comentarios
+|- align="center"
+| 380 mm || 2 || M8 || X || Anchura del marco (370 mm) + 2 x sobresaliente de la pieza final del eje X (2 x 5 mm) || Una varilla más larga sobresaldrá por el lateral, pero no afectará al funcionamiento ni incrementará el área total de impresión.
+|- align="center"
+| 330 mm || 2 || M8 || Y || Recorrido mínimo de la base en el eje Y (200 mm) + distancia entre los rodamientos lineales de la base (90 mm) + 2 x longitud del hueco de inserción en las piezas de esquina (2 x 20 mm)|| Se asumen '''200 mm''' de recorrido mínimo en el eje Y.
+
+Una varilla más larga permitirá mayor recorrido en el eje Y con lo que incrementará el área total de impresión.
+|- align="center"
+| 320 mm || 2 || M8 || Z || Distancia entre los taladros de las piezas de sujeción del eje Z (320 mm)  || Una varilla más larga sobresaldrá por arriba, pero no afectará al funcionamiento ni incrementará el área total de impresión.
+|}
+
+==== Mejoras y alternativas ====
+{| class="wikitable sortable"
+|+
+! scope="col" | Largo !! scope="col" | Cantidad !! scope="col" | Tipo !! scope="col" | Eje !! scope="col" class="unsortable" | Cómo calcular el largo !! scope="col" class="unsortable" | Comentarios
+|- align="center"
+| 20 mm || 1 || M8 || E || -- || Pequeña varilla necesaria para el [[#Extrusor:_Jonaskuehling_Greg.27s_Wade_Reloaded|extrusor]].
+|}
+
+=== Endstops ===
+
+=== Marco de Aluminio ===
+
+Este es el archivo que se ha usado para el corte de los marcos de la "Compra conjunta" por la lista de Clone Wars, esta simplificado y se le han quitado cosas como el logo de Prusa para abaratar el corte. Agradecimiento a Milo Barral por el plano y los marcos!!! ere un Crá!! :D
+
+*Plano corte Marco formato [[Media:Prusa3ALU-Final-CloneWars.dwg| Prusa3ALU-Final-CloneWars.dwg]]
+
+Este archivo esta descargado de www.3dprinters-shop.com y modificado por CAPI con algunas "mejoras": Uso de tres rodamientos lineales, diferentes sistemas anclaje de rodamientos, piezas auxiliares para varillas de M8, un tercer agujero para sujeción del motor en y-motor, logo open-hardware.
+
+*Plano corte Marco formato [[Media:FRAME-PRUSA3-MODIF_CAPI.dwg| FRAME-PRUSA3-MODIF_CAPI.dwg]]
+
+El que quiera el original puede cogerlo del Github de Prusa.
+
+== Video Montajes ==
+*[http://reprap.org/wiki/User:OverCraft3D Vídeo Montaje Completo por partes de la versión del Marco de Aluminio i3] Montaje de OverCraft3D en Español
+
+== Instrucciones ==
+(en construcción)
+* [http://www.makermania.es/topic/tutorialpararamps1-4 Instrucciones de montaje y calibración de RAMPS 1.4]
+* [http://www.reprap.org/wiki/Clone_wars:_Prusa_iteraci%C3%B3n_3_single_frame_Le%C3%B3n_Felipe Proceso de montaje llevado a cabo en el IES León Felipe de este modelo. Con trucos y notas acerca del proceso]
+* [http://vimeo.com/60041429 Taller de Prusa en Roma]
+* [https://plus.google.com/photos/113930344830086538817/albums/5841983919002286753?authkey=CPLrgPSRyumi8gE Fotos del montaje]
+*[http://www.sub-design.co.uk/i3build/ Fotos de montaje de una I3]
+*Montaje virtual eje Y y marco:
+<videoflash type="youtube">Yhsyl0RgbgI|320|240</videoflash>
+* [http://reprap.org/wiki/File:Linux.zip Instrucciones de montaje mecánico, versión binaria para Linux]
+* [http://www.carlos-sanchez.com/Prusa3/ Instrucciones de montaje mecánico, versión online (Mac y Windows)]
+
+== Enlaces ==
+* [https://github.com/josefprusa/Prusa3 Repositorio oficial de la Prusa 3]
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

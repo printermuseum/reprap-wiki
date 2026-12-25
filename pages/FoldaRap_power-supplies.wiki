@@ -1,0 +1,60 @@
+>>Back to '''[[FoldaRap_Build_Manual#Y-motor|Y-motor]]''' or '''[[FoldaRap_Build_Manual#Underplate|Underplate]]''' section
+
+== 120W "led" (FoldaRap 1.1 and 2) ==
+[[File:Folda11vecto.jpg|200px]]
+[[File:Folda2.1_vecto.jpg|200px]]
+
+[[File:120W_ledproject_power_supply.jpg|300px]][[File:FoldaRap_underplate_psu-120w.jpg|300px]][[File:FoldaRap2_underplate_psu-120w.jpg|300px]]
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap_underplate_psu-120w_001.jpg
+FoldaRap2_underplate_psu-120w_01.jpg
+FoldaRap_underplate_psu-120w_01.jpg
+FoldaRap_underplate_psu-120w_02.jpg
+FoldaRap_underplate_psu-120w_002.jpg
+FoldaRap2_underplate_psu-120w_02.jpg
+FoldaRap2_underplate_psu-120w_03.jpg
+FoldaRap2_underplate_psu-120w_04.jpg
+FoldaRap2_underplate_psu-120w_05.jpg
+FoldaRap2_underplate_psu-120w_06.jpg
+FoldaRap2_underplate_psu-120w_07.jpg|Now you can push the hinge against the plate
+FoldaRap2_underplate_psu-120w_08.jpg
+FoldaRap_frame_hinge-inner_locked.jpg
+</gallery>
+
+== Low Profile 120W (FoldaRap 1.1 and 2) ==
+[[File:Folda11vecto.jpg|200px]]
+[[File:Folda2.1_vecto.jpg|200px]]
+
+[[File:FoldaRap2_underplate_psu-120w-flat.jpg|300px]]
+
+The 120W power supply is a generic power supply, but with a low profile (34mm).
+
+*Power supply to male plug : 1 green wire 18WG of 15cm, one end with ferule, the other end just stripped
+*Switch to power supply : 1 red and 1 black wire 18AWG of 15cm, one end with ferule, the other end just stripped
+*Switch to male plug : 1 red wire of 6cm, 1 black of 9cm 18AWG, both ends with ferule
+*board to power supply : 8 cm red/black wires
+
+<gallery perrow=3  widths=400px heights=300px>
+File:Foldarap_120W-psu_01.jpg
+File:Foldarap_120W-psu_02.jpg
+File:Foldarap_120W-psu_03.jpg
+File:Foldarap_120W-psu_wiring.jpg|mine wasn't labelled, but the order is usually Live/Neutral/Ground
+</gallery>
+
+== Low Profile 240W (FoldaRap 1)==
+[[File:Foldarap_NB_409x453.jpg|200px]]
+
+The 240W power supply is a TXH240 [http://www.rs-particuliers.com/WebCatalog/Alimentation_%C3%80_Decoupage_12v_20a_240w-7066316.aspx]. It was replaced by a 120W power supply after we realized the first one was a little overkill (and costly, the 120W is ten times cheaper).
+
+
+*Power supply to male plug : 1 green wire 18WG of 35cm, one end with ferule, the other end just stripped
+*Switch to power supply : 1 red and 1 black wire 18AWG of 35cm, one end with ferule, the other end just stripped
+*board to power supply : 8 cm red/black wires
+
+<videoflash>_tXWGjJq0zM|320|240</videoflash>
+*Bolt the PSU on the plate, with a washer between the psu and the plate
+
+[[File:FoldaRap_psu-board-ymotor.jpg|400px]]
+
+[[Category:Foldable RepRap]]

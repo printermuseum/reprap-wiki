@@ -1,0 +1,115 @@
+{{languages|Sirius}}
+{{Development
+|name = [SIRIUS]
+|status = working
+|image = logoSirius3DPrinter.png
+|description = Impresora 3D con dos extrusores de movimiento independiente.
+|license = [http://creativecommons.org/licenses/by-nc/3.0/ CC BY-NC 3.0]
+|Contributors = Alberto Aragoneses, Francisco Diaz, Javier Fernandez
+|author = Moebyus Machines
+|reprap = Prusa i3
+|url = [http://www.moebyus.com/partes-filamento/completas-es/kit-sirius-montado-y-calibrado-detail SIRIUS en moebyus.com]
+|cadModel = [[File:Marco_SIRIUS_revSEPT2015_DXF.zip]]
+|categories =
+
+{{tag|Clone wars/es}},
+{{tag|Working developments}},
+{{tag|Mendel Variations}},}}
+
+== Presentación ==
+[SIRIUS], nombre en honor a las estrellas binarias de la constelación Canis Maior, es una impresora 3D que cuenta con dos extrusores de movimiento independiente. Inspirada en la Bukobot de [http://www.thingiverse.com/thing:115885 buildrob], [SIRIUS] está desarrollada desde cero para adaptarse a los kits Steel de Moebyus Machines.<br>
+
+El bastidor es el marco [[Steel_MM_Large|Steel MM Large]], que está dimensionado para albergar una cama de impresión de 20x30 cm, además de espacio extra para "aparcar" los extrusores.
+
+La gran novedad de [SIRIUS] es la calidad de las piezas, al trabajar con extrusores independientes no tenemos que preocuparnos por los residuos de filamento que  dejan en la pieza las de doble extrusor clásicas. Esto hace que las piezas queden total mente limpias.<br>
+
+Se ha rediseñado el eje X para darle mayor estabilidad al extrusor, se han cambiado las varillas lisas de la posición original en una Prusa I3 a una más parecida de la Prusa I2, con ello se logra eliminar el pandeo por el peso de dos extrusores y se permite montar extrusores directos de tipo Makerbot.<br>
+
+El movimiento del eje Z se hace con dos husillos tipo ACME.<br>
+
+Para hacer posible el movimiento independiente de los extrusores, hemos elegido la placa RUMBA, que dispone de 6 drivers.<br>
+
+Otra gran novedad es la posibilidad de hacer trabajos en duplicación, que permite hacer dos piezas iguales a la vez, cada una con un extrusor. Para ciertos trabajos es como si dispusiéramos de dos impresoras.<br>
+
+<gallery>
+Image:Sirius3DPrinter1.jpg
+Image:Sirius3DPrinter2.jpg
+Image:Sirius3DPrinter3.jpg
+Image:Sirius3DPrinter4.jpg
+</gallery>
+
+
+<videoflash type="youtube">W007wKPFIQI</videoflash>
+<videoflash type="youtube">5UVdtDRGXwk</videoflash>
+<videoflash type="youtube">_c5eUprRa0c</videoflash>
+<videoflash type="youtube">g4GI_kQLQpc</videoflash>
+
+== Características principales ==
+
+* Doble extrusor directo independiente con limpiadores de boquilla 
+* Marco Steel MM Large
+* Dimensiones máximas de impresión: 300x200x200mm
+* Cama caliente
+* Husillos tipo ACME en el eje Z
+* Electrónica RUMBA
+* Extrusores directos MK9
+
+== Mejoras ==
+
+A parte del rediseño general del marco, hemos realizado las siguientes mejoras principales:
+
+{| class="wikitable sortable" 
+! Nombre
+| Descripción 
+| Imagen 
+
+|- 
+| X-top
+| Hemos rediseñado el equivalente a las piezas "z-axis-top", rebajandolas para evitar que el motor del eje x choque contra las mismas en su posición más alta.
+| [[File:?¿.png|100px]]
+
+|- 
+| Interruptor
+| Inclusión en la pieza equivalente del marco a la "z-axis-top-right" de un hueco para poder instalar un interruptor.
+| [[File:?¿.png|100px]]
+
+|- 
+| Ajuste de tolerancias
+| Revisión general del las piezas para el corte laser para optimizar su encaje y garantizar dimensiones y geometrías.
+| [[File:?¿.png|100px]]
+
+|- 
+| Tornillería M4 en lugar de M3
+| Modificación de agujeros de tornillos para montaje a M4. Aportan mayor robustez y facilidad de montaje.
+| [[File:?¿.png|100px]]
+
+|- 
+| Anclajes varios
+| Inclusión de orificios para la instalación de electrónicas (varias), fuente de alimentación y relé.
+| [[File:?¿.png|100px]]
+
+|}
+
+== Firmware ==
+No sin esfuerzo (sobre todo para la función de duplicación) hemos conseguido una versión estable del firmware para la electrónica RUMBA. Mantenemos actualizada [https://github.com/Moebyus/Sirius/releases/tag/Firmware la última versión en nuestro GitHub].
+
+== Piezas Impresas ==
+Las versiones actualizadas de las piezas impresas también las tenemos en la [https://github.com/Moebyus/Sirius/releases/tag/Piezas1.0 sección correspondiente del GitHub de Moebyus].
+
+== Planos del marco o bastidor ==
+Piezas del marco de [SIRIUS]: <br>
+[[File:Marco SIRIUS revSEPT201 JPG.jpeg|200px]] <br>
+[[File:Marco SIRIUS revSEPT2015.pdf]] <br>
+[[File:Marco_SIRIUS_revSEPT2015_DXF.zip]]
+
+
+
+== Donde comprar ==
+* [http://www.moebyus.com Moebyus Machines ] Kit Prusa i3, Kit P3SteelMM, impresoras montadas y calibradas, talleres de montaje, ABS y PLA, diseño de piezas y prototipado, impresión bajo demanda, repuestos, etc. Recogida gratis en nuestra tienda física junto a Plaza de Castilla.
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}

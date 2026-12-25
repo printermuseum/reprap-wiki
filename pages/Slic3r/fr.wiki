@@ -1,0 +1,37 @@
+{{Languages|Slic3r}}
+
+{{Development
+|status = Working
+|image = Slic3r_screenshot.png
+|description = Convertisseur STL-to-GCODE 
+|license = AGPLv3
+|author = Sound
+|categories = {{tag|Software/fr}}
+|url = [http://slic3r.org slic3r.org]
+}}
+
+==Introduction==
+
+Slic3r est un logiciel permettant de convertir un fichier ''.STL'' (ou .amf ou .obj) en ''.Gcode'' interprétable par le firmware d'une RepRap. Voici ses différents caractéristiques :
+
+* '''Rapide'''
+* Facilement paramétrable
+* Utilisable via l'interface graphique ou par ligne de commande
+* Ouvert au développement (hébergé sur Github pour les propositions de modifications, rapport de bug, questions, et toutes contributions)
+* Installation facile ('''pas de dépendance nécessaire''')
+
+==Disponibilité==
+
+Slic3r est disponible en version pré-compilé pour [http://dl.slic3r.org/mac/ MacOS X], [http://dl.slic3r.org/win/ Windows] et [http://dl.slic3r.org/linux/ Linux].
+
+Il est possible de le ''git clone'' et de rester à jour gràce à un simple script qui met à jour et installe les dépendances via CPAN.
+
+Pour plus d'information [http://slic3r.org/ http://slic3r.org/]
+
+Le manuel utilisateur au format PDF, traduit en francais est disponible [https://github.com/llegoff/Slic3r-Manual-FR/raw/master/Slic3r-Manual-FR.pdf ici] et les sources [http://github.com/llegoff/Slic3r-Manual-FR la]
+==Détail technique==
+
+Slic3r est écrit en Perl! Jetez un coup d'oeil sur le code source ;)
+
+le guide en français
+ https://github.com/llegoff/Slic3r-Manual-FR/raw/master/Slic3r-Manual-FR.pdf

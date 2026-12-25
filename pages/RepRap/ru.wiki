@@ -1,0 +1,68 @@
+{{Languages|RepRap}}
+----
+{{Portal Header RU}}
+
+__NOTOC__
+<div style="border: solid 1px #aaaaaa;">
+<h1 style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Добро пожаловать на <span style="color:#005288;">RepRap.org</span></h1>
+<div style="padding:10px 10px 10px;">
+{{#ev:youtube|XxJgZnhq7I4|480x360|right|TEDxEWB Talk: Adrian Bowyer at Imperial College, London, introduces RepRap}}
+{{#ev:vimeo|5202148|480x360|right}}
+<font size="+2">'''RepRap'''</font> это первое достижение человечества в создании [https://ru.wikipedia.org/wiki/Самовоспроизводящиеся_машины| самовоспроизводящихся производственных машин]. 
+
+'''RepRap''' представляет собой [https://ru.wikipedia.org/wiki/Свободное_программное_обеспечение| бесплатный] [https://ru.wikipedia.org/wiki/3D-принтер|настольный 3D принтер], способный печатать пластиковые объекты. Поскольку многие детали RepRap изготовлены из пластика, и RepRap может печатать эти детали, RepRap способен самовоспроизводиться, изготавливая набор из себя - комплект, который каждый может собрать при наличии времени и материалов. Это также означает, что, если у вас есть RepRap, вы можете напечатать [[Printable_part_sources|много полезных вещей]], и вы можете [[Media:Three_mendels_parent_children.jpg|напечатать другой RepRap]] для [[Loaner Program|друга]]...
+
+'''RepRap - это создание самовоспроизводящихся машин''' и их бесплатное использование на благо всех. Для этого мы используем 3D-печать, но если у вас есть другие технологии, которые могут копировать себя и которые можно сделать свободно доступными для всех, то это место и для вас.
+
+'''Reprap.org - это проект сообщества''' - это означает, что вы можете редактировать большинство страниц на этом сайте или, что еще лучше, создавать свои собственные страницы. На портале [[community portal/ru|сообщества]] и на страницах [[Development|новых разработок]] есть больше информации о том, как принять участие. Используйте ссылки ниже и слева, чтобы изучить содержимое сайта. Вы найдете контент, [[Translations|переведенный на другие языки]].
+
+'''RepRap''' был первым из недорогих 3D-принтеров, а проект RepRap положил начало революции 3D-принтеров с открытым исходным кодом. Он стал наиболее широко используемым 3D-принтером среди глобальных членов [[wikipedia: Maker_culture | сообщества изобретателей]].
+
+'''RepRap''' был признан [https://3dprint.com/192706/10-significant-things-results/the_most_significant_3D-printed_object| самым значимым 3D-печатным объектом] в 2017 году. Таким образом люди считают, что самое значимое, что вы можете напечатать на 3D-принтере, - это другой 3D-принтер, что является главной причиной проекта RepRap. Также в 2017 году создатель RepRap [[User:Adrianbowyer|Адриан Бойер]] был удостоен награды [https://3dprintingindustry.com/news/dr-adrian-bowyer-receive-outstanding-contribution-3d-printing-award-107673/Outstanding_Contribution_to_3D_Printing_Award| «За выдающийся вклад в 3D печать»] индустрии 3D-печати и был включен в [https://tctawards.com/hall-of-fame/3D_Printing_Hall_of_Fame| Зал славы 3D-печати].
+
+'''Развитие RepRap''' на июнь 2017 года), хорошо представлено моделями [[Snappy | RepRap Snappy]], [[Dollo | RepRap Dollo]] и [[Generation_7_Electronics | RepRap Generation 7 Electronics]]. Под современным уровнем техники мы подразумеваем лучшие саморепликаторы. Это могут быть не самые технически продвинутые 3D-принтеры, но, возможно, любой саморепликатор, по сути, более продвинут, чем все, что таковым не является.
+
+----
+Опрос: Принтеры какой марки/производителя вы используете?
+
+{| width="442" align="center"
+| [[File:3D-printing-user-chart.png|center]]
+|-
+| <small>Источник: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion ''Statistical Studies of Peer Production''].</small>
+|}
+
+
+<center style="font-weight:bold;size=+5px">[[About/ru | О проекте]]   |   [[Development/ru | Разработка]]   |   [[Community portal/ru| Сообщество]]   |   [[RepRap Machines/ru| RepRap-машины]]   |   [[Resources/ru | Ресурсы]]   |   [[Policy/ru | Политика]]</center>
+</div>
+</div>
+
+
+[[Image:builder.jpg|800px|frameless|center]]
+
+
+
+<center>
+'''Если вы хотите [[Build A RepRap/ru | собрать RepRap, нажмите здесь]] для получения подробной информации о некоторых из наиболее популярных конструкций. В конце также есть раздел для наших старых машин, чтобы вы могли увидеть, как развивались конструкции.'''
+Примечание: значительная часть документации находится в [[Build A RepRap| англоязычном разделе RepRap.org]] и вы можете [[Translations| '''помочь проекту с ее переводом''']] на другие языки.
+</center>
+<br clear="all">
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Недавние изменения Wiki</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+
+{{#widget:Feed
+|feedurl=https://www.reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=10
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[Category:Community/ru| ]]
+[[Category:Community| ]]
+[[Category:Categories/ru| ]]
+[[Category:Categories| ]]

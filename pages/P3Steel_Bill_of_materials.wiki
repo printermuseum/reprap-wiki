@@ -1,0 +1,145 @@
+<center>[[P3Steel_Bill_of_materials|English]] • [[P3Steel_Bill_of_materials/es|Español]] • [[P3Steel_Bill_of_materials/it|Italiano]]</center>
+----
+<center>[[P3Steel|Introduction]] | [[P3Steel Bill of materials|Bill of materials]] | [[P3Steel Proteins|Proteins]] | [[P3Steel Vitamins|Vitamins]] | [[P3Steel Steel Frame Parts Painting|Painting the steel frame parts]] | [[P3Steel main steel frame assembly|Main steel frame assembly]] | [[P3Steel Y axis assembly|Y-axis assembly]] | [[P3Steel X axis assembly|X-axis assembly]] | [[P3Steel Connecting X axis and Z axis|Connecting X-axis and Z-axis]] | [[P3Steel Motor assembly|Motor assembly]] | [[P3Steel X and Y axis motions|X and Y-axis motions]] | [[P3Steel Heated bed assembly|Heated bed assembly]] | [[P3Steel Extruder assembly|Extruder assembly]] | [[P3Steel Electronics and wiring|Electronics and wiring]] | [[P3Steel Extras|Extras]]</center>
+----
+
+= [http://www.reprap.org/wiki/P3Steel_Proteins Proteins] =
+The P3Steel requires a considerably smaller subset of printed parts compared to the Prusa i3:
+{| class="wikitable" 
+|- align="center"
+! Part !! Quantity
+|- align="center"
+! Endstop Holders (*1)
+| 3
+|- align="center"
+! X-Axis Motor end
+| 1
+|- align="center"
+! X-Axis idler end
+| 1
+|- align="center"
+! X carriage
+| 1
+|- align="center"
+! Y belt holder
+| 1
+|- align="center"
+! Extruder (*2)
+| 1
+|}
+
+(*1): These may be all identical or different for each of the X, Y and Z-axis.
+
+(*2): Made of several plastic parts that depend on the chosen extruder model.
+
+See the [[P3Steel Proteins]] page for the recommended printed part designs.
+
+= Vitamins =
+
+In RepRap jargon, a vitamin (also called an "imported part" or "non-printed part") is anything that you need to make a RepRap, which a RepRap cannot itself make. See the [[P3Steel Vitamins]] page for details.
+
+==Electronics==
+
+{| class="wikitable" 
+|- align="center"
+! Part !! Quantity !! Unit price !!Total cost
+|- align="center"
+| Arduino Mega 2560 board (or compatible)
+| 1
+| --
+| --
+|- align="center"
+| RAMPS 1.4 board
+| 1
+| --
+| --
+|- align="center"
+| Stepper motor drivers.
+| 4
+| --
+| --
+|- align="center"
+| Endstops.
+| 3
+| --
+| --
+|- align="center"
+| [[RepRapDiscount_Smart_Controller|LCD Controller]]
+| 1(Recommended)
+| --
+| --
+|- align="center"
+| [[Choosing_a_Power_Supply_for_your_RepRap|Power supply]]
+| 1
+| --
+| --
+|}
+
+See the [[P3Steel Electronics and wiring]] page for details.
+
+==Mechanical Parts==
+
+{| class="wikitable" 
+|- align="center"
+! Part !! Quantity !! Unit price !!Total cost
+|- align="center"
+! LM8UU Linear bearings
+| 11
+| --
+| --
+|- align="center"
+! 608zz Axial bearings
+| 2
+| --
+| --
+|- align="center"
+! Other axial bearings (pending)
+| --
+| --
+| --
+|- align="center"
+! GT2 Pulleys
+| 2
+| --
+| --
+|- align="center"
+! GT2 Belt, 6mm
+| 2m
+| --
+| --
+|- align="center"
+! Flexible coupling 5mm to 5mm
+| 2
+| --
+| --
+|- align="center"
+! NEMA 17 Stepper motors
+| 5
+| --
+| --
+|}
+
+==Rods==
+
+=== Threaded rods ===
+
+Only 2 M5 threaded rods are needed:
+
+* 2x Threaded rod M5x295 mm
+
+=== Smooth rods ===
+
+6 Stainless steel 8mm smooth rods (optionally chromed) are needed of the following sizes:
+* 2x Ø8x375 mm for the X-Axis. (385mm for version 2.5)
+* 2x Ø8x341 mm for the Y-Axis (350mm for versions 2.01 and 2.5 of the frame).
+* 2x Ø8x320 mm for the Z-Axis. (330mm for version 2.5)
+
+==Screws, nuts and washers==
+
+The entire steel structure is assembled with approximately 40 x 12mm M3 hex screws and the corresponding M3  [https://en.wikipedia.org/wiki/Nyloc_nut nyloc] nuts.
+
+A few more M3 hex screws are required for the steppers, 2 x M5 nuts are required for the Z-axis threaded rods and some more screws, nuts and washers of various sizes are required depending on the choice of extruder, X motor mount, X and Y idlers and endstops.
+
+See the [[P3Steel Vitamins]] page for a more detailed list of screws, nuts and washers needed to assemble a P3Steel.
+
+[[Category:P3Steel]]

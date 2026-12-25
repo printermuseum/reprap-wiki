@@ -1,0 +1,48 @@
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?37 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?37,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+==Meetings==
+===FabLocker===
+[http://fablocker.org/ Fablocker], Winstom-Salem's hackerspace, has open house hours beginning every Monday and Thursday at 6:30pm.
+
+===Hackerspace Charlotte===
+[http://www.hackerspacecharlotte.org/ Hackerspace Charlotte] holds OpenBuild nights Wednesdays at 7:00pm.
+
+===SplatSpace===
+[http://splatspace.org/ SplatSpace], the Durham hackerspace, has open meetings every Tuesday beginning at 7:00pm. The [http://wiki.splatspace.org/index.php/Personal_Fabrication_Group SplatSpace Personal Fabrication Group]. This group meets after the open meetings and have monthly meetups.  Please follow the link for schedule.
+
+==Loaner Program==
+We have 2 [[Geared_Nema17_Extruder|Wade's Extruder]] 
+
+We have 2 [[Prinstruder 2]] (worm gear block, and idler only) 
+
+Will Ship these extruder for free to any person who already has their Cartesian bot assembled.
+
+==Neighboring RepRap User Groups==
+* [http://757labs.org/ 757 Labs], the Hampton Roads, VA hackerspace.
+*[[Map]]
+
+==Related Local Organizations==
+* [http://www.fablabscarolinas.org/ FabLabs Carolinas]
+* [http://techshoprdu.com/ TechShop RDU]
+
+==Members==
+*[[User:Thav|Thav (Tony)]] - Raleigh
+*[[User:Spacexula|Spacexula (Neil)]] - Winston Salem
+*[[User:Cov]] - Durham
+*[[User:Neophiliac|Neophiliac (Geoff)]] - Durham
+
+[[Category:US RUG]]
+[[Category:Loaner Program]]

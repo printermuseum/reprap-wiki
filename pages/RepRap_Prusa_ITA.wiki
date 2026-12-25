@@ -1,0 +1,364 @@
+page made by [http://www.kentstrapper.blogspot.com Kent's Strapper]
+
+== Che cos'è una RepRap Prusa ==
+
+
+[[File:Prusa knt.jpg|800px|thumb|center|Prusa Mendel by Kent's Strapper]]
+
+La RepRap Prusa è una stampante tridimensionale Affrordable ovvero facile da realizzare ed ad un prezzo modesto,
+è una variante della Mendel, da cui differisce esclusivamente per le dimensioni e per la facilità di reperibilità dei componenti.
+
+
+'''Dimensioni:'''
+
+*Altezza 684 mm
+*Largezza laterale 370mm
+*Larghezza base 294mm
+
+'''Come funziona?'''
+
+La stampante si fonda su due triangoli equilateri di 370mm con altezza di 684 mm che sono collegati assieme tramite 4 barre di 294mm.
+Il piatto di stampa è di 225mm x225mm, realizzato in legno, si muove orizzontalmente su due barre di 406mm grazie un motore passo passo, che costituisce l'asse Y, tramite una cinghia dentata di 1380mmx5mm.
+L'estrusore si muove orizzontalmente su due barre di 495mm grazie ad un carrello mosso da un motore passo-passo che costituisce l'asse X tramite una cinghia dentata di 840mmx5mm.
+L'asse Z si muove verticalmente su due barre di 350mm grazie ad un motore passo passo.
+
+
+'''Estrusore e funzione:'''
+
+
+L'estrusore è una parte importantissima della Prusa, si compone di 4 parti principali:
+
+*resistenza in filo di nichrome
+*termistore
+*motore passo passo
+*ugello
+
+La resistenza riscalda l'ugello ad una temperatura massima di 300 gradi: tale temperatura viene misurata dal termistore che la "comunica" alla scheda. Quando la temperatura rilevata è quella impostata dal computer la scheda avvia il motore che spinge il filamento nell'ugello riscaldato, così da provocare la fuoriuscita del filamento fuso che è il componente dell'oggetto stampato.
+
+'''Elettronica:'''
+Al momento per l'elettronica si hanno le seguenti possibilità
+
+*Generation 6:
+*Generation 3
+*Ramps
+*Sanguinololu
+*Generation 7
+
+'''Stampa:'''
+La stampante realizza oggetti di dimensione massima 200 mm di larghezza per 160 mm di altezza; il tempo impiegato varia a seconda della velocità che si imposta via software.
+Tramite la coordinazione dei 4 motori passo passo che assicurano una grande precisione, si ha una resa tidimensinale ottima soprattutto combinata ad un programma CAD.
+
+
+'''Conclusioni:'''
+Per concludere Prusa è una stampante che permette un facile utilizzo e un immediato avvicinamento all'esperienza della stampa tridimensionale, inoltre essendo facilmente montabile e smontabile può essere soggetta a modifiche e miglioramenti strutturali.
+
+
+ecco alcuni video con esempio d'uso
+{{#ev:youtube|Y-pDYDnHYaQ}}
+{{#ev:youtube|BGTcKDJwXSc}}
+
+
+=== Dove acquistare i componenti ===
+I componenti necessari per l'assemblaggio possono essere acquistati qui:
+*[http://www.kentstrapper.com/shop/ Kent's Strapper Shop]
+*[http://www.ac123dc.com/negozio/ ac123dc Shop ]
+
+
+----
+
+Ora passiamo alla lista delle parti necessarie alla realizzazione
+
+Le parti si dividono in quelle stampabili o realizzabili con un CNC
+
+=== Parti da stampare ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" | Description
+! scope="col" | Type
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Diagram
+|-
+| 2 || coupling || RP || || [[File:Pm-coupler.jpg|50px]]
+|-
+| 3 || endstop-holder || RP || ||
+|-
+| 1 || x-carriage || RP || || [[File:Pm-x-cariage.jpg|50px]]
+|-
+| 1 || x-end-idler || RP || || [[File:Pm-x-idler.jpg|50px]]
+|-
+| 1 || x-end-motor || RP || || [[File:Pm-x-motor.jpg|50px]]
+|-
+| 1 || y-motor-bracket || RP || || [[File:Pm-y-motor-bracket.jpg|50px]]
+|-
+| 2 || z-motor-mount || RP || || [[File:Pm-z-motor.jpg|50px]]
+|-
+| 4 || belt-clamp || RP || || [[File:Pm-belt-clamp.jpg|50px]]
+|-
+| 8 || bar-clamp || RP || || [[File:Pm-bar-clamp.jpg|50px]]
+|-
+| 2 || rod-clamp || RP || || [[File:Pm-rod-clamp.jpg|50px]]
+|-
+| 2 || pulley || RP || || [[File:Pm-pulley.jpg|50px]]
+|-
+| 6|| frame-vertex || RP || || [[File:Pm-frame-vertex-footless.jpg|50px]]
+|-
+| 12 || pla-bushing || RP-PLA || check your build file, the file makes either 4 or 12 || [[File:Pm-bushings.jpg|50px]]
+|}
+ 
+
+
+I disegni possono essere scaricati liberamente qui [http://github.com/prusajr/PrusaMendel] in formato STL
+
+
+----
+
+== '''Parti da comprare''' ==
+
+Le parti invece che necessariamente dovete comprare - la cui lista ho tradotto in italiano - le trovate sul mio blog [http://kentstrapper.blogspot.com/2011/02/ecco-la-lista-della-spesa-xdxd.html[qui]]
+segnalo inoltre questo sito per una presentazione sul montaggio:
+http://forums.bit-tech.net/showthread.php?t=191747
+ricordo inoltre che per il montaggio sono presenti su questo sito video in inglese-vedere sezione build prusa-
+-Lista in traduzione, la trovate in italiano sul mio blog-
+{| class="wikitable sortable" border="1"
+|+Required
+|-
+! scope="col" | Quantità
+! scope="col" | Descrizione
+! scope="col" | Type
+! scope="col" class="unsortable" | Commenti
+|-
+| 83 || M8 dadi|| Fastener || Buy a 100-pack to be on the safe side.
+|-
+| 93 || M8 rondelle || Fastener || Buy a 100-pack to be on the safe side.
+|-
+| 6 || M8×30 mudguard / fender washers || Fastener ||
+|-
+| 2 || M4×20 bolt || Fastener ||
+|-
+| 2 || M4 nut || Fastener ||
+|-
+| 2 || M4 washer || Fastener ||
+|-
+| 22 || M3×10 bolt || Fastener ||
+|-
+| 16 || M3×25 bolt || Fastener ||
+|-
+| 4 || M3×40 bolt || Fastener ||
+|-
+| 70 || M3 washer || Fastener ||
+|-
+| 40 || M3 nut || Fastener || 8 optionally locknut / stop nut / nyloc
+|-
+| 2 || M3 grub screw / set screw || Fastener ||
+|-
+| 3 || 608 roller skate / inline skate / skateboard bearing || Bearings ||
+|-
+| 4 || ballpoint pen springs || Spring ||
+|-
+| 6 || M8×370mm || Threaded rod || 3 per side
+|-
+| 4 || M8×294mm || Threaded rod || front / rear
+|-
+| 3 || M8×440mm || Threaded rod || top / bottom
+|-
+| 2 || M8×210mm || Threaded rod || Z-leadscrew
+|-
+| 1 || M8×50mm || Threaded rod || or bolt for X idler
+|-
+| 2 || 8mm×495mm || Smooth rod || X-bar
+|-
+| 2 || 8mm×406mm || Smooth rod || Y-bar
+|-
+| 2 || 8mm×350mm || Smooth rod || Z-bar
+|-
+| 1 || 225mm×225mm print top plate || Thick Sheet ||
+|-
+| 1 || 140mm×225mm print bottom plate || Thick Sheet ||
+|-
+| 1 || 840mm×5mm T5 pitch timing belt || Belt ||
+|-
+| 1 || 1380mm×5mm T5 pitch timing belt || Belt ||
+|-
+| 5 || NEMA 17 bipolar stepper motor || Stepper ||
+|-
+| 50 || small cable binder / ziptie || Misc ||
+|-
+| 1 || [[Wade's Geared Extruder]] || || or any other compatible extruder
+|-
+| 1 || Electronics + endstops || || this can be [[RAMPS]], [[Pololu Electronics]], [[Generation 6 Electronics|Gen6]], [[Generation 3 Electronics|Gen3]], or anything else compatible
+|}
+
+
+----
+
+== '''MONTAGGIO:''' ==
+
+La RepRap Prusa è composta da due "triangoli equilateri che costituiscono le basi di appoggio laterali, è perciò necessario realizzarne due
+le instuzioni prevedono l'utilizzo di fram vertex senza piede
+
+'''''Montare il triangolo-l'operazione va svolta due volte in quanto si necessitano di 2 trinagoli-'''''
+
+
+Parti necessarie
+
+* 3 RP frame vertex (non-footed)
+[[File:pm-frame-vertex-footless.jpg|frameless|borderless|]]
+* 1 RP bar clamp
+[[File:pm-bar-clamp.jpg|frameless|borderless|]]
+* 3 x 370mm barra filettata da 8 mm
+* 14 dadi da 8 mm
+* 14 rondelle normali da 8 mm
+ 
+Video Istruzioni:
+
+{{#ev:youtube|3AKHa6Qx2MI}}
+
+[[File:Prusa triangolo.jpg|200px|thumb|left|immagine realizzazione]]
+
+
+
+
+
+----
+
+== '''Montare le barre frontali porta motore Y''' ==
+
+
+'''Parti necessarie'''
+* i 2 triangoli assemblati
+* 2 RP bar clamps
+[[File:pm-bar-clamp.jpg|frameless|borderless|]]
+* 1 RP y motor bracket
+[[File:pm-y-motor-bracket.jpg|frameless|borderless|]]
+* 18  dadi da 8mm
+* 20 rondelle normali da 8mm
+* 2 rondelle maggiorate da 8mm
+* 1 608 cuscinetto a sfera
+* 2 barre filettate da 294mm
+ 
+Video istruzioni
+{{#ev:youtube|fUohtLHwAOM}}
+
+per un montaggio visivo seguite queste due immagini
+[[File:front-rods-bare.png|center]]
+
+[[File:front-rods.png|center]]
+
+----
+
+
+
+== Montare le ultime barre frontali  ==
+
+Le due barre sono utilizzate per collegare i due frame vertex dei triangoli
+
+
+
+'''Parti Necessarie'''
+* 2 trinagoli precedentemente assemblati
+* 2 RP bar clamps
+[[File:pm-bar-clamp.jpg|frameless|borderless|]]
+* 14 dadi da 8mm
+* 14 rondelle da 8 mm
+* 2 rondelle maggiorate da 8mm
+* 1 cuscinetto a sfera 608
+* 2  barre filettate da 294mm
+
+'''Videoistruzioni'''
+{{#ev:youtube|evUcBIiyCS4}}
+
+
+Per un montaggio visivo:
+[[File:rear-rods-bare.png|center]]
+
+collegamento con i frame vertex:
+[[File:rear-rods.png|center]]
+
+=== Montaggio vertice dell'asse Z ===
+
+In questa fase si collegano i vertici del triangolo e si montano i supporti per l'asse Z
+
+'''Parti Richieste'''
+* 2 triangoli precedentemente assemblati
+* 2 RP z motor mounts
+[[File:pm-z-motor.jpg|frameless|borderless|]]
+* 12 dadi da 8mm
+* 16 rondelle da 8mm
+* 2   barre filettate da 440mm
+
+'''Videoistruzioni'''
+{{#ev:youtube|0FjQgkjNQ5I}}
+
+per il montaggio visivo si seguano queste immagini
+
+
+'''1'''
+[[File:top-step1.png|center]]
+
+
+'''2'''
+[[File:top-step3.png|center]]
+
+alla fine tutto dovrebbe essere come in questa immagine:
+[[File:top.png|center]]
+
+===Assemblare il supporto dell'asse  Z part 1 ===
+
+
+
+in questa parte si monterà il supporto su cui andranno le barre lisce che su cui si muoverà l'asse Z
+
+
+'''Parti necessarie'''
+* 2 RP bar clamps
+[[File:pm-bar-clamp.jpg|frameless|borderless|]]
+* 4 dadi da 8mm
+* 4 rondelle da 8mm
+* 1 barra filettata da 440
+
+
+'''Videoistruzioni'''
+{{#ev:youtube|bx8OCjpwhfo}}
+
+per un montaggio visivo si segua l'immagine seguente
+ [[File:bottom-rod.png|center]]
+
+=== Assemblare l'asse Y part 1===
+
+in questa parte si montano le assi su cui si muoverà l'asse y  e si alloggerà  il piano su cui poggerà il letto
+
+'''Parti Richieste'''
+
+* 4 PLA bushings
+[[File:pm-bushings.jpg|frameless|borderless|]]
+* 1 225x140mm supporto letto in legno
+* 2 barre filettate da 406mm
+* 1 NEMA 17 stepper motor-o stepper qualsiasi
+* 1 driver per motore per muovere la cinghia-lo potete anche trovare in formato stl nell'elenco in cima-
+
+'''Video istruzioni'''
+{{#ev:youtube|8Fy3XJ6t8bo}}
+
+
+per un montaggio visivo seguire queste immagini:
+
+in questa si vedono le proporzioni  e le distanze richieste sul piano:
+[[File:y-rods.png|center]]
+
+in questa si vede il piano di legno assemblato:
+[[File:y-plate.png|center]]
+
+
+=== Assemblare l'asse Y part 2===
+* 2 belt clamps
+[[File:pm-belt-clamp.jpg|frameless|borderless|]]
+* 1  cinghia da 840mmx5mm
+*4 viti mm 3
+
+'''video istruzioni'''
+{{#ev:youtube|flwv1vnk7Z4}}
+
+
+
+[[Category:RepRap machines/it]]

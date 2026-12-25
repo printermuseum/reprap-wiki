@@ -1,0 +1,57 @@
+{{Development
+|status = concept
+|name = Fully Printable Reprap
+|description = A Reprap With the Ability to produce a majority of it's own parts
+|license = [[GPL]]
+|author = MLaga97
+|categories = [[:Category:Development]]
+}}
+
+=Introduction=
+The fully reprappable reprap is the future of the reprap. It was designed in such a way that it could evolve, grow, and reproduce. It has many iterations ranging from miniature "cupcakeable" unit with a build area of 50mm*100mm devices to "super units" with a build area of 500mm*1000mm and in fact most units can create units that is even larger than themselves! It was designed as a type of reprapable repstrap, but evolved into a new type of reprap.
+
+=Advantages=
+*Uses a bowden extruder, allowing plastic support structure to be used.
+*Can use etch resist pen to make it's own circuit boards.
+*Can easily be printed by cupcake, Mendel, Huxley, or Darwin.
+*Every single part is at least partially made by the FPR including the device itself,the printhead(don't break your neck looking for a metal tip either,it is made of aerogel placed in a repraped mold to set),electronics,and eventually even the motors.
+
+=To-Do=
+Make Pic's and STL's of version 2 
+
+=Working Notes.=
+''Everything below this point is working notes.''
+
+=Parts=
+
+=Downloads=
+*[[Image:uploaded_files_example.zip]]
+*[[Image:even_more_example_files.zip]]
+*[[Image:example_part.stl]]
+*[[Image:other_example_part.stl]]
+
+=Versions=
+
+==Version 2 (Current Version)==
+
+===Changes===
+*3 bottom parts merged into 1 part
+*3 side parts merged into 1
+*Modular build platform introduced
+*Rails removed from design (having the platform slide through side block and in rails is redundant) 
+
+==Version 1==
+
+===Problems===
+*Retainer (Top part) larger than build area, and so had to be printed in two parts
+*Sides are printed in three parts rather than 1 part
+
+<gallery>
+Image:Printable Reprap Side.png|front view
+Image:Printable Reprap Front.png|side view
+Image:Printable Reprap.png
+</gallery>
+
+== Further reading ==
+
+* Is it possible to fabricate actuators? See [[Actuator Fabrication]] and RepRap forums: [http://forums.reprap.org/read.php?1,37085 "95% reprappable repraps"].

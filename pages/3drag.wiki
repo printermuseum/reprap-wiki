@@ -1,0 +1,1687 @@
+{{Development
+|name = 3Drag printer
+|status = active
+|image = 3D Printer1.jpg
+|description = Release Version 1.0
+|author = Boris Landoni
+|categories = {{tag|Prusa Mendel}} {{tag|Mendel}} {{tag|RepRap machines}} {{tag|Cartesian-Z-head}}
+|cadModel = 
+|reprap=Mendel
+|url = http://www.open-electronics.org/3drag-the-open-electronics-way-to-reprap/
+}}
+We can finally release our mechanical interpretation of a RepRap.
+The electronics([[3Drag_controller]]) are fully compatible with the firmware and software from RepRap world. This will allow you to upgrade your printer with the new firmware and software solutions that gradually people will be able to create to make 3D printing easier and more intuitive.
+
+The [[Marlin]] firmware is provided configured to reflect: the mechanical characteristics of the belts, the position and the direction of rotation of the motors and the connection type of the of Home (0,0,0) positions detection microswitches. Using Arduino IDE, or Visual Studio for later versions, you can reprogram the board with all the simplicity of a single click of the mouse.
+
+[[Marlin]], moreover, can be reconfigured in a simple manner by intervening in the source file “Configuration.h” which contains all the functional parameters and mechanics characteristics. To make the printing and adjustment simpler and more repeatable we have combined the microswitch a series of screws which allow fine adjustment of each zero position. This is not an automatic adjustment, but once you have adjusted the screws in the correct way, you will have a steady and reliable positioning.
+
+This printer kit was also marketed by Velleman as the K8200.
+
+==Specifications==
+
+{| class="wikitable"
+|- style="background-color:#999999;"
+! colspan="3" style="text-align:center;" | 3Drag
+|-
+| Manufacturer
+| colspan="2" style="text-align:center;" | [http://www.futurashop.it Futura Elettronica] /[http://www.open-electronics.org OpenElectronics]
+|-
+| Model
+| colspan="2" style="text-align:center;" | Mendel
+|-
+| Technology
+| colspan="2" style="text-align:center;"  | FFF (Fused Filament Fabrication)/Thermoplastic extrusion
+|-
+| Annual Service Cost|
+| colspan="2" style="text-align:center;" | Occasional oiling = &euro;5.
+|-
+| Size ||600 mm (W) x 430 mm (D) x 590 mm (H)||23” (W) x 16” (D) x 23” (H)
+|-
+| Weight ||9.0 kg||19.84lbs
+|-
+| Build Envelope||200 mm (W) x 200 mm (D) x 200 mm (H)||8” (W) x 8” (D) x 8” (H)
+|-
+| Materials||[[PLA]], [[ABS]] & more. Uses ø 3 mm filament.|| [[PLA]], [[ABS]] & more. Uses ø 1/8” filament.
+|-
+| Nominal Speed||colspan="2" style="text-align:center;" |120mm/sec
+|-
+| Max Speed||colspan="2" style="text-align:center;" |200 mm/s (depending on the object to be printed)
+|-
+| Accuracy||Diameter of nozzle 0.5 mm, - X e Y: 0,015 mm - Z: 0,39 µ||Diameter of nozzle 0.020”, - X e Y: 0,00059" - Z: 0,39 µ
+|-
+| Linear ball bearings||8 and 10 mm||0,31" and 0,39"
+|-
+| Power supply:||colspan="2" style="text-align:center;" |15 V / 3 A max
+|-
+| Comunication||colspan="2" style="text-align:center;" |FTDI USB 2.0 to Serial
+|-
+| Movement||colspan="2" style="text-align:center;" |4 NEMA 17 stepper motors
+|-
+|}
+
+==Where to buy==
+
+You can find the printer in our [http://store.open-electronics.org/3D/Printer/3Drag%203D%20printer%20KIT STORE]
+
+Complete kit and parts available here [https://twelvepro.com/index.php?route=product/product&path=59&product_id=64 STORE US]
+
+More info on our [http://www.open-electronics.org/tag/3drag/ BLOG]
+
+==Photo==
+
+<gallery>
+Image:3D Printer4.jpg
+Image:3D Printer3 featured.jpg
+Image:3D Printer2.jpg
+Image:3D Printer3 featured2.jpg
+Image:3D Printer5.jpg
+Image:3D Printer7.jpg
+Image:3D Printer8.jpg
+Image:3D Printer9.jpg
+Image:3D Printer10.jpg
+Image:3D Printer12.jpg
+Image:3D Printer13.jpg
+Image:3D Printer14.jpg
+Image:3DRAG AEREO.jpg
+Image:3Drag controller2.jpg
+Image:Schema collegamento.jpg
+</gallery>
+
+
+[https://www.facebook.com/media/set/?set=a.460227300683929.105065.169319619774700 More photo]
+
+==Video==
+
+<videoflash>dAAdyY_hqKY</videoflash>
+
+<videoflash>zNqix399ZyQ</videoflash>
+
+<videoflash>aQVY8QYd2Fo</videoflash>
+
+==Download==
+
+<gallery>
+Image:3D_Part1.jpg
+Image:3D_Part2.jpg
+Image:3D_Part3.jpg
+</gallery>
+
+
+Here you can find all DXF files to make the parts of 3DRAG.
+Please use Delrin material.
+
+[[Media:3DragParts.zip]]
+
+==Firmware==
+
+As noted above the firmware delivered is Marlin. A configuration has been prepared in the 
+example configurations under Velleman/K8200. The later versions
+are compiled using Visual Studio as noted on the Marlin website, and
+support the following confgurations
+
+===Display/Controller/SD Card===
+* No controller
+* VM8201 controller module
+* Full graphic controller based on [[RepRapDiscount Full Graphic Smart Controller]]
+
+===Z Axis===
+* Original Z Axis
+* VM8204 Z Axis upgrade
+
+=Assembly sequence=
+==Tools required for the mechanical assembly mechanical==
+
+
+[[File:1.1.jpg|400px|frameless]] <br>
+;*Vernier caliper (preferably digital)
+;*Socket wrench (13 and 7 mm)
+;*Two 13mm wrenches 
+;*5.5 - 6 - 7 - 8 mm wrench 
+;*Allen keys measuring 1,5 - 2 - 2.5 - 3 – 4 - 5
+;*A Screwdriver with 3 mm blade
+;*Phillips screwdriver PH 0
+;*Try square 100 mm
+;*Hammer 100 g
+;*A flexible meter
+;*Squared 3 x 3 mm rasp
+;*Cutter
+
+==Equipment needed for the electrical wiring==
+
+[[File:1.2.jpg|400px|frameless]] <br>
+
+;*48 W Soldering iron 
+;*Tin Ø 1 mm
+;*Electrician's Scissors
+;*Cutting Nippers for electronics
+;*Cutter
+;*Stripper
+;*Flexible Meter
+;*Allen key 2.5 mm
+;*Masking tape
+;*A pen
+;*A heat gun
+
+==Coil stand assembly==
+In the photo below you can see all the elements needed for the assembly phase.
+
+[[File:2.1.jpg|400px|frameless]] <br>
+
+Insert the following elements (in this sequence) starting from the left of the threaded rod:
+;*2 nuts
+;*1 large washer 
+;*1 small washer 
+;*2 bearing
+;*1 small washer 
+;*1 large washer
+;*2 dices
+;*1 small washer
+;*The stand bracket oriented as shown in Photo
+;*1 small washer and 1 nut 
+
+Tighten all nuts using the two 13 mm wrenches. 
+Insert the following elements (in this sequence) starting from the right of the threaded rod:
+;*2 dices
+;*1 large washer
+;*1 small washer
+;*2 bearings
+;*1 small washer 
+;*1 large washer and 1 nut
+
+[[File:2.3.jpg|400px|frameless]] <br>
+
+Tighten all nuts using the keys 13 mm wrenches in order to have 88 mm of inner distance between the two large washers.
+
+
+==Axis assembly==
+
+X axis
+
+[[File:3.1.jpg|400px|frameless]] <br>
+
+[[File:3.2.jpg|400px|frameless]] <br><br>
+
+Loosely place screws (don't tighten them definitely).
+
+[[File:3.3.jpg|400px|frameless]] <br>
+
+
+Mounting of the four 10 sleeves on axis X.
+
+[[File:3.5.jpg|400px|frameless]] <br>
+
+[[File:3.7.jpg|400px|frameless]] <br>
+
+Mounting of the X run limit.
+
+[[File:3.8.jpg|400px|frameless]] <br>
+
+[[File:3.9.jpg|400px|frameless]] <br>
+
+[[File:3.10.jpg|400px|frameless]] <br>
+
+[[File:3.12.jpg|400px|frameless]] <br>
+
+[[File:3.13.jpg|400px|frameless]] <br>
+
+Y axis assembly
+
+[[File:3.14.jpg|400px|frameless]] <br>
+Mounting of the Y run limit.
+
+[[File:3.17.jpg|400px|frameless]] <br>
+
+Fixing the four the 8 sleeves on the Y plate, don't tighten the screws.
+
+[[File:3.18.jpg|400px|frameless]] <br>
+
+[[File:3.20.jpg|400px|frameless]] <br>
+
+Set holder for the 8 bars on Y.
+
+[[File:3.21.jpg|400px|frameless]] <br>
+
+Insert five M6 screws with washers and nuts.
+
+[[File:3.22.jpg|400px|frameless]] <br>
+
+[[File:3.23.jpg|400px|frameless]] <br>
+
+Put the M5 nut on the screw with the countersunk head with the washer inserted into the lateral stand.
+
+[[File:3.24.jpg|400px|frameless]] <br>
+
+[[File:3.25.jpg|400px|frameless]] <br>
+
+Tighten the three screws holding the lateral stand in line with the aluminum base.
+Take two bars (Ø 8, length 325 mm) from the bars set.
+Wipe bars with a tissue paper and lubricate with fine oil.
+
+[[File:3.28.jpg|400px|frameless]] <br>
+
+Insert the rods into the holes of the side stands by pushing them to the bottom and oil the Y carriage sleeves with fine oil.
+
+[[File:3.29.jpg|400px|frameless]] <br>
+
+[[File:3.30.jpg|400px|frameless]] <br>
+
+Insert the Y carriage keeping into account end of run limit: ensure that the carriage runs well on the bars.
+
+[[File:3.31.jpg|400px|frameless]] <br>
+
+Mount the other two lateral stands, put them in squaring with the plate and tighten the screws.
+
+[[File:3.32.jpg|400px|frameless]] <br>
+
+[[File:3.33.jpg|400px|frameless]] <br>
+
+Take a motor and fix the relative stand ( with M3 screws and washers) directing the cables.
+
+[[File:3.34.jpg|400px|frameless]] <br>
+
+
+Place the motor in correspondence to the M printed on the plate, using two M4 screws,
+a lock washer and a nut. The motor must be positioned with a 90° angle with respect to the bars.
+
+[[File:3.35.jpg|400px|frameless]] <br>
+
+[[File:3.36.jpg|400px|frameless]] <br>
+
+Take the Y carriage Belt set .
+
+[[File:3.37.jpg|400px|frameless]] <br>
+
+Mount the pulley on the motor shaft and tighten the screw.
+
+[[File:3.38.jpg|400px|frameless]] <br>
+
+Attach the L-bracket on the lateral stand.
+
+[[File:3.39.jpg|400px|frameless]] <br>
+
+Thread the following sequence of components on the M5 screw:
+;*1 M5 x 20 flat washer 
+;*3 M5 x 10 flat washers 
+;*1 flat (DELRIN) 45 ° beveled washer putting the bevel on the opposite side of the screw head
+;*1 M5 x 16 x 5 bearing 
+;*1 flat (DELRIN) 45 ° beveled washer putting the bevel on the side of the bearing
+;*3 M5 x 10 flat washers 
+;*1 M5 x 20 flat washer
+ 
+Now insert the pulley that has been composed in the "L" bracket and then insert a washer and nut.
+The pulley axis must be able to tilt to facilitate later insertion of the belt, so do not tighten
+the nuts in a definitive way.
+
+[[File:3.40.jpg|400px|frameless]] <br>
+
+[[File:3.41.jpg|400px|frameless]] <br>
+
+
+Now join the belt holder to the corresponding block through the countersunk screw without tightening it too much.
+Place the belt at the center of the block before tightening the screw.
+Move the strap holder to one end, then tighten the Y carriage sleeves screws gradually until you blocking them. Be sure that, at the end of the operation the carriage can move as freely as possible.
+Attach the strap holder to the Y without tightening the screw.
+
+
+[[File:3.45.jpg|400px|frameless]] <br>
+
+Take the Switch Y set and mount the microswitch on the stand without tightening the screws.
+
+[[File:3.46.jpg|400px|frameless]] <br>
+
+[[File:3.47.jpg|400px|frameless]] <br>
+
+Bring the stand to the plate to check the alignment between the microswitch lever and the the end of plate screw.
+
+[[File:3.48.jpg|400px|frameless]] <br>
+
+Attach the bracket to the plate.
+
+[[File:3.49.jpg|400px|frameless]] <br>
+
+[[File:3.50.jpg|400px|frameless]] <br>
+
+Note: 
+it's is absolutely necessary to use spray grease across the rod in order to facilitate a smooth movement of the "Z" axis.
+
+==Mounting the base frame with pins==
+Take two 45 cm and two 41.6 cm squared aluminum profiles: remove any irregularities at the ends .
+
+[[File:4.1.jpg|400px|frameless]] <br><br>
+
+Insert two corners on the 41.6 cm profiles and merge them to a 45 cm profile to form a U.
+
+[[File:4.2.jpg|400px|frameless]] <br><br>
+
+[[File:4.3.jpg|400px|frameless]] <br><br>
+
+The profiles should be perfectly joined together by tightening the screws.
+
+[[File:4.4.jpg|400px|frameless]] <br><br>
+
+Take the pins and squared nuts sets.
+
+[[File:4.5.jpg|400px|frameless]] <br><br>
+
+Insert the screws in the plastic stands and align the dices.
+
+[[File:4.6.jpg|400px|frameless]] <br><br>
+
+[[File:4.7.jpg|400px|frameless]] <br>
+
+Attach the four stands on the sides.
+
+[[File:4.8.jpg|400px|frameless]] <br><br>
+
+[[File:4.9.jpg|400px|frameless]] <br><br>
+
+Tighten the 4 pins in the stands.
+
+[[File:4.12.jpg|400px|frameless]] <br><br>
+
+[[File:4.13.jpg|400px|frameless]] <br><br>
+
+[[File:4.14.jpg|400px|frameless]] <br><br>
+
+[[File:4.15.jpg|400px|frameless]] <br><br>
+
+Take two Ø 10 , 45 cm length ground bars, clean them up and oil them with light oil.
+
+[[File:4.17.jpg|400px|frameless]] <br><br>
+
+Insert the bars in the sleeves of the carriage after having oiled them carefully and having checked the scrolling movement.
+
+[[File:4.18.jpg|400px|frameless]] <br><br>
+
+[[File:4.19.jpg|400px|frameless]] <br><br>
+
+Take the 10 mm guiding stands for the X axis and apply them to the bars, holding the recess
+of the screws facing the carriage, and push them the end of the bar.
+
+[[File:4.20.jpg|400px|frameless]] <br><br>
+
+[[File:4.21.jpg|400px|frameless]] <br><br>
+
+Add the screws and the nuts.
+
+[[File:4.22.jpg|400px|frameless]] <br><br>
+
+Insert the stands, including the nuts, of the first bar in the ad hoc space in the U-frame assembled earlier.
+Before proceeding with the insertion of the second bar you need to to insert a nut in the left slot. 
+and two nuts into the slot on the right.
+
+[[File:4.23.jpg|400px|frameless]] <br><br>
+
+[[File:4.24.jpg|400px|frameless]] <br><br>
+
+Be careful not to do tighten too much in order to prevent bars deformation .
+Insert the second bar in the slots.
+
+[[File:4.25.jpg|400px|frameless]] <br><br>
+
+Place the stands about 3-4 mm from the corners.
+
+[[File:4.26.jpg|400px|frameless]] <br><br>
+
+Take two angular profiles and a 45 cm long bar and close the base of the frame.
+
+[[File:4.27.jpg|400px|frameless]] <br><br>
+
+Slightly loosen the sleeves screws of the X carriage.
+
+[[File:4.28.jpg|400px|frameless]] <br><br>
+
+Place one bar 10 stand to about 3 mm from the corner, then tighten the two screws.
+
+[[File:4.29.jpg|400px|frameless]] <br><br>
+
+Measure the distance of the bar from the frame to position it in a perfectly parallel fashion and tighten the screws of the stand.
+
+[[File:4.30.jpg|400px|frameless]] <br><br>
+
+Place the carriage so that the lateral stand is parallel to the frame profile (use a gauge for this). Provisionally tighten the screws of the sleeves making sure that they don't move away from the center of the carriage base.
+
+[[File:4.31.jpg|400px|frameless]] <br><br>
+
+[[File:4.32.jpg|400px|frameless]] <br><br>
+
+Move the carriage to an end and tighten the two screws of the stand of the Ø 10 bar that is on the same side.
+Move the carriage to the other side and repeat the same operation.
+
+[[File:4.34.jpg|400px|frameless]] <br><br>
+
+Hold with the sleeves with two fingers and tighten the screws to lock them on the plate X. Tighten the screws of the other two sleeves permanently.
+This operation is of fundamental importance for the functioning of the printer:  it is necessary that the carriage moves freely on the guides.
+Ensure that all screws are tight.
+
+[[File:4.35.jpg|400px|frameless]] <br><br>
+
+Move the Y carriage back and forth towards the ends, making sure that the sleeves above do not collide with those of the lower part.
+
+[[File:4.36.jpg|400px|frameless]] <br><br>
+
+==Mounting the left side of the frame==
+Take an aluminum profile that is 50 cm long and two angular profiles.
+
+[[File:5.1.jpg|400px|frameless]] <br><br>
+
+Insert the bar and the angle at the base of the frame on the Y motor side.
+
+[[File:5.2.jpg|400px|frameless]] <br>
+
+[[File:5.3.jpg|400px|frameless]] <br>
+
+Fix the profile at 14.5 cm from the base of the frame by tightening the screws.
+
+[[File:5.4.jpg|400px|frameless]] <br>
+
+[[File:5.5.jpg|400px|frameless]] <br>
+
+==Mounting the Z carriage on the left side==
+
+Take 10 Z bars Stands set, 4 square nuts and 2 Ø 10 bars that are 34.5 cm long.
+
+[[File:6.1.jpg|400px|frameless]] <br>
+
+Insert the screws in the stands and align the nuts.
+
+[[File:6.4.jpg|400px|frameless]] <br>
+
+Wipe the bars with a tissue paper, lubricate them with light oil and insert one end into the hole
+of the stand using a small hammer.
+
+[[File:6.5.jpg|400px|frameless]] <br>
+
+[[File:6.6.jpg|400px|frameless]] <br>
+
+Attach the bar equipped stands on the lateral side by sliding the square nuts in the slots of the aluminum profiles.
+
+[[File:6.7.jpg|400px|frameless]] <br>
+
+Let the stands place on the corners and align the screws.
+
+[[File:6.8.jpg|400px|frameless]] <br>
+
+Take Z Carriage Set and the Extruder Arm Stand Set.
+
+[[File:6.9.jpg|400px|frameless]] <br>
+
+
+In order to obtain an optimum flow, we recommend oiling the sleeves with sewing machines oil, and, after having placed them on the Ø 10 bars, slide up and down repeatedly until the scrolling does not become optimal.
+
+[[File:6.10.jpg|400px|frameless]] <br>
+
+[[File:6.11.jpg|400px|frameless]] <br>
+
+Attach the bracket to the plate engraved with the 3DRAG logo using two M4 countersunk head screws, 
+
+plus two geared washers and two M4 nuts. Align the top with the plate.
+
+[[File:6.14.jpg|400px|frameless]] <br>
+
+[[File:6.15.jpg|400px|frameless]] <br>
+
+[[File:6.13.jpg|400px|frameless]] <br>
+
+Place a flat washer on each M4 x 45 screw .
+
+[[File:6.16.jpg|400px|frameless]] <br>
+
+Overlap the two plates by matching the 8 holes.
+
+[[File:6.17.jpg|400px|frameless]] <br>
+
+Insert the 8 screws into the holes and tighten them with flat washers and self-locking nuts without completely tightening.
+
+[[File:6.18.jpg|400px|frameless]] <br>
+
+Insert the stand equipped sleeves between the 2 plates letting the 2 screws in the corresponding channels.
+
+[[File:6.19.jpg|400px|frameless]] <br>
+
+[[File:6.20.jpg|400px|frameless]] <br>
+
+Insert the Z carriage on the side shoulder keeping the 3DRAG engraved side facing  the X carriage 
+
+and inserting the bars into the sleeves.
+
+[[File:6.21.jpg|400px|frameless]] <br>
+
+Insert the two bar stands on the shoulder with the help of a small hammer.
+The two stands must be positioned at the same height.
+Tighten the screws of the stands and check with a gauge that they are parallel.
+
+[[File:6.24.jpg|400px|frameless]] <br>
+
+
+Tighten the 8 nuts of the Z carriage enough to avoid that the stands go out from the plates .
+
+Raise and lower the carriage to allow the sleeves to align. Further tighten the nuts and
+then try to move the carriage in order to verify that the scrolling is fluid.
+Repeat until full tightening of the nuts.
+
+[[File:6.25.jpg|400px|frameless]] <br>
+
+[[File:6.26.jpg|400px|frameless]] <br>
+
+[[File:6.27.jpg|400px|frameless]] <br>
+
+'''Note 1'''
+For proper operation of the printer the carriage must flow freely.
+'''Note 2'''
+The sleeves stands shall be placed on the fixing screws and Seeger rings should rest on top
+of the stand.
+
+[[File:6.28.jpg|400px|frameless]] <br>
+
+==Mounting of the right side with the guide== 
+
+Take the 50 cm long aluminum frame, and two corners.
+Remove any irregularity from the end of the profile.
+
+[[File:7.1.jpg|400px|frameless]] <br>
+
+Insert the two angular on the profile and then on the right side of the base of the frame.
+Place the shoulder at 14.5 cm from the end. Carefully tighten the screws of the corner (do not over tighten)
+
+[[File:7.2.jpg|400px|frameless]] <br>
+
+[[File:7.3.jpg|400px|frameless]] <br>
+
+Take the " Frontal 8 Z bar stand Set " and "Front sleeve Z Set ", the 30 cm length Ø 8 mm bar, and two square nuts.
+
+[[File:7.4.jpg|400px|frameless]] <br>
+
+Insert the long screws into the bar stands, then align the square nut.
+
+[[File:7.5.jpg|400px|frameless]] <br>
+
+Insert, using a hammer, one end of the bar into the hole in the stand.
+
+[[File:7.6.jpg|400px|frameless]] <br>
+
+Apply the bar equipped stand to the right shoulder by sliding the nut in its slot
+securing it at 6 cm from the base.
+
+[[File:7.7.jpg|400px|frameless]] <br>
+
+[[File:7.8.jpg|400px|frameless]] <br>
+
+Clean and lubricate with light oil from the Ø 8 mm bar.
+
+[[File:7.15.jpg|400px|frameless]] <br>
+
+Lubricate the front Z sleeve and insert it on the bar. Slide it up and down few times.
+Scrolling should be fluid and without any friction.
+
+
+[[File:7.11.jpg|400px|frameless]] <br>
+
+Insert the shoulder and the second bar equipped stand and, with the help of a hammer, lock it on the bar.
+Tighten the screw.
+
+[[File:7.12.jpg|400px|frameless]] <br>
+
+[[File:7.13.jpg|400px|frameless]] <br>
+
+[[File:7.14.jpg|400px|frameless]] <br>
+
+==Mounting the arm ready for the extruder==
+Take the aluminum frame long 39.5 cm, plus two angular profiles, four square nuts and the "fan mounting bracket"
+
+[[File:8.1.jpg|400px|frameless]] <br>
+
+[[File:8.2.jpg|400px|frameless]] <br>
+
+Remove any irregularity from the aluminum profiles. 
+Insert the two angles at the end of the aluminum profile.
+
+[[File:8.3.jpg|400px|frameless]] <br>
+
+Insert two square nuts in the same hole at the bottom of the angles, plus the fan mounting bracket: a square nut in the lateral slot and the remaining one in the opposite one.
+
+[[File:8.4.jpg|400px|frameless]] <br>
+
+[[File:8.5.jpg|400px|frameless]] <br>
+
+[[File:8.6.jpg|400px|frameless]] <br>
+
+Insert the frontal part of the arm in the Z front stand fork, theninsert the angular on the opposite side of the extruder arm bracket mounted on the Z carriage.
+
+[[File:8.7.jpg|400px|frameless]] <br>
+
+[[File:8.8.jpg|400px|frameless]] <br>
+
+Set the angle to about 0.5 cm.
+
+[[File:8.9.jpg|400px|frameless]] <br>
+
+Hold your arm toward the Z carriage, then block the angles carefully tightening the screws.
+
+[[File:8.10.jpg|400px|frameless]] <br>
+
+ 
+==Position upper crosspiece of the frame==
+
+Take the 45 cm aluminum profile and four angles.
+Remove any burrs of aluminum at the ends.
+
+[[File:9.1.jpg|400px|frameless]] <br>
+
+Insert the two angular profiles in opposite positions on both ends of the profile without blocking.
+
+[[File:9.2.jpg|400px|frameless]] <br>
+
+Insert horizontally between the two shoulders: the aluminum profile (by sliding in the slots)
+the nuts of the angular profiles and pushing simultaneously down the 2 ends.
+
+[[File:9.3.jpg|400px|frameless]] <br>
+
+
+Tighten the screws gradually being sure that the shoulders are in contact with the ends of the profile inserted and that the
+angular profiles are aligned with them
+
+[[File:9.4.jpg|400px|frameless]] <br>
+
+[[File:9.5.jpg|400px|frameless]] <br>
+
+
+With the help of a screwdriver, place the dice that are present in the extruder arm slots behind  the holes 
+in the front sleeve stand.
+
+[[File:9.8.jpg|400px|frameless]] <br>
+
+
+Insert the countersunk screws supplied into the holes, point them, then make sure that the carriage can move freely.
+If the carriage runs freely tighten the screws.
+
+[[File:9.10.jpg|400px|frameless]] <br>
+
+
+==Mounting the motor and threaded rod Z==
+
+Take the "Z advancement Set", one motor and  the squared nuts.
+
+[[File:10.1.jpg|400px|frameless]] <br>
+
+[[File:10.2.jpg|400px|frameless]] <br>
+
+Insert two nuts in the outer slot of the of the Z carriage shoulder.
+
+[[File:10.3.jpg|400px|frameless]] <br>
+
+Place the "L" bracket in the lower part of the shoulder holding the upper hole in front of the second nut previously inserted.
+Insert a M5 x 12 screw into the hole in then in the nut with also a geared  M5 washer.
+Perform the same operation with the second screw.
+Screws should not be tightened.
+
+[[File:10.4.jpg|400px|frameless]] <br>
+
+Place the motor under the bracket with the cables facing the frame.
+Fasten the motor with two M3 x 8 screws along with with geared washer M3.
+Raise the motor until it is aligned with the bottom of the frame and then just tighten the top screw of the bracket, using an allen key with sphere head.
+Note: The motor must be perfectly perpendicular to the frame.
+
+[[File:10.6.jpg|400px|frameless]] <br>
+
+[[File:10.7.jpg|400px|frameless]] <br>
+
+Screw a nut on one end of the threaded rod, then place a sequence of an M8 flat washer, a geared M8 washer, an M8 flat washer and finally, a joint that to be aimed at the screw.
+Hand tighten the nut against the aluminum joint.
+
+[[File:10.8.jpg|400px|frameless]] <br>
+
+[[File:10.9.jpg|400px|frameless]] <br>
+
+Insert the joint on the motor shaft after loosening enough the grain.
+
+[[File:10.10.jpg|400px|frameless]] <br>
+
+[[File:10.11.jpg|400px|frameless]] <br>
+
+The joint must be inserted so that 1 cm of the shaft remains visible.
+Tighten the bolt by tightening the grain being careful not to overdo it.
+
+[[File:10.12.jpg|400px|frameless]] <br>
+
+Take the "Spira Set"
+
+[[File:10.13.jpg|400px|frameless]] <br>
+
+[[File:10.14.jpg|400px|frameless]] <br>
+
+Insert the threaded rod in the lower spiral body with the hexagon shaped hollow facing up.
+
+[[File:10.15.jpg|400px|frameless]] <br>
+
+Screw the M8 nut on the bar for about 12 cm, then insert it in the hexagonal slot in the spiral 
+body that was previously entered.
+
+[[File:10.16.jpg|400px|frameless]] <br>
+
+[[File:10.17.jpg|400px|frameless]] <br>
+
+align the two M5 x 20 screws along with flat washers in Z plate of the carriage, insert the bar on the top
+of the spiral, insert the screws into the hollow of the spiral body bottom, then add the two plastic elements with the two countersunk screws.
+
+[[File:10.18.jpg|400px|frameless]] <br>
+
+[[File:10.19.jpg|400px|frameless]] <br>
+
+[[File:10.20.jpg|400px|frameless]] <br>
+
+[[File:10.21.jpg|400px|frameless]] <br>
+
+Use two 13 mm wrench to tighten the M8 nut against the joint.
+
+[[File:10.22.jpg|400px|frameless]] <br>
+
+With a 13 mm wrench, hold the joint in place and insert the end of threaded rod, a self-locking nut, then screw it for about 30mm.
+Place a M8 flat washer on the threaded rod.
+
+[[File:10.23.jpg|400px|frameless]] <br>
+
+
+Insert in the bearing stand a countersunk screw and then aim a square nut that must be tucked into the outer slot of the shoulder.
+
+[[File:10.26.jpg|400px|frameless]] <br>
+
+[[File:10.27.jpg|400px|frameless]] <br>
+
+Align the bearing stand with the stands of the Z carriage guides.
+
+[[File:10.28.jpg|400px|frameless]] <br>
+
+Hold the aluminum joint with a 13 mm wrench and unscrew the nut
+until the washer stands on the bottom of the bearing.
+Insert the an M8 flat washer on the threaded rod, then tighten the fixing screw on the bearing stand than
+screw a self blocking M8 nut on the bearing.
+Note: The threaded rod should have a little room to move in the bearing.
+Place the spiral body at the center of the threaded rod, then lock it by tightening the screws.
+Loosen the two fixing screws of the "Z" motor bracket to allow the alignment of the threaded rod
+and tighten the screws again.
+
+[[File:10.29.jpg|400px|frameless]] <br>
+
+[[File:10.30.jpg|400px|frameless]] <br>
+ 
+==Mounting the motor and X-axis pulley==
+Take a motor, the " X carriage BELT SET " and the " X BELT fixing SET ".
+
+[[File:DSC_4443.jpg|400px|frameless]] <br>
+
+[[File:DSC_4444.jpg|400px|frameless]] <br>
+
+Take the four M4 x 16 screws in the " X BELT fixing SET " an put a geared M4 washer on top of them.
+
+[[File:DSC_4445.jpg|400px|frameless]] <br>
+
+Lay the printer on a side, and then fix  two belt holders on the "X"carriage 
+Corresponding to the 3rd and 4th hole from the center.
+Allow them to be lifted from the plate, so as to leave enough room to let the belt pass trough.
+
+[[File:DSC_4449.jpg|400px|frameless]] <br>
+
+Take the "L" 30 x 30 stand and insert one M5 x 12 screw into the hole at the center along with a geared washer.
+Temporarily secure this to the frame.
+'''Note:''' The final position will be indicated in the following steps.
+
+[[File:DSC_4450.jpg|400px|frameless]] <br>
+
+
+On the M5 x 25 screw insert, in a sequence, the following components :
+;*One flat M5x 20 washer
+;*three M5 x 10 flat washers
+;*one DELRIN flat washer beveled at 45°, placing the bevel facing the opposite side respect to the the screw head
+;*a M5 x 16 x 5 bearing
+;*one flat (DELRIN) washer beveled at 45 ° with the bevel facing the bearing
+;*three M5 x 10 flat washers
+;*one M5 x 20 flat washer 
+
+[[File:DSC_4454.jpg|400px|frameless]] <br>
+
+Place the printer on its side.
+Insert the projecting part of the screw into the hole of the "L" bracket previously laid down, and then tighten the nut.
+
+[[File:DSC_4456.jpg|400px|frameless]] <br>
+
+Bring the "X" carriage to the pulley, and then move the bracket along the frame to align the bearing with the center of the belt holder mounted before.
+
+[[File:DSC_4457.jpg|400px|frameless]] <br>
+
+Tighten the fixing screw by holding the "L" bracket perpendicular to the frame.
+
+[[File:DSC_4459.jpg|400px|frameless]] <br>
+
+Insert in "L" the bracket (30 x 18 mm) an M5 x 12 screw complete with geared washer.
+
+[[File:DSC_4461.jpg|400px|frameless]] <br>
+
+Align the screw with the previously inserted nut into the slot of the chassis and then partially tighten. Perform the same operation on the other screw.
+
+[[File:DSC_4462.jpg|400px|frameless]] <br>
+
+Take the motor and apply the geared pulley on its shaft after loosening its grain.
+'''Note:''' the pulley must be aligned with the bar.
+
+[[File:DSC_4463.jpg|400px|frameless]] <br>
+
+Lay the front part of the motor to the relative "L" bracket holding the wires facing down.
+Fasten the motor to the bracket with 2 M3 x 8 screws complete with M3 geared washers.
+
+[[File:DSC_4464.jpg|400px|frameless]] <br>
+
+Place the printer on its side.
+Move the carriage towards the X motor, then align the center of the pulley with the center of the the strap holders moving the motor bracket along the frame.
+Note: The motor bracket should be perpendicular to the frame (check the alignment).
+
+[[File:DSC_4465.jpg|400px|frameless]] <br>
+
+[[File:DSC_4466.jpg|400px|frameless]] <br>
+
+Secure one end of the strap with the strap holder facing the motor.
+
+[[File:DSC_4467.jpg|400px|frameless]] <br>
+
+Route the belt around the geared pulley between the two "Y" axis belts and around the
+pulley with a bearing, then attach the other end with the second strap holder holding the carriage to the left.
+'''Note:''' The belt must be aligned with the two pulleys.
+
+[[File:DSC_4470.jpg|400px|frameless]] <br>
+
+ 
+
+
+
+==Mounting the extruder and placing it on the arm==
+The photo below shows all the tools needed for the assembly:
+;*Gauge
+;*Phillips screwdriver
+;*3.5 mm drill 
+;*Allen keys: 5, 6 and 7 mm
+;*Wrenches: 5, 6, 7, 13 mm 
+;*a segment of PLA or ABS printing filament.
+
+[[File:12.1.jpg|400px|frameless]] <br>
+
+The photo below shows all the elements needed 
+
+[[File:12.2.jpg|400px|frameless]] <br>
+
+Use the 3.5 mm drill to align the two pieces. The top piece will have to be oriented in such a way as to keep the cut as shown, then tighten the four screws.
+
+[[File:12.5.jpg|400px|frameless]] <br>
+
+[[File:12.6.jpg|400px|frameless]] <br>
+
+Combine the extruder bracket to the Delrin piece using the 4 3MA screws: do not tighten too much.
+
+[[File:12.9.jpg|400px|frameless]] <br>
+
+Insert the two screws with washer so as to join the front and back plates to the base of the extruder. On the opposite side insert a washer and a nut that just needs to be aligned.
+
+[[File:12.10.jpg|400px|frameless]] <br>
+
+[[File:12.11.jpg|400px|frameless]] <br>
+
+[[File:12.12.jpg|400px|frameless]] <br>
+
+Insert the 8 mm nut in the spring stand and tighten the thumbscrew on the other side. Insert a self-locking 8 mm nut screwing with a 8 wrench, leaving 5 mm of the screw out.
+
+[[File:12.13.jpg|400px|frameless]] <br>
+
+[[File:12.14.jpg|400px|frameless]] <br>
+
+Insert the spring stand between the back plate and front.
+
+[[File:12.15.jpg|400px|frameless]] <br>
+
+Tighten the nuts to the two screws with the help of a 7 mm wrench and the Allen key .
+
+[[File:12.16.jpg|400px|frameless]] <br>
+
+Insert the bearing in the Delrin piece called "bearing stand", enter the two countersunk screws from the side where it has the Delrin flare and screw them with a suitable Allen key.
+
+[[File:12.19.jpg|400px|frameless]] <br>
+
+[[File:12.20.jpg|400px|frameless]] <br>
+
+Insert the bearing between the two aluminum plates and secure them by inserting a screw with the washer from the front side plate.
+Continue inserting the washer and the nut but don't screw it completely.
+
+[[File:12.21.jpg|400px|frameless]] <br>
+
+[[File:12.22.jpg|400px|frameless]] <br>
+
+Tighten the four screws that hold the bracket to the extruder base in Delrin.
+Tighten all the way down the three nuts that hold the two plates side using the 7 wrench.
+Put a washer on the screw and then insert the spring in the bearing housing.
+
+[[File:12.23.jpg|400px|frameless]] <br>
+
+Insert the spring into the throttle screw and secure it by inserting the two screws as in the photo and secure with the nuts (not too tight)
+
+[[File:12.24.jpg|400px|frameless]] <br>
+
+[[File:12.25.jpg|400px|frameless]] <br>
+
+Insert the Delrin "Top rail" part.
+
+[[File:12.26.jpg|400px|frameless]] <br>
+
+[[File:12.27.jpg|400px|frameless]] <br>
+
+Hold the piece down, tighten the nuts.
+
+[[File:12.28.jpg|400px|frameless]] <br>
+
+Insert the screw into the big gear and, on the other side, insert two 8 washers and the bearing.
+
+[[File:12.29.jpg|400px|frameless]] <br>
+
+[[File:12.30.jpg|400px|frameless]] <br>
+
+Insert the screw making sure that the bearing fits the seat in the aluminum front plate.
+Insert one bearing from the rear side plate, add a washer and finally the nut, tighten everything with a 13 wrench so that the gear does not wobble.
+
+[[File:12.31.jpg|400px|frameless]] <br>
+
+Insert the screw to the last hole provided in the face plate and tighten the nut.
+
+[[File:12.32.jpg|400px|frameless]] <br>
+
+[[File:12.33.jpg|400px|frameless]] <br>
+
+[[File:12.34.jpg|400px|frameless]] <br>
+
+Insert the small gear on the motor shaft until the limit is reached with the help of the hexagon.
+
+[[File:12.35.jpg|400px|frameless]] <br>
+
+[[File:12.36.jpg|400px|frameless]] <br>
+
+Insert the small grain into gear and screw it completely.
+
+[[File:12.37.jpg|400px|frameless]] <br>
+
+Now bring the motor to the front bracket and make sure that the two gears fit together.
+Insert the three 3MA screws in the slots of the plate and fix them to the motor without tightening.
+Bring the two gears in such a way that their movement is not too strained, and tighten the three screws. The wires of the motor must not be shorted at this stage.
+
+[[File:12.38.jpg|400px|frameless]] <br>
+
+Tighten the two 22mm turrets at the base of the extruder with the help of the 5 wrench.
+
+[[File:12.39.jpg|400px|frameless]] <br>
+
+Put the PLA or ABS filament and turning the gear manually verify that the filament comes out from underneath .
+
+[[File:12.40.jpg|400px|frameless]] <br>
+
+Turn the thumbscrew to determine the force applied to the extrusion of the wire.
+
+[[File:12.41.jpg|400px|frameless]] <br>
+
+extruder mounting arm and mounting heater extruder
+
+==Mounting the extruder to the arm==
+
+[[File:13.1.jpg|400px|frameless]] <br>
+
+Move the two square nuts previously inserted towards the center of the extruder arm.
+
+[[File:13.2.jpg|400px|frameless]] <br>
+
+Insert the two M5 x 12 screws into the holes of the bracket, complete with geared  washers, head facing down.
+Put a flat washer on the two M5 x 15 screws.
+
+[[File:13.3.jpg|400px|frameless]] <br>
+
+[[File:13.4.jpg|400px|frameless]] <br>
+
+Lay the extruder bracket under the arm matching the two screws
+with two square nuts present in it.
+
+[[File:13.5.jpg|400px|frameless]] <br>
+
+Tighten the screws by hand, then move the extruder along the arm so that the driving screw
+is at 21 cm from the plate of the "Z" carriage.
+
+[[File:13.6.jpg|400px|frameless]] <br>
+[[File:13.7.jpg|400px|frameless]] <br>
+
+Let the entire rear of the extruder motor stand on the arm, and tighten the two screws.
+
+[[File:13.8.jpg|400px|frameless]] <br>
+
+
+
+ASSEMBLY of the Extruder HEATER 
+Take the set "EXTRUDER HEATING SECTION”, insert the cylindrical part of the white heater in the circular seat
+under the extruder body.
+
+[[File:13.14.jpg|400px|frameless]] <br>
+
+Orient the heater wires to the rear of the printer.
+
+[[File:13.15.jpg|400px|frameless]] <br>
+
+Insert the two supplied M3 x 25 screws complete with M3 x 7 flat washers in the holes of the
+light brown element holding their head facing down and tighten alternately to the spacers
+up to the plastic element is fixed, making sure that it remains horizontal.
+Do not overtighten the screws in order to avoid damage the plastic element.
+
+[[File:13.16.jpg|400px|frameless]] <br>
+
+
+[[File:13.17.jpg|400px|frameless]] <br>
+
+[[File:13.18.jpg|400px|frameless]] <br>
+
+[[File:13.19.jpg|400px|frameless]] <br>
+
+
+==Application of the printer plate==
+
+Elements needed for the assembly:
+;*Phillips screwdriver
+;*6 wrench 
+;*Allen key 2.5 mm 
+;*1 aluminum plate 2 X 215 x 215 mm
+;*4 M4 x 20 countersunk screws 
+;*8 knobs geared with M4 nut 
+;*4 M4 nuts, 8 M4 geared washers.
+;*1 epoxy glass plate 205 x 205 mm
+;*4 countersunk head Phillips screws M3 x 8 
+;*4 geared M3 washers 
+;*4 M3 nuts
+
+
+
+Insert the 4 M4 x 20 countersunk head screws in the aluminum plate from the side of the countersink.
+Insert the four M3 geared washers and the four M3 nuts on the screws and tighten with the help of the 2,5 Allen key and the 6 wrench.
+Place the epoxy on the aluminum plate and align the holes in which to insert the four M3 x 8 Phillips screws.
+Insert the four geared  washers and the four M3 nuts and tighten them with the screwdriver and 6 wrench.
+Tighten the four geared  knobs on the M4 x 20 countersunk head screws until leaving 1 mm which is used for the alignment of the plate.
+Insert the heads of the screws into the screw holes in the base of the X carriage.
+Enter the 4 geared knobs and the 4 washers in the remaining screws.
+
+
+Take the "BOARD FIXING" set and the coil stand previously assembled.
+Insert the two "T" plastic stands in the seat outside of the right shoulder of the frame that will be used later for securing the circuit board to the frame.
+Insert the coil stand into the shoulder hole and tighten the screws.
+Take the "FRAME PLUGS" set and enter the six plastic plugs in the open ends of the frame.
+
+==Mounting the Fan==
+
+Take the "FAN SET".
+
+
+Unscrew the nut and washer and remove them from the diverter.
+remove the flat washer, fold it and put it back on the diverter.
+Insert the diverter into the first hole of the bracket, then lock it with washer and nut.
+
+Insert an M4 x 16 screw into the "fan stand" hole on extruder the arm 
+complete with M4 x 10 flat washer 
+
+
+Insert the projection of the screw in the second hole of the bracket and secure with lock
+washer and an M4 nut. Fold the metal bracket with your fingers.
+
+
+[[File:16.9.jpg|400px|frameless]] <br>
+
+Insert the M3 x 20 screw complete with a M3 x 7 flat washer into the hole of the fan, the one next to the wires.
+Insert the projecting part of the screw into the hole at the end of the bracket.
+The fan must be oriented in such a way that the air flow is directed towards the nozzle of the extruder.
+
+[[File:16.10.jpg|400px|frameless]] <br>
+
+[[File:16.11.jpg|400px|frameless]] <br>
+
+Move the fan stand to the extruder and lock it by tightening the two screws.
+
+[[File:16.12.jpg|400px|frameless]] <br>
+
+[[File:16.13.jpg|400px|frameless]] <br>
+
+[[File:16.14.jpg|400px|frameless]] <br>
+
+[[File:16.15.jpg|400px|frameless]] <br>
+
+==Mounting electronic card and limit microswitch Z==
+
+Take the "ELECTRONICS SET " and take the board with the two insulating plastic washers.
+
+[[File:17.2.jpg|400px|frameless]] <br>
+
+Insert the projecting part of the two  plastic washers in the two  holes on the reverse side of the card to the USB connector.
+
+
+Take the two M3 x 16 screws of the “MOUNTING BOARD SET " and insert them into the holes with the plastic washers. Insert a lock washer on each screw and a M3 nut placing them close to the plastic washer (loosely).
+
+
+Point  the two screws in the "T" plastic nuts in the hole of the frame.
+Tighten the screws to lock the frame and then tighten the nuts to secure the board.
+
+
+[[File:17.7.jpg|400px|frameless]] <br>
+
+[[File:17.8.jpg|400px|frameless]] <br>
+
+Take the "SET MICROSWITCH Z" and "SET LIMIT Z", insert a M3 nut
+in the plastic stand.
+
+[[File:17.9.jpg|400px|frameless]] <br>
+
+[[File:17.10.jpg|400px|frameless]] <br>
+
+Insert a M4 x 16 screw with geared washer into the hole on the "Z" carriage  
+and screw it into the plastic stand.
+
+[[File:17.11.jpg|400px|frameless]] <br>
+
+[[File:17.12.jpg|400px|frameless]] <br>
+
+Screw an M3 x 50 screw on a nut M3 and subsequently insert a washer.
+Tighten the screw in the plastic stand holding the head facing down.
+Tighten the nut against the bracket.
+
+
+[[File:17.15.jpg|400px|frameless]] <br>
+
+Insert a M3 x 12 screw with an M3 geared washer into the hole of the microswitch.
+
+[[File:17.16.jpg|400px|frameless]] <br>
+
+Insert a M3 geared washer and a M3 flat washer on the projecting part of the screw, then
+attach the microswitch in the horizontal position to the chassis.
+
+[[File:17.17.jpg|400px|frameless]] <br>
+
+==Wiring==
+
+Cables must be twisted to the Z axis 
+
+[[File:18.1.jpg|400px|frameless]] <br>
+
+Cut the cables just twisted at a length of approximately 8 cm
+
+[[File:18.2.jpg|400px|frameless]] <br>
+
+Cut about 5 inches heat shrinkable sheath Ø 3.2 mm.
+Insert the wires into the sheath 
+
+[[File:18.4.jpg|400px|frameless]] <br>
+
+Strip and weld the wires
+
+[[File:18.6.jpg|400px|frameless]] <br>
+
+Take a 4 x 0.5 mm ² cable and (about 90 cm long), peel it for 3 cm.
+
+[[File:18.7.jpg|400px|frameless]] <br>
+
+Peel 2 mm and weld the wires.
+
+[[File:18.9.jpg|400px|frameless]] <br>
+
+Insert 3 cm of heat shrinking Ø 6.4 mm sheat on the cable, and then insert the four wires
+four tubes of heat shrink sheath Ø 2.4 mm and 1.5 cm long.
+
+[[File:18.11.jpg|400px|frameless]] <br>
+
+Join the wires of the 4 x 0.5 mm ² cable with the Z-axis motor wires according to the wiring diagram by soldering 
+avoiding overheating of the ​​heat shrink tubing.
+
+[[File:18.12.jpg|400px|frameless]] <br>
+
+Use an hairdryer to heat the ​​heat shrink tubing.
+
+[[File:18.14.jpg|400px|frameless]] <br>
+
+Attach the cable to the frame with four long straps (don’t tight in a definitive manner) bringing
+the end to the card.
+
+[[File:18.15.jpg|400px|frameless]] <br>
+
+[[File:18.16.jpg|400px|frameless]] <br>
+
+The 4 x 0.5 sq. mm cable must 10 cm longer respect to the card.
+
+[[File:18.17.jpg|400px|frameless]] <br>
+
+Identify with “MZ” the cable using tape and pen.
+
+[[File:18.18.jpg|400px|frameless]] <br>
+
+Route through the straps: the MZ cable, a 2 x 0,2 mm ² (blue/red) cable 105 cm long starting from the Z-axis microswitch up to the board.
+
+[[File:18.19.jpg|400px|frameless]] <br>
+
+Strip back about 2 cm of cable, on the microswitch side. 
+
+[[File:18.20.jpg|400px|frameless]] <br>
+
+Cut about 2 cm of heat shrink tubing with a diameter of 3.2 mm and insert it into 2 x 0.2 sq. mm. cable
+
+[[File:18.21.jpg|400px|frameless]] <br>
+
+Strip and weld the wire.
+
+
+[[File:18.23.jpg|400px|frameless]] <br>
+
+Weld the two terminals located at the end of the microswitch Z.
+
+[[File:18.24.jpg|400px|frameless]] <br>
+
+Enter two Ø 3.2 mm, 1 cm long heat shrink tubing on the two conductors of 2 x 0.2 sq. mm cable. Solder the wire to the terminals of the microswitch Z
+
+[[File:18.26.jpg|400px|frameless]] <br>
+
+Use the hairdryer to heat the heat shrink tubing.
+
+[[File:18.27.jpg|400px|frameless]] <br>
+
+Combine, close to the motor, the two wires with a short strap.
+Lay the two cables along the chassis locking them in place with previously positioned clamps ensuring that the two clamps applied to the profile (adjacent to the Y motor) do not interfere with the carriage cables.
+
+
+[[File:18.28.jpg|400px|frameless]] <br>
+
+[[File:18.29.jpg|400px|frameless]] <br>
+
+Label the 2 x 0.2 mm ² cable with the name Z HOME
+
+[[File:18.30.jpg|400px|frameless]] <br>
+
+Twist the wires of the Y motor so that they remain togheter.
+
+[[File:18.31.jpg|400px|frameless]] <br>
+
+[[File:18.32.jpg|400px|frameless]] <br>
+
+Cut the four wires to the same length, then strip them and weld them.
+
+[[File:18.33.jpg|400px|frameless]] <br>
+
+[[File:18.34.jpg|400px|frameless]] <br>
+
+[[File:18.36.jpg|400px|frameless]] <br>
+
+Route the four cables under the Y bar and fasten them to the X carriage plate with a small clamp, leaving it a bit loose.
+
+[[File:18.37.jpg|400px|frameless]] <br>
+
+[[File:18.38.jpg|400px|frameless]] <br>
+
+Cut 33 cm of 4 x 0.5 mm ² cable, strip it to approximately 8.5 cm and identify it with the MY name from the opposite side
+of the stripping.
+
+[[File:18.39.jpg|400px|frameless]] <br>
+
+[[File:18.40.jpg|400px|frameless]] <br>
+
+Strip at about 2 mm and solder the wires.
+Thread about 3 inches of a heat shrink tubing with a diameter of 6.4 mm on the cable.
+
+
+[[File:18.42.jpg|400px|frameless]] <br>
+
+[[File:18.43.jpg|400px|frameless]] <br>
+
+[[File:18.45.jpg|400px|frameless]] <br>
+
+Insert heat shrinkable tubing (1 cm long, Ø 2.4 mm), on the four conductors.
+Join the wires of the 4 x 0.5 mm ²  cable by soldering them with those of the Y motor as per the wiring diagram.
+
+[[File:18.46.jpg|400px|frameless]] <br>
+
+Cover the welds with heat shrink tubing, then heat until complete shrinkage.
+
+[[File:18.47.jpg|400px|frameless]] <br>
+
+Take the 90 cm ultra-flexible 2 x 0.2 sq. mm cable to and and strip it 3 cm on one side.
+
+[[File:18.48.jpg|400px|frameless]] <br>
+
+Cut with a cutter the copper braid and the cotton wires.
+
+[[File:18.49.jpg|400px|frameless]] <br>
+
+Thread 2 cm of Ø 6,4 mm heat shrink tubing on the cable and heat it.
+
+[[File:18.50.jpg|400px|frameless]] <br>
+
+Strip 2 mm and weld the 2 x 0.2 sq. mm ultra-flexible wire.
+
+[[File:18.51.jpg|400px|frameless]] <br>
+
+Slide two 1 cm long, Ø 3.2 mm heat shrink tubing segments on each conductor.
+
+Weld the 2 terminals located at the end of the Y microswitch, then solder the 2 x 0.2 mm wires of the ultra-flexible cable and heat-shrink sleeves.
+
+[[File:18.53.jpg|400px|frameless]] <br>
+
+[[File:18.54.jpg|400px|frameless]] <br>
+
+Attach the cable to the base of the X carriage using 2 small clamps making sure it does not touch moving parts (eg belt).
+
+[[File:18.55.jpg|400px|frameless]] <br>
+
+Identify with Y HOME the 2 x 0, 2 mm² ultra-flexibile cable.
+Use a small clamp to create a point of stand on the bar.
+The clamp must be left wide, as much as possible.
+
+[[File:18.57.jpg|400px|frameless]] <br>
+
+With the X carriage all moved on the side of the Z carrage, apply 3 small clamps on the Y motor cables and Y HOME, taking care not to tighten too much to allow the cables freedom of movement.
+Trim excess of the plastic clamps.
+
+[[File:18.58.jpg|400px|frameless]] <br>
+
+Slightly bend the cables near the clamp with two fingers.
+
+[[File:18.59.jpg|400px|frameless]] <br>
+
+Attach with a long clamp the X carriage cables to the X motor.
+
+[[File:18.60.jpg|400px|frameless]] <br>
+
+Try moving the carriage and make sure that when it is positioned close to the X motor, the cables do not interfere with the moving parts.
+
+[[File:18.61.jpg|400px|frameless]] <br>
+
+Apply a long clamp at the center of the upper beam of the frame and one on top of the 8 bar fixed to the side shoulder of the frame leaving the ring very loosely to allow the passage of the cables will be put in place subsequently.
+Slide the about 140 cm long 4 x 0.2 mm² cable in the clamp.
+
+Halve the 1 x 1 cable to get 2 parts of the same size and insert them into the clamps.
+Insert through the clamps the remaining piece of 4 x 0.5 sq. mm cable.
+
+[[File:18.64.jpg|400px|frameless]] <br>
+
+[[File:18.65.jpg|400px|frameless]] <br>
+
+Strip the 4 x 0.2 cable for about 3 cm (extruder side), and insert a heat shrink 3 cm long, Ø 6,4 mm and heat .
+
+[[File:18.66.jpg|400px|frameless]] <br>
+
+Strip at about 2 mm and weld the wires.
+Strip and weld also the two 1 x 1 sq. mm. cables
+
+
+[[File:18.67.jpg|400px|frameless]] <br>
+
+Strip back about 3 cm of 4 x 0.5 sq. mm. cable . Strip approximately 2 mm and weld the wires.
+
+[[File:18.70.jpg|400px|frameless]] <br>
+
+[[File:18.69.jpg|400px|frameless]] <br>
+
+Insert a Ø 6,4 mm shrink tube and heat it.
+Take the 4 extruder cables and, using wire cutters, balance them and shorten them by about 2 cm. 
+Strip and weld them.
+
+[[File:18.72.jpg|400px|frameless]] <br>
+
+[[File:18.73.jpg|400px|frameless]] <br>
+
+Insert two heat shrink tubing Ø 3,2 mm on the conductors of the 1 x 1 sq. mm cable, then solder the ends to the wires of the extruder marked with the red ring (heater).
+
+
+[[File:18.74.jpg|400px|frameless]] <br>
+
+[[File:18.75.jpg|400px|frameless]] <br>
+
+Heat the tubing.
+
+[[File:18.76.jpg|400px|frameless]] <br>
+
+Insert the two heat shrinkable tubing Ø 2,4 mm about 2 cm long on the two wires of extruder (thermistor), and solder the ends to the yellow and blue wires of the 4 x 0.2 mm cable. Heat the tubing.
+
+
+[[File:18.77.jpg|400px|frameless]] <br>
+
+[[File:18.78.jpg|400px|frameless]] <br>
+
+[[File:18.79.jpg|400px|frameless]] <br>
+
+
+Twist the motor wires of the extruder motor and cut them at about 20 cm.
+
+[[File:18.80.jpg|400px|frameless]] <br>
+
+Strip the wires about 2 mm and weld  them.
+
+[[File:18.81.jpg|400px|frameless]] <br>
+
+Take the 4 x 0.5 mm ² cable and insert the 4 heat shrink tubing Ø 2,4 mm, 2 cm long on the wires.
+
+[[File:18.82.jpg|400px|frameless]] <br>
+
+Solder the wires to the wires of the extruder motor, according to the wiring diagram, then cover the welds with
+the sheath and heat them. Identify the 4 x 0,5 mm cable just welded with "ME" (on the board side).
+
+
+[[File:18.83.jpg|400px|frameless]] <br>
+
+[[File:18.84.jpg|400px|frameless]] <br>
+
+Attach the cables to the arm of the extruder using a long clamp, then join the wires together with two short clamps.
+Leave the cables loose.
+
+
+[[File:18.85.jpg|400px|frameless]] <br>
+
+[[File:18.86.jpg|400px|frameless]] <br>
+
+Cut the red wire of the fan at the diverter.
+Strip and weld both ends.
+
+Attach the cables to the frame and bring them to the board.
+
+
+[[File:18.90.jpg|400px|frameless]] <br>
+
+
+Cut the F strip:
+;*5 Pcs (4 poles)
+;*3 Pcs (3 poles)
+;*2 Pcs (2 poles) 
+
+[[File:18.92.jpg|400px|frameless]] <br>
+
+Strip the 4 x 0 , 2 sq. mm cable in the vicinity of the board (see photo).
+
+[[File:18.93.jpg|400px|frameless]] <br>
+
+Thread 3 cm of Ø 6.4 mm sheath on the cable and heat.
+Cut the yellow and blue wires to about 8 cm in length. Strip them and weld them.
+
+
+[[File:18.94.jpg|400px|frameless]] <br>
+
+[[File:18.95.jpg|400px|frameless]] <br>
+
+Insert 2 poles F strip on "E-THERM" pin strip on the board and  weld them.
+Insert Ø 2.4 mm, 1.5 cm long heat shrink tube on the blue and yellow cables, then proceed
+with welding on the pin-strip just tinned and heat.
+
+Strip and weld the red-black cables. Insert 1.5 cm Ø 2,4 mm heat shrink tubing, solder the wires
+according to the polarity indicated in the wiring diagram and proceed with heat them to narrow the sheaths.
+
+
+
+[[File:18.104.jpg|400px|frameless]] <br>
+
+Strip a 2 x 0.2 mm ² cable and take the microswitch X. Strip the wires and weld, then place
+2 cm of heat shrink tubing Ø 3.2 mm and heat.
+
+[[File:18.105.jpg|400px|frameless]] <br>
+
+Insert 1.5 cm long Ø 3.2 mm sheath in the red and blue wires, solder to the microswitch and proceed with heating.
+
+[[File:18.106.jpg|400px|frameless]] <br>
+
+Insert a geared  washer on the M3 screw, insert the screw into the microswitch and secure it to the motor.
+
+
+[[File:18.107.jpg|400px|frameless]] <br>
+
+[[File:18.108.jpg|400px|frameless]] <br>
+
+use a small clamp to join the microswitch cable with other cables.
+Identify the cable of the switch with "X HOME."
+
+
+[[File:18.109.jpg|400px|frameless]] <br>
+
+[[File:18.110.jpg|400px|frameless]] <br>
+
+Bundle the 3 "HOME" cables and put them as in figures, then attach
+to the frame with a long clamp.
+
+
+[[File:18.111.jpg|400px|frameless]] <br>
+
+[[File:18.112.jpg|400px|frameless]] <br>
+
+Take the "X HOME" wire and cut to a length that allows you to reach the 3 poles pin strip on the board (see diagram).
+Strip back the cable about 2 cm, strip and weld the wires, then insert on the cable about 2 cm of heat shrink tubing Ø 3,2 mm and, on each conductor, 1 cm of Ø 2.4 mm heath shrink tubing. Heat.
+
+[[File:18.113.jpg|400px|frameless]] <br>
+
+Repeat the same procedure to connect the cables relating to the "Z HOME" and "Y HOME". Grouping the three cables "HOME" with a small clamp.
+
+
+[[File:18.114.jpg|400px|frameless]] <br>
+
+[[File:18.115.jpg|400px|frameless]] <br>
+
+[[File:18.116.jpg|400px|frameless]] <br>
+
+Insert 2 cm of heat shrink tubing Ø 3.2 mm on the two 1 x 1 mm ² wires and cut to a length that allows welding to its 4 poles pin-strip on the board (see wiring diagram).
+'''Note:''' A wire must be soldered on the first two pins and the second on the other two as shown in the picture
+
+
+[[File:18.117.jpg|400px|frameless]] <br>
+
+[[File:18.118.jpg|400px|frameless]] <br>
+
+Cut the 4 x 0.5 sq. mm cable of the extruder motor as shown in the figure, then remove the tubing about 5 cm. 
+
+[[File:18.119.jpg|400px|frameless]] <br>
+
+
+Strip and weld the wires, insert about 3 cm of heat shrink tubing Ø 6.4 mm on the cable and put 1.5 cm of Ø 2.4 mm sheath on the 4 conductors.
+proceed with the welding of the wires on its 4-poles pin-strip (see diagram).
+
+[[File:18.120.jpg|400px|frameless]] <br>
+
+Cut the 4 x 0.5 sq. mm cable of the "Z" axis motor as shown in the figure, then remove the tubing for about 9 cm.
+
+[[File:18.121.jpg|400px|frameless]] <br>
+
+Strip and weld the wires, insert about 3 cm of heat shrink tubing Ø 6,4 mm on the cable and the 1.5 cm of Ø 2, 4 mm sheath on the four wires.
+proceed with the welding of the wires on the corresponding pin-strip (see diagram).
+
+
+[[File:18.122.jpg|400px|frameless]] <br>
+
+Cut the 4 x 0.5 sq. mm cable of the "Y" axis motor as shown in the figure, then remove the tubing for about 7 cm.
+
+
+[[File:18.124.jpg|400px|frameless]] <br>
+
+Strip and weld the wires, insert about 3 cm of heat shrink tubing Ø 6,4 mm on the cable and the 1.5 cm of Ø 2, 4 mm sheath on the four wires.
+proceed with the welding of the wires on the corresponding pin-strip (see diagram).
+
+Twist the wires of the "X" axis motor so that they remain close, then cut to a length that allows to reacht the relative 4-poles pin-strip on the board.
+Insert a shrink tube Ø 3,2 mm in the just twisted cable.
+
+[[File:18.126.jpg|400px|frameless]] <br>
+
+[[File:18.127.jpg|400px|frameless]] <br>
+
+Strip and weld the wires and insert on each of them 1.5 cm of a Ø 2.4 mm sheath .
+Weld to the related pin-strip according to the electric diagram. Group 3 motor cables and secure them with a short clamp to the screw securing the board.
+
+At the end of the procedure the wiring should be as shown in the figure.
+
+
+[[File:18.129.jpg|400px|frameless]] <br>
+
+Attach the white cable to the black screw terminal of the power supply, respecting the polarity shown in the wiring diagram.
+
+
+[[File:18.131.jpg|400px|frameless]] <br>
+
+'''Very important:'''
+make sure the switch of the tension output is set to 15 V.
+
+[[File:18.132.jpg|400px|frameless]] <br>
+
+Connect the USB cable to the USB connector on the board.
+
+
+[[File:18.134.jpg|400px|frameless]] <br>
+
+==Calibration of X and Y Limit== 
+Click on the down arrow indicated with -Y to move the printing plate stop when the nozzle of the extruder coincides with the end of the epoxy base.
+
+
+[[File:19.1.jpg|400px|frameless]] <br>
+
+[[File:19.2.jpg|400px|frameless]] <br>
+
+[[File:19.3.jpg|400px|frameless]] <br>
+
+Bring forward the base so you can adjust the screw that pushes the switch so that it will operate when the nozzle of the extruder is at the end of the base in epoxy glass.
+Warning: when the nozzle of the extruder reaches the end of the epoxy the microswitch MUST issue a "click".
+
+[[File:19.4.jpg|400px|frameless]] <br>
+
+[[File:19.5.jpg|400px|frameless]] <br>
+
+Click on the arrow to the left indicated with -X to move the printing plate and stop when the nozzle of the extruder coincides with the end of the epoxy base.
+
+[[File:19.6.jpg|400px|frameless]] <br>
+
+Bring the base again on the left so that you can adjust the screw that pushes the switch so that it will operate when the nozzle of the extruder is at the end of the base in epoxy glass.
+Warning: when the nozzle of the extruder reaches the end of the epoxy the microswitch MUST issue a "click".
+
+
+[[File:19.7.jpg|400px|frameless]] <br>
+
+[[File:19.8.jpg|400px|frameless]] <br>
+
+[[File:19.9.jpg|400px|frameless]] <br>
+ 
+==Adjustment of the height of the extruder arm and of the Z limit==
+
+Place the epoxy base centered under the nozzle of the extruder by clicking on the X and Y arrows.
+Click on the down arrow indicated with -Z to move the extruder arm and stop when the nozzle of 'extruder reaches the proximity of the epoxy base end.
+
+[[File:20.1.jpg|400px|frameless]] <br>
+
+Rotate by hand (with care to avoid damaging the machine) the item highlighted in the picture up to touch the nozzle in the center of the base in epoxy glass.
+
+[[File:20.2.jpg|400px|frameless]] <br>
+
+Move the base by clicking on the X and Y ( ) arrows until matching the nozzle of the extruder with a corner. Adjust the height of the base by turning the geared  washers in plastic so as to touch the nozzle at the base in epoxy glass.
+
+[[File:20.3.jpg|400px|frameless]] <br>
+
+Perform the same operation on the remaining three corners.
+
+[[File:20.4.jpg|400px|frameless]] <br>
+
+Place the nozzle of the extruder at the center of the base by clicking on the X and Y arrows.
+
+[[File:20.5.jpg|400px|frameless]] <br>
+
+Tighten the screw until the microswitch makes a "click".
+
+[[File:20.6.jpg|400px|frameless]] <br>

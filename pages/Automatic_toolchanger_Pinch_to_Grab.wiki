@@ -1,0 +1,28 @@
+{{Development
+|name = Automatic toolchanger Pinch to Grab
+|status = development
+|description = Automatic toolchanger Pinch to Grab
+|image = tr12_190.jpg
+|license = Creative Commons - Attribution - Non Commercial - Share Alike CC-BY-NC-SA
+|author = MaukCC
+|Based on = 
+}}
+
+
+=Description=
+
+With an automatic toolchanger you want the dynamic tool (the tool in use) to be held in place as securely as possible.
+
+We also want as much contact surface as possible for watercooling. (as described in [[Automatic toolchanger watercooling]])
+
+
+=Method of solution=
+
+By method of Pinch and Grab we will pinch the dynamic tool into the toolholder. 
+
+The toolholder has a static surface and a dynamic moving surface towards the static surface, and in between those 2 surfaces, the active tool is pinched and grabbed.
+
+
+This method is licensed under Creative Commons - Attribution - Non Commercial - Share Alike by MaukCC
+
+[[Category:3D printing development]]

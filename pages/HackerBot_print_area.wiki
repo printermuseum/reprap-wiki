@@ -1,0 +1,44 @@
+{{RepRapNavigation|name=HackerBot}}
+
+
+==== Assembling Print area====
+
+{| class="wikitable"
+|+ Print area 300x300
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Print bed || PCB 300x300 heatbed
+|-
+| align=center | 1 || Heatbed Aluminum 300x300 || 12V/24V
+|-
+| align=center | 4 ||  Heatbed springs || 25mm length compression spring (1.2mm wire)
+|-
+| align=center | 4 || M3x35 socket head cap screw || use a washer to avoid scratching the heatbed
+|-
+| align=center | 1 || Cable holder support || 
+|-
+| align=center | 2 || M3x14 socket head cap screw || cable holder support screws 
+|-
+| align=center | 4 || Back binder clip || 
+|-
+|}
+
+
+'''First assemble and check: [[MK Heatbed wiring]]'''
+
+
+[[File:Hackerbot-print-plate.jpg|600px|thumb|center|]]
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #FFFBCC; border: 1px solid #FFCC01; text-align:center; font-size:x-large;">'''** Print area COMPLETE **</div>
+
+
+----
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #00FF00; border: 1px solid #808080; text-align:center; font-size:x-large;">'''** GO TO >> [[HackerBot base]] **</div>
+
+[[Category:HackerBot|print area]]

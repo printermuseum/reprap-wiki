@@ -1,0 +1,44 @@
+{{Development:Stub}}
+
+ These are good resources for creating wiki pages.
+ [[Very Messy Example]] and [[Columbus]] 
+ --[[User:Sebastien Bailard|Sebastien Bailard]] 07:23, 10 September 2010 (UTC)
+
+{{Development
+|name = Perfect T-Slot Bot
+|description = T-Slot Bot
+|license = [[GPL]]
+|author = HereinCS
+|categories = [[:Category:T-Slot|T-Slot]][[Category:T-Slot]],[[:Category:Files Missing|Files Missing]][[Category:Files Missing]]
+}} 
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?4,76497 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?4,76497,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=Size=
+I wouldn't mind building a t-slot machine for your wiki. A 16 x 24" machine foot print will likely limit the build area to 12" x 18" at most, or do you mean a machine that can build 16 x 24"?
+
+=Linear Guides=
+I'd like to use metal rods as linear guides rather than THKs, since custom THD rails can run quite a bit costly. Can you suggest a reputable linear rod dealer that can cut the rods to custom lengths?
+
+=Motion Control=
+How about timing belts on all the axis? Is that possible? I don't see any belt drives on the z axis.
+
+=Working Notes, Please Log In and Edit=
+I'm not sure exactly what you are looking for for the wiki, or how to do a wiki. 
+
+=Parts List=
+
+=Build Instructions=

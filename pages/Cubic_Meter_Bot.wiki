@@ -1,0 +1,79 @@
+{{Development:Stub}}
+
+ These are good resources for creating wiki pages.
+ [[Example]] and [[Columbus]] 
+ --[[User:Sebastien Bailard|Sebastien Bailard]] 07:23, 10 September 2010 (UTC)
+
+{{Development
+|name = Cubic Meter Bot
+|description = A new metal RepRap
+|license = [[GPL]]
+|author = Bogdan.kecman
+|reprap = Sui Generis
+|categories = {{tag|Examples}},{{tag|Files Missing}}
+}} 
+
+[[Image:example.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+
+----
+
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:cubic_meter_bot_solid_model.xml.zip|.xml.zip]], [[media:cubic_meter_bot_solid_model.stl.zip|.stl.zip]]
+| [[User:Bogdan.kecman|--Bogdan.kecman]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:cubic_meter_bot_many_parts.zip|.xml.zip]], [[media:cubic_meter_bot_many_parts.stl.zip|.stl.zip]]
+| [[User:Bogdan.kecman|--Bogdan.kecman]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:cubic_meter_bot_even_more_files.zip|.xml.zip]], [[media:cubic_meter_bot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Bogdan.kecman|--Bogdan.kecman]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Bogdan.kecman|--Bogdan.kecman]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ Please edit this and click the links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+[[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+=Description=
+
+A [[Scaling#scaling_to_larger_RepRap|scaled up]] [[RepRap]] with a 1000x1000x1000mm build area.
+
+==Design Goals==
+
+# to be able to print [[ABS]]/[[PLA]]/[[PP]]/[[PE]] (so just like any ordinary reprap/repstrap).
+# to be able to print [[Silicone]]/{{tag|Clay}} and other {{tag|Paste}} like substances.
+# to have minimum 2 heads, easy changeable, possibly with automated changing mechanism (for e.g. like a [[Plotter]])
+# to be able to do 2.5D [[Milling]] ([[Milling Head]])
+# high precision (error below  0.005mm)
+# low price (to be under 2000GBP)
+# to be easy to assemble
+# big print area (1x1x1m)
+# [[Heated Bed]]
+# [[Heated Chamber]]
+
+The one thing that might be there too is using a printer head attachment too so one can print solutions but that's not one of the goals. I want to have it precise enough to support it, if I get there I can easily work on further add ons.
+
+== Other large-print-volume printers ==
+
+* [[BigRap]] aka [[MegaRap]]
+[[scaling#scaling to larger RepRap | scaling to larger RepRap]] has a few ideas on making a RepRap with a larger print volume, and lists other large-print-volume RepRaps.

@@ -1,0 +1,66 @@
+{{Development:Stub}}
+
+ These are good resources for creating wiki pages.
+ [[Very Messy Example]] and [[Columbus]] 
+ --[[User:Sebastien Bailard|Sebastien Bailard]] 07:23, 10 September 2010 (UTC)
+
+{{Development
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = 
+|author = 
+|reprap = Sui Generis
+|categories = [[:Category:T-Slot|T-Slot]][[Category:T-Slot]],[[:Category:Needs Parts List|Needs Parts List]][[Category:Needs Parts List]],[[:Category:Needs Build Instructions|Needs Build Instructions]][[Category:Needs Build Instructions]],[[:Category:Files Missing|Files Missing]][[Category:Files Missing]], [[:Category:Needs Render|Needs Render]][[Category:Needs Render|Needs Render]]
+}} 
+
+
+
+----
+=Files=
+*Coming Soon!
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Grass_Roots-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:grass_roots_bot_solid_model.xml.zip|.xml.zip]], [[media:grass_roots_bot_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Grass_Roots-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:grass_roots_bot_many_parts.zip|.xml.zip]], [[media:grass_roots_bot_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Grass_Roots-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:grass_roots_bot_even_more_files.zip|.xml.zip]], [[media:grass_roots_bot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Grass_Roots-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ Please edit this and click the links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+[[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+=Bill of Materials/Parts List=
+* Coming Soon
+
+=Build Instructions=
+* Coming Soon
+
+=More Examples=
+*[[Flickr Example]]
+*[[Video Example]]
+*[[Very Messy Example]]

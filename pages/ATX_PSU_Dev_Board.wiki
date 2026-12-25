@@ -1,0 +1,164 @@
+{{Development
+|image = atxpsudevboard.JPG
+|status = Working
+|name = ATX PSU Dev Board
+|description = A board to break an ATX power supply connector into terminals.
+|license = Creative Commons Attribution-ShareAlike 3.0
+|author = johnnyr
+|reprap = SparkFun ATX breakout board
+|categories = [[:Category:Electronics|Electronics]]
+|url = [https://github.com/ultimachine/ATX-PSU-Dev-Board Github]
+}}This board is inspired and based on http://www.sparkfun.com/products/9558 . It has wider traces to carry more current.
+Source at https://github.com/ultimachine/ATX-PSU-Dev-Board.
+
+
+=BOM=
+*Fuse1       11A             M FR1100
+*Fuse2       5A              M FR500
+*Fuse3       5A              M FR1100
+*Fuse4       5A              M FR500
+*Fuse5       5A              M FR500
+*ATX1                        ATX24RH            ATX24_RIGHT_ANGLE
+*Header Pin1                 1X02
+*Header Pin2                 1X06
+*LED1            Green       LED3MM
+*LED2            Green       LED3MM
+*Resistor1       30R  5Watt  HPS923
+*Resistor2       22R  3Watt  CA4050
+*Resistor3       1Kohm
+*Resistor4       1Kohm
+*Pad X2                       MSTBA10
+
+= Introduction =
+
+== What's in the box ==
+
+[[File:ATXDEVBOARDKit.png|frame|none|alt=|Bag Layout]]
+
+= Preparation =
+
+== Tools ==
+
+The following tools and materials are required to assemble the ATX PSU Dev Board:
+
+* Soldering Iron
+* Solder
+* Flush/diagonal cutters
+
+Additional tools that might be helpful, but not required:
+
+* Lead bender (some 3D printable ones can be found online)
+
+== Soldering ==
+
+If you do not have prior experience soldering, we recommend checking out a few of the following websites for tutorials.
+
+* http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
+* http://www.ladyada.net/media/common/soldering.pdf
+* http://store.curiousinventor.com/guides/How_to_Solder
+* http://www.sparkfun.com/tutorials/106
+* http://radiojove.gsfc.nasa.gov/telescope/soldering.htm
+
+= Assembly =
+== Etching ==
+
+Use attached file to [[MakePCBInstructions|etch]]
+[[File:Atxpsudevboard_0-1b.pdf]]
+
+== Board Orientation ==
+
+The components of this board will be inserted on the side with the outlines.
+
+[[File:ATXDEVBOARDCorrect-side.png|frame|none|alt=|Correct Side]]
+
+== Step 1 ==
+
+Begin by inserting the two 1k ohm [http://en.wikipedia.org/wiki/Resistors resistors] and the [http://en.wikipedia.org/wiki/LED LEDs] into the board. The LEDs should have the longest lead in the hole facing the resistor. If they are inserted incorrectly they will not work. This is because they are diodes. Diodes only allow current to flow in one direction. Resistors are not [http://en.wikipedia.org/wiki/Electrical_polarity polarized] components, so they can be inserted in any orientation.
+
+[[File:ATXDEVBOARDStep-01.png|frame|none|alt=|Step 1]]
+
+== Step 2 ==
+
+Next flip over the board and solder the components in. You may need to slightly bend the leads to prevent the componets from falling out of the board.
+
+[[File:ATXDEVBOARDStep-02.png|frame|none|alt=|Step 2]]
+
+== Step 3 ==
+
+Now that the components are soldered in and secure, you can cut the leads.
+
+[[File:ATXDEVBOARDStep-03.png|frame|none|alt=|Step 3]]
+
+== Step 4 ==
+
+The [http://en.wikipedia.org/wiki/Fuse_%28electrical%29 fuses] will be inserted next. They have a coating that slightly descends down the leads as shown below.
+
+[[File:ATXDEVBOARDFuse.png|frame|none|alt=|Resetable Fuse]]
+
+In order to make a good connection the fuses should slightly hover over the holes. This is so the coating on the leads does not interfere with soldering. You want to bring the fuse above the board. This can be done with RepRap filament or something else, such as a long screw. The orientation of the fuses does not matter.
+
+[[File:ATXDEVBOARDStep-04.png|frame|none|alt=|Step 4]]
+
+== Step 5 ==
+
+You will need to remove the filament before continuing.
+
+[[File:ATXDEVBOARDStep-05.png|frame|none|alt=|Step 5]]
+
+Now is a good opportunity to inspect the solder joints. Since the connectors and fuses on this board might carry as much as 10 amps you want a good solder connection. You can check the quality of the solder joint by looking at the other side of the leads. A good connection is shown on the left lead, with a potentially weak one on the right lead. Add some [http://en.wikipedia.org/wiki/Flux_%28metallurgy%29 flux] and reheat the joint to touch-up the connections if needed.
+
+[[File:ATXDEVBOARDSolder-joint.png|frame|none|alt=|Solder Joint]]
+
+== Step 6 ==
+
+Next you will want to solder in the remaining resistors. Again, orientation does not matter for resistors.
+
+[[File:ATXDEVBOARDStep-06.png|frame|none|alt=|Step 6]]
+
+== Header Pin Preparation ==
+
+Next locate the header pins in the parts bag. You will need to break them into a strip of 6 and 2 as shown below. This can be done with flush cutters.
+
+[[File:ATXDEVBOARDHeader-break.png|frame|none|alt=|Split header pins]]
+
+== Step 7 ==
+
+Solder the header pins as shown.
+
+[[File:ATXDEVBOARDStep-07.png|frame|none|alt=|Step 7]]
+
+== Step 8 ==
+
+Add the recieving end for the pluggable headers.
+
+[[File:ATXDEVBOARDStep-08.png|frame|none|alt=|Step 8]]
+
+== Step 9 ==
+
+Next you will want to add the ATX connector. It has barbs on the housing that should clip onto the circuit board. Make sure the connector is well seated before soldering.
+
+[[File:ATXDEVBOARDStep-09.png|frame|none|alt=|Step 9]]
+
+You have now completed assembly of the ATX PSU Dev Board!
+
+= Usage =
+
+In order to turn the power supply on, a jumper between &quot;PS ON&quot; and &quot;GND&quot; must be added. Optionally, this can be connected to a micro controller.
+
+[[File:ATXDEVBOARDStep-10.png|frame|none|alt=|PS_ON Jumper]]
+
+When an ATX power supply is connected to the board and turned on the &quot;PW OK&quot; and &quot;5V&quot; light will turn on. Otherwise if not turned on but connected, just the &quot;5V&quot; light will be on.
+
+[[File:ATXDEVBOARDStep-11.png|frame|none|alt=|Testing a power supply]]
+
+Finally you can connect the pluggable headers into the board and power your project!
+
+[[File:ATXDEVBOARDStep-12.png|frame|none|alt=|Pluggable headers inserted]]
+
+= Source =
+
+The source for the ATX PSU Dev Board can be found in the UltiMachine repositories on GitHub.com at https://github.com/ultimachine/ATX-PSU-Dev-Board.
+
+= Issues =
+
+Product support inquiries can be directed to [[email removed] [email removed]]. In the event there is an error in the documentation or problem with the board, please report the issue to the bug tracker at https://github.com/ultimachine/ATX-PSU-Dev-Board/issues.

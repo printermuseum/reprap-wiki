@@ -1,0 +1,127 @@
+{{Wip}}
+__TOC__
+
+== Introduction ==
+This Q&A format FAQ is organised very loosely on the typical lifecycle of a reprap project, that is the questions are collected under headings which match the various phases a typical reprapper may go through in building and using a reprap machine.  If a particular section becomes unwieldy then perhaps the older questions can be relegated to an overflow FAQ for that particular topic.
+
+== Inquire ==
+
+=====Where can I find an overview?=====
+* See: [[About]]
+* See: [[General_FAQ]]
+=====Where can I find help and support?=====
+* See: [[Help]]
+* http://forums.reprap.org
+* irc://irc.freenode.net/#RepRap is a great source of info and help.
+
+=====What is the history of the reprap?=====
+* See: [[RepRap_Family_Tree]]
+
+== Aquire ==
+=====Where can I buy a reprap?=====
+* [http://forums.reprap.org/index.php?93 Reprap Forum Marketplace]
+* [[Mendel_Buyers_Guide#Fully_Assembled_Mendel_Kits|Mendel Buyers Guide: Kits]]
+* [http://ebay.com Ebay] and search for "reprap"
+* [http://220v.biz/3d 220v.biz]
+
+=====Where can I source the parts to build a reprap?=====
+* See: [[Mendel_Buyers_Guide]]
+* See: [[Printing_Material_Suppliers]]
+
+==Construct==
+
+=====Which reprap derivative should I build?=====
+* [[What Tooling Do You Have|Repstrap]] - Suitable if you don't have the desire or money to buy a set of printed parts, and have access to tools and materials (or junk), plus the aptitude, time, and interest to knock something together (or simply the desire to learn).  Or when you simply want to tinker on something of your own design.
+* [[Prusa Mendel]] - Fewer parts, simpler design. This is the design most people are building now.
+* [[Mendel Build Manual|Mendel]] - This is the older design, much more complicated than the Prusa.
+* [[Huxley]] - A simplified and smaller version of the Mendel, but still capable of printing Mendel parts.
+* [[Darwin Build Manual|Darwin]] - The oldest RepRap design. Not recommended to build at this time.
+
+=====What is a repstrap?=====
+A 3D printer cobbled together from whatever parts you can find which will eventually allow you to print the parts for a reprap machine, or to simply use as a stand alone machine. Derived from the term '''bootstrap''', as in [http://en.wikipedia.org/wiki/Bootstrapping#Straps_on_leather_boots "to pull yourself up by your bootstraps"]
+
+===Hardware===
+
+===Electronics===
+
+===== Handy Hints =====
+* Q: Should stranded copper wires be tinned with solder before connecting to screw terminals.
+* A: Industrial best practice is to NOT tin wires that are to be [[Wire termination for screw terminals|terminated with screw terminals]].
+
+=====Which electronics should I use?=====
+
+* Ramps: RepRap [[Arduino_Mega_Pololu_Shield]]
+* [[Smoothieboard]], 32bit, simple to configure
+* [[Sanguinololu]]
+* [[Generation 7 Electronics]], ideal for DIYers
+* [[Repic]], This is still in development
+* [[List_of_electronics|See a more complete list here]]
+
+===Firmware===
+=====Which firmware should I use?=====
+If using RAMPS:
+Sprinter: https://github.com/kliment/Sprinter, Sprinter has built in SD Card support.
+
+==Calibrate==
+
+Walk through: [[Calibration]]
+
+=====It doesn't work! How can I find out what I should try?=====
+* [[Troubleshooting]]
+* http://forums.reprap.org
+====="Circles not coming out Circles"=====
+http://forums.reprap.org/read.php?151,71788
+====="Shifted Layers / Offset Layers / Missed Steps"=====
+http://reprap.org/wiki/Shifted_layers
+
+====="Blobbing due to small pauses."=====
+http://forums.reprap.org/read.php?151,79837
+
+==Design and Model==
+=====What (open source) 3d modelling tool should I use? =====
+
+* [http://www.openscad.org Openscad] - The Programmers Solid 3D CAD Modeller
+See [[Useful Software Packages#2D and 3D CAD software]] for other open-source and closed-source 3D modelling software.
+
+==Prepare==
+===GCode===
+=====What can I use to produce gcode?=====
+* [http://fabmetheus.crsndoo.com Skeinforge]
+* [https://github.com/timschmidt/repsnapper Repsnapper] 
+* (others?)
+
+===Repsnapper===
+
+===Skeinforge===
+=====How do I tame Skeinforge?=====
+* You don't. It tames you. In other words, have patience!
+
+=====Why does my extruder not work after ugrading/installing Skeinforge 40 (11.02.24)?=====
+* See: http://forums.reprap.org/read.php?154,75635
+* Also see Ohmeye's post: http://www.mendel-parts.com/new_forum/phpBB3/viewtopic.php?f=37&t=256
+
+==Print==
+
+
+==Contribute==
+=====Where can I find ideas for improving reprap?=====
+See: [[FutureToolIdeas]], [[:Category:Development]], [[Ideas to place]], [[Development_Pathway]], [[FuturePlans]]
+
+=====How do I know what is actively being developed?=====
+* Try: [[Development]] and [[:Category:Developments_by_status]]
+
+==Dispose==
+=====Where can I sell my reprap?=====
+* [http://ebay.com Ebay]
+* [http://forums.reprap.org/list.php?94 RepRap For Sale Forum]
+
+=====Are there any special rules or laws when disposing parts or materials from a reprap project? For example throwing away waste feedstock?=====
+PLA: Toss this on your compost dump, or return it to a depot as plant waste.
+
+[[Category:Community| ]]
+[[Category:RepRap machines| ]]
+[[Category:Suppliers| ]]
+[[Category:Software| ]]
+[[Category:Electronics| ]]
+[[Category:Troubleshooting| ]]
+[[Category:Tutorials]]

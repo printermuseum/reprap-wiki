@@ -1,0 +1,60 @@
+{{Languages}}
+
+{{Prusa i3 Rework Sommaire_IT}}
+
+{{Development
+|name = Prusa i3 Rework
+|status = working
+|image = PRUSA_i3_Front.jpg
+|description = Prusa Mendel Iteration 3 rework based on the EiNSTeiN VARIANT.
+|license = [[GPL]]
+|author = eMotion-Tech
+|reprap = Prusa i3
+|categories = [[Category:Prusa Mendel| ]] [[:Category:Cartesian-XZ-head|XZ-head]] [[Category:Cartesian-XZ-head]] 
+|url = [http://www.thingiverse.com/thing:119616 Thingiverse]
+[https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github]
+}}Lo scopo di questa pagina è creare una guida per assemblare una stampante 3D modello Prusa Mendel i3.
+
+La macchina e le istruzioni per l'assemblaggio hanno licenza GPL. I files sono disponibili qui :
+
+* STL files disponibili su [http://www.thingiverse.com/thing:119616 Thingiverse] and [https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github]
+
+
+== Presentazione Prusa Mendel i3 ==
+
+La [[Prusa_i3|Prusa Mendel i3]] è la terza versione della stampante 3d open source Prusa Mendel. La nostra versione è basata su un frame in alluminio tagliato ad acqua e barre filettate. Il movimento sugli assi è garantito da barre lisce, nastri dentati e pulegge o barre filettate e motori NEMA 17.
+
+== Tavola dei contenuti ==
+
+[[Image:Visuel_Prusa_i3_Rework.png|right|thumb|400px|Vista di una Prusa i3 Rework.]]
+
+# [[Prusa i3 Rework Introduction/it|Introduzione]]
+# [[Prusa i3 Rework Bill of materials/it|Elenco dei materiali]] 
+# [[Prusa i3 Rework Y axis assembly/it|Assemblaggio asse Y]] 
+# [[Prusa i3 Rework X axis assembly/it|Assemblaggio asse X]]
+# [[Prusa i3 Rework Connecting X axis and Z axis/it|Connessione asse X ed asse Z]]
+# [[Prusa i3 Rework Motor assembly/it|Assemblaggio motori]]
+# [[Prusa i3 Rework X and Y axis motions/it|Movimenti degli assi X ed Y]]
+# [[Prusa i3 Rework Heated bed assemblyr/it|Assemblaggio heated bed]]
+# [[Prusa i3 Rework Extruder assembly/it|Assemblaggio estrusore]]
+# [[Prusa i3 Rework Electronics and wiring/it|Elettronica e connessioni]]
+
+== Miglioramenti ==
+
+* Estrusore migliorato: Magma Hotend (by Trinity Lab) supportato.
+* Nuovo collettore di raffreddamento per Magma Hotend.
+* Ingranaggio di rinvio Y con sistema tensionatore.
+* Ingranaggio terminale X con blocco termine.
+* Miglioramento ingranaggio terminale X per supportare cuscinetti a sfera 624.
+* Motore Y con blocco termine.
+* Aggiunto ingranaggio terminale Z in sito.
+
+== Fonti ==
+
+* Prusa Mendel i3 EiNSTeiN VARIANT su [http://reprap.org/wiki/Prusa_i3_Build_Manual#EiNSTeiN_VARIANT Reprap.org]
+* Estrusore modificato progettato da ch1t0 su [http://www.thingiverse.com/thing:76660 Thingiverse]
+* [http://www.replikeo.com/it/stampanti-3d/9-prusa-i3-3d-printer-full-kit-.html Kits da 249$]
+
+== Aiuto e supporto ==
+
+Potete trovare contatti attraverso i seguenti siti web [http://www.emotion-tech.com/ eMotion Tech] ou [http://www.reprap-france.com/ Reprap-France.com] attraverso la sezione Contatti.

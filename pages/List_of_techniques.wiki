@@ -1,0 +1,31 @@
+Ideas and techniques relating to RepRap and cheap construction techniques in general.
+
+===RepRap 3D Printer===
+* [http://reprap.org/bin/view/Main/WebHomeRepRap 3D Printer]
+===RepRap Associated Technology===
+* RepRap [[Scanning]] Head, such as [[SplineScan]], perhaps with a [[Scanning Spindle]]
+* Automated coil winder, maybe along the lines of the [http://www.lindsaybks.com/dgjp/djgbk/coil/index.html Gingery winder] but for building motor coils (DC or steppers)
+====Advanced Tools====
+* [http://www.rsc.org/delivery/_ArticleLinking/DisplayHTMLArticleforfree.cfm?JournalCode=LC&Year=2006&ManuscriptID=b518362f&Iss=5   A paper on microfluidic design] - An automated chemical factory that can mix and distill multiple components, while controlling temperature and pressure.
+
+====Measurement Tools and Scientific Apparatus====
+* Digital Oscilloscope
+* [http://xoscope.sourceforge.net/hardware/hardware.html Digital Oscilloscope - PC sound card based]
+* [http://www.bitscope.com/ Digital Oscilloscope - PC USB based]
+** discussion: "Cheap digital storage oscilloscope" http://forums.reprap.org/read.php?13,5086,33775 ; wiki page: http://opencircuits.com/oscilloscope
+* Automated PCR unit[http://en.wikipedia.org/wiki/PCR PCR unit]. Perhaps a continuation of the impressive work by [http://www.sciam.com/article.cfm?articleID=00035C6C-229B-1C74-9B81809EC588EF21&catID=2  Eva Harris]
+
+====Power Generation====
+* A small [[Wind Turbine]]
+* A small [[Water Turbine]]
+* A fusion reactor (experimental so far, no proof of concept) [http://www.fusor.net/ The Open-source Fusor Consortium]
+
+====Communication and Computing====
+* [[ASelf-organisingPeer-to-peerCell-basedWi-FiNetwork | A self-organising peer-to-peer cell-based Wi-Fi network]]
+
+== Further reading ==
+
+* [[What would you make]]
+
+[[Category:Development]]
+[[Category: Theory & Research]]

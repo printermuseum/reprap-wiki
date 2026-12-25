@@ -1,0 +1,61 @@
+{{RepRapNavigation|name=HackerBot}}
+
+=Panels=
+{| {{table}} border=1
+|+ '''Cover panels'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 4 || Lower panel black PMMA || 449x79x5mm
+|-
+| align=center | 1 || mid panel black PMMA || 449x449x5mm
+|-
+| align=center | 2 || side panel PMMA 5mm || 449x429x5mm
+|-
+| align=center | 1 || rear panel PMMA 5mm || 449x305x5mm
+|-
+| align=center | 1 || connector panel PMMA 5mm || 449x90x5mm
+|-
+| align=center | 42 || M5x10 button head screw ||
+|-
+| align=center | 4 || panel supports || + M5x10 with post nut
+|-
+| align=center | 1 || Backside cables holder || + M5x20 with post nut
+|-
+| align=center | 1 || mid panel chaincable holder || + n.2 M3x10 + n.1 M3x12 + n.3 washer + n.3 nut
+|-
+| align=center | 2 || mid panel hinge || + n.8 M5 nut + n.8 M5 washer
+|-
+| align=center | 2 || Door magnets || 
+|-
+| align=center | 1 || 60x60x15 fan ||
+|-
+| align=center | 1 || 60mm fan cover||
+|-
+| align=center | 4 || M3x30 + n.8 washer + n.4 nut ||
+|-
+|}
+
+
+
+{| {{table}} border=1
+|+ '''TOUCH LCD'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 2 || LCD supports || 5mm PMMA
+|-
+| align=center | 2 || LCD supports (backside) || 3mm PMMA
+|}
+
+
+
+[[File:Hackerbot fully assembled.jpg|600px|thumb|center|Hackerbot fully assembled]]
+
+
+(OUTDATED, CHECK GITHUB) Side panel DXF: [[File:hackerbot_panels_DXF.zip]]
+
+
+[[Category:HackerBot|panels]]

@@ -1,0 +1,39 @@
+{{Development
+|name = Axxess Display Module
+|status = experimental
+|image = IMG_20110503_155416.jpg
+|url=[http://www.genericmaker.com/category/display-module/ My Blog]
+|description = Release Version 1.0
+|author = GeorgeH
+|categories = {{tag|Electronics interface with display}}
+|cadModel = PDF
+}}
+
+
+== Details ==
+<div style="margin-bottom:20px;">
+* 1200 baud serial (slow enough to bitbang!)
+* 16 character, 2 line LCD
+* Four buttons
+</div>
+
+== Module Images ==
+<gallery>
+Image:axxess_display_module_open_case.jpg|Open case
+Image:IMG_20110503_155416.jpg|Module in case
+Image:axxess_display_module_std_connecter.jpg|Standard connecter
+</gallery>
+
+== Pinout ==
+Pin # - Wire Color
+* 1 - Red - 12v (for min and max values, see LM78L05ACM datasheet)
+* 2 - Green - Rx
+* 3 - White - Tx
+* 4 - Black - GND
+
+== Schematic and Protocol Specification ==
+{|
+| [[File:Axxess_Display_Schematic.png|left|200px|thumb]]
+|}
+
+[[:File:DisplayModule.zip|Zip archive with schematic and other development information]]

@@ -1,0 +1,42 @@
+{{Deprecated|Gen7 Board 1.4.1}}
+
+{{Gen7Board}}
+
+[[File: Gen7 Board 1.4.jpeg | 300px | right | Generation 7 Electronics v1.4]]
+Gen7 Board v1.4 has received an enhancement while keeping the same PCB layout and is now superseded by [[Gen7 Board 1.4.1]]. The enhancement is a well researched, bigger MOSFET, making the heatsink obsolete.
+
+====Reason for the Bugfix Release====
+
+See [[Gen7 Research#Test_results]]. The numbers speak on their own, especially the ones in the second diagram (PWM at 76&nbsp;Hz).
+
+====How to upgrade from v1.4 to v1.4.1====
+
+If your RepRap works fine and the heated bed MOSFET gets only moderately hot, there is no need to upgrade. If you're not that lucky, an upgrade means replacing the heated bed MOSFET with this part:
+
+{| border="1"
+! Name
+! Count
+! Designations
+! colspan="6" | Vendors
+! Remarks
+|-
+! MOSFET IRLB 8743
+| align="right" | 1
+| Q2
+|
+|
+|
+| [http://de.rs-online.com/web/p/products/7259325/ RS]
+|
+| [http://de.mouser.com/ProductDetail/International-Rectifier/IRLB8743PBF/?qs=9%252bKlkBgLFf0SI%252bgMkWN%2fsMIlhC1ATvGCun7mMhjGa5Q%3d Mouser]
+|
+|}
+
+To ease desoldering the previous one, cutting it at it's pins is a good idea, so you can unsolder each pin seperately. After that, solder the new one in and ... you're already done. There's no need to reconfigure your firmware or doing other fancy things.
+
+====Technical Details====
+
+MOSFETs are usually vastly oversized, as even big ones still come with a reasonable price tag. So the simple reason for the replacement is it's better reliability and the heatsink going away. Board space for future expansions!
+
+
+[[Category:Generation 7 electronics]]

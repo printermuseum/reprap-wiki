@@ -1,0 +1,147 @@
+{{Languages}}
+
+----
+<center>[[P3Steel/it|Introduzione]] | [[P3Steel Bill of materials/it|Elenco materiali]] | [[P3Steel Proteins/it|Proteins]] | [[P3Steel Vitamins/it|Vitamins]] | [[P3Steel Steel Frame Parts Painting/it|Verniciare il telaio in acciaio]] | [[P3Steel main steel frame assembly/it|Assemblaggio del telaio]] | [[P3Steel Y axis assembly/it|Assemblaggio asse Y]] | [[P3Steel X axis assembly/it|Assemblaggio asse X]] | [[P3Steel Connecting X axis and Z axis/it|Connessione asse X e asse Z]] | [[P3Steel Motor assembly/it|Assemblaggio motori]] | [[P3Steel X and Y axis motions/it|Movimento asse X e Y]] | [[P3Steel Heated bed assembly/it|Assemblaggio piano riscaldato]] | [[P3Steel Extruder assembly/it|Montaggio Extruder]] | [[P3Steel Electronics and wiring/it|Elettronica e cablaggi]] | [[P3Steel Extras/it|Extra]]</center>
+----
+
+= [http://www.reprap.org/wiki/P3Steel_Proteins Proteins] =
+Per la P3Steel abbiamo bisogno di meno pezzi stampati in confronto alla "Prusa i3" in quanto la struttura principale è in acciaio:
+{| class="wikitable" 
+|- align="center"
+! Componente !! Quantità
+|- align="center"
+! Endstop Holders (*1)
+| 3
+|- align="center"
+! X-Axis Motor end
+| 1
+|- align="center"
+! X-Axis idler end
+| 1
+|- align="center"
+! X carriage
+| 1
+|- align="center"
+! Y belt holder
+| 1
+|- align="center"
+! Extruder (*2)
+| 1
+|}
+
+(*1): Possono essere tutti uguali o diversi per ognuno degli assi (X, Y e Z).
+
+(*2): Si compone di diverse parti in plastica a seconda del modello di estrusore scelto.
+
+Per le parti stampate consultare [[P3Steel Proteins/it]].
+
+= Vitamins =
+
+Nel gergo RepRap, "vitamin" sta ad indicare una parte non stampata, quindi con questo termine si indicano tutte le parti che una RepRap non può replicare (stampare). Per ulteriori dettagli si rimanda alla pagina [[P3Steel Vitamins/it]].
+
+==Elettronica==
+
+{| class="wikitable" 
+|- align="center"
+! Componente !! Quantità !! Prezzo !!Totale
+|- align="center"
+| Scheda Arduino Mega 2560 (o compatibile)
+| 1
+| --
+| --
+|- align="center"
+| Scheda RAMPS 1.4
+| 1
+| --
+| --
+|- align="center"
+| Driver motore passo-passo.
+| 4
+| --
+| --
+|- align="center"
+| Finecorsa.
+| 3
+| --
+| --
+|- align="center"
+| [[RepRapDiscount_Smart_Controller|LCD Controller]]
+| 1(Consigliato)
+| --
+| --
+|- align="center"
+| [[Choosing_a_Power_Supply_for_your_RepRap|Alimentatore]]
+| 1
+| --
+| --
+|}
+
+Consultare la pagina [[P3Steel Electronics and wiring/it]]per i dettagli.
+
+==Parti Meccaniche==
+
+{| class="wikitable" 
+|- align="center"
+! Componente !! Quantità !! Prezzo !!Totale
+|- align="center"
+! Cuscinetto lineare LM8UU
+| 11
+| --
+| --
+|- align="center"
+! Cuscinetto 608zz
+| 2
+| --
+| --
+|- align="center"
+! Altri cuscinetti (in sospeso)
+| --
+| --
+| --
+|- align="center"
+! Puleggia GT2
+| 2
+| --
+| --
+|- align="center"
+! Cinghia GT2, 6mm
+| 2m
+| --
+| --
+|- align="center"
+! Giunto flessibile 5 x 5 mm
+| 2
+| --
+| --
+|- align="center"
+! Motore passo-passo (stepper) NEMA 17
+| 5
+| --
+| --
+|}
+
+==Barre==
+
+=== Barre filettate ===
+
+Grazie alla costruzione in acciaio sono necessarie solo 2 barre filettate:
+
+* 2x Barra filettata M5x295 mm
+
+=== Barre lisce ===
+
+6 barre lisce in acciaio inox (eventualmente cromato):
+* 2x Ø8x375 mm Asse X.
+* 2x Ø8x341 mm Asse Y (350mm per la versione frame 2.01).
+* 2x Ø8x320 mm Asse Z.
+
+==Bulloni e rondelle==
+
+La struttura e montata con 40 bulloni M3 x 12mm, si consigliano dadi autobloccanti.
+
+Sono inoltre necessarie viti esagonali M3 per i motori (stepper), dadi M5 per le barre filettate dell' asse Z e varie viti dadi e rondelle per l'estrusore, supporti, finecorsa e terminale.
+
+
+Per un elenco più dettagliato consultare [[P3Steel Vitamins/it]].
+
+[[Category:P3Steel]]

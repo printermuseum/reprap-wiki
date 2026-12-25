@@ -1,0 +1,24 @@
+{{Languages|Eagle_Library}}
+{{Development
+|description = 
+|author = 
+|reprap = 
+|categories = {{tag|Electronics manufacturing}}
+|url = [File:RepRap.lbr]
+}}
+
+Этот файл содержит коллекцию компонентов для электроники RepRap. Поместите файл RepRap.lbr в каталог Eagle\lbr.
+
+Смотрите [[Useful Software Packages#CAD software for electronics]] для получения информации о других программах для электроники.
+
+==Официальная версия==
+Вы можете найти текущую версию «официального» файла reprap.lbr на [https://github.com/reprap/electronics/blob/master/reprap.lbr/ Reprap GitHub]
+
+==Другое==
+Здесь есть немного дополнительных витаминов. Они были созданы потому, что была нужна [[Pololu stepper driver board|плата шагового двигателя Pololu]] и защита для Arduino Mega.
+
+Не стесняйтесь добавлять любые компоненты, которые используются в электронике RepRap.
+
+[[File:RepRapjr.lbr]]
+
+На странице [http://opencircuits.com/PCB_Footprints Open Circuits: PCB footprints] перечислены еще несколько библиотек в формате Eagle, gED

@@ -1,0 +1,39 @@
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?109 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?109,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=Please Log In and Edit=
+
+=Meetings=
+==Location==
+RepRap [[Map]] link.
+
+==Time==
+''Arbitrarily: 7pm Tuesday every other week, starting with the second Tuesday in January. (edit this)''
+
+
+=Community/Resources=
+* http://arduino.cc/blog/2010/06/25/bacarobo-budapest-the-first-european-stupid-robot-competition/
+* http://nextlab.hu/
+* http://fablabbudapest.com/
+* http://arduino.kibu.hu/
+* http://www.kitchenbudapest.hu/hu/about
+
+=Members=
+*[[User:Example User]]
+*[[User:Example User]]
+*
+*
+
+[[Category:RUG]]

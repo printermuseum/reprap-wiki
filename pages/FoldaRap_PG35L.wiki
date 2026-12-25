@@ -1,0 +1,27 @@
+Back to the [[FoldaRap_Build_Manual#Extruder|FoldaRap_Build_Manual]]
+
+[[File:Foldarap_pg35l_flat.jpg|thumb|right|300px|Don't forget to make a flat on the shaft if there isn't one, using a file]]
+[[File:Foldarap_extruder-idler.jpg|thumb|right|300px|with a rubber roller]]
+[[File:Foldarap_extruder-idler_bearing-603zz.jpg|thumb|right|300px|with a bearing and a bolt]]
+
+[[File:PG35L.jpg|200px]] '''x1''' extruder motor (50cm)
+[[File:M3x12.jpg|200px]] '''x2'''
+
+[[File:FoldaRap_extruder-idler2.jpg|200px]] '''extruder-idler'''
+
+(some early versions are using a rubber roller instead)
+
+If your motor came with an aluminium gear, here is how I remove them (M4 bolt+hammer+vice) :
+
+<videoflash>pT2zk--KqBo|320|240</videoflash>
+
+<videoflash>XdfJH7XhZbk|320|240</videoflash>
+
+==Wiring==
+
+*For the geared stepper PG35L, after trying the three sequence (as suggested by [[StepperMotor#Shortcut_for_finding_the_proper_wiring_sequence]]), I found the order : Black (1B), Green (1A), Orange (2A), Yellow (2B)
+
+
+For the Pololu settings : 0.32 for the Vref
+
+[[Category:Foldable RepRap]]

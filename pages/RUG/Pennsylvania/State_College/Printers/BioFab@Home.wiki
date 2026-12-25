@@ -1,0 +1,88 @@
+[[File:Linear Bearings.jpg|right|thumb|x200px]]
+
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|[[File:FAB@HOME_LOGOPrototype.png‎|frameless|x110px]]
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+|[[RUG/Pennsylvania/State_College/Printers/BioFab@Home | BioFab@Home]] <includeonly> <!-- PRINTER'S LOGO --> [[File:Unit_beta_small.png|link=RUG/Pennsylvania/State_College/PSU_Unit_B|25px|alt=Beta]] </includeonly> 
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|Acrylic
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|Syringe
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+| - <noinclude>
+|-
+|Design: 
+</noinclude>
+<!-- DESIGN -->
+|Fab@Home
+<noinclude>
+|-
+|Electronics: 
+</noinclude>
+<!-- ELECTRONICS -->
+|RAMPS<noinclude>
+|-
+|Firmware: 
+</noinclude>
+<!-- FIRMWARE -->
+|Marlin
+<noinclude>
+|-
+|Operation Status:
+</noinclude>
+<!-- Operation Status -->
+| [[File:Thumb down.png|frameless|25px]]
+</onlyinclude>
+|}
+|}
+
+
+
+
+{{RUG/Pennsylvania/State_College/Printers/BioFab@Home/Navbar}}
+
+=Introduction=
+This is the page for the State College Rep Rap User Group's (SCRUG) Fab@Home 3D printer that is being converted to print a variety of biological materials. The printer was originally constructed in accordance to the original Fab@Home Model 1 design, incorporating the original electronics and single-syringe tip extruder. The build progress was documented [http://reprap.org/wiki/RUG/Pennsylvania/State_College/Printers/PSU_Fab@Home here].
+
+
+=Log=
+
+{|class="wikitable" border="1" style="border-collapse:collapse;
+!Date
+!Modification / Problem
+|-
+
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+|-
+|6/13/2014
+|Up and running very smoothly! Double linear bearings on Y fixed slop on the axis.
+|-
+|6/9/2014
+|Tested with linear bearings on all axes. Good movement, but needs double bearings on Y for proper stability.
+|-
+|04/22/2014
+|Extruder tested and working. Can both extrude and retract water
+|-
+|03/24/14
+|Successful conversion to RAMPS 1.4 electronics with 1/8 step settings and 300 mm/sec speeds. 
+|-
+|02/24/14
+|Beginning conversion to RAMPS 1.4
+|-
+|}
+
+[[Category:RUG, Pennsylvania, State College]]

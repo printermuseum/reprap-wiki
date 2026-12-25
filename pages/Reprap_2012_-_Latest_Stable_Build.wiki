@@ -1,0 +1,31 @@
+'''Reprap 2012 LSB''' <br/>
+-finalized April 30th, 2012. [http://forums.reprap.org/read.php?2,124973 Developers forum topic].
+
+What follows is list of the working and modern Open Source components that are widely supported by the Reprap.org community. '''This is not a list of every design, part, or software.''' This LSB shall expire on December 31st, 2012 at the latest, at which time it will be reviewed and a 2013 LSB will be adopted.
+
+Users that would like to contribute to the reprap project can help by editing and adding to the wiki pages linked below or help construct a new instruction set to conform to the [[Printer_Build_Instructions_Outline|build instructions outline]].
+
+==Frame==
+[[Prusa Mendel]]  I2
+
+==Electronics==
+[[Ramps]]
+
+==Firmware==
+[[Marlin]]
+
+==Extruder==
+
+===Hot end=== 
+[[J_Head_Nozzle|J Head]]
+
+===Cold end===
+[[Wade%27s_Geared_Extruder|Wades Geared Extruder]]
+
+==Interface Software==
+[[Printrun]] 
+
+==Slicing Software==
+[[Slic3r]]
+
+[[Category:RepRap machines]]

@@ -1,0 +1,206 @@
+<center>[[P3Steel Vitamins|English]] • [[P3Steel Vitamins/es|Español]] • [[P3Steel Vitamins/it|Italiano]]</center>
+----
+<center>[[P3Steel|Introduction]] | [[P3Steel Bill of materials|Bill of materials]] | [[P3Steel Proteins|Proteins]] | [[P3Steel Vitamins|Vitamins]] | [[P3Steel Steel Frame Parts Painting|Painting the steel frame parts]] | [[P3Steel main steel frame assembly|Main steel frame assembly]] | [[P3Steel Y axis assembly|Y-axis assembly]] | [[P3Steel X axis assembly|X-axis assembly]] | [[P3Steel Connecting X axis and Z axis|Connecting X-axis and Z-axis]] | [[P3Steel Motor assembly|Motor assembly]] | [[P3Steel X and Y axis motions|X and Y-axis motions]] | [[P3Steel Heated bed assembly|Heated bed assembly]] | [[P3Steel Extruder assembly|Extruder assembly]] | [[P3Steel Electronics and wiring|Electronics and wiring]] | [[P3Steel Extras|Extras]]</center>
+----
+
+
+In RepRap jargon, a [[vitamin]] (also called an "imported part" or "non-printed part") is anything that you need to make a RepRap, which a RepRap cannot itself make.
+
+
+=Lasercut parts=
+
+The P3Steel frame is essentially built from 3mm [[Builders/LaserCut RepStraps | lasercut]] steel. CAD Drawings are available from [https://github.com/jbabio/P3Steel GitHub] and author's page on [http://www.thingiverse.com/thing:157303 Thingiverse].
+
+{| class="wikitable" 
+|- align="center"
+! P3Steel V1.2 !!P3Steel V2.0  
+|- align="center"
+| [[File:P3S_3mm_lasercut_1.2_irobri.png|500px]]
+| [[File:P3S_3mm_lasercut_2.0_irobri.png|500px]]
+|- align="center"
+| Has 3 Bearings on Y Carriage and 4 point heated bed leveling system.
+| Has 4 Bearings on Y Carriage and 3 or 4 point heated bed leveling system.
+|}
+
+
+'''P3Steel V2.01:'''
+
+[[File:PRUSA_i3_steel_3mm_lasercut_2.01d_irobri_color.jpg|600px|P3Steel V2.01]]
+
+CAD file for version 2.01: [[File:PRUSA_i3_steel_3mm_lasercut_2.01d_irobri.dwg]]
+
+
+'''P3Steel V2.5:'''
+
+[[File:PRUSA_i3_steel_3mm_lasercut_2.5DXL_e_irobri_color.jpg|600px|P3Steel V2.5]]
+
+CAD file for version 2.5: [[File:PRUSA_i3_steel_3mm_lasercut_2.5DXL_e_irobri.dwg.zip]]
+
+=Mechanical Parts=
+== Bearings ==
+{| class="wikitable" 
+|- align="center"
+! Image !!Part !! Quantity !! Unit price !!Total cost !! Commentaries
+|- align="center"
+| [[File:P3S_LM8UU.png|100px]]
+| LM8UU [[linear bearing]]s
+| 11
+| --
+| --
+| 4 for the Y carriage, 4 for the Z carriage and 3 for the X carriage.
+|- align="center"
+| [[File:P3S_608.png|100px]]
+| 608zz axial [[ball bearing]]s
+| 2+3
+| --
+| --
+| One for each X and Y-axis idlers.
+Three for a Wade's extruder (but depends on the extruder model).
+|- align="center"
+| [[File:P3S_608.png|100px]]
+| Other axial bearings (depends on the extruder model)
+| --
+| --
+| --
+| --
+|}
+
+== Motors & couplings ==
+{| class="wikitable" 
+|- align="center"
+! Image !!Part !! Quantity !! Unit price !!Total cost !! Commentaries
+|- align="center"
+| [[File:P3S_GT2.png|100px]]
+| GT2 Pulleys
+| 2
+| --
+| --
+| For x and y axis belt drives. Attach directly to Nema 17s.
+|- align="center"
+| [[File:P3S_Correa_GT2.png|100px]]
+| GT2 Belt (2 x 1m)
+| 2 meters total
+| --
+| --
+| For x and y axis movement.
+|- align="center"
+| [[File:P3S_Acoplador_5mm.png|100px]]
+| Flexible coupling 5mm to 5mm
+| 2
+| --
+| --
+| Couple the Z-Axis motors to the threaded rods.
+|- align="center"
+| [[File:Motor-pap.png|100px]]
+| [[NEMA 17]] Stepper motors
+| 5
+| --
+| --
+| 1 for the X-axis, 1 for the Y-axis, 2 for the Z-axis and 1 for the extruder.
+|}
+
+==Rods==
+
+=== Threaded rods ===
+
+Only 2 M5 threaded rods are needed:
+
+* 2x Threaded rod M5x295 mm (305mm for version 2.5)
+
+=== Smooth rods ===
+
+6 Smooth rods are needed of the following sizes:
+* 2x Ø8x375 mm for X-Axis (385mm for version 2.5)
+* 2x Ø8x341 mm for Y-Axis (350mm for versions 2.01 and 2.5)
+* 2x Ø8x320 mm for Z-Axis (330mm for version 2.5)
+
+== Screws ==
+
+Approximately (with a reasonable safety margin):
+
+ 80 x M3 nyloc nuts.
+ 4 x M5 0.8 pitch nuts. (for z axis rods to drive x-carriage)
+
+ 60 x M3 12mm hex screws.
+ 20 x M3 20mm hex screws.
+ 20 x M3 8mm hex screws.
+
+ 20 x M3 washers.
+
+  2 x M8 30mm hex screws.
+  2 x M8 nyloc nuts.
+ 10 x M8 washers.
+
+The above does not include the screws, washers and nuts needed by the extruder / hotend subassembly. Stainless steel (vs. mild steel or carbon steel) M3 screws and nuts are much preferable, specially for the frame assembly.
+
+=Electronics=
+{| class="wikitable" 
+|- align="center"
+! Image !!Part !! Quantity !! Unit price !!Total cost !! Commentaries
+|- align="center"
+| [[File:P3S_Mega_2560.png|100px]]
+| Arduino Mega 2560 board (or compatible)
+| 1
+| --
+| --
+| The printer's "brain".
+|- align="center"
+| [[File:P3S_RAMPS.png|100px]]
+| [[RAMPS]] 1.4 board
+| 1
+| --
+| --
+| Interface betwen the arduino board and the hardware. 
+|- align="center"
+| [[File:P3S_Stepstick.png|100px]]
+| Stepper motor drivers.
+| 4
+| --
+| --
+| Drive the motors
+|- align="center"
+| [[File:P3S_EndStop.png|100px]]
+| Mechanical endstops.
+| 3
+| --
+| --
+| Endstops are required to calibrate the home position for each of the X, Y and Z-axis. Mechanical, optical or magnetic sensors can be used.
+|- align="center"
+| [[File:P3S_SmartLCD.png|100px]]
+| [[RepRapDiscount_Smart_Controller|12864 Graphics LCD Controller or 2004 LCD Smart Controller]]
+| 1(Optional)
+| --
+| --
+| An LCD controller allows printing without having a computer connected to the Arduino, by reading G-code from an SD card.
+|- align="center"
+| [[File:P3S_PSU.png|100px]]
+| ATX PSU or LED strip 12V power supply.
+| 1
+| --
+| --
+| See [[Choosing a Power Supply for your RepRap]]. We want 12V@16A minimum.
+|}
+
+=Extruder / Hotend=
+
+This is a tough choice for people building their first RepRap printer, as it can become a major stumbling point during the first attempts to print a 3D object.
+
+If you are not yet an experienced RepRap builder/user, it is strongly suggested that you purchase a hotend with potentially local support i.e. from the same local shop where you usually buy filament from. Once you have decided on a specific hotend, you can decide on an extruder design compatible with it and with the P3Steel.
+
+As of early 2015, there are two popular choices for hotends:
+- E3D all-metal hotends.
+- J-head type hotends.
+
+As for the extruder type, these basically fall into two categories:
+- Direct drive extruders.
+- Wade's geared extruders.
+
+The P3Steel version 2.5 supports single or dual Bowden extruders.
+
+
+== Heated Bed ==
+
+There are a few options out there for heated beds, the simplest and most popular seems to be the mk3 as seen [[http://reprap.org/wiki/PCB_Heatbed#MK3_ALU-Heatbed_Dual_Power here]]. Refer to instructions for your particular bed for leveling and usage procedures (some recommend panes of glass be used to print on, although it is not necessary with the mk3).
+
+
+[[Category:P3Steel]]

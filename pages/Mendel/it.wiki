@@ -1,0 +1,83 @@
+{{Languages|Mendel}}
+
+{{RepRap IT|name=Mendel|version=II|image=mendel.jpg|description=
+
+La macchina a destra è la stampante RepRap chiamata "Mendel", dal [http://it.wikipedia.org/wiki/Gregor_Mendel precursore della moderna genetica]. <br/>
+È la seconda versione, nuova e migliorata: piccola per poter stare su una scrivania, ma con una capacità di stampa sufficiente per realizzare grossi oggetti (vedi [[#Specifiche Mendel |Tabella specifiche]]).
+La macchina è fatta di parti acquistabili da fornitori locali od online, e parti che può produrre da sola - tutti i componenti strutturali translucidi.
+Nella fotografia, sullo sfondo, potete vedere il software RepRap che si utilizza per stampare gli oggetti. Su questo sito forniamo il software ed i disegni costruttivi, gratuitamente e con licenza open source. Il costo dei componenti che dovrete comprare da fornitori di vostra scelta è di circa 400 - 450€. L'idea di reperire il materiale necessario e costruire una macchina da soli può sembrare scoraggiante, ma quest'area della wiki è dedicata a rendere l'intero processo il più facile possibile.
+
+Clicca sui Link "How To ..." qui sopra per consigli sulla costruzione, sull'utilizzo e altro ancora...
+
+Sparsi nella documentazione della RepRap Mendel vi sono alcuni video di addestramento sulla costruzione e l'utilizzo. Possono anche venire consultati [[Videos#RepRap_Instructional_Videos|tutti assieme in un solo posto QUI]]. 
+
+È possibile visionare alcuni esempi di Mendel degli utenti, nonché dove essi si sono procurati le varie componenti, su [[Mendel_Source_Logs]].
+}}
+Quì si trovano i file in 3d per [http://objects.reprap.org/mediawiki/images/1/1a/MendelSolidworks.zip - Solidworks 2010 - 18mb] delle parti meccaniche ed elettroniche per la REPRAP MENDEL.
+
+== Specifiche Mendel ==
+
+La tabella seguente contiene le specifiche della macchina.
+
+{| class="wikitable"
+|- style="background-color:#999999;"
+!
+! Metrico
+! Sistema imperiale / americano
+|-
+| Produttore
+| colspan="2" style="text-align:center;" | RepRap (o chiunque lo voglia...)
+|-
+| Modello
+| colspan="2" style="text-align:center;" | Mendel
+|-
+| Tecnologia
+| colspan="2" style="text-align:center;"  | FFF (Fused Filament Fabrication) / Estrusione termoplastica
+|-
+| Costo dei materiali||[[Mendel materials procurement#Revised Costing|&euro;400]]||[[Mendel materials procurement#Revised Costing|$520]]
+|-
+| Costo di manutenzione annuale||Eventuale oliatura = &euro;5. Può stampare le sue stesse parti (per sostituzione) al costo del materiale usato (filamento).||Eventuale oliatura = $8. Può stampare le sue stesse parti (per sostituzione) al costo del materiale usato (filamento).
+|-
+| Dimensioni ||500 mm (L) x 400 mm (P) x 360 mm (H)||20” (W) x 16” (D) x 14” (H)
+|-
+| Peso ||7.0 kg||15.5 libbre
+|-
+| Dimensioni in scatola di montaggio ||200 mm (L) x 200 mm (P) x 140 mm (H)||8” (W) x 8” (D) x 5.5” (H)
+|-
+| Materiali||[[PLA]], [[HDPE/it|HDPE]], [[ABS]] e altri. Utilizza filamenti ø 3 mm.|| [[PLA]], [[HDPE/it|HDPE]], [[ABS]] e altri. Utilizza filamenti ø 1/8”.
+|-
+| Costo dei materiali||[[PLA]]: &euro;22/kg, [[HDPE/it|HDPE]]: &euro;11/kg, [[ABS]]: &euro;17/kg|| [[PLA]]: $14/lb, [[HDPE/it|HDPE]]: $7/lb, [[ABS]]: $10/lb
+|-
+| Velocità||15.0 cm<sup>3</sup> per ora (test effettuato con [[PLA]], simile per altri materiali). [http://www.3dprinting-r2c2.com/?q=content/r2c2-running-reprap-mendel-his-maximum-speed-725mms Velocità massima degli Assi X e Y: 725mm/s].|| 0.92 pollici<sup>3</sup> per ora (test effettuato con [[PLA]], simile per altri materiali).
+|-
+| Accuratezza||Diametro ugello 0.5 mm, finitura minima 2 mm, precisione di posizionamento 0.1 mm, spessore dello strato 0.3 mm||Diametro ugello 0.020”, finitura minima 0.080”, precisione di posizionamento 0.004", spessore dello strato 0.012”
+|-
+| Finitura
+| colspan="2" style="text-align:center;" | Abbastanza buona
+|-
+| Volume delle parti stampate||1110 cm<sup>3</sup>||67.7 pollici<sup>3</sup>
+|-
+|}
+
+(Con le impostazioni standard di rifornimento, la velocità di estrusione solida di 15.0 cm<sup>3</sup> all'ora è equivalente ad una velocità di volume stampato di 19.0 cm<sup>3</sup> all'ora.)
+
+== Mendel vs. Darwin ==
+
+Mendel sostituisce la prima versione di RepRap, chiamata Darwin. [http://dev.www.reprap.org/bin/view/Main/RepRapOneDarwin Per istruzioni sulla Versione I "Darwin" si segua questo link.]
+
+Mendel ha subito i seguenti miglioramenti chiave rispetto alla versione Darwin:
+
+* Area di stampa più grande, minore ingombro
+* Migliorata la scorrevolezza dell'asse Z con suo minore inceppamento
+* Migliore efficienza degli assi
+* Montaggio semplificato
+* Possibilità di cambiare velocemente l'hotend (per riprendere il lavoro in caso di danneggiamento )
+* Più leggera e trasportabile
+
+Questo video illustra i miglioramenti (in lingua Inglese):
+
+{{#ev:vimeo|6983001|640x480|left}}
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+Per un confronto numerico [http://blog.reprap.org/2009/09/darwin-vs-wedge-numbers.html si veda questo post nel blog].
+
+[[Category:Cartesian-XZ-head]]

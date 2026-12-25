@@ -1,0 +1,87 @@
+[[Category:Foldable_RepRap]]
+[[Category:FoldaRap_Development]]
+
+See this thread from the Wanted forum http://forums.reprap.org/read.php?95,158212 (or in [http://forums.reprap.org/read.php?110,158720 FR]) and this [http://forums.reprap.org/read.php?282,159683 nice contest] from Deuxvis :)
+
+==How to join ?==
+See also : [[FoldaRap_Buyers_Guide#How_to_replicate_a_FoldaRap_.21]]
+
+If you want to join you must have a well calibrated printer. The quality test is as following :
+
+#Print the 20x20 test part [https://github.com/EmmanuelG/Foldarap/blob/master/stl/other%20versions/test%20for%2020x20%20extrusion.stl] and measure it with a caliper
+#If the number looks good try it on a piece of 20x20mm extrusion (ask for a sample if you don't have one)
+#If it can fit, try something harder : a hinge-inner
+#Then a Z-top
+#And as the most difficult part : a x-motor (it must slide without play nor friction)
+#Ultimately you can send me the printed parts for a last verification, and I'll give you a note on three criterias
+
+*Quality : does the parts looks good ?
+*Precision : if the extrusion profile can fit with little or no force
+*Motion : if the part slide well on the profile
+
+If the parts are good enough you'll be welcome to join the network :)
+
+
+'''Google-group here : https://groups.google.com/forum/#!forum/fdmn'''
+
+==Actual State of stocks/production==
+Check the google docs [https://docs.google.com/spreadsheet/ccc?key=0AhIULNbrukiadFBUVGpvb3gzeG5Xa2hhcXRlcXpMUEE spreadsheet]
+
+==Network==
+The names in bold are those that sended me parts and who have passed a basic quality control.
+
+{| class="wikitable sortable"
+|+ 
+|- style="background-color:#f0f0f0;"
+! Reprap !! From !! Print example !! Precision on the t-slot test (target : 20mm +/- 0,05mm) !! Additional notes 
+|-
+| '''Pomalin''' || France || [[File:FDMn_Pomalin_test.jpg|100px]] || [[File:FoldaRap_P2Pedition_640x360.jpg|100px]] || -
+|-
+| '''Japimpact''' || France || [[File:FDMn_Japimpact_test.jpg|100px]] || [[File:FoldaRap_P2Pedition_640x360.jpg|100px]] || -
+|-
+| '''Xav83''' || France || [[File:FDMn_Xav83_test.jpg|100px]] || [[File:FoldaRap_P2Pedition_640x360.jpg|100px]] || -
+|-
+| '''BenBois''' || Germany || [[File:FDMn_Wooz_test.jpg|100px]] || [[File:FoldaRap_P2Pedition_640x360.jpg|100px]] || -
+|-
+| '''Djamuka''' || France || [[File:FDMn_Djamuka_test.jpg|100px]] || [[File:FoldaRap_P2Pedition_640x360.jpg|100px]] || -
+|-
+| '''Hughht5''' || UK || [[File:FDMn_hughht5.jpg|100px]] || [[File:FoldaRap_P2Pedition_640x360.jpg|100px]] || -
+|-
+| '''Whoops''' || France || [[File:FDMn_Whoops.jpg|100px]] || [[File:FoldaRap_P2Pedition_640x360.jpg|100px]] || -
+|-
+| '''Matthieu''' || France, Caen || [[File:FDMn_mdebar.jpg|100px]] || [[File:FoldaRap_P2Pedition_640x360.jpg|100px]] || [email removed]
+|-
+| '''Chemillé''' || France || - || - || FoldaRap 034
+|-
+| Ponpont || France || [[File:FDMn_Ponpont_test.jpg|100px]] || - || -
+|-
+| Deuxvis || France || - || 19,89 || ça devrait être bon :)
+|-
+| Hugo || France || [[File:FDMn_Hugo-print.jpg|100px]] || - || partant
+|-
+| Raoullevert || France || - || - || bientôt en test
+|-
+| Gerald || France || - || - || Foldarap #007
+|-
+| Philippe || France || - || casting || rear-foot-left done
+|-
+| Vivien || France, Metz || [[File:FDMn_Vivien_test.jpg|100px]] || Quality : 3.5/5 Precision : 3/5 Motion : 2/5 || contact
+|-
+| Mathias W. || France || - || - || -
+|-
+| Antoine V. || France || - || - || -
+|-
+| Levulcain || France || [[File:FDMn_Levulcain-print.jpg|50px]] || - || test en cours
+|-
+| Sylvain C. || France || - || will be casted || 2 parts (foot-rear) sent for casting
+|-
+| Labomedia || France || - || y-idler || FoldaRap #012
+|-
+| Nicolas E. ||France|| - || - || FoldaRap #021
+|-
+|}
+
+==Inspiration==
+*http://opensourceecology.org/wiki/Distributive_Enterprise
+*http://en.wikipedia.org/wiki/Adhocracy
+*http://www.sensorica.co/ and http://valuenetwork.referata.com/wiki/Main_Page

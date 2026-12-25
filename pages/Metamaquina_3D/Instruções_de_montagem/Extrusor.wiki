@@ -1,0 +1,538 @@
+== Extrusor ==
+
+Extrusor é um componente da Metamáquina 3D formado pelo '''bico extrusor''' e pelo '''bloco extrusor'''.
+
+
+
+
+== Montagem do bloco extrusor ==
+
+
+
+
+=== Componentes ===
+
+<table class="wikitable sortable" border="1" style="text-align:center;">
+ <tr>
+   <td scope="col" class="unsortable">Imagem</td>
+   <td>Nome</td>
+   <td>Quantidade</td>
+ </tr>
+<tr>
+   <td>[[Image:mm3d_engrenagemtratora.jpg|150px]]</td>
+   <td> engrenagem tratora </td>
+   <td> 1 </td>
+ </tr>
+<tr>
+   <td>[[Image:mm3d_travapinca2.jpg|150px]]</td>
+   <td> trava pinça </td>
+   <td> 1 </td>
+ </tr>
+<tr>
+   <td>[[Image:mm3d_parafuso trator.jpg|150px]]</td>
+   <td> parafuso trator </td>
+   <td> 1 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_01.jpg|150px]]</td>
+   <td> bloco extrusor </td>
+   <td> 1 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_02.jpg|150px]]</td>
+   <td> pinça </td>
+   <td> 1 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_03.jpg|150px]]</td>
+   <td> porca M4 </td>
+   <td> 2 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_04.jpg|150px]]</td>
+   <td> parafuso M4x50 rosca parcial </td>
+   <td> 2</td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_05.jpg|150px]]</td>
+   <td> mola CM2083 (4mm de espessura) </td>
+   <td> 2 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_06.jpg|150px]]</td>
+   <td> rolamento 608zz (8mm diâmetro interno) </td>
+   <td> 3 </td>
+ </tr>
+ <tr>
+   <td>[[Image:MM-Drive-gear.png|150px]]</td>
+   <td> pinhão de extrusão </td>
+   <td> 1 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_08.jpg|150px]]</td>
+   <td> porca M3 </td>
+   <td> 3 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_09.jpg|150px]]</td>
+   <td> parafuso M3x25 panela </td>
+   <td> 1 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_10.jpg|150px]]</td>
+   <td> pedaço de barra roscada </td>
+   <td> 1 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_11.jpg|150px]]</td>
+   <td> parafuso M3x10 sem cabeça </td>
+   <td> 1 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_12.jpg|150px]]</td>
+   <td> arruela M3 </td>
+   <td> 8 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_13.jpg|150px]]</td>
+   <td> arruela M4 </td>
+   <td> 2 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_14.jpg|150px]]</td>
+   <td> parafuso M3x10 </td>
+   <td> 4 </td>
+ </tr>
+ <tr>
+   <td>[[Image:mm3d_extrusor_componentes_15.jpg|150px]]</td>
+   <td> motor de passos </td>
+   <td> 1 </td>
+ </tr>
+</table>
+
+=== Instruções ===
+
+1.1) Passe o pequeno '''pedaço de barra roscada''' por um '''rolamento 608zz''' e encaixe-os na parte interna da '''pinça'''. Encaixe também uma '''porca M3''' no espaço destinado a ela no interior da '''pinça'''. 
+
+[[Image:mm3d_extrusor_01.jpg|200px]]
+[[Image:mm3d_extrusor_02.jpg|200px]]
+[[Image:mm3d_extrusor_03.jpg|200px]]
+
+
+1.2) Encaixe dois '''rolamentos 608zz''' em seus respectivos lugares no '''bloco extrusor'''. Prenda a base da '''pinça''' com um '''parafuso M3x25 panela''', que se comportará como o eixo de uma dobradiça, sem se esquecer da '''arruela M3'''.
+
+[[Image:mm3d_extrusor_04.jpg|200px]]
+[[Image:mm3d_extrusor_06.jpg|200px]]
+[[Image:mm3d_extrusor_07.jpg|200px]]
+
+
+1.3) Introduza '''porcas M4''' nas cavidades preparadas na parte superior do bloco extrusor.
+
+[[Image:mm3d_extrusor_08.jpg|200px]]
+
+1.4)Retire (corte) entre 2 e 3 voltas das '''molas CM2083'''. Em cada um dos '''parafusos M4x50 com rosca parcial''' coloque, nesta ordem, uma das '''molas CM2083''' recém cortadas e uma '''arruela M4'''. 
+
+[[Image:mm3d_cortedamola.jpg|200px]]
+[[Image:mm3d_molacortada.jpg|200px]]
+[[Image:mm3d_parafusocommolaearruela.jpg|200px]]
+
+1.5) Coloque uma '''porca M3''' na cavidade preparada da '''trava-pinça'''. Logo após, insira os '''parafusos M4x50 com rosca parcial''' nos orifícios restantes do verso da '''trava-pinça''', isto é, no lado oposto ao da '''porca M3'''.
+
+[[Image:mm3d_travapinca.jpg|200px]]
+[[Image:mm3d_travapincaeparafuso1.jpg|200px]]
+[[Image:mm3d_travapincaeparafuso2.jpg|200px]]
+
+
+1.6) Insira os '''parafusos M4x50 com rosca parcial''', preparados no passo acima, nas '''porcas M4''' anteriormente posicionadas no '''bloco extrusor'''. Não rosqueie totalmente os parafusos para que eles possam ser arqueados. Levante-os, encaixe a '''pinça''' junto ao corpo do '''bloco extrusor''' e desça os '''parafusos M4x50 com rosca parcial''', assegurando-se de que a '''pinça''' foi travada. 
+
+[[Image:mm3d_travapincaeblocoextrusor.jpg|200px]]
+[[Image:mm3d_travapincaeblocoextrusor2.jpg|200px]]
+[[Image:mm3d_travapincaeblocoextrusor3.jpg|200px]]
+
+1.7) Na '''trava-pinça''' ainda é necessário um terceiro parafusos que irá mantê-la em posição. Para tanto, coloque 4 '''arruelas M3''' em um '''parafuso M3x10''' e insira-o na '''porca M3''' da trava-pinça (preparada no passo "1.5"). Assim que a '''trava-pinça''' estiver presa à '''pinça''', termine de rosquear os '''parafusos M4x50 com rosca parcial''' no '''bloco extrusor'''.
+
+[[Image:mm3d_parafuso M3x10earruelasM3.jpg|200px]]
+[[Image:mm3d_travapincaeblocoextrusor4.jpg|200px]]
+
+
+1.8) Coloque 3 '''arruelas M3''' nas 3 cavidades restantes do '''bloco extrusor''', insira 3 '''parafusos M3x10''' nessas cavidades e prenda-os no '''motor de passos'''. O conector embutido no '''motor de passos''' deve ficar para cima, inclinado na direção da '''pinça'''.
+
+[[Image:mm3d_blocoextrusorearruelas.jpg|200px]]
+[[Image:mm3d_blocoextrusoremotor.jpg|200px]]
+
+1.9) Para fixar o '''pinhão de extrusão''' ao '''motor de passos''', introduza uma '''porca M3''' dentro da cavidade projetada no próprio pinhão e atarrache o '''parafuso sem cabeça M3x10''' que funcionará como trava.
+
+[[Image:mm3d_motordepassosepinhão.jpg|200px]]
+
+1.10) Pegue o '''parafuso trator''' (M8x50) e verifique que ele contém uma faixa com ranhuras na parte lisa, entre a cabeça e a rosca. É essa faixa de ranhuras que dá aderência entre o '''parafuso trator''' e o '''filamento plástico''' permitindo o controle da alimentação do '''bico extrusor''' e, portanto, elas devem estar alinhadas com a calha da '''pinça''' do '''bloco extrusor'''. Insira a '''engrenagem tratora''' e duas '''arruela M8''' (pode-se acrescentar mais arruelas caso a faixa de ranhuras não se alinhe com a calha da '''pinça'''), respectivamente, no '''parafuso trator'''.
+
+[[Image:mm3d_parafusotrator.jpg|200px]]
+[[Image:mm3d_parafusotrator2.jpg|200px]]
+[[Image:mm3d_parafusotrator3.jpg|200px]]
+
+
+
+1.11) Coloque o '''parafuso trator''', preparado no passo anterior, de um '''rolamento 608zz''' do '''bloco extrusor''' ao outro '''rolamento 608zz''', atravessando toda a estrutura. Repare que a '''engrenagem tratora''' deve estar acoplada ao '''pinhão de extrusão''', caso não esteja, volte ao passo "1.8" e frese os orifícios que suportam o '''motor de passos''' em direção à '''engrenagem motora''', com auxílio de uma broca de 3mm de espessura. Faça isso até que o '''pinhão de extrusão''' e a '''engrenagem tratora''' sejam acoplados.
+
+[[Image:mm3d_parafusotratorebolcoextrusor1.jpg|200px]]
+[[Image:mm3d_parafusotratorebolcoextrusor2.jpg|200px]]
+[[Image:mm3d_parafusotratorebolcoextrusor3.jpg|200px]]
+
+1.12) Verifique se a faixa de ranhuras está alinhada com a calha da '''pinça'''. Caso não esteja, retorne ao passo 1.10 e acrescente arruelas.
+
+1.13) Com a faixa de ranhuras alinhada à calha da '''pinça''', acrescente ao '''parafuso trator''': uma '''arruela M8''', uma '''porca M8''' e uma '''porca M8 com trava'''.
+
+[[Image:mm3d_porcasearruela.jpg|200px]]
+[[Image:mm3d_parafusotratorpreso.jpg|200px]]
+
+== Bico extrusor ==
+
+O '''bico extrusor''' é uma peça de metal alimentada por plástico que é aquecida e que gera filetes do plástico de forma controlada para construir os modelos. O controle do aquecimento do bico extrusor opera pelo mesmo príncípio que o da '''base aquecida'''. Um '''termistor''' mede continuamente a temperatura do bico e em função dessa leitura a eletrônica da impressora envia corrente elétrica para uma resistência que, por efeito joule, emite calor que aquece o bico.
+
+Portanto, temos duas conexões a fazer: a fiação que liga o '''termistor''' (fiação de temperatura do bico) e a fiação que liga o '''resistor de alta potência''' (fiação de aquecimento do bico).
+
+
+
+
+=== Components ===
+
+
+{| class="wikitable sortable" border="1" style="text-align:center;"
+|-
+! scope="col" class="unsortable"| Imagem
+! scope="col" | Descrição
+! scope="col" | Quantidade
+|-
+| [[File:bicoExtrusor.jpg| 200px]] || bico extrusor ||   1
+|-
+|  [[File:mm3d_termistor.jpg|200px]]|| termistor ||   1
+|-
+|  [[File:mm3d_resistorDePotencia.jpg|200px]]|| resistor de potência ||   1
+|-
+|  [[File:mm3d_pastaTermica.jpg|200px]]|| pasta térmica ||  1
+|-
+|  [[File:mm3d_fitaKapton.jpg|200px]]|| fita kapton ||  1
+|-
+|  [[File:mm3d_cabo60cm.jpg|200px]]|| cabo 60 cm ||   1
+|-
+|  [[File:mm3d_caboTeflonado.jpg|200px]]|| cabo teflonado ||   1
+|-
+|  [[File:mm3d_conector.jpg|200px]]|| conector ||   1
+|}
+
+=== Instruções ===
+
+2.1) Envolva a extremidade do '''bico extrusor''' com '''fita kapton''', a fim de promover o isolamento elétrico da região metálica.
+
+[[File:mm3d_bicoextrusorcomfitakapton.jpg|200px]]
+
+2.2) Perfure a '''fita kapton''' no menor orifício do '''bico extrusor'''. Faça a cavidade com precisão, de modo que seja possível a entrada do '''termistor''' sem muita folga.
+
+[[File:mm3d_menororificiodobicoextrusor.jpg|200px]]
+
+2.3) Besunte o '''termistor''' com '''pasta térmica''' e insira-o no orifício preparado anteriormente. Se necessário, preencha com mais pasta térmica, com auxílio de uma chave de fenda pequena. Separe os terminais do '''termistor''' até que obtenham a mesma direção e sentidos opostos, sendo que um dos terminais deve acompanhar o corpo do '''bico extrusor'''.
+
+[[File:mm3d_termistorBesuntado.jpg|200px]] [[File:mm3d_termistorInserido.jpg|200px]]
+
+2.4) Separe os fios da ponta do '''cabo de 60 cm''', em que não há conector, em aproximadamente 3 cm. Descasque e passe solda nas pontas deste cabo.
+
+[[File:mm3d_cabode60cmdescascados.jpg|200px]]
+
+2.5) Solde um dos fios do '''cabo de 60 cm''' ao terminal do '''termistor''' que acompanha o corpo do '''bico extrusor'''. Faça isso de forma que a solda aconteça sobre a '''camada de fita kapton''' colocada.
+
+[[File:mm3d_cabode60cmsoldadoaoterminaldotermistor.jpg|200px]]
+
+2.6) Envolva o terminal do '''termistor''' que segue o corpo do '''bico extrusor''' com '''fita kapton''', contornando toda a extremidade do '''bico extrusor'''.
+
+[[File:mm3d_bicoextrusorcomsegundacamadadefitakapton.jpg|200px]]
+
+2.7) Perfure a '''fita kapton''' nos orifícios maiores do '''bico extrusor'''.
+
+[[File:mm3d_maiororificiodobicoextrusor.jpg|200px]]
+
+2.8) Besunte o '''resistor de potência''' com '''pasta térmica''' e insira-o na cavidade perfurada. 
+
+[[File:mm3d_resistorBesuntado.jpg|200px]]  [[File:mm3d_resistorInserido.jpg|200px]]
+
+2.9) Dobre os terminais do '''resistor de potência''' de modo a acompanhar o corpo do '''bico extrusor''' e corte-os entre a parte metálica e o dissipador (ranhuras em torno do corpo do '''bico extrusor''').
+
+[[File:mm3d_terminaisdoresistordobradosecortados.jpg|200px]]
+
+2.10) Divida ao meio o '''cabo teflonado''' e descasque uma das pontas de cada metade.
+
+[[File:mm3d_caboTeflonadoDividido.jpg|200px]]
+
+2.11) Passe solda nas pontas descascadas do '''cabo teflonado''', de forma a unir os fios internos.
+
+[[File:mm3d_caboTeflonadoComPontasSoldadas.jpg|200px]]
+
+2.12) Solde as pontas do '''cabo teflonado''' às pontas dos terminais do '''resistor de potência'''.
+
+[[File:mm3d_cabotelonadosoldadoaoterminaldoresistor.jpg|200px]]
+
+2.13) Dobre o terminal do '''termistor''' que permanece solto e coloque-o próximo ao terminal que está preso pela '''fita kapton'''.  Solde a ponta do '''termistor''' à ponta livre do '''cado de 60 cm'''.
+
+[[File:mm3d_cabode60cmsoldadoaoterminaldotermistor2.jpg|200px]]
+
+2.14) Envolva novamente o '''bico extrusor''' com '''fita kapton''', cobrindo tanto os terminais do '''resistor de potência''', quanto os terminais do '''termistor'''.
+
+[[File:mm3d_bicoextrusorcomterceiracamadadefitakapton.jpg|200px]]
+
+2.15) Envolva as duas metades do '''cabo teflonado''' com '''termorretrátil''', deixando as pontas dos cabos para fora. Descasque as pontas e separe os fios internos em duas partes semelhantes, afastando-as. Faça isso com as duas pontas de forma que se obtenha 4 pontas no final.
+
+[[File:Mm3d_caboTeflonadoComTermoretratil.jpg‎|200px]]
+
+2.16) Insira as pontas resultantes do '''cabo teflonado''' nos terminais do '''conector'''. Fique atento ao posicionamento das pontas; elas devem alcançar a segunda aba do terminal, a aba retangular, até seu limite, sem ultrapassá-lo. 
+
+[[File:mm3d_caboTeflonadoComTerminalDoConector.jpg|200px]]
+
+2.17) Dobre as abas do terminal do '''conector''' sobre as pontas dos fios. Verifique se as pontas estão bem presas ao terminal, caso não estejam, solde-os.
+
+[[File:mm3d_caboTeflonadoComTerminal-Soldados.jpg|200px]]
+
+2.18) Insira cada conjunto "ponta-terminal" nas cavidades do '''conector'''.
+
+[[File:mm3d_caboTeflonadoComConector.jpg|200px]]
+
+2.19) Passe '''fita kapton''' na região descascada do '''cabo teflonado''', entre o '''conector''' e o '''termorretrátil'''. Comece envolvendo um dos fios com '''fita kapton''' e depois passe a fita pelos dois cabos, assegurando-se de que houve isolamento elétrico entre as partes descascadas de cada '''cabo teflonado'''.
+
+[[File:mm3d_caboTeflonadoComFitaKapton1.jpg|200px]]     [[File:mm3d_caboTeflonadoComFitaKapton2.jpg|200px]]
+
+
+''O seu '''bico extrusor''' deve ficar assim:''
+
+[[File:mm3d_bicoextrusorfinal.jpg|200px]]
+<!--
+2.1) Isolar cada um dos terminais do '''termistor''' com '''fita kapton'''.
+
+2.2) Isolar a ponta do '''bico extrusor''' com '''fita kapton''' para evitar curto-circuito na '''resistência de potência''' e no '''termistor'''.
+
+2.3) Besuntar o '''termistor''' com '''pasta térmica''' e inserí-lo no respectivo orifício do '''bico extrusor'''.
+
+2.4) Besuntar o '''resistor de potência''' e inserí-lo em seu respectivo orifício no '''bico extrusor'''.
+
+2.5) Dobrar os terminais dos componentes recém posicionados de modo a acompanhar o corpo do '''bico extrusor'''.
+
+  imagem
+
+2.6) Soldar os terminais do '''resistor de potência''' com o '''cabo teflonado''' e isolá-los um do outro com '''fita kapton'''. Faça o mesmo para o '''termistor''' e o cabo restante (mais fino). 
+
+  imagens
+
+2.7) Fixar os fios no corpo do '''bico extrusor''' com '''fita kapton'''. Cuidado para não cobrir a região vazada próxima do meio no '''bico extrusor''' pois ela é usada para troca de calor.
+
+2.8) Verificar se não existe possibilidade de curto-circuito no resultado obtido dos passos acima.
+
+-->
+
+== Acoplamento do '''bico extrusor''' ao '''bloco extrusor'''==
+
+
+
+
+=== Components ===
+
+* '''bico extrusor montado'''
+* '''bloco extrusor montado'''
+* '''parafuso M3x20'''
+
+
+
+
+=== Instruções ===
+
+
+3.1) Passar os dois cabos do '''bico extrusor montado''' pelo pequeno espaço existente entre o '''bloco do extrusor''' e o '''carro X''', sendo que esses cabos devem ficar voltados para a parte de trás da impressora.
+
+[[File:mm3d_fiosbicoextrusormontado.jpg|200px]]
+
+3.2) Insira, de baixo para cima, o '''bico extrusor montado''' no orifício do '''carro X'''.
+
+[[File:mm3d_encaixedobicoextrusormontado.jpg|200px]]
+
+3.3) Inserir o '''parafuso M3x20''' por um orifício que está localizado na parede do '''bloco extrusor''' entre as '''travas-correia''' do '''carro X'''.
+
+[[File:mm3d_parafusoebicoextrusormontado1.jpg|200px]]
+[[File:mm3d_parafusoebicoextrusormontado2.jpg|200px]]
+
+==Próxima etapa==
+
+
+Você concluiu a montagem do Extrusor da sua [[Metamáquina 3D]]. 
+
+
+[[Image:mm3d_extrusorpronto.jpg|thumb|400px|Como sua Metamáquina 3D deve estar ao final desta etapa]]
+
+
+'''Agora, o próximo passo é montar o eixo X.'''
+
+'''''[[Metamaquina 3D/Instruções de montagem/Eixo X | Clique aqui para avançar para a próxima etapa]].'''''
+
+
+<!--
+Take the PTFE insulator and wrap a few turns of the PTFE tape around the threaded section. 
+
+[[File:build57.jpg|frameless|borderless|]]
+[[File:build58.jpg|frameless|borderless|]]
+
+Take the brass nozzle and screw on to the PTFE insulator. 
+
+[[File:build59.jpg|frameless|borderless|]]
+
+Using the Silicone sealant fix the heating resistor in to the smooth board hole in the brass heater block.
+
+[[File:build59a.jpg|frameless|borderless|]]
+-->
+
+
+<!--
+====Wiring the Hot End====
+
+From the spare wire cut from the stepper motors cut four different colours all 75cm in length.
+
+Solder two of the wires to the Thermistor. (NOTE be careful it is easy to snap the legs off the thermistor
+
+[[File:build88.jpg|frameless|borderless|]]
+
+Use PTFE tape to insulate each leg. The use more PTFE to bind together each leg. 
+
+[[File:build89.jpg|frameless|borderless|]]
+[[File:build90.jpg|frameless|borderless|]]
+
+Wrap a cm sized square of PTFE tape around the top of the thermistor. Fill the hole in the heater block with silicone and wipe off any excess so that just the hole has silicone in it. Push the end of the thermistor into the hole. Cut a piece of Kapton take and tape down the trailing wire at 90 degrees to the hole. Leave to set (NOTE from now on be very care full with the heater block as the thermistor's legs can brake easily, never hang the block by the cable)
+
+[[File:build91.jpg|frameless|borderless|]]
+[[File:build92.jpg|frameless|borderless|]]
+
+Use two bootlace ferrules to attach the remaining two 75cm wire to each leg of the heating resistor. Squeeze and twist the ferrules so that the hold the wire to the leg with pilers. Use PTFE tape to insulate the join. (NOTE as with the thermistor wires do not dangle the heating block by the resistor wire)
+-->
+
+
+<!--
+
+
+
+
+=== Montagem do corpo do extrusor ===
+
+
+
+
+====Components====
+
+*1x Extruder block [[File:extruder-block.bmp|200px]]
+*1x Extruder idler block [[File:extruder-idler-block.bmp|200px]]
+*1x Drive gear [[File:drive-gear.bmp|200px]]
+*1x Hub gear [[File:hub-gear.bmp|200px]]
+*4x LM8UU holder [[File:LM8UU-holder.bmp|200px]]
+*2x Belt clamp [[File:belt-clamp.bmp|200px]]
+*4x LM8UU bearing
+*3x 608zz bearing
+*1x Hobbed bolt 
+*1x X axis aluminium plate
+*1x Hot End assembly
+*2x M4 counter sunk 40mm screw
+*2x M4 16mm bolt
+*2x M4 nut
+*4x M4 nyloc nut
+*4x M4 50mm bolt
+*3x M3 8mm screw
+*4x M3 16mm screw
+*4x M3 nut
+*3x M8 washer
+*1x M8 nyloc nut
+*1x M8 nut
+*1x 20mm Threaded Rod
+
+-->
+
+<!--
+====Instructions====
+Take the two M4 counter sunk 40mm screws and attach to the X axis plate through the countersunk holes , fix in place with a M4 nyloc nut on the underside.
+
+[[File:build60.jpg|frameless|borderless|]]
+[[File:build61.jpg|frameless|borderless|]]
+
+Attach the LM8UU holders using the M3 12mm countersunk screws and M3 nuts. 
+
+[[File:build62.jpg|frameless|borderless|]]
+[[File:build63.jpg|frameless|borderless|]]
+
+Push two 608zz bearings in the holes on the Extruder block. (NOTE this can be a tight fit, gently squeezing in a vice can help ensure the 608zz bearings are seated correctly)
+
+[[File:build63a.jpg|frameless|borderless|]]
+
+Use the two M4 16mm bolts to attach the extruder block to the X axis plate and use two M4 nyloc nuts to secure it in place.
+
+[[File:build64.jpg|frameless|borderless|]]
+[[File:build65.jpg|frameless|borderless|]]
+
+Attach the Drive gear to the extruder stepper motor ensuring the grub screw lines up with the flat section of the stepper motor shaft. Fit as shown in photo below. 
+
+[[File:build66.jpg|frameless|borderless|]]
+
+Attach the four M4 50mm bolts through the bolt shaped holes on the extruder block.
+Hot End assembly
+
+[[File:build69.jpg|frameless|borderless|]]
+
+Take the hobbed bolt and attach the Hub gear to it. Add two M8 washers.
+
+[[File:build67.jpg|frameless|borderless|]]
+
+Attach the hobbed bolt assembly to the extruder block, attaching to the side of the extruder block with the motor mount. 
+
+[[File:build67a.jpg|frameless|borderless|]]
+
+Take the extruder stepper motor and hold in place so that the gears engage with each other. You will note that two of the stepper mounting holes are covered by the Hub gear, use one M3 8mm screw to hold the stepper motor in place. Remove the drive gear from the motor shaft, and then remove the hobbed bolt assembly. Attach the stepper motor in place with the remaining two M3 8mm screws which holes are now no longer covered. 
+
+[[File:build71.jpg|frameless|borderless|]] 
+[[File:build72.jpg|frameless|borderless|]]
+[[File:build73.jpg|frameless|borderless|]]
+[[File:build74.jpg|frameless|borderless|]]
+
+Re attach the hobbed bolt assembly, fix in place with one M8 washer, one M8 nut and one M8 nyloc nut.
+
+[[File:build75.jpg|frameless|borderless|]]
+[[File:build76.jpg|frameless|borderless|]]
+
+Re attach the drive gear to the stepper motor shaft, ensuring the grub screw lines up with the flat section of the motor shaft. 
+
+[[File:build77.jpg|frameless|borderless|]]
+
+Attach the two belt clamps using four M3 16mm screws and four M3 nuts, do not fully tighten yet.
+
+[[File:build78.jpg|frameless|borderless|]]
+[[File:build79.jpg|frameless|borderless|]]
+[[File:build80.jpg|frameless|borderless|]]
+
+Insert a 608zz bearing with the 20mm threaded rod and attach the Extruder idler holder to the extruder block to hold it in place.
+
+[[File:build83.jpg|frameless|borderless|]]
+
+Add a spring to each of the bolts followed by a M4 wing nut. Do not over tighten. 
+
+[[File:build84.jpg|frameless|borderless|]]
+[[File:build85.jpg|frameless|borderless|]]
+-->
+
+<!--
+===Anexando o bico extrusor ao corpo do extrusor ===
+
+Take the assembled Brass nozzle and PTFE insulator and push in the hole in the underside of the extruder.
+
+[[File:build93.jpg|frameless|borderless|]]
+
+Add the PEEK support block, making sure it seats on the rim of the brass nozzle correctly. 
+
+[[File:build94.jpg|frameless|borderless|]]
+[[File:build95.jpg|frameless|borderless|]]
+
+Use two M4 nuts to hold in place. Tighten until the ends of the bolts are in line with the beginning of the threaded section of the brass nozzle. (NOTE any further and the brass nozzle block will make contact with the bolts)
+
+[[File:build96.jpg|frameless|borderless|]]
+
+Note that the nozzle should be put into the narrow end of the hole in the PEEK block, otherwise the block will not support the nozzle properly.  That is, the narrow end will be towards the extruder assembly and the wide end towards the tip.  The wider part of the hole is intended to provide an air space for greater insulation.  See [http://reprap.org/wiki/Geared_extruder_nozzle#Nozzle_assembly this description].
+-->
+
+[[Category:Metamaquina 3D]]

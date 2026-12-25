@@ -1,0 +1,24 @@
+{{Development
+|image = Mattroberts_DSCF6601.JPG
+|status = Working
+|description = Vertex
+|license = [http://creativecommons.org/licenses/by/3.0/ CC-by-3.0]
+|author = Mattroberts
+|reprap = Mendel
+|cadModel = [[File:Mattroberts_vertex.zip]]
+|url = [http://www.thingiverse.com/thing:7586 thingiverse]
+|categories = [[:Category:Vertex|Vertex]][[Category:Vertex]]
+}}
+
+== Introduction ==
+
+This page describes a drop in replacement vertex for Mendel.  The first picture below shows vertex_top.stl and vertex_bottom.stl.  The levelling feet (vertex_bottom.stl) are M4x16mm screws into captive M4 nuts.  The second picture shows vertex_bottom.stl built into my Mendel.
+
+[[File:Mattroberts_DSCF6601.JPG|400px]]
+[[File:Mattroberts_DSCF6950.JPG|400px]]
+
+== Features ==
+
+# Small size.
+# (Optional) levelling foot.
+# Parameteric - so things like the angle, rod diameter and spacing can all be easily changed.

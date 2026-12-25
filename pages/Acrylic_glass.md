@@ -1,0 +1,9 @@
+# Acrylic glass
+
+> From the RepRap wiki, <https://reprap.org/wiki/Acrylic_glass>, revision 67822 of 2012-10-10. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
+
+1.  REDIRECT <a href="../pages/PMMA.md">PMMA</a>
+
+---
+
+First version 2012-10-10, 1 revision. Written by Jasper.

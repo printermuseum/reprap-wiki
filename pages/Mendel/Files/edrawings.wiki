@@ -1,0 +1,108 @@
+{{Development
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Mr. Jagannathan
+|reprap = Mendel
+|categories = [[:Category:Examples|Examples]]
+}}
+
+E Drawing format for Mendel- development of cast components
+__TOC__
+
+=Instructions. !=
+The drawings are provided on an as is where basis and if there is any changes or modifications the version change will be updated in respective folders.
+The drawings carry the same name as the original Mendel drawings naming nomenclature and strictly are derived from the original drawings.
+The format provided is a standard Edrawings format which allows the part to be viewed ,editied , dimensioned and printed.
+You will need a Edrawings viewer to see the files.
+The Edrawings viewer is available as a free download from here.
+
+[http://www.edrawingsviewer.com/pages/programs/download/index.html]-download link for-E-Drawings viewer.
+
+All dimensions are mentioned in metric mm unless specified.
+
+The components are also categorised as per the mechanical components, extruder parts, electronic components and universal standard fixtures.
+
+=Text=
+ Share and Enjoy!
+
+
+=====PayPal=====
+''[https://www.paypal.com/ KYAQTL95Y2FMS].  <small>Jags Paypal account.''</small>
+
+=====Entrepreneurship (Kits)=====
+Jags is working on the cast-molded mendel parts for easy -cheaper duplication. All parts are being tooled and from master we make the molds to cast epoxy filled parts. some parts are also glass fibre  filled parts.. matching metal and plastics. This is to have uniformity and easy duplicability..
+
+=Files and Parts=
+[[Media:Belt-split-jig-universal_2off.EPRT]]<br>
+[[Media:Belt_width_adjuster_1off.EPRT]]<br>
+[[Media:Bed-spring_4offA.EPRT]]<br>
+[[Media:Bed-height-spacer-31mm_1offA.EPRT]]<br>
+[[Media:Circuit-board-bracket-m3_4offA.EPRT]]<br>
+[[Media:Drive-pulley_3offA.EPRT]]<br>
+[[Media:Frame-vertex_6offA.EPRT]]<br>
+[[Media:X-180-z-bearing-plate_2offA.EPRT]]<br>
+[[Media:X-360-z-bearing-plate-mirror_2offA.EPRT]]<br>
+[[Media:X-360-z-bearing-plate_2offA.EPRT]]<br>
+[[Media:X-axis-side-plate-nut-jig_2offA.EPRT]]<br>
+[[Media:X-bar-clamp-m3_6offA.EPRT]]<br>
+[[Media:X-bar-clamp-m4_4offA.EPRT]]<br>
+[[Media:X-carriage-belt-clamp_2offA.EPRT]]<br>
+[[Media:X-carriage-lower_1offA.EPRT]]<br>
+[[Media:X-carriage-upper_1offA.EPRT]]<br>
+[[Media:X-end-bracket_2offA.EPRT]]<br>
+[[Media:X-motor-bracket-spacer_2offA.EPRT]]<br>
+[[Media:Xlr-bracket_1offA.EPRT]]<br>
+
+[[Media:X-motor-bracket-spacer_2offA.EPRT]]<br>
+[[Media:X-vert-drive-nut-trap_4offA.EPRT]]<br>
+[[Media:X-vert-drive-side-plate-180-end_2offA.EPRT]]<br>
+[[Media:X-vert-drive-side-plate-360-end_2offA.EPRT]]<br>
+[[Media:Y-bar-clamp_10offA.EPRT]]<br>
+[[Media:Y-bearing-180-inner_2offA.EPRT]]<br>
+[[Media:Y-bearing-180-outer-left_1offA.EPRT]]<br>
+[[Media:Y-bearing-180-outer-right_1offA.EPRT]]<br>
+[[Media:Y-bearing-180_0offA.EPRT]]<br>
+[[Media:Y-bearing-360_0offA.EPRT]]<br>
+[[Media:Y-bearing-360-inner_2offA.EPRT]]<br>
+[[Media:Y-bearing-360-outer-left_1offA.EPRT]]<br>
+[[Media:Y-bearing-360-outer-right_1offA.EPRT]]<br>
+[[Media:Y-belt-clamp_2offA.EPRT]]<br>
+[[Media:Y-idler-bracket_1offA.EPRT]]<br>
+[[Media:Y-motor-bracket_1offA.EPRT]]<br>
+<br>
+[[Media:Z-bar-top-clamp_4offA.EPRT]]<br>
+[[Media:Z-drive-pulley-rim_4offA.EPRT]]<br>
+[[Media:Z-driven-pulley_2offA.EPRT]]<br>
+[[Media:Z-leadscrew-base-bar-clamp_2offA.EPRT]]<br>
+[[Media:Z-leadscrew-base_2offA.EPRT]]<br>
+[[Media:Z-motor-bracket_1offA.EPRT]]<br>
+[[Media:Z-opto-bracket_1offA.EPRT]]<br>
+[[Media:Z-tensioner_1offA.EPRT]]<br>
+
+END OF MAIN PARTS FILES !
+<br>
+
+EXTRUDER PARTS
+<br>
+
+=Photos and Drawings=
+<gallery>
+Image:Bedheight_spacer31mm_1off.png
+</br>
+</gallery>
+<h2>Mendel full assembled 3D data (Step and 3D PDF)</h2> 
+<p>Follow the link to my page and get 3D data (Step and 3D PDF formated)of Mendel fully assembled.</p>
+<p>The language of the pages is primarly german, but english translations are also available.</p>
+<p>Navigate 3D Druck => RepRap Mendel</p>
+<p>[http://www.clickmypage.de www.clickmypage.de]</p>
+
+Downloaded a .zip (md5sum: fb7e1476b4f6c9c23846026ea85d3a9f) from [http://www.clickmypage.de/html/zeichnung_down_mendel.html here].
+Extracted and merged multiple .jpg to this .pdf document ([[media:Mendel eDrawings.pdf|download]]) with [https://sites.google.com/site/couturierapp/ Couturier]. -[[User:Danielpublic|Danielpublic]] 15:45, 29 October 2011 (UTC)
+
+=See Also=
+[[Mendel Drawings]]
+
+=Working Notes=
+Project Lead(s): Mr. Jagannathan
+Wiki-maintainers and helpers:

@@ -1,0 +1,43 @@
+{{Languages}}
+
+{{printMATE 3D - Lasercut Optimized Prusa i3}}
+
+{{Development
+|name = printMATE 3D
+|status = working
+|image = printMATE_3D.jpg
+|description = Prusa Mendel Iteration 3, optimized for lasercut. 
+|license = CC BY-NC-SA
+|author = printMATE3D.com
+|reprap = Prusa i3
+|categories = [[Category:Prusa Mendel| ]] [[:Category:Cartesian-XZ-head|XZ-head]] [[Category:Cartesian-XZ-head]] 
+|url = [http://www.printMATE3D.com printMATE3D.com]
+}}
+
+The machine and the assembly instructions are licensing by CC. Files are available here :
+
+http://printMATE3D.com/downloads
+
+
+== printMATE 3D presentation ==
+
+The [[Prusa_i3|Prusa Mendel i3]] is the third version of the open source 3D printer Prusa Mendel. Our version is based on an aluminium frame cut by water jet cutter and threaded rods. Axis motion are made on linear bearings, belts and pulleys or threaded rods and NEMA 17 motors.
+
+== Improvements ==
+
+* Extruder upgrade: Magma Hotend (by Trinity Lab) support.
+* New cooling fan duct for Magma Hotend.
+* Y Idler with a tensioner system.
+* X End Idler with endstop holder.
+* Upgrade X End Idler in order to support 624 bearing.
+* Y Motor with endstop holder.
+* Addition of Z endstop Holder in situ.
+
+== Sources ==
+
+* http://www.thingiverse.com/thing:39889
+* Wade extruder
+
+== Help and support ==
+
+You can contact us with the following websites : http://www.printMATE3D.com

@@ -1,0 +1,105 @@
+{{Languages|Smartrap mini}}
+<div style="font-size:120%">
+<center>
+[[Smartrap_mini| Smartrap Mini]]
+|
+[[Get_Smartrap| How to Get Smartrap]]
+|
+[[Smartrap_Build_Manual | Smartrap Build Manual]]
+|
+[[Use_Smartrap | How to Use Smartrap]]
+|
+[[Smartrap_Improvements | Smartrap Improvements]]
+</center>
+</div>
+
+{{Development
+|name = Smartrap mini
+|status = working
+|image = smartrap_046.jpg
+|description = A small but strong RepRap designed to be really easy to build and maintain.
+|license =  [[GPL]]
+|author = Smartfriendz
+|reprap = Wallace
+|categories = {{tag|Smartrap| }}
+|cadModel = [https://github.com/smartfriendz/smartrap Github], [http://www.thingiverse.com/thing:177256 Thingiverse]
+|url = [http://smartfriendz.com Website]
+}}
+
+==Vision: Goal==
+
+The Smartrap mini is a new design of a RepRap 3D printer. It is inspired by the (outdated) [[Wallace]] model, which is itself inspired from the [[Printrbot]], designed by Brook Drumm.
+: I tried to make the design even simpler. This design is made with mostly printed parts, so it's easy to reproduce and is released under the [[GPL]] license, which means it's open for anyone to use, edit, improve and redistribute.
+
+The goal of the Smartrap is to become THE viral 3d printer. Anyone following the RepRap project dreams about a design that is a perfect combination of the most easy to build and replicable machine without the need for external tools. All while being licensed under the GPL license and cheap to build. We can see any one of these features in a reprap model out there, but the combination of all those features combined into one machine is still not available.
+I wouldn't dare to say we are at this point with the Smartrap, but it's where we want to go.
+We believe there is one place for such a printer in the world. Even if we know it's totally incompatible with the classical business model of a startup company selling models in mass production. There must be one crazy team doing that, and that's maybe us? Let's see how it goes.
+
+Features (in no order particular order):
+
+*'''Real Reprap''': most of the structure should be printed, so it can easily print itself for machines. Only the common base should be bought at special shops (motors, [[hot end]], controller, LM8UU linear bearings, [[endstops]]).
+*'''Simpler assembly''':  There should be no need for special tooling, ultra precision cuts, drills or even adjustments. The ultimate goal would be an assembly with no screws, where (almost) everything snaps together in place.
+*'''Open source!''': Since it is GPL, you can build it, sell it, make a business of it etc. Everything is fine as long as you stay under the GPL licence.
+*'''Cheap as possible''': Currently working with fishing line, printed linear bearings (not well working for me now), and less costly electronics (no heat bed, four motors, no fan).
+*Optionally open to experimentation: I've tried so many configurations. For example, aluminium rails with 608zz, fixed axis with moving hot end, moving axis with fixed hot end, etc. (I should put them all online one day).
+
+== Features ==
+
+'''Print size''': From 150 x 150 x 150 to around 250 x 250 x 200. The first prototype is 200 x 200 x 150
+
+'''PLA only''': It's a political decision; even if ABS gives better results , the fumes and the ecological impact outweigh the pros. PLA can be composted and uses less power. (Open for discussion!)
+
+'''Layer height''': Not fully tested yet, but looks like 0.2 works well
+
+'''Printed parts''': 16
+
+'''Screws''': M6 x ??? mm qty 2; M3 x ??? mm qty 16.
+
+'''Non Printed parts''': 6 smooth rods 8mm , 12 LM8UU,  1 M5 , 2 fishing lines 500mm , 4 nema17 motors, 1 hot-end j-head, 1 controller board , 3 mechanical end stops.
+
+'''Assembly operations''':  There aren't many steps, but it's not entirely clear yet. Even though I've already assembled three versions, the process was not as smooth as it should be. The main design is ready, and we will now focus on details to make the assembly easier.
+
+==Practical Info: Tips and Tricks==
+'''Rod Lengths:''' Right now we have 90mm lost on the X axis and 70mm lost on the Y axis. It's too much, but I'm working on it for version 0.5. So if you want 200x200 you need 290mm rods on the X axis and 270mm rods on the Y axis.
+
+For Z-Rods, the current recommended length is 250mm.
+
+==Gallery==
+
+
+<gallery >
+Image:smartrap049_1.jpg | Update July. was a long I didn't updated here. sorry for that . there's so much channels to update. this is the last version 2014
+Image:smartrap049_2.jpg | same. other angle
+Image:img1027.jpg | update January. actual print quality. z is great, stability is ok. we need work on flow with bowden cable.
+Image:img1028.jpg | another angle
+Image:img1036.jpg | very detailed object with lot of small moves. good for testing fishing lines and stability. apart flow, it's not that bad.
+Image:v046-2.jpg | this will be the first version with options. it's definitely better. actually printing and assembling.
+Image:v046-3.jpg |same another angle.
+Image:045_1.png | Update v0.4.5: new LM8 holders! The integrated ones broke to easily (due to the printing orientation). Now it's a separated part that's easier to print and more stable! 
+Image:045_2.png | Everything put together
+Image:045_3.png | The plate_Base is smaller. Extruder was turned 180 degrees
+Image:045_4.png | Shorter plate_x, LM8 holders and new screw on Z axis for bed leveling
+Image:690.jpg | New v0.4 updated. LM8 holders were too low and tight. Now it works great out of the box
+Image:smartrap04assembled.jpg | A better picture of this version
+Image:v04final.png | v0.4! No more plate_X_bottom. Only 8 printed parts now :)
+Image:03print4.jpg | New simplified plate_X. In v0.4 it's more integrated and LM8 holder are longer, so it's straighter
+Image:03print3.jpg | Under the cover
+Image:03print2.jpg | Integrated direct drive.
+Image:03print1.jpg | Printing right on first test
+Image:readyv03.jpg | Customized (no more plate-X_bottom) v0.3 ready to print!
+Image:v03assemblyf.jpg | Everything put together :)
+Image:finalblender0.3.png | Final v0.3 blender version, now in github
+Image:finalblender0.3back.png | v0.3 final view from back
+Image:all2.jpg | The whole kit, before assembly.
+Image:v03_parts_assembly_5.jpg | v0.3 assembly tests
+Image:v03_parts.jpg | Almost all of the printed parts needed (only the z coupling missing)
+Image:v03_1.jpg |  v0.3 printing :)
+Image:smartrap_mini_proto_05.png | Blender preview of 0.3. Looks better and is simpler
+Image:smartrap_mini_proto_02.jpg | From back
+Image:smartrap_mini_proto_03.jpg | 
+Image:smartrap_mini_proto_04.jpg | Close up 
+Image:smartrap_mini_proto_01.jpg | First picture of the final design v0.1
+ Image:old1.jpg | Old design
+Image:old2.jpg | Old design, testing with original aluminium rail. Very light and cool, but wasn't straight enough.
+Image:old3.jpg | Old design
+</gallery>

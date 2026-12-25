@@ -1,0 +1,32 @@
+'''Selective laser sintering (SLS)''' is an additive manufacturing (AM) technique that uses a laser as the power source to sinter powdered material, aiming the laser automatically at points in space defined by a 3D model, binding the material together to create a solid structure. '''Direct metal laser sintering (DMLS)''' is a form of SLS used to create metal objects.
+
+==Components==
+[[File:Selective laser melting system schematic.jpg|right|400px|A schematic of some of the parts needed for an SLS machine]]
+* '''Build chamber''': The chamber around the SLS system used to keep the area heated and to stop laser light escaping
+* '''Heaters''': heats the build chamber to just below the temperature needed to fuse the powder
+* '''Powder delivery system''': provides powder to the printer 
+* '''Recoater''': adds layers of powder on top of the model to be fused
+* '''Laser''': fuses the printing medium together, the heated build chamber allows the use of a lower powered laser
+* '''X-Y scanning mirror''': directs the laser light to the correct place
+* '''Build platform''': The platorm which objects attach to as they are built
+* '''Overflow bin''': stores excess print powder which is produced as each new layer of powder is added before the laser sinters the layer.
+
+==Projects==
+===In development===
+* [[OpenSLS]]
+* [http://scottziv.com/the-recorp-restoring-the-oldest-3d-printer-with-glam/ ReCorp, SLS glitter printer]
+* [[SLS wax printer]]
+
+===Discontinued===
+* [https://www.thingiverse.com/thing:33697 Focus]
+* [https://hackaday.com/2014/11/19/ester-the-open-source-sls-printer/ Ester]
+* [http://pwdr.github.io PWDR]
+* [[SLS Printer]]
+* [[Concept multimaterial laser printer]]
+
+==Links==
+* [[DIY Selective Laser Sintering FAQ]]
+* [https://en.wikipedia.org/wiki/Selective_laser_sintering Wikipedia: Selective Laser Sintering]
+* [https://www.3dhubs.com/knowledge-base/how-design-parts-sls-3d-printing#process How to design parts for SLS 3D Printing]
+
+[[Category:SLS]]

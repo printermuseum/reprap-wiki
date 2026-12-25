@@ -1,0 +1,115 @@
+{{Development
+|name = Power Expander
+|status = Working
+|image = PowerExpander-2-front.jpg 
+|description = Power Expander
+|license = [[CC-BY-NC-SA]]
+|author = Kenneth Weiss
+|categories = {{tag|Heated_Bed}}, {{tag|Tool}}, {{tag|Electronics}},  
+{{tag|surface-mount electronics}}
+|cadModel = 
+|url = []
+}}
+
+
+===The Power Expander===
+
+...is a versatile electronics adapter for 3D printer heatbeds, hotends, fans and other high current demanding equipment.
+
+The Power Expander is based on MOSFET technology, hence no relay contact switching or associated EMC noise, leading to increased long term durability.
+
+====Use cases====
+
+Add a heated build platform to an Ultimaker 3D printer
+
+[[File:PowerExpander.jpg|467px]]
+
+
+If you are building a larger 3D printer you might want to attach multiple heated printbeds (connections shown here with Ultimaker electronics)
+
+[[File:PowerExpander-X3.jpg|800px]]
+
+
+Driving a heating element together with a [http://reprap.me/electronic/heatbed-temperature-controller.html Heatbed Temperature Controller]
+
+[[File:PowerExpander_W1209.png|800px]]
+
+
+Ideas for possible uses:
+* fans
+* lighting
+* automatic conveyor belt
+* motors
+* incubators
+* heated magnetic stirrers
+* ...
+In general anything that draws DC current from a voltage in between 12 and 24 Volt DC can be driven by the Power Expander
+
+====The Motivation====
+
+Lots of 3D printer electronics does have the ability to drive only a few power consuming devices at one time, for instance a hotend, a heatbed and usually a small fan. Still there's normally a lot of general I/O pins left for extra functionality. These pins however usually can only handle small currents up to 20 milliampere. Most equipment require driving currents well beyond this limit, hence the need for an adapter capable of administering these larger currents.
+
+====Technical specifications====
+
+Power handling designed for 12 to 24V DC (absolute maximum 32V DC)
+
+Signal_in 5 to 24V DC (absolute maximum 32V DC)
+
+Signal_in and power_in are galvanically isolated.
+
+Maximum power current up to 60A peak (unfused)
+
+Board outline 30X30mm
+
+Mounting holes 22X22mm (Ø3.2mm)
+
+Please note that the Power Expander is unfused.
+
+Datasheet for the driving MOSFET: [http://www.nxp.com/documents/data_sheet/PSMN7R0-30YLC.pdf PSMN7R0-30YLC].
+
+====Schematic====
+
+[[File:PowerExpander_sch.png|800px]]
+
+[[File:PowerExpander_pcb.png|400px]]
+
+====Source====
+PDF files for printing and toner transfer: [[File:PowerExpander_files.zip]]
+
+Eagle files are available at [http://reprap.me/power-expander.html RepRap.me]
+
+====Custom configuration====
+
+Solder pads are located on the rear side, these are intended for optional invertion of the operation mode.
+By factory default the Pad designated NORMAL is shorted by a small trace between the solder pads. In this mode the output is turned off until voltage is applied to the Signal input terminal.
+For inverse operation, first cut the small trace between the solder pads designated NORMAL (it can later be shorted by applying some solder). Then apply solder to the INVERTED pads. In this mode the output is switched on until voltage is applied to the Signal input terminal.
+
+
+===Where to get it===
+[http://reprap.me/electronic/power-expander.html Power Expander at reprap.me]
+
+===Development history===
+
+====PCB Outline====
+
+The PCB outline is based on the Sick of Beige PCB from [http://dangerousprototypes.com/docs/Sick_of_Beige Dangerous Prototypes] but the size that I wanted wasn't in the library so I made my own version of the library with a 10mm increments all the way from 20X20mm to 150X150mm with both unplated and plated mounting holes.
+
+[[File:PowerExpander_All_sizes_small.png|600px]]
+<br>
+<br>
+
+Download the Eagle library here: [[File:reprap.me_sick_of_beige_all_sizes.zip]]
+
+====Rev. 1====
+
+[[File:PowerExpander-2-front.jpg|300px]]
+[[File:PowerExpander-2-back.jpg|300px]]
+
+====Prototype====
+
+[[File:PowerExpander-1-front.jpg|300px]]
+[[File:PowerExpander-1-back.jpg|300px]]
+
+The PCB for the prototype was made on the LPKF [[Protomat_C60]] PCB milling machine in Labitat.
+
+[[Category:Parts]]

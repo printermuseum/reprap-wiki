@@ -1,0 +1,60 @@
+{{Languages}}
+
+{{Litone Summary}}
+
+{{Development
+|name = Litone
+|status = Working
+|image = IMG_20150216_111603.jpg
+|description = La Litone est un projet dérivé de la graber i3 qui est elle même une déclinaison en MDF de la prusa i3
+|license = [[GPL]]
+|author = Mourakami
+|reprap = Graber i3
+|categories = 
+|url = [http://forums.reprap.org/read.php?110,406267 La Litone sur le forum reprap.org]
+}}
+
+* These pages are intended to provide the elements to replicate the machine by describing the materials and steps required for its construction.
+* You can find the elements of Litone here: [https://github.com/Mourakami/Litone Github of Litone]
+[[File:Litoneb-2.jpg]]
+
+== Introducing the Litone ==
+
+Litone is a derivative of the Prusa Prusa i3. It is made entirely of MDF is closed and entirely feasible with hand-held tools. There is no printed piece to begin to make it work (although some elements will simplify the later setting). It is derived from the Graber i3 which is designed for a laser cutting. (The Litone is slightly different to overcome lower tolerances when cutting the elements at hand.)
+
+The model described is mainly composed of elements cut in the plates 6 and 15 mm medium. Its structure is extremely rigid by design. All heated or electrical parts are inaccessible, making this printer in a safer family environment!
+
+* Build volume: 
+
+   *200 x 200 x 150 mm v1.0
+   *200 x 200 x 200 mm v1.1
+
+== Summary ==
+
+# [[Litone|Introduction]]
+# [[Litone Nomenclature|Parts list]]
+# [[Litone Fabrication des éléments|Manufacture elements]]
+# [[Litone Assemblage Caisse|Box assembly]]
+# [[Litone Assemblage Axe X|X axis assembly]]
+# [[Litone Assemblage Axe X Z|Assembly of the X-axis and Z]]
+# [[Litone Assemblage Axe Y|Y assembly]]
+# [[Litone Assemblage des moteurs|Assembly of engines]]
+# [[Litone Montage du plateau chauffant|Heated Bed mounting]]
+# [[Litone Montage extrudeur|Assembly of the extruder]]
+# [[Litone Cablage electrique|Electrical Wiring]]
+
+== Track Changes ==
+
+v1.1 update the box to bring the volume of printing 200x200x200mm
+
+== Sources ==
+
+* Graber i3 [[Graber i3]]
+* After the Prusa Mendel i3 [[Prusa i3]]
+
+== Help & Support ==
+
+For questions, you can leave a message on the forum:  [http://forums.reprap.org/read.php?110,406267/ Forum reprap]
+
+[[Category:Litone| ]]
+[[Category:Prusa i3 Derivate]]

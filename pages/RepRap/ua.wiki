@@ -1,0 +1,117 @@
+{{Languages|RepRap}}
+----
+
+'''RepRap''' - це скорочення англійського словосполучення Replicating Rapid-prototyper, тобто «(само) відтворюваний механізм для швидкого прототипування». Це практично регенеративний 3D-принтер, приклад самовідтворюваних машин. Цей 3D-принтер створює вироби пошарово з пластику. Ця технологія вже існує, проте один з найдешевших комерційних зразків коштуватиме близько 30000 євро. І він спочатку навіть не признався для самокопіювання. Тому те, чим займається команда RepRap, полягає в розробці та надання на загальний огляд конструкцій набагато дешевших машин з оригінальною можливістю самокопіювання (при цьому матеріальні витрати складають близько 350 євро). Таким чином, RepRap доступний для невеликих спільнот в країнах, що розвиваються і окремо взятих людей у ​​розвинених країнах. Слідуючи принципам: "Руху за вільне програмне забезпечення", ми поширюємо машину RepRap на безоплатній основі для всіх відповідно до GNU General Public Licence. Тому, якщо у Вас вже є RepRap, ви можете створити ще одну машину, віддати її друзям або іншим людям.Проект RepRap став широко відомий після того, як був висвітлений у пресі в березні 2005 року, хоча ідея походить зі статті в інтернеті, написаної Едріаном Бауером 2 лютого 2004.RepRap версії II "Мендель" може бути створена будь-ким вже зараз...
+
+__NOTOC__
+<div style="border: solid 1px #aaaaaa;">
+<h1 style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Ласкаво просимо до <span style="color:#005288;">RepRap.org</span></h1>
+<div style="padding:10px 10px 10px;">
+
+{{#ev:vimeo|5202148|480x360|right}}
+<font size="+2">'''RepRap'''</font> is humanity's first general-purpose [[wikipedia:Self-replicating machine|self-replicating manufacturing machine]].
+
+'''Принтер RepRap''' приймає форму [[wikipedia:Free_software|безкоштовного]] [[wikipedia:3D printing|настільного 3D-принтеру]] з можливістю друку пластикових об'єктів. Since many parts of RepRap are made from plastic and RepRap prints those parts, RepRap self-replicates by making a kit of itself  - a kit that anyone can assemble given time and materials.  Це також означає, що - якщо у вас є принтер RepRap - ви можете роздрукувати [[Printable_part_sources|багато корисних речей]], щоб [[Media:Three_mendels_parent_children.jpg|надрукувати інший принтер RepRap]] для [[Loaner Program|друга]]...
+
+'''RepRap is about making self-replicating machines''', and making them freely available for the benefit of everyone.  Ми використовуємо для цього 3D-друк, але якщо у вас є інші технології що можуть скопіювати себе i що можуть бути безкоштовно доступні для всіх, тоді це місце для вас теж.
+
+
+'''Reprap.org is a community project''', which means you are welcome to edit most pages on this site, or better yet, create new pages of your own.  Our [[community portal]] and [[Development|New Development]] pages have more information on how to get involved.  Використовуйте посилання нижче і зліва, щоб вивчити вміст сайту. Ви знайдете деякі матеріали [[Translations|переведені на інші мови]].
+
+'''Принтер RepRap''' був першим з недорогих 3D принтерів, і проект RepRap почав революцію відкритого 3D-принтера.  It has become the most widely-used 3D printer among the global members of the [[wikipedia:Maker_culture|Maker Community]].
+
+'''RepRap''' state-of-the-art when this page was last updated (June 2016) is well represented by the [[Snappy| RepRap Snappy]], [[Dollo| RepRap Dollo]] and the [[Generation_7_Electronics|RepRap Generation 7 Electronics]].  By state-of-the-art we mean the best self-replicators.  These may not be the most technically advanced 3D printers, but - arguably - any self-replicator is, by that very fact, more advanced than anything that is not.
+
+{| width="442" align="center"
+| [[File:3D-printing-user-chart.png|center]]
+|-
+| <small>Source: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion ''Statistical Studies of Peer Production''].</small>
+|}
+
+
+
+{| width="80%" align="center"
+| Сім'ї з використанням одного принтера RepRap надрукували тільки 20 вітчизняної продукції в рік (близько 0,02% з доступних продуктів) можуть розраховувати на знижку від $300 до $2000:<br />
+'''"...неминучий висновок з цього дослідження полягає в тому, що в RepRap є економічно привабливо для інвестування вже середнього домогосподарства в США."'''
+|-
+| <small>Джерело: B.T. Wittbrodt ''et al''., Life-cycle economic analysis of distributed manufacturing with open-source 3-D printers, [http://dx.doi.org/10.1016/j.mechatronics.2013.06.002 ''Mechatronics''].</small>
+|}
+
+
+
+<center style="font-weight:bold;size=+5px">[[About]]   |   [[Development]]   |   [[Community portal|Community]]   |   [[RepRap Machines]]   |   [[Resources]]   |   [[Policy]]</center>
+</div>
+</div>
+
+
+
+[[Image:builder.jpg|800px|frameless|center]]
+
+
+
+<center>
+'''Якщо ви хочете [[Build A RepRap | побудувати принтер RepRap, натисніть тут,]] щоб дізнатися про деякі більш популярні проекти. Існує також застарілий розділ в кінці для наших старих машин, так що ви можете побачити, як розвивалися проекти.'''
+</center>
+<br clear="all">
+
+
+<table style="width: 100%;">
+<tr>
+<td>
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/list.php?419 Форум/Розсилки Український список]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=https://forums.reprap.org/feed.php?419,replies=1,type=rss
+|chan=n
+|num=10hes
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+</td>
+<td>
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/list.php?54 Форум/Розсилки Російський список]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=https://forums.reprap.org/feed.php?54,replies=1,type=rss
+|chan=n
+|num=10hes
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+</td>
+</tr>
+</table>
+
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Останні зміни в Wiki</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=https://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=10
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+
+
+[[Category: Community/ua]]
+[[Category:Community/ru| ]]
+[[Category:Community| ]]
+[[Category: Categories/ua]]
+[[Category:Categories/ru| ]]
+[[Category:Categories| ]]

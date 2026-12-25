@@ -1,0 +1,507 @@
+[[File:Reprap-gen1.png|right|300px]]
+
+__TOC__ 
+
+==Introducción==
+Impresora 3D construida desde cero siguiendo la '''Guía de montaje de la Prusa Iteration 2 elaborada por <font color="#FF0000">Juan González Gómez (Obijuan)</font>'''[http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2].
+Se van a dar algunos detalles del propio montaje y se realiza un presupuesto de las piezas usadas.
+
+==Ficha==
+{| class="wikitable" style="width:100%"
+|-
+|----------
+
+| <center>[[File:Jedi GrBot3D.jpg|350px]]</center>
+|
+* '''Nombre:''' <font color="#0000FF">GrBot-3D</font> 
+* '''Familia:''' [http://reprap.org/wiki/Prusa_Mendel Prusa Mendel]  original
+* '''Generación:''' 1
+* '''Material:''' Plástico ABS
+* '''Color:''' Verde
+* '''Impresora progenitora:''' Plumabot_Gr
+* '''Descendencia (Hijos)''': [http://www.reprap.org/wiki/Clone_Wars:_Impresora_AVATAR ÁVATAR] - [http://reprap.org/wiki/Clone_Wars:_Impresora_Nabla Nabla]
+* '''Descendencia (Nietos)''': NeuroBot - [http://reprap.org/wiki/Clone_wars:Impresora_Yavin Yavín] 
+* '''Electrónica:''' [http://reprap.org/wiki/RAMPS_1.4 RAMPS 1.4]  + [http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560]
+* '''Firmware:''' Sprinter superestable [http://www.iearobotics.com/downloads/2012-08-31-R2-Reloaded/R2-Reloaded-Sprinter-Superestable-0.2.zip]
+* '''Extrusor:''' [http://reprap.org/wiki/J_Head_Nozzle J-head] con boquilla de 0.5 mm
+* '''Nacimiento''':19/Enero/2013 (Acabada)
+| <center>[[File:GranaBot.jpg|150px]]</center>
+|---------
+
+|}
+
+==Autor==
+'''Federico Coca:'''<span style="color: blue"> [email removed]</span>
+* Situación en el mapa del imperio de los clones: http://goo.gl/maps/iD5Y9
+
+==Algunas aportaciones==
+
+=== Correr el software de impresión Pronterface bajo OS W7 ===
+Descargamos el archivo con [http://www.iearobotics.com/downloads/2012-08-31-R2-Reloaded/Printrun-2012-04-02-SF50-R2-Reloaded.zip Printrun (Pronterface)] recomendado en el apartado 2.4.- Probando el software de impresión de la guía citada en la introducción.
+El Pronterface corre bajo lenguaje Python que es un lenguaje multiplataforma. Sin embargo requiere de la instalación de una serie de dependencias con el sistema operativo Windows 7. Estas dependencias las podemos encontrar navegando por la [https://github.com/kliment/Printrun página del repositorio]. Tenemos que descargar, instalar y configurar estas dependencias:
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+| <center>[[File:Depend_repos.jpg|750px]]</center>
+| <center>[[File:Carpeta.jpg|250px]]</center>
+|---------
+|<center>'''Dependencias de Pronterface para Windows''' </center>
+|<center>'''Carpeta con todas las dependencias''' </center>
+|}
+Descargamos y nombramos el software añadiendo un número al principio para establecer el orden de instalación.
+* '''1.- Python:''' Instalamos Python siendo administradores del sistema y asegurándonos de que lo instalamos para todos los usuarios.
+* '''2.- PySerial:''' Instalamos Python Serial Port Extension for Win32 o driver de comunicación serie. Debemos buscar el directorio de instalación de Python (C:\Python27 por defecto).
+* '''3.- wxPython:''' Instalamos el binding de la biblioteca gráfica wxWidgets para el lenguaje de programación Python, es decir: la interfaz gráfica. La biblioteca wxWidgets se caracteriza por ser multiplataforma, por lo que su uso junto a Python permite el desarrollo rápido de aplicaciones gráficas multiplataforma. En la ventana final dejamos las opciones como vemos en la imagen siguiente.
+<center>[[File:Finwxpython.jpg|350px]]</center>
+* '''4.- PyReadline:''' Instalamos PyReadline para tener funcionalidades como el autocompletado con la tecla Tab
+* '''5.- Pyglet:''' Ante de proceder a la instalación de pyglet debemos realizar algunos ajustes:
+::A través de las propiedades de Inicio ->> Equipo accedemos a la configuración avanzada del sistema y a las Variables de entorno. 
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+| <center>[[File:VarEntorno.jpg|250px]]</center>
+| <center>[[File:VarPath.jpg|250px]]</center>
+|---------
+|<center>'''Acceso a las variables de entorno en Windows 7''' </center>
+|<center>'''Localizamos la variable de sistema Path''' </center>
+|}
+::En variables del sistema localizamos la variable Path y la editamos. Vamos al final de la línea (con cuidado de no borrar nada) y escribimos un punto y coma seguido de la ruta donde se instaló Python. Damos en el botón Aceptar hasta cerrar todas las ventanas.
+<center>[[File:PahtPython.jpg|300px]]</center>
+Ahora debemos ejecutar una consola de sistema operativo (cmd), nos movemos a la carpeta donde hemos descomprimido Pyglet y tecleamos: '''python setup.py install''' y damos a Enter. Tras unos instantes podemos cerrar la ventana con Exit y ya tendremos instaladas todas las dependencias.
+<center>[[File:EjeSetup.jpg|400px]]</center>
+* '''Pronterface:''' Lo único que nos queda es descomprimir el archivo '''Printrun-2012-04-02-SF50-R2-Reloaded.zip''', localizar el archivo '''pronterface.py''' y ejecutarlo. Aparecerá la ventana gráfica de interface de la impresora.
+
+=== Equivalencia conexiones entre motores PAP NEMA 17 ===
+
+{| class="wikitable" style="width:75%"
+|-
+|-------------
+|---------
+|<center>'''Modelo 42BYGHW811''' </center>
+|<center>'''Modelo 42BYGH4803''' </center>
+|---------
+| <center>[[File:Nema17Mod42BYGHW811.jpg|150px]]</center>
+| <center>[[File:Nema17Mod42BYGH4803.jpg|150px]]</center>
+|---------
+
+|<center>'''Colores para los motores de [http://leapto3d.com/ LEAPto3D]:''' Rojo, Azul, Verde y Negro </center>
+|<center>'''Colores para los motores de [http://xyzprinters.com/ XYZ printers]:''' Amarillo, Azul, Verde y Rojo </center>
+|}
+
+==Lo que ha costado construir el clon GrBot-3D==
+:*'''[http://leapto3d.com/ LEAPto3D Desktop Manufacturing]'''
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+|---------
+|<center> '''Pieza''' </center>
+|<center>'''Cantidad''' </center>
+|<center>'''Precio unidad''' </center>
+|<center>'''Precio total''' </center>
+|---------
+|Motor paso a paso Nema 17 
+|<center> 5 </center>
+|<center> 14.00 € </center>
+|<center> 70.00 € </center>
+|---------
+|Correa T2.5 
+|<center> 2 </center>
+|<center> 3.90 € </center>
+|<center> 7.80 € </center>
+|---------
+|Rodamiento axial 608ZZ blindado 
+|<center> 6 </center>
+|<center> 0.30 € </center>
+|<center> 1.80 € </center>
+|---------
+|Kit barras lisas M8: ''4 Barras de 410mm y 2 Barras de 350mm''
+|<center> 1 </center>
+|<center> 18.00 € </center>
+|<center> 18.00 € </center>
+|---------
+|Hotend J-Head MK V
+|<center> 1 </center>
+|<center> 60.00 € </center>
+|<center> 60.00 € </center>
+|---------
+|Sensor Final de Carrera
+|<center> 3 </center>
+|<center> 1.00 € </center>
+|<center> 3.00 € </center>
+|---------
+|Kit Base Impresora: ''1 Base Caliente MK2 , 1 Espejo 20x20cm, 4 Muelles, 1 Termistor 100K y 4 Clips''
+|<center> 1 </center>
+|<center> 30.00 € </center>
+|<center> 30.00 € </center>
+|---------
+|Total excluidos gastos de envio e incluido 21% IVA 
+|
+|
+|<center> 190.60 € </center>
+|---------
+|}
+:*'''[http://menextech.com/prestashop/index.php/prestashop/index.php?id_category=3&controller=category&id_lang=4 Menex Global Technology]
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+|---------
+|<center> '''Pieza''' </center>
+|<center>'''Cantidad''' </center>
+|<center>'''Precio unidad''' </center>
+|<center>'''Precio total''' </center>
+|---------
+|Pack Arduino + Ramps 1.4 + 4 Stepstick: Arduino 2560, Placa Ramp 1.4, 4 Stepstick, Juego completo de cables, Destornillador cerámico y SDRam 
+|<center> 1 </center>
+|<center> 120.00 € </center>
+|<center> 120.00 € </center>
+|---------
+|Disipador de calor para Stepstick
+|<center> 5 </center>
+|<center> 1.00 € </center>
+|<center> 5.00 € </center>
+|---------
+|Base de madera 
+|<center> 1 </center>
+|<center> 4.00 € </center>
+|<center> 4.00 € </center>
+|---------
+|Total excluidos gastos de envio e incluido 21% IVA 
+|
+|
+|<center> 129.00 € </center>
+|---------
+|}
+
+:*'''[http://www.reprapbcn.com/catalog/index.php/ RepRapbcn]
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+|---------
+|<center> '''Pieza''' </center>
+|<center>'''Cantidad''' </center>
+|<center>'''Precio unidad''' </center>
+|<center>'''Precio total''' </center>
+|---------
+|LM8UU Linear Bearing (Rodamiento lineal)
+|<center> 10 </center>
+|<center> 2.42 € </center>
+|<center> 24.20 € </center>
+|---------
+|SLS T2,5 Pulley (Polea T2.5)
+|<center> 2 </center>
+|<center> 2.04 € </center>
+|<center> 4.08 € </center>
+|---------
+|Power Supply (Fuente alimentación) 
+|<center> 1 </center>
+|<center> 24.00 € </center>
+|<center> 24.00 € </center>
+|---------
+|Hobbed bold DIN 933 M8x55 GRAF(tornillo con dientes)
+|<center> 1 </center>
+|<center> 3.15 € </center>
+|<center> 3.15 € </center>
+|---------
+|Total excluidos gastos de envio e incluido 21% IVA 
+|
+|
+|<center> 55.43 € </center>
+|---------
+|}
+:*'''<font color="#0000FF"> '''Ferretería local y varios'''</font>
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+|---------
+|<center> '''Pieza''' </center>
+|<center>'''Cantidad''' </center>
+|<center>'''Precio unidad''' </center>
+|<center>'''Precio total''' </center>
+|---------
+|Varilla roscada zincada M8 1m largo
+|<center> 6 </center>
+|<center> 1.03 € </center>
+|<center> 7.48 € </center>
+|---------
+|Tuercas M8
+|<center> 100 </center>
+|<center> 0.02 € </center>
+|<center> 2.42 € </center>
+|---------
+|Arandelas M8 normales 
+|<center> 100 </center>
+|<center> 0.02 € </center>
+|<center> 2.42 € </center>
+|---------
+|Arandelas M8 ala ancha
+|<center> 30 </center>
+|<center> 0.03 € </center>
+|<center> 1,09 € </center>
+|---------
+|Bridas de 2.5mm de ancho y 120mm de largo
+|<center> 1 </center>
+|<center> 0.51 € </center>
+|<center> 0,62 € </center>
+|---------
+|Tornillos M3 x 10mm
+|<center> 30 </center>
+|<center> 0.04 € </center>
+|<center> 1,45 € </center>
+|---------
+|Tornillos M3 x 16mm
+|<center> 10 </center>
+|<center> 0.04 € </center>
+|<center> 0,48 € </center>
+|---------
+|Tornillos M3 x 18mm
+|<center> 4 </center>
+|<center> 0.04 € </center>
+|<center> 0,19 € </center>
+|---------
+|Tornillos M3 x 20mm
+|<center> 4 </center>
+|<center> 0.04 € </center>
+|<center> 0,19 € </center>
+|---------
+|Tornillos M3 x 25mm
+|<center> 10 </center>
+|<center> 0.04 € </center>
+|<center> 0,48 € </center>
+|---------
+|Tornillos M3 x 40mm
+|<center> 10 </center>
+|<center> 0.05 € </center>
+|<center> 0,61 € </center>
+|---------
+|Tuercas M3
+|<center> 70 </center>
+|<center> 0.01 € </center>
+|<center> 0,81 € </center>
+|---------
+|Arandelas M3
+|<center> 100 </center>
+|<center> 0.01 € </center>
+|<center> 1,21 € </center>
+|---------
+|Tornillo M4 x 20mm
+|<center> 10 </center>
+|<center> 0.06 € </center>
+|<center> 0,73 € </center>
+|---------
+|Tuercas M4
+|<center> 10 </center>
+|<center> 0.03 € </center>
+|<center> 0,36 € </center>
+|---------
+|Arandelas M4
+|<center> 10 </center>
+|<center> 0.03 € </center>
+|<center> 0,36 € </center>
+|---------
+|Regleta conexión N4
+|<center> 2 </center>
+|<center> 0.50 € </center>
+|<center> 1,21 € </center>
+|---------
+|Cinta Kaptom 50mm x 33m
+|<center> 1 </center>
+|<center> 8.00 € </center>
+|<center> 9,68 € </center>
+|---------
+|Total excluidos gastos de envio e incluido 21% IVA 
+|
+|
+|<center> 31.84 € </center>
+|---------
+|}
+:*'''<font color="#0000FF"> '''Resumen'''</font>
+{| class="wikitable" style="width:50%"
+|-
+|-------------
+|---------
+|<center> '''Proveedor''' </center>
+|<center>'''Precio total''' </center>
+|---------
+|LEAPto3D Desktop Manufacturing
+|<center> 190.60 € </center>
+|---------
+|Menex Global Technology
+|<center> 129.00 € </center>
+|---------
+|RepRapbcn
+|<center> 55.43 € </center>
+|---------
+|Ferretería local y varios
+|<center> 31.84 € </center>
+|---------
+|<font color="#00FF00"> '''Total excluidos gastos de envio e incluido 21% IVA '''</font>
+|<font color="#FF0000"> '''<center> 406.87 € </center> '''</font>
+|---------
+|}
+
+==Fotos==
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:Juego.jpg|300px|thumb|center|'''Juego completo de piezas para construir GrBot-3D''']]</center>
+| <center>[[File:Conjunto.jpg|300px|thumb|center|'''Juego de piezas para construir el cuerpo del extrusor Jonaskuehling''']]</center>
+| <center>[[File:Aspirante a Padawan.jpg|300px|thumb|center|'''GrBot-3D como aspirante a Padawan''']]</center>
+|----------
+| <center>[[File:Padawan_GrBot-3D.jpg|300px|thumb|center|'''GrBot-3D cuando asciende a Padawan ''']]</center>
+| <center>[[File:Imprimiendo.jpg|300px|thumb|center|'''GrBot-3D imprimiendo su identificación''']]</center>
+| <center>[[File:Jedi_GrBot3D.jpg|300px|thumb|center|'''GrBot-3D como Jedi luciendo su identificación''']]</center>
+|---------
+|}
+==Historia==
+A finales del mes de noviembre de 2012 me convenzo definitivamente de participar en este apasionante '''Proyecto Clone Wars''' e inicio las primeras incursiones en la wiki y las gestiones para adquirir materiales. Las primeras indicaciones y consejos los recibo de '''Fernando Remiro''' ya con experiencia en estos menesteres con su [http://www.reprap.org/wiki/Clone_wars:_Impresora_3D-Prisa Clon #46: 3D Prisa].
+El día 21 de diciembre de 2013 finalizo la impresión de las piezas con la impresora progenitor PLUMABOT-Gr y ya dispongo de muchas de las vitaminas necesarias. Mediante el seguimiento de los microtutoriales de Obijuan comenzamos nuestra andadura.
+===<font color="#FF0000">Aspirante a Padawan: GrBot-3D</font>===
+* '''Jueves 3/1/2013:''' Chásis básico montado (Hasta la parte 5 -Montaje del chasis básico- de las instrucciones completada)
+<center>[[File:Aspirante a Padawan.jpg|250px]]</center>
+===<font color="#FF0000">Padawan: GrBot-3D</font>===
+* '''Sábado 5/1/2013:''' Clon con su estructura, y los ejes X, Y, Z montados (Hasta la parte 9 completada de las instrucciones). 
+<center>[[File:Padawan_GrBot-3D.jpg|250px]]</center>
+===<font color="#FF0000">Aspirante a Jedi: GrBot-3D</font>===
+* '''Sábado 19/1/2013:''' Clones terminados, pero todavía no están operativos y no han impreso su primera pieza.
+
+===<font color="#FF0000">Jedi: GrBot-3D</font>===
+* '''Sábado 19/1/2013:''' Clones terminados, que hayan impreso al menos una pieza.
+<center>[[File:Jedi_GrBot3D.jpg|250px]]</center>
+===<font color="#FF0000">Mejoras realizadas a GrBot-3D</font>===
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:Detalle1.jpg|400px|thumb|center|'''Detalle Spool Holder instalado en GrBot-3D y decorado eje Z''']]</center>
+| <center>[[File:GrBot3DMejorado.jpg|400px|thumb|center|'''Aspecto de GRBot-3D finalizada con el Spool Holder, la identificación y decorados''']]</center>
+| <center>[[File:Detalle2.jpg|400px|thumb|center|'''Detalle Spool Holder instalado en GrBot-3D y decorados''']]</center>
+|---------
+|}
+===<font color="#FF0000">Donación Clon Wars</font>===
+* '''Jueves 31/1/2013:''' Entrega del primer juego de piezas a Juan Robles de Toro para la construcción de ÁVATAR. '''''<font color="#22AA66">GrBot-3D asciende a Jedi Masters</font>'''''
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:JuegoDon1.jpg|300px|thumb|center|'''Juego de piezas donado''']]</center>
+| <center>[[File:CuerpoExtrusorDon1.jpg|300px|thumb|center|'''Se donan tambien las piezas para construir el cuerpo del extrusor  Jonaskuehling''']]</center>
+| <center>[[File:Donacion.jpg|400px|thumb|center|'''La donación Clon Wars''']]</center>
+|---------
+|}
+
+===<font color="#FF0000">GrBot-3D ya es miembro del consejo Jedi</font>===
+* '''Domingo 10/2/2013:''' Juan Robles realiza la primera impresión con el [http://www.reprap.org/wiki/Clone_Wars:_Impresora_AVATAR Clon #143 ÁVATAR.] 
+
+<center>[[File:Avatar_jedi.jpg|300px|thumb|center|]]</center>
+
+
+===<font color="#FF0000">Donación Clon Wars Nº 2</font>===
+* '''Jueves 25/4/2013:''' Entrega del segundo juego de piezas a Miguel Ángel Fernández para la construcción del Clon #198: [http://reprap.org/wiki/Clone_Wars:_Impresora_Nabla Nabla]. '''''<font color="#22AA66">GrBot-3D asciende a Consejero Jedi Supremo</font>'''''
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:PiezasMAFernandez.jpg|400px|thumb|center|'''Juego de piezas donado que incluye el cuerpo del extrusor  Jonaskuehling''']]</center>
+| <center>[[File:DonacionMAFernandez.jpg|400px|thumb|center|'''La donación Clon Wars''']]</center>
+|---------
+|}
+
+===<font color="#FF0000">GrBot-3D ya es Consejero Jedi Supremo</font>===
+* '''Martes 30/4/2013:''' Miguel Ángel Fernández realiza la primera impresión de la ficha de casino con el Clon #198: [http://reprap.org/wiki/Clone_Wars:_Impresora_Nabla Nabla]. Apenas tarda 5 días en tenerlo operativo ¡¡¡ ENHORABUENA!!!
+
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:Nabla0.jpg|300px|thumb|center|'''Aspecto inicial de Nabla''']]</center>
+| <center>[[File:Nabla.jpg|400px|thumb|center|'''El Jedi Nabla''']]</center>
+| <center>[[File:Nablacasino.jpg|300px|thumb|center|'''Impresión de la ficha de casino. Su primera impresión''']]</center>
+|---------
+|}
+
+===<font color="#FF0000">Nacimiento del primer nieto de GrBot-3D, hijo de [http://www.reprap.org/wiki/Clone_Wars:_Impresora_AVATAR ÁVATAR], bautizado como NeuroBot</font>===
+* '''Sábado4/5/2013:''' Jose M Torralba realiza la primera impresión de la ficha de casino con el Clon #203: NeuroBot. ¡¡¡ ENHORABUENA!!!
+
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:Neurobot.JPG|300px|thumb|center|'''Aspecto del Jedi Neurobot''']]</center>
+| <center>[[File:NeuroBot.jpg|300px|thumb|center|'''Logotipo de Neurobot''']]</center>
+|---------
+|}
+
+===<font color="#FF0000">GrBot-3D va a tener una biznieta que se llamará [http://reprap.org/wiki/Clone_wars:Impresora_Yavin Yavin], hija de [http://reprap.org/wiki/Clone_Wars:_Impresora_Nabla Nabla].</font>===
+* '''El lunes 14/05/2013::''' Miguel Ángel Fernández Rodríguez (MAfernandezCW), creador de [http://reprap.org/wiki/Clone_Wars:_Impresora_Nabla Nabla] hace entrega de la donación. Ingresa en la academia Jedi como ( [[Clone_wars:_Academia_Jedi/es#Cadetes|Cadete]] ).
+**<font color="#aa9500">Me hago mayor xD, voy a ser Bisabuel@!!! </font>
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:Piezas_Nabla_Yavin.jpg|300px|thumb|center|'''Juego de piezas donado''']]</center>
+| <center>[[File:Donacion_David.jpg|300px|thumb|center|'''La donación Clon Wars''']]</center>
+|---------
+|}
+El creador es [http://david.dantoine.org David Colmenero] (D_Skywalk) - DskywalkCW y su ubicación en el mapa de los clones se sitúa en Motril (Granada): http://goo.gl/maps/wN2Wt.
+
+*<font color="#3300FF">Interesante aporte añadiendo la sección de ubuntu linux para la parte de software de clonewars: http://reprap.org/wiki/Clone_Wars:_Software/es </font>
+
+===<font color="#FF0000">Donación Clon Wars Nº 3</font>===
+* '''Jueves 23/5/2013:''' Entrega del tercer juego de piezas a Juan Carlos Joya para la construcción de su Prusa i2 '''''<font color="#22AA66">GrBot-3D asciende a Master de la orden Jedi </font>'''''
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:PiezasMasExtrusorJCJoya.jpg|300px|thumb|center|'''Juego de piezas donado''']]</center>
+| <center>[[File:DonacionJCJoya.jpg|300px|thumb|center|'''La donación Clon Wars''']]</center>
+| <center>[[File:ExpresivoJCJoya.jpg|200px|thumb|center|'''Expresión de alegria''']]</center>
+|---------
+|}
+
+===<font color="#FF0000">Donación Clon Wars Reto: Se reta a Susana a construir una Prusa i2</font>===
+* '''Jueves 9/10/2014:''' Se hace una donación muy especial a Susana López Maldonado como un reto para la construcción de una Prusa i2 '''''<font color="#22AA66">GrBot-3D ascenderá a Master de la orden Jedi </font>'''''
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:DonacionSusana.jpg|300px|thumb|center|'''Susana con su juego de piezas contenta y muy guapa''']]</center>
+|---------
+|}
+ '''Espero la wiki del gato de Alf muy pronto Susana'''
+
+==Presentación en el IES Virgen de las Nieves el 7 de marzo de 2013==
+El jueves 7 de marzo de 2013 se presenta a toda la comunidad educativa del IES Virgen de las Nieves y, en general, a todos los interesados la tecnología de impresión 3D en el centro así como el proyecto [http://www.reprap.org/wiki/Proyecto_Clone_Wars Clon Wars]. A continuación están los enlaces a la documentación usada así como las fotos y vídeo del evento celebrado.
+===<font color="#00FF00">Cartel anunciador</font>===
+<center>Descargar el archivo en formato .odp: [[File:Cartel_7_3_13.odt]]</center>
+<center>Descargar el archivo en formato .pdf: [[File:Cartel_7_3_13.pdf]]</center>
+<center>Descargar el archivo en formato .jpg: [[File:Cartel_7_3_13.jpg|400px|thumb|center|]]</center>
+===<font color="#00FF00">Presentación</font>===
+<center>Descargar el archivo en formato .pdf: [[File:Presentacion proyecto Clone Wars_7_3_13.pdf]]</center>
+<center>Descargar el archivo en formato .odt: [[File:Presentacion proyecto Clone Wars.odp]]</center>
+===<font color="#00FF00">Fotos del evento</font>===
+
+{| style="border: 1px solid darkgray; width:100%" 
+|- style="background: #55ccff;"
+! [https://plus.google.com/photos/109203168917583732930/albums/5853381223147295505 Álbum de fotos compartido en google+]
+|}
+
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:Ambiente1.JPG|300px|thumb|center|'''Ambiente''']]</center>
+| <center>[[File:Ambiente2.jpg|300px|thumb|center|'''Ambiente''']]</center>
+| <center>[[File:Ambiente3.jpg|300px|thumb|center|'''Ambiente''']]</center>
+|---------
+| <center>[[File:AvatarExp.JPG|300px|thumb|center|'''[http://www.reprap.org/wiki/Clone_Wars:_Impresora_AVATAR] Clon #143: ÁVATAR''']]</center>
+| <center>[[File:Plumabot-GrExp.jpg|300px|thumb|center|'''Progenitora PLUMABOT-Gr''']]</center>
+| <center>[[File:GrBot3DExp.jpg|300px|thumb|center|'''[http://www.reprap.org/wiki/Clone_Wars:_Impresora_GrBot3D] Clon #125: GrBot-3D''']]</center>
+|---------
+|}
+
+===<font color="#00FF00">Video del evento</font>===
+
+== Enlaces ==
+
+{| class="wikitable"
+|-
+|[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|-
+|[[File:Clone-Wars-granadaimprusa-logo.png|100px|link=:Category:Granada Imprusa]]
+| [[:Category:Granada Imprusa|Granada Imprusa @ RepRap]]
+|}
+
+[[Category:Clone wars/es]]
+[[Category:Granada Imprusa]]

@@ -1,0 +1,239 @@
+The [[RepRap Firmware]] (abbreviated RRF) does use more [[G-code | G-codes]] than other firmwares notably because all configuration is done with G-Codes. Another reason is that it does have extended functionalities.
+
+This page list G-codes interpreted by RepRap Firmware. This list cover [https://github.com/dc42/RepRapFirmware/tree/dev/Release DC42] and [https://github.com/chrishamm/RepRapFirmware/tree/dev/Release Chrishamm] fork, which are more complete than the original version.
+Some G-Codes are common between RepRap Firmware and other firmwares, but with extended syntax or specific interpretation. They are listed in a specific paragraph.
+
+== With RepRap firmware, everything is G-code ==
+The RepRap Firmware philosophy is that every operation is done with G-code, notably all configuration, which is mainly stored in [[Updating_RepRap_Firmware_config.g_file | config.g]] file, called at board start-up. A set of standard or specifically crafted [[RepRap_Firmware_macros | G-codes macros]] is written for all commons printer operation. 
+
+All G-codes or macros could be send to the board while operating the printer, allowing instant feed-back for any configuration modification. As interactive modifications are lost at next board start-up, the successfully tested G-Codes shall be manually introduced in the configuration file. 
+
+This interactive configuration makes the printer tuning easier than with other firmware. 
+
+== Typical parameters ==
+Most commands (M or G) are associated with parameters, typically Pnnn, Paaa or Xnnn. It shall be noted that the parameter qualifying letter is NOT part of the parameter, e.g. parameter PMyName is "MyName". 
+
+Commonly used parameter qualifiers are :
+*Pnnn or Paaa - Main parameter
+*Rnnn  - other parameter
+*Snnn  - other parameter, also often used to modify command behaviour (S0~S9)
+*Tnnn  - typically Tool number, trigger number for M581 and M582
+*Xnnn, Ynnn, Znnn - parameter associated with an axis
+*Fnnn  - feedrate
+*Hnnn or Hn:n:n  - Height or Heater/sensor number 
+*En or En:n:n  - Parameter associated with extruder 0,1, etc. to 5
+*Dn or Dn:n:n - Extruder drive -For extruders E0 correspond to drive 0, E1 to drive 1 (M563)
+*Rn - enable value - for different hardware needing positive or negative signal to be enabled - M569
+*Bnnn - Safe printing radius (M665), baud rate (M575)
+*Wnnn - Maximum value of accumulated Integral - M301 & M304
+
+Sometimes a "-1" value is used to cancel a command.
+
+It shall be noted that Extruder number, Tool number, Heater number and Drive number are separated entities which need to be associated one with the other. There are default associations between drives and movement/extruder axis.
+
+Note that internal firmware drive reference are : 0:X; 1:Y; 2:Z; 3:E0; 4:E1; 5:E2; 6:E3; 7:E4; 8:E5 as used in M569 and when linking [[Duet pinout |end stops pins]] to drives.
+
+Printing files G-codes are analysed by web interface for layer count. Excluding specific g-code  (typically at start or end) from this analysis can be done while writing a comment starting with ";E" or "; E".
+
+== Default values ==
+Most configuration G-codes have default values, and if the default are acceptable, you don't need to enter the G-Code, so config.g could be for some printers very simple. 
+
+However, sometimes the default values got modified in firmware update, so it is wise to explicitly define all your parameters, to avoid troubles while updating and also to document them. 
+Some default values (DC42 fork rev 1.11): 
+*PID parameters ([[G_code#M301: Set PID parameters |M301]]) for hotend heater : P10 I0.1 D100 T0.4 W180 B30
+*Bed control default is bang-bang (P-1)([[G-code#M304:_Set_PID_parameters_-_Bed |M304]]), other parameters: I5 D500 T2.7 W255 B5 -for PID control, you may start with P85
+*PWM frequency 10Hz for Bed and Chamber heaters (SSR compatible) and ?? Hz for Hotend heaters - not adjustable
+*Thermistors - all- ([[G_code#M305:_Set_thermistor_and_ADC_parameters |M305]]):  T100000 B4138 R1000 L0 H0 X3
+*Steps/mm ([[G-code#M92:_Set_axis_steps_per_unit |M92]]):  X200 Y200 Z200 E304.5:304.5:420:420:420:420
+*Maximum feedrates mm/min ([[G-code#M203:_Set_maximum_feedrate |M203]]): X25000 Y25000 Z25000 E8000:8000:1200:1200:1200:1200
+*Accelerations mm/s^2 ([[G-code#M201:_Set_max_printing_acceleration|M201]]): X500 Y500 Z20  E250:250:250:250:250:250 - for comparison gravity acceleration is 9810 mm/s^2
+*Maximum jerk rates mm/min ([[G-code#M566:_Set_allowable_instantaneous_speed_change |M566]]): X1200 Y1200 Z800  E500:500:120:120:120:120
+*Time allowed to get to temperature on hotend heaters ([[G-code#M570:_Configure_heater_fault_detection|M570]]): 150 seconds.
+*Filament ([[G-code#M404:_Filament_width_and_nozzle_diameter|M404]]) width: 1.75mm, nozzle diameter: 0.50mm
+*Controllable fans ([[G_code#M106:_Fan_On |M106]]): Fan0, NOT inverted, 500Hz. Fan1, NOT inverted, 500Hz, thermostatic mode, 45°C.
+*Maximum hot-end temperature ([[G-code#M143:_Maximum_hot-end_temperature |M143]]): 260°C since DC42 v1.12, formerly 300°C. <span style="color:#ff0000">- MODIFIED -</span>
+
+==Codes specific to RepRap Firmware ==
+===Macros and physical interfacing=== 
+*[[G-code#M98:_Call_Macro/Subprogram |M98: Call Macro/Subprogram]]
+*[[G-code#M99:_Return_from_Macro/Subprogram |M99: Return from Macro/Subprogram]]
+*[[G-code#M42:_Switch_I.2FO_pin | M42: Switch I/O pin]] Change status of a pin. Hardware-dependent - also used by other firmware.
+*[[G-code#M571:_Set_output_on_extrude |M571: Set output on extrude]] - Activate a pin while extruding
+*[[G-code#M577:_Wait_until_endstop_is_triggered |M577: Wait until endstop is triggered]]
+*[[G-code#M581:_Configure_external_trigger | M581: Configure external trigger]] Run macro, pause or stop from a pin state change. See [[Duex4_pinout | expansion connector pinout]] <span style="color:#ff0000">- New (1.13) -</span> 
+*[[G-code#M582:_Check_external_trigger | M582: Check external trigger]] Check pin status associated with a trigger <span style="color:#ff0000">- New (1.13) -</span>
+
+===[[RepRap Firmware heating |Heaters]]=== 
+*[[G-code#M135:_Set_PID_sample_interval |M135: Set PID sample interval ]]
+*[[G-code#M143:_Maximum_hot-end_temperature |M143: Maximum hot-end temperature ]] - <span style="color:#ff0000">NEW</span> - 
+*[[G-code#M144:_Stand_By_Your_Bed |M144: Stand By Your Bed ]]
+*[[G-code#M570:_Set_heater_timeout |M570: Set heater timeout ]] - common to all tools
+*[[G-code#M562:_Reset_temperature_fault |M562: Reset temperature fault ]]
+*[[G-code#M563:_Define_or_remove_a_tool |M563: Define or remove a tool ]]
+
+===Ethernet communication=== 
+*[[G-code#M540:_Set_MAC_address |M540: Set MAC address]] - all printers on same network shall have different MAC addresses
+*[[G-code#M550:_Set_Name |M550: Set Name]] - Name for web page call and for FTP  
+*[[G-code#M551:_Set_Password |M551: Set Password]] - For FTP and Web Control/firmware exchange
+*[[G-code#M552:_Set_IP_address |M552: Set IP address]] - Optional 
+*[[G-code#M553:_Set_Netmask |M553: Set Netmask]] - if IP address defined
+*[[G-code#M554:_Set_Gateway |M554: Set Gateway]] - if IP address defined
+
+===Miscellaneous Configuration===
+*[[G-code#M555:_Set_compatibility |M555: Set compatibility ]] - G-code style compatibility
+*[[G-code#M558:_Set_Z_probe_type |M558: Set Z probe type ]]
+*[[G-code#M566:_Set_allowable_instantaneous_speed_change |M566: Set allowable instantaneous speed change]] - 'jerk' values: speed change while cornering
+*[[G-code#M569:_Set_axis_direction_and_enable_values |M569: Set axis direction and enable values]] - Change stepper directions without replug
+*[[G-code#M584:_Set_drive_mapping |M584: Set drive mapping]] <span style="color:#ff0000">NEW (1.14)</span> Was handled by M569 before. 
+*[[G-code#M906:_Set_motor_currents |M906: Set motor currents ]] - digital potentiometers for steppers
+*[[G-code#M574:_Set_endstop_configuration |M574: Set endstop configuration ]] for X,Y,Z,En. See also [[G-code#M558:_Set_Z_probe_type |M558: Set Z probe type ]]
+*[[G-code#M572:_Set_or_report_extruder_elasticity_compensation |M572: Set or report extruder elasticity compensation]]
+*[[G-code#M575:_Set_serial_comms_parameters |M575: Set serial comms parameters]] - Presently used by PanelDue for communication with the Duet
+*[[G-code#M911:_Set_power_monitor_threshold_voltages | M911: Set power monitor threshold voltages]] <span style="color:#ff0000">NEW (1.14)</span> Supply voltage required for proper board operation.
+*[[G-code#M912:_Set_electronics_temperature_monitor_adjustment | M912: Set electronics temperature monitor adjustment]] <span style="color:#ff0000">NEW (1.14)</span> Offset added to reported processor temperature to have accurate value.
+*[[G-code#M913:_Set_motor_percentage_of_normal_current |M913: Set motor percentage of normal current]] <span style="color:#ff0000">NEW (1.14)</span> Temporary stepper current modification in % (for stalling against mechanical stops)
+
+=== Web control [[Duet Web Control | (DWC)]] ===
+*[[G-code#M560:_Upload_web_page_file |M560: Upload web page file]]
+*[[G-code#M998:_Request_resend_of_line |M998: Request resend of line]]
+
+===Firmware configuration===
+*[[G-code#M559:_Upload_configuration_file |M559: Upload configuration file ]]
+*[[G-code#M997:_Perform_in-application_firmware_update |M997: Perform in-application firmware update ]] - <span style="color:#ff0000">NEW</span> - firmware update without USB connection
+
+===Reporting - also used by DWC===
+*[[G-code#M36:_Return_file_information|M36: Return file information]] Return information about a file on the SD card - [https://en.wikipedia.org/wiki/JSON JSON] format
+*[[G-code#M122:_Diagnose |M122: Diagnose]]
+*[[G-code#M573:_Report_heater_PWM |M573: Report heater PWM]]
+*[[G-code#M408:_Report_JSON-style_response |M408: Report JSON-style response]] - Return printer status data
+*[[G-code#M503:_Print_settings | M503: Print settings]] - Display config.g content
+
+===Geometry===
+*[[G-code#M208:_Set_axis_max_travel |M208: Set axis max travel]]
+*[[G-code#M556:_Axis_compensation |M556: Axis compensation]]  - X/Y angular correction
+*[[G-code#M564:_Limit_axes |M564: Limit axes ]]
+*[[G-code#M579:_Scale_Cartesian_axes |M579: Scale Cartesian axes]]  -  X/Y/Z scale compensation for deltas
+*[[G-code#M667:_Select_CoreXY_mode |M667: Select CoreXY mode]]
+*[[G-code#M668:_Set_Z-offset_compensations_polynomial |M668: Set Z-offset compensations polynomial ]] - in development ?
+
+===Miscellaneous commands===
+*[[G-code#M37:_Simulation_mode |M37: Simulation mode]]  - Run a print simulation for time estimation : slow
+
+===Specialised machines===
+*[[G-code#M567:_Set_tool_mix_ratios |M567: Set tool mix ratios]]
+*[[G-code#M568:_Turn_off/on_tool_mix_ratios |M568: Turn off/on tool mix ratios]]
+*[[G-code#M578:_Fire_inkjet_bits |M578: Fire inkjet bits]]
+*[[G-code#M580:_Select_Roland |M580: Select Roland]]
+
+== G-codes with specific or extended syntax ==
+===Movement  and geometry ===
+*[[G_code#G0 & G1: Move | G0 & G1: Move]] - Flags are used to bypass endstops or move carriage on delta 
+*[[G_code#G10:_Tool_Offset | G10: Tool Offset]] Define standby and operating tool temperature / Retract if no parameter, see M207 (<span style="color:#ff0000">NEW</span>)
+*[[G-code#M207:_Set_retract_length | M207: Set retract length]] RRF add unretract length parameter - <span style="color:#ff0000">NEW</span> - 
+*[[G-code#M208:_Set_axis_max_travel | M208: Set axis max travel]] Used for unretract length in other firmware
+*[[G_code#M665:_Set_delta_configuration | M665: Set delta configuration]] Add height, maximum usable radius and column angular position
+===[[RepRap Firmware heating|Heating]]===
+*[[G_code#M105: Get Extruder Temperature  | M105: Get Extruder Temperature]]
+*[[G-code#M135:_Set_PID_sample_interval | M135: Set PID sample interval]]
+*[[G_code#M141: Set Chamber Temperature (Fast) | M141: Set Chamber Temperature (Fast)]] - in RRF also define the chamber heater
+*[[G_code#M301: Set PID parameters | M301: Set PID parameters]] RRF add PID band, PWM scaling and other parameters
+*[[G_code#M305:_Set_thermistor_and_ADC_parameters | M305: Set thermistor and ADC parameters]] add external thermocouple (using [https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus SPI])
+
+===Miscellaneous===
+*[[G_code#M106: Fan On | M106: Fan On]] - RRF add configuration. Fan1 configured in thermostatic mode by default. Deactivate with "M106 P1 H-1".
+*[[G_code#M302: Allow cold extrudes | M302: Allow cold extrudes ]] add cancelling of the command
+*[[G_code#M561:_Set_Identity_Transform | M561: Set Identity Transform ]] - reset the transformation from calibration
+
+== Non specific G-codes ==
+=== Movement ===
+*[[G-code#G11:_Unretract | G11: Unretract]] Used while Firmware retraction is configured in your slicer, along G10
+*[[G-code#G28:_Move_to_Origin_.28Home.29 | G28: Move to Origin (Home)]] run macro [[RepRap_Firmware_macros#Homing:_homeall.g_and_homedelta.g|home.g or homedelta.g]]
+*[[G-code#G90:_Set_to_Absolute_Positioning | G90: Set to Absolute Positioning]]
+*[[G-code#G91:_Set_to_Relative_Positioning | G91: Set to Relative Positioning]]
+*[[G-code#G92:_Set_Position | G92: Set Position]] Define actual position to be defined coordinates (zero if no parameters)
+*[[G-code#M82:_Set_extruder_to_absolute_mode | M82: Set extruder to absolute mode]]
+*[[G-code#M83:_Set_extruder_to_relative_mode | M83: Set extruder to relative mode]] To be preferred for reliability
+*[[G-code#M114:_Get_Current_Position | M114: Get Current Position]]
+
+=== Operation ===
+*[[G-code#G4:_Dwell |G4: Dwell]] G4 Pnn wait for nn miliseconds
+*[[G-code#M0: Stop or Unconditional stop | M0: Stop or Unconditional stop ]]
+*[[G-code#M3: Spindle On, Clockwise (CNC_specific) | M3: Spindle On, Clockwise (CNC_specific) ]]
+*[[G-code#M18: Disable all stepper motors | M18: Disable all stepper motors]]
+*[[G-code#M84: Stop idle hold | M84: Stop idle hold]]
+*[[G-code#M80: ATX Power On | M80: ATX Power On ]]
+*[[G-code#M81: ATX Power Off | M81: ATX Power Off ]]
+*[[G-code#M107: Fan Off | M107: Fan Off ]]
+*[[G-code#M112: Emergency Stop | M112: Emergency Stop ]]
+*[[G-code#M116: Wait | M116: Wait]]
+*[[G-code#M400: Wait for current moves to finish |M400: Wait for current moves to finish ]]
+*[[G-code#M220: Set speed factor override percentage | M220: Set speed factor override percentage]]
+*[[G-code#M221: Set extrude factor override percentage | M221: Set extrude factor override percentage]]
+*[[G-code#M999: Restart after being stopped by error | M999: Restart after being stopped by error]]
+
+=== Probing ===
+*[[G-code#G30:_Single_Z-Probe | G30: Single Z-Probe]]
+*[[G-code#G31:_Set_or_Report_Current_Probe_status | G31: Set or Report Current Probe status]] Also allow probe offset definition
+*[[G-code#G32:_Probe_Z_and_calculate_Z_plane | G32: Probe Z and calculate Z plane]]
+*[[G-code#M557:_Set_Z_probe_point | M557: Set Z probe point]]
+*[[G-code#M561:_Set_Identity_Transform | M561: Set Identity Transform]]
+
+=== Printing ===
+*[[G-code#M20:_List_SD_card|M20: List SD card]]
+*[[G-code#M23:_Select_SD_file|M23: Select SD file]]
+*[[G-code#M24:_Start.2Fresume_SD_print|M24: Start/resume SD print]]
+*[[G-code#M25:_Pause_SD_print|M25: Pause SD print]]
+*[[G-code#M26:_Set_SD_position|M26: Set SD position]]
+*[[G-code#M27:_Report_SD_print_status|M27: Report SD print status]]
+*[[G-code#M28:_Begin_write_to_SD_card|M28: Begin write to SD card]]
+*[[G-code#M29:_Stop_writing_to_SD_card|M29: Stop writing to SD card]]
+*[[G-code#M30:_Delete_a_file_on_the_SD_card|M30: Delete a file on the SD card]]
+*[[G-code#M32:_Select_file_and_start_SD_print|M32: Select file and start SD print]]
+*[[G-code#M226:_Gcode_Initiated_Pause|M226: Gcode Initiated Pause]]
+*[[G-code#M302:_Allow_cold_extrudes|M302: Allow cold extrudes]]
+
+=== Physical interface ===
+*[[G-code#M42: Switch I/O pin|M42: Switch I/O pin]]
+*[[G-code#M119:_Get_Endstop_Status|M119: Get Endstop Status]]
+*[[G-code#M300:_Play_beep_sound|M300: Play beep sound]] On PanelDue or DWC
+*[[G-code#M117:_Display_Message|M117: Display Message]]
+
+=== Heating ===
+*[[G-code#M104: Set Extruder Temperature|M104: Set Extruder Temperature]]
+*[[G-code#M105: Get Extruder Temperature|M105: Get Extruder Temperature]]
+*[[G-code#M109: Set Extruder Temperature and Wait|M109: Set Extruder Temperature and Wait]]
+*[[G-code#M140:_Set_Bed_Temperature_(Fast)|M140: Set Bed Temperature (Fast)]]
+*[[G-code#M141:_Set_Chamber_Temperature_(Fast)|M141: Set_Chamber Temperature (Fast)]]
+*[[G-code#M190:_Wait_for_bed_temperature_to_reach_target_temp|M190: Wait for bed temperature to reach target temp]]
+
+=== Useful G-codes ===
+*[[G-code#M206: | M206 ]] Set home offset. Could be used to adjust head above bed during printing. M206 Z0.1 move  up by 0.1mm
+
+=== Configuration ===
+*[[G-code#G21:_Set_Units_to_Millimeters | G21: Set Units to Millimeters]]
+*[[G-code#M201: Set max printing_acceleration | M201: Set max printing_acceleration]]
+*[[G-code#M203: Set maximum feedrate | M203: Set maximum feedrate]]
+*[[G-code#M206_Marlin.2C_Sprinter.2C_Smoothie.2C_RepRapFirmware_-_Set_home_offset | M206: Set home offset]]
+*[[G-code#M304: Set PID parameters - Bed | M304: Set PID parameters - Bed]] PID parameters for Bed - equivalent to M301 H0
+*[[G-code#M350: Set microstepping mode | M350: Set microstepping mode ]]
+*[[G-code#M404: Filament width and nozzle diameter | M404: Filament width and nozzle diameter]]
+*[[G-code#M502: Revert to the default "factory_settings." | M502: Revert to the default "factory_settings."]]
+*[[G-code#M666: Set delta endstop adjustment | M666: Set delta endstop adjustment]]
+
+=== Report ===
+*[[G-code#M503:_Print_settings | M503: Print settings]]
+*[[G-code#M115:_Get_Firmware_Version_and_Capabilities | M115: Get Firmware Version and Capabilities]]
+*[[G-code#M407:_Display_filament_diameter | M407: Display filament diameter]]
+
+=== Miscellaneous ===
+*[[G-code#M110:_Set_Current_Line_Number|M110: Set Current Line Number]]
+*[[G-code#M111:_Set_Debug_Level|M111: Set Debug Level]]
+*[[G-code#M120:_Push|M120: Push]]
+*[[G-code#M121:_Pop|M121: Pop]]
+*[[G-code#M500:_Store_parameters_in_EEPROM|M500: Store parameters in EEPROM]]
+*[[G-code#M501:_Read_parameters_from_EEPROM|M501: Read parameters from EEPROM]]
+
+[[Category:RepRap Firmware]]
+[[Category:G-code]]
+
+{{dl}}

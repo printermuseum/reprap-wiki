@@ -1,0 +1,113 @@
+{{Languages|Development}}
+{{Portal Header AZ}}
+
+
+[[Image:Example.jpg|right|thumb|525px|Reprap ''Darwin'' modelində extruder]]
+
+Bu səhifədə RepRap-ın yıgılması ilə bağlı məlumatlar yığılmışdır. Bu RepRap təcrübəsinin qabaqcıl və eksperimental hissəsidir!
+
+== Yığım təlimatları ==
+# [[I3 01-A-9|01-A-9]] 
+# [[I3 02-B-6-1|02-B-6-1]]  
+# [[I3 03-B-7|03-B-7]]
+# [[I3 04-B-5|04-B-5]]
+# [[I3 05-B-4|05-B-4]]
+# [[I3 06-B-6-3 |06-B-6-3 ]]
+# [[I3 07-B-6-2|07-B-6-2]]
+# [[I3 08-B-2|08-B-2]]
+# [[I3 09-B-3|09-B-3]]
+# [[I3 10|10]]
+# [[I3 11-B-4-1|11-B-4-1]]
+# [[I3 12-B-4-2|12-B-4-2]]
+# [[I3 13-B-7-1|13-B-7-1]]
+# [[I3 14 |14 ]]
+# [[I3 15-A-6|15-A-6]]
+# [[I3 16-A-10|16-A-10]]
+
+==Məhsulun göstəriciləri==
+{| class="wikitable sortable" border="1"
+! scope="col" | Parametrlər
+! scope="col" | Təsvir
+|-
+| Struktur || Aluminum profillər（qara)
+|-
+| Çərçivə || Yivli qurğu
+|-
+| Çap ölçüləri (X Y Z) || 200×200×200mm/200×280×200mm
+|-
+| Lay dəqiqliyi || 100 Micron
+|-
+| Çap dəqiqliyi || 0.1-0.4mm
+|-
+| XY oxu üzrə dəqiqlik || 0.012mm
+|-
+| Z oxu üzrə dəqiqlik || 0.004mm
+|-
+| LCD Ekran ||  Var
+|-
+| Extruder  ||  tək/qoşa/üçlü(Tam metal)
+|-
+| İdarəedici lövhə  ||  MKS Base 1.5v
+|-
+| Ucluğun ğlçüsü ||  0.2/0.3/0.4/0.5mm
+|-
+| Ucluğun Temperaturu || 210℃(MAX 260℃)
+|-
+| Qızdırılan altlıq  ||  MK3
+|-
+| Qida bloku || DC 12v/250W
+|-
+| Məlumat mübadiləsi || SD Card və ya USB
+|-
+| Dəstəklənən ƏS || Windows XP,Windows Vista,Windows 7,MAC OX
+|-
+| Proqram təminatı || Repetier-Host,Cura,Slic3r
+|-
+| İstifadə edilən material|| PLA,ABS,HIPS,Wood,PVA,Nylon,Flexiable PLA,Mis qarışığı (metal)
+|-
+| Material ölçüsü || 1.75mm 
+|-
+| Avadanlığın ölçüləri || 430×440×400mm
+|-
+|}
+
+==Tam dəstin hissələrinin siyahısı==
+{| class="wikitable sortable" border="1"
+! scope="col" | Hissə
+! scope="col" | Sayı (ədəd)
+|-
+| 2040 Aliminium qol  420mm (2040型材  420mm) || 2
+|-
+| 2040 Aliminium qol  400mm (2040型材  400mm) || 1
+|-
+| 2020 Aliminium qol  400mm (2020型材  400mm) || 1
+|-
+| 2020 Aliminium qol  380mm (2020型材  380mm) || 1
+|-
+| 2040 Aluminum qol  150mm (2040型材  150mm) || 2
+|-
+| Yivli sancaq 380m        (丝杆 380mm) || 1
+|-
+| Məftillərin aliminium tutacağı      (型材藏线管） || 3
+|-
+| LCD  Ekran üçün Akrilik forma  (亚克力  -显示屏） || 2
+|-
+| 2004 LCD  Ekran  || 1
+|-
+| Vint dəsti A-6   (螺丝包 -A6) || 1
+|-
+| L Aliminium  Konnektoru üçün Akrilik forma (压克力 - L型） || 2
+|-
+| Vint dəsti A-7   (螺丝包 -A7) || 1
+|-
+| Sonluq üçün Akrilik forma        (亚克力 -限位开关） || 2
+|-
+| Vint dəsti A-8         (螺丝包 -A8)||1
+|-
+| X  Karet -  Ox      (亚克力  -X轴马车） || 1
+|-
+| Vint dəsti A-9  || 1
+|-
+|}
+
+[[Category:Kateqoriyalar]]

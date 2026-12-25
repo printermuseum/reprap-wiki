@@ -1,0 +1,152 @@
+{{Development
+<!--Header-->
+|name = .ctor-bot
+|status = Working
+<!--Image-->
+|image = ctor-bot-view.png
+<!--General-->
+|description = Simple, cheap and easy to build 3D printer.
+|license = GPL
+|author = Aleksey Shirin
+|username = .ctor
+|reprap = RepRap
+|categories = [[:Category:Cartesian-XZ-head|XZ-head]] [[Category:Cartesian-XZ-head]] 
+|cadModel = [http://ctor-dev.ru/ctor-bot/stl/ .STL]
+|url = http://ctor-dev.ru/
+|version     = 1.0
+}}
+
+
+The goal was to build a printer with bigger print volume than Prusa Mendel. Budget is less than 200$ or close, since I used some scrap parts from previous printers.
+
+Chassis based on M8 screw rods, strong pyramidal design and It has mount holes to the wooden plate to increase the stability of the printer.
+
+It uses standard 220x220mm aluminium heated bed, E3D V6 hotend (clone) with Bowden type extruder. You can use any cheap one from China.
+
+Build size is 220 x 220 x 200 mm (xyz).
+
+Z axis has bearing stabilizers to reduce z-wobbling.
+
+'''All parts are easy to find.'''
+
+
+== Screw rods M8: ==
+
+4 x 452 mm - Z pyramid diagonals.
+
+4 x 423 mm - Z verticals.
+
+2 x 330 mm - Z-axis motor screw. I used standard M8 rods.
+
+2 x 466 mm - For top X.
+
+4 x 450 mm - For bottom X.
+
+2 x 480 mm - For Y.
+
+2 x 180 mm - For spool holder, optional.
+
+== Smooth rods, 8mm: ==
+
+2 x 420 mm - Z.
+
+2 x 420 mm - Y.
+
+2 x 405 mm - X.
+
+== You also need 14pcs of 608 bearings: ==
+
+8pcs for Z stabilizers.
+
+2pcs for Z screw bottom support.
+
+2pcs for Y belt pulley (idler)
+
+2pcs for spool holder, optional
+
+== .STL ==
+{| class="wikitable"
+|-
+! Image
+! File
+! Description
+|-
+| [[File:ctor-bot foots.png|thumb]]
+| [http://ctor-dev.ru/ctor-bot/stl/ctor-bot%20foots.zip ctor-bot foots.zip]
+| All-in-One foots STL file.
+|-
+| [[File:ctor-bot top-brackets.png|thumb]]
+| [http://ctor-dev.ru/ctor-bot/stl/ctor-bot%20top-brackets.zip ctor-bot top-brackets.zip]
+| All-in-One Top Brackets STL file.
+|-
+| [[File:ctor-bot z-axis + hotend carret.png|thumb]]
+| [http://ctor-dev.ru/ctor-bot/stl/ctor-bot%20z-axis%20%2B%20hotend%20carret.zip ctor-bot z-axis + hotend carret.zip]
+| All-in-One Z-axis brackets and 
+
+e3d V6 single extruder hotend base STL files.
+|-
+| [[File:ctor-bot misc.png|thumb]]
+| [http://ctor-dev.ru/ctor-bot/stl/ctor-bot%20misc.zip ctor-bot misc.zip]
+| Display housing, Arduino case, 
+
+Y-axis idler pulley (for 608 bearing), 
+
+Y-axis smooth rods clips.
+|-
+| [[File:ctor-bot bed-support.png|thumb]]
+| [http://ctor-dev.ru/ctor-bot/stl/ctor-bot%20bed-support.zip ctor-bot bed-support.zip]
+| All-in-One STL for heated bed support.
+
+Not the best design. TODO.
+|-
+| [[File:ctor-bot spool-holder.png|thumb]]
+| [http://ctor-dev.ru/ctor-bot/stl/ctor-bot%20spool-holder.zip ctor-bot spool-holder.zip]
+| All-in-One spool holder STL.
+|}
+
+== BOM ==
+2 pcs 5mm to 8mm stepper motor coupler. I Used screw one.
+
+11 pcs lm8uu linear bearing. It is possible to use printed with PLA. You can found good models on Thingerverse.
+
+5 pcs nema 17 stepper motors. I used 3pcs 17hs4410 for X, Y and extruder and a couple of 17hs2408 motors for Z-axis.
+
+12V 20A Power supply (If you choose 12V electronics).
+
+RepRap 128x64 graphic LCD controller with SD Card support.
+
+Arduino Mega + RAMPS 1.4.
+
+40mm + 5015 Fan.
+
+E3D V6 (there is an option with Volcano heated block, use longer fan throat).
+
+Any extruder with Teflon tube.
+
+3 pcs GT2 16 teeth pulley for motors.
+
+1 GT2 pulley idler.
+
+Approximate 2m of GT2 Belt.
+
+14 pcs 608z ball bearings.
+
+220x220mm Aluminium Heated bed.
+
+And a lot of M8 nuts and spacers also as M3 with different sizes. M4 bolt with nut for GT2 pulley. And one brass m3 spacer for Z-axis endstop adjustment.
+
+== Pics ==
+{| class="wikitable"
+|-
+| [[File:ctor-bot-assembled.jpg|thumb]]
+| [[File:ctor-bot top view.jpg|thumb]]
+| [[File:ctor-bot single e3d v6 volcano.jpg|thumb]]
+|-
+| [[File:ctor-bot spool holder.jpg|thumb]]
+| [[File:ctor-bot z-axis oldham.jpg|thumb]]
+| [[File:ctor-bot z-axis stabilizer 1.jpg|thumb]]
+|-
+| [[File:ctor-bot y-axis endstop.jpg|thumb]]
+| [[File:ctor-bot z-axis endstop adjustment.jpg|thumb]]
+| [[File:ctor-bot electronic box v1.jpg|thumb]]
+|-}

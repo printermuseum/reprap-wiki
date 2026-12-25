@@ -1,0 +1,36 @@
+{{Development:Stub}}
+{{Development
+|name = Cabinet Widget
+|description = RBS part
+|license = [[GPL]]
+|author = Timschmidt, Sebastien_Bailard
+|reprap = ?
+|image=cabinet_widget.jpg
+|categories = [[:Category:RBS|RBS]]
+}}
+
+A '''cabinet widget''', also called a '''fixit block''' or '''corner block'''
+holds two sheets of material together, fixing them at right angles, similar to the [[Grid beam]] concept.
+
+Fixit blocks are used in many [[FlatPack]] RepStrap designs, such as
+mfsamuel's WedgeStrap[http://mfsamuel.blogspot.com/2010/03/mdf-secured.html] and
+[[User:Bodgeit|Bodgeit]]’s [[Huxley Seedling]] and
+[[User:Bodgeit|Bodgeit]]’s Repstrap Bertha and
+[[User:GilesBathgate|Giles Bathgate]]'s OverlapStrap design.[http://www.gilesbathgate.com/2010/03/overlapstrap-fixit-blocks/]
+
+__TOC__
+
+[[Image:cabinet_widget.jpg|400px]]
+
+=Files=
+===Parametric===
+*[[File:cabinet_widget.scad]] - Basic widget to bolt together two [[Sheet|Sheets]] of pegboard or plywood together by [[User:Sebastien Bailard]]
+===With Measurements===
+*[[Image:cabinet_widget.stl]]
+
+== Further reading ==
+
+* Fixit blocks are one kind of knock-down (K/D) joint[http://www.technologystudent.com/joints/kdown1.htm]
+* A fixit block can be thought of as a very short piece of [[grid beam]].
+
+[[Category:RBS]]

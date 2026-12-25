@@ -1,0 +1,53 @@
+{{RepRapPro Mendel Contents}}
+
+=Alternatives=
+
+[[File:Reprappro multi-materials-alternate-drives.jpg|500px]]
+
+There are two types of extruder drive available for RepRapPro Mendel, the printed parts for which are shown left and right above.
+
+<font color=#008000>If you have the printed parts shown on the right, your instructions are on this page</font>.
+
+If you have the printed parts shown on the left, [[RepRapPro_Mendel_extruder_drive_assembly|then go here]].
+
+=Goal=
+
+<font color=#008000>By the end of this stage your extruder drive will be mounted on the top of your Mendel like this:</font>
+
+[[File:Reprappro-multi-materials-drive-mounted.jpg|500px]]
+
+But without all of the wires.
+
+{{RepRapPro_mini_extruder_drive_assembly}}
+
+=Fitting the drive=
+
+
+[[File:RRPMiniExtruderFrameClip.jpeg|400px]]
+
+Use the three U clips together with cap screws nuts and washers to mount the drive on the top two frame bars of your Mendel as shown. You can do this with the large gear removed, to make it easier.
+
+The two holes above the large gear hole act as the idler tensioners. One of the also secures the extruder to the frame. Put a 30mm M3 cap screw and washer into the hole nearest the gears, with a nut (no washer) in the groove on the other side. Leave this loose for the moment.
+
+In the hole closest to the motor, use a 35mm M3 cap screw and washer, put the tabbed frame clip on the opposite side with the screw going through the tabbed part, secured with a nut and washer. 
+
+Tighten the nuts on both of these screws until they just touch the surface against which they bear, but no tighter. Later you can adjust these for idler tension on the filament.
+
+[[File:reprappro-multi-materials-drive-mount.jpg|400px]]
+
+Clip the tabbed frame clip over the frame, and secure the clip with a 20mm M3 cap screw and washer, and a nut and washer
+
+Clip the other two frame clips onto the front piece of studding at the top of the machine. The block is secured to one clip by dropping an M3 nut into the upper slot shown on the picture above and using a 35mm M3 cap screw. The other is secured by a 30mm M3 cap screw with a washer, and a M3 nut and washer on the other side as shown above.
+
+=<font color=#008000>Multi-colour/Multi-material Mendel=
+
+If you are building the multi-colour/multi-material version of RepRapPro Mendel then you will need three drives in total.  Build two more as described above and fit them evenly spaced along the top bars of the machine: left, middle and right.</font>
+
+=Next step=
+
+[[RepRapPro_Mendel_hot_end_assembly|Hot end assembly]]
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Mendel]]
+[[Category:Mendel_Development]]

@@ -1,0 +1,81 @@
+{{RepRapNavigation|name=Boxd}}
+{{Development
+|name = Boxd 3D
+|status = experimental
+|image = 8_12 Perspective.jpg
+|description = Boxd 3D is a unique 3D Printer by Xs's Ink
+|license = [[CC-BY-NC-SA]]
+|author = XSSink
+|based on =
+|categories = [[:Category:Cartesian-XY-head|XY-head]] [[Category:Cartesian-XY-head]]
+|url = [http://www.xssink.com Xs's Ink]
+}}Inspired by the CoreXY foundation the Boxd 3D aims to be a low cost/high quality printer that can print all kinds of materials while maintaining good speed and print quality. Do to the low number of parts maintenance is also kept to a minimum.
+
+==Specifications==
+===For the Boxd 8i===
+*Printed Parts: 35
+*Printing Size: 8" x 8" x 8"
+*Precision Z: 50 Micron Z Resolution
+*Precision XY: 12.5mm XY resolution (with 20 tooth GT2 pulleys)
+
+==Bill of materials==
+
+[[File:Boxd Basic BOM.pdf]]
+
+==Milled Parts==
+
+[[File:1-4in_Wood.pdf]]
+
+[[File:3-4in Wood.pdf]]
+
+[[File:1-8in Metals.pdf]]
+
+[[File:Extruder Ear.pdf]]
+==Printed Parts==
+
+The STL files to make the printer can be found at:
+*[https://github.com/Xssink/Boxd GitHub Boxd]
+
+==Electronics==
+===Stepper Motors===
+
+The Boxd 3D uses (including a single extruder), five NEMA17 stepper motors:
+
+*Two of these motors (the Z-Axis motors), are wired in parallel to the same stepper driver
+*The extruder stepper motor needs a minimum Holding Torque of 40Ncm (0.4Nm)
+
+More information can be found on the [[Stepper Motor]] page.
+
+===Controller Electronics===
+
+Though built with the [[RAMPS 1.4]] in mind any Reprap electronics that can run CoreXY capable firmware will work.
+
+'''Required Features:'''
+
+*Four Stepper Drivers
+*One Thermistor Input and one Heater Output for the Extruder
+*CoreXY compatibility
+
+For comparisons, see [[List of electronics]], [[Comparison of Electronics]] and [[Alternative Electronics]].
+
+===LCD Control===
+
+The [[RepRapDiscount Smart Controller]] is currently the only tested controller for non USB connected printing though there are others available.
+
+==Extruder==
+'''For the Boxd 3D'''
+
+Compatible hotends:
+
+[[Little Brass Hotend]]
+
+[[E3d hotend]]
+
+All [[Jhead]] compatible hotends...
+
+==See Also==
+
+Video instructions coming soon...
+
+
+[http://corexy.com/ CoreXY]

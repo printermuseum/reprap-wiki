@@ -1,0 +1,18 @@
+{{notice2|[[RDB]] Build Documentation|
+<div>
+<i>Generic pages</i>: &#124; [[RDB|Introduction]] &#124; [[RDB_names|Naming convention]] &#124; [[RDB_functions_description|Functions description]] &#124; [[RDB_listings|Listings]] &#124; [[RDB_calibrations| RDB_calibrations ]] &#124; [[ RDB_DIY_tips ]] &#124;
+</div>
+}}
+
+
+
+[[File:RDB_name_convention.png|1053px]]
+
+=Short list of flavors=
+
+* RDB Generic: to be interfaced with generic unknown development board, for reprap purpose.
+* RDB Specific or Targeted: meant to be paired with a specific board, or at least some range of development boards. 
+* RDB Feature: accessory functions, non essential such as lcd+keypad, sd card, etc.
+* RDB Stepper Drivers: these are usual standard stepper driver(s), with step/dir/en interface.
+
+[[Category:Reprapped Development Board]]

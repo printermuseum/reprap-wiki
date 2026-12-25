@@ -1,0 +1,80 @@
+{{Languages|Mendel}}
+
+{{RepRap (Deutsch)
+|name=Mendel
+|version=II
+|image=mendel.jpg
+|description=
+Die Maschine rechts ist der RepRap Drucker, der nach dem [http://de.wikipedia.org/wiki/Gregor_Mendel Vater der Genetik] "Mendel" benannt ist. Es ist die zweite, verbesserte Version des RepRap: Klein genug um auf dem Schreibtisch Platz zu finden, aber mit einem Druckbereich, der genug Platz bietet, um große Teile zu drucken (siehe die [[#Mendel Spezifikationen|Spezifikationen weiter unten]]). Die Maschine wird aus Teilen zusammengebaut, die vom Baumarkt in der Nähe oder aus dem Internet gekauft werden können, und aus Teilen, die sie selbst drucken kann - das sind all die durchscheinenden Strukturbauteile die man sehen kann.
+
+Hinter der Maschine auf dem Bild sieht man die RepRap-Software, die zum Drucken von [http://www.thingiverse.com Bauteilen] verwendet wird. Wir veröffentlichen diese und die Entwürfe für die Maschine gratis - es ist alles Open Source (''GPL 2''). Es müssen jedoch auch einige zusätzliche Teile eingekauft werden von... naja, von wem auch immer... was etwa 350&euro; kostet. Es mag vielleicht entmutigend erscheinen, all die Komponenten zusammen zu bekommen und die Maschine selbst zu bauen, deshalb ist dieser Bereich des Wikis dafür vorgesehen, den ganzen Prozess so leicht wie möglich zu gestalten.
+}}
+
+== Mendel Spezifikationen ==
+
+Diese Tabelle beschreibt die Spezifikationen der Maschine.
+Es wäre nett, wenn sich jemand die mühe machen könnte und eine teileliste zusammenstellt, die den tatsächlichen preis wiederspiegelt, denn die 350€ sind nur mit extrem viel improvisation/diy und bereits vorhandenen teilen zu erreichen!
+
+{| class="wikitable"
+|- style="background-color:#999999;"
+!
+! Metrisches System
+! Angloamerikanisches System
+|-
+| Hersteller
+| colspan="2" style="text-align:center;" | RepRap (oder jeder, der Zeit und Lust hat...)
+|-
+| Modell
+| colspan="2" style="text-align:center;" | Mendel
+|-
+| Technologie
+| colspan="2" style="text-align:center;"  | FDM (Fused Deposition Modeling)/Schmelzschichtung
+|-
+| Kosten für alle Materialien||[[Beschaffung von Mendel-Zusatzteilen#Kosten|350&euro;]]||[[Beschaffung von Mendel-Zusatzteilen#Kosten|$520]]
+|-
+| Jährliche Wartungskosten||Gelegentliches Ölen = 5&euro;. Die Maschine kann ihre eigenen Ersatzteile zu Materialkosten drucken.||Gelegentliches Ölen = $8. Die Maschine kann ihre eigenen Ersatzteile zu Materialkosten drucken.
+|-
+| Größe||500 mm (B) x 400 mm (T) x 360 mm (H)||20” (B) x 16” (T) x 14” (H)
+|-
+| Gewicht ||7,0 kg||15,5 lbs
+|-
+| Druckbereich||200 mm (B) x 200 mm (T) x 140 mm (H)||8” (B) x 8” (T) x 5,5” (H)
+|-
+| Rohmaterialien||[[PLA]], [[HDPE]], [[ABS]] & weitere. Verwendet ø 3 mm Draht.|| [[PLA]], [[HDPE]], [[ABS]] & weitere. Verwendet ø 1/8” Draht.
+|-
+| Materialkosten||[[PLA]]: 22&euro;/kg, [[HDPE]]: 11&euro;/kg, [[ABS]]: 17&euro;/kg|| [[PLA]]: $14/lb, [[HDPE]]: $7/lb, [[ABS]]: $10/lb
+|-
+| Geschwindigkeit||15,0 cm<sup>3</sup> Massivvolumen pro Stunde (getestet mit [[PLA]], andere ähnlich)|| 0,92 inch<sup>3</sup> Massivvolumen pro Stunde (getestet mit [[PLA]], andere ähnlich)
+|-
+| Genauigkeit||Durchmesser der Düse 0,5 mm, 2 mm Mindestdetailgröße, 0,1 mm Positioniergenauigkeit, Schicktdicke 0,3 mm||Durchmesser der Düse 0,020”, 0,080” Mindestdetailgröße, 0,004" Positioniergenauigkeit, Schicktdicke 0,012”
+|-
+| Verarbeitung
+| colspan="2" style="text-align:center;" | Ordentlich
+|-
+| Volumen der Teile, die zum Replizieren der Maschine benötigt werden||1110 cm<sup>3</sup>||67,7 Zoll<sup>3</sup>
+|-
+|}
+
+(Mit den Standardausfülleinstellungen entspricht die Extrusionsrate von 15,0 cm<sup>3</sup> pro Stunde einer Aufbaurate von 19,0 cm<sup>3</sup> pro Stunde.)
+
+== Mendel vs. Darwin ==
+
+Mendel ist die RepRap-Maschine der neuesten Generation. Mendel ersetzt die erste Version, genannt Darwin.
+[http://dev.www.reprap.org/bin/view/Main/RepRapOneDarwin Anleitungen für RepRap Version I "Darwin"]
+
+Mendel hat die folgenden wesentlichen Neuerungen gegenüber Darwin:
+
+* Größerer Druckbereich, kleinere Standfläche
+* Verbesserte Bewegungsbeschränkung auf der Z-Achse um Kollisionen zu vermeiden.
+* Effizientere Achsen
+* Einfacherer Zusammenbau
+* Werkzeugwechsel möglich (folgt in Kürze)
+* Leichter und tragbarer
+
+Dieses Video veranschaulicht diese Verbesserungen:
+
+{{#ev:vimeo|6983001|640x480}}
+
+Für einen numerisch aufbereiteten Vergleich [http://blog.reprap.org/2009/09/darwin-vs-wedge-numbers.html siehe diesen Blogeintrag].
+
+[[Category:Categories/de]]

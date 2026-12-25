@@ -1,0 +1,44 @@
+#REDIRECT [[FoldaRap_power-supplies]]
+
+>>Back to [[FoldaRap_Build_Manual#Y-motor]]
+
+The 240W power supply is a TXH240 [http://www.rs-particuliers.com/WebCatalog/Alimentation_%C3%80_Decoupage_12v_20a_240w-7066316.aspx]. It was replaced by a 120W power supply after we realized the first one was a little overkill (and costly, the 120W is ten times cheaper).
+
+
+*Power supply to male plug : 1 green wire 18WG of 35cm, one end with ferule, the other end just stripped
+*Switch to power supply : 1 red and 1 black wire 18AWG of 35cm, one end with ferule, the other end just stripped
+*board to power supply : 8 cm red/black wires
+
+<videoflash>BiiBkZKw1og|320|240</videoflash>
+<br clear=all>
+
+<videoflash>_tXWGjJq0zM|320|240</videoflash>
+*Bolt the PSU on the plate, with a washer between the psu and the plate
+
+<videoflash>o5W4oZXCXOw|320|240</videoflash>
+
+==Underplate==
+[[File:FoldaRap_psu-board-ymotor.jpg|400px]]
+
+==Wiring==
+
+The following wiring diagram of the Azteeg X1 board might help if you can't read the inscription on the board.
+
+[[File:X1_wiring_diagram.jpg|600px]]
+
+[[File:Foldarap_wiring_neat.jpg|600px]]
+
+#Y-motor (15cm, under the board)
+#X-motor (50cm)
+#Z-motors (17cm and 25cm)
+#Extruder-motor + fan
+#Y-endstop (green 32cm)
+#Z-endstop (blue 25cm)
+#X-endstop (red 50cm)
+#Hotend-thermistor (blue 60cm)
+#Hotend-resistor (red 60cm)
+#Hotend-fan (red/black 60cm)
+#Bed-thermistor (blue 30-35cm)
+#Bed-peltier
+
+<videoflash>HCyQjKg8jjU|320|240</videoflash>

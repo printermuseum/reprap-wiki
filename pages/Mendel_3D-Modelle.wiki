@@ -1,0 +1,52 @@
+{{Template:Mendel Documentation Header (Deutsch)|Mechanischer Aufbau}}
+
+Dies ist eine Übersetzung des [[Mendel_solid_model_files|Originals]].
+
+= Übersicht =
+
+Dieser Abschnitt ist nicht notwendig für den Zusammenbau; allerdings fragen immer wieder Leute nach 3D-Modellen des Mendel für den Gesamtüberblick
+
+= Parametrischer Mendel =
+
+[[Parameterized_Mendel|Parametrischer Mendel]] ist eine Nachbildung des Mendels, die möglicherweise "offiziell" genannt werden kann, sofern es beim RepRap überhaupt sowas gibt.
+
+= Statischer Mendel  =
+
+Das Modell ist in folgenden Formaten verfügbar:
+
+== Rahmen ==
+Die CAD-Dateien für den Rahmen des Mendel.
+=== Solid Edge ===
+
+''Bitte beachten: Dies ist nicht Solid Works!''
+
+Verfügbar in Version 20, Studentenlizenz
+
+Alle Teil-Dateien sind verfügbar als 'cartesian-robot-m4' [https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models hier]. Es wird der komplette 'cartesian-robot-m4' benötigt, dann nach _SOLIDEDGE_README.txt suchen für Detailinformationen, wie man die Gesamtkonstruktion öffnet.
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models Mendel im Solid Edge Format]
+
+=== AOI ===
+
+[http://www.artofillusion.org/ AOI] ist ein freies OpenSource Modellierprogramm. Es gibt nur Dateien für die einzelnen Bauteile, erhältlich [https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/ hier]. Diese Dateien können in AOI bearbeitet werden. Es gibt keinen Gesamtüberblick in diesem Format. Tipps für AOI im Zusammenhang mit RepRap finden sich [http://www.reprap.org/bin/view/Main/AoI hier].
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/ Mendel im AOI Format]
+
+=== STL ===
+Es gibt nur Dateien für die einzelnen Bauteile. Diese Teile können nicht (wirklich) bearbeitet werden. Es gibt keinen Gesamtüberblick.
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/cartesian-robot-m4/printed-parts/ Offizieller Mendel im STL Format]
+
+=== SolidWorks ===
+Idaholion hat den Mendel in das SolidWorks-2010-Format übersetzt, verfügbar [[Mendel/SolidWorks|hier]]
+
+== Extruder ==
+Die CAD-Dateien für den einfachen Mendel-Extruder sind separat erhältlich (siehe folgenden Link). <b>Diese werden zusätzlich für die Rahmendateien benötigt, um einen Mendel zu bauen.</b>
+
+[https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/mendel/mechanics/solid-models/extruders/pinch-wheel/wedge-604/ Mendel-Extruder CAD Files]
+
+== Sonstiges ==
+Es gibt auf [[Thingiverse]] viele Zusammenstellungen von Mendel-Teilen, die zusammen gedruckt werden können. Bei manchen bremsen kleinere Teile die Schrumpfung der größeren. 2 Beispiele sind [http://www.thingiverse.com/thing:1884 hier] und [http://www.thingiverse.com/thing:1884 hier].<br/>
+Es gibt auch viele "inoffizielle" [http://www.thingiverse.com/tag:reprap verbesserte bzw. korrigierte Teile] bei Thingiverse.
+
+[[Category:Mendel]]

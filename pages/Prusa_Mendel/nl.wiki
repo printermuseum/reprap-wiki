@@ -1,0 +1,251 @@
+{{Languages|Prusa Mendel}}
+
+{{Development
+|name = Prusa Mendel
+|status = werkend
+|image = assembled-prusa-mendel.jpg
+|description = Prusa Mendel is een simpeler variant van de normale [[Mendel]].
+|license = [[GPL]]
+|author = Prusajr (design), Kliment (onderhoud en dokumentatie), Spacexula (documentatie), GregFrost (ideeen, refactoring)
+|reprap = Mendel
+|categories = [[Category:Prusa Mendel/nl| ]]
+|cadModel = [[file:Prusa_Mendel.EASM]]
+
+[[file:Prusa_Mendel.STEP]]
+
+[[file:Prusa_Mendel_Solidworks_2007_Assembly.zip]]
+}}
+:''Als je deze machine bouwt met (imperial) fasteners, kijk dan ook naar [[SAE Prusa Mendel]].''
+'''De Prusa Mendel kan minder. Maar wat het doet, doet het beter. Het is een 3D printer voor puristen.'''
+
+*Als je meer wilt betalen voor een merk en slechtere kwaliteit koop dan een Makerbot.
+*Als je een printer wilt hebben die het altijd doet, koop een [http://wiki.shapercube.com/ Shapercube.]
+*Als je gebruik wilt maken van lineaire lagers, modificeer de boel.
+*(Ik heb begrepen dat Prusa en Sells beide slecht toepasbaar zijn voor frees toepassingen,  [http://www.engadget.com/2011/05/31/mtm-snap-project-lets-you-build-your-own-cnc-machine-so-you-can/ zie link].) <s>
+Als je wilt frezen dan is de Prusa versie minder geschikt dan de Sells Mendel (als je meer wilt dan printplaten frezen).</s>
+
+Het doel van de Prusa is om en de simpelste en meest pure 3D printer te bouwen.
+
+*Het is veel eenvoudiger om te bouwen.
+*Het is veel eenvoudig om aan te passen.
+*Het is simpeler om te kopieren voor vrienden. 
+*Het is veel eenvoudiger om te repareren.
+
+*Vanwege de lage complexiteit kan het een 'levend' ontwerp zijn.  Ik update het voortdurend. De unieke eigenschap is dat het standaard zou moeten zijn.  We leven in details, we vinden het niet erg als het een beetje verschilt; de printer zal het eenvoudig printen ;-)
+
+De Prusa Mendel is de T-Ford Model tussen de 3D printers.
+
+De Prusa Mendel is een simpelere remix van de originele [[Mendel]]. De printer gebruikt geprinte lagers in plaats van reguliere lagers. De huidige versie gebruikt drie 608 lagers in totaal; een voor de X-as, en twee voor de Y-as. De 624 lagers zijn uit het ontwerp gehaald. Ik heb de gehele machine draaiende met geprinte PLA lagers. Het loopt zeer soepel.
+<br/>
+__TOC__
+<div style="clear:both"></div>
+<videoflash>tyVM3-v84I0</videoflash>
+
+== Ontwikkeling ==
+De ontwikkelingen van de Prusa Mendel zijn te vinden op de website: github: http://github.com/prusajr/PrusaMendel.
+
+Veranderingen aan het model zijn te vinden in de [https://github.com/prusajr/PrusaMendel/commits/master Changelog].
+
+Je kan je gratis registeren op de website van github en een aftakking van het project maken om je eigen ontwikkelingen te kunnen beschrijven.
+
+=== Geschiedenis ===
+* http://blog.reprap.org/2010/10/story-of-simpler-mendel-pla-bushings.html
+
+== Onderdelen lijst ==
+
+=== Te printen onderdelen ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Hoeveelheid
+! scope="col" | Beschrijving
+! scope="col" | Type
+! scope="col" class="unsortable" | Opmerkingen
+! scope="col" class="unsortable" | Diagram
+|-
+| 2 || koppeling || RP || || [[File:Pm-coupler.jpg|50px]]
+|-
+| 3 || eindstop-houder || RP || || [[File:Pm-endstop-holder.png|50px]]
+|-
+| 1 || x-wagen || RP || || [[File:Pm-x-cariage.jpg|50px]]
+|-
+| 1 || x-eind-idler || RP || || [[File:Pm-x-idler.jpg|50px]]
+|-
+| 1 || x-eindstop-motor || RP || || [[File:Pm-x-motor.jpg|50px]]
+|-
+| 1 || y-motor-klamp || RP || || [[File:Pm-y-motor-bracket.jpg|50px]]
+|-
+| 2 || z-motor-houder || RP || || [[File:Pm-z-motor.jpg|50px]]
+|-
+| 4 || riem-klem || RP || || [[File:Pm-belt-clamp.jpg|50px]]
+|-
+| 8 || 'stok'-klem || RP || || [[File:Pm-bar-clamp.jpg|50px]]
+|-
+| 2 || staaf-klem || RP || || [[File:Pm-rod-clamp.jpg|50px]]
+|-
+| 2 || riemschijf || RP || || [[File:Pm-pulley.jpg|50px]]
+|-
+| 4 || frame-vertex with foot || RP || || [[File:Pm-frame-vertex-foot.jpg|50px]]
+|-
+| 2 || frame-vertex || RP || || [[File:Pm-frame-vertex-footless.jpg|50px]]
+|-
+| 12 || PLA-bus || RP-PLA || controleer je build file, de file maakt er 4 of 12 || [[File:Pm-bushings.jpg|50px]]
+|}
+
+=== Niet-Printbare Onderdelen ("vitamins") ===
+
+'''Merk op dat er additionele onderdelen benodigd zijn voor de extruder, hoewel sommige extruder onderdelen zijn opgenomen in de onderstaande tabel.'''
+
+{| class="wikitable sortable" border="1"
+|+Required
+|-
+! scope="col" | Hoeveelheid
+! scope="col" | Beschrijving
+! scope="col" | Type
+! scope="col" class="unsortable" | Opmerkingen
+|-
+| 83 || M8 moer || Sluiting || Koop een doos van 100 om aan de veilige kant te zijn.
+|-
+| 93 || M8 sluitring || Sluiting || Koop een doos van 100 om aan de veilige kant te zijn.
+|-
+| 6 || M8×30 spatbord / bumper Sluitring || Sluiting ||
+|-
+| 2 || M4×20 bout || Sluiting ||
+|-
+| 2 || M4 moer || Sluiting ||
+|-
+| 2 || M4 sluitring || Sluiting ||
+|-
+| 22 || M3×10 bout || Sluiting ||
+|-
+| 16 || M3×25 bout || Sluiting || of 8 M3×25 bouten plus 8 M3x20 bouten.  De M3x25 boutjes zijn te lang voor de recent toegepast   Prusa z-motor-houder en staaf-klem, en ook voor de Z-motor koppelingen. zie Sectie 8, stap 4 en 13 voor verdere details.
+|-
+| 4 || M3×40 bout || Sluiting ||
+|-
+| 70 || M3 sluitring || Sluiting ||
+|-
+| 40 || M3 mer || Sluiting || 8 optionally locknut / stop nut / nyloc
+|-
+| 2 || M3 grub screw / set screw || Sluiting || M3x8 zijn ongeveer ideaal, maar alles van 6mm of langer is toepasbaar
+|-
+| 3 || 608 roller skate / inline skate / skateboard lagers || lagers ||
+|-
+| 4 || ballpoint pen veer || Veer || Die passen over de M3 bouten. Ballpoint pennen zijn een bron van goedkope veertjes.  Ze zijn ongeveer 25mm lang en zijn ingedrukt ongeveer 10mm.
+|-
+| 6 || M8×370mm || draadstang || 3 per zijde
+|-
+| 4 || M8×294mm || draadstang || voorkant / achterkant
+|-
+| 3 || M8×440mm || draadstang || bovenkant / onderkant
+|-
+| 2 || M8×210mm || draadstang || Z-spindel
+|-
+| 1 || M8×50mm || draadstangd || of M8x30 of langere bouten voor de X idler. Opgepast: Als de bout te lang is, is het mogelijk dat er niet voldoende draad op de bout beschikbaar is (?)
+|-
+| 2 || 8mm×420mm || gladde staaf || X-staaf 
+|-
+| 2 || 8mm×406mm || gladde staaf  || Y-staaf
+|-
+| 2 || 8mm×350mm || gladde staaf || Z-staaf
+|-
+| 1 || 225mm×225mm print top plate || Dikke Plaat ||
+|-
+| 1 || 140mm×225mm print bodem plaat || Dikke Plaat ||
+|-
+| 1 || 840mm×5mm T5 pitch timing riem || Riem ||
+|-
+| 1 || 1380mm×5mm T5 pitch timing riem || Riem ||
+|-
+| 5 || NEMA 17 bipolaire stappen motor || Stappenmotor || Neem stappenmotoren met een aslengte van ongeveer ~20mm.  Kortere assen vereisen modificaties aan de  X pulley constructie and Z-motorkoppelingen. Een van de vijf stappenmotoren, die wordt gebruikt voor de extruder, moet in staat zijn een houdkoppel te creëren van tenminste 40Ncm.
+|-
+| 50 || kleine kabel binder / ziptie || Overig ||
+|-
+| 1 || [[Wade's Geared Extruder]] || || voor 1.75mm filament [[RepRap Universal Mini Extruder]]; or any other compatible extruder for either
+|-
+| 1 || De Electronica + endstops || || Kan zijn [[RAMPS]], [[Pololu Electronics]], [[Generation 6 Electronics|Gen6]], [[Generation 7 Electronics|Gen7]], [[Generation 3 Electronics|Gen3]], of alles wat compatible is. Eindstops zijn of optische schakelaars of microswitches, drie van elk.
+|}
+
+{| class="wikitable sortable" border="1"
+|+Optional
+|-
+! scope="col" | Hoeveelheid
+! scope="col" | Beschrijving
+! scope="col" | Type
+! scope="col" class="unsortable" | Opmerkingen
+|-
+| 3 || 30mm×10mm Optoflags || Dunne plaat || indien van optocoupler eindstops gebruik wordt gemaakt.
+|-
+| 2 || 8mm ID veer || Veer || om speling in de z-as te elimineren.
+|-
+| 1 || object met precies 290mm lengte || || voor uitlijning van het frame
+|-
+| 1 || object met precies 234mm lengte || || voor uitlijning van het frame
+|}
+
+De laatste twee items kunnen gecombineerd worden door een dikke plaat met de formaten 290mm×234mm te maken. Pas op, markeer de welke zijde waar voor dient.
+
+Wanneer draadstangen van 1m lengte worden gebruikt,  koop dan 6x1m stukken (of 5x1m stukken and 1x50cm stuk). Zaag ze als volgt:
+  Stang 1: 370mm, 370mm, 210mm, ~50mm (het laatste stuk zal ietwat korter worden dan 50mm. Gebruik het voor je idler. Als alternatief kan een M8x30 of langere bout gebruikt worden.)
+  Stang 2: 370mm, 370mm, 210mm, ~50mm
+  Stang 3: 370mm, 294mm, 294mm, ~42mm
+  Stang 4: 370mm, 294mm, 294mm, ~42mm
+  Stang 5: 440mm, 440mm, ~120mm
+  Stang 6: 440mm
+
+De Prusa Mendel gebruikt de 4 drivers in de standaard Mendel elektronisch pakket om 5 motoren aan te drijven door "twee stappermotoren parallel op 1 driver te sturen" [http://blog.reprap.org/2010/10/story-of-simpler-mendel-y-and-z-axes.html].
+
+=== Waar te koop ===
+
+Zie de [[Mendel Buyers Guide|Mendel Koper Gids]] voor informatie over waar je de benodigde onderdelen kunt kopen.
+
+== Het Printen van de onderdelen ==
+[[File:Prusa.jpg|right|thumbnail|300px|A printed set of Prusa Mendel parts]]
+=== Print een Prusa met een Mendel ===
+Een eenvoudiger optie is om de samengestelde build file te gebruiken in plaats van het afzonderlijk printen van de Prusa onderdelen.
+
+Met deze optie hoef je alleen de Mendel plaat en de PLA bussen te printen om een complete Prusa Mendel te verkrijgen: 
+* [http://github.com/prusajr/PrusaMendel/raw/master/stl/mendelplate.stl Mendel Plate] (bevalt alle te printen onderdelen uitgezonderd de PLA bussen)
+* [http://github.com/prusajr/PrusaMendel/raw/master/stl/pla-bushing.stl PLA Bushing]
+
+=== Een Prusa printen met behulp van een [[Pirated CupCake|CupCake CNC]] ===
+Er zijn ook geprepareerde built files beschikbaar voor de bouwplaat van je [[Pirated CupCake|CupCake CNC]] (download met behulp van de rechter muis klik => save as)
+
+'''Opmerking:''' 
+* Deze platen hebben een formaat van 85x95mm. 
+
+Plates for the MakerBot (the plates have changed, these print times are no longer accurate): 
+* [http://github.com/prusajr/PrusaMendel/raw/master/stl/mbotplate1.stl Makerbot Plate 1]=> 6 hrs 30 min 
+* [http://github.com/prusajr/PrusaMendel/raw/master/stl/mbotplate2.stl Makerbot Plate 2]=> ~2 hrs 30 min (hertesten nodig)
+* [http://github.com/prusajr/PrusaMendel/raw/master/stl/mbotplate3.stl Makerbot Plate 3]=> 5 hrs 40 min
+* [http://github.com/prusajr/PrusaMendel/raw/master/stl/mbotplate4.stl Makerbot Plate 4]=> 2 hrs 30 min
+* [http://github.com/prusajr/PrusaMendel/raw/master/stl/mbotplate5.stl Makerbot Plate 5] => 1 hr 50 min
+
+=== Een  Prusa printen met andere middelen ===
+Tenslotte, als je een machine hebt die niet voldoet aan een van de eerder genoemde opties, dan zijn de benodigde .stl files voor een Prusa Mendel beschikbaar op [http://github.com/prusajr/PrusaMendel PrusaMendel Github] om individueel te printen.
+
+=== Koop geprinte onderdelen ===
+[[Mendel_Buyers_Guide#RepRapped_Parts_Kits]]
+
+== Assemblage ==
+Bouw instructies >> [[Prusa Mendel Assembly]].
+
+== Media ==
+* [http://www.youtube.com/watch?v=tyVM3-v84I0 Two printers simultaneously] - Prusa en shaper cube zij aan zij aan het werk.
+* [http://www.youtube.com/watch?v=kh3S9aOMRhU Prusa homing using endstops]
+* [http://www.youtube.com/watch?v=S8c5fB9Ozek Prusa development overview]
+* [http://www.youtube.com/watch?v=0MvUD-tuOX0 Prusa Y axis stress test]
+* [http://www.youtube.com/watch?v=Y-pDYDnHYaQ Prusa Z axis stress test]
+* [http://www.youtube.com/watch?v=DNRapg2gaPg Early preview of the Prusa Mendel redesign]
+* [http://www.flickr.com/photos/56020395@N06/sets/72157625420636778/show/ Fumon's Prusa build session 1] - D1plo1d building Fumon's Prusa Mendel at Hacklab.to. Zou een idee moeten geven hoe je een Prusa Mendel assembleert.
+
+== Prusa Verbeteringen/Hacks ==
+* Rob's [[Auto-centering shaft coupler]] - ontworpen om as/motor vibraties to verminderen (print 2/vervangt 2x koppeling). Het kan nodig zijn om de openingen van de Z-motor aansluitingen wijder te maken om de rotatie van de ziptie mogelijk te maken. Gerbruik een ziptie pistool voor maximale compressie op de koppeling.
+
+== Zie ook ==
+* [[PLA bushings|PLA bussen]]
+
+== Externe Links ==
+* [http://prusadjs.cz/ Prusa's Blog]
+* [http://feeds.feedburner.com/Prusabuilders Prusa Builder Blog Feed]
+* [http://picasaweb.google.com/bokowski/PrusaMendel Assembly photo gallery| PrusaMendel assemblage foto galerij]
+* [http://garyhodgson.com/reprap/prusa-mendel-visual-instructions/ Prusa Mendel Visual Instructions] - Een mooi opgemaakte versie van het assemblage proces in PDF formaat.
+* [http://www.lulu.com/product/paperback/prusa-mendel-visual-instructions/15227669 Paperback version] the Prusa Mendel Visual Instructions, also available [http://www.lulu.com/product/paperback/prusa-mendel-visual-instructions-in-color/15227706 in color].

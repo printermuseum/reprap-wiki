@@ -1,0 +1,120 @@
+==Introducción==
+
+Comienzo con el proyecto '''Prusa i2 Zoltan'''. Va a ser creada a partir de la donación de piezas de Cauldron.
+
+Familiarizandome con la wiki, para poder documentar todo lo que voy haciendo.
+
+Tenía claro el modelo que voy a hacer, pero tuve una llamada del lado oscuro, que me decia que me aventurara a hacer la prusa i3.<br />
+Al final no me he dajado llevar por el lado oscuro,y sigo con mi proyecto de i2.
+Es la más documentada ahora mismo en el grupo, y la que mas videos estoy viendo, además para ser la primera impresora es una buena opción. 
+Ya habrá tiempo para evolucionarla y subir a Prusa i3.
+
+==Autor==
+
+Alberto Otero (AoteroCW)
+
+== Ficha ==
+
+{| class="wikitable" style="width:100%"
+|- 
+|<center>[[File:ZEstructura.jpg|350px]]</center> 
+|
+* '''Nombre''': '''<font color="#0000FF">Zoltan</font>'''
+* '''Familia''': Prusa iteración 2
+* '''Generación''': 
+* '''Material''': Plástico ABS, colores morado, blanco y rojo
+* '''Color''': 
+* '''Impresora Progenitora''':  [[Clone_wars:_Cauldron | Cauldron]]
+* '''Localización''': [https://maps.google.com/maps?q=Madrid,+Espa%C3%B1a&hl=es&ie=UTF8&ll=40.363288,-2.329102&spn=14.135193,33.815918&sll=37.0625,-95.677068&sspn=57.945758,135.263672&oq=madrid+&t=h&hnear=Madrid,+Comunidad+de+Madrid,+Espa%C3%B1a&z=6 Rivas Vaciamadrid, Madrid]
+|<center>[[File:Zoltan.jpg|150px]]</center>
+|}
+
+== Tareas ==
+
+*Compras pendientes
+
+# <s>Motores Nema17</s>
+# <s>Electronica</s>
+## <s>Ramps 1.4</s>
+## <s>Arduino 2560 Rev3</s>
+## <s>Pololus</s>
+## <s>HotBed</s>
+# <s>Correas T 2.5 --> Voy a poner Correas GT2</s>
+# <s>Poleas 2.5 --> Voy a poner Poleas GT2</s>
+# <s>Rodamientos LM8UU</s>
+# <s>Rodamientos Lineales 608zz blindados</s>
+# <s>Z-axis Motor coupling</s>
+# <s>Cinta Kaptom</s>
+# <s>Cristal</s>
+# <s>Base Madera</s>
+# <s>Fuente Alimentación</s>
+# <s>Hobbed bolt</s>
+# <s>FaryNozzle</s>
+
+== Vitaminas ==
+
+{| class="wikitable" style="width:100%"
+|- 
+|
+*Varillas Lisas + Roscadas
+*Tornilleria (casi todo, faltan unos tornillos M3x25,M3x40 y arandelas M3)cc
+*Arandelas M3
+*Tablero MDF 60x30x1 cm cortado a 22x22 cm
+*Motores Nema17 + LM8UU + 608zz + Z-axis Motor coupling
+*Ramps 1.4 + 5 pololus (+disipadores) + Mega 2560 + Hotbed MK2b + Correas GT2 + Poleas GT2 + Fuente 500W 28A 
+*Farynozzle
+*Hottbed Bolt + Cinta Kapton + 1Kg ABS 
+*Espejo 22*22cm (4)
+| 
+*20€
+*4,60€
+*1,75€
+*2,45€
+*102€ (Envio incluido)
+*155€ (Envio incluido)
+*97€ (Envio incluido)
+*41,84€ (Envio inluido)
+*6,99€
+|
+*Hierros Factory Rivas Vaciamadrid http://www.hierrosfactory.com
+*Ferreteria Directa Rivas Vaciamadrid http://www.ferreteriadirecta.com (Ferreteria Industrial)
+*Ferreteria de Barrio
+*Leroy Merlin
+*Reprapworld http://reprapworld.com/ 
+*Menextech http://www.menextech.com/prestashop/index.php
+*Farynozzle http://www.farynozzle.com/
+*Reprapworld http://reprapworld.com/
+*IKEA
+|}
+
+== Historial ==
+
+* '''13/Mar/2013''': Calibro los pololus, y pruebo la marcha imperial.Funciona OK.
+* '''12/Mar/2013''': Preparo fuente alimentación y comienzo calibración Pololus.
+* '''11/Mar/2013''': Recibo electronica. Compruebo Arduino y Ramps 1.4 funcionan bien con ejemplos de Blink.
+* '''09/Feb/2013''': Monto laterales. SAV se apodera de mi y monto estructura.
+* '''08/Feb/2013''': Recibo piezas de mi padrino Cauldron. Proyecto Zoltan comienza.
+* '''06/Feb/2013''': Confirmación Cauldron dona las piezas para Zoltan.Compra varillas lisas y roscadas.
+* '''17/Dic/2012''': Ingreso en la [http://groups.google.com/group/asrob-uc3m-impresoras-3d Lista de correo del grupo de Impresoras 3D] y registro como solicitante en el banco de piezas.
+
+== Fotos ==
+
+<gallery widths="300px" heights="200px" perrow="3">
+
+File:ZEjeX.jpg| '''19/Feb/2013''':Eje X motado.
+File:ZPedidoMotor.jpg| '''19/Feb/2013''':Primer pedido: motores, rodamientos y alguna cosilla más ...
+File:ZEstructura.jpg | '''09/Feb/2013''': SAV por las venas, comienzo montando laterales y termino montando estructura completa.
+File:ZPiezas.jpg | '''08/Feb/2013''': Varillas, tronilleria y las piezas donadas por Cauldron.
+File:Cauldron_Donacion.jpg | '''08/Feb/2013''': Primera donación de Cauldron -> Zoltan recibe sus piezas impresas !
+</gallery>
+
+== Enlaces ==
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

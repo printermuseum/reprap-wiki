@@ -1,0 +1,188 @@
+[[File:20131205_185748.jpg|right|x142px]]
+
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|[[File:Black_small.png‎|frameless|x110px]]
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+|[[RUG/Pennsylvania/State_College/Printers/PSU_Unit_Black | Black]] <includeonly> <!-- PRINTER'S LOGO --> [[File:Black_small.png|link=RUG/Pennsylvania/State_College/Printers/PSU_Unit_Black|25px|alt=Black]] </includeonly> 
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|Black
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|.35mm
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+|220C
+<noinclude>
+|-
+|Design: 
+</noinclude>
+<!-- DESIGN -->
+|Open Hybrid Mendel
+<noinclude>
+|-
+|Electronics: 
+</noinclude>
+<!-- ELECTRONICS -->
+|RAMPS
+<noinclude>
+|-
+|Firmware: 
+</noinclude>
+<!-- FIRMWARE -->
+|Marlin
+<noinclude>
+|-
+|Operation Status:
+</noinclude>
+<!-- Operation Status -->
+| [[File:Thumb down.png|frameless|25px]]
+</onlyinclude>
+|}
+|}
+
+
+
+
+
+
+=Introduction=
+This is the page for the State College Rep Rap User Group's (SCRUG)Black 3D printer. The printer was developed and assembled by students in Penn State's Engineering Design 497J course and members of the 3D printing club. Our goal is to continuously tweak the printer until it is ready for distribution and sale to other departments in the University and local schools and businesses. This particular printer was transferred to Penn State's Material Science (MatSE) Department
+
+This printer is mainly comprised of black frame pieces with a few green pieces mixed in.
+On the board Black is labeled as '''Black and Green'''.
+
+
+
+
+
+=Log=
+{|class="wikitable" border="1" style="border-collapse:collapse; 
+!Date
+!Modification / Problem
+|-
+
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+
+|align="center" |02/05/2014
+| X-axis a little bit off.
+|-
+
+|align="center" |12/05/2013
+| Waiting on working RAMPS. Should be functioning soon.
+|-
+
+|align="center" |12/02/2013
+| Printer is assigned to be the Demo Printer. Should not be removed from the cart.
+|-
+
+|align="center" |Unknown 
+|[[RUG/Pennsylvania/State College/Software/Parts/Quick-Leveling Bed Adjustment|Quick-leveling Bed Thumbwheels]]
+|-
+
+|align="center" |Unknown 
+|Maximized Print Bed
+|-
+
+|align="center" |Unknown 
+|[[RUG/Pennsylvania/State_College/Software/Parts/Spool_Arm|Spool Holder]]
+|-
+
+|align="center" |Unknown 
+| Converted to RAMPS electronics
+|-
+
+|align="center" |Unknown 
+| Aligned the x-axis
+|-
+
+|align="center" |Unknown 
+| wire/make the extruder
+|-
+
+|align="center" |Unknown 
+| Flash arduino board
+|-
+
+
+
+|}
+
+=Gallery=
+<gallery>
+File:20131205_185748.jpg | Fall 2013
+File:Black.JPG
+File:Black2.JPG
+File:Black4.JPG
+File:Batman.jpg
+</gallery>
+
+= Operation =
+
+<videoflash type="youtube">NrnnGxAKKhM?hd=1</videoflash>
+<videoflash type="youtube">ihorym9Zc4k?hd=1</videoflash>
+<videoflash type="youtube">dXi6hgUPAG4?hd=1</videoflash>
+
+= Build Progress =
+This section includes the progress the build team has made on the black printer.
+'''Final Update'''
+
+[[File:black1.JPG|200px|]]
+
+Things that still need to be done:
+
+1.  Finish assembling the extruder
+
+2.  Finish assembling the x-axis and z-axis
+
+2.  Solder the thermocouple junction onto the electronics board
+
+3.  Connect all wires to the electronics board
+
+4.  Organize the wires so they will not be in the way while printing
+
+5.  Test.  This printer has not been connected to a computer yet
+
+= PSU Unit Black - Current Condition =
+<gallery>
+File:Unit_Black.JPG|As of 9/15/11. Basic RepRap framing structure assembled.
+
+File:Black_20110929.jpg|As of 9/29/11. All axes assembled, 2/3 of the motors are mounted. The extruder is about 60% assembled. Electronic components to be attached soon.
+
+File:Black_electronics.JPG|As of 10/20/11. All components (including Electrical) are attached, now calibration is taking place for appropriately functioning components. 
+
+File:Black_Printing.JPG|As of 11/8/11. RepRap is completed and has been tweaked. It is now printing out parts.
+
+File:PSU_Unit_Black.jpg|As of 11/15/11. Now upgraded with maximized bed. 
+
+File:IMAG0376.jpg|As of 12/8/11. RepRap now has Quick Adjusting Print Bed.
+
+File:Zeta5_12.JPG| Spring 2012
+
+File:black1.JPG|As of 4/27/2013. Only y-axis and the triangle frame are done. X-axis is partially finished but still needs some adjustment. 
+
+File:Greenblackcondition.jpg|As 04/08/14 After tiny modification the black printer works very well
+</gallery>
+<br><br>
+=Products=
+[[File:Pickchu.jpg|100px|]]
+[[File:chessrook.jpg|100px|]]
+[[File:Batman-black_printer.jpg|100px|]]
+[[File:Phlask.jpg|100px|]]
+[[File:Perfume_bottle.jpg|100px|]]
+[[File:one_piece.jpg|100px|]]
+
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

@@ -1,0 +1,14 @@
+== Suggested Electronics==
+
+Rroofl will work just fine with a [[Arduino_Mega_Pololu_Shield|RAMPS]] or [[Melzi]] electronics setup. If you're building your own with an [[Arduino_Mega|Arduino Mega]], it probably pays to see how the RAMPS board is wired up and to emulate this when wiring your Arduino and stepper boards together. It may be easier to look in the pins configuration file for your firmware - typically config.h or pins.h - where the pin numbers your firmware expects to find steppers and thermistors etc. will be nicely laid out for you.
+
+: Any reason why this is limited to Melzi or RAMPS? We have nice electronics seletion pages, like [[List of electronics]] and [[Comparison of Electronics]] and I guess all of them work. --[[User:Traumflug|Traumflug]] 09:16, 16 August 2013 (UTC)
+
+[[File:rroofl_electronics.jpg|200px|thumb|left]]
+
+<br clear=all>
+Ⓥ
+
+Back to [[Rroofl]].
+
+[[Category:Rroofl]]

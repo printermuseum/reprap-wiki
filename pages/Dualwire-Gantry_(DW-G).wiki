@@ -1,0 +1,35 @@
+{{Development
+<!--Header-->
+|name = Dualwire-Gantry
+|status = experimental
+<!--Image-->
+|image = File:DW-G_X-axis.jpg
+<!--General-->
+|description = a mechanical arrangement that moves in 2 axis, while both motors are rigidly mounted to the frame.
+|license = ???
+|author = Kulitorum
+|reprap = 
+|categories = {{tag|DriveTrains}} {{tag|Mechanical arrangement}}
+|cadModel = 
+|url = 
+}}
+
+I read this article with great interest, while looking for a better alternative to h-bot or Core-XY:
+
+http://capolight.wordpress.com/2012/04/14/old-school-scientific-pen-plotter-teardown
+
+And I was inspired by the simplicity and genius of the system, so I decided to build a 3d printer based on the ideas in that article.
+
+Basically, the idea is to have two separate wire-setups, one for each axis, and have them interact in a way that makes one motor control one axis, while allowing the other to do its thing.
+
+[[File:DW-G_X-axis.jpg]]
+
+
+[[File:DW-G Y-axis.jpg]]
+ 
+
+I just finished wireing the two axies in a first-of-a-kind new principle 3d printer:
+
+https://www.youtube.com/watch?v=JFOXgfbH_gM
+ 
+I have never seen this setup before, so I have named it Dualwire-Gantry (DW-G)

@@ -1,0 +1,49 @@
+
+
+{{Development
+|image = flaming a.jpg
+|status = concept
+|name =  plastic processing system
+|description = 3D printer & filament extruder 
+|reprap=ultimaker
+|license = [[GPL]]
+|author = Abb()minat()r
+|categories =[[:Category:RepStrap|RepStrap]]
+}}The objective of this project is to make a 3D printer and a filament extruder 
+this will be accomplished using parts obtained locally and cheaply 
+
+{{notice2 | Status | Development halted due to studies, will continue in the near future.}}
+
+=3D Printer=
+The 3d printer will be similar to the ultimaker using the strengths of its design
+
+==progress pics==
+
+<gallery mode="packed">
+Image:APPS Pic 1.jpg|stepper motors(arduino for scale)
+Image:APPS Pic 2.jpg|diy stepper motor driver using l298/l297
+Image:APPS Pic 3.jpg|arduino mega
+</gallery>
+
+
+=Filament Extruder=
+
+this will melt raw plastic pellets and turn them into feedstock(filament) to be used by the printer
+
+the extruder will be made using whatever parts that are available and some custom parts that will be made on a lathe etc
+
+
+==progress pics==
+<gallery mode="nolines">
+image:APPS Pic 6.jpg|the extruder
+image:APPS Pic 7.jpg|heating barrel+nozzle
+image:APPS Pic 8.jpg|the drill bit(auger)
+image:APPS Pic 9.jpg|car wind-shield wiper motor for turning the auger (temporary wooden connector)
+</gallery>
+
+=partners=
+'''-Faraz  - Mr.Akram - Hameer-'''
+----
+ [[Category:Development Stubs]] 
+ 
+[[Category:RepStrap]]

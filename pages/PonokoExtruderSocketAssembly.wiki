@@ -1,0 +1,65 @@
+= Ponoko RepRap Extruder Socket Assembly =
+
+<table>
+<tr><td></td><td>[PonokoRepRap Main Ponoko Page]</td></tr>
+
+<tr><td>[[PonokoXAxisAssembly|Prev Step]]</td><td></td><td>[[PonokoXIdlerAssembly|Next Step]]</td></tr>
+<tr><td>[[PonokoBOM#PonokoExtruderSocketAssembly|BOM for this page]]</td></tr>
+</table>
+
+[[image:PonokoExtruderSocketAssembly-dsc04269.jpg|thumb]]
+Note: '''DO NOT''' remove the backing paper from the two long strips off the 3mm sheet (shown brown in this photo).
+
+The Extruder Socket accepts the "handle" on a RepRap lasercut extruder, or one of the printed RepRap exchangeable extruders. This allows you to quickly change between extruders loaded with different materials without having to ream out the hot extruder.
+
+Get these parts together.  Note that the rectangle with a dotted horn may only be a rectangle in your cutting:
+
+
+<BR CLEAR="ALL">
+
+[[image:PonokoExtruderSocketAssembly-dsc04268.jpg|thumb]]
+Fit <part p="8 M5">washer</part>s to <part>8 M5 30mm screw</part>s, and insert them into the Extruder Socket Base. The dotted section is optional, and is used for experimental work - it can hold a lever that the carriage can push things with to move the Z axis, fill hoppers, clean the nozzle etc.
+
+<BR CLEAR="ALL">
+
+[[image:PonokoExtruderSocketAssembly-dsc04267.jpg|thumb]]
+Stack first pair of long rails onto the bolts, keeping the square cutout in them towards the rear of the base as shown in the photo. Keep the chamfered corners facing in to each other so that it is easier to guide an extruder's handle in. Stack the two 3mm rails, leaving their protective paper attached - they make convenient paper shims. If you have removed it, cut something out of thick letter paper and use it instead. Without this, it is hard if not impossible to fit the extruder handle in.
+
+Fit the top pair of rails in the same manner as the bottom set, then fix the carriage on top of the stack with <part p="8 M5">washer</part>s and <part p="6 M5">nut</part>s. Note that the two rearmost <part p="two M5 nyloc">nut</part>s are nyloc nuts (locknuts are fine) and they should not be done up tight. These will be adjusted when you get around to attaching an extruder.
+
+<BR CLEAR="ALL">
+
+[[image:PonokoExtruderSocketAssembly-dsc04282.jpg|thumb]]
+This is what the entrance to the extruder socket should look like.
+
+You may find you need to thicken the paper shims or even remove the front pair of M5 screws if your extruder handle will not fit later.
+
+<BR CLEAR="ALL">
+
+[[image:PonokoExtruderSocketAssembly-dsc04265.jpg|thumb]]
+Locate the 8mm thick D Connector Holder and the D connector itself. You will also need two M3 acrylic washers; pick the narrowest ones from the 5mm sheet. These are uses to space the D connector away from the D Connector Holder itself.
+
+Attach the D connector using <part>two M3 25mm screw</part>s and fastenings (<part p="four M3">washer</part>s on both ends and <part p="two M3">nut</part>s) as shown, then put the <part p="4 M3">washer</part>s on <part>four M3 16mm screw</part>s and push them through from the side with the D connector on it.
+
+<BR CLEAR="ALL">
+
+[[image:PonokoExtruderSocketAssembly-dsc04264.jpg|thumb]]
+Finally, locate the D Connector Holder on the front of the X Carriage and secure with <part>four M3 nut</part>s in the captive slots. Remember that you will need to adjust the precise positioning of the D Connector and its holder to ensure a snug fit with the extruder later.
+
+<BR CLEAR="ALL">
+
+[[image:PonokoExtruderSocketAssembly-dsc04263.jpg|thumb]]
+When the X Carriage is fully assembled, it looks like this:
+
+If yours does too, congratulations.
+
+<BR CLEAR="ALL">
+<table>
+<tr><td></td><td>[PonokoRepRap Main Ponoko Page]</td></tr>
+
+<tr><td>[[PonokoXAxisAssembly|Prev Step]]</td><td></td><td>[[PonokoXIdlerAssembly|Next Step]]</td></tr>
+</table>
+
+-- Main.VikOlliver - 21 Oct 2008
+
+[[Category:Ponoko]]

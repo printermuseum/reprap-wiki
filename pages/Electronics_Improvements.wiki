@@ -1,0 +1,42 @@
+{{MultiDevelopment}}
+{{Development
+|status = experimental
+|name = Electronics Improvements
+|description = 
+|license = 
+|author = 
+|reprap = Darwin
+|categories = [[:Category:Electronics|Electronics]]
+}}
+__TOC__
+<br style="clear:both"/>
+==Additions==
+===Overheating problems===
+*Use thermal paste in between the heat sinks on all the electronics, normally found at computer part stores
+*Add Small computer memory heat sinks to the heat sink on the Stepper Driver board
+*Add 40mm fans near/top of the heat sinks on the Stepper Driver board
+<gallery>
+Image:Heat sink with thermalPaste.jpg|Heat sink with thermal paste on it
+Image:Memory heat sinks case.jpg|Example of some memory heat sinks
+Image:Memory heat sinks single.jpg|Closeup of a memory heat sink
+Image:Attached memory heat sinks.jpg|Memory heat sink attached to IC heat sink
+Image:Fan_attached_to_heat_sink1.jpg|40mm attached with zip ties to heat sink
+Image:Fan_attached_to_heat_sink2.jpg|Another view of 40mm fan
+</gallery>
+==Mounting locations==
+===Acrylic/Wood Box===
+[[Image:Acrylic box without electronics.JPG|450px|thumb|An acrylic box complete with fan and a fan controller that will soon have electronics mounted in it.]]
+You can build a small box out of acrylic or wood and mount all the electronic boards in side of it. Then You can add several computer fans to the box to help the Integrated Circuits remain cool. This has several benefits.
+*Help solve overheating problems.
+*Help prevent short circuits.
+*Stop children/pets from messing with electronics
+*It looks nicer than a bunch of electronics just jumbled on a table
+
+===Wood panel===
+You can also mount the electronic mount on a sheet of wood.
+[[Image:PlywoodElectronics.jpg|450px|thumb]]
+
+===PC Tower===
+Another option is to use an old PC tower, as they have a premade place to mount the power supply. This one had speaker mounts which were used to hold fans for cooling. [[Image:PCtower.jpg|450px|thumb|A converted PC tower used to house electronics. Mounts for speakers were used to hold fans.]]
+
+[[Category:Electronics development]]

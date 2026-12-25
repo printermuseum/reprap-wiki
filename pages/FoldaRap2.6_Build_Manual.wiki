@@ -1,0 +1,1245 @@
+[[Category:Build manuals]]
+[[Category:Foldable RepRap]]
+{{Languages|FoldaRap2.6 Build Manual}}
+{{RepRapNavigation|name=FoldaRap}}
+
+[[File:Foldarap2-5.png|thumb|right|600px|FoldaRap 2.6]]
+
+== Previous versions ==
+
+The build manual for the previous versions are here :
+*[[FoldaRap1_Build_Manual|FoldaRap 1]]
+*[[FoldaRap2_Build_Manual|FoldaRap 2]]
+*[[FoldaRap2.1_Build_Manual|FoldaRap 2.1]]
+
+== Tools ==
+
+=== Included tools ===
+
+<gallery perrow=5 widths= 200px heights= 150px>
+1-5-hexagonal-wrench.jpg|1.5 mm hexagonal wrench
+2-0-hexagonal-wrench.jpg|2.0 mm hexagonal wrench
+2-5-hexagonal-wrench.jpg|2.5 mm hexagonal wrench
+File-1.jpg|1 file
+Brucelles.jpg|1 brucelles
+Thermal-grease.jpg|thermal grease
+</gallery>
+
+=== Tools to provide === 
+
+<gallery perrow=5 widths= 200px heights= 150px>
+Cross-head-screwdriver-1.jpg|1 cross-head screwdriver
+Flat-screwdriver-1.jpg|1 flat screwdriver
+Flat-nose-pliers-1.jpg|flat-nose pliers
+Wrench-7-0.jpg|7.0 mm wrench
+Cutting-pliers-1.jpg|cutting pliers
+Lighter-1.jpg|1 lighter
+</gallery>
+
+=== Bonus tools ===
+
+<gallery perrow=5 widths= 200px heights= 150px>
+Automatic-stripper.jpg|1 automatic stripper
+Soldering-iron-1.jpg|1 soldering iron
+Solder-wire-1.jpg|
+Oil-pen.jpg|1 oil pen
+Drill-holder.jpg|1 drill-holder + drills
+Frein-filet.jpg|
+Calliper.jpg|1 calliper
+Width-gauges.jpg|width gauges
+</gallery>
+
+== General tips ==
+
+*Read the whole manual before starting to get an overview of the building steps (total: 12 hours of assembly).
+*The FoldaRap is made of a base frame and several sub-assemblies. Some can be done in parallel to save time, gather your friends and establish a new building time record !
+*Work on a cutting mat if you have one: it will protect your table plus they often show a millimetre grid that can be useful to check the bolts length (with experience you will recognize them by looking or holding one).
+*Place your mouse over a picture to know the element name.
+*Do not hesitate to have a look at the 3D model in SketchUp (before/during the build): it will show you the folded/unfolded state of the machine and you can play around with it.
+
+=== Printed parts ===
+
+<gallery perrow=5  widths=200px heights=150px>
+Foot-front-left.png|foot front left
+Foot-front-rightt.png|foot front right
+Foot-front-left.png|foot rear right
+Foot-front-rightt.png|foot rear left
+FR2-5-hinge-inner-left.png|hinge inner left
+FR2-5-hinge-inner-right.png|hinge inner right
+FR2-5-hinge-outer-left.png|hinge outer left
+FR2-5-hinge-outer-right.png|hinge outer right
+FR2-5-rod-idler-front-left.png|rod-idler front left
+FR2-5-rod-idler-front-right.png|rod-idler front right
+FR2-5-rod-idler-front-left.png|rod-idler rear right
+FR2-5-rod-idler-front-right.png|rod-idler rear left
+FR2-5-y-idler.png|y-idler
+FR2-5-y-motor.png|y-motor
+FR2-5-z-motor-left.png|z-motor left
+FR2-5-z-motor-right.png|z-motor right
+FR2-5-z-slider-left.png|z-slider left
+FR2-5-z-slider-right.png|z-slider right
+FR2-5-z-top-left.png|z-top left
+FR2-5-z-top-right.png|z-top right
+M22-x-slider.png|x-slider
+M22-hotend-holder.png|hotend-holder
+M3-0-extruder-corps.png|'''x1''' extruder 1
+M3-0-extruder-levier.png|'''x1''' extruder 2
+M3-0-extruder-capot1.png|'''x1''' extruder 3
+FR2-5-x-belt-end.png|x-belt ends
+FR2-5-handle.png|handle
+FR2-5-spool-holder.png|spool-holder
+FR2-5-hinge-block-left.png|hinge-block left 
+FR2-5-hinge-block-right.png|hinge-block right
+FR2-5-y-belt-clamp.png|y belt clamp
+FR2-5-bed-adjuster.png|bed adjuster
+FR2-5-board-mount-minitronics.png|board mounts minitronics 
+FR2-5-y-endstop-holder.png|y-endstop-holder
+</gallery>
+
+=== Lasercut parts ===
+
+<gallery perrow=5  widths=200px heights=150px>
+FR2-5-underplate.png|underplate
+FR2-5-plug-plate.png|plug-plate
+FR2-5-y-carriage.png|y-carriage
+</gallery>
+
+=== Use environment ===
+
+*Dry environment
+*Room temperature (between 5°C and 35°C)
+*Protected from dust
+*On flat surfaces
+*Protected from inflammable substances
+*Apart from other electronic devices
+A use out of these conditions can damage your 3D-printer...
+
+=== Insert a T-nut ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+T-nut_insertion.jpg|tightening torque: 2.5 N.m (+/- 5%): use the small side of the 2.5 hexagonal wrench to get the ideal torque
+</gallery>
+
+== Step 1/20 - Base Frame (30 min) ==
+
+[[File:Foot-front-left.png|150px]] '''x1''' foot front left
+[[File:Foot-front-rightt.png|150px]] '''x1''' foot front right
+[[File:20x20_200mm.jpg|200px]] '''x2''' 200mm profile 
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8  
+[[File:T-nut.jpg|80px]] '''x4''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Base-frame-1.jpg|
+Base-frame-2.jpg|position the aluminium profiles in the front feet...
+Base-frame-3.jpg|... and push them completely so that there is no more space between the metal parts and the printed parts
+Base-frame-4.jpg|position the T-nuts in the groove of the aluminium profiles and push them under the holes with the 2.5 hexagonal wrench
+Base-frame-5.jpg|screw the M4x8 in the T-nuts through the printed parts with the 2.5 hexagonal wrench: make sure that the T-nuts turn 90° and grab the aluminium profiles
+</gallery>
+
+[[File:Foot-front-left.png|150px]] '''x1''' foot rear right
+[[File:Foot-front-rightt.png|150px]] '''x1''' foot rear left
+[[File:20x20_200mm.jpg|200px]] '''x2''' 200mm profile 
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8  
+[[File:T-nut.jpg|80px]] '''x4''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Base-frame-6.jpg|start again with the rear feet
+</gallery>
+
+[[File:FR2-5-hinge-inner-left.png|150px]] '''x1''' hinge inner left 
+[[File:FR2-5-hinge-inner-right.png|150px]] '''x1''' hinge inner right
+[[File:20x20_300mm.jpg|200px]] '''x4''' 300mm profile 
+[[File:M4x8_round-head.jpg|100px]] '''x10''' M4x8  
+[[File:T-nut.jpg|80px]] '''x10''' T-nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Base-frame-7.jpg|position the inner hinges in the middle of the lower 300mm aluminum profiles (printed part oriented inside the machine) and lock them with T-nuts and M4x8
+Base-frame-8.jpg|finish the base frame by locking the 300mm profiles in the feet with the T-nuts and M4x8 (make sure that their is no space between the 200mm and the 300mm profiles)
+</gallery>
+
+== Step 2/20 - Y-axis (30 min) ==
+
+=== Y-idler ===
+
+[[File:FR2-5-y-idler.png|150px]] '''x1''' y-idler
+[[File:M4x8_round-head.jpg|100px]] '''x1''' M4x8 
+[[File:T-nut.jpg|80px]] '''x1''' T-nut 
+[[File:M3x25TCHC.jpg|150px]] '''x1''' M3x20
+[[File:M3_washer.jpg|100px]] '''x1''' M3 washer
+[[File:603zz.png|100px]] '''x2''' 603zz bearing
+[[File:M3_nut.jpg|100px]] '''x1''' M3 nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-idler-1.jpg|
+Y-idler-2.jpg|position the T-nut and the M4x8 on the y-idler without tightening
+Y-idler-3.jpg|
+Y-idler-4.jpg|place the M3 nut in the y-idler imprint 
+Y-idler-5.jpg|pass the M3x20 through the M3 washer and the bearings...
+Y-idler-6.jpg|... and screw it in the M3 nut 
+</gallery>
+
+=== Y-motor ===
+
+[[File:FR2-5-y-motor.png|150px]] '''x1''' y-motor
+[[File:M4x8_round-head.jpg|100px]] '''x1''' M4x8 
+[[File:T-nut.jpg|80px]] '''x1''' T-nut 
+[[File:Nema14.jpg|200px]] '''x1''' nema 14
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+[[File:Timing_pulley2.png|150px]] '''x1''' pulley
+[[File:FRM-screw_threads_x3.png|50px]] '''x2''' grub screw  
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-motor-1.jpg|position the T-nut and the M4x8 on the y-motor without tightening
+Y-motor-2.jpg|fix the motor on the printed part with the M3x8 (be careful with the connector orientation)
+Y-motor-3.jpg|insert the grib screws in the pulley with the 1.5 hexagonal wrench
+Y-motor-4.jpg|position the pulley on the motor shaft 
+FoldaRap2_Y-motor_pulley_2.jpg|make sure that the flange is aligned with the printed part...
+Y-motor-5.jpg|... and lock the pulley... 
+Y-motor-6.jpg|... with one grub screw on the flat part of the shaft
+Y-motor-7.jpg|
+</gallery>
+
+=== Y-idler & motor ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-motor-idler-1a.png|position the y-idler (without locking it) the same side as the higher part of the inner hinges and the y-motor (without locking it) on the opposite side
+Y-motor-idler-3a.png|the screw is oriented downward for the y-motor...
+Y-motor-idler-2a.png|... and from the inside for the y-idler
+</gallery>
+
+=== Rod-idler ===
+
+[[File:FR2-5-rod-idler-front-left.png|150px]] '''x4''' rod-idler
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-rod-holder-1.jpg|position the T-nuts and the M4x8 on the printed parts without tightening
+Y-rod-holder-3.jpg|position the rod-idlers on both sides of the y-idler and against the aluminum profile and tighten; push the y-idler against the rod-idler and lock it on the aluminum profile
+Y-rod-holder-2.jpg|position the rod-idlers on both sides of the y-motor and against the aluminum profile and tighten
+</gallery>
+
+== Step 3/20 - Plug + switch (45 min) ==
+
+=== Cable 1 ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' 4,8mm ferrule (+ insulation)
+[[File:6,35mm-faston-ferule.jpg|150px]] '''x1''' 6,35mm ferrule (+ insulation)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-1.jpg|cut a 10 cm red wire and strip the extremities
+Plug-2.jpg|don't forget to place the insulations before the ferrules (pay attention to the insulations size)
+Plug-3.jpg|crimp firmly a 4,8 mm ferrule on one side and a 6,35mm ferrule on the other side
+Plug-4.jpg|to crimp a ferrule on a cable: press 2 strips on the cable's insulation and press 2 strips on the cable's metal wires
+Plug-5.jpg|bring the insulations over the ferrules
+</gallery>
+
+=== Cable 2 ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' 4,8mm ferrule (+ insulation)
+[[File:6,35mm-faston-ferule.jpg|150px]] '''x1''' 6,35mm ferrule (+ insulation)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-6.jpg|cut a 10 cm black wire and strip the extremities
+Plug-7.jpg|crimp firmly a 4,8mm ferrule on one side and a 6,35mm ferrule on the other side
+Plug-8.jpg|bring the insulations over the ferrules 
+</gallery>
+
+=== Cable 3 ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' 4,8mm ferrule (+ insulation)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-9.jpg|take the 25 cm black wire and strip the extremities
+Plug-10.jpg|crimp firmly a 4,8mm ferrule on one side and bring the insulation over the ferrule
+</gallery>
+
+=== Cable 4 ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' 4,8mm ferrule (+ insulation)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-11.jpg|take the 25 cm red wire and strip the extremities
+Plug-12.jpg|crimp firmly a 4,8mm ferrule on one side and bring the insulation over the ferrule 
+</gallery>
+
+=== Cable 5 ===
+
+[[File:6,35mm-faston-ferule.jpg|150px]] '''x1''' 6,35mm ferrule (+ insulation)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-13.jpg|take the 25 cm green wire and strip the extremities
+Plug-14.jpg|crimp firmly a 6,35mm ferrule on one side and bring the insulation over the ferrule 
+</gallery>
+
+=== Plug-plate ===
+
+[[File:FR2-5-plug-plate.png|250px]] '''x1''' plug-plate
+[[File:C14_CEI_male-plug.jpg|100px]] '''x1''' plug
+[[File:Switch.jpg|100px]] '''x1''' switch
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+[[File:M3_nut.jpg|100px]] '''x2''' M3 nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-15.jpg|
+Plug-16.jpg|
+Plug-17.jpg|
+Plug-18.jpg|push the switch completely through the plug-panel ("O" position oriented downward)
+Plug-19.jpg|
+Plug-20.jpg|
+Plug-21.jpg|
+Plug-22.jpg|
+Plug-23.jpg|
+Plug-24.jpg|
+</gallery>
+
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' T-nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-25.jpg|
+Plug-26.jpg|fix the plug-panel the same side as the y-idler
+</gallery>
+
+== Step 4/20 - Underplate (20 min) ==
+
+=== Power supply fixing ===
+
+[[File:FR2-5-underplate.png|250px]] '''x1''' underplate
+[[File:FRM-power-supply-150w.png|150px]] '''x1''' power supply
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+[[File:M3_nut.jpg|100px]] '''x2''' M3 nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Underplate-1.jpg|place the readable side of the underplate on the table
+Underplate-2.jpg|the terminal of the power supply is oriented downward
+Underplate-3.jpg|fix the power supply on the underplate with the screws and nuts
+</gallery>
+
+=== Underplate fixing ===
+
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Underplate-4.jpg|
+Underplate-5.jpg|
+Underplate-6.jpg|
+Underplate-7.jpg|unlock the inner hinges
+Underplate-8.jpg|push them against the underplate and lock them again
+</gallery>
+
+=== Power supply wiring ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Underplate-9.jpg|
+Underplate-10.jpg|
+Underplate-11.jpg|
+Underplate-12.jpg|
+</gallery>
+
+== Step 5/20 - Z-axis (1 hour) ==
+
+=== Z-motors (1/2) ===
+
+[[File:FR2-5-z-motor-left.png|150px]] '''x1''' z-motor left
+[[File:FR2-5-z-motor-right.png|150px]] '''x1''' z-motor right
+[[File:20x20_300mm.jpg|200px]] '''x2''' 300mm profile 
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-motors-1.jpg|
+Z-motors-2.jpg|remove the support part of the z-motor parts with flat-nose pliers
+Z-motors-3.jpg|screw T-nuts and M4x8 in the printed parts (without tightening) 
+Z-motors-4.jpg|place the z-motor parts on the aluminium profiles (without locking them)
+</gallery>
+
+=== Outer hinges ===
+
+[[File:FR2-5-hinge-outer-left.png|150px]] '''x1''' hinge outer left
+[[File:FR2-5-hinge-outer-right.png|150px]] '''x1''' hinge outer right
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Outer-hinges-1.jpg|
+Outer-hinges-2.jpg|remove the support part of the z-motor parts with flat-nose pliers
+Outer-hinges-3.jpg|screw T-nuts and M4x8 in the printed parts (without tightening) 
+Outer-hinges-4.jpg|position the outer hinges under the z-motor parts (be careful with the orientation)
+Outer-hinges-5.jpg|lock the outer hinges on the profiles: the bottom part of the aluminium profile and the bottom part of the outer hinge must be aligned 
+</gallery>
+
+=== Z-motors (2/2) ===
+
+[[File:Nema14.jpg|200px]] '''x2''' nema 14
+[[File:M3x8.jpg|150px]] '''x4''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-motors-5.jpg|push the z-motor parts against the outer hinges...
+Z-motors-6.jpg|... and lock them
+Z-motors-7.jpg|position the motors (be careful with the connector orientation)...
+Z-motors-8.jpg|... and fix them with M3x8
+</gallery>
+
+=== Z-sliders ===
+
+[[File:FR2-5-z-slider-left.png|200px]] '''x1''' Z-slider left
+[[File:FR2-5-z-slider-right.png|200px]] '''x1''' Z-slider right
+[[File:M3x30_countersunk-head.jpg|100px]] '''x1''' M3x30 countersunk
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-sliders-1.jpg|
+Z-sliders-2.jpg|
+Z-sliders-3.jpg|
+Z-sliders-4.jpg|
+Z-sliders-5.jpg|file the inside part of the z-sliders so that they slide easily (without play) on their profile 
+</gallery>
+
+=== Z-axis ===
+
+[[File:M3_nut.jpg|100px]] '''x2''' M3 nut
+[[File:M3x20.jpg|150px]] '''x2''' M3x20
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-axis-1.jpg|
+Z-axis-2.jpg|place the M3 nuts on the inner hinges...
+Z-axis-3.jpg|... and screw the outer hinges on the inner hinges with the M3x20
+Z-axis-4.jpg|the shape of the outer hinges fits with the shape of the inner hinges
+Z-axis-5.jpg|
+</gallery>
+
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-axis-6.jpg|raise the z-axis at 90°
+Z-axis-7.jpg|lock them on the base frame with M4x8 and T-nuts 
+Z-axis-8.jpg|check the angle and adjust if necessary
+Z-axis-9.jpg|
+</gallery>
+
+== Step 6/20 - X-axis (1 hour) ==
+
+[[File:M22-x-slider.png|200px]] '''x1''' x-carriage
+[[File:20x20_200mm.jpg|200px]] '''x1''' 200mm profile 
+[[File:FRM-screw_threads_x3.png|50px]] '''x6''' grub screw
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-x-slider01.JPG|
+FR26-x-slider02.JPG| 
+FR26-x-slider03.JPG|
+FR26-x-slider04.JPG|
+</gallery>
+
+[[File:Nema14.jpg|200px]] '''x1''' nema 14
+[[File:Timing_pulley2.png|150px]] '''x1''' pulley
+[[File:FRM-screw_threads_x3.png|50px]] '''x2''' grub screw
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-x-axis-5.jpg|
+FR2-5-x-axis-6.jpg|
+FR2-5-x-axis-7.jpg|
+FR26-x-slider05.JPG|
+Y-sliders_4.png|
+</gallery>
+
+[[File:M3x30_countersunk-head.jpg|150px]] '''x4''' M3x30 (countersunk)
+[[File:603zz.png|100px]] '''x2''' 603zz bearing
+[[File:FRM-belt.png|200px]] '''x1''' 250mm belt
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-x-slider07.JPG|
+FR26-x-slider06.JPG|
+FR26-x-slider08.JPG|
+FR26-x-slider09.JPG|
+FR26-x-slider10.JPG|
+FR26-x-slider12.JPG|
+Y-sliders_9.png|
+</gallery>
+
+[[File:FR2-5-x-belt-end.png|200px]] '''x2''' x-belt end
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' T-nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-x-slider14.JPG|
+FR26-x-slider13.JPG|
+FR26-x-slider15.JPG|
+FR26-x-slider16.JPG|
+FR26-x-slider17.JPG|
+Y-sliders_15.png|
+FR26-x-slider18.JPG|
+FR2-5-x-axis-22.jpg|
+FR26-x-slider19.JPG|
+</gallery>
+
+== Step 7/20 - Hotend (1 hour) ==
+
+=== Heater block ===
+
+[[File:FRM-heater-block.png|150px]] '''x1''' heater block
+[[File:FRM-nozzle.png|150px]] '''x1''' nozzle
+[[File:FRM-barrel.png|150px]] '''x1''' barrel
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_187.JPG|
+Mondrian3-0_188.JPG|
+Mondrian3-0_189.JPG|
+Mondrian3-0_190.JPG|
+Mondrian3-0_191.JPG|
+Mondrian3-0_192.JPG|
+</gallery>
+
+=== Heatsink ===
+
+[[File:FRM-hotend-heatsink.png|200px]] '''x1''' heatsink
+[[File:FRM-pneumatic-fitting-MA1203M5.png|100px]] '''x1''' pneumatic fitting
+[[File:FRM-PTFE-tube.png|250px]] '''x1''' PTFE tube (2-4 mm)
+[[File:FRM-screw_threads_x3.png|50px]] '''x1''' grub screw
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_193.JPG|
+Mondrian3-0_194.JPG|
+Mondrian3-0_195.JPG|
+Mondrian3-0_196.JPG|
+Mondrian3-0_197.JPG|
+Mondrian3-0_198.JPG|
+Mondrian3-0_199.JPG|
+Mondrian3-0_200.JPG|
+Mondrian3-0_201.JPG|
+</gallery>
+
+=== Thermistor ===
+
+[[File:FRM-thermistor.png|150px]] '''x1''' thermistor
+[[File:Mini-fit_fiche-femelle.jpg|150px]] '''x2''' female ferrule 2.54 mm 
+[[File:2-pin.png|150px]] '''x1''' 2-pin casing
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_202.JPG|
+Mondrian3-0_203.JPG|
+Mondrian3-0_204.JPG|
+Mondrian3-0_205.JPG|
+</gallery>
+
+[[File:FRM-PTFE-tube.png|250px]] '''x1''' PTFE tube (2-3 mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_206.JPG|
+Mondrian3-0_207.JPG|
+Mondrian3-0_208.JPG|
+</gallery>
+
+[[File:FRM-screw_threads_x3.png|50px]] '''x1''' grub screw
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_211.JPG| 
+Mondrian3-0_209.JPG|
+Mondrian3-0_210.JPG|
+</gallery>
+
+=== Cartridge heater ===
+
+[[File:FRM-cartridge-heater.png|250px]] '''x1''' cartridge heater
+[[File:FRM-screw_threads_x3.png|50px]] '''x1''' grub screw
+[[File:FRM-end-piece.png|150px]] '''x2''' cable terminal (1.5 mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_211.JPG|
+Mondrian3-0_212.JPG|
+Mondrian3-0_213.JPG|
+Hotend-26.jpg|
+Hotend-27.jpg|
+Hotend-28.jpg|
+</gallery>
+
+=== Fan ===
+
+[[File:Fan404010.png|150px]] '''x1''' fan
+[[File:FRM-ferule.png|80px]] '''x2''' ferrule (1mm)
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' heatshrink sleeve
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Hotend-29.jpg|
+Hotend-30.jpg|
+Hotend-31.jpg|
+Hotend-32.jpg|
+Hotend-33.jpg|
+Hotend-34.jpg|
+Hotend-35.jpg|
+Hotend-36.jpg|
+</gallery>
+
+[[File:FR2-5-fan-railings.png|150px]] '''x1''' fan-grill
+[[File:M3x8.jpg|150px]] '''x4''' M3x16
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Hotend-37.jpg|
+Hotend-38.jpg|
+FR26-hotend-01.JPG|
+FR26-hotend-02.JPG|
+</gallery>
+
+=== Hotend holder ===
+
+[[File:M22-hotend-holder.png|150px]] '''x1''' hotend holder
+[[File:M3x8.jpg|150px]] '''x4''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-hotend-holder-01.JPG|
+FR26-hotend-holder-02.JPG|
+FR26-hotend-holder-03.JPG|
+FR26-hotend-holder-04.JPG|
+FR26-hotend-holder-05.JPG|
+FR26-hotend-03.JPG|
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x2''' M3x25
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-hotend-holder-08.JPG|
+FR26-hotend-holder-09.JPG|
+</gallery>
+
+== Step 8/20 - XZ-axis (1 hour) ==
+
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-1.jpg|place the x-axis between the z-sliders...
+Xz-axis-2.jpg|... and fix them together with M4x8 and T-nuts
+</gallery>
+
+[[File:FR2-5-z-top-left.png|200px]] '''x1''' z-top left
+[[File:FR2-5-z-top-right.png|200px]] '''x1''' z-top right
+[[File:20x20_200mm.jpg|200px]] '''x1''' 200mm profile 
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-3.jpg|add M4x8 and T-nuts on the z-tops
+Xz-axis-4.jpg|position the z-tops over the z-axis profiles (be careful with the orientation)
+Xz-axis-5.jpg|check through the hole of the printed parts if the profiles touch the bottom part of the z-tops 
+Xz-axis-6.jpg|lock the z-tops
+Xz-axis-7.jpg|position a 200m profile between the z-tops
+Xz-axis-8.jpg|move the x-axis up against the z-tops...  
+</gallery>
+
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' T-nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-9.jpg|... and lock the 200mm aluminium profile
+Xz-axis-10.jpg|
+Xz-axis-11.jpg|make sure that the z-axis profiles are parallel amongst themselves by sliding the x-axis up and down (adjust the z-profiles if necessary by unlocking / relocking the 200mm profile between the z-tops)
+</gallery>
+
+[[File:FR2-5-handle.png|150px]] '''x1''' handle
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-12.jpg|
+</gallery>
+
+[[File:Flexible-coupling-1.png|150px]] '''x1''' flexible coupling 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-13.jpg|
+Xz-axis-14.jpg|position the flexible coupling over the motor shaft and lock it on the flat part of the shaft with grub screws... 
+Xz-axis-15.jpg|... so that the upper part of the flexible coupling is aligned with the upper part of the z-motor printed part
+</gallery>
+
+[[File:M5-nylon-nut.png|80px]] '''x2''' nylon nut
+[[File:230-235mm_threaded-rod.jpg|250px]] '''x1''' threaded rod
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-16.jpg|insert 2 nylon nuts in the z-sliders...
+Xz-axis-17.jpg|... and screw the threaded rod through them 
+Xz-axis-18.jpg|make sure that there is NO PLAY between the nylon nuts and the z-sliders once the threaded rod are screwed (otherwise adjust the position of the nylon nuts in the printed part)
+Xz-axis-19.jpg|screw until it touches the motor shaft in the flexible coupling
+</gallery>
+
+[[File:Flexible-coupling-1.png|150px]] '''x1''' flexible coupling  
+[[File:M5-nylon-nut.png|80px]] '''x2''' nylon nut
+[[File:230-235mm_threaded-rod.jpg|250px]] '''x1''' threaded rod
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-20.jpg|repeat the operations on the other side and turn the threaded rods until the z-sliders touch the z-tops 
+Xz-axis-21.jpg|lock the threaded rods in the flexible couplings thanks to the grubscrew to keep the z-sliders in the correct position (parallel)
+Xz-axis-22.jpg|
+Xz-axis-23.jpg|draw a parallel mark on both flexible couplings... 
+Xz-axis-24.jpg|... to keep a visual point of reference of the parellelism of the x-axis with the rest of the machine
+</gallery>
+
+== Step 9/20 - Bed (1 hour) ==
+
+[[File:M3x30_countersunk-head.jpg|150px]] '''x3''' M3x30 countersunk
+[[File:M3_nut.jpg|100px]] '''x3''' M3 nut
+[[File:Bed_springs_RS751455.jpg|150px]] '''x3''' spring
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-1.jpg|one side of the aluminium bed has countersunk holes...
+Bed-2.jpg|... the other one not... position the bed so that the countersunk holes are against the table
+Bed-3.jpg|remove the plastic from the film heater and stick the film heater on the aluminium bed like shown on the picture (crooked to make the wires pass to the right of the right hole)
+Bed-4.jpg|place the M3x30 countersunk in the holes
+Bed-5.jpg|add the M3 nuts
+Bed-6.jpg|add the springs
+Bed-7.jpg|
+</gallery>
+
+[[File:FR2-5-y-carriage.png|250px]] '''x1''' y-carriage
+[[File:Linear-bearing-1.png|100px]] '''x3''' linear bearing
+[[File:Zipties.jpg|150px]] '''x4''' zip-tie
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-8.jpg|
+Bed-9.jpg|
+</gallery>
+
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-10.jpg|
+</gallery>
+
+[[File:FRM-belt.png|200px]] '''x1''' 250mm belt
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-11.jpg|the bottom part of the belt must be aligned with the y-carriage corners and the belt middle must be aligned with both M3x8
+</gallery>
+
+[[File:FR2-5-y-belt-clamp.png|250px]] '''x1''' belt clamp
+[[File:M3_nut.jpg|100px]] '''x2''' M3 nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-12.jpg|
+Bed-13.jpg|screw the M3x8 in the belt clamp until the belt can't move anymore (the printed belt clamp distorts a bit)
+</gallery>
+
+[[File:FR2-5-bed-adjuster.png|250px]] '''x3''' bed adjuster
+[[File:M3_nut.jpg|100px]] '''x3''' M3 nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-14.jpg|
+Bed-15.jpg|push the M3 nuts completely in the bed adjusters
+Bed-16.jpg|if it's too tight you can help yourself with a M3x8 and a 2.5 hexagonal wrench
+Bed-17.jpg|
+Bed-18.jpg|position the y-carriage over the aluinium bed and fix it with the bed adjusters: screw until the M3x30 countersunk extremities are aligned with the upper part of the bed adjusters (tighten completely the M3 nuts against the aluminium bed)  
+</gallery>
+
+[[File:Smooth-rod-300mm.jpg|250px]] '''x2''' smooth rod
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-19.jpg|
+Bed-20.jpg|insert the smooth rods from the front side of the machine through the front rod-idler
+Bed-21.jpg|pass the smooth rods through the linear bearings fixed on the bed (bed side with 2 linear bearings on the right smooth rod)
+Bed-22.jpg|push the smooth rods through the rear rod-dlier 
+Bed-23.jpg|
+Bed-24.jpg|check if the bed slides well on the smooth rods
+Bed-25.jpg|if the bed doesn't slide well you might adjust the space between the front rod-idlers to make the smooth rods parellel 
+Bed-26.jpg|place one extremity of the belt over the aluminium profile (make sure that the belt is parellel with the y-axis)
+Bed-27.jpg|slide the y-motor part until the pulley teeth are aligned with the belt and lock it on the aluminium profile
+Bed-28.jpg|place the other extremity of the belt over the aluminium profile (make sure that the belt is parellel with the y-axis)
+Bed-29.jpg|slide the y-idler part until the bearings are aligned with the belt and lock it on the aluminium profile
+</gallery>
+
+[[File:Zipties.jpg|150px]] '''x5''' zip-tie
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-30.jpg|make a loop with one extremity of the belt and close it with 2 zip-ties
+Bed-31.jpg|do it again with the other extremity
+Bed-32.jpg|
+Bed-33.jpg|pass the belt over the pully...
+Bed-34.jpg|... and the bearings
+Bed-35.jpg|pass a zip-tie through both loops... (be careful with not twisting the belt!)
+Bed-36.jpg|... and tighten the zip-tie until the belt is taut
+</gallery>
+
+[[File:FRM-end-piece.png|150px]] '''x2''' cable terminal
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-37.jpg|
+Bed-38.jpg|strip the extremities of the film heater wires
+Bed-39.jpg|crimp firmly both cable terminals
+</gallery>
+
+[[File:Mini-fit_fiche-femelle.jpg|150px]] '''x2''' female ferrule (2.54mm)
+[[File:2-pin.png|150px]] '''x1''' 2-pin casing
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-40.jpg|shorten the sheath of the resistor
+Bed-41.jpg|strip the extremity of both resistor wires
+Bed-42.jpg|
+Bed-43.jpg|crimp firmly the ferrules on the wires
+Bed-44.jpg|
+Bed-45.jpg|push the ferrules completely in the 2-pin casing
+</gallery>
+
+== Step 10/20 - Endstops (30 min) ==
+
+=== X-endstop ===
+
+[[File:Micro-switch_with-lever.jpg|150px]] '''x1''' endstop
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' heatshrink sleeve
+[[File:FRM-ferule.png|80px]] '''x2''' ferrule
+
+<gallery perrow=3 widths= 400px heights= 300px>
+X-endstop-1.jpg|keep 35cm of a 2-pin wire with connector
+X-endstop-2.jpg|strip 3cm at each extremity
+X-endstop-3.jpg|add 2cm of heatshrink sleeve and a ferrule
+X-endstop-4.jpg|pass the wire through one endstop extremity...
+X-endstop-6.jpg|... and pass it back through the ferrule
+X-endstop-7.jpg|crimp firmly
+X-endstop-8.jpg|position the heatshrink sleeve over the crimped ferrule...
+X-endstop-10.jpg|... and heat it with a lighter
+X-endstop-11.jpg|do it again with the other wire
+X-endstop-12.jpg|position the endstop in the z-slider... (strip oriented downward)
+X-endstop-13.jpg|... and push completely
+</gallery>
+
+=== Y-endstop ===
+
+[[File:Micro-switch_with-lever.jpg|150px]] '''x1''' endstop
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' heatshrink sleeve
+[[File:FRM-ferule.png|80px]] '''x2''' ferrule
+[[File:FR2-5-y-endstop-holder.png|200px]] '''x1''' y-endstop holder
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-endstop-1.jpg|keep 25cm of a 2-pin wire with connector 
+X-endstop-11.jpg|extend the endstop like previously
+Y-endstop-3.jpg|pass the endstop through the endstop holder (strip opposed to the endstop holder hook)
+Y-endstop-4.jpg|push completely 
+Y-endstop-5.jpg|
+Y-endstop-6.jpg|remove the left smooth rod from the rear rod-idler to add the endstop holder
+Y-endstop-7.jpg|push back the smooth rod through the rear rod-idler
+</gallery>
+
+=== Z-endstop ===
+
+[[File:Micro-switch_with-lever.jpg|150px]] '''x1''' endstop
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' heatshrink sleeve
+[[File:FRM-ferule.png|80px]] '''x2''' ferrule
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-endstop-1.jpg|keep 15cm of a 2-pin wire with connector 
+FR2-5-blower-3.jpg|(save the other part of the wires to extend the blower in the next step)
+X-endstop-11.jpg|extend the enstop like previously
+Z-endstop-3.jpg|position the endstop in the z-motor...
+Z-endstop-4.jpg|... and push completely
+</gallery>
+
+== Step 11/20 - Blower (15 min) ==
+
+[[File:Fan404010.png|200px]] '''x1''' blower
+[[File:FRM-ferule.png|80px]] '''x2''' ferrule
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' heatshrink sleeve
+[[File:FRM-end-piece.png|100px]] '''x2''' cable terminal (1mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Blower-1.jpg|cut the connector of the blower...
+FR2-5-blower-2.jpg|... and strip the extremities
+FR2-5-blower-3.jpg|take wires you've saved from the z-endstop...
+FR2-5-blower-4.jpg|... and strip the extremities
+FR2-5-blower-5.jpg|
+FR2-5-blower-6.jpg|extend the blower wires with 2 ferrules
+FR2-5-blower-7.jpg|crimp firmly
+FR2-5-blower-8.jpg|cover with heatshrink sleeve...
+FR2-5-blower-9.jpg|... and heat them with a lighter
+FR2-5-blower-10.jpg|crimp firmly both cable terminals on the extremities
+FR2-5-blower-11.jpg|notice the arrow on the blower
+FR2-5-blower-12.jpg|orient the blower over the x-slider: blades oriented downward and the arrow toward the inside of the x-slider
+FR2-5-blower-13.jpg|push completely the blower in the x-slider
+</gallery>
+
+== Step 12/20 - Extruder (45 min) ==
+
+[[File:M3-0-extruder-corps.png|150px]] '''x1''' extruder 1
+[[File:M3-0-extruder-levier.png|150px]] '''x1''' extrudeur 2
+[[File:M3-0-extruder-capot1.png|130px]] '''x1''' extrudeur 3
+[[File:M3x16.jpg|150px]] '''x1''' M3x10
+[[File:603zz.png|100px]] '''x1''' 603zz bearing
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder03.JPG|
+FR26-extruder04.JPG|
+FR26-extruder05.JPG|
+FR26-extruder06.JPG|
+FR26-extruder07.JPG|
+</gallery>
+
+[[File:FRM-pneumatic-fitting-MA1203M5.png|100px]] '''x1''' pneumatic fitting
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder09.JPG|
+FR26-extruder10.JPG|
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x1''' M3x25
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder11.JPG|
+FR26-extruder12.JPG|
+FR26-extruder13.JPG|
+</gallery>
+
+[[File:Bed_springs_RS751455.jpg |150px]] '''x1''' spring
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder15.JPG|
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x3''' M3x25
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder16.JPG|
+FR26-extruder17.JPG|
+</gallery>
+
+[[File:Nema14.jpg|250px]] '''x1''' nema 17
+[[File:FRM-insert.png|100px]] '''x1''' insert (+ grub screw)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder19.JPG|
+FR26-extruder20.JPG|
+FR26-extruder22.JPG|
+FR26-extruder28.JPG|
+FR26-extruder23.JPG|
+FR26-extruder25.JPG|
+FR26-extruder26.JPG|
+</gallery>
+
+== Step 13/20 - Electronic board (15 min) ==
+
+=== Potentiometers adjustment ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Potentiometers_FoldaRap2-5_1.jpg|
+Potentiometers_FoldaRap2-5_2.jpg|
+Potentiometers_FoldaRap2-5_3.jpg|
+Potentiometers_FoldaRap2-5_4.jpg|turn the potentiometers COUNTERCLOCKWISE and SLOWLY to position them like on the drawing
+</gallery>
+
+=== Electronic board fixing ===
+
+[[File:FR2-5-board-mount-minitronics.png|250px]] '''x2''' board mount
+[[File:M3x8.jpg|100px]] '''x2''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-minitronics-1.jpg|
+FR2-5-minitronics-2.jpg|position the board mounts the same side as the USB port
+FR2-5-minitronics-3.jpg|fix the electronic board on the board mounts with M3x8
+</gallery>
+
+[[File:M3x8.jpg|100px]] '''x2''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-minitronics-4.jpg|place the electronic board in the machine under the power supply
+FR2-5-minitronics-5.jpg|USB port oriented outward
+FR2-5-minitronics-6.jpg|screw the board mounts on the underplate (from underneath)
+FR2-5-minitronics-7.jpg|
+</gallery>
+
+== Step 14/20 - Wiring (45 min) ==
+
+=== E-motor ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+141-e-motor-1.jpg|
+141-e-motor-2.jpg|plug long wires (70cm) + connector to the extruder motor
+</gallery>
+
+=== X-motor ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+141-x-motor-1.jpg|
+141-x-motor-2.jpg|plug long wires (70cm) + connector to the x-motor
+</gallery>
+
+=== Y-motor ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+141-y-motor-1.jpg|
+141-y-motor-2.jpg|plug short wires (30cm) + connector to the y-motor
+</gallery>
+
+=== Z-motors ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+141-z-motor-1.jpg|
+141-z-motor-2.jpg|plug short wires (30cm) + connector to the z-motors
+</gallery>
+
+=== Electronic board ===
+
+<gallery perrow=3 widths= 800px heights= 600px>
+142-Minitronics_v1-1_wiring-1.jpg|connect the wires according to the drawing (be careful with the wires colour) and pay attention to the following points:
+</gallery>
+
+<gallery perrow=3 widths= 400px heights= 300px>
+142-Minitronics_v1-1_wiring-6.jpg|... every hotend cable must pass OVER the x-axis aluminium profile and join themselves on the hotend left side
+142-Minitronics_v1-1_wiring-4.jpg|... every cable mus pass through the rectangle made up from: the upper and the bottom aluminium profiles AND the z-axis and the front feet 
+142-Minitronics_v1-1_wiring-5.jpg|
+142-Minitronics_v1-1_wiring-3.jpg|
+142-Minitronics_v1-1_wiring-2.jpg|... the cables must be flat enough so that they don't disturb the bed movements
+</gallery>
+
+== Step 15/20 - Printing surface (30 min) ==
+
+=== Kapton (option 1) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-kapton-1.jpg|the plastic doesn't stick on aluminium: cover the aluminium bed with Kapton
+FR2-5-kapton-2.jpg|make sure that there is no air bubbles between the Kapton and the bed
+FR2-5-x-positioning.jpg|bring the hotend in the middle of the x-axis
+FR2-5-y-positioning.jpg|bring the bed in the middle of the y-axis
+FR2-5-z-positioning.jpg|bring the x-axis down by turning manually counterclockwise the flexible couplings (around 10 times)
+</gallery>
+
+=== PrintBite (option 2) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-bed01.JPG|remove the adhesive film from the PrintBite surface...
+FR26-bed02.JPG|... and stick it on the aluminium bed
+</gallery>
+
+== Step 16/20 - Driver (15 min) ==
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Ftdi-chip-1.jpg|download the adapted driver on: http://www.ftdichip.com/Drivers/VCP.htm
+Ftdi-chip-2.jpg|
+Ftdi-chip-3.jpg|instal the driver
+Ftdi-chip-4.jpg|connect the 3D-printer to your computer
+Ftdi-chip-5.jpg|note the USB port COM number
+</gallery>
+
+== Step 17/20 - Firmware (15 min) ==
+
+<gallery perrow=3 widths= 400px heights= 300px>
+0-github-FoldaRap-2-X-1.jpg|download the FoldaRap file on: https://github.com/OpenEdge/FoldaRap2.6
+0-github-FoldaRap-2-X-2.jpg|extract the files
+RepRapWorld_software_downloads.jpg|download Arduino 1.6.3 on: http://reprapworld.com/?software
+Arduino-1-0-4.jpg|open Arduino 1.6.3
+Arduino-1.jpg|open the .ino file: FoldaRap > Firmware > Marlin_FoldaRap2_6_Minitronics > Marlin_FoldaRap2_6_Minitronics.ino
+Arduino-4-FR2-5.jpg|select the electronic board type > Ministronics
+Arduino-5-FR2-5.jpg|select the port COM number
+Arduino-6-FR2-5.jpg|transfer the firmware on the electronic board
+</gallery>
+
+== Step 18/20 - Software (35 min) ==
+
+=== User interface ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Download-pronterface-1.jpg|download Printrun 03Feb2015 on: http://koti.kapsi.fi/~kliment/printrun/
+Download-pronterface-2.jpg|extract the files and open Pronterface
+Download-pronterface-3.jpg|here is a short tutorial on Pronterface: http://www.plasticscribbler.com/tutorial/getting-started/item/21-getting-started-with-pronterface#.VZZMAUaVM9p
+FR-options-pronterface-1.jpg|open the otpions panel
+FR-options-pronterface-2.jpg|enter the bed size: 140x140x140
+FR-options-pronterface-3.jpg|tick the box "display temperature gauges"
+FR-pronterface-1.jpg|close the Pronterface window and restart the software; connect the 3D-printer to the correct port COM number (@115200 baudrate) 
+</gallery>
+
+=== Testing ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-connection-1.jpg|connect the FoldaRap
+FR2-5-connection-2.jpg|switch on
+</gallery>
+
+==== X testing ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-3.jpg|test the x-motor movement: (+)10X moves the hotend of 10mm to the right (the hotend moves away from the x-endstop) 
+FR-pronterface-3x.jpg|(-)10X moves the hotend of 10mm to the left (the hotend moves closer to the x-endstop) 
+</gallery>
+
+If the motor rotation is reversed go the the "readjustments" paragraph...
+
+==== Y testing ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-4.jpg|test the y-motor movement: (+)10Y moves the bed of 10mm to the front (the bed moves away from the y-endstop) 
+FR-pronterface-4y.jpg|(-)10Y moves the bed of 10mm to the back (the bed moves closer to the y-endstop) 
+</gallery>
+
+If the motor rotation is reversed go the the "readjustments" paragraph...
+
+==== Z testing ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-5.jpg|test the z-motor movement: (+)1Z moves the hotend of 1mm to the top (the hotend moves away from the z-endstop) 
+FR-pronterface-5z.jpg|(-)1Z moves the hotend of 1mm to the bottom (the hotend moves closer to the z-endstop) 
+</gallery>
+
+If the motor rotation is reversed go the the "readjustments" paragraph...
+
+==== Hotend testing and adjustment ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-6.jpg|set the hotend temperature to 230°C
+FR-pronterface-6a.jpg|remove the hotend from the x-axis (be careful: it's hot! use gloves): as the metal parts distort because of the heat it's necessary to screw tighter the nozzle in the heater block to make the junction with the barrel airtight
+FR-pronterface-6b.jpg|use 2 pair pliers to do that: 1 pair to hold the heater block and 1 pair to screw the nozzle
+FR-pronterface-6c.jpg|replace the hotend on the x-axis
+</gallery>
+
+==== Extruder testing ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-7.jpg|while the hotend is hot push the extrude botton with 10mm (if the hotend temperature is < 150°C the printer will protect itself and won't extrude) 
+FR-pronterface-8.jpg|the e-motor turns clockwise
+FR-pronterface-9.jpg|stop heating up the hotend
+</gallery>
+
+If the motor rotation is reversed go the the "readjustments" paragraph...
+
+==== Bed testing ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-10.jpg|set the bed temperature to 65°C
+FR-pronterface-11.jpg|stop heating up the bed
+</gallery>
+
+=== Readjustments ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Arduino-7-FR2-5.jpg|if the motors rotation is reversed then disconnect the 3D-printer from Pronterface and re-open the firmware in Arduino 1.6.3 >> Configuration.h >> "Mechanical Settings" paragraph
+Arduino-8-FR2-5.jpg|define INVERT_?_DIR false // write "true" instead of "false" (or the contrary) for the axis which need to be reversed and transfer the new version of the firmware on your electronic board
+FR2-5-wiring-check.jpg|test again the motors rotation
+</gallery>
+
+== Step 19/20 - Bed calibration (20 min) ==
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-positioning-1.jpg|thanks to the Pronterface console move the nozzle over the middle of the bed...
+Z-positioning-2.jpg|... and move it down until the nozzle touches the bed without putting pressure on it 
+Z-positioning-3.jpg|screw the M3x30 contersunk in the z-slider... 
+Z-positioning-4.jpg|... until it touches the z-endstop 
+Z-positioning-5.jpg|thanks to the Pronterface console move the nozzle up (+)3Z...
+Z-positioning-9.jpg|... and bring the nozzle over the first M3x30 countersunk 
+Z-positioning-6.jpg|bring the nozzle to its Z origin (HOME Z)
+Z-positioning-11.jpg|IF the nozzle doesn't touch the bed...
+Z-positioning-12.jpg|... turn the bed adjuster clockwise... 
+Z-positioning-13.jpg|... until the nozzle touches the bed without putting pressure on it 
+Z-positioning-14.jpg|IF the nozzle puts pressure on the bed... 
+Z-positioning-15.jpg|... turn the bed adjuster counterclockwise... 
+Z-positioning-13.jpg|... until the nozzle touches the bed without putting pressure on it
+Z-positioning-5.jpg|thanks to the Pronterface console move the nozzle up (+)3Z...
+Z-positioning-18.jpg|... and bring the nozzle over the second M3x30 countersunk 
+Z-positioning-6.jpg|bring the nozzle to its Z origin (HOME Z)
+Z-positioning-20.jpg|adjust the space between the nozzle and the bed with the bed adjuster...
+Z-positioning-21.jpg|... until the nozzle touches the bed without putting pressure on it 
+Z-positioning-5.jpg|thanks to the Pronterface console move the nozzle up (+)3Z...
+Z-positioning-23.jpg|... and bring the nozzle over the third M3x30 countersunk 
+Z-positioning-6.jpg|bring the nozzle to its Z origin (HOME Z)
+Z-positioning-25.jpg|adjust the space between the nozzle and the bed with the bed adjuster...
+Z-positioning-26.jpg|... until the nozzle touches the bed without putting pressure on it 
+Z-positioning-5.jpg|thanks to the Pronterface console move the nozzle up (+)3Z
+</gallery>
+
+== Step 20/20 - Finishing touches (30 min) ==
+
+=== Spiral sheath ===
+
+Once your are sure that every part of the 3D-printer is adjusted you can bring the finishing touches:
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Spiral-sheath-1.jpg|bring order to the cables path...
+Spiral-sheath-2.jpg|... by organising  them with the spiral sheath...
+Spiral-sheath-3.jpg|... and zip-ties fixed on the underplate
+</gallery>
+
+=== Hinges-blocks ===
+
+[[File:FR2-5-hinge-block-left.png|250px]] '''x1''' hinge block left
+[[File:FR2-5-hinge-block-right.png|250px]] '''x1''' hinge block right
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8
+[[File:T-nut.jpg|80px]] '''x2''' T-nut
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-stop-1.jpg|
+Z-stop-2.jpg|screw the hinges-blocks on the aluminium profile... 
+Z-stop-3.jpg|... so that you can find back the correct position of the z-axis after folding / unforlding your FoldaRap  
+</gallery>
+
+=== Spool holder ===
+
+[[File:FR2-5-spool-holder.png|250px]] '''x1''' spool-holder
+[[File:M4x8_round-head.jpg|100px]] '''x1''' M4x8
+[[File:T-nut.jpg|80px]] '''x1''' T-nut 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Spool-holder-1.jpg|fix the spool holder over the left rear foot (the same side as the extruder)
+</gallery>
+
+== 1st printing ==
+
+=== Modelling ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+1st-printing-1.jpg|draw a 40x40x5mm parallelepipoid on any computer aided design (CAD) software: Blender, 3D Slash, SketchUp, etc.
+1st-printing-2.jpg|export the parallelepipoid as an .stl file (and under the CAD software extension) 
+</gallery>
+
+=== Netfabb Basic ===
+
+Check the quality of your .stl file on Netfabb Basic: you might "repair" or re-arrange your .stl file on Netfabb  
+
+<gallery perrow=3 widths= 400px heights= 300px>
+1st-printing-3.jpg|download and install Netfabb Basic on: http://www.netfabb.com/downloadcenter.php?basic=1
+1st-printing-4.jpg|open your .stl file in Netfabb Basic: if the file is ok every face appears in green and the software gives you the volume value in the right panel (you can also check the dimensions of your model)
+1st-printing-5.jpg|if the .stl file is wrong: a warning sign appears and the software doesn't give you the volume value 
+1st-printing-6.jpg|to repair the .stl file: click on the red cross button (REPAIR)
+1st-printing-7.jpg|select the automatic repair
+1st-printing-8.jpg|apply repair and remove old part
+1st-printing-9.jpg|don't forget to save the new version of your file: Part > Export part > as STL
+1st-printing-10.jpg|if you want to know more about the Netfabb Basic functions download the tutorials on: http://www.netfabb.com/tutorials.php
+</gallery>
+
+If the automatic repair doesn't wotk: use the red cross button to identify the origin of the problem and re-open your file under the CAD software extension to correct the problem manually (don't forget to re-export the model as a .stl file)
+
+=== Slic3r ===
+
+Define the printing parameters of your model in Slic3r
+
+<gallery perrow=3 widths= 400px heights= 300px>
+1st-printing-11.jpg|download Slic3r on: http://slic3r.org/download
+1st-printing-12.jpg|extract the files and execute slic3r.exe
+1st-printing-13.jpg|the Slic3r window opens without any installation
+1st-printing-14.jpg|change the user mode: File > Preferences > Mode > Expert (then stop and restart Slic3r to integrate the changes)
+1st-printing-15.jpg|load the config adapted for the FoldaRap (from the FoldaRap-master file from GitHub): File > Load Config... > FoldaRap-master > software > config.ini (choose "05nozzle" if the nozzle diameter is of 0.5mm)
+1st-printing-16.jpg|check if the configuration is well downloaded
+1st-printing-17.jpg|open the .stl file in Slic3r: Add... > File.stl
+1st-printing-18.jpg|
+1st-printing-19.jpg|export the G-code containing every settings about: Print / Filament / Printer
+1st-printing-20.jpg|have a look on the Slic3r manual if you want to know more about Slic3r: http://manual.slic3r.org/
+</gallery>
+
+=== Pronterface ===
+
+Drive your 3D-printer with Pronterface 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-11.jpg|the window Pronterface is probably still open and your printer still connected... if no: start again Pronterface and connect the machine on the correct port COM number @ 115200 baudrate
+FR-pronterface-10.jpg|set the bed temperature to 65°C... 
+1st-printing-21-190.jpg|... and the hotend temperature to 195°C 
+1st-printing-22.jpg|once the hotend temperature is reached load the filament in the machine
+1st-printing-23.jpg|pass the filament through a cube of foam (if you have one...): it acts like a filter and protects the nozzle against dust
+1st-printing-24.jpg|position the spool on the spool holder
+FR26-extruder30.JPG|pass the filament through the extruder... 
+FR26-extruder31.JPG|... between the pulley and the bearing... 
+1st-printing-27.jpg|... then push manually until you see the melted plastic passing through the nozzle (use the brucelle pliers to remove the melted plastic)
+1st-printing-28.jpg|load the G-code on Pronterface... 
+1st-printing-30.jpg|... and print: the hotend and the bed will search automaticcaly the "0" position before starting to print
+Mondrian-2-2_340.jpg|check the printing quality: if the nozzle is too high over the bed the filament won't stick on the Kapton (the filament draws small "waves")  
+Mondrian-2-2_341.jpg|if the nozzle is too low the filament looks thick or even doesn't extrude
+Mondrian-2-2_342.jpg|if you notice one situation or the other adjust the bed level with the bed adjusters until the filament looks like on the picture
+Mondrian-2-2_345.jpg|when your test parallelepipoid is finished wait the bed temperature to reach 40°C before removing the object (otherwise you can distort it)
+1st-printing-31.jpg|check the object dimensions precision with a calliper (+/- 0.05mm)...
+1st-printing-32.jpg|
+1st-printing-33.jpg|... and the object angles precision with a ruler and a set square (if the precision is not satisfying you might have to adjust the geometry of your machine: parallelism and perpendicularity of the aluminium profiles and/or smooth rods and/or lasercut parts)     
+</gallery>
+
+Your FoldaRap is now ready. Have a lot of fun with your projects !

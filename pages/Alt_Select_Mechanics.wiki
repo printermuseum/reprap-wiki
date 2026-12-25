@@ -1,0 +1,39 @@
+{{Languages}}
+{{Alt Build Documentation Header}}
+*Explanation of Straps vs Raps
+==Rep Raps==
+<table style='width:100%;text-align:center;'>
+<tr><th>Pic</th><th>Name</th><th>Author</th><th>License</th><th>% RepRap-able</th><th>Comment</th><th>Purchase Kit</th><th>Est. Material Cost</th></tr>
+<tr><td></td><td>[[Mechanical_construction|Mendel]]</td><td> - </td><td>GPL?</td><td>%</td><td></td><td></td><td>~$</td></tr>
+<tr><td></td><td>[[Huxley]]</td><td> - </td><td>GPL?</td><td>%</td><td>A "Mini-Mendel"</td><td></td><td>~$</td></tr>
+<tr><td></td><td>Darwin</td><td> - </td><td>GPL?</td><td>%</td><td>The Original, Here for legacy</td><td></td><td>~$</td></tr>
+</table>
+
+==Rep Straps==
+<table style='width:100%;text-align:center;'>
+<tr><th>Pic</th><th>Name</th><th>Author</th><th>License</th><th>Modeled After</th><th>Base Material</th><th>Targeted Manf Method</th><th>% RepRap-able</th><th>Comment</th><th>Purchase Kit</th><th>Est. Material Cost</th></tr>
+<tr><td></td><td>[[Adesina_-_A_Wooden_Mendel_RepStrap|Adesina]]</td><td>Nudel</td><td>GPL 2.0</td><td>Mendel</td><td>Wood</td><td>Basic Woodshop Tools</td><td>0%</td><td></td><td></td><td>~$1000</td></tr>
+<tr><td></td><td>[[BitsFromBytesRepRap]]</td><td>BitsFromBytes</td><td></td><td>Darwin?Box</td><td>Acrylic?</td><td>LaserCut</td><td>0%</td><td>RepMan?</td><td>£795.00</td><td></td></tr>
+<tr><td></td><td>[[Bonsai_RepStrap|Bonsai]]</td><td>Sci</td><td>GPL</td><td>Mendel</td><td>Plastic</td><td></td><td>0%</td><td>Repeatable Folding-frame concept</td><td></td><td></td></tr>
+<tr><td></td><td>[[Isaac]]</td><td>Todd Fleming, Brett Fleming</td><td>GPL3</td><td>Mendel</td><td>Metal</td><td>CNC</td><td>0%</td><td>A CNCed RepStrap</td><td>[http://www.flemingcnc.com/sales.html $240]</td><td></td></tr>
+<tr><td></td><td>[[MegaMendel]]</td><td>Gert Joergensen</td><td>GPL</td><td>Mendel</td><td>MDF</td><td></td><td>0%</td><td>Giant version of Mendel</td><td></td><td></td></tr>
+<tr><td></td><td>[[Metal_Mendel]]</td><td>Swighton</td><td>GPL</td><td>Mendel</td><td>Metal</td><td></td><td>0%</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>[[PonokoRepRap]]</td><td>VikOlliver</td><td>GPL</td><td>Darwin</td><td>Acrylic</td><td>Laser Cut</td><td>0%</td><td>Specialized to avoid Routing</td><td></td><td></td></tr>
+<tr><td></td><td>[[Prusa_Mendel]]</td><td>Prusajr</td><td>GPL</td><td>Mendel</td><td>PLA</td><td></td><td>?%</td><td>A simpler Mendel remix.Uses bushings instead of regular bearings</td><td></td><td></td></tr>
+<tr><td></td><td>[[Trystan's_Wooden_Mendel]]</td><td>Trystan</td><td></td><td>Mendel</td><td>Wood</td><td></td><td>0%</td><td>Good Plans?</td><td></td><td></td></tr>
+<tr><td></td><td>[[WolfStrap-English|Wolfstrap]]</td><td>Stoffel15</td><td>GPL</td><td>Unique?Box?hmm</td><td>Wood</td><td>Awesome tools</td><td>0%</td><td>Popular wood blah</td><td></td><td></td></tr>
+</table>
+
+For general discussion on how to objectively measure "% RepRap-able", see
+[[Development Pathway#objectively measuring more or less self-replicating]].
+
+==Stuff to sort==
+[[Builders/LaserCut RepStraps]] < Split it up
+
+[[RepStraps]]
+
+[[Development:McWire_Successor]]
+
+[[RepOlaRap]]
+
+[[Category:RepRap machines]]

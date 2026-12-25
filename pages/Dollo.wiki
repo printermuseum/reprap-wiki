@@ -1,0 +1,47 @@
+{{Languages}}
+{{Development
+|name = Dollo
+|status = working
+|image = Dollofeatured_(1).jpg
+|description = Dollo is trying to make 3D printers scale on their own
+|license = [[GPL]]
+|author = Benjamin and Ben Engel
+|reprap = Dollo
+|url = https://github.com/benbeezy/Dollo
+}}
+
+<gallery widths=200px perrow=6>
+image:Dollo_Rendering.jpeg | Rendered in Blender from the 3D printable .stl files
+image:Dollo6.jpg
+image:Dollo1.jpg
+image:Dollo7.jpg
+image:Dollo2.jpg
+image:Dollofeatured_(1).jpg
+</gallery>
+
+== Kickstarter ==
+https://www.kickstarter.com/projects/917928346/dollo-3d-a-3d-printer-that-prints-more-3d-printers?ref=user_menu
+
+==Download ==
+You can get all of the files, including parts list, firmware (for multiple different boards), and all of the .stl files and .scad files. So you can see free to change the files in any way or shape that you want to (we want you do to make it your own!)
+
+[[https://github.com/benbeezy/Dollo | Github]]
+
+==Goals==
+
+Goals for Dollo are:<ref>
+[https://github.com/benbeezy/Dollo "Dollo on github"].
+</ref>
+# Make a 3D printer that can make [[Development_Pathway#more_self-replicating| as many of its own parts as possible]]
+# Have it so [[scaling | the machine can scale]] with little to no throwing away of old parts
+# Make it [[RepRap Breeder | easy to assemble]]
+# Use no more than a single 1KG spool of plastic to make.
+# Make it as low cost as possible.
+# use [[acquisition of parts | parts that are easy to find]].
+# make it durable (since it can print its own parts this isn't super high priority)
+# hope people stop asking "what if you could 3D print a 3D printer" because of course you can and its not that unique of an idea
+
+==Other sites info on Dollo==
+
+[[http://dollo3d.com | Dollo3d.com]]
+[[https://3dprint.com/63229/dollo-3d-printer-prints-itself | 3Dprint.com]]

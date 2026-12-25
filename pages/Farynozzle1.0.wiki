@@ -1,0 +1,63 @@
+{{Languages|Farynozzle1.0}}
+
+{{Development
+|image = Farynozzle-1.0.jpg
+|status = Working
+|name = Farynozzle-1.0
+|description = Open source hot end
+|license =  Creative Commons By-SA 3.0 Unported
+|author = CADesigns
+|reprap = LulzBot/Budaschnozzle
+|categories = [[:Category:Extruders|Extruders]][[Category:Extruders]], [[:Category:Hot End|Hot End]][[Category:Hot End]]
+|url = [https://github.com/CADesigns/FaryNozzle-1.0 Farynozzle]
+|cadModel = [https://github.com/CADesigns/FaryNozzle-1.0 Farynozzle]
+}}
+
+
+== Description ==
+The Farynozzle hot end is a [[LulzBot/Budaschnozzle | Budaschnozzle]] based hot end, consisting of several pieces in various matherials detailed below. This hotend can work continuously for tenths of hours at up to 250ºC. It is very reliable and have been tested for printing with ABS and PLA.
+
+== Specs ==
+
+=== Heater ===
+By default, the Farynozzle comes with a Vishay RWM06226R80JA15E1 (6.8ohm) -> ~21W @12V.
+It has also been tested with a 40W heat cartridge succesfully.
+
+=== Thermistor ===
+The default thermistor used in the Farynozzle is a Honeywell 135-104LAG-J01. It is a 100k thermistor compatible with most firmwares. Can operate up to 300ºC with a 10% tolerance.
+
+=== Parts ===
+[[File: Farynozzle_vertical.jpg|140px|right]]
+From up to down:
+* Printable mount
+* Wooden laser cut mount
+* PTFE liner
+* Hexagonal spacers
+* Aluminium heatsink
+* PEEK isolator
+* Steel mount
+* Wood mount
+* Screws
+* Aluminum thread
+* Aluminum resistor block
+* Nozzle
+
+=== Planes ===
+The planes are freely available on github [https://github.com/CADesigns/FaryNozzle-1.0 here]
+
+== Where to buy? ==
+
+[http://farynozzle.com Farynozzles] are produced in Zaragoza (Spain) in small amounts. Buy it in [http://farynozzle.com/shop Farynozzle.com]
+
+
+[[File:Farynozzle_parts_1.jpg|130px]]
+[[File:Farynozzle_parts_2.jpg|130px]]
+[[File:Farynozzle_parts_3.jpg|130px]]
+[[File:Farynozzle_parts_4.jpg|130px]]
+[[File:Farynozzle_parts_5.jpg|130px]]
+[[File:Farynozzle_parts_6.jpg|130px]]
+[[File:Farynozzle_parts_7.jpg|130px]]
+
+== Printing with FaryNozzle1.0 (video) ==
+
+<videoflash type="youtube">2QbR87NMY5I</videoflash>

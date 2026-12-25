@@ -1,0 +1,34 @@
+{{Languages|Coloring filament}}
+
+== Coloring Filament ==
+
+The general idea of this project is that you can color the (natural or white) filament in every color you want. Without having to buy different filaments. (One filament fits all) 
+
+=== Coloring filament before the extruder ===
+
+The most simple way to do this is by coloring the filament, which is put into your extruder. The most easy way to do this is by coloring the filament using a permanent marker. 
+
+==== Cartridge ====
+
+After Nicholas C. Lewis launched the [http://www.kickstarter.com/projects/1908026860/inkshield-an-open-source-inkjet-shield-for-arduino inkshield project], for controling a cartridge by an Arduino. The opportunities to make a multi color filament colorizer were amazing.
+
+==== Marker ====
+[[File:filament_colorizer_lemio_objects.jpg|200px|thumb|right|Objects printed using Lemio´s filament colorizer]]
+[[File:filament_colorizer_lemio.jpg|200px|thumb|left|Lemio´s filament colorizer]]
+[[File:filament_colorizer_lemio_cu.jpg|200px|thumb|left|Lemio´s filament colorizer]]
+
+Great results can also be achieved by using a permanent marker
+
+List of working markers (tested on 1.75mm PLA, used to print objects):
+
+* Staples permanent marker (blue, red)
+* Pentel pen permanent marker (green)
+
+List of colorizers on thingiverse:
+* [http://www.thingiverse.com/thing:11742 Filament Colorizer - Marker Holder]
+* [http://www.thingiverse.com/thing:12289 Lemio´s filament colorizer]
+
+=== Coloring filament after extruding ===
+This is a more difficult way to color the object.
+
+[[Category:Color 3D printing]]

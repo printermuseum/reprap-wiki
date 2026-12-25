@@ -1,0 +1,23 @@
+{{Development
+|image = DremelMillingToolhead.jpg
+|status = Experimental
+|description = A Demel Flex Shaft holder for RepMan.
+|author = MarcusWolschon
+|reprap = RepMan
+|categories = [[:Category:MillingToolheads|MillingToolheads]] [[Category:MillingToolheads]]
+|url = [http://www.thingiverse.com/thing:1703 thing #1703]
+}}
+
+== description ==
+
+This [[Dremel Holder]] is a milling toolhead based on the Dremel flex-shaft for the [[RepMan]] develped by [[User:Marcus Wolschon|Marcus Wolschon]].<br/>
+There are [[:Category:MillingToolheads|other milling toolheads]] for different mills and cartesian bots. e.g. [[Flex Shaft milling-toolhead]].
+
+== development ==
+
+Developed for the RepMan, Marcus posted a [http://www.bitsfrombytes.com/wiki/index.php?title=User:MarcusWolschon/Challenges design challenge] to convert this reliably working toolhead to the RepRap [[Mendel]].<br/>
+He discontinued that challenge when Bogdan Kecman posted his [[FlexShaftHolder]] on [http://www.thingiverse.com/thing:1832 Thingiverse] after a [http://www.bitsfrombytes.com/fora/user/index.php?topic=517.45 discussion in the BitsFromBytes forum].<br/>
+It is still to be converted to the limited space of the RepRap Mendel or the different toolhead-mount of the Darwin.
+== design files ==
+
+* [http://www.thingiverse.com/thing:1703 stl-files of Thing 1703 on Thingiverse]

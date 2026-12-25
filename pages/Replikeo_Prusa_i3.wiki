@@ -1,0 +1,694 @@
+{{Languages}}
+
+{{Development
+|name = Replikeo Prusa i3
+|status = working
+|image = replikeo_prusa_i3_dual_extruder.jpg
+|description = Prusa i3 based on eMotionTech Prusa i3 Rework and RepRap Pro Ormerod 2
+|license = [[GPL]]
+|author = Replikeo
+|reprap = Prusa i3
+|categories = [[Category:Prusa Mendel| ]]
+|url = [http://www.replikeo.com www.replikeo.com]
+[https://github.com/replikeo Github]
+}}
+
+== Required tools ==
+
+{| class="wikitable" style="background-color:#ffffff; text-align:center"
+|-
+| [[File:tools allen_keys.jpg|200px]]
+| [[File:tools electrical screwdriver.jpg|200px]]
+| [[File:tools screwdriver.jpg]]
+| [[File:tools adjustable wrench.jpg|200px]]
+| [[File:tools tweezers.jpg|200px]]
+|-
+! Allen keys (1.5mm, 2mm, 2.5mm, 4mm)
+! Electrical screwdriver (Slot)
+! Screwdriver (Phillips)
+! Adjustable wrench (x2) or M5 wrench
+! Tweezers
+|-
+| [[File:tools ruler.jpg|200px]]
+| [[File:tools needle nosed pliers.jpg|200px]]
+| [[File:tools scissors.jpg|200px]]
+| [[File:tools drill bit.jpg|200px]]
+| [[File:tools drill.jpg|200px]]
+|-
+! Ruler
+! Needle-nosed pliers
+! Scissors
+! 2mm, 3mm, 4mm drill bit
+! Drill or hand drill
+|-
+| [[File:tools pencil sharpener.jpg|200px]]
+| [[File:tools multimeter.jpg|200px]]
+| [[File:tools lighter.jpg|200px]]
+| [[File:tools file.jpg|200px]]
+| [[File:tools utility knife.jpg|200px]]
+|-
+! Pencil sharpener
+! Multimeter
+! Lighter
+! File
+! Utility knife
+|}
+
+== Y-axis Assembly ==
+
+{| class="wikitable"
+!colspan=2| Heated bed mount
+|-
+| [[File:replikeo_prusa_i3_heatbed_mount_0.jpg|400px]]
+| 
+* Heated bed mount
+* Y-belt-holder
+* 3x Linear bearing LM8UU
+* 2x M3x14 mm screw
+* 2x Ø3 mm washer
+* 2x M3 nut
+* 3x zip-ties
+|-
+| [[File:replikeo_prusa_i3_heatbed_mount_1.jpg|400px]]
+| Bottom
+|-
+| [[File:replikeo_prusa_i3_heatbed_mount_2.jpg|400px]]
+| Top
+|}
+
+{| class="wikitable"
+!colspan=2| Transverse parts
+|-
+| [[File:replikeo_prusa_i3_transversal_part.jpg|400px]]
+| 
+*4x Y Corner
+*Y Idler
+*Y Motor
+*1x Ball bearing 608
+*4x Threaded rod M10x210 mm
+*22x M10 nut
+*22x Ø10 mm washer
+*1x M8x30 mm screw
+*1x M8 nut
+*2x Ø8 mm wahser
+*1x M4x20 mm screw
+*1x M4 nut
+|-
+| [[File:replikeo_prusa_i3_y_idler_assembly.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_y_idler_assembly_2.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_transversal_part_2.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_transversal_part_3.jpg|400px]]
+| 
+|}
+
+{| class="wikitable"
+!colspan=2|Assembly with the longitudinal parts
+|-
+| [[File:replikeo_prusa_i3_assembly_with_the_longitudinal_parts.jpg|400px]]
+| 
+*Heated bed mount assembly
+*Transverse parts
+*2x Smooth rod Ø8x350 mm
+*2x Threaded rod M10x380 mm
+*12x M10 nut
+*12x Ø10 mm washer
+|-
+| [[File:replikeo_prusa_i3_assembly_with_the_longitudinal_parts_2.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_assembly_with_the_longitudinal_parts_3.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_assembly_with_the_longitudinal_parts_4.jpg|400px]]
+| 
+|}
+
+== X axis assembly ==
+
+{| class="wikitable"
+!colspan=2| X End Idler and X End Motor assembly
+|-
+| [[File:replikeo_prusa_i3_x_end_idler_and_x_end_motor_assembly_0.jpg|400px]]
+| 
+*X End Idler
+*X End Motor
+*1x 624 ball bearing
+*4x LM8UU linear bearing
+*1x Endstop
+*2x M5 nut
+*1x M4x20 mm screw
+*1x M4 nut
+*2x M3x14 mm screw
+*2x M3 nut
+|-
+| [[File:replikeo_prusa_i3_x_end_idler_and_x_end_motor_assembly_1.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_x_end_idler_and_x_end_motor_assembly_2.jpg|400px]]
+| 
+|}
+
+{| class="wikitable"
+!colspan=2| X Carriage
+|-
+| [[File:replikeo_prusa_i3_x_carriage_0.jpg|400px]]
+| 
+*X Carriage
+*4x LM8UU linear bearing
+*Zip-ties
+|-
+| [[File:replikeo_prusa_i3_x_carriage_1.jpg|400px]]
+| 
+|}
+
+{| class="wikitable"
+!colspan=2| X-Axis assembly
+|-
+| [[File:replikeo_prusa_i3_x_axis_assembly_0.jpg|400px]]
+| 
+* a
+|-
+| [[File:replikeo_prusa_i3_x_axis_assembly_1.jpg|400px]]
+| 
+|}
+
+== Connecting X axis and Z axis ==
+
+{| class="wikitable"
+!colspan=2|
+|-
+| [[File:replikeo_prusa_i3_connecting_x_axis_and_z_axis_0.jpg|400px]]
+| 
+*Single frame
+*X-axis assembly
+*Z Axis Top Left
+*Z Axis Top Right
+*Z Bottom Left
+*Z Bottom Right
+*2x Smooth rod Ø8x320 mm
+*10x M3x14 mm screw
+*10x M3 nut
+*10x Ø3 mm washer
+|-
+| [[File:replikeo_prusa_i3_connecting_x_axis_and_z_axis_1.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_connecting_x_axis_and_z_axis_2.jpg|400px]]
+| 
+|}
+
+== Motor assembly ==
+
+{| class="wikitable"
+!colspan=2| Z-axis
+|-
+| [[File:img.jpg|frameless|thumb]]
+| 
+*Endstop Z Holder
+*2x Coupling 5x5
+*2x NEMA 17 motor
+*1x Endstop
+*2x Threaded rod M5x300 mm
+*8x M3x14 mm screw
+*2x M3 nut
+*8x Ø3 mm washer
+|}
+
+{| class="wikitable"
+!colspan=2| Z Endstop<br>(Skip this part if you have the proximity sensor version)
+|-
+| [[File:endstop_z_holder_0.jpg|frameless|thumb]]
+| 
+*Endstop Z Holder
+*1x Endstop
+*2x M3x14 mm screw
+*2x M3 nut
+*2x Ø3 mm washer
+|-
+| [[File:endstop_z_holder_1.jpg|frameless|thumb]]
+| 
+|-
+| [[File:endstop_z_holder_2.jpg|frameless|thumb]]
+| 
+|}
+
+{| class="wikitable"
+!colspan=2| Y-axis
+|-
+| [[File:img.jpg|frameless|thumb]]
+| 
+*1x NEMA 17 motor
+*1x Endstop
+*1x GT2 pulley
+*5x M3x14 mm screw
+*2x M3 grub screw
+*2x M3 nut
+*5x Ø3 mm washer
+|-
+| [[File:img2.jpg|frameless|thumb]]
+| 
+* b
+|}
+
+{| class="wikitable"
+!colspan=2| X-axis
+|-
+| [[File:img.jpg|frameless|thumb]]
+| 
+*1x NEMA 17 motor
+*1x GT2 pulley
+*3x M3x14 mm screw
+*2x M3 grub screw
+*3x Ø3 mm washer
+|-
+| [[File:img2.jpg|frameless|thumb]]
+| 
+* b
+|}
+
+{| class="wikitable"
+!colspan=2| Mechanical frame assembly
+|-
+| [[File:img.jpg|frameless|thumb]]
+| 
+*Y-axis assembly
+*Single frame assembly
+|-
+| [[File:img2.jpg|frameless|thumb]]
+| 
+* b
+|}
+
+== X and Y-axis motions ==
+
+{| class="wikitable"
+!colspan=2| Belts
+|-
+| [[File:replikeo_prusa_i3_bowden_belt_0.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_belt_1.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_belt_2.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_belt_3.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_belt_4.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_belt_5.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_belt_6.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_belt_7.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_belt_8.jpg|400px]]
+| 
+|-
+|}
+
+== Heated bed assembly ==
+
+{| class="wikitable"
+!colspan=2| Heated bed assembly
+|-
+| [[File:replikeo_prusa_i3_bowden_heatbed_0.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_heatbed_1.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_heatbed_2.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_heatbed_3.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_heatbed_4.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_heatbed_5.jpg|400px]]
+| 
+|-
+|}
+
+== Extruder drive assembly ==
+
+{| class="wikitable"
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_3632.jpg|frameless|thumb]]
+| 
+*623 bearing (10mm diameter)
+*M3 washer
+*3x M3x12mm countersunk socket screw
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_3634.jpg|frameless|thumb]]
+| 
+*3x M3x12mm countersunk socket screw
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_3636.jpg|frameless|thumb]]
+| 
+*623 bearing (10mm diameter)
+*M3 washer
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_3637.jpg|frameless|thumb]]
+| 
+* Tighten
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_3643.jpg|frameless|thumb]]
+| 
+*M3x25mm hex head screw
+*2x M3 washer
+*MR93ZZ bearing (9mm diameter) 
+*Hobbed insert 
+*MR93ZZ bearing (9mm diameter)
+*M3 nyloc nut
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_3647.jpg|frameless|thumb]]
+| 
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_3648.jpg|frameless|thumb]]
+| 
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_3650.jpg|frameless|thumb]]
+| 
+* Small gear
+* Large gear
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_3651.jpg|frameless|thumb]]
+| 
+|}
+
+== Extruder assembly ==
+
+Complementary documentation :<br>
+https://reprappro.com/documentation/ormerod-2/hot-end-assembly-quick-set/
+
+{| class="wikitable"
+!colspan=2| Nozzle assembly
+|-
+| [[File:replikeo_prusa_i3_dual_nozzle_0.jpg|400px]]
+|
+* PTFE bowden tube
+* Quick-set Tapered brass M4 nut
+* Quick-set heater block
+* Quick-set nozzle
+* Quick-set cooling block
+* Bowden end
+|-
+| [[File:replikeo_prusa_i3_dual_nozzle_1.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_dual_nozzle_2.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_dual_nozzle_3.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_dual_nozzle_4.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_dual_nozzle_5.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_dual_nozzle_6.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_dual_nozzle_7.jpg|400px]]
+| 
+|}
+
+{| class="wikitable"
+!colspan=2| Hotend assembly
+|-
+| [[File:replikeo_prusa_i3_bowden_hotend_0.jpg|400px]]
+|
+* Assembled nozzle and bowden tubing
+* Heatsink
+* Fan spacer
+* Fan with heater cartridge
+* Thermistor with tubing
+* Cap head screws
+|-
+| [[File:replikeo_prusa_i3_bowden_hotend_1.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_hotend_2.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_hotend_3.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_hotend_4.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_hotend_5.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_hotend_6.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_hotend_7.jpg|400px]]
+|
+|-
+|}
+
+
+{| class="wikitable"
+!colspan=2| Extruder body assembly
+|-
+| [[File:replikeo_prusa_i3_bowden_extruder_body_0.jpg|400px]]
+|
+* Assembled nozzle and bowden tubing
+* Heatsink
+* Fan spacer
+* Fan with heater cartridge
+* Thermistor with tubing
+* Cap head screws
+|-
+| [[File:replikeo_prusa_i3_bowden_extruder_body_1.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_extruder_body_2.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_extruder_body_3.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_extruder_body_4.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_extruder_body_5.jpg|400px]]
+|
+|-
+|}
+
+
+{| class="wikitable"
+!colspan=2| Tongue and bowden
+|-
+| [[File:replikeo_prusa_i3_bowden_tongue_1.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_bowden_1.jpg|400px]]
+| 
+|-
+|}
+
+== Cabling ==
+
+{| class="wikitable"
+!colspan=2| Motors cabling
+|-
+| [[File:replikeo_prusa_i3_bowden_motor_cabling_0.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_motor_cabling_1.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_motor_cabling_2.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_motor_cabling_3.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_motor_cabling_4.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_motor_cabling_5.jpg|400px]]
+| 
+|-
+|}
+
+{| class="wikitable"
+!colspan=2| Endstops cabling
+|-
+| [[File:replikeo_prusa_i3_bowden_endstop_0.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_endstop_1.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_endstop_2.jpg|400px]]
+| 
+|-
+|}
+
+== Auto bed leveling ==
+
+{| class="wikitable"
+!colspan=2| Proximity Sensor
+|-
+| [[File:replikeo_prusa_i3_bowden_leveling_0.jpg|400px]]
+|
+|-
+| [[File:replikeo_prusa_i3_bowden_leveling_1.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_leveling_2.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_leveling_3.jpg|400px]]
+| 
+|-
+| [[File:replikeo_prusa_i3_bowden_leveling_4.jpg|400px]]
+| 
+|-
+|}
+
+== Electronics and wiring ==
+
+{| class="wikitable"
+!colspan=2| Mounting electronics
+|-
+| [[File:img.jpg|frameless|thumb]]
+| 
+*RAMPS
+*Arduino Mega 2650
+*4x stepsticks
+*3x Arduino washer
+*3x M3x24 mm screw
+*3x M3 nut
+*3x Ø3 mm washer
+|-
+| [[File:img2.jpg|frameless|thumb]]
+| 
+* 
+|}
+
+{| class="wikitable"
+!colspan=2| Wiring
+|-
+| [[File:ramps_jumpers_marks.jpg|frameless|thumb]]
+| 
+* Yellow : Jumpers
+* Green : Proximity sensor
+|-
+| [[File:rampswire14.png|frameless|thumb]]
+| 
+* RAMPS wiring
+|-
+| [[File:power_supply_S-400-12.jpg|frameless|thumb]]
+| 
+* 1 [V+] : RAMPS [+] (red)
+* 2 [V+] : RAMPS [+] (red)
+* 3 [V+] : Fan (red) ; proximity sensor (red)
+* 4 [COM, V-] : RAMPS [-] (black)
+* 5 [COM, V-] : RAMPS [-] (black)
+* 6 [COM, V-] : Fan (black)
+* 7 [GND] : Mains Powered Ground
+* 8 [N] : Mains Powered
+* 9 [L] : Mains Powered
+|}
+
+== Software ==
+
+{| class="wikitable"
+|-
+| [[File:Capture d’écran 2015-07-08 à 16.42.41.png|frameless|thumb]]
+| 
+* Download [http://www.arduino.cc Arduino IDE] (you may need to use a former version of the Arduino IDE if you have compilation errors with the last version of Marlin, i.e. 1.6.1) 
+* Download [https://github.com/MarlinFirmware/Marlin Marlin firmware]
+* Download Marlin configuration file from Replikeo's Github [https://github.com/replikeo/Prusa-i3-Bowden-Extruder/tree/master/marlin Github], rename the selected file "Configuration.h" and replace the default Marlin configuration file by this one.
+|-
+| [[File:Capture d’écran 2015-07-08 à 16.43.23.png|frameless|thumb]]
+| 
+* Open marlin
+* Change file ''Configuration.h'' by Replikeo's Configuration.h file
+|-
+| [[File:Capture d’écran 2015-07-08 à 16.43.06.png|frameless|thumb]]
+| 
+* Select Arduino Mega 2560 in ''Tools > Board Type''
+* Connect to your Arduino through USB, select it in ''Tools > Serial Port''
+|-
+| [[File:Capture d’écran 2015-07-08 à 16.58.37.png|frameless|thumb|center]]
+|
+* Compile Marlin
+|-
+| [[File:Capture d’écran 2015-07-08 à 16.58.59.png|frameless|thumb]]
+|
+* Flash Marlin firmware on your Arduino
+|-
+| [[File:Capture d’écran 2015-07-08 à 17.08.53.png|frameless|thumb]]
+|
+* [http://reprap.org/wiki/Printrun Download Pronterface]
+|-
+| [[File:Capture d’écran 2015-07-08 à 17.09.26.png|frameless|thumb]]
+|
+* Download [http://slic3r.org/ Slic3r]
+* Download Slic3r configuration file [[Media:replikeo_prusa_i3_dual_extruder_slic3r_configuration.zip|replikeo_dual_config.ini]]
+|-
+| [[File:Capture d’écran 2015-07-08 à 17.24.09.png|frameless|thumb]]
+|
+* Open Slic3r and and load replikeo_dual_config.ini : ''File > Load config''
+* Select the new configuration ''Dual Prusa Ormerod'' for the different categories within slic3r : ''Print settings'', ''Filament'' and ''Printer''
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_calibration_01.jpg|frameless|thumb|link=http://www.thingiverse.com/thing:482530/#files]]
+| 
+* Download [http://www.thingiverse.com/thing:482530/#files calibration files] from thingiverse.com
+* There is two ''.stl'' files that make up the object
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_software_conf_01.png|frameless|thumb]]
+| 
+* Load a first ''.stl'' file into slic3r
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_software_conf_02.png|frameless|thumb]]
+| 
+* Select your object in slic3r and click on ''Settings''
+* Load the second part with ''Load part''
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_software_conf_03.png|frameless|thumb]]
+| 
+* For the first part, select extruder 1
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_software_conf_04.png|frameless|thumb]]
+| 
+* For the second part, select extruder 2
+* Export the ''.gcode'' file
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_software_conf_06.png|frameless|thumb]]
+| 
+* Load the gcode file into slic3r, connect to your printer and start a first print.
+|-
+| [[File:replikeo_prusa_i3_dual_extruder_software_conf_05.png|frameless|thumb]]
+| 
+* According to your print, modify the relative position of the second extruder from the first extruder in ''Printer Settings > Extruder 2 > Position''
+|}
+
+== Assembly completed ==
+
+You printer is now ready to use !
+
+You can either print in dual color or print support material with specific filament such as HIPS or PVA that you can wash off when your print is done !

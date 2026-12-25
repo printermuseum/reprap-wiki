@@ -1,0 +1,366 @@
+<center>
+== '''Prusa I3 STRYPER''' ==
+[[File:Stryper.jpg|Stryper.jpg]]
+</center>
+
+'''Impresora Prusa iteración 3 completa en Negro y Amarillo.''' 
+Bautizada como Stryper en honor al grupo de Glam / Hard rock americano [http://www.stryper.com/ Stryper] *
+
+(* Aunque hagan hard rock cristiano y sean unos putos moñas , SI, me gustan, ¡qué pasa!)
+
+
+
+'''Premisas:'''
+
+1.- Montar la impresora con poco dinero. Se han utilizado los componentes más económicos encontrados (cumpliendo la premisa inferior), excepto en el hotend, que se ha preferido invertir más dinero en un Allmetal.
+
+2.- Para el montaje de la impresora, si existe un componente en negro o en amarillo, se monta.
+
+Si no existe,'''¡se pinta!''' (Excepto que sea necesariamente de otro color, como las varillas color metal, etc.)
+
+La idea es que todo sea negro o amarillo, si algún componente plástico es de otro color, es un objeto en pruebas/evolución/mejora.
+
+3.- Los motores de 2.5A apestan, están mal dimensionados. Se buscaban motores del máximo torque posible comprados en españa, de máximo 1.7A.
+
+
+== Ficha ==
+{| class="wikitable" style="width:100%"
+|- 
+| <center>[[File:I3_stryper.jpg|thumb|Impresora Stryper.]]</center>
+|
+* '''Nombre''': '''<font color="#000000">Stryper</font>'''
+* '''Autor''': '''[http://www.reprap.org/wiki/User:Lokus77 LoKuS77]'''
+* '''Rango''': Jedi 
+* '''Familia''': [[Clone_wars:_Prusa_iteraci%C3%B3n_3_single_frame |Prusa Mendel Iteration 3]]
+* '''Generación''': 7
+* '''Material''': Plástico ABS Amarillo. Metacrilato negro 10mm.
+* '''Color''': Negro / Amarillo
+* '''Electrónica''': [[RAMPS|RAMPS 1.4]]
+* '''Firmware''': Marlin
+* '''Extrusor''': Gregs-Jonaskuehling V4
+* '''Hot-End''': E3D-v5 3mm
+* '''Nacimiento''': 10/02/2014
+* '''Impresora Progenitora''': Madre:baru (Sin inscribir), Abuela: jester (Sin inscribir),  Bisabuelas: #39, #134,#90
+* '''Hijos''': Sin descendencia (por ahora)
+* '''Imágenes ''': [https://plus.google.com/photos/118042097759435445983/albums/5986890523351025217 Galería Fotos Google+]
+| <center></center>
+|}
+
+== Cronología ==
+* '''28/08/2013''' - Inicio del proyecto.
+*  Se va pidiendo el material, va llegando...
+* '''31/01/2014''' - Llegan los motores. Era lo último imprescindible para funcionar. Ya se puede terminar el montaje!!
+* '''01/02/2014''' - Compramos primer rollo de ABS
+* '''02/02/2014''' - Primeras pruebas impresión. '''Cubo calibración calidad pasable'''. Monedas calibración y demás pruebas
+* '''10/02/2014''' - Se considera impresora como "viva". :) Mejoras en curso....
+
+== Compras de material ==
+
+{| class="wikitable" style="width:100%"
+| '''Compra'''
+| '''Material'''
+| '''Comprado en'''
+| '''Precio(portes incluídos)'''
+| '''Observaciones'''
+|-
+|''' SEPTIEMBRE'''
+|-
+| 03/09/2013
+| 10 Rodamientos LM8UU 
+| [http://www.imprimiendoen3d.es/ Imprimiendoen3d.es]
+| 10€
+|-
+| 03/09/2013
+| 2 Rodamientos 623ZZ10  
+| [http://www.imprimiendoen3d.es/ Imprimiendoen3d.es]
+| 1€
+|-
+| 03/09/2013
+| Kit Tornilleria Prusa I3 single frame (Con muelles M3)
+| [http://www.imprimiendoen3d.es/ Imprimiendoen3d.es]
+| 10€
+| [http://www.imprimiendoen3d.es/index.php?id_product=17&controller=product&id_lang=1 enlace]
+|-
+| 03/09/2013
+| KIT VARILLAS ROSCADAS Y LISAS PRUSA I3 SINGLE FRAME
+| [http://www.imprimiendoen3d.es/ Imprimiendoen3d.es]
+| 22€
+| [http://www.imprimiendoen3d.es/index.php?id_product=20&controller=product&id_lang=1 enlace]
+|-
+| 03/09/2013
+| Marco Metacrilato 10mm Negro
+| Javier Hernansanz (Clone Wars) [email removed]
+| 40+7€
+|[https://11094530530805020601.googlegroups.com/attach/22e38efead88a7d6/marcoNegro.jpg?view=1&part=5 Foto]
+|-
+| 03/09/2013
+| 2 Poleas T2.5
+| Javier Hernansanz (Clone Wars) [email removed]
+| 4€
+|-
+| 03/09/2013
+| 2 Termistores cama Epcos 100k
+| Javier Hernansanz (Clone Wars) [email removed]
+| Regalo
+|-
+| 10/09/2013
+| Kit piezas amarillas by Baru
+| Baru
+| Donación 
+| [https://lh4.googleusercontent.com/-8wo9FfWgBGo/Ui5NldSUwtI/AAAAAAABLkQ/LvINckJW4K0/w927-h696-no/2013-09-09 foto]
+|-
+| 10/09/2013
+| Correa GT2.5 2x1m
+| Baru
+| Regalo
+|-
+| 10/09/2013
+| Espejo Ikea 20x20
+| Baru
+| Regalo
+|-
+|'''NOVIEMBRE'''
+|-
+| 07/11/2013
+| Hobbed Bolt M8
+| [http://www.ebay.es/usr/jesmar_zgz Jesmar_Zgz (ebay)]
+| 5,5€
+| [http://i.ebayimg.com/00/s/MTIwMFgxNjAw/z/xi8AAOxyKsZRr0to/$T2eC16R,!ykE9s7t%29d!SBRr0tn3vLw~~60_57.JPG Foto]
+|-
+| 07/11/2013
+| Arduino SainSmart Mega2560 R3 '''Negro'''
+| [http://www.ebay.com.hk/usr/trade_spotting Trade_Spotting (ebay)]
+| 13,7€
+| [http://www.ebay.es/itm/SainSmart-Mega2560-R3-ATmega2560-16AU-ATMEGA16U2-USB-Cable-For-Arduino-2013-/271187169712 enlace]
+|-
+| 07/11/2013
+| Heatbed SainSmart MK2B '''Negra'''
+| [http://www.ebay.com.hk/usr/trade_spotting Trade_Spotting (ebay)]
+| 12,9€
+| [http://www.ebay.com/itm/SainSmart-MK2B-Heat-Bed-Heatbed-Hot-Plate-For-RepRap-Mendel-Prusa-3D-Printer-/121171627059 enlace]
+|-
+| 07/11/2013
+| Ramps 1.4
+| [http://www.ebay.com.hk/usr/alice1101983 Alice (ebay)]
+| 11,6€
+| [http://www.ebay.es/itm/3D-Printer-Controller-for-RAMPS-1-4-REPRAP-MENDEL-PRUSA-for-Arduino-/310699832639 enlace]
+|-
+| 07/11/2013
+| [http://i.ebayimg.com/00/s/NTk4WDYwMw==/z/GPQAAOxyrxZR2o5V/$%28KGrHqF,!ocFG6JtsySfBR2o5U6vnQ~~60_12.JPG 5 StepStick A4988 3D]
+| [http://www.ebay.com.hk/usr/alice1101983 Alice (ebay)]
+| 14,4€
+| [http://www.ebay.es/itm/5PCS-StepStick-Stepper-motor-driver-A4988-3D-Printer-driver-module-Reprap-Prus-/400525154696 enlace]
+|-
+| 07/11/2013
+| [https://lh6.googleusercontent.com/-2wXcZWexoec/UqZlmrQtoaI/AAAAAAAAFz0/786ZDUn-17U/w927-h696-no/DSCN0167.JPG 3 Endstops Mecánico con Led]
+| [http://www.ebay.com.hk/usr/alice1101983 Alice (ebay)]
+| 8€
+| [http://www.ebay.es/itm/Mech-Endstop-Switch-Kit-for-CNC-3D-Printer-RepRap-Makerbot-Prusa-Mendel-RAMPS1-4-/200950337317 enlace]
+|-
+| 07/11/2013
+| 10 tiras de 40 pines
+| [http://www.ebay.com.hk/usr/alice1101983 Alice (ebay)]
+| 1,2€
+| [http://www.ebay.es/itm/10PCS-40Pin-2-54mm-Single-Row-Straight-Male-Pin-Header-Strip-PBC-Ardunio-/180974247480 enlace]
+|-
+| 07/11/2013
+| 40 cables dupont de 20cm
+| [http://www.ebay.com.hk/usr/alice1101983 Alice (ebay)]
+| 1,6€
+| [http://www.ebay.es/itm/40PCS-Dupont-wire-jumpercables-20cm-2-54MM-male-to-female-1P-1P-For-Arduino-/181011986500 enlace]
+|-
+| 26/11/2013
+| Calibre Digital chino
+| [http://www.ebay.com/usr/hkiron-my Hkyron-my (ebay)]
+| 7,7€
+| [http://www.ebay.com/itm/Electric-6-Stainless-Steel-Digital-Vernier-Dial-Caliper-Gauge-Micro-Meter-GOOD-/290897280812 enlace]
+|-
+| 28/11/2013
+| Pegamento térmico disipadores
+| [http://www.ebay.es/usr/qqlinkys2009 qqlinkys2009 (ebay)]
+| 1€
+| [http://www.ebay.es/itm/Grasa-de-Silicona-Thermal-Compound-Glue-Heatsink-Plaster-STARS-922-para-CPU-GPU-/291093278661 enlace]
+|-
+|FOTO ELECTRONICA
+|[https://lh4.googleusercontent.com/-YESqsEQPlMI/UqZiY8DWwzI/AAAAAAAAFxI/Q-_juGrK4rc/w927-h696-no/DSCN0138.JPG Pedido Ebay China Electrónica]
+|-
+| 29/11/2013
+| Hotend E3D V5 3mm Direct Extrusion
+| [http://e3d-online.com/E3D-HotEnds/E3D-DirectFeed-HotEnds/E3D-V5-3mm-Direct-All-Metal-HotEnd E3D-Online]
+| 68€ (57£)
+| [https://lh5.googleusercontent.com/-JOd7ZUCCD6M/UqZkr_2DpwI/AAAAAAAAFyg/18sSCYtIhBM/w927-h696-no/DSCN0154.JPG Foto]
+|-
+|'''ENERO'''
+|-
+| 26/01/2014
+| [https://lh3.googleusercontent.com/-Tby4Im_MRW4/UwHygr-8-uI/AAAAAAAAGPA/UiGzL8tT9aI/w881-h647-no/motores2.jpg 5 X Motor '''TB42HT47-1684AC''' Nema17 Torque 4.4kg/cm, 1.68A]
+| [http://store.thingibox.com/es/motores/27-stepper_nema17.html#/tipo-un_eje_p_n_tb42ht47_1684ac Thingibox]
+| 70€ (65+5)
+| Cable 70cm. Incluye conectores
+|-
+|'''FEBRERO'''
+|-
+| 04/02/2014
+| Grasa de Litio (500gr)
+| Amazon
+| 7,5€
+| [http://www.amazon.es/dp/B002E2QM6S Enlace]
+|-
+| 25/02/2014
+| 2 acopladores flexibles 5x5mm
+| José Castrillo (Clone wars) [email removed]
+| 6€ (2x 2.5€ + 1€ correos)
+|-
+|'''MARZO'''
+|-
+| 08/03/2014
+| Cinta Kapton 24mm Rollo 33metros
+| DX Dealextreme
+| 3,77€
+| [http://dx.com/es/p/polyimide-heat-resistant-high-temperature-adhesive-tape-24mm-33m-260-c-21359 Enlace]
+|-
+| 08/03/2014
+| Destornillador cerámico precisión
+| DX Dealextreme
+| 1,4€
+| [http://dx.com/es/p/weitus-pro-ceramic-aligner-tool-6538 Enlace]
+|-
+| 08/03/2014
+| Multímetro decente, [https://www.youtube.com/watch?v=3y5wjaNusr0 Vichy-VC99] (Clon chino Fluke)
+| DX Dealextreme
+| 27€
+| [http://dx.com/es/p/3-0-lcd-handheld-digital-multimeter-voltage-current-resistance-temperature-2-aaa-37082 Enlace]
+|-
+| 08/03/2014
+| Maya de nylon negra trenzada, manguito 6mm, 15 metros
+| DX Dealextreme
+| 6,20€
+| [http://www.dx.com/es/p/diy-pet-braided-6mm-cable-management-sleeving-black-1530cm-202845 Enlace]
+|-
+| 18/03/2014
+| Maya de nylon amarilla trenzada, manguito 4mm, 5 metros
+| Ebay UK
+| 5€
+| [http://www.ebay.es/itm/181242472964 Enlace]
+|-
+| 16/03/2014
+| Geetech Smart controller LCD12864 Version (LED turn on control) [https://lh5.googleusercontent.com/-it3o4S0D5F8/UznVkFIiHMI/AAAAAAAAJIw/lCv4Zr9T16I/w927-h521-no/IMG_20140331_224511603.JPG FOTO1] [https://lh5.googleusercontent.com/-x5KVLjF9hxE/UznVkoIG4CI/AAAAAAAAJI0/2TKkD17dsF4/w927-h521-no/IMG_20140331_224519522_HDR+%25281%2529.jpg FOTO2]
+| geeetech.com
+| 26€ (oferta finde)Tb. Disponible 21€ [http://www.ebay.es/itm/Smart-controller-12864-LCD-Display-control-adapte-FOR-3D-Printer-RepRap-MendeLl-/291041498158 Ebay]
+| [http://www.geeetech.com/ramps14-smart-controller-lcd12864-version-led-turn-on-control-p-690.html Enlace]
+|-
+| 20/03/2014
+| Tira de leds blancos 3528, 60 leds, 1 metro [https://lh3.googleusercontent.com/-qkuu3mv9a8U/UzpcKskSYwI/AAAAAAAAJOA/-mJPFM1TPKo/w927-h696-no/DSCN5048.JPG FOTO ]
+| Ebay españa
+| 3,7€
+| [http://www.ebay.es/itm/261415313444 Enlace]
+|-
+| 20/03/2014
+| Servo 9G TOWER PRO SG90 
+| Ebay españa
+| 5,9€
+| [http://www.ebay.es/itm/321334988386 Enlace]
+|}
+
+'''LISTADO COMPLETO GOOGLE DOCS'''
+
+[https://docs.google.com/spreadsheet/ccc?key=0Av_gWNbO_3opdDE0UzRCTnY0VTUtUmdrT1BhYk5qNGc#gid=0 Listado Google DOCS con enlaces y precios]
+
+
+'''Materiales no comprados (reciclados, etc)'''
+
+- 3x Rodamiento 608ZZ Abec 7 (Patines)
+
+- 1x Fuente alimentacion 500W ATX (12V- 28A)
+
+- 1x Ventilador 40x40mm
+
+- 1x Ventilador 60x60mm
+
+- 1x Ventilador 80x80mm
+
+- 1x Disipador memoria RAM [http://www.guru3d.com/miraserver/images/2009/decade-guru3d/IMG_7078.jpg Hercules GeForce 2 GTS] Partido en trozos para los pololu: [https://lh6.googleusercontent.com/-5eVavMqxExQ/UyArq_JF3pI/AAAAAAAAG5M/zu0y_CLpGGo/w839-h518-no/disipas.jpg Foto Resultado]
+
+
+Última Edición fecha: '''31-03-2014'''
+<center>[[File:Stryper-Guitars-Miniature.jpg]]</center>
+
+== '''Mejoras Impresas / Diseñadas''' ==
+
+{| class="wikitable" style="width:100%"
+| '''Pieza'''
+| '''Material'''
+| '''Impreso'''
+| '''Diseño propio'''
+| '''Tinkerkad'''
+| '''Thingverse'''
+| '''Observaciones'''
+|-
+|Tapa Skull para engranage grande
+[[File:Skull_gear_lokus.jpg|Tapa calavera engranage grande]]
+| ABS plateado
+| SI
+| SI, '''remix''' desde [http://www.thingiverse.com/thing:49220 Skulltruder]
+|[https://tinkercad.com/things/8fBhMLMNT1R-tapa-para-gear '''Enlace''']
+|[http://www.thingiverse.com/thing:258657 '''Enlace''']
+| Necesario limar, impresa con soportes.
+|-
+|Estabilizador eje Z prusa i3
+[[File:Stryper Mejora Marco.jpg|300px|Estabilizador eje Z prusa i3]]
+| ABS Amararillo
+| SI
+| NO
+|
+|[http://www.thingiverse.com/thing:100128 Enlace]
+| Requiere varillas traseras más largas. Agrega infinita estabilidad 
+|
+|-
+|Sujección LM8uu a cama
+| ABS Amararillo
+| SI
+| NO
+|
+|[http://www.thingiverse.com/thing:57770 Enlace]
+| Puede requerir editar la separación de los agujeros 
+|
+|-
+|Logo Stryper
+[[File:Stryper display large.jpg|300px|Logo Stryper (Mejora visual)]]
+| ABS Amararillo
+| SI
+| SI (vectorizado desde jpg)
+|[https://tinkercad.com/things/fJ0ElN03bw9-stryper-logo enlace]
+|[http://www.thingiverse.com/thing:262879 Enlace]
+| mejora '''visual''' (cero utilidad, solo alegrar el ojo)
+|
+|-
+|Adaptador hotend E3D Fan40mm + brida
+[[File:E3D 40mm.jpg|300px|Adaptador hotend E3D Fan40mm + brida]]
+| ABS azul
+| SI
+| SI, remix 
+|[https://tinkercad.com/things/b9qiHDtoILL-hotend-e3d-v5-apano-ventiladores-40mm-y-sujeccion-brida '''Enlace''']
+|[http://www.thingiverse.com/thing:251563 '''Enlace''']
+| Puede usarse con un ventilador de 60mm añadiendo un adaptador adicional. 
+|-
+| '''Sujección integral Jonas-E3D Fan40mm'''
+[[File:lokusE3d_01.jpg|300px|Sujección integral Jonas-E3D Fan40mm]]
+| ABS 
+| EN CURSO
+| SI, remix de 3 o 4
+|EN BREVE
+|EN BREVE
+| Creada para evitar el balanceo del hotend en el eje Y . Proporciona una sujección mayor al extrusor.
+
+La sujección tradicional al final tenía juego, y termina moviéndose unos mm en algunas impresiones.
+
+Evita que se pueda mover unos mm con la mano el hotend hacia delante y atrás.
+|}
+[[File:lokusE3d_02.jpg|300px|Sujección integral Jonas-E3D Fan40mm]]
+[[File:lokusE3d_03.jpg|300px|Sujección integral Jonas-E3D Fan40mm]]
+
+
+[https://lh4.googleusercontent.com/-2iaoXwt0Yao/UzpcMslTK5I/AAAAAAAAJO8/Jj0XtS5uFn0/w927-h696-no/DSCN5055.JPG Work In Progress FOTO1]
+
+[https://lh5.googleusercontent.com/-FKHEQSL4xPc/UzpcMGYO6qI/AAAAAAAAJOs/Nu1UevhSCy0/w827-h813-no/DSCN5053.JPG Work In Progress FOTO2]
+[[Category:Clone wars]]

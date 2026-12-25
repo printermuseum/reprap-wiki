@@ -1,0 +1,36 @@
+{{ClosedSource}}
+{{Development
+|image = MKS BT5.JPG.JPG
+|status = Working
+|name = MKS BT.JPG
+|description = BlueTooth
+|license = [[GPL]]
+|author =Maker Base
+|reprap = RepRap
+|categories = [[:Category:Electronics|Electronics]], [[:Category:Electronics development|Electronics development]]
+}}MKS BT is a board that contains the hardware of the hc06 chipsets. This is a bt adapter that is used on some reprap ramps and MKS Gen with bt connection.
+
+<gallery>
+Image:MKS BT5.JPG|MKS BT board
+Image:MKS BT2.jpg|MKS BT Connect
+Image:MKS BT 1.jpg|MKS BT Size
+</gallery>
+
+== Print over Bluetooth ==
+
+In order get rid of the USB connection between RAMPS or MKS Gen and the PC one may like to use Bluetooth. 
+
+You can connect MKS BT on AUX-1, and the default baut is 9600. You can change it [[Melzi]]
+
+== Connect ==
+
+Connect [[RAMPS 1.4]]
+
+[[File:MKS BT3.JPG]]
+
+
+Connect [[MKS GEN]]
+
+[[File:MKS BT4.JPG]]
+
+== How to get it ==

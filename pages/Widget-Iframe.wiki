@@ -1,0 +1,22 @@
+<noinclude>
+This widget allows you to embed any web page on your wiki page using an iframe tag. For information on how to use this widget, see [http://www.mediawikiwidgets.org/Iframe widget description page on MediaWikiWidgets.org]. Created by [http://www.mediawikiwidgets.org/User:Sergey_Chernyshev Sergey Chernyshev]
+
+To insert this widget, use the following code:
+
+ <nowiki>{{#widget:</nowiki>{{PAGENAME}}<nowiki>
+|url=http://forums.reprap.org/read.php?1,352069
+|width=90%
+|height=342px
+|border=0
+}}</nowiki>
+
+* '''url''' - URL of page being inserted
+* '''width''' - width of the iframe (optional, default is 400px)
+* '''height''' - height of the iframe (optional, default is 300px)
+* '''border''' - border width (optional, default is 1px)
+
+URL must point to either reprap.org, wiki.reprap.org, forums.reprap.org or docs.google.com.
+
+''Note to wiki admins'': this list is currently hardcoded in <code>/data/objects/htdocs/mediawiki/extensions/Widgets/smarty_plugins/modifier.validate.php</code> and can be changed easily.
+
+</noinclude><includeonly><iframe src="<!--{$url|validate:reprapurl}-->" frameborder="<!--{$border|validate:int|default:0}-->" width="<!--{$width|escape:html|default:400}-->" height="<!--{$height|escape:html|default:300}-->"></iframe></includeonly>

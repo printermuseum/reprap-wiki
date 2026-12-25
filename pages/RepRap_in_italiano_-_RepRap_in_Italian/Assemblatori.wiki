@@ -1,0 +1,106 @@
+[[Image:Example.jpg|right|thumb|525px|Dettaglio di RepRap]]
+
+Questo è il posto per voi dove inserire miglioramenti alla RepRap Versione I "Darwin" o altre RepRap e RepStrap. E' anche il posto dove inviare idee che pensate posano aiutare altri utenti RepRap, in particolare i novizi.
+
+Siete pregati di inserire quante più immagini e diagrammi potete, perché davvero facilitano molto la comprensione.
+
+Non spaventatevi a ripulire, riorganizzare, correggere e rendere più comprensibile il lavoro di altri, ma non cancellate nulla senza una buona ragione (buone ragioni sono ad esempio messaggi offensivi, spam, o non corretti scientificamente).
+
+(traduzione in corso...)
+
+By all means include lasting information that has previously appeared in the [[http://blog.reprap.org/ Main Blog]], the [[http://builders.reprap.org/ Builder's Blog]] or the [[http://forums.reprap.org/ Forums]] - we want to systematize that in a chronologically-independent way here.  But please don't post questions (they belong on the 
+[[http://forums.reprap.org/ Forums]]) or information that is transient.
+
+There is a dedicated [[http://forums.reprap.org/read.php?1,17299 forum thread here]] for discussion of this Builder's wiki, what should go on it, and how it should be organized.
+
+==New and Experimental Documentation==
+
+*[[Build a reprap]]
+*[[Cartesian BOM]]
+*[[Thermoplast Extruder BOM]]
+*[[New Users Documentation]]
+
+==User-submitted Hints, Files and Patches to RepRap Version I Darwin==
+
+Click on one of the links below to take you to the appropriate section of the Builder's Wiki for you to post your work.
+
+===Thermoplast Extruder=== 
+[[Image:extruder-mounted-small.jpg|right|thumb|250x125px|extruder]]
+
+User-submitted hints, variations, patches, and improvements on the [[RepRapOneDarwinThermoplastExtruder|Thermoplast Extruder]].
+
+Please try to stick to the headings below, each of which links to the page to use to post your work.
+
+*[[Thermoplast Extruder Hints]]
+
+*[[Thermoplast Extruder Variations]]
+
+*[[Thermoplast Extruder Patches]]
+
+*[[Thermoplast Extruder Improvements]]
+
+===Cartesian Bot===
+[[Image:bot.jpg|right|thumb|250x125px|bot]]
+
+User-submitted  hints,variations, patches, and improvements on the [[AssemblingDarwinMachinery|Cartesian Bot]].
+
+Please try to stick to the headings below, each of which links to the page to use to post your work.
+
+*[[Cartesian Bot Hints]]
+
+*[[Cartesian Bot Variations]]
+
+*[[Cartesian Bot Patches]]
+
+*[[Cartesian Bot Improvements]]
+
+
+
+===Electronics===
+[[Image:motor-controller.jpg|right|thumb|250x125px|motor controller]]
+
+User-submitted  hints,variations, patches, and improvements on the [[Generation2Electronics|Electronics]] to control a RepRap.
+
+Please try to stick to the headings below, each of which links to the page to use to post your work.
+
+*[[Electronics Hints]]
+
+*[[Electronics Variations]]
+
+*[[Electronics Patches]]
+
+*[[Electronics Improvements]]
+
+
+===Software and firmware===
+[[Image:eclipse-screenshot.png|right|thumb|250x250px|Java development]]
+
+User-submitted  hints,variations, patches, and improvements on the [[SoftwareDocumentation|Software]] to control a RepRap.  There are separate sections for the firmware in the machine, and the software that drives it from the host computer.
+
+*[[Builders/Host software]] If you want to add to the information on the RepRap host software, follow the link above.
+
+*[[Builders/Firmware]] If you want to add to the information on the RepRap microcontroller firmware, follow that link.
+
+*[[Builders/Software alternatives]] If you have an alternative RepRap driving program or alternative firmware (for any microcontroller) this is the place to document it.
+
+===Links and Blogs Of Reprap Builders===
+
+*[[Builders/Links_and_Blogs]] A collection of links to different blogs and websites which deal directly with RepRap, or are of Interest to RepRappers.
+
+==User-submitted Hints, Files and Patches to RepStrap machines==
+A RepStrap is a homebuilt 3-axis positioning system used as a 'bootstrap' machine to fabricate a RepRap 3D Printer.
+
+===LaserCut Repstraps===
+[[Builders/LaserCut RepStraps]]
+*There are a growing number of laser-cut Rep(St)raps being developed.  Follow that link to find out about them, to add details of yours, and to see why the (St) is in brackets...
+
+===Repstraps===
+[[Builders/RepStraps]]
+*If you've built a non-laser-cut RepStrap, this is the place to tell people about it..
+
+==RepRap documentation in different languages==
+
+
+[[Translations|RepRap in Different languages]]
+
+[[Category:Darwin/it]]

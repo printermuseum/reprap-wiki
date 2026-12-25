@@ -1,0 +1,22 @@
+=Introdution=
+A threaded pulley is probably the best gear to use on extruder - see [http://objects.reprap.org/wiki/Geared_Nema17_Extruder Geared Nema17 Extruder] and [http://hydraraptor.blogspot.com/2009/04/all-torque-and-no-traction.html NopHead test results]. Example usage on [http://objects.reprap.org/wiki/Geared_Nema17_Extruder Geared Nema17 Extruder]:
+
+[[Image:M8_2inside.jpg||500px]]
+
+There are a few ways to make a threaded pulley, using a lathe or witout a lathe.
+
+=Making a threaded pulley without using a lathe=
+Use a hand drill and a file to cut the slot, then hobbed it with an M3 tap mounted in the drill, using bearings mounted in a vise to let the bolt spin - see this videos:
+* [http://www.youtube.com/watch?v=2FU0v-3gloo cutting a slot in shaft using a file and hand drill];
+* [http://www.youtube.com/watch?v=Hl4Gf5R4YJg using a M3 tap on the bolt to form the threaded on the bolt]: 
+Video using [[Image:Pinchwheelwormdrilljig.zip]].
+
+[[Image:M8_2.jpg ||500px]]
+
+[[Image:M8_2inside.jpg||500px]]
+
+=Making a threaded pulley using a lathe=
+* [http://hydraraptor.blogspot.com/2009/04/all-torque-and-no-traction.html NopHead explanation and final tests];
+* [http://kirbyandco.blogspot.com/2009/01/cutting-worm-gears-on-lathe.html Wade explanation].
+
+[[Category:Extruders]]

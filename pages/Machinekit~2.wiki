@@ -1,0 +1,45 @@
+{{Languages|MachineKit}}
+
+{{Development
+<!--Header-->
+|name = Machinekit
+|status = working
+<!--Image-->
+|image=Machinekit_Logo.png
+<!--General-->
+|description = Linux based platform for machine control applications forked from LinuxCNC
+|license = GNU GPL v2, portions GNU LGPL v2.1
+|categories = Machinekit
+|reprap = LinuxCNC
+|author = many
+|url = [https://github.com/machinekit/machinekit GitHub]
+}}
+
+[[Category:Machinekit| ]]
+
+''This work is licensed under the GNU GPL v2 with portions under GNU LGPL v2.1 (mostly interface definitions). It is a fork of LinuxCNC adding support for ARM platforms and additional real-time kernels.  More extensive description: [https://github.com/mhaberler/asciidoc-sandbox/wiki/Machinekit-Build-for-Multiple-RT-Operating-Systems#new-features Features]''
+
+== Quick Information ==
+Machinekit is a platform for machine control applications.
+
+Machinekit is portable across a wide range of hardware platforms and real-time environments, and delivers excellent performance at low cost. It is based on the HAL component architecture, an intuitive and easy to use circuit model that includes over 150 building blocks for digital logic, motion, control loops, signal processing, and hardware drivers. Machinekit supports local and networked UI options, including ubiquitous platforms like phones or tablets.
+
+Using a wide variety of I/O driver components, Machinekit effortlessly coordinates motion on your choice of ARM or x86 platforms and Xenomai, RT_PREEMPT or RTAI real-time kernels.
+
+Machinekit can control machine tools, quadrotors, robots, 3D printers, or your refrigerator.
+
+== Community links ==
+Machinekit Website: [http://www.machinekit.io Website]
+
+Machinekit Google group: [http://groups.google.com/group/machinekit Google Group]
+
+Machinekit GitHub issue tracker: [https://github.com/machinekit/machinekit/issues Issue Tracker]
+
+Machinekit Blog: [http://blog.machinekit.io/ Blog]
+
+== Development links ==
+GitHub site: [https://github.com/machinekit/machinekit/ Github]
+
+Buildbot grid: [http://buildbot.dovetail-automata.com/grid Buildbot]
+
+Buildbot results: [http://buildbot.dovetail-automata.com/results/ Buildbot Results]

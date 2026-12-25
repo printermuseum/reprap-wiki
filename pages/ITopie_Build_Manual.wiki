@@ -1,0 +1,268 @@
+{{Languages|iTopie}}
+
+{{RepRapNavigation|name=iTopie}}
+
+[[Category:ITopie]]
+[[Category:Build manuals]]
+
+
+= Get the sources =
+The first thing you need is a local copy of the source files (OpenSCAD, DXF, STL, etc...). 
+
+The simple way to get it is to download/clone the git repository at https://github.com/lautr3k/RepRap-iTopie.
+
+ git clone https://github.com/lautr3k/RepRap-iTopie.git
+
+or 
+
+ wget https://github.com/lautr3k/RepRap-iTopie/archive/dev.zip
+
+
+= Make the default frame =
+If you do not want a customized version, you can simply use the generated DXF files in the <tt>./build/output</tt> directory for milling/cutting your frame.
+
+=== CNC milling version ===
+ [https://github.com/lautr3k/RepRap-iTopie/blob/dev/build/output/iTopie_plates-CNC-16mm_thickness.dxf ./build/output/iTopie_plates-CNC-16mm_thickness.dxf]
+
+=== Laser cut version (experimental) ===
+ [https://github.com/lautr3k/RepRap-iTopie/blob/dev/build/output/iTopie_plates-LaserCut-16mm_thickness.dxf ./build/output/iTopie_plates-LaserCut-16mm_thickness.dxf]
+
+
+= Make an custom frame =
+== Configuration ==
+If you want a custom frame, you need [http://www.openscad.org/ OpenSCAD] to edit and parse/compile the scad source files.
+
+After installing OpenSCAD, open it and select "Design->Automatic Reload and Compile" and "View->Hide editor".
+
+Now you can open the <tt>[https://github.com/lautr3k/RepRap-iTopie/blob/dev/scad/main.scad ./scad/main.scad]</tt> file for an live preview of all change made in the configuration file.
+
+And then open the <tt>[https://github.com/lautr3k/RepRap-iTopie/blob/dev/scad/config.scad ./scad/config.scad]</tt> in your favorite text/code editor to made change.
+
+<small>(Whenever the file is saved to disk (from within the external editor), OpenSCAD will recognize the file change and automatically recompiles accordingly.)</small>
+
+== DXF files builder ==
+The recomended way is to use the python script in the <tt>[https://github.com/lautr3k/RepRap-iTopie/blob/dev/build ./build]</tt> directory. It will generate for you a single cleaned DXF file with layers, depending on your scad configuration file.
+
+=== Usage ===
+ usage: build.py [-h] [--target int] [--output_type int] [--output_dir path]
+                 [--output_file filename] [--output_clean] [--tmp_dir path]
+                 [--tmp_clean] [--odmt path] [--scad path] [--openscad path]
+                 [--clean] [--version]
+
+=== Options ===
+ optional arguments:
+   -h, --help            show this help message and exit
+   --target int
+                         output version (default : 0)
+                         ----------------------------
+                         0 : CNC milling (default)
+                         1 : Laser cutting
+   --output_type int, -t int
+                         output type (default : 0)
+                         -------------------------
+                         0 : all (plate 1 and plate 2 in one file)
+                         1 : plate 1 (horizontal_plate, y_carriage, feet)
+                         2 : plate 2 (vertical_plate, triangles, feet)
+   --output_dir path, -d path
+                         path to the output directory (default : ./output)
+   --output_file filename, -f filename
+                         output filename without extension (default : auto)
+   --output_clean        remove all files in the output directory (default : false)
+   --tmp_dir path        path to the temporary directory (default : ./tmp)
+   --tmp_clean           remove all files in the temporary directory (default : true)
+   --odmt path           path to the OpenSCAD DXF Merge Tool (default : ../odmt/odmt.py)
+   --scad path           path to the main OpenSCAD file (default : ../scad/main.scad)
+   --openscad path       path to the OpenSCAD binary (default : C:/Program Files/OpenSCAD/openscad.exe)
+   --clean, -c           remove all files in temporary and output directories (default : false)
+   --version, -v         show program's version number and exit
+
+=== Examples ===
+ python build.py -f iTopie_plates-CNC-16mm_thickness
+
+Produces <tt>[https://github.com/lautr3k/RepRap-iTopie/blob/dev/build/output/iTopie_plates-CNC-16mm_thickness.dxf iTopie_plates-CNC-16mm_thickness.dxf]</tt> in the defaut [https://github.com/lautr3k/RepRap-iTopie/blob/dev/build/output ./build/output] directory.
+
+[[File:ITopie plates-CNC-16mm thickness.dxf-CamBam.png|600px]]
+
+= Build manual =
+
+== Frame assembly ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_frame_1.png|All frame parts you need.
+File:ITopie_frame_2.png|Fit the rears triangles on the "U" part.
+File:ITopie_frame_3.png|Take a 3mm drillbit and adjuste to 3.5cm from the mandrel.
+File:ITopie_frame_4.png|Make some holes. '''(4x)'''
+File:ITopie_frame_5.png|Fit the assembly on the "O" part.
+File:ITopie_frame_6.png|Make more holes. '''(4x)'''
+File:ITopie_frame_7.png|Remove all parts and remake again the holes in depth. '''(8x)'''
+File:ITopie_frame_8.png|Ok !, Fit the feet on the "O" part. 
+File:ITopie_frame_9.png|Turn back and... yes ! more and more holes. '''(4x)'''
+File:ITopie_frame_10.png|Same as above, unplug the parts and remake the holes. '''(4x)'''
+File:ITopie_frame_11.png|The chamfers, optional but recommended.
+File:ITopie_frame_12.png|
+File:ITopie_frame_13.png|
+File:ITopie_frame_14.png|"O" part back side chamfers positions.
+File:ITopie_frame_15.png|Glue and screws party.
+File:ITopie_frame_16.png|Apply some glue on the two triangle.
+File:ITopie_frame_17.png|Re-Fit the rear triangle on the "U" part and press hard.
+File:ITopie_frame_18.png|Turn back and screw all together wite four 3.5x40mm screws.
+File:ITopie_frame_19.png|With a wet cloth, wipe the superfluous glue.
+File:ITopie_frame_20.png|Take the feet and apply some glue.
+File:ITopie_frame_21.png|Plug the feet and press hard.
+File:ITopie_frame_22.png|Turn back and screw all together wite four 3.5x40mm screws.
+File:ITopie_frame_23.png|As before, clean the glue.
+File:ITopie_frame_24.png|Apply some glue as pictured.
+File:ITopie_frame_25.png|Fit all together and press hard.
+File:ITopie_frame_26.png|Turn back and screw all together wite four 3.5x40mm screws.
+File:ITopie_frame_27.png|Do not forget to clean the glue.
+</gallery>
+
+At this point your frame is finished and functional. The following statement is optional but highly recommended.
+
+== Frame puttying, sanding, painting and lacquering ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_frame_28.png|Apply some wood putty, over screws head and frame connectors.
+File:ITopie_frame_29.png|When the putty is dry, sand superfluous.
+File:ITopie_frame_30.png|Clean dust from sanding.
+File:ITopie_frame_31.png|Find a good place for painting.
+File:ITopie_frame_32.png|Apply color (two coats).
+File:ITopie_frame_33.png|Apply the lacquer (two coats).
+File:ITopie_frame_34.png|Glue the printed iTopie logo.
+File:ITopie_frame_35.png|Frame assembly done!
+</gallery>
+
+== X Axis (1/2) ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_x_axis_1.png|Take one 605(z) bearing and the printed flange.
+File:ITopie_x_axis_2.png|Insert the 605(z) bearing in the printed flange.
+File:ITopie_x_axis_3.png|Take the x-end (idler side) and two LM8UU bearing.
+File:ITopie_x_axis_4.png|Push the two bearing in the x-end.
+File:ITopie_x_axis_5.png|Once is done.
+File:ITopie_x_axis_6.png|Take one M5x20mm screw, four washers of 1mm thick and one M5 nylock nut.
+File:ITopie_x_axis_7.png|Put two washers one each side of the idler bearing.
+File:ITopie_x_axis_8.png|Slid the bearing in the x-end, and lock wite the screw/nut.
+File:ITopie_x_axis_9.png|Push one M8 nut on each x-end.
+File:ITopie_x_axis_10.png|If needed, use a pliers.
+File:ITopie_x_axis_11.png|
+File:ITopie_x_axis_12.png|Take four LM8UU, eight zip ties and the x-carriage.
+File:ITopie_x_axis_13.png|Push the four LM8UU on the x-carriage.
+File:ITopie_x_axis_14.png|Secure with zip ties.
+File:ITopie_x_axis_15.png|Take the two x-end, and the two 380mm smooth rods.
+File:ITopie_x_axis_16.png|Insert the two rods in one x-end.
+File:ITopie_x_axis_17.png|Slide the x-carriage and clip the other x-end to complete.
+</gallery>
+
+== Y Axis ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_y_axis_1.png|11 x M3 nuts <br> 12 x M3 washers (do not rely on the image) <br> 11 x M3 x 30mm screws (do not rely on the image)
+File:ITopie_y_axis_2.png|Securely tighten the belt holder with two screws (washers and nuts) in the center of the y-carriage.
+File:ITopie_y_axis_3.png|Do not forget to add a washer on each screw.
+File:ITopie_y_axis_4.png|Loosely tighten the four LM8UU holders with two screws (washers and nuts) on each. We must tighten thoroughly later.
+File:ITopie_y_axis_5.png|Attach the flag of the limit with a washer on each side.
+File:ITopie_y_axis_6.png|Pay attention to the orientation of the plate and the flag.
+File:ITopie_y_axis_7.png|4 x LM8UU <br> 8 x zip ties
+File:ITopie_y_axis_8.png|Firmly press the bearing in the holder and tighten the zip ties thoroughly.
+File:ITopie_y_axis_9.png|The same with the others.
+File:ITopie_y_axis_10.png|1 x M5 x 25mm<br>1 x 605(z) bearing<br>1 x printed flange<br>1 x M5 washer<br>1 x M5 nylock nut
+File:ITopie_y_axis_11.png|Place the flanged bearing in place and insert the screw.
+File:ITopie_y_axis_12.png|Add on other side the washer and nut and tighten firmly.
+File:ITopie_y_axis_13.png|1 x Nema 17 motor<br>4 x M3 washers<br>2 x M3 x 22mm screws<br>2 x M3 x 16mm screws<br>1 x toothed pulley
+File:ITopie_y_axis_14.png|Make a groove on the shaft of the motor for a good tightening of the pulley.
+File:ITopie_y_axis_15.png|Adjust the pulley, the belt must be positioned between one and two centimeters from the base of motor.
+File:ITopie_y_axis_16.png|Secure the motor to hold it in place. Do not overtighten.
+File:ITopie_y_axis_17.png|2 x 400mm smooth rods<br>8 x zip ties
+File:ITopie_y_axis_18.png|Slide the two smooth rods.
+File:ITopie_y_axis_19.png|Clip the assembly in the frame.
+File:ITopie_y_axis_20.png|Secure the bar with the zip ties.
+File:ITopie_y_axis_21.png|It's time to tighten the four LM8UU holders of the y-carriage. Check that the carriage moves properly between each clamping.
+File:ITopie_y_axis_22.png|Attach the 800mm GT2 belt with two zip ties on is holder at the center of the carriage.
+File:ITopie_y_axis_23.png|Pass the belt around the motor pulley. Make sure the engine is released (turn left).
+File:ITopie_y_axis_24.png|Pass the belt around the idler pulley and tie it back to the center.
+File:ITopie_y_axis_24.1.png|To tighten the belt turn the motor clockwise and tighten.
+File:ITopie_y_axis_25.png|The belt is tight and the Y axis is done.
+</gallery>
+
+== Z Axis ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_z_axis_1.png|Take two nema 17 motor and two coupler. Fix the two coupler on the shaft of the motor.
+File:ITopie_z_axis_2.png|8 x M3 x 20mm screws<br>8 x M3 washers
+File:ITopie_z_axis_3.png|Firmly secure the two motor on the frame.
+File:ITopie_z_axis_4.png|1 x X-axis assembly<br>2 x 380mm smooth rods<br>2 x 360mm threaded rods<br>4 x M3 x 25mm screws<br>4 x M3 washers<br>4 x M3 nuts<br>2 x Z rod holder
+File:ITopie_z_axis_5.png|Clip the two smooth rods in the frame.
+File:ITopie_z_axis_6.png|Make sure it is fully inserted, use a hammer if necessary.
+File:ITopie_z_axis_7.png|Screw the two threaded rods in the assembly.
+File:ITopie_z_axis_8.png|Screw around 10/15 cm from the top.
+File:ITopie_z_axis_9.png|Slide the assembly on the smooth rods and guid the threaded rods into the couplers.
+File:ITopie_z_axis_10.png|Firmly tighten the couplers.
+File:ITopie_z_axis_11.png|Insert the two top bracket on the smooth rods.
+File:ITopie_z_axis_12.png|Adjust the brackets and secure them to the frame with two M3 x 20mm screws.
+File:ITopie_z_axis_13.png|Z axis is done!
+</gallery>
+
+== X axis (2/2) ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_x_axis_belt_1.png|1 x 900mm GT2 belt<br>3 x M3 x 20mm screws<br>3 x M3 washers<br>1 x toothed pulley<br>1 x Nema 17 motor<br>4 x zip ties
+File:ITopie_x_axis_belt_2.png|Adjust the pulley, the belt must be positioned between 0.5 and 1.2 centimeters from the base of motor.
+File:ITopie_x_axis_belt_3.png|Secure the motor on x-end to hold it in place. Do not overtighten.
+File:ITopie_x_axis_belt_4.png|Attach the 900mm GT2 belt with two zip ties on is holder at the center of the carriage.
+File:ITopie_x_axis_belt_4.1.png|The same with the x-carriage v2 alternative.
+File:ITopie_x_axis_belt_5.png|Pass the belt around the idler pulley.
+File:ITopie_x_axis_belt_6.png|Pass the belt around the motor pulley.
+File:ITopie_x_axis_belt_7.png|Tie it back to the center of the carriage.
+File:ITopie_x_axis_belt_8.png|Attach the 900mm GT2 belt with two zip ties on is holder at the center of the carriage.
+File:ITopie_x_axis_belt_8.1.png|The same with the x-carriage v2 alternative.
+File:ITopie_x_axis_belt_9.png|To tighten the belt turn the motor clockwise and tighten the screws.
+File:ITopie_x_axis_belt_10.png|X axis is almost done...
+File:ITopie_x_axis_belt_11.png|Adjustable Y endstop flag mounting.
+File:ITopie_x_axis_belt_12.png|...
+File:ITopie_x_axis_belt_13.png|...
+File:ITopie_x_axis_belt_14.png|Now X axis is done!
+</gallery>
+
+== Endstops and motors wiring ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_wiring_1.png|6 x M3 x 20mm screws<br>6 x M3 nuts<br>2 x M3 washers<br>2 x endstop holder<br>3 x mechanical switch
+File:ITopie_wiring_2.png|If necessary, enlarge the holes with a 3mm drill or use M2 screws and nuts.
+File:ITopie_wiring_3.png|Ready for soldering ?
+File:ITopie_wiring_4.png|Depending on the location of your electronic board, cut and twist the wires at needed length.
+File:ITopie_wiring_5.png|Tinning endstop pads.
+File:ITopie_wiring_6.png|Tinning wires ends. Use the retractable sheath to hold in the pliers.
+File:ITopie_wiring_7.png|Weld wires.
+File:ITopie_wiring_8.png|Fix retractable sheath.
+File:ITopie_wiring_9.png|As the soldering iron is hot, lengthen the X, Y and Z motor wires.
+File:ITopie_wiring_10.png|...
+File:ITopie_wiring_11.png|...
+</gallery>
+=== X axis ===
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_wiring_12.png|...
+File:ITopie_wiring_13.png|...
+File:ITopie_wiring_14.png|...
+File:ITopie_wiring_15.png|...
+File:ITopie_wiring_16.png|...
+File:ITopie_wiring_17.png|...
+File:ITopie_wiring_18.png|...
+File:ITopie_wiring_19.png|...
+File:ITopie_wiring_20.png|...
+File:ITopie_wiring_21.png|...
+File:ITopie_wiring_22.png|...
+File:ITopie_wiring_23.png|...
+File:ITopie_wiring_24.png|...
+File:ITopie_wiring_25.png|...
+File:ITopie_wiring_26.png|...
+</gallery>
+=== Y axis ===
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_wiring_32.png|...
+File:ITopie_wiring_33.png|...
+File:ITopie_wiring_35.png|...
+File:ITopie_wiring_36.png|...
+</gallery>
+=== Z axis ===
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_wiring_27.png|...
+File:ITopie_wiring_28.png|...
+File:ITopie_wiring_29.png|...
+File:ITopie_wiring_30.png|...
+File:ITopie_wiring_31.png|...
+File:ITopie_wiring_34.png|...
+</gallery>

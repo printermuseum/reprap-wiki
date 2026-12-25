@@ -1,0 +1,85 @@
+{{Development
+<!--Header-->
+|name = Kinirap
+|status = concept
+<!--Image-->
+|image = Kinirap.JPG|200px
+<!--General-->
+|description = a k'nex repstrap variation
+|license = [[GPL]]
+|author = Emmanuel
+|reprap = MiniMaker
+|categories = Development
+|cadModel = 
+|url = 
+}}
+
+== Kinirap, a K'nex Repstrap ==
+After discussing about the possibility to make a Lego RepStrap with a friend, I thought about the K'nex.
+Since April, I had the time to collect some inspiration bellow, but today I started to play with that :)
+
+'''Good to know''' : the standard hole in the k'nex pieces fit m6 rod (that's also why I wanted to make a sort of ''huxley'k'nex'')
+
+=== Inspiration ===
+*[[Lego_RepStrap]]
+*[http://forums.reprap.org/read.php?152,72198 MendeLego]
+*[http://www.instructables.com/id/3D-chocolate-printer-made-from-LEGO/ 3D printer made from Lego]
+*[http://www.flickr.com/photos/25968780@N03/4410020068/ K'nex reprap frame]
+*[http://www.instructables.com/id/Reprap-Mendel-Knex-Frame/ Reprap Mendel K'nex Frame]
+* and the minimaker, to finally try with a cubic shape
+
+=== First thought ===
+
+This frame, used to support a white background to take photos, reminded me the mendel frame
+<flickr>5752210400|center</flickr>
+
+I started by trying to reproduce the triangular shape
+<flickr>5751667213|center</flickr>
+
+=== The cubic shape ===
+
+The k'nex were not really practical to make a mendel-like structure. So I tried the other known approach : a cube.
+<flickr>5752210928|center</flickr>
+
+More on flickr [http://www.flickr.com/photos/watsdesign/sets/72157626664862219/ here]
+
+
+<videoflash type="youtube">lHuL-0f7p40</videoflash>
+
+<videoflash type="youtube">C8OR_h5_3FI</videoflash>
+
+<videoflash type="youtube">XWTh5iZwnbo</videoflash>
+
+<videoflash type="youtube">k4TH_b8yVV4</videoflash>
+
+
+It's far from working (adding motor mount, etc).
+
+But it was fun to build and improve.
+And maybe can serve to introduce reprap to people and childrens (even if we know [http://www.youtube.com/watch?v=1osdnKzj-1k some] who already love their 3d printer ^^)
+
+<flickr>5751672151|center</flickr>
+
+
+<flickr>5754294627|center</flickr>
+
+Adding the central carriage
+
+<flickr>5754295169|center</flickr>
+
+
+<flickr>5754842046|center</flickr>
+
+==== Volume ====
+250 mm
+
+350 mm
+
+280 mm
+
+==== Print volume (theoric) ====
+X: 110 mm
+
+Y: 110 mm
+
+Z: 90 mm

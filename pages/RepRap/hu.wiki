@@ -1,0 +1,89 @@
+{{Languages|RepRap}}
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Üdvözlet a <span id="projectName" style="color:#005288;">RepRap.org-on</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+<b>A RepRap</b> egy [[http://hu.wikipedia.org/wiki/Szabad_szoftver szabad]] [[http://hu.wikipedia.org/wiki/3D_nyomtató asztali 3D nyomtató]] műanyag tárgyak készítéséhez. Amióta a RepRap sok része műanyag és a RepRap-pel nyomtathatóak azok, a RepRap egy [[wikipedia:Self-replicating machine|önreprodukáló gép]] - bárki, bármikor építhet a megadott anyagokból egyet.  Azt is jelenti - ha van egy RepRap-ed - sok hasznos dolgot nyomtathatsz, vagy készíthetsz [[Media:Three_mendels_parent_children.jpg|egy másik RepRap-et]] a [[Loaner Program|barátaidnak]]...
+
+'''A RepRap mintegy önreprodukáló gép''', mindenki számára szabadon hozzáférhető.  A 3D nyomtatást tárgyak másolására használjuk, ha ismersz más másolásra alkalmas technológiát és megosztanád azt, akkor ezen a weboldalon ezt is megteheted.
+
+'''A Reprap.org egy közösségi projekt''', ami azt jelenti, hogy a legtöbb oldal szerkeszthető, vagy ami ennél is jobb, új oldalak is készíthetők.  A mi [[Közöségi_portál|közösségi portálunkon]] és az [[Development|Új fejlesztések]] oldalakon sok információt találsz.  Klikkelj a bal oldali a linkeken és fedezz fel sok információt a website-on. Találhatsz tartalmakat [[Translations|más nyelvekre is lefordítva]].
+
+'''A RepRap''' volt az első alacsony költségű 3D-s nyomtató, és a RepRap Projekt elindította a nyílt forrású 3D-s nyomtatás forradalmát.  A jobb oldali videó ezt mutatja be.
+
+
+<div style="position:relative; TOP:-10px; LEFT:0px;">[[Image:Reprap-qr-logo-wide.png|150px|link=RepRap-QR]]</div>
+
+</td>
+<td valign="top">
+<videoflash type="vimeo">5202148</videoflash>
+</td>
+</tr>
+</table>
+
+
+<center style="font-weight:bold;size=+5px">[[About/hu|A projektről]]   |   [[A RepRap tárgykönyvtár|RepRappelhető tárgyak]]   |   [[Közöségi portál]]   |   [[RepRap help|Help and support]]</center>
+</div>
+</div>
+
+<br>
+<center style="font-weight:Bold;">RepRap gép építése</center>
+
+<center>Ha Ön egy új RepRap építő, akkor érdemes a [[Prusa Mendel/hu|Prusa Mendel-lel]] kezdeni.
+</center><br>
+
+<center>
+{{Notice2|'''Az eredeti Mendel'''|
+[[File:mendel.jpg|x120px]]
+
+Az első Mendel terv
+* [[Mendel|Áttekintés]]
+{{RepRap Links|
+* |prefix=* |name=Mendel}}|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''Prusa Mendel'''|
+[[File:assembled-prusa-mendel.jpg|x120px]]
+
+Faster-to-build Mendel
+* [[Prusa|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Prusa}}|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''Huxley'''|
+[[File:huxley.jpg|x120px]]
+
+The travel-sized RepRap
+* [[Huxley|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Huxley}}|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''Legacy: Darwin'''|
+[[File:All_3_axes_fdmd_sml.jpg|x120px]]
+
+The first RepRap
+* [[Darwin|Overview]]
+
+
+|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+</center>
+
+
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Recent Wiki Changes</h2>
+
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[Category:Community/hu| ]]
+[[Category:Categories/hu| ]]

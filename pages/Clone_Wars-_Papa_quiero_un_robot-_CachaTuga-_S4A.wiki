@@ -1,0 +1,97 @@
+==Introducción==
+
+===Futuro a corto plazo===
+===Fuentes===
+Las fuentes que voy generando se pueden encontrar en el repositorio de [https://bitbucket.org/jmartinz/cachatuga/src bitbucket]
+
+==Iteración 0==
+===== Nuevos Bloques añadidos =====
+Para añadir los nuevos bloques correspondiente a las cuatro primitivas hay que hacerlos siguiente:
+
+En la clase ArduinoScratchSpriteMorph bajo el protocolo  cachatuga commands he creado las nueva variables:
+*turtleBotDirections  
+<code lang='smalltalk'>
+
+ turtleBotDirections
+ 
+ 	^ #(
+ 		  'forward'
+ 		  'backward'
+ 	)
+</code>
+
+*y turtleBotDirections  
+<code lang='smalltalk'>
+
+ turtleBotTurnDirections
+ 
+ 	^ #(
+ 		  'right'
+ 		  'left'	
+ 	)
+</code>
+
+
+Para que se puedan utilizar hay que añadirla en el método uncoloredargMorphFor de la clase CommandBlockMorph  de la categoría  Scratch-Blocks
+
+<code lang='smalltalk'>
+ 	$j = t2 ifTrue: [^ ChoiceArgMorph new getOptionsSelector: #turtleBotDirections].
+ 	$J = t2 ifTrue: [^ ChoiceArgMorph new getOptionsSelector: #turtleBotTurnDirections].
+</code>
+
+
+Finalmente se pueden añadir los bloques en la categoría de sistema  S4A en la clase ArduinoScratchSpriteMorph en el método blockSpecs:
+<code lang='smalltalk'>
+ 	-
+ 	('turtle move %n steps'			-	turtleGo: 4 )
+ 	('turtle turn %n grades %j'		-	turtleTurn:direction: 90 'right')
+ 	('turtle pen up'			-	turtlePenUp)
+ 	('turtle pen down'			-	turtlePenDown)
+</code>
+
+
+
+===== Nuevos Métodos añadidos ===== 
+En la categoría de sistema  S4A en la clase ArduinoScratchSpriteMorph  en el protocolo cachatuga commands he añadido los siguientes métodos:
+*turtleGo: steps direction: direction
+
+<code lang='smalltalk'>
+ turtleGo: steps direction: direction 
+ 	'backward' = direction
+ 		ifTrue: 
+ 			[self arduinoBoard servomotor: 4 direction: 'anticlockwise'.
+ 			self arduinoBoard servomotor: 7 direction: 'clockwise'].
+ 	'forward' = direction
+ 		ifTrue: 
+ 			[self arduinoBoard servomotor: 4 direction: 'clockwise'.
+ 			self arduinoBoard servomotor: 7 direction: 'anticlockwise']
+</code>
+
+*turtlePenDown
+*turtlePenUp
+*turtleTurn: grades direction: direction
+
+===== Traducción ===== 
+La traducción de los bloques se realiza en el archivo correspondiente (es.po para español) en el subdirectorio locale.
+
+==Proyectos==
+{| class="wikitable"
+|-
+|
+[[File:CachaTuga.jpg|border|100px|link=Clone Wars: Papa quiero un robot: CachaTuga]]
+| [[Clone Wars: Papa quiero un robot: CachaTuga| Cachatuga]]
+|}
+{| class="wikitable"
+|-
+|
+[[File:Papaquierounrobot.jpg|border|100px|link=Clone Wars: Papa quiero un robot]]
+| [[Clone Wars: Papa quiero un robot|¡Papá quiero un robot!]]
+|}
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category :Papa quiero un robot/es |Papá quiero un robot]]

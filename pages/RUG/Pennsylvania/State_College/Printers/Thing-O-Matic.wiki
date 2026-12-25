@@ -1,0 +1,83 @@
+[[File:Unit_makerbot_mk6plus.png]]
+
+<br style="clear: both" />
+----
+
+
+=Operating Specifications=
+
+{| class="wikitable" style="text-align: center;"
+!colspan=8 |Operating Specifications
+
+|-
+!Name
+!Status
+!Design
+!Electronics
+!Firmware
+!Extruder
+!Temperature
+!Comments
+|-
+<onlyinclude>
+|[[RUG/Pennsylvania/State_College/Printers/Thing-O-Matic | ToM Mk6+]] [[File:Unit_makerbot_mk6plus.png|25px|link=RUG/Pennsylvania/State College/Printers/Thing-O-Matic|alt=ToM 6+]]
+</onlyinclude>
+|style="background-color: green;"|Working
+|[http://wiki.makerbot.com/thingomatic Makerbot Thing-O-Matic]
+|[[Generation_4_Electronics|Generation 4]]
+|v3.1
+|[http://wiki.makerbot.com/stepstruder-mk6-plus-assembly Stepstruder Mk6+]
+[http://www.thingiverse.com/thing:4969 Controller: v3.6 w/Atmega 168]
+|225C
+|Working correctly.  Use ReplicatorG 0037 and SF35. ABS ONLY, no PLA.  
+<onlyinclude>
+|-
+
+|}
+
+=Current Status=
+
+{|class="wikitable" border="1" style="border-collapse:collapse;
+!Date
+!Notes
+|-
+
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+|-
+|1 May 2014
+|Successfully printed a service print on the bot 
+|-
+|29 April 2014
+|First successful complete print 
+|-
+|15 April 2014
+|Parts warping badly.  Strange settings issues. 
+|-
+|27 February 2014
+|Replacement IC arrived 
+|-
+|29 February 2014
+|Replacement chip installed 
+|-
+|17 February 2014
+|Infamous toolhead 0 not found issue.  Suspecting an IC on the motherboard or EC 
+|-
+|}
+
+=Details=
+
+PSU Unit ToM
+*Model: Makerbot Thing-o-Matic Mk6+
+*Owner: Dr. Timothy Simpson
+*Bot No. 4283
+*Assembled: December 2011
+
+=Gallery=
+[[file:Maker_Bot5_12.JPG|300px]]
+
+[[User:Jarred|Jarred]] ([[User talk:Jarred|talk]]) 11:39, 2 May 2014 (PDT)
+
+<br><br><br><br>
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

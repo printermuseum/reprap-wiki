@@ -1,0 +1,23 @@
+{{Development
+<!--Header-->
+|name = IeC
+|status = Experimental
+<!--Image-->
+|image = .jpg
+<!--General-->
+|description = IeC HotEnd
+|license = GPL
+|author = Dalfiume Davide
+|reprap = 
+|categories = [[:Category:Hot End|Hot End]][[Category:Hot End]], [[:Category:Extruders|Extruders]][[Category:Extruders]]
+|cadModel = 
+|url = [http://www.immaginaecrea.it/iec-progetti/hot-ends-iec.html?start=3]
+}}
+
+==Introduzione==
+
+L'hotend IeC è stato sviluppato per l'ottimizzazione dei carichi e della velocità delle rampe di salita della temperatura.
+Una particolare cura negli accoppiamenti della "Thermal Barrier" (Barriera termica) e l'utilizzo di ptfe di 8 mm. di diametro
+permettono una eccellente stabilità di temperatura unita ad una altrettanto stabile qualità di stampa nel tempo.
+Il filo NiCr che compone il riscaldatore impregnato "attorno" alla "camera di fusione" ed il termistore altrettanto impregnato ed a circa 1 mm. dalla camera stessa permettono una velocità di riscaldamento ottimale ed un bassissimo carico in consumi sulla elettronica di gestione.
+Eccellente per la stampa a "multiestrusione" con supporto o multimateriale.

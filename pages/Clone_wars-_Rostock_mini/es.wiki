@@ -1,0 +1,394 @@
+<center>[[Clone_wars:_Rostock_mini/es|Español]] • [[Rostock_mini|English]]</center>
+
+{{Development
+|name = Rostock mini
+|status = experimental
+|image = Deltaprogress.jpg
+|description = Rostock mini es una impresora 3D portable de las de tipo delta basada en el diseño original de Johann.
+|license = [[GPL]]
+|author = Bwevans
+|reprap = Rostock
+|categories = [[:Category:Delta |Delta]] [[Category:Delta|Rostock]] 
+|cadModel = On [http://www.thingiverse.com/thing:32850 Thingiverse]
+|url = [http://www.thingiverse.com/thing:32850 Rostock mini on Thingiverse]
+}}
+
+==Descripción general==
+
+[[Image:Deltaprogress.jpg|thumb|235px|right|Rostock Mini en progreso]]
+
+Rostock mini es una impresora 3D delta basada en el diseño modificado de Rostock original creada por Johann. La impresora está diseñada para tener un volumen de construcción más pequeño, más compacto, portable, y con un diseño más amigable. 
+
+'''Este diseño sigue siendo experimental y no está totalmente probado.'''
+
+== Criterios de diseño ==
+Las modificaciones de este diseño fueron impulsadas por tres factores: 
+#Para experimentar con la configuración delta en una impresora con una huella física más pequeña.
+#Para determinar si el diseño original Rostock podría hacerse más rígido (y por lo tanto no necesita la estructura de madera pesada) si se redujera la altura vertical de manera notable.
+#Y finalmente diseñar un más elegante y paramétrico marco inferior y superior adecuado para el corte por láser en madera o metracrilato.
+
+Mientras que este diseño puede ser ampliado para que la cama de impresión se adapte a 8x8 pulgadas o más, la altura vertical debe estar limitada a tal vez 8 pulgadas para mantener el bastidor rígido. Por el contrario, debido al par necesario para mover la plataforma del fusor, se requieren motores NEMA17; por lo que es difícil de escalar cualquier diseño menor a una cama de impresión de 6x6 pulgadas.
+
+* Volumen de impresión: 152x152x192 mm
+* Volumen de la máquina total: Está por definir.
+* Superficie de impresión: 152x152 mm
+
+'''Nota del diseñador''' While this design started as a way to explore really small delta-style printers, the need for the vertical towers to be greater than twice the height as the diagonal rods are long combined with the size of the effector platform and the need for motor torque in excess of 3kg-cm means that a build volume of 6"x6"x6" is about as small as this design can reasonably go. As most of the design efforts were spent on both making the design more parametric and designing a new upper and lower frame, the Rostock mini has failed in making a significantly smaller printer and has in effect simply become a more parametric version of the standard Rostock with a cool laser-cut frame. Even with that said, the Rostock mini is approximately 16" shorter and a few inches narrower than the original Rostock.
+
+== Historia==
+La impresora Rostock mini ha sido diseñada por [http://www.thingiverse.com/bwevans Brian Evans]. <br/>
+Basada en la innovadora [[Rostock|Rostock delta 3D printer designed by Johann]]. <br/>
+Contribución adicional y diseño paramétrico por [https://github.com/GregFrost/rostock Greg Frost]. <br/>
+Las anotaciones de desarollo se pueden encontrar en [https://web.archive.org/web/20121026030443/http://hardwired.cc/ http://hardwired.cc/].<br/>
+Lanzamiento original: Está por definir.<br/>
+
+==Archivos originales==
+Todos los archivos originales se pueden encontrar en [http://www.thingiverse.com/thing:32850 Thingiverse]. <br/>
+Los archivos están bajo licencia [[GPL]] open license.<br/>
+
+==Lista de materiales== 
+La lista de materiales aún está siendo subsanada, pero aquí está una buena parte de ella.
+
+===Piezas impresas===
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" width="100" | Imagen 
+! scope="col" class="unsortable" width="200" | Pieza (STL) 
+! scope="col" width="60" | Cantidad 
+! scope="col" width="100" | Tiempo impresión 
+! scope="col" class="unsortable" width="800" | Comentarios
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Motor end.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Motor end]
+| 3
+| 
+| 
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Idler end.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Idler end]
+| 3
+| 
+|  
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Carriage.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Carriage]
+| 3
+| 
+| 
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_U-joints.png|100px]]
+| [http://www.thingiverse.com/thing:32850 U-joints]
+| 12
+| 
+| 
+No son necesarias si se opta por otra manera de unión de las barras (ej traxas, junta magnética...)
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Jaws.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Jaws]
+| 12
+| 
+|
+No son necesarias si se opta por otra manera de unión de las barras (ej traxas, junta magnética...)
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Platform.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Platform]
+| 1
+| 
+| 
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Hotend mount.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Hotend mount]
+| 1
+| 
+| 
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Fan mount.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Fan mount]
+| 1
+| 
+| 
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Extruder.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Extruder]
+| 1
+| 
+| 
+|-
+|}
+
+===Partes cortadas en laser===
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" width="100" | Imagen 
+! scope="col" class="unsortable" width="200" | Pieza 
+! scope="col" width="60" | Cantidad 
+! scope="col" class="unsortable" width="900" | Comentarios
+|- align="center"
+| [[File:CW_Rostock_mini_Lower_frame.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Lower frame]
+| 1
+| Espesor 6 mm. Se puede realizar en metracrilato o madera.
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Upper_frame.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Upper frame]
+| 1
+| Espesor 6 mm. Se puede realizar en metracrilato o madera.
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_Printbed_insulator.png|100px]]
+| [http://www.thingiverse.com/thing:32850 Printbed insulator]
+| 1
+| Espesor 3 mm. Se puede realizar en corcho.
+La función de este elemento es aislar la cama caliente.
+|-
+|- align="center"
+| [[File:CW_Rostock_mini_NEMA17_gaskets.png|100px]]
+| [http://www.thingiverse.com/thing:32850 NEMA17 gaskets]
+| 3
+| Espesor 3 mm. Se puede realizar en corcho.
+Sirven para amortiguar vibraciones. También se pueden imprimir con filamentos flexibles (filaflex, flexiSmart...)
+http://www.thingiverse.com/thing:713203
+|}
+
+===Electronica===
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" width="100" | Imagen 
+! scope="col" class="unsortable" width="200" | Nombre 
+! scope="col" width="60" | Cantidad 
+! scope="col" class="unsortable" width="900" | Comentarios
+|- align="center"
+| [[File:Motor_Nema_17.png|100px]]
+| [http://reprap.org/wiki/Clone_wars:_Glosario/es#NEMA_17_.28Dimensiones_de_la_base_del_motor.29 NEMA17]
+| 3
+| 4.7kg-cm de par de fuerza o superior
+|-
+|- align="center"
+| [[File:2011-04-11-rodamiento.jpg|100px]]
+| [http://reprap.org/wiki/Clone_wars:_Glosario/es#Rodamientos_Radiales_de_Bolas_.28o_bearings.29 Rodamientos Lineales 608ZZ]
+| 6
+|  
+|-
+|- align="center"
+| [[File:Rodamiento_lineal_de_bolas_LM8UU.png|100px]]
+| [http://reprap.org/wiki/Clone_wars:_Glosario/es#Rodamientos_Lineales Rodamiento lineal de bolas LM8UU]
+| 6
+| 
+|-
+|- align="center"
+| [[File:Polea-gt2.jpg|100px]]
+| [http://reprap.org/wiki/Clone_wars:_Glosario/es#GT2_.28Correas_de_sincronizaci.C3.B3n_y_poleas.29 Polea de 36 dientes para correa GT2]
+No es exactamente la de la foto
+| 3
+| Con 40 dientes también funcionará
+|-
+|- align="center"
+| [[File:Correa_GT2_6mmx1m.png|100px]]
+| [http://reprap.org/wiki/Clone_wars:_Glosario/es#GT2_.28Correas_de_sincronizaci.C3.B3n_y_poleas.29 Correa GT2]
+| 3
+| Largo: 976mm (ó cómo se haya configurado); Paso: 2.0mm 
+|-
+|- align="center"
+| [[File:Finaldecarreramecanico.jpg|100px]]
+| [http://reprap.org/wiki/Clone_wars:_Glosario/es#EndStop_.28Final_de_carrera.29 Final de carrera mecánico]
+No es exactamente el de la foto
+| 3
+| OMRON SS-5 (ó similar); este tipo de final de carrera no tiene palanca [https://www.google.es/search?q=OMRON+SS-5&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjogqPiy8_KAhUBSBoKHYVXA-0Q_AUIBygB&biw=606&bih=581]
+|-
+|- align="center"
+| [[File:Heatbed.jpg|100px]]
+| [http://reprap.org/wiki/Clone_wars:_Glosario/es#Heatbed_.28Cama_o_base_caliente.29 Cama caliente]
+| 1
+| Opcional
+|-
+|- align="center"
+| [[File:Hotend.JPG|100px]]
+| [http://reprap.org/wiki/Clone_wars:_Glosario/es#HotEnd_.28Fusor.29 hotend]
+| 1
+| 
+|-
+|- align="center"
+| [[File:Ventilador_50x50mm.png|100px]]
+| Ventilador de refrigeración
+| 1
+| Tamaño: 40 mm
+|-
+|- align="center"
+| [[File:Sanguinololu.Rojo.jpg|100px]]
+| [http://www.reprap.org/wiki/Clone_wars:_Glosario/es#Sanguinololu Sanguinololu controller]
+| 1
+| O Cualquier otro controlador de RepRap (arduino+RAMPS, SAV miki...)
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| N-channel MOSFET
+| 1
+| IRF540 o similar
+|-
+|}
+
+===Hardware===
+{| class="wikitable sortable" 
+! scope="col" class="unsortable" width="100" | Imagen 
+! scope="col" class="unsortable" width="200" | Nombre 
+! scope="col" width="60" | Cantidad 
+! scope="col" class="unsortable" width="900" | Comentarios
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| Tornillo métrica 2.5mm y longitud 10mm
+| 6
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| Tornillo métrica 3mm y longitud 10mm
+| 7
+| Cabeza plana
+|-
+|- align="center"
+| [[File:Tornillo_M3x12.png|100px]]
+| Tornillo métrica 3mm y longitud 12mm
+| 76
+| 
+|-
+|- align="center"
+| [[File:Tornillo_M3x16.png|100px]]
+| Tornillo métrica 3mm y longitud 16mm
+| 12
+|
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| arandela con díametro exterior ampliado de métrica 3
+| 30
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| arandela de métrica 3
+| 40
+| 
+|-
+|- align="center"
+| [[File:Tuerca_M3.png|100px]]
+| tuerca métrica 3
+| 56
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| Tornillo métrica 4mm y longitud 16mm
+| 20
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| arandela de métrica 3
+| 20
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| tuerca métrica 4
+| 4
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| tornillo métrica 8
+| 3
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| arandela métrica 8
+| 6
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| tuerca métrica 8
+| 3
+| 
+|-
+|- align="center"
+| [[File:Varilla_lisa_cromada_8x370.png|100px]]
+| Varilla lisa cromada Ø 8mm x 492mm (ó cómo se haya configurado)
+| 6
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| Tubo de fibra de carbono rígido 4,77mm x 166mm (ó cómo se haya configurado)
+| 6
+| 
+|-
+|- align="center"
+| [[File:Obras.jpg|100px]]
+| vidrio de borosilicato de espesor 3/16 pulgadas
+| 1
+| Superficie 6 x 6 pulgadas
+|}
+
+==Guía de montaje==
+[[File:Rostock_mini.png|300px|Rostock_mini.scad]]<br/>
+<br/>
+Para ver cómo está montado la impresora Rostock mini , consulte el archivo OpenSCAD, Rostock_mini.SCAD, la foto de arriba y los archivos originales. El montaje es el siguiente:
+
+[[File:Motorend_500.jpg|400px|Motor End]] [[File:Idlerend_500.jpg|400px|Idler End]]
+
+[[File:Carriage_500.jpg|400px|Carriage]]  [[File:Platform_500_v2.png|400px|Platform]]
+
+[[File:Platform2_500.jpg|400px|Platform2]]  [[File:Extruder_500.jpg|400px|Extruder]]
+
+[[File:Endstops_500.jpg|400px|Endstops]]  [[File:Wiring_500.jpg|400px|Wiring]]
+
+[[File:Installing_bootloader_500.jpg|400px|Installing bootloader]]<br/>
+
+==Videotutoriales==
+
+Estos videotutoriales son para el modelo Rostock Mini Pro (un modelo muy similar al que se documenta en esta página de la wiki) y aunque no sean una guía literal son muy válidos para organizarse un esquema de como es el montaje de la impresora.
+
+*[https://www.youtube.com/watch?v=VDQcLt4j0Pk Parte 1 impresora 3D Rostock Mini presentación de la caja]
+*[https://www.youtube.com/watch?v=AZ5arfsqLLw Parte 2 impresora 3D Rostock Mini Ensamble Motores]
+*[https://www.youtube.com/watch?v=H2nOdcRZDzk Parte 3 impresora 3D Rostock Mini Ensamble Base]
+*[https://www.youtube.com/watch?v=hhfPPfcxrN8 Parte 4 impresora 3D Rostock Mini Ensamble varillas]
+*[https://www.youtube.com/watch?v=Zud0aofs2KM Parte 5 impresora 3D Rostock Mini Baleros lineales]
+*[https://www.youtube.com/watch?v=NhHLPAC8wEg Parte 6 impresora 3D Rostock Mini Ensamble Brazos]
+*[https://www.youtube.com/watch?v=rRV2ZyYKm3s Parte 7 impresora 3D Rostock Mini Parte superior]
+*[https://www.youtube.com/watch?v=AloTH8SzVxQ Parte 8 impresora 3D Rostock Mini Carro]
+*[https://www.youtube.com/watch?v=1mkU1VeVGqc Parte 8.1 impresora 3D Rostock Mini carro]
+*[https://www.youtube.com/watch?v=PV5f8UNUB6Y Parte 9 impresora 3D Rostock Mini extrusor]
+*[https://www.youtube.com/watch?v=LeXGZca3OFE Parte 10 impresora 3D Rostock Extrusor]
+*[https://www.youtube.com/watch?v=Rry0HnBJHuY Parte 11 impresora 3D Rostock bandas]
+*[https://www.youtube.com/watch?v=fHOqENlh8bA Parte 12 impresora 3D Rostock ventilador]
+*[https://www.youtube.com/watch?v=1b52rj8FLdQ Parte 13 impresora 3D Rostock Endstops]
+*[https://www.youtube.com/watch?v=NWLOI-hhYek Parte 14 impresora 3D Rostock Completa]<br/>
+*[https://www.youtube.com/watch?v=FbnuVS84kBQ Calibrar Torres Mini Delta]
+*[https://www.youtube.com/watch?v=WH0cMFhkdr8 Calibrar altura Mini Delta]
+
+==Mejoras de la comunidad Clone Wars==
+*[http://www.thingiverse.com/thing:675477 Plataforma impresa, desarrollada por Victor Barahona]
+Con esta plataforma evitamos tener que cortar la plataforma por laser.
+
+<br/>
+
+==Link==
+
+<br/>
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

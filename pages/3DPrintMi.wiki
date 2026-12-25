@@ -1,0 +1,120 @@
+{{Languages}}
+{{RepRapNavigation|name=3DPrintMi}}
+
+{{Development
+|name = 3DPrintMi - Print. Make. Innovate.
+|status = working
+|image = CAD3DPMI.JPG
+|description = Open Frame Reprap
+|license = [[GPL]]
+|author = Gyronictonic
+|reprap = [[Printrbot]] [[Wallace]]
+|categories = 
+|cadModel  = [http://www.thingiverse.com/thing:95339 Thingiverse]
+
+[http://grabcad.com/library/3dprintmi-3d-printer-onshape-cad-1 GrabCAD]
+
+[http://cad.onshape.com/documents/5812833c08bc5710530796a1/w/b5d53ed881955a56dd796735/e/c0410403e3bad519e79c0b28 Onshape]
+|url = [http://gyroe3dprinter.blogspot.com/ Build Log]
+}} 
+
+==Introduction==
+3DPrintMi combines the minimalistic, open frame style of the [[Printrbot]]/[[Wallace]] with the fixed Y Gantry system of the [[Mendel]]. The printed parts are designed to be produced rapidly, efficiently and assembled easily. 
+
+The primary goal for this printer was to incorporate the maximum number of printed parts, thus enabling self replication. Built from the ground up, this RepRap requires very little tooling and does not need specially made parts (e.g. lasercut pieces) for it to function. 
+
+In 2013, 3DPrintMi entered the "Interim Personal Manufacturing Prize" aka [[Gada Prize]] competition for $20,000 and placed 3rd out of 50 applicants. 
+
+==Current Features==
+
+*In compliance with [[Vertical X Axis Standard]], compatible with Mendel style X gantry
+*Fully printed Y carriage platform
+*Extruder mount compatible with Wade Extruder/Bowden or Direct Drive(MakerBot Extruder)
+*Adjustable frame allows increased build volume 
+*Auto-leveling 
+*Blower cooling fan 
+
+==Specifications==
+
+===3DPrintMi Mini===
+<gallery >
+image:3DPrintMi-Mini.PNG
+</gallery>
+*'''Total Cost: $281+'''
+*Material Cost
+**Printed Parts: $20 ($0.3 per cc) about half a spool
+**Hardware: $105+
+**Electronics: $156+
+*Printed Parts: 33 (37 with extruder)
+*Non-Printed Parts: 279
+*Build Area: 152 x 152 x 152 mm (6" x 6" x 6")
+*Accuracy: 0.15mm 
+*Speed: 80mm/s perimeter, 110mm/s infill 
+
+===3DPrintMi Plus===
+<gallery >
+image:3DPrintMi-Plus.PNG
+</gallery>
+*'''Total Cost: $308+'''
+*Material Cost
+**Printed Parts: $22 ($0.3 per cc) about half a spool
+**Vitamins: $130+
+**Electronics: $156+
+*Printed Parts: 37 (41 with extruder)
+*Non-Printed Parts: 295
+*Build Area: 200 x 200 x 200 mm (8" x 8" x 8")
+*Accuracy: 0.15mm
+*Speed: 80mm/s perimeter, 110mm/s infill 
+
+===Aluminum 3DPrintMi Plus===
+<gallery >
+image:Aluminum-3dprintmi.jpg
+</gallery>
+*'''Total Cost: $315+'''
+*Material Cost
+**Printed Parts: N/A
+**Vitamins: 155+
+**Electronics: $160+
+*Printed Parts: 51
+*Non-Printed Parts: 372
+*Build Area: 200 x 200 x 200 mm (8" x 8" x 8")
+*Accuracy: 0.10mm
+*Speed: 100mm/s perimeter, 120mm/s infill 
+
+=Videos=
+{{#ev:youtube|9lfONhUdHPo|480x270|left|Assembly of the '''3DPrintMi'''}}
+<br>
+<br>
+<br>
+
+{{#ev:youtube|7hH3ASi5rJ0|480x270|left|My first RepRap printing the '''3DPrintMi'''}}
+<br>
+<br>
+<br>
+
+{{#ev:youtube|jkWKzN3Rvwo|480x270|left|3DPrintMi printing the [[http://www.thingiverse.com/thing:18479 Tree Frog by MorenaP]]}}
+<br>
+<br>
+<br>
+
+{{#ev:youtube|C-fGKSsrgCo|480x270|left|Printrbot+ and his son (my first RepRap, father of '''3DPrintMi''') printing together}}
+<br>
+
+=Additional Info=
+*Estimated assembly time = 2 - 3 hours (excludes electronic/board assembly)
+*Estimated total print time of a printed set = 28+ hours 
+*Estimated total plastic usage of a printed set = 370 cc @ 60% infill
+*Power requirement = 80W to 100W (Hotend @ 240C, Hotbed @ 95C)
+
+=Documentation=
+*[[https://docs.google.com/document/d/1aYu1mVV19soNsKz4Otz3A2lwR6gOcMCqEjHCK4z0pQk/edit?usp=sharing Revision Log]]
+*[[http://gyroe3dprinter.blogspot.com Build Log]]
+*[[http://www.thingiverse.com/download:815173 Bills of Material]]
+*[[http://www.thingiverse.com/thing:95339 Printed Parts]]
+*[[http://www.thingiverse.com/download:271231 STEP files]]
+*[[http://www.instructables.com/id/3DPrintMi-Assembly-Guide Assembly Guide]]
+
+==Future Development==
+*Currently evaluating new features
+
+[[category: wiki editing]]

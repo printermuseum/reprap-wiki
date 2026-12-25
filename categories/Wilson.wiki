@@ -1,0 +1,61 @@
+{{Development
+|name = Wilson
+|status = working
+|image = wilson.jpg
+|description = A reprap built with Aluminum Extrusions for framing.
+|license = [[GPL]]
+|author = MRice
+|reprap = Prusa i3
+|categories = {{tag | Prusa i3 Derivate}},
+{{tag|Cartesian-XZ-head}},
+{{tag|T-Slot}}
+|cadModel = [https://github.com/mjrice/Wilson GitHub mjrice/wilson]
+}}Reprap Wilson is a descendant of the [[Prusa i3]] style reprap. It also has elements similar to the [https://www.lulzbot.com/ Lulzbot Taz] (particularly the Wilson II).
+
+The main goal of Wilson was to replace the frame with one built from standard Aluminum extrusions (2020).  Additionally, the design has a parametric build area, meaning it is relatively easy to scale the X, Y, and Z axis within reason.  I've also made an effort to reduce the number of unique parts used as much as possible, and incorporated some other design ideas that I have tried on the Prusa i3 previously (monolithic Y ends, easy adjustment of the Z limit switch, integrated endstop holders, among others).  
+
+The standard BOM is for a 200mm&sup3; build area (Wilson TS) and 200x300x200 (Wilson II).
+
+Source files for Wilson can be found on github: [http://github.com/mjrice/wilson http://github.com/mjrice/wilson]
+
+A community forum for the Wilson design is hosted here: [http://community.reprapwilson3d.com community.reprapwilson3d.com]
+
+=== Build Variants ===
+
+There are three versions of the reprap Wilson design, the newer [[Wilson II]] and two predecessors designated as the R and T Series, or simply RS and TS.
+
+==== [[Wilson II]] ====
+{| border=0 width="50%"
+|In comparison to the original Wilson design, the changes with Wilson II are:
+
+# The smooth rods are all 10mm (vs 8mm)
+# The upright frame consists of 7 aluminum extrusions instead of 4.  This makes maintaining a rigid 90&deg; between the Y-axis and the upright frame much easier due to two layers of extrusions.
+# The default build volume is intended for a 20x30cm print bed vs 20x20cm, although the design is still parametric so either can be used.
+# The Z axis uses lead screws (8mm diameter) instead of 5mm threaded rod.  
+# As a result of all of the above changes, the rod-to-rod spacing is not identical to the Prusa i3.
+# Most of the plastic parts have been redesigned for both style and functional improvements, and there are some new accessories that can be printed including power supply mounting brackets for the frame, an AC power switch mount, and slide-on brackets for [[SMART LCD]] and filament mounts.
+
+||[[Image:Wilson2-sketch.png |180px]]
+|}
+
+==== Wilson RS ====
+{| border="0" width="50%"
+|The RS is the original model, with Round (R) threaded rods for the Y axis.  
+:Advantages of the RS:
+:* Less extrusions to buy, if you already have or have access to M10 threaded rod.
+:* For the same print volume, the RS is shorter (Z axis), which results in shorter extrusions and Z axis rods.
+|| [[Image:wilson-rs.png|180px]]
+|}
+
+==== Wilson TS ====
+{| border="0" width="50%"
+| The TS uses T-slot extrusions for the Y axis (as well as the frame, like the RS).
+:Advantages of the TS:
+:* A single type of framing element is used (2020 extrusion), which simplifies the BOM.
+:* Better suited to longer Y-axis versions, because the extrusions have better rigidity over length than the M10 threaded rods.
+:* Because the print bed is higher, there is room beneath the bed for a 12V PSU and electronics board.
+|| [[Image:wilson-ts-photo.jpg|180px]]
+|}
+
+[[Category:T-Slot]]
+[[Category:RepRap machines]]

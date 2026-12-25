@@ -1,0 +1,298 @@
+{{Languages|Haeckel}}
+
+{{RepRapNavigation|name=Haeckel}}
+
+{{Development
+|name = Haeckel
+|status = working
+|image = Haeckel1.JPG
+|description = Haeckel is a variation of [[MendelMax]].
+|license = [[GPL]]
+|author = mattgolt
+|reprap = MendelMax
+|url = [https://github.com/mattgolt/Haeckel Github]
+|categories = {{tag|Cartesian-XY-head}} {{tag|T-Slot}}
+
+}}
+
+
+==Introduction==
+The RepRap Haeckel is an open source 3D printer that uses fused deposition modeling ([[FDM]]).
+
+'''Ernst Heinrich Philipp August Haeckel''' (* 16. February 1834, † 9. August 1919) was a German biologist who promoted and popularized Charles Darwin's work in Germany.
+
+
+The Reprap Haeckel is based on a generic [[Mendel]]. Its goal is to be a self contained unit, that can easily be upgrade to have a Heated Build Chamber. The idea is to have a very rigid frame and x assembly that can withstand light milling, such as [[PCB Milling]] or wood engraving. The Haeckel has two integrated spool holder, each holds up to 4 filament spools (9cm wide each).
+
+==Specifications==
+* Printed Parts: 
+* Non-Printed Parts: 
+* Material Cost: 500€~
+* Cost: not for sale, yet
+* Printing Size: 200mm x 200mm x 350mm (can be extended)
+* Precision: ??? (position), ??? (printing)
+* Speed: ??? (position), ??? (printing)
+* Footprint: 470mm x 470mm x 570mm
+
+== Frame Parts ==
+{| class="wikitable"
+!Quantity
+!Length
+!Part Type
+!Used Where
+!Comment
+!Looks like
+|+
+|2
+|550mm
+|20x20mm aluminum extrusion
+|
+|back struts. The spool holders get attached to these, depending on your filament spool diameter, you might want to use longer back struts.
+|
+
+|+
+|2
+|420mm
+|20x20mm aluminum extrusion
+|
+|front struts
+|
+
+|+
+|12
+|430mm
+|20x20mm aluminum extrusion
+|
+|rest of the frame
+|
+|
+
+|+
+|2
+|270mm
+|20x20mm aluminum extrusion
+|
+|spool holders. can be extended or shortened
+|
+|
+
+|+
+|2
+|90mm
+|20x20mm aluminum extrusion
+|
+|Needed for x end and x idler. Soon to be available fully printed. Absolute minimal length is 90mm. I recommend using 200mm (can be up to 280mm).
+|[[File:foto_x_assembly.jpg|200px|thumb|left|unfinished x assembly]]
+|}
+
+== Smooth rods ==
+{| class="wikitable"
+!Part
+!Used Where
+!Quantity
+!Length.
+!Comment
+!Looks like
+
+|+
+|X-smooth rods
+|
+|2
+|370mm
+|Can without problems be longer than recommended minimum lengths. Length shouldnt exceed 390mm.
+|[[File:y_rods_real.jpg|200px|thumb|center|Y smooth rods]]
+
+|+
+|Y-smooth rods
+|
+|2
+|430mm
+|These lengths can not be longer. 5mm shorter will still be okay, but 1mm longer can not be mounted
+|[[File:y_rods_real.jpg|200px|thumb|center|Y smooth rods]]
+
+|+
+|Z-smooth rods
+|
+|4
+|370mm
+|Can without problems be longer than recommended minimum lengths.Length shouldnt exceed 390mm
+|[[File:y_rods_real.jpg|200px|thumb|center|Z smooth rods]]
+|}
+
+== Printed parts ==
+
+ 
+{| class="wikitable"
+!Quantity
+!Part Name
+
+!Used Where
+!Comment
+!Looks like
+!File Download
+
+|+
+|<p align="center"> 2 </p>
+|<p align="center">90_innerCorner.stl</p>
+<p align="center">[[File:Sketch_90_innerCorner.jpg]]</p>
+|
+|
+|[[File:Foto_90_innerCorner.jpg]]
+|
+
+
+|+
+|<p align="center"> 4 </p>
+|<p align="center">CornerPiece_small.stl</p>
+<p align="center">[[File:Sketch_CornerPiece_small.jpg]]</p>
+|
+|These needed to be cut to size on the original build as they were falsely planned. There is an updated .stl for the small version now. You need to have small corners on the lower corners, or the lower extrusions won't have the correct distance of 50mm.
+|[[File:Foto_CornerPiece_small.jpg]]
+|
+
+
+|+
+|<p align="center"> 2 </p>
+|<p align="center">CornerPiece.stl</p>
+<p align="center">[[File:Sketch_CornerPiece.jpg]]</p>
+|
+|
+|[[File:Foto_CornerPiece.jpg]]
+|
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center">Y_motor_mount.stl</p>
+<p align="center">[[File:Sketch_Y_motor_mount.jpg]]</p>
+|
+|
+|[[File:CIMG3342.JPG]]
+|
+
+|+
+|<p align="center"> 4 </p>
+|<p align="center">Extrusion_three_way_connector.stl</p>
+<p align="center">[[File:Sketch_Extrusion_three_way_connector.jpg]]</p>
+|
+|
+|[[File:Foto_Extrusion_three_way_connector.jpg]]
+|}
+
+==Assembly==
+
+
+{| class="wikitable"
+|1. Overview
+[[File:Haeckelfront1.jpg|300px|thumb|center|]]
+|2. Begin by sliding a three way connector on a 420mm extrusion
+[[File:Haeckelfront2.jpg|300px|thumb|center|]]
+|+
+|3. Slide the connector down and tighten it
+[[File:Haeckelfront3.jpg|300px|thumb|center|]]
+|4. Take a small corner and attach it
+[[File:Haeckelfront4.jpg|300px|thumb|center|]]
+|+
+|5. Take a second small corner and attach it to the other side. Repeat Steps 2 - 5. You should now have two of these front struts.
+[[File:Haeckelfront5.jpg|300px|thumb|center|]]
+|6. Attach one 430mm Extrusion to one of the three way connectors. Attach Y-Motor mount and two bar clamps as pictured.
+[[File:Haeckelfront6.jpg|300px|thumb|center|]]
+|+
+|7. Attach the other strut to the horizontal bar. Make sure the Motormount and bar clamps are correctly attached. You will not be able to insert nuts into the t-slot afterwards
+[[File:Haeckelfront7.jpg|300px|thumb|center|]]
+|8. Take two 430mm extrusions and attach them to the top and bottom corners. The motor mount gets attatched to the bottom extrusion
+[[File:Haeckelfront8.jpg|300px|thumb|center|]]
+|+
+|9. Make sure the frame is rectangular. The measurements can differ by the type of extrusion you are using. This measurement is 470mm and needs to be exact on all points
+[[File:Haeckelfront9.jpg|300px|thumb|center|]]
+|10. The distance between the lower extrusions needs to be 50mm (center to center). For 20mm wide extrusions its 70mm (outside to outside)
+[[File:Haeckelfront10.jpg|300px|thumb|center|]]
+|+ 
+|11. The front side of the Haeckel is now done and square
+[[File:Haeckelfront11.jpg|300px|thumb|center|]]
+|12. The back side is very similar to the front side. Assemble a frame as pictured. Vertical struts are 550mm (longer because they carry the spoolholders). Horizontal struts are 430mm. Check steps 2 - 5 for details
+[[File:Haeckelframe1.jpg|300px|thumb|center|]]
+|+
+|13. Insert nuts into the lower extrusions. You'll need 5. 2 for each bar clamp. One for the belt tensioner. Assemble small corners at the bottom. Check the measurements on this part aswell
+[[File:Haeckelframe2.jpg|300px|thumb|center|]]
+|14. Assemble bar clamps and belt tensioner to the backside. Attach 3x 430mm extrusions as pictured
+[[File:Haeckelframe3.jpg|300px|thumb|center|]]
+|+
+|15. Attach 3x 430mm extrusions to the other side aswell
+[[File:Haeckelframe4.jpg|300px|thumb|center|]]
+|16. Attach Z motor mounts to the bottom. NOTICE: if you wish to mount any electronics to the inside of the printer, you will need to insert the nuts now. You will not be able to install any nuts into the t-slot lateron. If you forget this, you will have to disassemble the whole printer lateron
+[[File:Haeckelframe5.jpg|300px|thumb|center|]]
+|+
+|17. Attach the front frame. The overall frame of the printer is now finished. Check if its square
+[[File:Haeckelframe6.jpg|300px|thumb|center|]]
+|+
+|18. Parts for each end of the x axis. I recommend using slightly longer extrusions. I have used 90mm extrusions and its a really tight fit.
+[[File:Haeckelaxis1.jpg|300px|thumb|center|]]
+|19. Assemble one bearing holder to the extrusion
+[[File:Haeckelaxis2.jpg|300px|thumb|center|]]
+|+
+|20. Prepare the nut holder for the threaded rod. You will need two springs and two m8 nuts. Each nut is pushed upwards by one spring.
+[[File:Haeckelaxis3.jpg|300px|thumb|center|]]
+|21. Attach the prepared nut holder to the extrusion
+[[File:Haeckelaxis4.jpg|300px|thumb|center|]]
+|+
+|22. Attach the motor mount and bar clamps. This is now the x-motor end
+[[File:Haeckelaxis5.jpg|300px|thumb|center|]]
+|23. The x-idler end is very similar, just replace the motor mount with the idler mount
+[[File:Haeckelaxis6.jpg|300px|thumb|center|]]
+|+
+|24. Loosely attach the smooth rods to the clamps and slide on the axis-ends. Only when the axis slide freely tighten the bar clamps. 
+[[File:Haeckelaxis8.jpg|300px|thumb|center|]]
+|25. Attach a Nema17 stepper motor 
+[[File:Haeckelaxis9.jpg|300px|thumb|center|]]
+|+
+|26. Make sure the nut holder is centered and insert the threaded rod. Attach the threaded rod to the motor. NOTICE: During the build proess I noticed that this x assembly is a bit wobbly. I added more LM8UU bearings. Each side of the x axis now has 4 linear bearings. See the pictures 27 & 28.
+[[File:Haeckelaxis7.jpg|300px|thumb|center|]]
+|27. Connect the two axis ends with the smooth rods. The distance between the smooth rods should be 50mm (center to center). If you are using 8mm rods, the distance is 58mm (outside to outside). Also attach the y motor and y smooth rods. You can see the mount for the ramps boad in the front righthand corner here. In the back, there is already a rasperry pi mounted - to be used with octoprint.
+[[File:Haeckelaxis10.jpg|300px|thumb|center|]]
+|+
+|28. Installl the build platform. Now take a shameful look at the mess you have created on your desk.
+[[File:Haeckelaxis11.jpg|300px|thumb|center|]]
+
+|}
+
+==Changes and upgrades==
+{| class="wikitable"
+|1. Installed a fan-controller thats usually built into 3.5 inch slots on computers. Used 20mm_extrusion_fancontroller_holder_30mmheight.stl
+[[File:Haeckel_Fancontroller.jpg|300px|thumb|center|]]
+|2. Installed various switches that control lighting on the printer. Used these switches: Conrad 700215-62, Conrad 701343-62, and 20mm_extrusion_switch_holders.stl
+[[File:Haeckel_Switches.jpg|300px|thumb|center|]]
+|+
+|3. Replaced the x-axis ends with longer extrusions. The new ones are 270mm and offer much more space for the motor and other accessories (e.g. webcam)
+[[File:Haeckel_x_end.jpg|300px|thumb|center|]]
+|4. Installed a PSU jack (Conrad 612600-62) with a switch (Conrad 700215-62). Used 20mm_extrusion_psu_jack_holder.stl
+[[File:Haeckel_psu_jack.jpg|300px|thumb|center|]]
+
+|}
+
+==Detailed Pictures==
+{| class="wikitable"
+|1.
+[[File:Haeckeldetailed5.jpg|300px|thumb|center|]]
+|2. 
+[[File:Haeckeldetailed6.jpg|300px|thumb|center|]]
+|+
+|3.
+[[File:Haeckeldetailed7.jpg|300px|thumb|center|]]
+|4. 
+[[File:Haeckeldetailed8.jpg|300px|thumb|center|]]
+|+
+|5. 
+[[File:Haeckeldetailed1.jpg|300px|thumb|center|]]
+|6. 
+[[File:Haeckeldetailed2.jpg|300px|thumb|center|]]
+|+
+|7. 
+[[File:Haeckeldetailed3.jpg|300px|thumb|center|]]
+|8. 
+[[File:Haeckeldetailed4.jpg|300px|thumb|center|]]
+
+|}
+
+== Printer at work ==
+{{#ev:youtube|ZgHDDmB_RSs|480x270|left}} 
+{{#ev:youtube|v1LcTPLMkJA|480x270|left}}

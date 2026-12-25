@@ -1,0 +1,63 @@
+{{Languages|Prusa i3}}
+
+{{RepRapNavigation|name=Prusa i3}}
+
+{{Development
+|name = Prusa i3
+|status = operationeel
+|image = Prusai3-metalframe.jpg
+|description = Prusa i3 is een variant door Prusajr.
+|license = [[GPL]]
+|author = Prusajr (design),
+|reprap = prusa i3
+|categories ={{tag|Prusa i3/nl}},
+{{tag|Prusa i3 Development}},
+{{tag|Prusa Development}},
+{{tag|Prusa Mendel Development}},
+{{tag|Prusa Mendel}},
+{{tag|Mendel Variations}},
+{{tag|Cartesian-XZ-head}},
+{{tag|RepRap machines}}
+|url = [https://github.com/josefprusa/Prusa3]
+}}
+
+== Introductie ==
+De Prusa i3 (iteration 3) is het meest recente en huidige 3D printer design van RepRap Core ontwikkelaar Prusajr.  
+De i3 is ontstaan uit een combinatie van vorige Prusa ontwerpen en andere populaire RepRap ontwerpen.
+Zie ook [[Prusa Mendel (iteration 2)]].<br>
+
+== Specificaties ==
+* Geprinte onderdelen: 28
+* Andere onderdelen: ???
+** Geassembleerde [[RAMPS_1.4|Ramps 1.4]] (zonder stepper drivers): +- €25
+** 5x Geassembleerde [[Pololu_stepper_driver_board|Stepper Driver]]s met hitteschild: +- €10/stuk
+** 5x [[Stepper_motor|NEMA 17 Stappenmotor]]s: +- €18/stuk
+* Kostprijs: €699
+* Print oppervlak: ca. 200x200x270mm bij het box-frame type, 200x200x200mm bij het single-plate type
+* Precisie: 50 micron, afhankelijk van de specifieke set-up
+* Snelheid: ??cm/s, afhankelijk van de specifieke set-up
+
+== Belangrijkste verbeteringen ==
+
+== Ontwikkeling ==
+
+== Geschiedenis ==
+
+== Geprinte onderdelen ==
+
+== Frame type ==
+=== Single Sheet Frame ===
+=== Wood Sheet frame ===
+=== Box Style Frame===
+
+=== Alternate Box frame ===
+	 
+== Electronica ==
+=== Stappenmotors ===
+=== Extruder ===
+=== Heated Bed ===
+=== Filament houder ===
+
+===Videos===
+* Assemblage Prusa i3 (Spaans) [http://www.youtube.com/watch?v=-31Zn7wY7jk http://www.youtube.com/watch?v=-31Zn7wY7jk]
+* Aluminium Body i3 (Spaans) [http://reprap.org/wiki/User:OverCraft3D Complete video-assemblage per hoofdstuk (OverCraft3D)]

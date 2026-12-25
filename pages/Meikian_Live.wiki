@@ -1,0 +1,70 @@
+{{Languages|Meikian Live}}
+
+{{Warning|Meikian development [https://groups.google.com/d/msg/meikian/jDcVL0ow3-4/hR9RMqSLAQAJ has been abandoned]. This page is only for historical reference.}}
+{{Development
+|name = Meikian Live
+|version = 1.1
+|status = abandoned
+|image = Meikian Live - Logo.png
+|description = Debian for makers
+|license =  [[GPL]] (see [http://docs.meikian.eu/en/develop/licenses.html licenses])
+|author = CtemesCW
+|reprap = Proyecto Clone Wars
+|categories = {{tag|Software}}, {{tag|Firmware}}
+|url = [https://web.archive.org/web/20160307205502/http://meikian.eu/ Meikian Live]
+}}
+
+'''Meikian Live''' (formely named ''CWLive'') is a GNU/Linux live distribution initially focused on [[Proyecto Clone Wars|Clone Wars]] community, but intended to all the [[RepRap]] users and developers. Based on [http://debian.org/ Debian GNU/Linux], it includes most of the {{tag|Software}}, {{tag|Firmware}}, useful links and other related stuff you can use on a day to day as a [[About#Glossary|reprapper]].
+
+== Applications ==
+
+* 3D Printing 
+** [[Cura]]
+** [[OctoPrint]]
+** [[Pronterface]]
+** [[RepSnapper]]
+** [[Skeinforge]]
+** [[Slic3r]]
+* 3D Scanning
+** [[Horus]]
+* CNC
+** [[CNCGcodeController|CNC Gcode Controller]]
+** [[PCB_Milling#FlatCAM|FlatCAM]]
+** [https://github.com/winder/Universal-G-Code-Sender Universal G-Code Sender]
+* Development
+** [http://arduino.cc/en/Main/Software Arduino IDE]
+** [https://wiki.gnome.org/Apps/Gitg/ gitg]
+** [https://processing.org/ Processing]
+* Education
+** [http://s4a.cat/ S4A]
+** [http://scratch.mit.edu/ Scratch]
+** [http://www.visualino.net/ Visualino]
+* Electronics
+** [http://fritzing.org/ Fritzing]
+** [http://geda-project.org/ gEDA]
+** [[KiCad]]
+* Graphics 2D
+** [http://gimp.org/ GIMP]
+** [http://inkscape.org/ Inskcape]
+** [http://librecad.org/ LibreCAD]
+* Graphics 3D
+** [http://blender.org/ Blender]
+** [[FreeCAD]]
+** [http://meshlab.sourceforge.net/ Meshlab]
+** [[OpenSCAD]]
+** [http://dkobozev.github.io/tatlin/ Tatlin]
+** [http://wings3d.com/ Wings3D]
+
+== Gallery ==
+
+<gallery widths=300px heights=225px perrow=3>
+File:Meikian Live - Applications.png|Applications
+File:Meikian Live - Desktop.png|Desktop
+File:Meikian Live - Boot Menu.png|Boot Menu
+</gallery>
+
+== External links ==
+
+* [http://meikian.eu/ Home] <sup>(broken link: see [https://web.archive.org/web/20160307205502/http://meikian.eu/])
+* [http://docs.meikian.eu/en/latest/ Documentation] <sup>(broken link: see [https://meikian-live.readthedocs.io/])</sup>
+* [https://github.com/ctemescw/meikian-dev Development]

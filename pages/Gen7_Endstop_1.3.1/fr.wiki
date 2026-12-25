@@ -1,0 +1,182 @@
+{{Languages|Gen7 Endstop 1.3.1}}
+
+{{Generation7Electronics en francais in French}}
+
+{{Development
+|name = Gen7 Endstop
+|status = working
+|image = Gen7 Endstop 1.2 Assembled.jpeg
+|description = Part of Generation 7 Electronics
+|license = GPL v2 
+|author = Traumflug
+|categories = [[:Category:Electronics|Electronics]], [[:Category:Mendel_Development|Mendel Development]]
+[[Category:Mendel_Development/fr]]
+|cadModel = [http://github.com/Traumflug/Generation_7_Electronics GitHub]
+|url = (none)
+}}
+
+=Comment l'obtenir=
+
+====Circuit imprimé====
+
+Vous pouvez obtenir les circuits imprimés auprès de [[email removed] Traumflug] ou sur le site [http://www.paoparts.com Paoparts].
+
+Comme Gen7 est conçu pour être fabriqué sur une RepRap ou par des méthodes de bricolage, vous pouvez faire vous-même les circuits.
+
+Vous pouvez aussi acheter le circuit auprès de spécialistes de la construction de circuits imprimés. Gen7 est un circuit simple face, cela ne vous coûtera pas une fortune.
+
+====Composants électronique====
+Vous pouvez acheter un kit composants pour les fins de cours GEN7 auprès de [[email removed] Traumflug]ou sur le site [http://www.paoparts.com Paoparts].
+
+Si vous voulez récupérer vous même l'ensemble des composants, referez vous à la section [[#Liste des composants]] .
+
+=Liste des composants=
+
+{| border="1"
+|-
+! Name
+! Count
+! Designations
+! colspan="6" | Vendors
+! Remarks
+|-
+! Resistor 180&nbsp;Ohms
+| align="right" | 1
+| R1
+| [http://www.reichelt.de/?ARTICLE=1362 Reichelt]
+| [http://www.voelkner.de/products/30418/Kohleschichtwiderstand-0-25W-5-180r-Bf-0207.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=9339230 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=7077600 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=P180BACT-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/KOA-Speer/MF1-4DC1800F/?qs=sGAEpiMZZMtlubZbdhIBID1H2ABhFfVtLyCHM9CzYUQ%3d Mouser]
+|
+|-
+! Resistor 1&nbsp;kOhms
+| align="right" | 1
+| R2
+| [http://www.reichelt.de/?ARTICLE=1315 Reichelt]
+| [http://www.voelkner.de/products/30427/Kohleschichtwiderstand-0-25W-5-1k-Bf-0207.html Völkner]
+| [http://de.farnell.com/jsp/search/productdetail.jsp?sku=9339051 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=7077666 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=P1.0KBACT-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/KOA-Speer/MF1-4DCT52R1001F/?qs=sGAEpiMZZMtlubZbdhIBIFyWSdzUvXr4Mgu7ugiHpsg%3d Mouser]
+|
+|-
+! Resistor 2.2&nbsp;kOhms
+| align="right" | 1
+| R3
+| [http://www.reichelt.de/?ARTICLE=1369 Reichelt]
+| [http://www.voelkner.de/products/30431/Kohleschichtwiderstand-0-25W-5-2k2-Bf-0207.html Völkner]
+| [http://de.farnell.com/multicomp/mcf-0-25w-2k2/widerstandkohleschicht-0-25w-5/dp/9339302 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=7077690 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=P2.20KCACT-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/KOA-Speer/MF1-4DCT52R2201F/?qs=sGAEpiMZZMtlubZbdhIBIAKgIBPzbQ0ioq4zJopFbWk%3d Mouser]
+|
+|-
+! LED 3&nbsp;mm Red
+| align="right" | 1
+| LED1
+| [http://www.reichelt.de/?ARTICLE=6828 Reichelt]
+| [http://www.voelkner.de/products/29153/LED-3mm-Rot-3mcd-45.html Völkner]
+| [http://de.farnell.com/kingbright/l-934id/led-3mm-rot/dp/1142517 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6542279 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=67-1071-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/Kingbright/WP424IDT/?qs=sGAEpiMZZMs4quMj8r4lmsT259rQE2IDcQAt5X%252bqCpQ%3d Mouser]
+|
+|-
+! Photointerrupter TCST1103
+| align="right" | 1
+| U1
+| [http://www.reichelt.de/?ARTICLE=6681 Reichelt]
+|
+| [http://de.farnell.com/vishay-semiconductor/tcst1103/optischer-sensor-photodiode-o-p/dp/1470057?Ntt=tcst1103 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=7085538 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=TCST1103+ Digi-Key]
+| [http://www.mouser.com/ProductDetail/Vishay/TCST1103/?qs=wiO5jjUX9wvR71xzvYTPYQ%3d%3d Mouser]
+| This one is without mounting flange.
+|-
+! Alternative Photointerrupter TCST2103
+| align="right" | 1
+| U1
+| [http://www.reichelt.de/?ARTICLE=6682 Reichelt]
+| [http://www.voelkner.de/products/29091/Gabellichtschranke-Cny-37tcst-2000tcst-2103.html Völkner]
+| [http://de.farnell.com/vishay-semiconductor/tcst2103/optischer-sensor-phototransistor/dp/1470060?Ntt=tcst2103 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=7085553 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=TCST2103-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/Vishay/TCST2103/?qs=%2fjqivxn91cc%252bOKE9BUKCsA%3d%3d Mouser]
+| This one has a mounting flange which might help mounting.
+|-
+! Molex KK100 3&nbsp;Pin Header
+| align="right" | 1
+| CONN1
+| [http://www.reichelt.de/?ARTICLE=14462 Reichelt]
+|
+| [http://de.farnell.com/molex/22-23-2031/header-pin-3way/dp/1462950?Ntt=22-23-2031 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795587 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?WT.z_header=search_go&lang=en&site=us&keywords=22-23-2031 Digi-Key]
+| [http://www.mouser.com/ProductDetail/Molex/22-23-2031/?qs=ILqg114nvd41XyIAFDpXfw%3d%3d Mouser]
+| Reichelt are tested to be fully compatible with Molex
+|-
+! Cable Connector for the above
+| align="right" | 1
+|
+| [http://www.reichelt.de/?ARTICLE=14858 Reichelt]
+|
+| [http://de.farnell.com/molex/22-01-3037/housing-female-3way/dp/1462838?Ntt=22-01-3037 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6795375 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?vendor=0&keywords=22-01-3037 Digi-Key]
+| [http://www.mouser.com/ProductDetail/Molex/22-01-3037/?qs=cRUT3GdJqnw5IA1z0J2xqA%3d%3d Mouser]
+|
+|-
+! Crimp Contact for the above
+| align="right" | 3
+|
+| [http://www.reichelt.de/?ARTICLE=14861 Reichelt]
+|
+| [http://de.farnell.com/molex/08-55-0102/terminal-solderless-24awg/dp/1462642?Ntt=08-55-0102 Farnell]
+| [http://de.rs-online.com/web/search/searchBrowseAction.html?method=getProduct&R=6702266 RS]
+| [http://search.digikey.com/scripts/DkSearch/dksus.dll?Detail&name=WM2312-ND Digi-Key]
+| [http://www.mouser.com/ProductDetail/Molex/08-55-0102/?qs=HlEFOAM0q6UvtYpIyHAKjg%3d%3d Mouser]
+|
+|}
+
+=Instructions d'assemblage=
+
+* Pour savoir ou mettre les composants, ayez toujours sous les yeux une présentation du schéma d’implantation  sur votre écran de PC disponibles.
+* Les circuits imprimées fabriquées avec des chemins de Voronoi ont besoin de plus de chaleur, augmenter la température de votre fer à souder d'environ 20 degrés Celsius.
+* Commencez par les composants les plus plats, généralement les ponts de fil et les résistances. De cette manière, les composants ne tombent pas quand vous posez le circuit imprimé face soudure vers l'avant  pour la soudure. Ensuite, continuer avec des pièces  de plus en plus haute, vous finirez par les connecteurs.
+* La liste des pièces est triée dans cet esprit, il suffit de commencer par les composants du haut et de suivre  vers le bas.
+* Pour faciliter le maintien des cavaliers et des composants similaires, mettre une petite goutte de colle cyanolite sur le côté composant avant de les insérer. Comme la carte est recto seul, cela ne nuira pas au fonctionnement.
+* Prenez soin de ne pas surchauffer le capteur photo. Soudez une broche d'un côté, puis faite une pause d'une minute avant de continuer.
+* Comme les voyants doivent être insérés en respectant la polarité, ils ont des pattes de longueur différente pour indiquer la polarité. La patte la plus longue (+) va dans le trou près du capteur photo et la plus courte (-) dans le trou près du bord du circuit.
+
+====Assemblage en photo====
+Cliquez sur la photo pour la voir en grand.
+
+<gallery widths=200px perrow=3>
+File: Gen7 Endstop 1.2 Layout.png | Si vous n'êtes pas sûr, se référer toujours à ce schéma d’implantation. Les symboles correspondent à ceux de la liste des pièces.
+
+File: Gen7 Endstop 1.2 PCB.jpeg | C'est le circuit imprimé nu, usiné suivant une méthode traditionnelle ( non voronoi).
+
+File: Gen7 Endstop 1.2 Assembly 01.jpeg | Pour une meilleure qualité, appliquer un point de soudure à l'étain sur chaque pastille à souder.
+
+File: Gen7 Endstop 1.2 Assembly 02.jpeg | En premier insérer la résistance R1,  180&nbsp;ohms, code couleur  '''brun-gris-brun'''.
+
+File: Gen7 Endstop 1.2 Assembly 03.jpeg | Ensuite R2, 1Kohm '''Brun-noir-rouge'''.
+
+File: Gen7 Endstop 1.2 Assembly 04.jpeg | R3 2K2ohm est '''rouge-rouge-rouge'''.
+File: Gen7 Endstop 1.2 Assembly 05.jpeg | Comme le sens de branchement des LED doit être respecté, elles ont des pattes de longueurs différentes. La plus longue qui est la +, s'insère du côté des trous de montage.
+
+File: Gen7 Endstop 1.2 Assembly 06.jpeg | Maintenant insérer les capteurs optiques. Observer les inscriptions blanches sur le flanc du capteur, elles doivent se trouver du même côté que les trous de montage. Souder une patte du côté gauche, puis une autre du côté droit. Faire une pause de 1 minute avant de fixer les 2 autres restantes.
+
+File: Gen7 Endstop 1.2 Assembled.jpeg | Enfin, insérer les broches de cablage. Une fois encore attention à leur orientation.
+</gallery>
+
+Ça y est, c'est terminé, ces photos montrent le travail de [[User:StevBrennan | StevBrennan]]:
+
+[[File:Gen7_Endstop_1.2_Front.jpeg | 200px]]&nbsp;[[File:Gen7_Endstop_1.2_Back.JPG‎ | 200px]]
+
+
+
+[[Category:Generation 7 electronics/fr]]
+[[Category:Categories/fr]]

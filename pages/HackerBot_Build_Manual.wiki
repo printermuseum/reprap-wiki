@@ -1,0 +1,45 @@
+{{languages}}
+{{RepRapNavigation|name=HackerBot|optional_field=electronics}}
+
+=Before You Begin=
+The following online manual has been made ​​easier by the addition of pictures but assumes that you have experience and build skills to also understand the steps that have not been described in deep details. 
+
+Please take care of all the safety precautions when assembling, machining, testing, whatever.
+
+Assembling a 3D printer ground up requires some skills: the strict rule is to do the electrical connection only if you are qualified.
+
+Please read [[Safety rules]] first.
+
+=Downloads=
+HackerBot project design files are on GitHub:
+
+* Stable release v 2.2 [https://github.com/OSHW/HackerBot GitHub]
+* Developer edge branch [https://github.com/OSHW/HackerBot/tree/edge edge branch]
+
+
+OUTDATED, CHECK WIKI STEPS.'''Complete bill of materials for HackerBot v 2.0 >>> [[File:HackerBot_V2_BOM.zip]]'''
+
+For any questions just drop a mail at [email removed]
+
+=Assembly Instructions=
+Before assembling a HackerBot, make sure you have all the necessary parts.
+
+Every assembly / build step is documented with a photo and a short but clear description.
+
+
+<ul style="list-style: square; margin: 0 1.8em;font-size:120%;font-weight:bold">
+<li> [[HackerBot structure]]
+<li> [[HackerBot XY system]]
+<li> [[HackerBot Z system]]
+<li> [[HackerBot door]]
+<li> [[HackerBot print area]]
+<li> [[HackerBot base]]
+<li> [[HackerBot electronics]]
+<li> [[HackerBot RPi3 - 7" Touch LCD]]
+<li> [[HackerBot extruder]]
+<li> [[HackerBot pre-flight check]]
+<li> [[HackerBot panels]]
+</ul>
+
+[[Category:HackerBot|*]]
+[[Category:Build manuals]]

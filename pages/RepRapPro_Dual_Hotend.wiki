@@ -1,0 +1,54 @@
+{{Development
+<!--Header-->
+|name = Reprappro Dual Hotend
+|status = working
+<!--Image-->
+|image = Foldarap_dual-reprappro.jpg|200px
+<!--General-->
+|description = idea for a compact dual hotend
+|license = [[GPL]]
+|author = Emmanuel
+|reprap = FoldaRap
+|categories = [[:Category:Extruders|Extruders]][[Category:Extruders]], [[:Category:Hot End|Hot End]][[Category:Hot End]]
+|cadModel =
+|url =
+}}
+
+==One piece nozzle==
+<gallery perrow=3  widths=400px heights=300px>
+File:Foldarap_dual-reprappro2_03.jpg|easy leveling : lock the first, adjust the second and lock it with the pneumatic fitting (using an hex key)
+File:Foldarap_dual-reprappro2_05.jpg|adjust the height of the second nozzle according to the first
+File:Foldarap_dual-reprappro2_06.jpg|then lock it.
+</gallery>
+
+==Two parts nozzle (old)==
+
+I like the Reprappro hotend since I built an eMaker Huxley in 2011. I kept this part in my [[FoldaRap]] design but found a way to make it more compact.
+And by getting rid of the vertical mount that leave room to eventually add more nozzles, which I did.
+
+
+<gallery perrow=3  widths=400px heights=300px>
+File:Foldarap_dual-reprappro7.jpg
+File:Foldarap_dual-reprappro6.jpg|the trick to screw the two heat-block is to use a file to turn gently the steel tube from the back through the heatsink-block, the nozzle will lock everything
+File:Foldarap_dual-reprappro5.jpg
+File:Foldarap_dual-reprappro4.jpg
+File:Foldarap_dual-reprappro3.jpg
+File:Foldarap_dual-reprappro2.jpg
+File:Foldarap_dual-reprappro.jpg
+
+File:Foldaslot_double-bowden_3.jpg
+File:Foldaslot_double-bowden_1.jpg
+
+File:Foldarap_compact-reprappro-hotend2.jpg
+File:Foldarap_compact-reprappro-hotend.jpg
+
+File:Foldaslot_hotend.jpg
+File:Foldaslot40.jpg
+
+File:Foldaslot_hotend_try2_bolted.jpg
+File:Foldaslot_hotend_try2_bolting.jpg
+File:Foldaslot_hotend_try2.jpg
+File:Foldaslot_hotend_try1.1.jpg
+File:Foldaslot_hotend_try1.jpg
+File:Foldaslot_hotend_try.jpg|left, the original reprappro hotend; middle and right, possible thing to try for a more compact hotend 
+</gallery>

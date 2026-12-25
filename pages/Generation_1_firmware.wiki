@@ -1,0 +1,18 @@
+== Building the RepRap PIC firmware under Linux ==
+
+[[PICFirmwareBuild|This page]] gives instructions on how to compile all the PIC firmware on a Linux system.
+
+== Programming RepRap PIC chips ==
+
+[[InCircuitProgramming|This page]] gives instructions on how to use a conventional PIC programmer to do in-circuit programming of the PIC chips in the RepRap controllers above.
+
+== Stepper motor timings ==
+
+[[HyperbolicSpeed|This page]] describes how the [[DarwinStepperController_1_2|PIC stepper controller boards]] do timing to get different stepper motor speeds.
+
+== Extruder heater control and temperature measurement ==
+
+[[ExtruderIO|This page]] describes how the [[DarwinExtruderController_1_2|PIC extruder controller board]] senses temperatures and uses that information to control its heater.
+
+[[Category:Generation 1 firmware| ]]
+[[Category:Deprecated firmware]]

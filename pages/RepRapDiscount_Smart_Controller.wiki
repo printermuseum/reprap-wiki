@@ -1,0 +1,127 @@
+[[Category:RRD Smart Controller| ]]
+{{Development
+ | name = RepRapDiscount.com Smart Controller
+ | status = working
+ | image = SmartAdapter.JPG
+ | description = Run your RAMPS without a computer just with a SD card!
+ | license = GPL
+ | author = RepRapDiscount.com
+ | reprap = [http://www.thingiverse.com/thing:15081 bkubicek idea]
+ | categories = {{tag|Electronics interface with display}}, {{tag|RAMPS}}, {{tag|RepRapDiscount}}
+}}
+
+==Smart Controller==
+Based on '''[http://www.thingiverse.com/thing:15081 bkubicek idea]''', we realized this smart controller.
+
+===Description===
+
+This Smart Controller contains a SD-Card reader, a rotary encoder and a 20 Character x 4 Line LCD display. 
+You can easy connect it to your Ramps board using the "smart adapter" included.
+
+After connecting this panel to your Ramps you don't need your pc any more, the Smart Controller supplies power for your SD card. Further more all actions like calibration, axes movements can be done by just using the rotary encoder on the Smart Controller. Print your 3D designs without PC, just with a g-code design  stored on the SD card.
+
+
+===Schematics===
+[[Media:LCD_connect_SCHDOC.pdf|LCD Connect Schematics (pdf)]]
+
+[[Media:Controller_final_reprapdiscount.pdf|RepRapDiscount Controller Final Schematics (pdf)]]
+
+[[Media:Smart_Adapter_gerber.rar|Smart Adapter Gerber Files (rar)]]
+
+[[Media:Smart_Controller_gerber.rar|Smart Controller Gerber Files (rar)]]
+
+[[File:Smart_Adapter_v2.jpg|thumb]]
+
+As firmware we used [https://github.com/ErikZalm/Marlin Marlins' sources], to update the firmware in the future you just need an Arduino board, so you are good to go ;)
+
+See [http://smoothieware.org/panel here] for instruction to wire to a [[Smoothieboard]]
+
+===Pictures of a Smart Controller made by RepRapDiscount.com===
+
+<gallery>
+Image:Smart_Adapter_1.jpg
+Image:Smart_Adapter_10.jpg
+Image:Smart_Adapter_11.jpg
+Image:Smart_Adapter_12.jpg
+Image:Smart_Adapter_2.jpg
+Image:Smart_Adapter_3.jpg
+Image:Smart_Adapter_4.jpg
+Image:Smart_Adapter_5.jpg
+Image:Smart_Adapter_6.jpg
+Image:Smart_Adapter_7.jpg
+Image:Smart_Adapter_8.jpg
+Image:Smart_Adapter_9.jpg
+</gallery>
+
+===Hookup===
+
+There are two identical connectors on the display board, which take ribbon cables to connect to RAMPS. If you switch them you'll just get beeping to
+let you know it's wrong.
+
+The connector nearest the wider end of the L-shaped "smart adaptor" is #2; the other is #1. Looking at the bottom face of the display card, with the ribbon cables going away from you (so the encoder, buzzer, and reset switch are to your right), the left socket is #1, and the right socket is #2.
+
+
+* Change line 1532 to <code>#define REPRAP_DISCOUNT_SMART_CONTROLLER</code> (just remove the // at the beginning)
+* Change line 1429 to <code>#define SDSUPPORT</code> (just remove the // at the beginning)
+
+
+
+Upload the firmware, power off the Arduino, connect the panel, reapply power, and everything should work.
+
+===Contrast adjustment===
+
+On the back of the panel in the top right corner is a tiny trimpot labelled "Contr". This is a fragile part, so be very gentle when turning it. The ideal tool is a plastic "TV alignment tool". 
+
+===Marlin V2.0===
+'''Settings for RAMPS1.4'''
+in "Configuration.h" search for "REPRAP_DISCOUNT_SMART_CONTROLLER" and activate the define (remove the leading "//")
+
+<code>#define REPRAP_DISCOUNT_SMART_CONTROLLER</code> 
+
+
+===Marlin V1 RC2 (old)===
+'''Settings for RAMPS1.4'''
+in "Configuration.h" search for "ULTIPANEL" and activate the define (remove the leading "//")  
+ 
+<code>#define ULTIPANEL </code> <br/>
+and <br/>
+<code>#define NEWPANEL  //enable this if you have a click-encoder panel </code>
+
+Also change the value on <code>define MOTHERBOARD</code> to 33
+  
+in "pins.h" go to section for RAMPS configuration (search for <code>MOTHERBOARD == 33</code>)  
+
+  //STOP / KILL button  
+ #define KILL_PIN 41 //[RAMPS14-SMART-ADAPTER]  
+ 
+  //lcd pins  
+ #define LCD_PINS_RS 16 //[RAMPS14-SMART-ADAPTER]  
+ #define LCD_PINS_ENABLE 17 //[RAMPS14-SMART-ADAPTER]  
+ #define LCD_PINS_D4 23 //[RAMPS14-SMART-ADAPTER]  
+ #define LCD_PINS_D5 25 //[RAMPS14-SMART-ADAPTER]  
+ #define LCD_PINS_D6 27 //[RAMPS14-SMART-ADAPTER]  
+ #define LCD_PINS_D7 29 //[RAMPS14-SMART-ADAPTER]  
+ 
+  //encoder pins  
+ #define BTN_EN1 31 //[RAMPS14-SMART-ADAPTER]  
+ #define BTN_EN2 33 //[RAMPS14-SMART-ADAPTER]  
+ #define BTN_ENC 35 //[RAMPS14-SMART-ADAPTER]  
+ 
+  //beeper  
+ #define BEEPER 37 //[RAMPS14-SMART-ADAPTER] / 37 = enabled; -1 = dissabled / (if you don't like the beep sound ;-)
+ 
+  //SD card detect pin  
+ #define SDCARDDETECT 49 //[RAMPS14-SMART-ADAPTER]
+
+===Open Source Files===
+You can find the open source files here: https://web.archive.org/web/20191230213925/http://forum.reprapdiscount.com:80/forums/oss/
+
+===Where to get it?===
+If you don't have the mood to build it yourself you can just buy direct from our [http://www.reprapdiscount.com ReprapDiscount Online Shop]
+* in the US [http://www.reprapshop.us here]
+* in Europe you can get one [http://reprap.cc Austrian Reprap] or [http://www.paoparts.com/fr/electronique/289-ecran-lcd-avec-carte-sd-et-contacteur-rotatif.html here...] or [http://reprap-france.com here...] or [http://fabber-parts.de here...] or [http://reprapteile.de here...] or [http://www.menextech.com/shop/es/home/30-pantalla-lcd-para-ramps-14.html here...] or [http://www.reprapbcn.com/catalog/index.php/piezas-y-recambios/electronics/boards.html here...] or [http://www.cubic-print.com/LCD2004 here...]
+* in France you can get one [http://www.funreprap.com/electronique/39-grand-ecran-full-lcd-128x64-pixels.html Funreprap]
+* in Australia [http://www.robotronics.com.au/web/products/lcd-smart-controller Robotronics.com.au] or [http://aus3d.com.au/Smart-LCD-Controller-2004 Aus3D.com.au]
+
+
+All parts are licensed under Attribution - ShareAlike.

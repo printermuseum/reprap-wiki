@@ -1,0 +1,19 @@
+{{RepRapNavigation|name=PolygonDelta2060}}
+{{Development
+|name = Polygon Delta 2060
+|status = working
+|image = Polygon2060_mar6.JPG
+|description = Variant of the PolygonDelta2060 using 2060 extrusion
+|license = [[GPL]]
+|reprap = PolygonDelta1070
+|author = Billyzelsnack
+|categories = [[:Category:Delta|Delta]][[Category:Delta]], [[:Category:LaserCut|LaserCut]][[Category:LaserCut]], [[:Category:Tall|Tall]][[Category:Tall]]
+|cadModel = 
+|url = [https://plus.google.com/+BillyZelsnack/posts [Development Blog]]
+}}
+
+The [[PolygonDelta2060]] is variant of the [[PolygonDelta1070]] to use the less expensive Misumi 2060 extrusions rather than Misumi 1070 extrusions. The changes are meant to be as minimal as possible.
+
+== Source Releases ==
+* Latest (February 2016 newplates) [[Polygondelta2060_SourceRelease_feb2016_newplates]]
+* (February 2016) [[Polygondelta2060_SourceRelease_feb2016]]

@@ -1,0 +1,32 @@
+{{Development
+|name = A3979breakout
+|description = A stepper driver
+|license = [[GPL]]
+|author = johnnyr
+|reprap = 
+|categories = {{tag|Stepper motor drivers}}
+}} 
+
+Here's the files for a little A3979 breakout. It is compatible with [[RAMPS]] and similar electronics. 
+Most components are 0402 (little stuff). Data sheet for the A3979 is at http://www.allegromicro.com/en/Products/Part_Numbers/3979/3979.pdf
+
+==Current Adjustment==
+
+Turn the trimpot CCW (from right to left) to increase current limit for motor.
+
+==Microstepping==
+
+MS1 MS2
+
+L   L   Full Step
+H   L   Half Step
+L   H   Quarter Step
+H   H   Sixteenth Step
+
+Eagle files -[[file:a3979breakout.zip|a3979breakout.zip]]
+
+
+
+[[Image:a3979breakout.jpg|left|600px]]
+
+[[Image:a3979breakoutPlacement.png|left|600px]]

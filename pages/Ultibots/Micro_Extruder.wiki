@@ -1,0 +1,144 @@
+{{Development
+|name = Micro Extruder
+|image = me_v5.jpg
+|status = working
+|description = Micro Extruder for PG35L motors.
+|license = CC BY-SA 3.0
+|author = Brad Norman
+|reprap = Extruder Variations
+|categories = [[:Category:Cold End|Cold End]][[Category:Cold End]], [[:Category:Extruders|Extruders]][[Category:Extruders]]
+|version = 1.0
+|url = [http://www.thingiverse.com/thing:42112 Micro Extruder V5]
+[http://www.ultibots.com/micro-extruder-body-idler-v5-3mm-filament Ultibots Store]
+}}
+
+==Current Version - V5==
+
+[[File:me_v5.jpg|300px]]
+
+The Ultibots PG35L Micro Extruder V5 - For J-Head is the most recent version designed for short and long shaft PG35L-048 motors. This version has 2 integrated bearing to appose idler tension and minimize any shaft wobble. Also, this body has a snap-in slot for a J-Head hot end which eliminates the aluminum slot plate. This Micro Extruder has been tested on MendelMax and Prusa.
+
+Visit [http://www.ultibots.com Ultibots] for Hobbed Drive Gears and Bearings. MendelMax Kits, Printed Parts, Filament, Electronics, and More...
+
+'''Advantages'''
+*  Reliable
+*  Light weight
+*  Allows higher X axis speeds
+*  Reduces skipped steps
+*  Inexpensive
+
+'''Disadvantages'''
+*  PG35L & Drive Gear wear with months of daily use and need to be replaced
+*  Motor torque needs precise tweeking with Pololu type motor drivers
+
+===Parts List===
+*  PG35L-048 Motor (x1)
+*  Drive Gear (x1)
+*  M3x30 bolts and M3 jam nuts for the idler (x2)
+*  M3x25 bolts and M3 jam nuts for the motor mount (x2)
+*  624ZZ bearings for internal body (x2)
+*  624ZZ bearings for idler (x1)
+*  M4x20 bolts and M4 jam nuts for the idler bearing (x1)
+*  M4 washers either side of idler bearing (x2)
+*  M4-20 bolts and M4 jam nuts for the internal bearings (x2)
+*  M4-10 bolts and M4 jam nuts to secure to x-carriage (x2)
+*  M4 washers either side of internal bearings (x4)
+
+===Weights===
+
+{| border="1"
+|'''Component'''
+|'''Weight'''
+|'''Notes'''
+|-
+|PG35L-048
+|116.2 grams
+|
+|-
+|Micro Extruder V5
+|26.5 grams
+|Just Body & Idler
+|-
+|Drive Gear
+|8.5 grams
+|3mm
+|-
+|V5 Hardware
+|31.2 grams
+|
+|-
+|Heat Sink
+|9.0 grams
+|
+|}
+
+===Related Links===
+#[http://www.thingiverse.com/thing:52110 PG35L Motor Cooler Fan Duct]
+#[http://www.thingiverse.com/thing:39135 PG35L Heat Sink Fan Duct]
+#[http://www.thingiverse.com/thing:43457 PG35L extruder for Kossel]
+#[http://www.thingiverse.com/thing:46618 Cam idler pusher for V5 micro extruder]
+#[http://www.thingiverse.com/thing:46632 slim lm10uu Micro extruder X carraige]
+
+== Revision History==
+===Micro Extruder V4===
+[[File:Me_v4.jpg|300px]]
+
+Summary:  Version 4 is designed for short shaft PG35L-048 motors (8mm). This version has integrated bearing to appose idler tension. Use of the external bearing is no longer needed. Also, this body has a snap-in slot for a J-Head hot end which eliminates the aluminum slot plate. The snap-in idea was derived from scottmayson. This Micro Extruder has been tested on MendelMax and Prusa..
+
+'''Advantages'''
+*  Works with Short and Long shaft PG35Ls
+*  Shaft flex was further reduced with an internal bearing
+*  Bearing strap no longer needed
+*  No "groove" mount needed
+
+'''Disadvantages'''
+*  Has minimal shaft flex
+
+'''Source'''
+[http://www.thingiverse.com/thing:39098 PG35L Micro Extruder V4 - For J-Head]
+
+===Micro Extruder V3===
+[[File:me_v3.JPG|300px]]
+
+Summary:  This version has integrated bearing to appose idler tension. Use of the external bearing is no longer needed. The body has a snap-in slot for a J-Head hot end which eliminates the aluminum "groove" mount. The snap-in idea was derived [http://www.thingiverse.com/thing:27804 Tinkey Struder by Scott Mayson].
+
+'''Advantages'''
+*  Shaft flex was further reduced with an internal bearing
+*  Bearing strap no longer needed
+*  No "groove" mount needed
+
+'''Disadvantages'''
+*  Will not work with short shaft PG35Ls
+
+'''Source'''
+[http://www.thingiverse.com/thing:29286 PG35L Micro Extruder V3 - For J-Head]
+
+===Micro Extruder V2===
+[[File:Me_v2.jpg|300px]]
+
+Summary:  This version has an internal bearing to appose idler tension. Use of the external bearing is no longer needed..
+
+'''Advantages'''
+*  Shaft flex was further reduced with an internal bearing
+*  Bearing strap no longer needed
+
+'''Disadvantages'''
+*  Will not work with short shaft PG35Ls
+
+'''Source'''
+[http://www.thingiverse.com/thing:28609 PG35L Micro Extruder V2 - For J-Head]
+
+===Micro Extruder V1===
+[[File:Me_v1.JPG|300px]]
+
+Summary:  Our First Micro Extruder that was derived from the Trinity Labs [http://www.thingiverse.com/thing:24390 TrinityLabs Micro Extruder 1.0].
+
+'''Advantages'''
+*  The body is stronger and has M3 nut slots that doesn't penetrate the entire body.
+*  Shaft flex was reduced
+
+'''Disadvantages'''
+*  Still required bearing strap
+
+'''Source'''
+[http://www.thingiverse.com/thing:28503 PG35L Micro Extruder V1 - For J-Head]

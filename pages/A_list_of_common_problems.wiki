@@ -1,0 +1,91 @@
+{{Languages|RepRap help}}
+
+Here you find a list of common problems which can occur during the print.
+
+__TOC__
+
+= Object bend up from the heatbead (ABS) =
+I had this problem under the following environment:
+* Printer: reprap prusa i3
+* Extrude: mgs
+* Nozzle: jhead 0.5mm
+* Filament: abs black 3mm
+How it looks during fail:
+
+[[File:DSC 6229 raw with informations.png|150px]]
+
+== Solution 1 ==
+After many try an errors I found the following solution:
+
+My printer said it has 100°C on the heat bed but it were only 80°C. I had to replace the thermistor. After this I the ABS sticks much better. I set the temperature to 105°C, more than that temperature consume more time (about 20 minutes and longer). It is very important to calibrate the heat bed levelling correct and adjust the nozzle heat bed distance.
+
+= Layers broken (ABS) =
+I had this problem under the following environment:
+* Printer: reprap prusa i3
+* Extrude: mgs
+* Nozzle: jhead 0.5mm
+* Filament: abs black 3mm
+How it looks during fail:
+
+[[File:Problem_abs_broken_layers_with_informations.png|150px]]
+
+== Solution 1 ==
+* I have to turn off the fan's. The layer breaks because the object cools off too fast
+
+[[category:Troubleshooting]]
+
+= Bad first layer (ABS) =
+I had this problem under the following environment:
+* Printer: reprap prusa i3
+* Extrude: mgs
+* Nozzle: jhead 0.5mm
+* Filament: abs black 3mm
+* Temperature: 230°C
+How it looks during fail:
+
+[[File:abs_bad_first_layer.jpg|150px]]
+
+== Solution ==
+Increase the nozzle heat bed distance
+
+= Bad top infill (PLA) =
+
+I had this problem under the following environment:
+* Printer: reprap prusa i3
+* Extrude: mgs
+* Nozzle: jhead 0.5mm
+* Filament: pla green 3mm
+* Temperature: 170°C
+How it looks during fail:
+
+[[File:Top-infill-thin-walls.jpg|150px]]
+
+== Solution ==
+Reduce the perimeter shell to 1
+
+= Object bend up on the outer perimeters (ABS) =
+I had this problem under the following environment:
+* Printer: reprap prusa i3
+* Extrude: mgs
+* Nozzle: jhead 0.35mm
+* Filament: abs white 3mm
+How it looks during fail:
+
+[[File:DSC_6833_small.JPG|150px]]
+
+== Solution ==
+I had to increase the fan speed because the temperature of the print was to high.
+
+= The surface has bulges (PLA) =
+I had this problem under the following environment:
+* Printer: reprap prusa i3
+* Extrude: mgs
+* Nozzle: jhead 0.35mm
+* Filament: abs white 3mm
+
+Picture:
+
+[[File:DSC_7552.JPG|150px]]
+
+== Solution ==
+TODO (Testing: reduce the external perimeter speed)

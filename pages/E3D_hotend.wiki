@@ -1,0 +1,30 @@
+== Old Suppliers ==
+{| class="wikitable sortable"
+|- style="background-color:#f0f0f0;"
+! Supplier Name !! Location !! link !! feedback 
+|-
+| E3d Online  || UK || [http://e3d-online.com/ link] || -
+|-
+| Filastruder  || US || [http://www.filastruder.com/products/all-metal-e3d-hotend/ link] || -
+|-
+| Aus3D  || AU || [http://aus3d.com.au/printer-parts/hotend/E3D-V6 link] || -
+|-
+| MakerFarm.com  || US || [http://www.makerfarm.com/index.php/hot-ends.html link] || -
+|-
+| UltiBots.com  || US || [http://www.ultibots.com/e3d link] || -
+|-
+| Timeshell  || CA || [https://store.timeshell.ca/index.php?route=product/search&search=E3D%20hotend&tracking=57df3977b7b15 link] || -
+|-
+| Ebay Amazon etc || Global ||  10$+ || -
+|-
+|}
+
+== Design  ==
+
+Sources, engineering drawings, available for the v6 at [https://e3d-online.dozuki.com/c/v6  E3D company dozuki] under the [[GPL]] license.
+
+== Design mods, hacks, etc ==
+
+[[water cooling]], objective is to enclose the hotend sink in a metal pipe, with grooves dremelled in. This pipe is soldered or welded in. Two holes drilled in provide conduit for piping or tubing to connect to a water cooling pump. [[DIY]].
+
+[[Category:Suppliers by Part]]

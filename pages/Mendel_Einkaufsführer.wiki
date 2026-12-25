@@ -1,0 +1,104 @@
+{{RepRapNavigation (Deutsch)|name=Mendel}}
+
+RepRap II: Mendel ist Open Source, daher gibt es keinen einzelnen Ort, um die Maschine zu kaufen, sondern viele verschiedene Möglichkeiten. Dieser Wettbewerb ist gewollt, so dass die Preise mit der Zeit sinken. Unten ist eine Liste der Quellen, woher man Mendel-Teile und/oder Kits bekommt.
+
+Für eine Excel-Tabelle, die eine komplette Liste der Mendel-Teile mit einer Auflistung der Lieferanten enthält, [[Mendel_assembly_data_sheet |siehe hier]].
+
+'''Anmerkung:''' Es ist nicht nötig, ein Kit zu kaufen, es gibt viele [[:Category:Mendel RepStrap|RepStraps]] zu kaufen oder zu bauen, die leicht mit den Werkzeugen zusammengebaut werden können, die man bereits besitzt.
+
+==Zu-Verkaufen-Forum==
+
+Wir haben ein [http://dev.forums.reprap.org/index.php?93 Zu-Verkaufen/Gesucht-Forum] wo sich jeder, der RepRap-Teile verkaufen oder kaufen möchte, eintragen kann. ''Caveat emptor'' - Wir versuchen, Schwindler und Betrüger aus dem Forum fernzuhalten, es ist jedoch weltweit zugänglich. Man sollte niemals Geld versenden, ohne sich darüber im Klaren zu sein, was man tut.
+
+==Fertig zusammengebaute Mendel-Kits==
+
+* xBot CE - Fertig zusammengebauter und CE-zertifizierter xBot-Drucker, der auf RepRap basiert - siehe [https://www.reprap.cc Reprap Austria]
+
+* X400 CE - Fertig zusammengebauter und CE-zertifizierter X400-Drucker, der auf RepRap basiert - siehe [https://shop.germanreprap.com/de germanreprap.com]
+
+* Prusa i3 - Fertig zusammengebauter Prusa i3 Reprap 3D Drucker - siehe [http://www.reprapuniverse.com ReprapUniverse.com]
+
+* Es gibt bisher keine Mendel-Kits, sobald es jedoch welche gibt, bitte hier eintragen.
+
+==Mendel-Teilekits==
+===Vollständige Kits===
+* [http://reprap.cc Reprap-Austria] - Anbieter eines vollständigen Prusa Mendel , MendelMax und Rostock Kits
+* [http://www.electronic-things.de/shop/ electronic-things] - Deutscher Anbieter von Kits und Teilen für Mendel, Prusa und Mendel90 (Mechanik, Elektronik, Schrittmotoren, Schrauben, Federn, Lager, Hotends und Zubehör)
+* [http://www.mendel-parts.com/ Mendel-Parts] - Anbieter eines vollständigen Mendel kit -- Elektronik, Kunststoffe (PU), Gewindestangen, Schrauben, Extruder usw. (Niederland/EU)
+* [http://www.2printbeta.de/ 2PrintBeta] - Anbieter aller benötigten Teile für Mendel und Prusa -- [Deutschland/EU]
+* [http://www.electronic-things.de/shop electronic-things] - Deutscher Anbieter aller benötigten Teile und vollständiger Kits für Mendel, Mendel90 und Prusa -- [Deutschland/EU]
+* [http://reprapsource.com/de/prusa_mendel_kit Reprapsource] - Anbieter eines vollständigen Prusa Mendel Kits
+* [http://reprapuniverse.com ReprapUniverse.com] - High-Quality Anbieter von vollständigen Kits für Prusa Mendel i2, MendelMax 1.5 und Prusa i3
+* [http://3D-Druck-Shop.YOUin3D.com 3D Druck Shop Berlin] - Berliner Anbieter eines Prusa Mendel i3 Kits (Einstein Version)   [Deutschland/EU]
+
+===Elektronik- und Mechanikkits und -teile===
+* [http://reprap.cc Reprap-Austria] - Anbieter aller benötigten Komponenten für den Drucker Bau ( Mechanik, Elektronik, Motoren, Zubehör, Filament, Extruder,Hotends und alles weitere )
+* [http://geeksbase.com/shop/ GeeksBase] - Anbieter von Teilekits und Platinen. Gedruckte Kunststoffsets(ABS).(Deutschland)
+* [[Generation 7 Electronics]] direkt vom Entwickler [[email removed] Traumflug]
+* [http://profounddevices.com/ ProfoundDevices] - Anbieter eines vollständigen Teilekits für den [[Mendel Variations/Catalyst]] -- Elektronik, Kunststoffe (PU), Gewindestangen, Schrauben etc. (Oregon/USA)
+* [http://makerbot.com/ Makerbot] - Anbieter von fertigen und Bauteil-Kits / Platinenkits für die dritte Generation der RepRap-Elektronik und Extruderteilen. (New York/USA)
+* [http://www.bitsfrombytes.com/ Bits from Bytes] - Anbieter von Kunstoffdraht und alternativer Elektronik (kein RepRap Standard)
+* [http://www.electronic-things.de/shop/ electronic-things] - Deutscher Anbieter von Kits und Teilen für Mendel, Prusa und Mendel90 (Mechanik, Elektronik, Schrittmotoren, Schrauben, Federn, Lager, Hotends und Zubehör)
+* [http://www.reprapsource.com/ RepRap Source] - Anbieter von Kunststoffdraht, Platinen der älteren Generation und mechanischen Teilen.
+* [http://www.iprint3d.org/ iPrint3D] - Anbieter der dritten Generation der RepRap-Elektronik
+* [https://shop.grrf.de/index.php?main_page= German RepRap Foundation (GRRF)] - Deutscher Anbieter von fertigen Kits für die dritte Generation der RepRap-Elektronik, Extruderteile, Schrittmotoren, Kunststoffe (ABS), Mechanik-Kits und RepStrap-Kits.
+* [http://kd85.com/ KD85.com] - Anbieter von RepRap-Teilen und Materialien in Europa.
+*[http://www.pololu.com/catalog/product/1182 Pololu ] - Anbieter eines alternativen Schrittmotortreibers, für mehr Informationen Siehe [[Pololu Electronics|Pololu Elektronik]]
+** Innerhalb Deutschlands kann man Pololus bei [http://www.lipoly.de/index.php?main_page=product_info&products_id=181885 diesem], [https://shop.grrf.de/pololu-a4983-stepper-motor-driver-carrier-p-297.html diesem] und [http://www.watterott.com/de/Pololu-A4988-Schrittmotortreiber diesem] Shop bestellen.
+** Alternativ kann auch ein [[Stepstick]] verwendet werden, welcher in Deutschland [http://www.ebay.de/itm/Stepstick-A4983-stepper-driver-board-RepRap-/300579027699 hier] billiger zu erhalten ist.
+* [http://ultimachine.com/ UltiMachine] - Anbieter von Elektronik, Mechanischen Teilen und Druckmaterial.
+* [http://www.reprapstores.com/ RepRap Stores] - Mehrere Anbieter und RepRapper, die Kits, Teile und Materialien verkaufen.
+* [http://www.2printbeta.de 2PrintBeta] - Anbieter von Kugellager- , Schrauben- , Zahnriemen- und Stangenkits und vielem mehr.
+* [http://www.cubic-print.de Cubic Print] Anbieter von Kunststoffteilen, Prusa Hardware Sets, Alu Platten, Kugellager, LM8UU, usw.
+* [http://reprapteile.de RepRapteile] - Prusa i3
+* [http://www.reprapuniverse.com ReprapUniverse.com] - High-Quality Anbieter von Kits und Teilen für Prusa Mendel i2, MendelMax 1.5 und Prusa i3 (Mechanik, Elektronik, Schrittmotoren, Schrauben, Lager, Hotends und Zubehör)
+* [http://3D-Druck-Shop.YOUin3D.com 3D Drucker Shop in Berlin] - 3D Drucker Shop in Berlin mit 3D Drucker Bausätzen und Teile für Prusa Mendel i3, so wie Reparatur, Verleih und Verkauf von neuen und gebrauchten 3D Druckern (z.B. Irapid, Rostock und Mendel i2)
+
+===Ge''RepRap''te Teilekits ===
+* [http://www.electronic-things.de/shop/ electronic-things] - Deutscher Anbieter von Kits und Teilen für Mendel, Prusa und Mendel90 (Mechanik, Elektronik, Schrittmotoren, Schrauben, Federn, Lager, Hotends und Zubehör)
+* [http://reprap.cc Reprap-Austria] - Anbieter von Prusa Teilen aus ABS, Mendel Max und alle weiteren Kits auf Anfrage
+* [http://3D-Druck-Shop.YOUin3D.com 3D Druck Shop Berlin] - Berliner Anbieter von Prusa Teilen aus ABS und PLA. Druck von Ersatzteilen auch direkt vor Ort im Laden möglich.
+
+==Anbieter für Mendel-Teile==
+* [http://reprap.cc Reprap-Austria] - Anbieter von Teilesets für Mendel, Prusa, Mendel Max, Huxley, Rostock ( Kontakt Formular ).
+* [http://geeksbase.com/shop/ GeeksBase] bietet Teilesätze für einen Mendel in ABS an.
+* [http://fab.senselab.org sense.fab] bietet bis dahin Teilesätze für einen [[LaserCut Mendel]] an.
+* [http://www.reprap-fab.org reprap-fab] bietet Teilesätze für einen Mendel, Prusar, Huxley in ABS an.
+* [http://www.2printbeta.de 2PrintBeta] bietet Teilesätze für Mendel, Prusa und Huxley in PLA und gegossen in PU an.
+* [http://www.cubic-print.de Cubic Print] bietet Teilesätze für Mendel und Prusa in ABS an.
+* [http://www.electronic-things.de/shop/ electronic-things] - Deutscher Anbieter von ABS Teilen für Mendel, Prusa und Mendel90
+* [http://reprapuniverse.com ReprapUniverse.com] - High-Quality Anbieter von Teilen (ABS/PLA) für Prusa Mendel i2, MendelMax 1.5 und Prusa i3
+* [http://thingibox.com ThingiBOX] - Spanischer Anbieter von Teilen für Mendel, Prusa u.a.
+===Schrittmotoren===
+*[[Suppliers/Stepper Motors|Anbieter/Schrittmotoren]] - Enthält Details um festzustellen, ob ein Motor geeignet ist.
+
+===Elektronik===
+
+* [[Generation 7 Electronics]] Leiterplatten und Bauteilzusammenstellungen von [[email removed] Traumflug]
+* [http://www.conrad.de/ Conrad Elektronik] - '''(Läden/online)'''
+* [http://www.reichelt.de/ Reichelt] - '''(online)'''
+* [http://www.digikey.com/ digikey US] - '''(online)'''
+* [http://www.digikey.ca/ digikey Canada] - '''Canada (online)'''
+* [http://mouser.com Mouser] - '''online'''
+* [http://reprapteile.de/elektronik.html?___store=en RepRapteile.de] - '''Europe''' - Ramps 1.4, Arduino, ... 
+* [http://reprap.cc Reprap-Austria] - Anbieter aller elektronischen Komponenten für Prusa und ähnliche Drucker.
+* [http://thingibox.com ThingiBOX] - Spanischer Anbieter von elektronischen Komponenten für 3D-Drucker
+
+===Mechanik===
+* [http://www.electronic-things.de/shop/ electronic-things] - Deutscher Anbieter von Kits und Teilen für Mendel, Prusa und Mendel90 (Mechanik, Elektronik, Schrittmotoren, Schrauben, Federn, Lager, Hotends und Zubehör)
+* [http://reprap.cc Reprap-Austria] - Anbieter aller mechanischen Teile für Prusa, MendelMax, Rostock und ähnliche Drucker.
+* [http://www.mcmaster.com/ McMaster-Carr] - '''Versand nur innerhalb der USA(online)''' - Anbieter für alle nicht druckbaren mechanischen Teile für Mendel.
+* [http://www.fastenal.com/web/home.ex Fastenal] - '''Kanada und USA (Läden/online)''' - Anbieter für alle nicht druckbaren mechanischen Teile außer den Synchronriemen.
+* [http://www.sdp-si.com/web/html/products.htm SDP/SI] - '''Kanada (online)''' - Anbieter für nicht druckbare mechanische Teile inklusive Synchronriemen (es ist nicht bekannt ob alle nicht druckbaren Teile angeboten werden oder nicht).
+* [http://www.kugellager-express.de/ Kugellager - Express] - '''Deutschland''' - Deutscher Anbieter für Kugellager
+* [http://www.2printbeta.de 2PrintBeta] - '''Deutschland''' - Anbieter für alle nicht druckbaren mechanischen Teile für Mendel.
+* [http://reprapteile.de?___store=en RepRapteile]- '''Europe''' - Bearings, Timing Belts, Pulleys
+* [http://thingibox.com ThingiBOX] - Spanischer Anbieter von Teilen für Mendel, Prusa u.a.
+
+==Anbieter von Druckmaterial==
+Für Anbieter von ABS/PLA/Etc. siehe [[Printing Material Suppliers|Anbieter von Druckmaterial]]
+
+==Zu-Verkaufen-Forum==
+* RepRap-Teile werden außerdem im [http://forums.reprap.org/list.php?94 RepRap Zu-Verkaufen-Forum] angeboten.
+
+[[Category:Anbieter]]

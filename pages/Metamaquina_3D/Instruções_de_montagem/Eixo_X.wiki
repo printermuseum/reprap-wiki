@@ -1,0 +1,250 @@
+O eixo X é responsável pela movimentação do bico extrusor do lado esquerdo para o lado direito, ou vice-versa, da impressora. Sua estrutura é montada com apoio no eixo Z das peças extremidade X, sendo de um lado a ativa, que tem o motor, e do outro a passiva, com apenas uma polia. A condução do carro X é feita por rolamentos lineares em duas barras lisas que atravessam de um lado ao outro da estrutura.
+
+
+
+
+== Componentes ==
+
+
+{| class="wikitable sortable" border="1" style="text-align:center;"
+|-
+! scope="col" class="unsortable" | Imagem
+! scope="col" | Quantidade
+! scope="col" | Nome
+|-
+| [[Image:mm3d_eixoX_componentes_01.jpg|150px]] || 1 || carro X 
+|-
+| [[Image:mm3d_eixoX_componentes_02.jpg|150px]] || 2 || trava-correia 
+|-
+| [[Image:mm3d_eixoX_componentes_04.jpg|150px]] || 3 || arruela M8
+|-
+| [[Image:mm3d_eixoX_componentes_05.jpg|150px]] || 2 || arruelas M8 de lanterneiro
+|-
+| [[Image:mm3d_eixoX_componentes_06.jpg|150px]] || 2 || barras lisas 406mm
+|-
+| [[Image:mm3d_eixoX_componentes_07.jpg|150px]] || 1 || correia
+|-
+| [[Image:mm3d_eixoX_componentes_08.jpg|150px]] || 1 || parafuso M8x30
+|-
+| [[Image:mm3d_eixoX_componentes_09.jpg|150px]] || 2 || parafusos M4x16 
+|-
+| [[Image:mm3d_eixoX_componentes_10.jpg|150px]] || 2 || porcas M4
+|-
+| [[Image:mm3d_eixoX_componentes_11.jpg|150px]] || 2 || arruelas M4
+|-
+| [[Image:mm3d_eixoX_componentes_12.jpg|150px]] || 8 || parafusos M3x20
+|-
+| [[Image:mm3d_eixoX_componentes_13.jpg|150px]] || 8 || arruelas M3
+|-
+| [[Image:mm3d_eixoX_componentes_14.jpg|150px]] || 8 || porcas M3
+|-
+| [[Image:mm3d_eixoX_componentes_15.jpg|150px]] || 1 || rolamento 608zz
+|-
+| [[Image:mm3d_eixoX_componentes_16.jpg|150px]] || 3 || braçadeiras plásticas
+|-
+| [[Image:mm3d_eixoX_componentes_17.jpg|150px]] || 3 || rolamentos lineares LM8UU
+|}
+
+== Instruções ==
+
+1) Prenda três '''rolamentos lineares''' na parte inferior do '''carro X''' com o auxílio de '''braçadeiras plásticas'''.
+
+[[Image:mm3d_eixoX_01.jpg|200px]]
+[[Image:mm3d_eixoX_02.jpg|200px]]
+
+
+2) Insira uma '''porca M4''' em cada cavidade na parte superior da base do '''bloco extrusor''' e, com '''parafusos M4x16''' e '''arruelas M4''', fixe o '''bloco extrusor''' ao '''carro X'''.
+
+[[Image:mm3d_eixoX_03.jpg|200px]]
+[[Image:mm3d_eixoX_04.jpg|200px]]
+
+
+3) Prenda uma ponta da '''correia''' usando uma '''trava-correia''' no par de furos proximo ao motor com os dentes para cima, utilizando 2 '''parafusos M3x20''', 2 '''arruelas M3''' e 2 '''porcas M3'''.
+
+[[Image:mm3d_eixoX_08.jpg|200px]]
+
+
+4) Passe as duas '''barras lisas''' pelos orifícios com abertura de 8mm da '''extremidade X ativa'''. Faça com que essas barras passem por dentro dos rolamentos do '''carro X''' e depois pelos orifícios correspondentes da '''extremidade X passiva'''. ''Provavelmente será necessário algum ajuste de altura entre as '''extremidades X'''''.
+
+[[Image:mm3d_extremidadeXativa.jpg|200px]]
+[[Image:mm3d_carroX.jpg|200px]]
+[[Image:mm3d_extremidadeXpassiva.jpg|200px]]
+
+
+5) Fixe o posicionamento das '''barras lisas''' nas '''extremidades X''' com auxílido de 4 '''parafusos M3x20''' (2 em cada extremidade) inseridos de baixo para cima, uma vez que o encaixe das '''porcas M3''' situa-se na superfície de cima da peça. Utilize '''arruelas M3''' para proteger o plástico.
+
+[[Image:mm3d_eixoX_12.jpg|200px]]
+
+
+6) A polia na '''extremidade X passiva''' deve ser construída e terá como eixo um '''parafuso M8x30'''. Na sequência, coloque no parafuso:
+* uma '''arruela M8 de lanterneiro''',
+* uma '''arruela M8''',
+* um '''rolamento 608zz''',
+* uma '''arruela M8''' e
+* uma '''arruela M8 de lanterneiro'''.
+
+Passe o parafuso pelo orifício de 8mm na '''extremidade X passiva''', coloque outra '''arruela M8''' e atarrache uma '''porca M8 com trava'''.
+
+[[Image:mm3d_arruelaserolamento.jpg|200px]]
+[[Image:mm3d_parafusocompleto.jpg|200px]]
+[[Image:mm3d_parafusoeextremidade2.jpg|200px]]
+
+
+7) Passe a '''correia''' pelo '''pinhão de movimentação''' do motor na '''extremidade X ativa''', tomando o cuidado para que os dentes fiquem voltados para o pinhão. Contorne a polia da '''extremidade X passiva''' e retorne para o '''carro X''' em que a '''correia''' deve ser presa sem folga com o auxílio de uma '''trava-correia''', 2 '''parafusos M3x20''', 2 '''arruelas M3''' e 2 '''porcas M3'''.
+
+[[Image:mm3d_correiaepinhao.jpg|200px]]
+[[Image:mm3d_correiainteira.jpg|200px]]
+[[Image:mm3d_travacorreia.jpg|200px]]
+
+==Próxima etapa==
+
+
+Você concluiu a montagem do eixo X da sua [[Metamáquina 3D]]. 
+
+[[Image:mm3d_eixoXcompleto.jpg|thumb|400px|Como sua Metamáquina 3D deve estar ao final desta etapa]]
+
+
+'''Agora, o próximo passo é montar a base aquecida.'''
+
+'''''[[Metamaquina 3D/Instruções de montagem/Base aquecida | Clique aqui para avançar para a próxima etapa]].'''''
+
+<!--
+====X axis Idler assembly====
+--> 
+
+<!--
+=====Components=====
+
+*1x LM8UU X-end idler [[File:X-end-idler.bmp|200px]]
+*1x LM8UU X-end motor [[File:X-end-motor.bmp|200px]]
+*4x LM8UU linear bearings
+*4x cable ties
+*1x 624zz bearing
+*1x 608zz bearing
+*1x M8 mudguard washer
+*2x M8 nut
+*3x M8 washer
+*1x 50mm M8 threaded rod
+*1x M4 16mm bolt
+*1x M4 Nyloc nut
+*3x M4 washer
+-->
+
+<!--
+=====Instructions=====
+
+Take the four LM8UU bearings and push them in to the X-end idler and X-end motor plastic parts. 
+
+[[File:build97.jpg|frameless|borderless|]]
+
+When snapping in the LM8UU bearings occasionally the plastic part around the base can crack, however this is easily fixable with super glue and does not effect the operation of the part. 
+
+[[File:build98.jpg|frameless|borderless|]]
+[[File:build99.jpg|frameless|borderless|]]
+
+Use the supplied cable ties to fix in place. 
+
+[[File:build100.jpg|frameless|borderless|]]
+[[File:build101.jpg|frameless|borderless|]]
+[[File:build102.jpg|frameless|borderless|]]
+
+The X-end idler bracket may need a 4mm hole drilling in for attaching the 624zz bearing, this hole was added after some machines shipped. 
+
+Looking at the piece as orientated in the photo measure up from the bottom 19mm and then in 5mm  this will give you the centre of the 4mm hole, drill this slowly. 
+
+[[File:build103.jpg|frameless|borderless|]]
+[[File:build104.jpg|frameless|borderless|]]
+[[File:build105.jpg|frameless|borderless|]]
+[[File:build106.jpg|frameless|borderless|]]
+
+Place the M4 16mm bolt through the hole. Add two M4 washer followed by the 624zz bearing followed by a M4 washer and secure in place with a M4 nyloc nut. 
+
+[[File:build107.jpg|frameless|borderless|]]
+[[File:build108.jpg|frameless|borderless|]]
+
+Attach the M8 50mm threaded length of rod through the large hole attach to the inside with a M8 washer and M8 nut. 
+
+[[File:build109.jpg|frameless|borderless|]]
+
+On the outside add a M8 washer followed by a 608zz bearing followed by a M8 washer, M8 mudguard washer, held in place with a M8 nut. 
+
+[[File:build110.jpg|frameless|borderless|]]
+
+I found that the M8 washers pushed the large bearing out too far and
+left too big a gap before the mudguard washer, with the result
+that the belt did not stay on the smaller bearing.  I replaced
+the M8 washers with washer-shaped pieces cut from thin plastic.
+
+
+I then found that the two bearings were too close together for the thickness of the drive belt.  The X axis wouldn't move smoothly and steps were skipped.  Perhaps I drilled the hole in slightly the wrong place, or perhaps there just isn't enough space.  As a temporary solution I have removed the small (624zz) bearing and added a bunch of M4 washers instead; this seems to have cured the skipping.
+====X axis sub assembly====
+-->
+
+<!--
+=====Components=====
+
+*1x X-end Idler assembly
+*1x X-end motor
+*1x Stepper
+*2x 410mm stainless steel round bar
+*2x 350mm stainless steel round bar
+*3x M3 10mm screws
+*1x Pulley [[File:pulley.bmp|200px]]
+*1x 900mm T5 timing belt
+*2x M8 nut
+-->
+
+<!--
+=====Instructions=====
+
+Stand the Extruder assembly in the roll of Kapton tape as shown in the photo so that the large gear is facing you. 
+
+[[File:build111.jpg|frameless|borderless|]]
+
+Attach the two 410mm smooth rods through the LM8UU bearings. 
+
+[[File:build112.jpg|frameless|borderless|]]
+
+Slacken off the screws holding the LM8UU holders then re tighten this makes sure they are correctly aligned on the rods.
+
+Attach the X-end idler assembly to the left end of the rods ensuring they slide all the way to the end. 
+
+[[File:build113.jpg|frameless|borderless|]]
+
+Attach the X-end motor holder to the right side. 
+
+[[File:build114.jpg|frameless|borderless|]]
+
+Stand this hole assembly on the middle of the Y-axis plate as shown in the photo.
+
+[[File:build115.jpg|frameless|borderless|]]
+
+Attach the other end of the coupler to the Z motor shaft, making sure the other end of the threaded rod has located through the X ends. Do this to both sides.
+
+[[File:build127.jpg|frameless|borderless|]]
+
+Take the 350mm stainless steel slide down through the rod clamp in the Z motor mount, through the LM8UU bearings in the X ends and down to the rod clamp. Do this on both sides. 
+
+[[File:build128.jpg|frameless|borderless|]]
+
+Add a nut to the bottom of the 210mm lengths of threaded rod thread up until this sits in side the nut shaped gap on the bottom of the X end idler and the X end motor side. You can now remove the role of Kapton tape.
+
+[[File:build129.jpg|frameless|borderless|]]
+[[File:build130a.jpg|frameless|borderless|]]
+
+Attach a belt pulley to the motor shaft as shown in the photo below and attach the to the X end motor holder, with three M3 10mm screws.
+
+[[File:build131a.jpg|frameless|borderless|]]
+
+With the geared side of the extruder now facing you slide the extruder to the same side as the idler X end. Attach the 900mm length of T5 belting to the left side belt clamp on the X chassis plate. Remove the M8 nut and mudguard washer from the X end idler so that you can pass the belt over the 624zz bearing and under the 609zz bearing, and then reattach the mudguard washer and M8 nut. Tighten down the belt holder with a screw driver while holder the nut still with a spanner.  
+
+[[File:build132.jpg|frameless|borderless|]]
+[[File:build133.jpg|frameless|borderless|]]
+
+Feed the belt over the pulley on the motor shaft and attach to the x chassis with the right side belt clamp, the belt needs to be reasonably tight. NOTE there will be several centimetres of excess belt that will need to be trimmed.
+
+[[File:build134.jpg|frameless|borderless|]]
+[[File:build135.jpg|frameless|borderless|]]
+-->
+
+[[Category:Metamaquina 3D]]

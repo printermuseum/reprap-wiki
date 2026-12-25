@@ -1,0 +1,69 @@
+{{RepRapNavigation|name=Petri}}
+
+
+[[category: development]]
+{{Development
+<!--Header-->
+|name = Petri
+|status = In early design phase
+|image = petri-mini-alpha.jpg
+<!--General-->
+|description = Vat grown DLP and LCD photopolymer printers
+|license = GPL
+|author = Koen Blank aka Bitflusher
+|categories = photopolymer, {{tag|stereolithography}}
+|status = experimental
+|cadModel = soon on Github
+|url = http://forums.reprap.org/read.php?2,353843
+}}
+
+
+== Petri ==
+
+The Reprap Petri is a printer a photopolymer as input material rather than filament. It uses a DLP beamer like the [[Lemon Curry]]. It is named after the German bacteriologist Julius Richard Petri because printed objects "grow" in a shallow glass square dishlike "vat". 
+
+
+The design features:
+
+- Mendel like printed/treaded rod style
+
+- Fully paramatic to be able to accommodate vat sourced at a random local place
+
+- Be more “reprapy” and be able to print it’s own parts
+
+- Using an unmodified, not permanently attached beamer (I do not own a beamer at this point)
+
+== Frame ==
+The frame is based on printed parts combined with threaded rods. This gives it [[Mendel]] like appearance and features such as printability and local sourcing of parts. 
+{| class="wikitable"
+! style="font-weight: bold;" | 
+! style="font-weight: bold;" | Part name
+! style="font-weight: bold;" | Desctiption
+|-
+| [[File:petri-render-Full.png|100px]]
+| Full render
+| All parts + most vitamins
+|-
+| [[File:Petri-render-Bottom-Part.png|100px]]
+| Bottom Frame
+| This is the lowest part of the frame, holds the stepper motor
+|-
+| [[File:Petri-render-Middle-Frame.png|100px]]
+| Middle frame
+| This is the part that holds the vat and contains the LM8UU's for the Z-stage
+|-
+| [[File:Petri-render-Z-bottom.png|100px]]
+| Z-bottom
+| Lower part of the Z stage. This connects to the z lead screw
+|-
+| [[File:Petri-render-Z-top.png|100px]]
+| Z-top
+| Upper part of the Z stage. The build platform will be connected here.
+|}
+
+== Vat ==
+For the vat square petri dishes will be used as a first experimental vat. As petri (inventor of the petri dishes is related to biology and the prints are growing in the vat/petridish I decided to name my design Reprap Petri.
+
+[[File:petri-vat-square-petri-dish.jpg|400px]]
+
+[[Category:Petri| ]]

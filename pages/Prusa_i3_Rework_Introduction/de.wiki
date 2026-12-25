@@ -1,0 +1,68 @@
+{{Languages}}
+
+{{RepRapNavigation/de|name=Prusa i3 Rework}}
+
+{{Prusa i3 Rework Sommaire/de}}
+
+{{Prusa i3 Rework Sommaire_EN}}
+
+{{Development
+|Name = Prusa i3 Rework
+|status = working
+|image = PRUSA_i3_Front.jpg
+|description = Prusa Mendel Iteration 3 rework basierend auf der EiNSTeiN Variante.
+|license = [[GPL]]
+|author = eMotion-Tech
+|reprap = Prusa i3
+|categories = [[Category:Prusa Mendel| ]] [[:Category:Cartesian-XZ-head|XZ-head]] [[Category:Cartesian-XZ-head]] [[Category:Prusa i3 Rework| ]] [[Category:Categories/de| ]]
+|url = [http://www.thingiverse.com/thing:119616 Thingiverse]
+[https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github]
+}}Der Zweck dieses Dokuments ist es, eine visuelle Anleitung zur Verfügung zu stellen, um einen Prusa Mendel i3 3D-Drucker aufbauen zu können.
+
+Der Drucker und die Montageanleitung sind unter der GPL lizenziert. Weitere Dateien befinden sich hier:
+
+* STL-Dateien auf [http://www.thingiverse.com/thing:119616 Thingiverse] und [https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github].
+
+
+== Prusa Mendel i3 Einleitung ==
+
+Der Prusa Mendel i3 stellt die dritte Version des Open-Source-3D-Drucker Prusa Mendel dar. Unsere Version basiert auf Gewindestangen und einem Aluminiumrahmen der mit dem Wasserstrahlschneider geschnitten wurde. Die Achsbewegungen basieren auf Linearführungen, Zahnriemen mit Zahnriemenritzel oder Gewindestangen und NEMA 17 Motoren.
+
+== Inhaltsverzeichnis ==
+
+[[Image:Visuel_Prusa_i3_Rework.png|right|thumb|400px|Übersicht des Prusa i3 Rework.]]
+
+# [[Prusa i3 Rework|Einführung]]
+# [[Prusa i3 Rework Bill of materials|Materialliste]] 
+# [[Prusa i3 Rework Y axis assembly|Y-Achsen Montage]] 
+# [[Prusa i3 Rework X axis assembly|X-Achsen Montage]]
+# [[Prusa i3 Rework Connecting X axis and Z axis|Verbindung von X-Achse und Z-Achse]]
+# [[Prusa i3 Rework Motor assembly|Motor Montage]]
+# [[Prusa i3 Rework X and Y axis motions|X- and Y-Achs Bewegung]]
+# [[Prusa i3 Rework Heated bed assembly|Heizbett Montage]]
+# [[Prusa i3 Rework Extruder assembly|Extruder Montage]]
+# [[Prusa i3 Rework Electronics and wiring|Elektronik und Verkabelung]]
+
+== Verbesserungen ==
+
+* Extruder upgrade: Magma Hotend (von Trinity Lab) Unterstützung.
+* Neue Leitung für den Magma Hotend Lüfter.
+* Y-Laufrad mit einem Spannsystem.
+* X-Laufrad mit einem Anschlaghalter.
+* Upgrade X-Laufrad zur Unterstützung von 624 Lager.
+* Y-Motor mit Anschlaghalter.
+* Erweiterung eines Z-Anschlaghalters in situ.
+
+== Quellen ==
+
+* Prusa Mendel i3 EiNSTeiN Variante auf [http://reprap.org/wiki/Prusa_i3_Build_Manual#EiNSTeiN_VARIANT Reprap.org]
+* Modifizierter Extruder, entwickelt von ch1t0 auf [http://www.thingiverse.com/thing:76660 Thingiverse]
+
+== Hilfe und Unterstützung ==
+
+Sie können uns mit den folgenden Webseiten auf [http://www.emotion-tech.com/ eMotion Tech] oder [http://www.reprap-france.com/ Reprap-France.com] erreichen.
+
+==How to get it?==
+
+* eMotion Tech: http://www.emotion-tech.com/
+* Replikeo: http://www.replikeo.com/

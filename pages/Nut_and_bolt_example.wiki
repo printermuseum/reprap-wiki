@@ -1,0 +1,53 @@
+{{Development
+<!--Header-->
+|name = Nut and Bolt
+|status = working
+<!--Image-->
+|image = Nut_and_bolt_assembled.jpg
+<!--General-->
+|description = A minimal hardware project for demonstrating how to use Bountysource with RepRap
+|reprap = Sui Generis
+|cadModel = 
+|license = [[GPL]]
+|author = MattMoses
+|
+|categories = [[Category:Community]]
+}}
+
+
+=Introduction=
+
+This is a minimal hardware project (equivalent to a "Hello World" program) intended to demonstrate how to use Github and Bountysource to track and fund hardware projects. Github and Bountysource are established websites that are widely used for open source software projects. The purpose of this page is to give an example of how Bountysource can be used to fund an open source hardware project. 
+
+This page is simply the "documented solution" to a minimal hardware project described on Github. Please see the related forum threads and wiki pages linked below for additional information on how the process works.
+
+=Design Documentation=
+
+Obtain a nut and bolt. In this case, the thread size is 1/2 inch diameter with 13 threads per inch (1/2-13). Assemble the nut onto the bolt with a combined twisting and sliding motion. Now you are done. 
+
+
+=Pictures and Drawings=
+
+These photos show details of the project.
+
+<gallery>
+Image:nut_and_bolt_unassembled.jpg|unassembled parts
+Image:nut_and_bolt_assembled.jpg|assembled nut and bolt
+Image:nut_and_bolt_drawing.png|assembly drawing
+</gallery>
+
+* '''unassebled parts''' shows the 1/2 inch - 13 bolt and 1/2 inch - 13 nut before assembly.
+
+* '''assembled nut and bolt''' shows the parts after assembly.
+ 
+* '''assembly drawing''' illustrates how the pieces fit together.
+ 
+
+=Relevant Forum Threads=
+
+* [http://forums.reprap.org/read.php?1,258967 RepRap Bounties]
+
+=Related Wiki Pages=
+
+* [[RepRap_Bounties]]
+* [[Wiki_Tutorial]]

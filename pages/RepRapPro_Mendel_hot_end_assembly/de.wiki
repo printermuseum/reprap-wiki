@@ -1,0 +1,41 @@
+{{RepRapPro Mendel Contents/de}}
+
+=Ziel=
+
+Am Ende dieses Bauabschnitts sind alle mechanischen Baugruppen montiert und deren Bearbeitung abgeschlossen! Alles was dann noch bleibt ist die Verkabelung, Aufstellung und Inbetriebnahme.
+
+Das hot End an Ihrem Mendel wird so aussehen:
+
+[[File:reprappro-mendel-hot-end-fitted.jpg|500px]]
+
+{{RepRapPro_hot_end_assembly/de}}
+
+=Schritt 5: Installation=
+
+[[File:reprappro-mendel-hot-end-close-up.jpg|400px]]
+
+Verwenden Sie die zwei übrigen Schrauben in dem Aluminiumkühlkörper um das Extruder hot End an den X Schlitten Ihres Mendel zu schrauben. Das Teflonröhrchen wird in den gedruckten senkrechten Kanal des X Schlittens eingeklipst.
+
+Führen Sie das freie Ende des Teflonröhrchens zurück an den Extruderantrieb und sichern diesen mit der Zunge, welche Sie am Ende der vorhergehenden Seite entfernt hatten.
+
+Das Röhrchen verläuft außerhalb der Maschine und nicht zwischen den Gewindestangen.
+
+Wickeln Sie das Flachbandkabel '''locker''' um das Teflonröhrchen nach oben wie in dem Bild am Anfang dieser Seite gezeigt. Machen Sie 10 Umrundungen. Ziehen Sie es nicht fest.
+
+Setzen Sie die Glasplatte auf das Bett und fixieren sie mit den 4 Federklipsen.
+
+Schrauben Sie die Z Achsen Einstellschraube (mit dem Rändelrad am oberen Ende und der Feder), so ein, das diese etwa 4mm unter der X Motor Befestigung herausschaut.
+
+Lösen Sie die Schrauben der h-Klammer welche den Z Endabschalter hält. Positionieren Sie den Z Endabschalter so, daß wenn die Einstellschraube diesen erreicht, die Extruderdüse etwa 1mm über dem Glas steht. Ziehen Sie die h-Klammer fest.
+
+=Nächster Bauabschnitt=
+
+[[RepRapPro_Mendel_power_supply/de|Stromversorgung]] 
+
+
+
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Mendel/de]]
+[[Category:Mendel_Development]]

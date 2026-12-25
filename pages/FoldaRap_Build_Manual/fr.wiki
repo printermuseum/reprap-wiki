@@ -1,0 +1,1280 @@
+[[Category:Build manuals]]
+[[Category:Foldable RepRap/fr]]
+{{Languages|FoldaRap Build Manual}}
+{{RepRapNavigation FR|name=FoldaRap}}
+
+[[File:Foldarap2-5.png|thumb|right|600px|FoldaRap 2.6]]
+
+== Versions précédentes ==
+
+Les manuels d'assemblage des versions précédentes se trouvent ici :
+*[[FoldaRap1_Build_Manual|FoldaRap 1]]
+*[[FoldaRap2_Build_Manual|FoldaRap 2]]
+*[[FoldaRap2.1_Build_Manual|FoldaRap 2.1]]
+*[[FoldaRap2.5_Build_Manual/fr|FoldaRap 2.5]]
+
+== Outils ==
+
+=== Outils fournis avec le kit ===
+
+<gallery perrow=5 widths= 200px heights= 150px>
+1-5-hexagonal-wrench.jpg|clé hexagonale de 1,5 mm (pour les vis sans tête M3x6)
+2-0-hexagonal-wrench.jpg|clé hexagonale de 2,0 mm (pour les vis M3 à tête fraisée)
+2-5-hexagonal-wrench.jpg|clé hexagonale de 2,5 mm (pour les vis M3 et les vis M4x8 à tête bombée)
+File-1.jpg|1 lime (pour ajuster éventuellement les pièces imprimées)
+Brucelles.jpg|1 pince brucelles (pour retirer le filament fondu de la buse avant une impression) 
+Thermal-grease.jpg|de la pâte thermique (pour améliorer le contact entre sonde, cartouche et bloc chauffant)
+</gallery>
+
+=== Outils à fournir === 
+
+<gallery perrow=5 widths= 200px heights= 150px>
+Cross-head-screwdriver-1.jpg|1 tournevis cruciforme (pour le bornier de l'alimentation)
+Flat-screwdriver-1.jpg|1 tournevis plat de 2,0 mm (pour ajuster les potentiomètres des drivers)
+Flat-nose-pliers-1.jpg|1 pince plate ou 1 clé de 5,5 mm (pour les écrous M3)
+Wrench-7-0.jpg|1 clé plate de 7,0 mm (pour la buse)
+Cutting-pliers-1.jpg|1 pince coupante (pour couper et dénuder les câbles)
+Lighter-1.jpg|1 briquet (pour chauffer les gaines thermorétractables)
+</gallery>
+
+=== Outils bonus ===
+
+<gallery perrow=5 widths= 200px heights= 150px>
+Automatic-stripper.jpg|1 pince à dénuder
+Soldering-iron-1.jpg|1 fer à souder (pour consolider les éléments sertis et pour le ruban de LEDs)
+Solder-wire-1.jpg|du fil à souder
+Oil-pen.jpg|1 feutre à huile (pour huiler les profilés et faciliter le déplacement des chariots imprimés)
+Drill-holder.jpg|1 porte-foret + jeu de forets (pour ajuster éventuellement les perçages)
+Frein-filet.jpg|du frein filet (pour éviter que les vis sans tête ne se desserrent...)
+Calliper.jpg|1 pied-à-coulisse (pour vérifier les dimensions de la pièce test à imprimer)
+Width-gauges.jpg| 1 jeu de cales pour calibrer la hauteur des buses (option dual)
+</gallery>
+
+
+== Quelques conseils avant de débuter ==
+
+*Lisez la notice complète avant de démarrer l'assemblage de votre imprimante 3D pour avoir une vision globale des étapes (total : 12 heures d'assemblage).
+*La FoldaRap est constituée d'une base et de plusieurs sous-parties. Les sous-parties peuvent être assemblées en parallèle, alors n'hésitez pas à demander de l'aide à vos amis et établissez ainsi un nouveau record d'assemblage ! (record actuel : 4 heures)
+*Travaillez sur un tapis de découpe si vous le pouvez : il protégera votre table ou plan de travail et présente certainement une grille millimétrée qui vous permettra de vérifier la longueur des vis (avec l'expérience, vous serez capable de les différencier à l’œil).
+*Survolez une image avec le curseur de votre souris afin de connaître le nom d'un élément.
+*Référez vous au modèle 3D SketchUp avant/pendant l'assemblage : vous pourrez visualiser les détails de la FoldaRap déployée/repliée, tourner autour, zoomer, etc.
+
+=== Pièces imprimées en 3D ===
+
+<gallery perrow=5  widths=200px heights=150px>
+Foot-front-left.png|pied-avant-gauche
+Foot-front-rightt.png|pied-avant-droite
+Foot-front-left.png|pied-arrière-droite
+Foot-front-rightt.png|pied-arrière-gauche
+FR2-5-hinge-inner-left.png|charnière-intérieur-gauche
+FR2-5-hinge-inner-right.png|charnière-intérieur-droite
+FR2-5-hinge-outer-left.png|charnière-extérieur-gauche
+FR2-5-hinge-outer-right.png|charnière-extérieur-droite
+FR2-5-rod-idler-front-left.png|support-tige-lisse-avant-gauche
+FR2-5-rod-idler-front-right.png|support-tige-lisse-avant-droite
+FR2-5-rod-idler-front-left.png|support-tige-lisse-arrière-droite
+FR2-5-rod-idler-front-right.png|support-tige-lisse-arrière-gauche
+FR2-5-y-idler.png|support-roulements-y
+FR2-5-y-motor.png|support-moteur-y
+FR2-5-z-motor-left.png|support-moteur-z-gauche
+FR2-5-z-motor-right.png|support-moteur-z-droite
+FR2-5-z-slider-left.png|chariot-z-gauche
+FR2-5-z-slider-right.png|chariot-z-droite
+FR2-5-z-top-left.png|sommet-z-gauche
+FR2-5-z-top-right.png|sommet-z-droite
+M22-x-slider.png|'''x1''' chariot-x
+M22-hotend-holder.png|'''x1''' support-tête-impression
+M3-0-extruder-corps.png|'''x1''' extrudeur / corps
+M3-0-extruder-levier.png|'''x1''' extrudeur / levier
+M3-0-extruder-capot1.png|'''x1''' extrudeur / capot
+FR2-5-x-belt-end.png|support-courroie-axe-x
+FR2-5-handle.png|poignée
+FR2-5-spool-holder.png|support-bobine
+FR2-5-hinge-block-left.png|butée-charnière-gauche
+FR2-5-hinge-block-right.png|butée-charnière-droite
+FR2-5-y-belt-clamp.png|attache-courroie-axe-y
+FR2-5-bed-adjuster.png|molette
+FR2-5-board-mount-minitronics.png|support-carte-électronique
+FR2-5-y-endstop-holder.png|support-capteur-y
+</gallery>
+
+=== Pièces découpées au laser ===
+
+<gallery perrow=5  widths=200px heights=150px>
+FR2-5-underplate.png|plaque-base
+FR2-5-plug-plate.png|plaque prise + interrupteur
+FR2-5-y-carriage.png|chariot-y
+</gallery>
+
+=== Boite de visserie ===
+
+Les vis sont rangées dans une boite par étape d'assemblage pour faciliter leur identification.
+
+<gallery perrow=3 widths= 800px heights= 600px>
+FR26-boite-visserie.png|
+</gallery>
+
+=== Environnement d'utilisation ===
+
+La FoldaRap a été conçue pour être utilisée dans certaines conditions :
+*Milieu sec
+*Température ambiante (entre 5°C et 35°C)
+*Protégé de la poussière
+*Sur une surface plane
+*Non-exposé à des substances inflammables
+*Éloigné d'autres appareils électroniques
+Une utilisation hors de ces conditions risque de causer des dommages à la machine... 
+
+=== Insérer un écrou-T ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+T-nut_insertion.jpg|couple de serrage : 2.5 N.m (+/- 5%) : serrez avec le petit côté de la clé hexagonale 2.5mm jusqu'à ce que l'écrou-T soit bloqué (inutile de serrer fort). 
+</gallery>
+
+== Étape 1/20 - Structure de base (30 min) ==
+
+[[File:Foot-front-left.png|150px]] '''x1''' pied-avant-gauche
+[[File:Foot-front-rightt.png|150px]] '''x1''' pied-avant-droite
+[[File:20x20_200mm.jpg|200px]] '''x2''' profilé 200mm  
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8  
+[[File:T-nut.jpg|80px]] '''x4''' écrou-T 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Base-frame-1.jpg|
+Base-frame-2.jpg|placez les profilés aluminium dans les encoches des pieds avant...
+Base-frame-3.jpg|... et poussez les à fond de sorte à ce qu'il n'y ait pas de jour entre les pièces imprimées et les profilés
+Base-frame-4.jpg|placez les écrous-T dans la rainure des profilés et poussez les à l'aide de la clé hexagonale 2.5 jusqu'à ce qu'ils soient alignés avec les trous des pièces imprimées
+Base-frame-5.jpg|vissez les M4x8 dans les écrous-T à travers les pièces imprimées : assurez-vous que les écrous-T ont bien pivoté de 90° et que les dents des écrous-T agrippent le métal des profilés
+</gallery>
+
+[[File:Foot-front-left.png|150px]] '''x1''' pied-arrière-droite
+[[File:Foot-front-rightt.png|150px]] '''x1''' pied-arrière-gauche
+[[File:20x20_200mm.jpg|200px]] '''x2''' profilé 200mm
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8  
+[[File:T-nut.jpg|80px]] '''x4''' écrou-T 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Base-frame-6.jpg|faites de même avec les pieds arrière
+</gallery>
+
+[[File:FR2-5-hinge-inner-left.png|150px]] '''x1''' charnière-intérieur-gauche
+[[File:FR2-5-hinge-inner-right.png|150px]] '''x1''' charnière-intérieur-droite
+[[File:20x20_300mm.jpg|200px]] '''x4''' profilé 300mm 
+[[File:M4x8_round-head.jpg|100px]] '''x10''' M4x8  
+[[File:T-nut.jpg|80px]] '''x10''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Base-frame-7.jpg|positionnez les charnières à peu près au milieu des profilés aluminium de 300mm (partie imprimée orientée vers l'intérieur de la machine) et verrouillez les avec les écrous-T et les vis M4x8
+Base-frame-8.jpg|terminez la base de la structure en reliant les pieds avant / arrière avec les profilés 300mm (les charnières doivent être fixées sur les profilés bas) : verrouillez les profilés dans les pièces imprimées grâce aux écrous-T et aux vis M4x8 en faisant attention à ce que les profilés 300mm soient bien en butée contre les profilés 200mm
+</gallery>
+
+== Étape 2/20 - Axe-Y (30 min) ==
+
+=== Support roulements Y ===
+
+[[File:FR2-5-y-idler.png|150px]] '''x1''' support-roulements-y
+[[File:M4x8_round-head.jpg|100px]] '''x1''' M4x8 
+[[File:T-nut.jpg|80px]] '''x1''' écrou-T
+[[File:M3x25TCHC.jpg|150px]] '''x1''' M3x20
+[[File:M3_washer.jpg|100px]] '''x1''' rondelle M3 
+[[File:603zz.png|100px]] '''x2''' roulement 603zz 
+[[File:M3_nut.jpg|100px]] '''x1''' écrou M3 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-idler-1.jpg|
+Y-idler-2.jpg|positionnez l'écrou-T et la vis M4x8 sur le support-roulements-y sans serrer
+Y-idler-3.jpg|
+Y-idler-4.jpg|placez l'écrou M3 dans l'empreinte de la pièce imprimée 
+Y-idler-5.jpg|passez M3x20 à travers la rondelle M3 et les roulements à billes 603zz...
+Y-idler-6.jpg|... et vissez dans l'écrou M3 
+</gallery>
+
+=== Support moteur Y  ===
+
+[[File:FR2-5-y-motor.png|150px]] '''x1''' support-moteur-y
+[[File:M4x8_round-head.jpg|100px]] '''x1''' M4x8 
+[[File:T-nut.jpg|80px]] '''x1''' écrou-T 
+[[File:Nema14.jpg|200px]] '''x1''' nema 14
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+[[File:Timing_pulley2.png|150px]] '''x1''' poulie
+[[File:FRM-screw_threads_x3.png|50px]] '''x2''' vis sans tête  
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-motor-1.jpg|positionnez l'écrou-T et la vis M4x8 sur le support-moteur-y sans serrer 
+Y-motor-2.jpg|fixez le moteur sur la pièce imprimée avec les M3x8 (attention à orienter le connecteur du moteur comme sur la photo)
+Y-motor-3.jpg|insérez les vis sans tête dans la poulie à l'aide de la clé hexagonale 1.5
+Y-motor-4.jpg|positionnez la poulie sur l'arbre du moteur 
+FoldaRap2_Y-motor_pulley_2.jpg|assurez vous que l'embase de la poulie est alignée avec la pièce imprimée...
+Y-motor-5.jpg|... et verrouillez la poulie en position... 
+Y-motor-6.jpg|... en prenant garde à serrer l'une des vis sans tête sur le méplat de l'arbre du moteur
+Y-motor-7.jpg|
+</gallery>
+
+=== Support roulements + moteur Y ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-motor-idler-1a.png|positionnez le support-roulements-y (sans le verrouiller) du même côté que les bras des charnières intérieures et le support-moteur-y du côté opposé (sans le verrouiller)
+Y-motor-idler-3a.png|la vis du support-moteur-y est orientée vers le bas...
+Y-motor-idler-2a.png|... et la vis du support-roulements-y est orientée de l'intérieur vers l'extérieur de la machine
+</gallery>
+
+=== Supports tiges-lisses ===
+
+[[File:FR2-5-rod-idler-front-left.png|150px]] '''x4''' support-tige-lisse
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' écrou-T 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-rod-holder-1.jpg|positionnez les écrous-T et les M4x8 sur les pièces imprimées sans serrer
+Y-rod-holder-3.jpg|positionnez les supports tiges-lisses-arrière gauche/droite de part et d'autre du support-roulements-y ; poussez les contre les profilés aluminium et serrez puis poussez le support-roulements-y contre le support-tige-lisse-arrière-droite et serrez  
+Y-rod-holder-2.jpg|positionnez les supports tiges-lisses-avant gauche/droite de part et d'autre du support-moteur-y et contre les profilés aluminium puis serrez 
+</gallery>
+
+== Étape 3/20 - Prise + interrupteur (45 min) ==
+
+=== Câble 1 ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' cosse 4,8mm (+ isolant)
+[[File:6,35mm-faston-ferule.jpg|150px]] '''x1''' cosse 6,35mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-1.jpg|coupez 10cm de câble rouge et dénudez les extrémités
+Plug-2.jpg|n'oubliez pas de placer les isolants sur le câble avant de positionner les cosses (attention à ce que la taille de l'isolant corresponde à la taille des cosses)
+Plug-3.jpg|sertissez fermement une cosse de 4,8mm d'un côté et une cosse de 6,35mm de l'autre 
+Plug-4.jpg|pour sertir une cosse : écrasez 2 pattes métalliques sur l'isolant du câble et 2 pattes métalliques sur les fils métalliques du câble
+Plug-5.jpg|rabattez les isolants sur les cosses
+</gallery>
+
+=== Câble 2 ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' cosse 4,8mm (+ isolant)
+[[File:6,35mm-faston-ferule.jpg|150px]] '''x1''' cosse 6,35mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-6.jpg|coupez 10cm de câble rouge et dénudez les extrémités
+Plug-7.jpg|sertissez fermement une cosse de 4,8mm d'un côté et une cosse de 6,35mm de l'autre 
+Plug-8.jpg|rabattez les isolants sur les cosses
+</gallery>
+
+=== Câble 3 ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' cosse 4,8mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-9.jpg|prenez les 25cm restants de câble noir et dénudez les extrémités
+Plug-10.jpg|sertissez fermement la cosse de 4,8mm d'un côté du câble et rabattez l'isolant
+</gallery>
+
+=== Câble 4 ===
+
+[[File:6,35mm-faston-ferule.jpg|100px]] '''x1''' cosse 4,8mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-11.jpg|prenez les 24cm restants de câble rouge et dénudez les extrémités
+Plug-12.jpg|sertissez fermement la cosse de 4,8mm d'un côté du câble et rabattez l'isolant
+</gallery>
+
+=== Câble 5 ===
+
+[[File:6,35mm-faston-ferule.jpg|150px]] '''x1''' cosse 6,35mm (+ isolant)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-13.jpg|prenez le câble vert de 25cm et dénudez les extrémités
+Plug-14.jpg|sertissez fermement la cosse de 6,35mm d'un côté du câble et rabattez l'isolant
+</gallery>
+
+=== Plaque prise + interrupteur ===
+
+[[File:FR2-5-plug-plate.png|250px]] '''x1''' plaque prise + interrupteur
+[[File:C14_CEI_male-plug.jpg|100px]] '''x1''' prise
+[[File:Switch.jpg|100px]] '''x1''' interrupteur
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+[[File:M3_nut.jpg|100px]] '''x2''' écrou M3
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-15.jpg|
+Plug-16.jpg|
+Plug-17.jpg|
+Plug-18.jpg|clipsez l'interrupteur dans la plaque (position "O" orientée vers le bas)
+Plug-19.jpg|
+Plug-20.jpg|
+Plug-21.jpg|
+Plug-22.jpg|
+Plug-23.jpg|
+Plug-24.jpg|
+</gallery>
+
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Plug-25.jpg|
+Plug-26.jpg|fixez la plaque prise + interrupteur sur les profilés aluminium du même côté que le support-roulements-y
+</gallery>
+
+== Étape 4/20 - Plaque-base (20 min) ==
+
+=== Fixation de l'alimentation ===
+
+[[File:FR2-5-underplate.png|250px]] '''x1''' plaque-base
+[[File:FRM-power-supply-150w.png|150px]] '''x1''' alimentation
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+[[File:M3_nut.jpg|100px]] '''x2''' écrou M3
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Underplate-1.jpg|orientez la plaque de sorte à ce que le texte et le logo soient contre la table
+Underplate-2.jpg|le bornier de l'alimentation est orienté vers le bas
+Underplate-3.jpg|fixez l'alimentation sur la plaque à l'aide des vis + écrous
+</gallery>
+
+=== Fixation de la plaque-base ===
+
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Underplate-4.jpg|
+Underplate-5.jpg|
+Underplate-6.jpg|
+Underplate-7.jpg|déverrouillez les charnières intérieures...
+Underplate-8.jpg|... poussez les contre les bords de la plaque et verrouillez les à nouveau
+</gallery>
+
+=== Câblage de l'alimentation ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Underplate-9.jpg|
+Underplate-10.jpg|
+Underplate-11.jpg|
+Underplate-12.jpg|
+</gallery>
+
+== Étape 5/20 - Axe-Z (1 heure) ==
+
+=== Supports-moteurs-Z (1/2) ===
+
+[[File:FR2-5-z-motor-left.png|150px]] '''x1''' support-moteur-z-gauche
+[[File:FR2-5-z-motor-right.png|150px]] '''x1''' support-moteur-z-droit
+[[File:20x20_300mm.jpg|200px]] '''x2''' profilé 300mm
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-motors-1.jpg|
+Z-motors-2.jpg|retirez le support des pièces imprimées à l'aide d'une pince plate
+Z-motors-3.jpg|placez les écrous-T et les M4x8 dans les pièces imprimées (sans serrer) 
+Z-motors-4.jpg|placez les supports-moteurs-z sur les profilés aluminium (sans les verrouiller)
+</gallery>
+
+=== Charnières extérieures ===
+
+[[File:FR2-5-hinge-outer-left.png|150px]] '''x1''' charnière-extérieur-gauche
+[[File:FR2-5-hinge-outer-right.png|150px]] '''x1''' charnière-extérieur-droite
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Outer-hinges-1.jpg|
+Outer-hinges-2.jpg|retirez le support des pièces imprimées à l'aide d'une pince plate
+Outer-hinges-3.jpg|placez les écrous-T et les M4x8 dans les pièces imprimées (sans serrer)
+Outer-hinges-4.jpg|positionnez les charnières extérieures sous les supports-moteurs-z (prenez garde à l'orientation des pièces les unes par rapport aux autres)
+Outer-hinges-5.jpg|verrouillez les charnières extérieures sur les profilés aluminium : le bas de la pièce imprimée doit être aligné avec l'extrémité du profilé 
+</gallery>
+
+=== Supports-moteurs-Z (2/2) ===
+
+[[File:Nema14.jpg|200px]] '''x2''' nema 14
+[[File:M3x8.jpg|150px]] '''x4''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-motors-5.jpg|poussez les supports-moteurs-z contre les charnières extérieures...
+Z-motors-6.jpg|... et verrouillez-les
+Z-motors-7.jpg|positionnez les moteurs (attention à l'orientation des connecteurs)...
+Z-motors-8.jpg|... et fixez les avec les vis M3x8
+</gallery>
+
+=== Chariots-Z ===
+
+[[File:FR2-5-z-slider-left.png|200px]] '''x1''' chariot-z-gauche
+[[File:FR2-5-z-slider-right.png|200px]] '''x1''' chariot-z-gauche
+[[File:M3x30_countersunk-head.jpg|100px]] '''x1''' M3x30 (tête fraisée)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-sliders-1.jpg|
+Z-sliders-2.jpg|
+Z-sliders-3.jpg|
+Z-sliders-4.jpg|
+Z-sliders-5.jpg|limez l'intérieur des chariots-z de sorte à ce qu'ils coulissent facilement sur les profilés aluminium (sans jeu) 
+</gallery>
+
+=== Axe-Z ===
+
+[[File:M3_nut.jpg|100px]] '''x2''' écrou M3
+[[File:M3x20.jpg|150px]] '''x2''' M3x20
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-axis-1.jpg|
+Z-axis-2.jpg|placez les écrous M3 sur les charnières intérieures...
+Z-axis-3.jpg|... et vissez les charnières extérieures sur les charnières intérieures avec les M3x20
+Z-axis-4.jpg|la forme des charnières extérieures correspond à la forme des charnières intérieures
+Z-axis-5.jpg|
+</gallery>
+
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-axis-6.jpg|déployez l'axe-Z à 90°
+Z-axis-7.jpg|verrouillez l'axe-Z sur les profilés aluminium qui composent la structure de base de la machine à l'aide des M4x8 et écrous-T 
+Z-axis-8.jpg|vérifiez que les profilés de l'axe-Z sont bien parallèles entre eux et qu'ils sont bien perpendiculaires à la structure de base (ajustez les angles si nécessaire)
+Z-axis-9.jpg|
+</gallery>
+
+== Étape 6/20 - Axe-X (1 heure) ==
+
+[[File:M22-x-slider.png|200px]] '''x1''' chariot-x
+[[File:20x20_200mm.jpg|200px]] '''x1''' profilé 200mm 
+[[File:FRM-screw_threads_x3.png|50px]] '''x6''' vis sans tête
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-x-slider01.JPG|limez l'intérieur du chariot-x... 
+FR26-x-slider02.JPG|... jusqu'à ce que la pièce imprimée coulisse facilement sur le profilé aluminium (sans jeu) 
+FR26-x-slider03.JPG|insérez 2 vis sans tête sur le dessus du chariot-x...
+FR26-x-slider04.JPG|... et 4 vis sans tête sur l'avant (les vis sans tête vous permettent d'ajuster le jeu du chariot-x sur le profilé si vous avez enlevé trop de matière en limant)
+</gallery>
+
+[[File:Nema14.jpg|200px]] '''x1''' nema 14
+[[File:Timing_pulley2.png|150px]] '''x1''' poulie
+[[File:FRM-screw_threads_x3.png|50px]] '''x2''' vis sans tête
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-x-axis-5.jpg|
+FR2-5-x-axis-6.jpg|positionnez la poulie sur l'arbre du moteur (assurez-vous que la poulie n'est PAS EN CONTACT avec le corps du moteur) 
+FR2-5-x-axis-7.jpg|verrouillez la poulie sur l'arbre du moteur (une vis sans tête doit être fixée sur le méplat de l'arbre du moteur)
+FR26-x-slider05.JPG|
+Y-sliders_4.png|vérifiez l'alignement entre les dents de la poulie et la rainure du chariot-x
+</gallery>
+
+[[File:M3x30_countersunk-head.jpg|150px]] '''x4''' M3x30 (tête fraisée)
+[[File:603zz.png|100px]] '''x2''' roulement 603zz
+[[File:FRM-belt.png|200px]] '''x1''' courroie 250mm
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-x-slider07.JPG|lorsque l'alignement est correct : fixez le moteur sur la pièce imprimée à l'aide des M3x30 à tête fraisée en respectant l'orientation du connecteur 
+FR26-x-slider06.JPG|
+FR26-x-slider08.JPG|passez la courroie par dessus-la poulie 
+FR26-x-slider09.JPG|attrapez la courroie avec une vis M3x30 à tête fraisée... 
+FR26-x-slider10.JPG|... et un roulement 603zz...
+FR26-x-slider12.JPG|... des 2 côtés du chariot-x (attention : si vous serrez trop les vis dans le moteur, la pièce imprimée risque de se déformer et de ne plus coulisser sur le profilé... il faudra alors les dévisser légèrement)
+Y-sliders_9.png|
+</gallery>
+
+[[File:FR2-5-x-belt-end.png|200px]] '''x2''' support-courroie-axe-x
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-x-slider14.JPG|
+FR26-x-slider13.JPG|
+FR26-x-slider15.JPG|
+FR26-x-slider16.JPG|
+FR26-x-slider17.JPG|verrouillez une extrémité de la courroie à l'aide d'une vis M4x8 et d'un écrou-T (laissez environ 3mm de marge entre l'écrou et la fin du profilé)  
+Y-sliders_15.png|assurez-vous que la courroie ne dépasse pas du profilé aluminium lorsque qu'elle est repliée 
+FR26-x-slider18.JPG|
+FR2-5-x-axis-22.jpg|utilisez une pince plate pour tendre la courroie et verrouiller l’autre extrémité
+FR26-x-slider19.JPG|
+</gallery>
+
+== Étape 7/20 - Tête d'impression (1 heure) ==
+
+=== Bloc chauffant ===
+
+[[File:FRM-heater-block.png|150px]] '''x1''' bloc chauffant
+[[File:FRM-nozzle.png|150px]] '''x1''' buse
+[[File:FRM-barrel.png|150px]] '''x1''' barrel
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_187.JPG|positionnez la buse et le barrel de part et d'autre du bloc chauffant en respectant l'orientation de la photo
+Mondrian3-0_188.JPG|vissez la buse dans le bloc chauffant en lassant un espace d'environ 0,2 mm entre le bloc chauffant et l'origine du filetage de la buse
+Mondrian3-0_189.JPG|vissez le barrel dans le bloc chauffant jusqu'à arriver en butée contre le haut de la buse (par la suite la buse sera serrée à chaud contre le barrel)
+Mondrian3-0_190.JPG|
+Mondrian3-0_191.JPG|
+Mondrian3-0_192.JPG|
+</gallery>
+
+=== Radiateur ===
+
+[[File:FRM-hotend-heatsink.png|200px]] '''x1''' radiateur
+[[File:FRM-pneumatic-fitting-MA1203M5.png|100px]] '''x1''' raccord pneumatique
+[[File:FRM-PTFE-tube.png|250px]] '''x1''' tube PTFE (2-4 mm)
+[[File:FRM-screw_threads_x3.png|50px]] '''x1''' vis sans tête 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_193.JPG|
+Mondrian3-0_194.JPG|
+Mondrian3-0_195.JPG|passez le tube PTFE à travers le raccord pneumatique percé
+Mondrian3-0_196.JPG|vissez le raccord pneumatique dans le radiateur
+Mondrian3-0_197.JPG|
+Mondrian3-0_198.JPG|
+Mondrian3-0_199.JPG|poussez le tube PTFE en butée dans le fond du barrel 
+Mondrian3-0_200.JPG|appuyez sur l'anneau au sommet du raccord pneumatique pour pouvoir remonter tout le bloc dans le radiateur (assurez-vous que le tube PTFE reste bien au fond du barrel pendant l'opération)
+Mondrian3-0_201.JPG|laissez un espace d'environ 5 mm entre le bas du radiateur et le haut du bloc chauffant et verrouillez le bloc en serrant la vis sans tête dans le radiateur contre le barrel en vous assurant que les contours du bloc chauffant sont parallèles aux contours du radiateur
+</gallery>
+
+=== Thermistance ===
+
+[[File:FRM-thermistor.png|150px]] '''x1''' thermistance
+[[File:Mini-fit_fiche-femelle.jpg|150px]] '''x2''' fiche femelle de 2,54 mm 
+[[File:2-pin.png|150px]] '''x1''' boitier 2-pin
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_202.JPG|
+Mondrian3-0_203.JPG|
+Mondrian3-0_204.JPG|sertissez 2 fiches aux extrémités des câbles de la sonde de température
+Mondrian3-0_205.JPG|clipsez les fiches au fond du boitier
+Mondrian3-0_211.JPG|placez de la pâte thermique dans le petit perçage (pour créer un contact entre la capsule en verre et les parois du bloc chauffant) 
+Mondrian3-0_209.JPG|glissez la sonde de température dans le petit perçage
+</gallery>
+
+=== Cartouche chauffante ===
+
+[[File:FRM-cartridge-heater.png|250px]] '''x1''' cartouche chauffante 
+[[File:FRM-screw_threads_x3.png|50px]] '''x1''' vis sans tête
+[[File:FRM-end-piece.png|150px]] '''x2''' embout câble (1,5 mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Mondrian3-0_211.JPG|placez de la pâte thermique dans le grand perçage...
+Mondrian3-0_212.JPG|... puis y glissez la cartouche chauffante jusqu'au bord du bloc chauffant
+Mondrian3-0_213.JPG|verrouillez la cartouche chauffante en position à l'aide de la vis sans tête et sertissez les embouts aux extrémités des câbles de la cartouche
+Hotend-26.jpg|
+Hotend-27.jpg|dénudez les câbles de la cartouche chauffante...
+Hotend-28.jpg|... et écrasez les embouts-câbles à l'aide d'une pince plate
+</gallery>
+
+=== Ventilateur ===
+
+[[File:Fan404010.png|150px]] '''x1''' ventilateur
+[[File:FRM-ferule.png|80px]] '''x2''' cosse (1mm)
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' gaine thermorétractable
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Hotend-29.jpg|
+Hotend-30.jpg|conservez 10cm des câbles du ventilateur
+Hotend-31.jpg|
+Hotend-32.jpg|dénudez les extrémités des fils pré-câblés 2-pin 
+Hotend-33.jpg|passez 2 morceaux de gaine thermorétractable (~2cm) par dessus les câbles
+Hotend-34.jpg|ajoutez 2 cosses...
+Hotend-35.jpg|... à écraser pour prolonger les câbles du ventilateur
+Hotend-36.jpg|chauffez à l'aide d'un briquet la gaine thermorétractable par-dessus les cosses de façon à isoler électriquement les parties métalliques
+</gallery>
+
+[[File:FR2-5-fan-railings.png|150px]] '''x1''' grille-ventilateur
+[[File:M3x8.jpg|150px]] '''x4''' M3x16
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Hotend-37.jpg|
+Hotend-38.jpg|attention à l'orientation du ventilateur : étiquette contre le radiateur et non pas vers l'extérieur (sinon les pales se retrouvent bloquées par la vis sans tête du radiateur)
+FR26-hotend-01.JPG|
+FR26-hotend-02.JPG|
+</gallery>
+
+=== Support de tête ===
+
+[[File:M22-hotend-holder.png|150px]] '''x1''' support tête d'impression
+[[File:M3x8.jpg|150px]] '''x4''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-hotend-holder-01.JPG|en vous aidant d'une pince retirez le support d'impression qui obstrue la sortie du bec imprimé 
+FR26-hotend-holder-02.JPG|limez les 2 côtés du support...
+FR26-hotend-holder-03.JPG|... jusqu'à ce que le support s'emboîte dans le chariot-x sans effort
+FR26-hotend-holder-04.JPG|retournez le radiateur
+FR26-hotend-holder-05.JPG|fixez le support de la tête d'impression sur le radiateur à l'aide des M4x8
+FR26-hotend-03.JPG|vérifiez que les ouvertures du bec du support de tête soient alignées avec le bas du bloc chauffant (sinon réajustez la hauteur du bloc dans le radiateur en déverrouillant la vis sans tête tout en prenant garde à ne pas déplacer le tube PTFE dans le barrel)
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x2''' M3x25
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-hotend-holder-08.JPG|
+FR26-hotend-holder-09.JPG|
+</gallery>
+
+== Étape 8/20 - Axe-XZ (1 heure) ==
+
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-1.jpg|placez l'axe-x entre les chariots-z...
+Xz-axis-2.jpg|... et fixez l'axe sur les chariots à l'aide des M4x8 et écrous-T
+</gallery>
+
+[[File:FR2-5-z-top-left.png|200px]] '''x1''' sommet-z-gauche
+[[File:FR2-5-z-top-right.png|200px]] '''x1''' sommet-z-droite
+[[File:20x20_200mm.jpg|200px]] '''x1''' profilé 200mm 
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-3.jpg|ajoutez les vis M4x8 et les écrous-T sur les sommets-z
+Xz-axis-4.jpg|positionnez les pièces imprimées au sommet des profilés sur lesquels coulissent les chariots-z (attention à l'orientation)
+Xz-axis-5.jpg|vérifiez à travers les trous des pièces imprimées si les profilés sont bien en butée dans les sommets-z 
+Xz-axis-6.jpg|verrouillez les sommets-z sur les profilés
+Xz-axis-7.jpg|placez un profilé 200mm entre les sommets-z
+Xz-axis-8.jpg|déplacez l'axe-x jusqu'à ce qu'il soit en contact avec les sommets-z...  
+</gallery>
+
+[[File:M4x8_round-head.jpg|100px]] '''x4''' M4x8 
+[[File:T-nut.jpg|80px]] '''x4''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-9.jpg|... et verrouillez le profilé 200mm entre les sommets-z
+Xz-axis-10.jpg|
+Xz-axis-11.jpg|assurez-vous que les profilés de l'axe-z sont toujours parallèles entre eux en faisant glisser de haut en bas l'axe-x (ajustez éventuellement l'écart entre les profilés-z en déverrouillant/reverrouillant les profilés 200mm entre les sommets-z)
+</gallery>
+
+[[File:FR2-5-handle.png|150px]] '''x1''' poignée
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8 
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-12.jpg|
+</gallery>
+
+[[File:Flexible-coupling-1.png|150px]] '''x1''' accouplement flexible
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-13.jpg|
+Xz-axis-14.jpg|positionnez les accouplements flexibles sur les arbres des moteurs-z et verrouillez-les sur le méplat de l'arbre à l'aide des vis sans tête... 
+Xz-axis-15.jpg|... de sorte à ce que les sommets des accouplements flexibles soient alignés avec les sommets pièces imprimées supports-moteurs-z
+</gallery>
+
+[[File:M5-nylon-nut.png|80px]] '''x2''' écrou nylon
+[[File:230-235mm_threaded-rod.jpg|250px]] '''x1''' tige filetée
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-16.jpg|insérez les 2 écrous nylon dans les empreintes prévues à cet effet sur les chariots-z...
+Xz-axis-17.jpg|... et vissez la tige filetée à travers ces écrous nylon 
+Xz-axis-18.jpg|assurez-vous qu'il n'y a pas de jeu entre les écrous nylon et le chariot-z une fois que la tige filetée a été vissée (sinon, il vous faudra ajuster les écrous nylon dans la pièce imprimée)
+Xz-axis-19.jpg|continuez de visser la tige filetée jusqu'à ce qu'elle touche l'arbre du moteur-z dans l'accouplement flexible
+</gallery>
+
+[[File:Flexible-coupling-1.png|150px]] '''x1''' accouplement flexible
+[[File:M5-nylon-nut.png|80px]] '''x2''' écrou nylon
+[[File:230-235mm_threaded-rod.jpg|250px]] '''x1''' tige filetée
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Xz-axis-20.jpg|répétez l'opération de l'autre côté de la machine puis tournez les tiges filetées jusqu'à ce que les chariots-z touchent les sommets-z 
+Xz-axis-21.jpg|verrouillez les tiges filetées dans les accouplements flexibles à l'aide des vis sans tête afin de maintenir les chariots-z en position (c'est à dire parallèle au profilé reliant les sommets-z)
+Xz-axis-22.jpg|
+Xz-axis-23.jpg|dessinez une marque parallèle sur les 2 accouplements flexibles... 
+Xz-axis-24.jpg|... afin de garder un repère visuel du parallélisme de l'axe-x par rapport au reste de la machine
+</gallery>
+
+== Étape 9/20 - Plateau (1 heure) ==
+
+[[File:M3x30_countersunk-head.jpg|150px]] '''x3''' M3x30 (tête fraisée)
+[[File:M3_nut.jpg|100px]] '''x3''' écrou M3
+[[File:Bed_springs_RS751455.jpg|150px]] '''x3''' ressort
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-1.jpg|un côté du plateau aluminium possède des trous fraisés...
+Bed-2.jpg|... l'autre côté non... positionnez le plateau de façon à placer les trous fraisés contre la table
+Bed-3.jpg|retirez la protection du film chauffant et collez en biais le film sur le plateau en faisant attention au passage des câbles (se référer à la photo)
+Bed-4.jpg|placez les M3x30 à tête fraisée dans les trous
+Bed-5.jpg|ajoutez les écrous M3 (vissez-les jusqu'au plateau)
+Bed-6.jpg|puis ajoutez les ressorts
+Bed-7.jpg|
+</gallery>
+
+[[File:FR2-5-y-carriage.png|250px]] '''x1''' chariot-y
+[[File:Linear-bearing-1.png|100px]] '''x3''' douille
+[[File:Zipties.jpg|150px]] '''x4''' serre-câble
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-8.jpg|
+Bed-9.jpg|
+</gallery>
+
+[[File:M3x8.jpg|150px]] '''x2''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-10.jpg|
+</gallery>
+
+[[File:FRM-belt.png|200px]] '''x1''' courroie 600mm
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-11.jpg|la partie basse de la courroie doit être alignée avec les coins du chariot-y et le milieu de la courroie doit être centré par rapport aux M3x8
+</gallery>
+
+[[File:FR2-5-y-belt-clamp.png|250px]] '''x1''' attache-courroie
+[[File:M3_nut.jpg|100px]] '''x2''' écrou M3
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-12.jpg|
+Bed-13.jpg|vissez les M3x8 dans l'attache-courroie jusqu'à ce que la courroie ne puisse plus bouger (la pièce imprimée se déforme légèrement)
+</gallery>
+
+[[File:FR2-5-bed-adjuster.png|250px]] '''x3'''molette
+[[File:M3_nut.jpg|100px]] '''x3''' écrou M3
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-14.jpg|
+Bed-15.jpg|poussez les écrous M3 à fond dans les molettes
+Bed-16.jpg|si l'empreinte est trop étroite, vous pouvez vous aider d'une vis M3x8 et d'une clé hexagonale 2.5
+Bed-17.jpg|
+Bed-18.jpg|placez le chariot-y par-dessus le plateau aluminium et fixez-le avec les molettes : vissez jusqu'à ce que l'extrémité des M3x30 à tête fraisée soit alignée le haut des molettes (vérifiez que les écrous M3 sont bien serrés contre le plateau en aluminium)  
+</gallery>
+
+[[File:Smooth-rod-300mm.jpg|250px]] '''x2''' tige-lisse
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-19.jpg|
+Bed-20.jpg|insérez les tiges-lisses depuis l'avant de la machine à travers les supports-tiges-lisses
+Bed-21.jpg|passez les tiges-lisses à travers les douilles fixées sur le plateau (le côté du plateau possédant 2 douilles est traversé par la tige-lisse de droite - côté courroie)
+Bed-22.jpg|poussez les tiges-lisses jusqu'à ce qu'elles soient prises dans les supports-tiges-lisses-arrière 
+Bed-23.jpg|
+Bed-24.jpg|vérifiez que le plateau coulisse bien sur les tiges-lisses
+Bed-25.jpg|si le plateau ne coulisse pas correctement, il vous faudra ajuster l'écartement entre les tiges-lisses - de façon à les rendre parallèle - en repositionnant les supports-tiges-lisses-avant
+Bed-26.jpg|placez une extrémité de la courroie par-dessus le profilé aluminium (vérifiez que la courroie est bien parallèle à l'axe-y)
+Bed-27.jpg|positionnez le support-moteur-y de façon à ce que les dents de la poulie soient alignées avec la courroie et verrouillez le support dans cette position sur le profilé aluminium
+Bed-28.jpg|placez l'autre extrémité de la courroie par-dessus le profilé aluminium (vérifiez que la courroie est bien parallèle à l'axe-y)
+Bed-29.jpg|positionnez le support-roulements-y de façon à ce que les roulements soient alignées avec la courroie et verrouillez le support dans cette position sur le profilé aluminium
+</gallery>
+
+[[File:Zipties.jpg|150px]] '''x5''' serre-câble
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-30.jpg|formez une boucle avec une extrémité de la courroie et fixez-la à l'aide de 2 serre-câbles
+Bed-31.jpg|recommencez l'opération avec l'autre extrémité de la courroie
+Bed-32.jpg|
+Bed-33.jpg|passez la courroie par-dessus la poulie...
+Bed-34.jpg|... et les roulements
+Bed-35.jpg|passez une serre-câble à travers les 2 boucles de la courroie... (attention à ne pas faire vriller la courroie !)
+Bed-36.jpg|... et serrez jusqu'à ce que la courroie soit tendue
+</gallery>
+
+[[File:FRM-end-piece.png|150px]] '''x2''' embout-câble
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-37.jpg|
+Bed-38.jpg|dénudez les extrémités des câbles du film chauffant
+Bed-39.jpg|écrasez les embouts-câbles
+</gallery>
+
+[[File:Mini-fit_fiche-femelle.jpg|150px]] '''x2''' cosse femelle (2,54mm)
+[[File:2-pin.png|150px]] '''x1''' boitier 2-pin
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Bed-40.jpg|raccourcissez la gaine de la résistance
+Bed-41.jpg|dénudez les extrémités des 2 câbles de la résistance
+Bed-42.jpg|
+Bed-43.jpg|sertissez les cosses sur les câbles
+Bed-44.jpg|
+Bed-45.jpg|poussez les cosses à fond dans le boitier 2-pin (vérifiez que les cosses ne ressortent pas)
+</gallery>
+
+== Étape 10/20 - Capteurs fin de course (30 min) ==
+
+=== Capteur-X ===
+
+[[File:Micro-switch_with-lever.jpg|150px]] '''x1''' capteur
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' gaine thermorétractable
+[[File:FRM-ferule.png|80px]] '''x2''' cosse
+
+<gallery perrow=3 widths= 400px heights= 300px>
+X-endstop-1.jpg|coupez 35cm d'un fil pré-câblé 2-pin avec connecteur
+X-endstop-2.jpg|dénudez 3cm à chaque extrémité
+X-endstop-3.jpg|placez 2cm de gaine thermorétractable et une cosse sur chaque câble
+X-endstop-4.jpg|passez les fils dénudés à travers un extrémité du capteur...
+X-endstop-6.jpg|... puis repassez-les à travers la cosse
+X-endstop-7.jpg|écrasez fermement
+X-endstop-8.jpg|positionnez la gaine thermorétractable par-dessus la cosse...
+X-endstop-10.jpg|... et chauffez-la à l'aide d'un briquet
+X-endstop-11.jpg|recommencez l'opération avec le 2ème câble 
+X-endstop-12.jpg|positionnez le capteur sur le chariot-z... (languette orientée vers le bas)
+X-endstop-13.jpg|... et poussez le capteur à fond
+</gallery>
+
+=== Capteur-Y ===
+
+[[File:Micro-switch_with-lever.jpg|150px]] '''x1''' capteur
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' gaine thermorétractable
+[[File:FRM-ferule.png|80px]] '''x2''' cosse
+[[File:FR2-5-y-endstop-holder.png|200px]] '''x1''' support-capteur-y
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Y-endstop-1.jpg|coupez 25cm d'un fil pré-câblé 2-pin avec connecteur
+X-endstop-11.jpg|prolongez les fils du capteur comme précédemment
+Y-endstop-3.jpg|passez le capteur à travers le support-capteur-y (languette orientée vers le haut)
+Y-endstop-4.jpg|poussez le capteur à fond
+Y-endstop-5.jpg|
+Y-endstop-6.jpg|retirez la tige lisse gauche de son logement arrière afin de positionner le capteur
+Y-endstop-7.jpg|replacez la tige lisse dans son support
+</gallery>
+
+=== Capteur-Z ===
+
+[[File:Micro-switch_with-lever.jpg|150px]] '''x1''' capteur
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' gaine thermorétractable
+[[File:FRM-ferule.png|80px]] '''x2''' cosse
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-endstop-1.jpg|coupez 15cm d'un fil pré-câblé 2-pin avec connecteur 
+FR2-5-blower-3.jpg|(conservez l'autre partie des fils pour prolonger les câbles de la turbine à l'étape suivante)
+X-endstop-11.jpg|prolongez les fils du capteur comme précédemment
+Z-endstop-3.jpg|positionnez le capteur dans le support-moteur-z-gauche...
+Z-endstop-4.jpg|... et poussez le capteur à fond
+</gallery>
+
+== Étape 11/20 - Turbine (15 min) ==
+
+[[File:Fan404010.png|200px]] '''x1''' turbine
+[[File:FRM-ferule.png|80px]] '''x2''' cosse
+[[File:FRM-heatshrink-tubing.png|150px]] '''x2''' gaine thermorétractable
+[[File:FRM-end-piece.png|100px]] '''x2''' embout-câble (1mm)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Blower-1.jpg|coupez le connecteur de la turbine...
+FR2-5-blower-2.jpg|... et dénudez les extrémités
+FR2-5-blower-3.jpg|récupérez les fils que vous avez conservés lors de la préparation du capteur-z...
+FR2-5-blower-4.jpg|... et dénudez les extrémités
+FR2-5-blower-5.jpg|
+FR2-5-blower-6.jpg|prolongez les fils de la turbine avec 2 cosses
+FR2-5-blower-7.jpg|écrasez les cosses fermement
+FR2-5-blower-8.jpg|recouvrez les cosses avec la gaine thermorétractable...
+FR2-5-blower-9.jpg|... et chauffez-la à l'aide d'un briquet
+FR2-5-blower-10.jpg|écrasez 2 embouts-câble aux extrémités
+FR2-5-blower-11.jpg|repérez la flèche dessinée sur la turbine
+FR2-5-blower-12.jpg|orientez la turbine par rapport au chariot-x de la façon suivante : pales vers le bas et la flèche pointant dans le sens de l'écoulement de l'air
+FR2-5-blower-13.jpg|poussez à fond la turbine dans l'emplacement du chariot-x
+</gallery>
+
+== Étape 12/20 - Extrudeur (45 min) ==
+
+[[File:M3-0-extruder-corps.png|150px]] '''x1''' extrudeur / corps
+[[File:M3-0-extruder-levier.png|150px]] '''x1''' extrudeur / levier
+[[File:M3-0-extruder-capot1.png|130px]] '''x1''' extrudeur / capot
+[[File:M3x16.jpg|150px]] '''x1''' M3x10
+[[File:603zz.png|100px]] '''x1''' roulement 603zz
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder03.JPG|retirez les supports d"impression de l'extrudeur à l'aide d'une pince plate
+FR26-extruder04.JPG|
+FR26-extruder05.JPG|
+FR26-extruder06.JPG|
+FR26-extruder07.JPG|
+</gallery>
+
+[[File:FRM-pneumatic-fitting-MA1203M5.png|100px]] '''x1''' raccord pneumatique
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder09.JPG|
+FR26-extruder10.JPG|
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x1''' M3x25
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder11.JPG|
+FR26-extruder12.JPG|
+FR26-extruder13.JPG|
+</gallery>
+
+[[File:Bed_springs_RS751455.jpg |150px]] '''x1''' ressort
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder15.JPG|
+</gallery>
+
+[[File:M3x25TCHC.jpg|150px]] '''x3''' M3x25
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder16.JPG|
+FR26-extruder17.JPG|
+</gallery>
+
+[[File:Nema14.jpg|250px]] '''x1''' nema 17
+[[File:FRM-insert.png|100px]] '''x1''' insert (+ vis sans tête)
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-extruder19.JPG|
+FR26-extruder20.JPG|
+FR26-extruder22.JPG|
+FR26-extruder28.JPG|vissez l'extrudeur (raccord pneumatique orienté vers le haut) dans le moteur (connecteur orienté vers le bas) à travers le chariot-z-gauche grâce aux vis M3x25
+FR26-extruder23.JPG|
+FR26-extruder25.JPG|
+FR26-extruder26.JPG|poussez le tube PTFE de la tête d'impression à fond dans le raccord pneumatique
+</gallery>
+
+== Étape 13/20 - Carte électronique (15 min) ==
+
+=== Réglage des potentiomètres ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Potentiometers_FoldaRap2-5_1.jpg|
+Potentiometers_FoldaRap2-5_2.jpg|
+Potentiometers_FoldaRap2-5_3.jpg|
+Potentiometers_FoldaRap2-5_4.jpg|tournez DÉLICATEMENT les potentiomètres dans le SENS INVERSE des aiguilles d'une montre pour les positionner comme sur l'image
+</gallery>
+
+=== Fixation de la carte électronique ===
+
+[[File:FR2-5-board-mount-minitronics.png|250px]] '''x2''' support-carte-électronique
+[[File:M3x8.jpg|100px]] '''x2''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-minitronics-1.jpg|
+FR2-5-minitronics-2.jpg|positionnez les supports de carte électronique du même côté que le port USB...
+FR2-5-minitronics-3.jpg|... et fixez les à l'aide des vis M3x8
+</gallery>
+
+[[File:M3x8.jpg|100px]] '''x2''' M3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-minitronics-4.jpg|placez la carte électronique sous l'alimentation
+FR2-5-minitronics-5.jpg|le port USB doit être orienté vers l'extérieur
+FR2-5-minitronics-6.jpg|vissez les supports de carte électronique sur la plaque acrylique (par en-dessous)
+FR2-5-minitronics-7.jpg|
+</gallery>
+
+== Étape 14/20 - Câblage (45 min) ==
+
+=== Moteur extrudeur ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+141-e-motor-1.jpg|
+141-e-motor-2.jpg|branchez un câble long (70cm) sur le moteur de l'extrudeur
+</gallery>
+
+=== Moteur X ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+141-x-motor-1.jpg|
+141-x-motor-2.jpg|branchez un câble long (70cm) sur le moteur-x
+</gallery>
+
+=== Moteur Y ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+141-y-motor-1.jpg|
+141-y-motor-2.jpg|branchez un câble court (30cm) sur le moteur-y
+</gallery>
+
+=== Moteurs Z ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+141-z-motor-1.jpg|
+141-z-motor-2.jpg|branchez 2 câbles courts (30cm) sur les moteurs-z
+</gallery>
+
+=== Carte électronique ===
+
+<gallery perrow=3 widths= 800px heights= 600px>
+142-Minitronics_v1-1_wiring-1.jpg|effectuez les branchements de la carte électronique en suivant le schéma (attention aux couleurs des câbles) et en respectant les points suivants :
+</gallery>
+
+<gallery perrow=3 widths= 400px heights= 300px>
+142-Minitronics_v1-1_wiring-6.jpg|... tous les câbles de la tête d'impression doivent passer PAR-DESSUS le profilé aluminium de l'axe-x et doivent se rejoindre à gauche de la tête d'impression
+142-Minitronics_v1-1_wiring-4.jpg|... tous les câbles doivent passer dans le rectangle formé par : les profilés (30cm) haut et bas de la structure de la machine ET l'axe-z et les pieds-avant 
+142-Minitronics_v1-1_wiring-5.jpg|
+142-Minitronics_v1-1_wiring-3.jpg|
+142-Minitronics_v1-1_wiring-2.jpg|... les câbles ne doivent pas gêner les déplacements du plateau
+</gallery>
+
+== Étape 15/20 - Surface d'impression (30 min) ==
+
+=== Kapton (option 1) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-kapton-1.jpg|le plastique ne colle pas sur l'aluminium : collez des bandes de Kapton sur le plateau... 
+FR2-5-kapton-2.jpg| en évitant les bulles d'air
+</gallery>
+
+=== PrintBite (option 2) ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR26-bed01.JPG|retirez le film adhésif de la plaque de PrintBite...
+FR26-bed02.JPG|... et collez-la sur le plateau en aluminium
+</gallery>
+
+== Étape 16/20 - Driver (15 min) ==
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Ftdi-chip-1.jpg|téléchargez le driver adapté à votre ordinateur sur le lien suivant : http://www.ftdichip.com/Drivers/VCP.htm
+Ftdi-chip-2.jpg|
+Ftdi-chip-3.jpg|installez le driver
+Ftdi-chip-4.jpg|connectez l'imprimante 3D à votre ordinateur à l'aide du câble USB
+Ftdi-chip-5.jpg|notez le numéro du port COM
+</gallery>
+
+== Étape 17/20 - Firmware (15 min) ==
+
+<gallery perrow=3 widths= 400px heights= 300px>
+0-github-FoldaRap-2-X-1.jpg|téléchargez le fichier .zip de la FoldaRap 2.6 sur le lien suivant : https://github.com/EmmanuelG/Foldarap/tree/FoldaRap-2.6
+0-github-FoldaRap-2-X-2.jpg|extrayez les fichiers du dossier
+RepRapWorld_software_downloads.jpg|téléchargez Arduino 1.6.3 sur le lien suivant après vous être enregistré : http://reprapworld.com/?software (il s'agit d'une version spécifique d'Arduino adaptée aux imprimantes 3D)
+Arduino-1-0-4.jpg|ouvrez Arduino 1.6.3
+Arduino-1.jpg|ouvrez le fichier .ino : FoldaRap2.6-master > Firmware > Marlin_FoldaRap2_6_Minitronics > Marlin_FoldaRap2_6_Minitronics.ino
+Arduino-4-FR2-5.jpg|sélectionnez le type de carte électronique > Minitronics
+Arduino-5-FR2-5.jpg|sélectionnez le numéro de port COM que vous avez noté précédemment
+Arduino-6-FR2-5.jpg|transférez le firmwware sur votre carte électronique
+</gallery>
+
+== Étape 18/20 - Software (35 min) ==
+
+=== Interface-utilisateur ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Download-pronterface-1.jpg|téléchargez Printrun 03Feb2015 sur le lien suivant : http://koti.kapsi.fi/~kliment/printrun/
+Download-pronterface-2.jpg|extrayez les fichiers du dossier et ouvrez Pronterface
+Download-pronterface-3.jpg|vous trouverez un tutoriel de Pronterface sur le lien suivant : http://www.plasticscribbler.com/tutorial/getting-started/item/21-getting-started-with-pronterface#.VZZMAUaVM9p
+FR-options-pronterface-1.jpg|ouvrez la fenêtre des options
+FR-options-pronterface-2.jpg|entrez les dimensions du volume d'impression : 140x140x135
+FR-options-pronterface-3.jpg|cochez la case "display temperature gauges" (afficher les jauges de température)
+FR-pronterface-1.jpg|fermez la fenêtre Pronterface puis redémarrez le programme afin de prendre en compte les modifications ; connectez l'imprimante 3D au numéro de port COM relevé précédemment (@115200 baudrate)
+</gallery>
+
+=== Test ===
+
+==== Préparation ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-x-positioning.jpg|amenez manuellement la tête d'impression au milieu de l'axe-x
+FR2-5-y-positioning.jpg|amenez manuellement le plateau au milieu de l'axe-y
+FR2-5-z-positioning.jpg|abaissez manuellement l'axe-x en tournant simultanément les accouplements flexibles (référez-vous aux traits de marqueur) dans le SENS INVERSE des aiguilles d'une montre (environ 10 tours de chaque côté)
+</gallery>
+
+==== Mise sous tension ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR2-5-connection-1.jpg|branchez la FoldaRap...
+FR2-5-connection-2.jpg|... puis allumez 
+</gallery>
+
+==== Test de l'axe X ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-3.jpg|testez les mouvements du moteur X : (+)10X déplace la tête d'impression de 10mm vers la droite (la tête s'éloigne du capteur X) 
+FR-pronterface-3x.jpg|(-)10X déplace la tête d'impression de 10mm vers la gauche (la tête se rapproche du capteur X) 
+</gallery>
+
+Si le sens de rotation du moteur est inversé, rendez-vous au paragraphe "réajustements"...
+
+==== Test de l'axe Y ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-4.jpg|testez les mouvements du moteur Y : (+)10Y déplace le plateau de 10mm vers l'avant de la machine (le plateau s'éloigne du capteur Y) 
+FR-pronterface-4y.jpg|(-)10Y déplace le plateau de 10mm vers l'arrière de la machine (le plateau se rapproche du capteur Y) 
+</gallery>
+
+Si le sens de rotation du moteur est inversé, rendez-vous au paragraphe "réajustements"...
+
+==== Test de l'axe Z ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-5.jpg|testez les mouvements des moteurs Z : (+)1Z déplace la tête d'impression de 1mm vers le haut (la tête s'éloigne du capteur Z) 
+FR-pronterface-5z.jpg|(-)1Z déplace la tête d'impression de 1mm vers le bas (la tête se rapproche du capteur Z) 
+</gallery>
+
+Si le sens de rotation du moteur est inversé, rendez-vous au paragraphe "réajustements"...
+
+==== Test et ajustement de la tête d'impression ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-6.jpg|chauffez la tête d'impression à 230°C
+FR-pronterface-6a.jpg|retirez la tête du chariot-x (attention : c'est chaud ! utilisez une paire de gants) : comme les pièces en métal se déforment sous l'effet de la chaleur, il est nécessaire de resserrer la buse dans le bloc chauffant afin de rendre la jonction avec le barrel étanche
+FR-pronterface-6b.jpg|utilisez 2 paires de pinces pour réaliser cette opération : 1 paire pour tenir le bloc chauffant et 1 paire pour visser la buse
+FR-pronterface-6c.jpg|replacez la tête d'impression sur le chariot-x
+</gallery>
+
+==== Test de l'extrudeur ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-7.jpg|pendant que la tête d'impression est chauffée pressez le bouton "extrude" en ayant indiqué au préalable une longueur de 10mm (si la température de la tête est <150°C l'imprimante 3D va se mettre en sécurité et refusera d'extruder) 
+FR26-extruder25.JPG|le moteur de l'extrudeur tourne dans le sens INVERSE des aiguilles d'une montre
+FR-pronterface-9.jpg|stoppez la chauffe de la tête
+</gallery>
+
+Si le sens de rotation du moteur est inversé, rendez-vous au paragraphe "réajustements"...
+
+==== Test du plateau ====
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-10.jpg|chauffez le plateau à une température de 65°C
+FR-pronterface-11.jpg|une fois la température atteinte et stabilisée, stoppez la chauffe du plateau
+</gallery>
+
+=== Réajustements ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Arduino-7-FR2-5.jpg|si le sens de rotation des moteurs est inversé : déconnectez l'imprimante 3D de Pronterface et ouvrez à nouveau le firmware de la FoldaRap dans Arduino 1.6.3 >> Configuration.h >> paragraphe "Mechanical Settings" 
+Arduino-8-FR2-5.jpg|define INVERT_?_DIR false // inscrivez "true" au lieu de "false" (ou inversement) pour les axes qui nécessitent d'être inversés et transférez cette nouvelle version de firmware sur votre carte électronique
+FR2-5-wiring-check.jpg|testez à nouveau le sens de rotation des moteurs
+</gallery>
+
+== Étape 19/20 - Calibration du plateau (20 min) ==
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-positioning-1.jpg|grâce à la console Pronterface positionnez la buse au centre du plateau...
+Z-positioning-2.jpg|abaissez la tête jusqu'à ce que la buse soit en contact avec le plateau sans exercer de pression dessus 
+Z-positioning-3.jpg|vissez la M3x40 (à tête fraisée) du chariot-z-gauche... 
+Z-positioning-4.jpg|... jusqu'à ce que la vis actionne le capteur-z 
+Z-positioning-5.jpg|à l'aide de la console Pronterface relevez la tête de (+)3Z...
+Z-positioning-9.jpg|... et amenez la buse au-dessus d'une première vis M3x30 (TF) du plateau aluminium 
+Z-positioning-6.jpg|amenez la tête à son origine en Z (HOME Z)
+Z-positioning-11.jpg|SI la buse ne touche pas le plateau...
+Z-positioning-12.jpg|... tournez la molette du plateau dans le sens des aiguilles d'une montre... 
+Z-positioning-13.jpg|... jusqu'à ce que la buse soit en contact avec le plateau sans exercer de pression dessus 
+Z-positioning-14.jpg|SI la buse appuie sur le plateau... 
+Z-positioning-15.jpg|... tournez la molette du plateau dans le sens inverse des aiguilles d'une montre... 
+Z-positioning-13.jpg|... jusqu'à ce que la buse soit en contact avec le plateau sans exercer de pression dessus 
+Z-positioning-5.jpg|à l'aide de la console Pronterface relevez la tête de (+)3Z...
+Z-positioning-18.jpg|... et amenez la buse au-dessus d'une seconde vis M3x30 (TF) du plateau aluminium 
+Z-positioning-6.jpg|amenez la tête à son origine en Z (HOME Z)
+Z-positioning-20.jpg|ajustez l'écart entre la buse et le plateau à l'aide de la molette...
+Z-positioning-21.jpg|... jusqu'à ce que la buse soit en contact avec le plateau sans exercer de pression dessus 
+Z-positioning-5.jpg|à l'aide de la console Pronterface relevez la tête de (+)3Z...
+Z-positioning-23.jpg|... et amenez la buse au-dessus de la troisième vis M3x30 (TF) du plateau aluminium 
+Z-positioning-6.jpg|amenez la tête à son origine en Z (HOME Z)
+Z-positioning-25.jpg|ajustez l'écart entre la buse et le plateau à l'aide de la molette...
+Z-positioning-26.jpg|... jusqu'à ce que la buse soit en contact avec le plateau sans exercer de pression dessus 
+Z-positioning-5.jpg|à l'aide de la console Pronterface relevez la tête de (+)3Z
+</gallery>
+
+== Étape 20/20 - Touches finales (30 min) ==
+
+=== Gaine spiralée ===
+
+Une fois assuré que les différents éléments de votre FoldaRap sont ajustés, vous pouvez y apporter les touches finales :
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Spiral-sheath-1.jpg|mettez un peu d'ordre dans le passage des câbles de la machine...
+Spiral-sheath-2.jpg|... en les regroupant à l'aide de la gaine spiralée...
+Spiral-sheath-3.jpg|... et des serre-câbles fixés sur la plaque du fond
+</gallery>
+
+=== Butées pour charnières ===
+
+[[File:FR2-5-hinge-block-left.png|250px]] '''x1''' butée-charnière-gauche
+[[File:FR2-5-hinge-block-right.png|250px]] '''x1''' butée-charnière-droit
+[[File:M4x8_round-head.jpg|100px]] '''x2''' M4x8
+[[File:T-nut.jpg|80px]] '''x2''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Z-stop-1.jpg|
+Z-stop-2.jpg|vissez les butées pour charnières sur les profilés aluminium... 
+Z-stop-3.jpg|... de façon à ce que l'axe-z retrouve sa position perpendiculaire après avoir plié / déplié votre FoldaRap  
+</gallery>
+
+=== Support pour bobine ===
+
+[[File:FR2-5-spool-holder.png|250px]] '''x1''' support-bobine
+[[File:M4x8_round-head.jpg|100px]] '''x1''' M4x8
+[[File:T-nut.jpg|80px]] '''x1''' écrou-T
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Spool-holder-1.jpg|fixez le support de bobine au-dessus du pied-arrière-gauche (du même côté que l'extrudeur)
+</gallery>
+
+== 1ère impression ==
+
+=== Modélisation ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+1st-printing-1.jpg|dessinez un parallélépipède de 40x40x5mm sur le logiciel de CAO de votre choix : Blender, TopSolid, 3D Slash, SketchUp, etc.
+1st-printing-2.jpg|exportez le parallélépipède au format .stl (ainsi qu'au format du logiciel de CAO) 
+</gallery>
+
+=== Netfabb Basic ===
+
+Vérifiez la qualité de votre fichier .stl sur Netfabb Basic : vous pouvez "réparer" ou retravailler votre fichier .stl  
+
+<gallery perrow=3 widths= 400px heights= 300px>
+1st-printing-3.jpg|téléchargez et installez Netfabb Basic à partir du lien suivant : http://www.netfabb.com/downloadcenter.php?basic=1
+1st-printing-4.jpg|ouvrez votre fichier .stl dans Netfabb Basic : si le fichier est correct, toutes les faces de l'objet apparaissent en vert et le logiciel transmet la valeur du volume dans le panneau de droite (vous pouvez également vérifier les dimensions de votre modèle)
+1st-printing-5.jpg|si le fichier .stl est mal conçu, un panneau "!" apparaît et le logiciel n'est pas capable de communiquer la valeur du volume du modèle 
+1st-printing-6.jpg|pour réparer le fichier .stl : cliquez sur le bouton symbolisant une croix rouge (REPAIR)
+1st-printing-7.jpg|sélectionnez l'option "automatic repair"
+1st-printing-8.jpg|appliquez les réparations ("apply") et écrasez l'ancienne version du fichier ("remove old part")
+1st-printing-9.jpg|pensez à sauvegarder la nouvelle version de votre fichier : Part > Export part > as STL
+1st-printing-10.jpg|si vous souhaitez en savoir plus sur les fonctionnalités de Netfabb Basic, vous pouvez télécharger les tutoriels sur le lien suivant : http://www.netfabb.com/tutorials.php
+</gallery>
+
+Si les réparations automatiques ne permettent pas de réparer la totalité du fichier .stl : utilisez le bouton "repair" pour identifier l'origine des problèmes et ouvrez à nouveau votre fichier sous l'extension de votre logiciel de CAO afin de corriger les problèmes manuellement (pensez à ré-exporter la nouvelle version de votre modèle au format .stl)
+
+=== Slic3r ===
+
+Définissez les paramètres d'impression de votre objet dans le logiciel Slic3r
+
+<gallery perrow=3 widths= 400px heights= 300px>
+1st-printing-11.jpg|téléchargez Slic3r sur le lien suivant : http://slic3r.org/download
+1st-printing-12.jpg|extrayez les fichiers et exécutez slic3r.exe
+1st-printing-13.jpg|la fenêtre Slic3r s'ouvre sans aucune installation
+1st-printing-14.jpg|changez le mode-utilisateur : File > Preferences > Mode > Expert (fermez et redémarrez Slic3r afin de prendre en compte les changements)
+1st-printing-15.jpg|chargez le fichier de configuration adapté à la FoldaRap (à partir du fichier FoldaRap2.6-master de la plate-forme GitHub): File > Load Config... > FoldaRap2.6-master > software > config_FoldaRap2.6.ini 
+1st-printing-16.jpg|vérifiez que la configuration est bien chargée
+1st-printing-17.jpg|ouvrez le fichier .stl dans Slic3r : Add... > Fichier.stl
+1st-printing-18.jpg|
+1st-printing-19.jpg|exportez le G-code contenant tous les paramètres concernant : l'objet (Print) / le plastique (Filament) / l'imprimante (Printer)
+1st-printing-20.jpg|consultez le manuel Slic3r si vous souhaitez en savoir plus sur les différents paramètres : http://manual.slic3r.org/
+</gallery>
+
+=== Pronterface ===
+
+Pilotez votre imprimante-3D avec Pronterface 
+
+<gallery perrow=3 widths= 400px heights= 300px>
+FR-pronterface-11.jpg|la fenêtre Pronterface est certainement encore ouverte et votre imprimante encore connectée... si non : démarrez à nouveau Pronterface et connectez votre machine sur le bon port COM @115200
+FR-pronterface-10.jpg|chauffez le plateau à 65°C... 
+1st-printing-21-190.jpg|... et chauffez la tête d'impression à 195°C 
+1st-printing-22.jpg|une fois que la température de la tête d'impression est atteinte, chargez une bobine de filament sur la machine
+1st-printing-23.jpg|passez le filament à travers un cube de mousse (si vous en avez un sous la main...) : la mousse agira comme un filtre et protègera la buse de la poussière
+1st-printing-24.jpg|positionnez la bobine sur le support pour bobine
+FR26-extruder30.JPG|appuyez sur le levier de l'extrudeur... 
+FR26-extruder31.JPG|... et passez le filament à travers entre la poulie et le roulement... 
+1st-printing-27.jpg|... puis poussez manuellement jusqu'à ce que du plastique fondu passe à travers la buse (utilisez la pince pour retirer le plastique)
+1st-printing-28.jpg|chargez le fichier G-code dans Pronterface... 
+1st-printing-30.jpg|... et imprimez : la tête d'impression et le plateau vont se placer à l'origine (X/Y/Z) avant le début de l'impression
+Mondrian-2-2_340.jpg|vérifiez la qualité d'impression : SI la buse est trop éloignée du plateau, le filament n'adhèrera pas sur le Kapton (le filament dessinera des petites vagues)  
+Mondrian-2-2_341.jpg|SI la buse est trop proche du plateau, le filament sera trop épais, voire ne pourra pas être extrudé
+Mondrian-2-2_342.jpg|si vous observez l'une ou l'autre de ces situations, ajustez le niveau du plateau à l'aide des 3 molettes jusqu'à ce que l'aspect du filament se rapproche de la photo
+Mondrian-2-2_345.jpg|lorsque l'impression du parallélépipède est terminée, patientez jusqu'à ce que la température du plateau ait atteint 40°C avant de retirer l'objet (autrement vous risquez de le déformer)
+1st-printing-31.jpg|vérifiez les dimensions de l'objet à l'aide d'un pied-à-coulisse (+/- 0.05mm)...
+1st-printing-32.jpg|
+1st-printing-33.jpg|... et la précision des angles à l'aide d'une règle et d'une équerre (si la précision n'est pas satisfaisante, vous devrez ajuster la géométrie de votre machine : parallélisme et perpendicularité des profilés aluminium et/ou des tiges lisses et/ou des pièces découpées au laser)     
+</gallery>
+
+== Entretien ==
+
+Lorsqu'elle est utilisées dans les conditions normales (cf. chapitre 3.4), la FoldaRap ne nécessite que peu d'entretien.
+
+=== Nettoyer la surface d'impression ===
+
+Prenez l'habitude de nettoyer la plateau à froid avant chaque impression avec un chiffon sec et propre pour retirer les traces éventuelles de doigts ou de graisse.
+
+=== Huiler les profilés aluminium ===  
+
+Il est conseillé d'huiler les profilés aluminium des axes X et Z tous les mois ; aidez-vous d'un pinceau ou d'un chiffon pour répartir l'huile sur toute la longueur des profilés. Cette fréquence varie en fonction de l'intensité d'utilisation de la machine. Si de l'huile est projetée sur la surface d’impression, nettoyez le plateau avec un chiffon propre et du liquide vaisselle dilué à l'eau, puis repassez un coup de chiffon sec.
+
+== Maintenance ==
+
+Si l'épaisseur de tracé lors de l'extrusion vous semble plus fine qu'au début, il est probable que votre buse soit obturée...
+Voici les actions à réaliser pour tenter de déboucher votre buse :
+
+=== Étape 1 === 
+
+Commencez par chauffer la tête d'impression à une température inférieure de 30°C à la température d'extrusion du matériau que vous souhaitez imprimer (par exemple : T° extrusion PLA = 195°C > chauffez la tête à 165°C); poussez manuellement votre filament (de préférence de couleur claire) à travers le tube PTFE jusqu'à atteindre la buse (du filament fondu peut en sortir) ; retirez le filament en arrière jusqu'à le sortir complètement du tube PTFE et observez l'extrémité : si des particules noires sont visibles, coupez l'extrémité du filament en biseau à l'aide d'une pince coupante et répétez les opérations précédentes jusqu'à ce que plus aucune particule ne subsiste. Coupez l'extrémité du filament en biseau et démarrez un test d'impression. Si le test est concluant, vous pouvez reprendre vos projets ; si le test n'est pas concluant, passez à l'étape 2. 
+    
+=== Étape 2 === 
+
+Chauffez la tête d'impression à 260°C puis poussez manuellement votre filament, jusqu'à remarquer que le passage devient plus aisé (le bouchon devrait sortir à travers la buse). Réalisez un test d'impression ; si le test n'est pas concluant, passez à l'étape 3.
+ 
+Si la tête est encore obturée, il vous faudra démonter votre tête d'impression pour déboucher la buse à l'aide d'une plaque électrique. 
+
+=== Étape 3 === 
+
+Positionnez la buse debout sur la plaque électrique (T° = 300°C) et laissez-la chauffer pendant 30 minutes à 1 heure, le plastique qui obture la buse finira par se sublimer. Placez-vous face à une source de lumière et vérifiez visuellement que le bouchon est bien parti ; remontez la buse sur le bloc tête d'impression une fois le contrôle visuel réalisé.   
+
+Votre FoldaRap est maintenant terminée. A vous les innombrables projets !

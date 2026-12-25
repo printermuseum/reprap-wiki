@@ -1,0 +1,470 @@
+{{MOST}}
+[[image:OSL.jpg|right]]
+==Open-Source Lab, 1st Edition: How to Build Your Own Hardware and Reduce Research Costs==
+{|style="border:1px solid #73BF73; background-color: #E6FFE6; margin-left:.1em; margin-top:2px; -moz-border-radius:15px;" align="right" width="150px"
+!<big>Open-source Lab</big>
+|-
+|<center>{{#evt:service= youtube |id= https://youtu.be/yiJDx9dCfEQ |480x360|center}} </center>
+|-
+|}
+* written by [[User:J.M.Pearce| Appropedia user J.M. Pearce]]
+* J.M. Pearce, ''Open-Source Lab: How to Build Your Own Hardware and Reduce Research Costs'', Elsevier, 2013.
+* ISBN: 9780124104624
+* http://store.elsevier.com/Open-Source-Lab/Joshua-Pearce/isbn-9780124104624/
+* [http://www.radionz.co.nz/national/programmes/thiswayup/audio/201797339/open-source-lab-equipment 2016 Open source lab equipment interview on Radio New Zealand] - [http://podcast.radionz.co.nz/twu/twu-20160416-1330-open_source_lab_equipment-00.ogg Ogg],[http://podcast.radionz.co.nz/twu/twu-20160416-1330-open_source_lab_equipment-048.mp3 MP3]
+
+===Free content===
+
+<big>[http://store.elsevier.com/coArticle.jsp?pageid=18200010&utm_source=Joshua+Pearce&utm_medium=marketing&utm_campaign=Open-Source+Lab+Free+Access FREE access to select content from Open-Source Lab: How to Build Your Own Hardware and Reduce Research Costs].</big>
+
+This guide details the development of the free and open-source hardware revolution and provides you with
+step-by-step instructions on building your own laboratory hardware.
+
+In the first two chapters displayed here, the author defines the basic terms of open-source software and discusses the rise of the open-source hardware revolution and how it impacts science before exploring five pragmatic advantages to joining the open-source scientific community for both your research in general, and most importantly, your equipment and instrumentation.
+
+===Key Features===
+
+* Numerous examples of technologies and the [[open-source]] user and developer communities that support them
+* Instructions on how to take advantage of digital design sharing
+* Explanations of [[Arduino]]s and [[RepRap]]s for scientific use
+* A detailed guide to [[open-source hardware]] licenses and basic principles of intellectual property
+
+===Description===
+
+''Open-Source Lab: How to Build Your Own Hardware and Reduce Scientific Research Costs'' details the development of the [[free and open-source hardware]] revolution. The combination of [[open-source 3D printing]] and [[open-source microcontrollers]] running on [[free software]] enables scientists, engineers, and lab personnel in every discipline to develop powerful research tools at unprecedented low costs.
+
+After reading Open-Source Lab, you will be able to:
+
+* Lower equipment costs by making your own hardware
+* Build open-source hardware for scientific research
+* Actively participate in a community in which scientific results are more easily replicated and cited
+
+===Examples===
+
+<gallery>
+Image:OSL.jpg|[[Open-source Lab| The Open-source Lab: How to Build Your Own Hardware and Reduce Research Costs]]
+image:nih3dp.png|[http://3dprint.nih.gov/discover NIH 3D Print Exchange] - 3D-printable Custom Labware
+Image:LabPipette.jpg| [https://reprap.org/mediawiki/index.php?title=3D_printable_science_equipment&action=edit&redlink=1 3D printable science equipment] - '''3D print your lab'''
+Image:MicroscopePrintable.jpg| [https://reprap.org/mediawiki/index.php?title=3D_printable_science_equipment_page_2&action=edit&redlink=1 3D printable science equipment page 2] - '''more 3D prints for your lab'''
+Image:5-P4080029_preview_featured.jpg| [https://reprap.org/mediawiki/index.php?title=3D_printable_science_equipment_page_3&action=edit&redlink=1 3D printable science equipment page 3] - '''and even more'''
+Image:Lens-holder.jpg|[https://reprap.org/mediawiki/index.php?title=Category:Open_source_optics&action=edit&redlink=1 Open Source Optics Library] - and your optics lab
+image:Osrot.jpg|[[Open Source Laboratory Sample Rotator Mixer and Shaker]]
+Image:OS_water_platform.JPG |[[:Category:MOST completed projects and publications|Michigan Tech's Open Sustainability Technology Lab]]'s efforts in open source hardware
+Image:Double-pump.jpg|[[Open-source syringe pump]] - Parametric library of web-controlled open-source syringe pumps
+image:RepRapsci.jpg|[[Open-source 3-D Platform for Low-cost Scientific Instrument Ecosystem]]
+image:3dmicroscope.png |[[Free and open-source automated 3-D microscope]]
+image:Osgimbal.jpg|[[3-D printable open source dual axis gimbal system for optoelectronic measurements]]
+image:Mixer-nutating.jpg|[[Open Source 3-D Printed Nutating Mixer]]
+image:MicroscopeToCameraAdapter.jpg|[https://www.appropedia.org/Category:Open_source_microscope_accessories Open source microscope accessories]
+image:Image preview featured2.jpg|[https://www.appropedia.org/Category:Open_Source_test_tube_racks Open Source test tube racks]
+image:Diycent.jpg|[https://www.appropedia.org/Category:Open_source_centrifuges Open source centrifuges]
+image:OSraman.png|[http://hackaday.io/project/1279 Open Source Raman Spectrometer]
+image:ultrascope.jpg|[https://www.appropedia.org/Ultrascope Ultrascope]
+image:OpenQCM.jpg|[http://openqcm.com/ The Unique Open-Source Quartz Crystal Microbalance]
+image:power-weld.jpg|[[Low-cost Open-Source Voltage and Current Monitor for Gas Metal Arc Weld 3-D Printing]]
+image:flypi.png|[https://hackaday.io/project/5059-flypi Flypi ] - Portable device for microscopy, thermo and optogenetic experiments [http://www.thingiverse.com/thing:905172]
+image:Osnitratetester.png|[[Open-Source Photometric System for Enzymatic Nitrate Quantification]]
+image:gaudilab.jpg|[http://www.gaudi.ch/GaudiLabs GaudiLabs]-  Swiss Fab Lab making low cost lab instruments
+image:opentrons.png|[http://opentrons.com/ OpenTrons] - Open source fluid handling
+image:plasmatron.png|[http://plasmotron.org/ Plasmatron] - OpenTrons derivative for semi-automated culture of malaria parasites
+image:paxinst.jpg|[http://paxinstruments.com/ Pax Instruments]
+image:Pnnlcam.png|[https://www.appropedia.org/PNNL_Smartphone_Microscope PNNL Smartphone Microscope‎]
+image:waxprinter.jpg|[[Open-source Wax RepRap 3-D Printer for Rapid Prototyping Paper-Based Microfluidics]]
+image:openlabware.jpg|[https://www.appropedia.org/Open-Labware.net Open-Labware.net]
+image:openflex.jpg|[http://docubricks.com/projects/openflexure-microscope OpenFlexure Microscope], [http://www.waterscope.org/instructions/ WaterScope]
+image:Sensors-17-00828-g009.png|[http://www.mdpi.com/1424-8220/17/4/828/htm nEMoS (nano Environmental Monitoring System)]
+image:Ludoscope.PNG|[https://doi.org/10.1371/journal.pone.0162602 LudusScope-Accessible Interactive Smartphone Microscopy]
+image:cheapstat.png|[https://dx.doi.org/10.1371/journal.pone.0023783 CheapStat OS DIY Potentiostat]
+image:BioHackAcademy Open Source Kit.jpg|[http://github.com/biohackacademy BioHack Academy Kit]
+image:ploscollection.jpg|[http://collections.plos.org/open-source-toolkit-hardware PLOS Open Source Toolkit]
+image:openiolabs.jpg|[http://www.openiolabs.co.uk/ OpenIOLabs monitors and controls multiple devices with one unified programming interface]
+image:iorodeo.jpg |[http://iorodeo.com/ IOrodeo] -  company making open source science instruments 
+image:cambridgeosh.jpg|[http://2015.igem.org/Team:Cambridge-JIC Cambridge JIC] - 3D printable programmable digital microscope
+image:freeloader.jpg|[http://creativemachines.cornell.edu/freeloader freeLoader mechanical testing machine]
+image:osi.png|[http://marchettolab.bbe.umn.edu/ Marchetto Lab] - [https://github.com/OpenInstrumentation open source sensors and instrumentation]
+image:osi2.jpg|[http://www.opensourceimaging.org/ Open Source Imaging], NMR, MRI, EMF
+image:eezpsu.jpg|[https://www.envox.hr/eez/bench-power-supply/psu-introduction.html EEZ OS Bench power supply]
+image:openbehav.png|[https://edspace.american.edu/openbehavior/ Open Behavior] FOSH for animal behavior and cognition
+image:Spacelibre.PNG|[https://librespacefoundation.org/ Libre Space Foundation] has both [https://satnogs.org/ DIY satellite ground station] and [https://upsat.gr/ OS satellite UPSat]
+image:OPEnS.png|[http://www.open-sensing.org/ Openly Published Environmental Sensing Lab at OSU]- rain catchment, wind vane, soil moisture, etc.
+image:Upbspec.png|[http://www.upb.edu/en/contenido/smartphone-spectrometer UPB Smartphone spectrometer]
+image:Openplant.jpg|[https://plantmethods.biomedcentral.com/articles/10.1186/s13007-017-0156-8 Plant tissue culture systems from U. of Guelph] 
+image:Ecoopen.jpg|[http://www.echopen.org/ ECHO Open - Echo stethescope]
+image:Obm-logo.png |[http://www.openbiomedical.org/ Open Biomedical] 
+Image:ArduinoUno_R3_Front_450px.jpg|[https://www.appropedia.org/Arduino Arduino] - a class of open source microcontrollers useful for automating equipment
+Image:Rpi.jpg|[https://www.appropedia.org/Raspberry_Pi Raspberry Pi] - credit-card sized computer running [[Linux]]
+Image:rp2.jpg |[https://www.appropedia.org/Red_Pitaya Red Pitaya] - open source measurement and control tool
+Image:Olt.png|[https://www.appropedia.org/OpenLabTools OpenLabTools ] - University of Cambridge initiative in open source hardware for science
+Image:FYF3GCGHOHY6T61.MEDIUM.jpg |[https://www.appropedia.org/Tekla_Lab Tekla Lab ] - Berkley's initiative for a library of open source DIY quality scientific lab equipment
+Image:Modern Mosquito setup 2.jpg|[https://www.appropedia.org/Sensorica Sensorica ] - an Open Value Network providing sensing and automation solutions.
+Image:120px-DSC03946.JPG |[https://www.appropedia.org/Hackteria Hackteria] - webplatform and collection of Open Source Biological Art Projects 
+Image:SEARC_OTF.jpg |[https://www.appropedia.org/Open_Solar_Outdoors_Test_Field Open Solar Outdoors Test Field] - Solar photovoltaic testing
+Image:Screen_Shot_2013-08-05_at_11.56.57_AM.png|[https://www.appropedia.org/Open_Source_Physiology_Lab Open Source Physiology Lab]- 3D printing physiology equipment 
+Image:RHD2132_headstages_with_cables.png | [https://www.appropedia.org/Open_ephys open ephys] works on open-source electrophysiology
+Image:Emgspikerbox.gif |[https://www.appropedia.org/Backyard_Brains Backyard Brains] - neuroscience experiment kits for DIY electrophysiology
+image:micropump.jpg|[http://www.sciencedirect.com/science/article/pii/S2468067217300378 Open source 3D-printed 1000 μL micropump]
+image:Probes.jpg |[[Approaches to Open Source 3-D Printable Probe Positioners and Micromanipulators for Probe Stations]]
+image:Osenergymon.jpg |[[Open Source Low-Cost Power Monitoring System]]
+</gallery>
+
+* [http://microfluidics.utoronto.ca/gitlab/dstat/dstat-documentation/wikis/home DSTat] - OS potentiostat
+
+===Table of Contents===
+
+{|style="border:1px solid #73BF73; background-color: #E6FFE6; margin-left:.1em; margin-top:2px; -moz-border-radius:15px;" align="right" width="150px"
+!<big>Open-source 3D Printing for Scientific Equipment </big>
+|-
+|<center>{{#evt:service= youtube |id= https://youtu.be/kBz1Z-V2ps4 |480x360|center}}</center>
+|-
+|}
+
+Preface
+# Introduction to [[Open-Source Hardware]] for Science
+# The Benefits of Sharing - Nice Guys and Girls Do Finish First
+# [[Open Licensing]] - Advanced Sharing
+# [[Open-Source Microcontrollers]] for Science: How to Use, Design Automated Equipment with, and Troubleshoot
+# [[RepRap]] for Science: How to Use, Design, and Troubleshoot the Self-Replicating 3-D Printer
+# Digital Designs and Scientific Hardware
+## [[OpenSCAD]], RepRap, and [[Arduino]] Microcontrollers
+## Physics: [[Open-Source Optics]]
+## Engineering: [[Open-Source Laser Welder]], Radiation Detection, and Oscilloscopes
+## Environmental Science: [[Open-Source Colorimeter]] and pH Meter
+## Biology: [[OpenPCR]], [[Open-Source Centrifuges]] and More
+## Chemistry: Open-Source Spectrometers and Other Chemical Research Tools
+# The Future of Open-Source Hardware and Science
+
+===See also===
+
+* [[Quantifying the Value of Open Source Hardware Development]]
+* [[Return on Investment for Open Source Hardware Development]]
+* [[Building research equipment with free, open-source hardware]]
+* [[Open-source colorimeter]]
+* [[Open-source 3D-printable optics equipment]]
+* [[Open source science]]
+* [[Open source 3-D printing of OSAT]]
+* [[:Category:Open source optics ]]
+* [[Free and open-source automated 3-D microscope]]
+* [[Open-source hardware]]
+* [[Belt-Driven Open Source Circuit Mill Using Low-Cost 3-D Printer Components]]
+* [[Open-source hardware for science in Ecuador]]
+{|style="border:1px solid #73BF73; background-color: #E6FFE6; margin-left:.1em; margin-top:2px; -moz-border-radius:15px;" align="right" width="150px"
+!<big>Will you 3D print your next lab?</big>
+|-
+|<center>{{#evt:service= youtube |id= https://youtu.be/QsqvDTdcJtE |480x360|center}} </center>
+|-
+|}
+
+===External Links with Open Hardware for Science===
+
+* [https://channels.plos.org/open-source-toolkit Open Source Toolkit Channel on PLOS One]
+* [http://www.teklalabs.org/ Tekla Labs] - Tekla Labs is creating a library of open source DIY (do-it-yourself) documents that guide in the construction of quality lab equipment.
+* [https://sites.google.com/site/3dprintingphysiolabefimov/home Open Source Physiology Lab] - this site is devoted to the collaboration and development of [[3D printing]] physiology equipment
+* [http://openlabtools.eng.cam.ac.uk/index.php Open Lab Tools] - U. of Cambridge - created open source microscope prototype that cost around US$800, whereas conventional microscopes cost between US$15,000 and US$80,000 <ref>http://www.scidev.net/global/technology/multimedia/open-source-through-the-lens-of-a-microscope.html </ref>
+* [http://openeuroscience.wordpress.com/hardware-projects/ Open Neuroscience]
+* [https://backyardbrains.com/products/micromanipulator Backyard Brains micromanipulator]
+* [https://www.myminifactory.com/category/lab-equipment MyMiniFactory 3D printable Lab Equipment]
+* [http://www.sensorica.co/home Sensorica]
+* [http://hackteria.org/ Hackteria] and more specific on [http://hackteria.org/wiki/Generic_Lab_Equipment Generic Laboratory Infrastructure]
+* [http://gxsm.sourceforge.net/?content=reffragment#spm Gnome X Scanning Microscopy]
+* [http://openspim.org/Welcome_to_the_OpenSPIM_Wiki Open Selective Plane Illumination Microscopy (SPIM)]
+* [http://trendinafrica.org/activities/1322-2/ 3D printed scientific equipment in Africa]- “TReND in Africa” (Teaching and Research in Neuroscience for Development) is a higher education charity dedicated to improving university level science education and research in sub-Saharan Africa.
+* [http://www.instructables.com/id/DIY-BioPrinter/ DIYBioprinter]
+* [http://www.ted.com/talks/manu_prakash_a_50_cent_microscope_that_folds_like_origami 50 Cent origami microscope]
+* [http://open-ephys.org/ open-ephys] - open-source electrophysiology
+* [http://3dprintingindustry.com/2014/04/28/high-powered-lens-aids-3d-printed-disease-detection/ smart phone to microscope with inexpensive lens]
+* [http://www.nature.com/nmeth/journal/v10/n7/full/nmeth.2554.html Nature Methods editorial on OSH]
+* [http://labrigger.com/blog/category/hardware/ Labrigger] - Labrigger is a source for open solutions for research. Their goal is to accelerate and enable research by reducing the duplication of effort by multiple labs, and offering alternatives to expensive lab equipment.
+* [https://depts.washington.edu/soslab/turbidostat/pmwiki/ Klavins lab open-source mixture controlled turbidostat] - University of Washington synthetic biology
+* From Jim Haseloff lab:
+** http://www.haseloff-lab.org/
+** http://www.openplant.org/
+**  http://synbio.org.uk/
+* [https://blog.safecast.org/ SafeCast]
+{|style="border:1px solid #73BF73; background-color: #E6FFE6; margin-left:.1em;g> margin-left:.1em; margin-top:2px; -moz-border-radius:15px;" align="right" width="200px"
+!<big><big>Open-source Optical Microscope</big>
+|-
+|<center>{{#evt:service= youtube |id= https://youtu.be/hvATzguxkwo |480x360|center}}</center>
+|-
+| Open Lab Tools Initiative at the University of Cambridge, UK
+|} 
+* [http://sensors.cam.ac.uk/ CamBridgeSens]
+* [http://3dprint.nih.gov/discover NIH's 3d printable category for custom scientific labware]
+* [http://summers23.wix.com/smokymtsci Smoky Mountain Scientific] - develops and sells modular, Low cost, open-source instrumentation for electrochemistry, fluidics, and datalogging
+* [http://www.bunniestudios.com/blog/?p=4297 From Gongkai to Open Source] - Bunnie studios blog on Chinese views of IP
+* [http://opensource.com/resources/ebook/open-science Experimenting with open science: Open source in the field and in the lab] - Free E-book at Opensource.com
+* [http://openeuroscience.com/ Open Neuroscience]
+* [http://www.openmicroanalysis.org/ openMicroanalysis] is a community-driven open source project quantitative electron microanalysis. See: [http://www.openmicroanalysis.org/discussion.html#discussion-forum discussion forum]. Its goals are to:
+** centralize physical quantity databases and algorithms used for quantification
+** encourage collaborative work
+** provide the necessary building blocks for new projects in microanalysis
+* https://open.nasa.gov/ (only software now)
+* [http://www.niddk.nih.gov/research-funding/at-niddk/labs-branches/diabetes-endocrinology-and-obesity-branch/eating-addiction-section/rodent-operant-bucket/Pages/default.aspx OS Rodent Operant Bucket]
+* [http://blogs.plos.org/collections/open-source-toolkit-hardware/ PLOS Blog] - with good list of OS toolkits
+* [http://ocsdnet.org/ Open and Collaborative Science in Development]
+* [http://www.mdpi.com/1424-8220/18/2/530/ The Cave Pearl Project] -uses easy to build Arduino data loggers for hydrology research
+* Warwick Open Source Microscope: http://wosmic.org/
+* Baden and Chagas' collection at PLOS: http://collections.plos.org/open-source-toolkit-hardware
+* OpenFlexure Microscope documented at http://docubricks.com/
+* Institute for Development of Advanced Applied Systems http://irnas.eu/projects.html and https://github.com/IRNAS/OpenSourceLabEquipment
+* [https://metafluidics.org/ Metafluidics] - Metafluidics was built to provide a home for digital design files and all of the other information necessary to reproduce or remix a microfluidic device.
+* [http://ubora-kahawa.azurewebsites.net/ UBORA] - The Biomedical engineering open design platform
+* [http://www.labonthecheap.com/ Lab on the Cheap]
+
+===Supporting publications and examples in the peer-reviewed literature ===
+{|style="border:1px solid black; background-color: lightgreen; margin-left:.1em; margin-top:2px; -moz-border-radius:15px;" align="right" width="120px"
+!<big>Making Open Hardware the New Standard in Science @ 2015 Open Source Hardware Summit</big>
+|-
+|<center>{{#evt:service= youtube |id= https://youtu.be/cpDxZUKK4Gk |480x360|center}}</center>
+|-
+|}
+
+Now there are even journals fully dedicated to open hardware:
+* [https://www.journals.elsevier.com/hardwarex/ HardwareX] - Elsevier (started 2016).
+* [http://openhardware.metajnl.com/ Journal of Open Hardware]- Ubiquity Press starting 2017
+====MOST Group====
+* Pearce, Joshua M. 2012. [http://www.sciencemag.org/content/337/6100/1303.summary Building Research Equipment with Free, Open-Source Hardware.] ''Science'' '''337''' (6100): 1303–1304. DOI: 10.1126/science.1228183
+* Pearce, J.M. (2015) [http://www.scirp.org/Journal/PaperInformation.aspx?PaperID=53076 Quantifying the Value of Open Source Hardware Development]. ''Modern Economy'', '''6''', 1-11. doi: [http://dx.doi.org/10.4236/me.2015.61001 10.4236/me.2015.61001].'''[https://www.academia.edu/10143203/Quantifying_the_Value_of_Open_Source_Hard-ware_Development Free open access to the full text]'''
+*  Joshua M. Pearce. (2015) [http://spp.oxfordjournals.org/content/early/2015/06/20/scipol.scv034.abstract Return on Investment for Open Source Hardware Development]. ''Science and Public Policy''. DOI :10.1093/scipol/scv034 [https://www.academia.edu/13799962/Return_on_Investment_for_Open_Source_Hardware_Development open access]
+** [https://soundcloud.com/michigan-tech/open-source-lab-equipment audio summary]
+* Pearce, Joshua M. 2013. [https://theanalyticalscientist.com/issues/1113/free-innovation-accelerator/ Free Innovation Accelerator], ''Analytical Scientist'', Issue #1113, Article #303, December 17th, 2013.
+* Pearce, J.M., 2014. [http://www.nature.com/nature/journal/v505/n7485/full/505618d.html Laboratory equipment: Cut costs with open-source hardware]. ''Nature'' '''505''', 618. doi:10.1038/505618d
+* Joshua M. Pearce "[https://theconversation.com/bone-replacements-and-heart-monitors-spur-health-revolution-in-open-source-3d-printing-23789 Bone replacements and heart monitors spur health revolution in open source 3D printing]" ''The Conversation'', Feb 28, 2014. Reprinted: [http://www.livescience.com/43787-bone-replacements-and-heart-monitors-spur-health-revolution-in-open-source-3d-printing.html Live Science]
+* Joshua Pearce [http://scitechconnect.elsevier.com/benjamin-franklin-proud-hundreds-open-source-hardware-designs-scientific-equipment-proliferate/ Benjamin Franklin would be proud: hundreds of open-source hardware designs for scientific equipment proliferate] - ''SciTech Connect'', June 9, 2014.
+* J.M. Pearce, “[http://dx.doi.org/10.1063/PT.3.2160 Commentary: Open-source hardware for research and education]”, ''Physics Today'' 66(11), 8 (2013); doi: 10.1063/PT.3.2160
+* J.M. Pearce, [http://www.elsevier.com/connect/3d-printing-your-lab-equipment-its-cheaper-than-you-think 3D-printing your lab equipment—it’s cheaper than you think] - ''Elsevier Connect'', 2013.
+* Zhang C, Anzalone NC, Faria RP, Pearce JM (2013) [[Open-Source 3D-Printable Optics Equipment]]. ''PLoS ONE'' 8(3): e59840. doi:10.1371/journal.pone.0059840 [http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0059840 open access]
+* Anzalone GC, Glover AG, Pearce JM. [http://www.mdpi.com/1424-8220/13/4/5338 Open-Source Colorimeter]. ''Sensors''. 2013; 13(4):5338-5346. doi:10.3390/s130405338 [http://www.academia.edu/3333921/Open-Source_Colorimeter open access]
+* Joshua M. Pearce,  [https://theanalyticalscientist.com/issues/0213/share-and-we-all-grow-richer/ Share, and We All Grow Richer], ''The Analytical Scientist'', Issue #0213, Article #301 (2013).
+* Bas Wijnen, Emily J. Hunt, Gerald C. Anzalone, Joshua M. Pearce, 2014. [http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0107216 Open-source Syringe Pump Library],  ''PLoS ONE'' 9(9): e107216. [http://dx.plos.org/10.1371/journal.pone.0107216  doi:10.1371/journal.pone.0107216] [https://www.academia.edu/8369549/Open-Source_Syringe_Pump_Library open access]
+* Joshua Pearce, [https://learn.sparkfun.com/blog/1728 Guest Blog: Circumventing Science Lab Budget Cuts with Open-Source Hardware]. ''Sparkfun Education Blog.'' January 23, 2015. [http://oomlout.co.uk/blogs/news/16654905-joshua-pearce-on-open-hardware-for-education Joshua Pearce on Open Hardware for Education] --Oomlout
+* Joshua M. Pearce. [http://www.engineeringforchange.org/buckle-up-for-fast-tracked-science-thanks-to-open-source-hardware/ Buckle up for fast-tracked science thanks to open-source hardware]. ''Engineering for Change''. June 8, 2015. 
+* Joshua M. Pearce. [http://blogs.scientificamerican.com/guest-blog/science-for-all-how-to-make-free-open-source-laboratory-hardware/ Science for All: How to Make Free, Open Source Laboratory Hardware], ''Scientific American Blog''. Dec. 4, 2015.
+* Karankumar C. Dhankani, Joshua M. Pearce. [http://dx.doi.org/10.1016/j.ohx.2016.07.001 Open Source Laboratory Sample Rotator Mixer and Shaker]. ''HardwareX'' 1, pp.1-12 (2017). doi:j.ohx.2016.07.001 [https://www.academia.edu/32407856/Open_source_laboratory_sample_rotator_mixer_and_shaker open access]
+* Oberloier, S. and Pearce, J.M. [http://www.mdpi.com/2411-9660/2/1/2/htm General Design Procedure for Free and Open-Source Hardware for Scientific Equipment]. ''Designs'' 2018, 2(1), 2; doi:10.3390/designs2010002 [https://www.academia.edu/35603319/General_Design_Procedure_for_Free_and_Open-Source_Hardware_for_Scientific_Equipment open access]
+
+====External Publications====
+* Berg, D.R. and Niemeyer, K.E., 2018. The case for openness in engineering research. F1000Research, 7. -- '''list of reason OS in engineering research is GOOD'''https://f1000research.com/articles/7-501#
+* Baden, T., Chagas, A. M., Gage, G., Marzullo, T., Prieto-Godino, L. L., & Euler, T. (2015). Open Labware: 3-D Printing Your Own Lab Equipment. PLOS Biology, 13(3).  DOI: 10.1371/journal.pbio.1002086 http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002086
+* Drack, M., Hartmann, F., Bauer, S. and Kaltenbrunner, M., 2018. The importance of open and frugal labware. Nature Electronics, 1(9), p.484.
+* Siano, G.G., Montemurro, M., Alcaráz, M.R. and Goicoechea, H.C., 2017. Open-Source Assisted Laboratory Automation through Graphical User Interfaces and 3D Printers: Application to Equipment Hyphenation for Higher-Order Data Generation. Analytical Chemistry, 89(20), pp.10667-10672. http://pubs.acs.org/doi/abs/10.1021/acs.analchem.7b02758
+* Niezen, G., Eslambolchilar, P. and Thimbleby, H., 2016. Open-source hardware for medical devices. BMJ Innovations, pp.bmjinnov-2015. [http://innovations.bmj.com/content/early/2016/03/14/bmjinnov-2015-000080.full]
+* Fichou, D. and Morlock, G.E., 2017. Open-source-based 3D printing of thin silica gel layers in planar chromatography. Analytical Chemistry.[http://pubs.acs.org/doi/abs/10.1021/acs.analchem.6b04813?journalCode=ancham]
+* Salazar-Serrano, L.J., Valencia, A. and Torres, J.P., 2016. A 3D Printed Toolbox for Opto-Mechanical Components. arXiv preprint arXiv:1606.09563. [http://arxiv.org/pdf/1606.09563]
+* Mista, C., Zalazar, M., Peñalva, A., Martina, M. and Reta, J.M., 2016, April. Open Source Quartz Crystal Microbalance with dissipation monitoring. In Journal of Physics: Conference Series (Vol. 705, No. 1, p. 012008). IOP Publishing.[http://iopscience.iop.org/article/10.1088/1742-6596/705/1/012008/pdf]
+*Coakley, M. and Hurt, D.E., 2016. 3D Printing in the Laboratory Maximize Time and Funds with Customized and Open-Source Labware. Journal of laboratory automation, p.2211068216649578.
+* Sharkey et al., A one-piece 3D printed microscope and flexure translation stage. arXiv:1509.05394 [physics] (2015) http://arxiv.org/abs/1509.05394
+* Stadler, P., Farnleitner, A.H. and Zessner, M., 2017. Development and evaluation of a self-cleaning custom-built auto sampler controlled by a low-cost RaspberryPi microcomputer for online enzymatic activity measurements. Talanta, 162, pp.390-397.http://dx.doi.org/10.1016/j.talanta.2016.10.031
+* Barber et al., The Gray Institute “open” high-content, fluorescence lifetime microscopes. Journal of Microscopy. 251, 154–167 (2013). http://dx.doi.org/10.1111/jmi.12057 group webpage with more info: http://users.ox.ac.uk/~atdgroup/optical_microscopy.shtml
+* Damase TR, Stephens D, Spencer A, Allen PB. Open source and DIY hardware for DNA nanotechnology labs. J Biol Methods 2015;2(3):e24. doi: [http://www.jbmethods.org/jbm/article/view/72/56  10.14440/jbm.2015.72]
+* L. K. Wolf, 3D printers move into research labs. Chemical & Engineering News, 91, 44-45, 2013.
+* http://mhealth.jmir.org/2015/2/e64/
+* Hang Qu, Tiberius Brastaviceanu, Francois Bergeron, Jonathan Olesik, Ivan Pavlov, Takaaki Ishigure, and Maksim Skorobogatiy,  [https://docs.google.com/file/d/0BzrQyEif2HItSVRQTnJuaVFZaUk/edit Photonic bandgap Bragg fiber sensors for bending-displacement detection], 6344 APPLIED OPTICS, Vol. 52, No. 25, 1 September 2013
+* Carvalho, M. C., & Eyre, B. D. (2013). [http://www.sciencedirect.com/science/article/pii/S2211122014000255 A low cost, easy to build, portable, and universal autosampler for liquids]. Methods in Oceanography, 8, 23-32.
+*Lücking, T. H., Sambale, F., Beutel, S., & Scheper, T. (2014). [http://onlinelibrary.wiley.com/doi/10.1002/elsc.201400093/abstract 3D‐printed individual labware in biosciences by rapid prototyping: A proof of principle]. Engineering in Life Sciences.
+* Gross, B. C., Erkal, J. L., Lockwood, S. Y., Chen, C., & Spence, D. M. (2014). [http://pubs.acs.org/doi/abs/10.1021/ac403397r Evaluation of 3d printing and its potential impact on biotechnology and the chemical sciences]. Analytical chemistry, 86(7), 3240-3253.
+* Harnett, C. (2011). [http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5773535 Open source hardware for instrumentation and measurement]. Instrumentation & Measurement Magazine, IEEE, 14(3), 34-38.
+*Maldonado-Torres, M., López-Hernández, J. F., Jiménez-Sandoval, P., & Winkler, R. (2014). [http://www.sciencedirect.com/science/article/pii/S1874391914001250 ‘Plug and Play’assembly of a low-temperature plasma ionization mass spectrometry imaging (LTP-MSI) system]. Journal of proteomics, 102, 60-65.
+* Urban, Pawel L. "[http://pubs.acs.org/doi/abs/10.1021/ed4009073 Open-Source Electronics As a Technological Aid in Chemical Education]." Journal of Chemical Education (2014).
+* Kelley, C. D., Krolick, A., Brunner, L., Burklund, A., Kahn, D., Ball, W. P., & Weber-Shirk, M. (2014). [http://www.mdpi.com/1424-8220/14/4/7142/htm An Affordable Open-Source Turbidimeter]. Sensors, 14(4), 7142-7155.
+* Kitson, P. J., Symes, M. D., Dragone, V., & Cronin, L. (2013). [http://pubs.rsc.org/en/content/articlehtml/2013/sc/c3sc51253c Combining 3D printing and liquid handling to produce user-friendly reactionware for chemical synthesis and purification]. Chemical Science, 4(8), 3099-3103.
+* Ting, H., Hu, J. B., Hsieh, K. T., & Urban, P. L. (2014). [http://pubs.rsc.org/en/content/articlehtml/2014/ay/c4ay00637b A pinch-valve interface for automated sampling and monitoring of dynamic processes by gas chromatography-mass spectrometry]. Analytical Methods.
+* Herrmann, K. H., Gärtner, C., Güllmar, D., Krämer, M., & Reichenbach, J. R. (2014). [http://www.sciencedirect.com/science/article/pii/S1350453314001489 3D printing of MRI compatible components: Why every MRI research group should have a low-budget 3D printer]. Medical engineering & physics. Volume 36, Issue 10, October 2014, Pages 1373–1380.
+* Koenka, I. J., Sáiz, J., & Hauser, P. C. (2014). [http://www.sciencedirect.com/science/article/pii/S0010465514002112 Instrumentino: An open-source modular Python framework for controlling Arduino based experimental instruments]. Computer Physics Communications. Volume 185, Issue 10, October 2014, Pages 2724–2729. [http://www.chemie.unibas.ch/~hauser/open-source-lab/instrumentino/index.html Instrumentino project page]
+* Gopalakrishnan, M., & Gühr, M. (2013). [http://arxiv.org/abs/1312.6557 A low-cost mirror mount control system for optics setups]. arXiv preprint arXiv:1312.6557.
+*  Su, C. K., Hsia, S. C., & Sun, Y. C. (2014). [http://www.sciencedirect.com/science/article/pii/S0003267014007806 Three-Dimensional printed sample load/inject valves enabling online monitoring of extracellular calcium and zinc ions in living rat brains]. Analytica chimica acta.
+* Wittbrodt, J. N., Liebel, U., & Gehrig, J. (2014). [http://www.biomedcentral.com/1472-6750/14/36/  Generation of orientation tools for automated zebrafish screening assays using desktop 3D printing]. BMC biotechnology, 14(1), 36.
+* Leigh, S. J., Purssell, C. P., Billson, D. R., & Hutchins, D. A. (2014). Using a magnetite/thermoplastic composite in 3D printing of direct replacements for commercially available flow sensors. Smart Materials and Structures, 23(9), 095039.
+* [http://www.sensorica.co/home/what-we-do/working-space/recent-announcements/openscienceatrqemp Open Science at RQEMP] - by Tiberius Brastaviceanu
+* Chiu, S. H., & Urban, P. L. (2014). [http://www.sciencedirect.com/science/article/pii/S0956566314006873 Robotics-Assisted mass spectrometry assay platform Enabled by Open-Source Electronics]. ''Biosensors and Bioelectronics''. Volume 64, 15 February 2015, Pages 260–268.
+* Chemin, Y., Sanjaya, N., & Liyanage, P. K. N. C. (2014, September). An Open Source Hardware & Software Online Raingauge for Real-Time Monitoring of Rainwater Harvesting in Sri Lanka. In Symposium on Mainstreaming Rainwater Harvesting as a Water Supply Option (p. 13).[http://www.lankarainwater.org/pubs/brochures/Final_CD_Book.pdf#page=21]
+* Ham, J. M. (2013, December). Using Arduinos and 3D-printers to build research-grade weather stations and environmental sensors. In AGU Fall Meeting Abstracts (Vol. 1, p. 1573).
+* Xabier E. Barandiaran, Daniel Araya. Stream 1: Human Capabilities Policy Doc ID: 1.2 [http://floksociety.org/docs/Ingles/1/1.2.pdf ScienceFree/Libre, Open, Commons and Collaborative Science Buen Conocer] - FLOK Society v. 0.9.302/08/2014
+* Resnick, M., Berg, R., & Eisenberg, M. (2000). Beyond black boxes: Bringing transparency and aesthetics back to scientific investigation. The Journal of the Learning Sciences, 9(1), 7-30. (nice account of the art behind making equipment - then tied to STEM education)
+* Koenka, I. J., Sáiz, J., & Hauser, P. C. (2015). Instrumentino: An Open-Source Software for Scientific Instruments. CHIMIA International Journal for Chemistry, 69(4), 172-175.
+* Bullmann, T., Arendt, T., Frey, U., & Hanashima, C. (2015). A transportable, inexpensive electroporator for in utero electroporation. Development, growth & differentiation.http://onlinelibrary.wiley.com/doi/10.1111/dgd.12216/full
+* Kuat Telegenov, Yedige Tlegenov and Almas Shintemirov. A Low-Cost Open-Source 3D-Printed Three-Finger Gripper Platform for Research and Educational Purposes. IEEE Access. http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7109102
+* Schausberger, S., Kaltseis, R., Drack, M., Cakmak, U., Major, Z., & Bauer, S. Cost-Efficient Open Source Desktop Size Radial Stretching System With Force Sensor. http://imechanica.org/files/RSS_LQ.pdf
+* Desai, A., Krynitsky, J., Pohida, T.J., Zhao, H. and Schuck, P., 2016. 3D-Printing for Analytical Ultracentrifugation. arXiv preprint arXiv:1602.07181.http://arxiv.org/pdf/1602.07181
+* Sharing blueprints for better research. Nature Methods 10, 591 (2013) doi:10.1038/nmeth.2554 http://www.nature.com/nmeth/journal/v10/n7/full/nmeth.2554.html
+* Promoting shared hardware design. http://blogs.nature.com/methagora/2013/06/promoting-shared-hardware-design.html
+* Moser, R., Kettlgruber, G., Siket, C.M., Drack, M., Graz, I.M., Cakmak, U., Major, Z., Kaltenbrunner, M. and Bauer, S., 2016. From Playroom to Lab: Tough Stretchable Electronics Analyzed with a Tabletop Tensile Tester Made from Toy‐Bricks. ''Advanced Science''. http://onlinelibrary.wiley.com/doi/10.1002/advs.201500396/abstract
+* Schausberger, S.E., Kaltseis, R., Drack, M., Cakmak, U.D., Major, Z. and Bauer, S., 2015. Cost-efficient open source desktop size radial stretching system with force sensor. IEEE Access, 3, pp.556-561.http://ieeexplore.ieee.org/xpl/articleDetails.jsp
+* A. Zwicker, J. Bloom, R. Albertson, and S. Gershman, ‘‘The suitability of 3D printed plastic parts for laboratory use,’’Bull. Amer.Phys.  Soc.,  vol.  59,  no.  15,  p.  281,  2015. http://dx.doi.org/10.1119/1.4900746
+* Maia, M.R., Marques, S., Cabrita, A.R., Wallace, R.J., Thompson, G., Fonseca, A.J. and Oliveira, H.M., 2016. Simple and Versatile Turbidimetric Monitoring of Bacterial Growth in Liquid Cultures Using a Customized 3D Printed Culture Tube Holder and a Miniaturized Spectrophotometer: Application to Facultative and Strictly Anaerobic Bacteria. Frontiers in Microbiology, 7, p.1381. http://journal.frontiersin.org/article/10.3389/fmicb.2016.01381/full
+* Philipp Frank, Sebastian Haefner, Martin Elstner and Andreas Richter. Fully-Programmable, Low-Cost, “Do-It-Yourself” Pressure Source for General Purpose Use in the Microfluidic Laboratory. Inventions 2016, 1, doi: 10.3390/inventions1020013
+* Zhao, C., Wu, Q., Clancy, T. and Liu, X., 2016, November. A 3D-printed portable microindenter for mechanical characterization of soft materials. In Automation Science and Engineering (CASE), 2016 IEEE International Conference on (pp. 201-206). IEEE.
+*Cappa, F., Del Sette, F., Hayes, D. and Rosso, F., 2016. How to Deliver Open Sustainable Innovation: An Integrated Approach for a Sustainable Marketable Product. Sustainability, 8(12), p.1341.http://www.mdpi.com/2071-1050/8/12/1341/htm (CellIntel- Forensic phone data)
+*Gali, H., 2017. [http://journals.sagepub.com/doi/abs/10.1177/2472630316685844 An Open-Source Automated Peptide Synthesizer Based on Arduino and Python]. SLAS TECHNOLOGY: Translating Life Sciences Innovation, p.2472630316685844.
+*Fichou, D. and Morlock, G.E., 2017. Open-source-based 3D printing of thin silica gel layers in planar chromatography. Analytical Chemistry.http://pubs.acs.org/doi/abs/10.1021/acs.analchem.6b04813
+* Rosa, T.R., Betim, F.S. and de Queiroz Ferreira, R., 2017. Development and application of a labmade apparatus using open-source “arduino” hardware for the electrochemical pretreatment of boron-doped diamond electrodes. Electrochimica Acta.         http://dx.doi.org/10.1016/j.electacta.2017.01.180
+* Tothill, A.M., Partridge, M., James, S.W. and Tatam, R.P., 2017. Fabrication and optimisation of a fused filament 3D-printed microfluidic platform. Journal of Micromechanics and Microengineering, 27(3). [https://dspace.lib.cranfield.ac.uk/bitstream/1826/11449/1/Fabrication_and_optimisation_of_a_fused_filament-2017.pdf]
+* Stewart, C. and Giannini, J., Inexpensive, open source colorimeters that are easy to make and use. [http://pages.stolaf.edu/opn-lab/files/2016/08/Stewart_Giannini_OPN_Colorimeter_Paper_20160808.pdf]
+* Stewart, C. and Giannini, J., Insexpensive, open source spectrophotometers that use part of a CD or DVD as a diffraction grating. [http://pages.stolaf.edu/opn-lab/files/2016/11/Stewart_Giannini_OPN_Spec_Paper_20161102.pdf]
+* Brennan, M., Bokhari, F. and Eddington, D., 2017. Open Design 3D-Printable Adjustable Micropipette that meets ISO Standard for Accuracy. bioRxiv, p.109231.[http://biorxiv.org/content/biorxiv/early/2017/02/20/109231.full.pdf]
+* Shukla, M.R., Singh, A.S., Piunno, K., Saxena, P.K. and Jones, A.M.P., 2017. Application of 3D printing to prototype and develop novel plant tissue culture systems. Plant Methods, 13(1), p.6. [https://plantmethods.biomedcentral.com/articles/10.1186/s13007-017-0156-8]
+* Tebrean, B., Crisan, S., Muresan, C. and Crisan, T.E., 2017. Low Cost Command and Control System for Automated Infusion Devices. In International Conference on Advancements of Medicine and Health Care through Technology; 12th-15th October 2016, Cluj-Napoca, Romania (pp. 81-84). Springer, Cham. (based off of OS syringe pump)
+* Lake JR, Heyde KC, Ruder WC (2017) [http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0175089 Low-cost feedback-controlled syringe pressure pumps for microfluidics applications]. PLoS ONE 12(4): e0175089. doi:10.1371/journal.pone.0175089
+* Dryden, M.D., Fobel, R., Fobel, C. and Wheeler, A.R., 2017. Upon the Shoulders of Giants: Open-Source Hardware and Software in Analytical Chemistry. Analytical Chemistry. http://pubs.acs.org/doi/abs/10.1021/acs.analchem.7b00485
+* Salamone, F., Danza, L., Meroni, I. and Pollastro, M.C., 2017. A Low-Cost Environmental Monitoring System: How to Prevent Systematic Errors in the Design Phase through the Combined Use of Additive Manufacturing and Thermographic Techniques. Sensors, 17(4), p.828. http://www.mdpi.com/1424-8220/17/4/828/htm
+* Kim, H., Gerber, L.C., Chiu, D., Lee, S.A., Cira, N.J., Xia, S.Y. and Riedel-Kruse, I.H., 2016. LudusScope: Accessible Interactive Smartphone Microscopy for Life-Science Education. PloS one, 11(10), p.e0162602.      https://doi.org/10.1371/journal.pone.0162602
+* Sato, K., Basher, S., Ota, T., Tase, T., Takamatsu, K., Saito, A., Khosla, A., Kawakami, M. and Furuawa, H., 2017, April. Development of low-cost open source 3D gel printer RepRap SWIM-ER. In SPIE Smart Structures and Materials+ Nondestructive Evaluation and Health Monitoring (pp. 101670B-101670B). International Society for Optics and Photonics.http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=2621675
+* Maraba, D. and Bulur, E., 2017. Design and construction of an automated OSL reader with open source software and hardware. Radiation Measurements.http://www.sciencedirect.com/science/article/pii/S135044871730286X
+* Low-cost 3D printed 1 nm resolution smartphone sensor-based spectrometer: instrument design and application in ultraviolet spectroscopy. https://www.osapublishing.org/DirectPDFAccess/D0808F44-E342-59D9-4D149372ED5E83E3_375351/ol-42-21-4323.pdf?da=1&id=375351&seq=0&mobile=no
+* Jose M. Nadal-Serrano, Adolfo Nadal-Serrano , Marisa Lopez-Vallejo. Democratizing science with the aid of parametric design and additive manufacturing: Design and fabrication of a versatile and low-cost optical instrument for scattering measurement http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0187219
+* Nuñez I, Matute T, Herrera R, Keymer J, Marzullo T, et al. (2017) Low cost and open source multi-fluorescence imaging system for teaching and research in biology and bioengineering. PLOS ONE 12(11): e0187163. https://doi.org/10.1371/journal.pone.0187163
+* Dipova, N., 2017. DESIGN OF LOW COST AND INNOVATIVE DATA ACQUSITION IN SOIL MECHANICS TESTING USING OPEN SOURCE HARDWARE. The Eurasia Proceedings of Science, Technology, Engineering & Mathematics, 1, pp.104-110. http://dergipark.gov.tr/epstem/issue/31865/364351
+* Damase, T.R., Miura, T.A., Parent, C.E. and Allen, P.B., 2018. Application of the Open qPCR instrument for the in vitro selection of DNA aptamers against Epidermal Growth Factor Receptor and Drosophila C virus. ACS Combinatorial Science. http://pubs.acs.org/doi/abs/10.1021/acscombsci.7b00138
+* Martín-Garín, A., Millán-García, J.A., Baïri, A., Millán-Medel, J. and Sala-Lizarraga, J.M., 2018. [https://www.sciencedirect.com/science/article/pii/S0926580517300729 Environmental monitoring system based on an Open Source Platform and the Internet of Things for a building energy retrofit]. Automation in Construction, 87, pp.201-214.
+* Philip J. Kitson, Guillaume Marie, Jean-Patrick Francoia, Sergey S. Zalesskiy, Ralph C. Sigerson, Jennifer S. Mathieson, Leroy Cronin. Digitization of multistep organic synthesis in reactionware for on-demand pharmaceuticals. Science  19 Jan 2018: Vol. 359, Issue 6373, pp. 314-319. DOI: 10.1126/science.aao3466
+* Davis, E. J., Jones, M., Thiel, D. A., & Pauls, S. (2018). Using Open-Source, 3D Printable Optical Hardware To Enhance Student Learning in the Instrumental Analysis Laboratory. https://pubs.acs.org/doi/abs/10.1021/acs.jchemed.7b00480
+* Stephenson, W., Donlin, L. T., Butler, A., Rozo, C., Bracken, B., Rashidfarrokhi, A., ... & Darnell, R. B. (2018). Single-cell RNA-seq of rheumatoid arthritis synovial tissue using low-cost microfluidic instrumentation. Nature Communications, 9(1), 791. https://www.nature.com/articles/s41467-017-02659-x
+*Milanovic, J.Z., Milanovic, P., Kragic, R. and Kostic, M., 2018. " Do-It-Yourself" reliable pH-stat device by using open-source software, inexpensive hardware and available laboratory equipment. PloS one, 13(3), p.e0193744.http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193744
+* Molina-Cantero, A. J., Castro-García, J. A., Lebrato-Vázquez, C., Gómez-González, I. M., & Merino-Monge, M. (2018). Real-Time Processing Library for Open-Source Hardware Biomedical Sensors. Sensors, 18(4), 1033. http://www.mdpi.com/1424-8220/18/4/1033
+* Lu, Q., Liu, G., Xiao, C., Hu, C., Zhang, S., Xu, R.X., Chu, K., Xu, Q. and Smith, Z.J., 2018. A modular, open-source, slide-scanning microscope for diagnostic applications in resource-constrained settings. PloS one, 13(3), p.e0194063.     https://doi.org/10.1371/journal.pone.0194063
+* Public Labs: Public Lab: Community-Based Approaches to Urban and Environmental Health and Justice [https://link.springer.com/article/10.1007%2Fs11948-018-0059-8]
+* Urban, P.L., 2018. Prototyping Instruments for Chemical Laboratory Using Inexpensive Electronic Modules. Angewandte Chemie. https://doi.org/10.1002/ange.201803878
+* Mercer, Conan, and Dónal Leech. "Cost-Effective Wireless Microcontroller for Internet Connectivity of Open-Source Chemical Devices." Journal of Chemical Education (2018). https://pubs.acs.org/doi/abs/10.1021/acs.jchemed.8b00200
+* Nandy, K., Collinson, D.W., Scheftic, C.M., Brinson, L.C., 2018. Open-source micro-tensile testers via additive manufacturing for the mechanical characterization of thin films and papers. PLOS ONE 13, e0197999. https://doi.org/10.1371/journal.pone.0197999
+* Godwin, L.W., Brown, D., Livingston, R., Webb, T., Karriem, L., Graugnard, E. and Estrada, D., 2018. Open-source automated chemical vapor deposition system for the production of two-dimensional nanomaterials. arXiv preprint arXiv:1807.03660. https://arxiv.org/abs/1807.03660
+* Lopin, P. and Lopin, K.V., 2018. PSoC-Stat: A single chip open source potentiostat based on a Programmable System on a Chip. PloS one, 13(7), p.e0201353. http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0201353
+* Nguyen, T., Andreasen, S.Z., Wolff, A. and Bang, D.D., 2018. From Lab on a Chip to Point of Care Devices: The Role of Open Source Microcontrollers. Micromachines, 9.http://www.mdpi.com/2072-666X/9/8/403/pdf
+*  Sasidharan, K., Martinez-Vernon, A.S., Chen, J., Fu, T. and Soyer, O., 2018. A low-cost DIY device for high resolution, continuous measurement of microbial growth dynamics. bioRxiv, p.407742. https://www.biorxiv.org/content/early/2018/09/04/407742
+* Kubáň, P., Foret, F. and Erny, G., Open source capillary electrophoresis. ELECTROPHORESIS. https://onlinelibrary.wiley.com/doi/abs/10.1002/elps.201800304
+* Damcı, E. and Şekerci, Ç., 2018. Development of a Low-Cost Single-Axis Shake Table Based on Arduino. Experimental Techniques, pp.1-20. https://link.springer.com/article/10.1007/s40799-018-0287-5
+* Hussain, I. and Nath, P., 2018. Design of a 3D printed compact interferometric system and required phone application for small angular measurements. Review of Scientific Instruments, 89(10), p.103111. https://aip.scitation.org/doi/abs/10.1063/1.5040189
+
+==Reviews==
+
+<big><big> "This is a manual that every scientist should read and it holds a message so powerful and disruptive that the Anarchist Cookbook is a fairy tale in comparison." -- [http://3dprintingindustry.com/2016/02/01/prof-pearces-open-source-lab-unleashes-the-power-of-3d-printed-lab-equipment/ 3D Printing Industry] </big> </big>
+
+<big><big>"Open-source and 3D printing pioneer Joshua Pearce has demonstrated in numerous ways how the technology can both save researchers money and increase accessibility to lab equipment through his studies with Michigan Technological University."- [http://www.engineering.com/3DPrinting/3DPrintingArticles/ArticleID/12780/3D-Printed-LEGO-Like-Blocks-Open-Access-to-Costly-Lab-Technologies.aspx Engineering.com] </big> </big>
+
+===Review on 3D Hacker! online, November 18, 2013===
+
+“3dhacker is truly impressed by the amount of work Dr. Pearce has put into Open-Source Lab. It’s immediately clear how a teacher or researcher in any institution around the world can reduce their laboratory equipment costs by 60-90%. Additionally Dr. Pearce illustrates the benefits of open source hardware and how it’s a must if the world wants to move at the fastest pace for scientific development!” --  [http://www.3dhacker.com/3dprinting/entry.php/56-3dhacker-Review-Open-Source-Lab-by-Dr-Joshua-M-Pearce?s=dfc522bb464aa2e4d0dbed665e74e63e 3dhacker Review: Open-Source Lab]
+
+===Review on Nanowerk.com, November 18, 2013===
+
+“’Open-Source Lab’ is written for a wide audience, from novices to those who are “at one with the force of open source,” who can skip the introductory material and get right to work printing their own equipment.” --[http://www.nanowerk.com/news2/gadget/newsid=33287.php Nanowerk]
+
+===Review Machine Design December 4, 2013===
+“Pearce intends his book to be a sort of guide to creating your own open-source lab gear. The topics he covers include software rights, best practices and etiquette for using open-source hardware, open-source microcontrollers, open-source centrifuges and spectrometers, colorimeters, and even open-source laser welding. There are also some helpful hints for those who are 3D-printing their equipment for the first time.” --[http://machinedesign.com/blog/how-build-lab-equipment-open-source-hardware Machine Design]
+
+===Review on Midwest January, 2014 ===
+"Pearce's examples make it abundantly clear that the more people creating and sharing their hardware designs will only help research and technology accelerate and flourish. All things considered, the Open-Source Lab is a must read for every professional and amateur scientist. Even science educators would benefit from reading it and being able to improve their teaching laboratories for their students. And while he may not cover all the issues related to social and business aspects of open-source hardware, Pearce's writing throughout the Open-Source Lab is both inspiring and instructive as he covers all the information about the new and exciting possibilities with open-source hardware and 3-D printing." -- [http://www.midwestbookreview.com/rbw/jan_14.htm Midwest Book Review]
+
+===Amazon Review===
+5 stars -- "Thorough guide to save a ton of money for your lab" - [http://www.amazon.com/Open-Source-Lab-Hardware-Reduce-Research/product-reviews/0124104622/ Amazon Reviews]
+
+=== Imprimalia 3D ===
+Original Spanish text:
+
+"Este adalid del uso del código abierto en la investigación continúa con su infatigable labor y ahora ha recopilado una serie de herramientas que pueden ayudar a biólogos, químicos, físicos, médicos, farmacéuticos e investigadores y científicos en general en la realización de sus experimentos de laboratorio." [http://www.imprimalia3d.com/recursosimpresion3d/herramientas-laboratorio-imprimibles-3d - Imprimalia 3D]
+
+
+English translation:
+
+"This champion of the use of open source in the investigation continues his tireless work and now has compiled a series of tools that can help biologists, chemists, physicists, doctors, pharmacists and researchers and scientists in general in conducting laboratory experiments."
+
+== In the Media ==
+{|style="border:1px solid black; background-color: lightgreen; margin-left:.1em; margin-top:2px; -moz-border-radius:15px;" align="right" width="120px"
+!<big>Why Open Source Hardware is Important to Scientists - Interview with Allison Mills</big>
+|-
+|<center>{{#evt:service= youtube |id= https://youtu.be/6nX7Wtm3zoE |480x360|center}}</center>
+|-
+|}
+===Using Open Source Lab as a Textbook===
+* [http://opensource.com/education/15/3/open-source-3d-printing-course Michigan Tech course to build your own 3D printer] -  OpenSource
+*  [http://3dprint.com/54922/michigantech-3d-printing-class/ Unchained with Open Source: Michigan Tech 3D Printing Course Teaches Students to Build 3D Printers] - 3D Print
+* [http://3dprintingindustry.com/2015/04/02/michigan-techs-open-source-course-the-future-of-3d-printing-education/ Michigan Tech’s Open Source Course – The Future of 3D Printing Education]) - 3D Printing Industry
+
+===US News===
+* [http://3dprintingindustry.com/2013/10/18/printers-pearce-interview-3d-printers-peaces-dr-joshua-pearce/ An Interview with 3D Printers for Peace’s Dr. Joshua Pearce] - 3D Printing Industry
+* [http://detroit.cbslocal.com/2013/10/20/tech-tour-day-four-just-another-incredible-saturday-of-mtu-research/ Just Another Incredible Saturday Of MTU Research] - CBS Detroit
+* [http://www.mtu.edu/news/stories/2013/november/story99310.html Pearce Pens a 3D Printing Guide for Scientists on a Budget] - Michigan Tech News
+* [http://www.elsevier.com/connect/3d-printing-your-lab-equipment-its-cheaper-than-you-think 3D-printing your lab equipment—it’s cheaper than you think] - Elsevier Connect
+* [http://detroit.cbslocal.com/2013/11/18/mtu-prof-writes-3d-printing-guide-for-scientists-on-a-budget/ MTU Prof Writes 3D Printing Guide For Scientists On A Budget] - CBS Detroit
+* [http://www.sciencedaily.com/releases/2013/11/131118102245.htm DIY and Save: A Scientist's Guide to Making Your Own Lab Equipment] - Science Daily, [http://phys.org/news/2013-11-diy-scientist-lab-equipment.html Phys.org], [http://www.bio-medicine.org/biology-news-1/DIY-and-save-3A-A-scientists-guide-to-making-your-own-lab-equipment-32567-1/ Biomedicine], [http://www.technology.org/2013/11/20/diy-save-scientists-guide-making-lab-equipment/ Technology.org], [http://www.hispanicbusiness.com/2013/11/27/diy_and_save_a_scientist_s.htm Hispanic Business]
+* [http://designactivism.net/archives/867 Design-for-3D Printing as community organizing] - Design Activism
+* [http://www.3ders.org/articles/20131118-mtu-prof-writes-3d-printing-guide-to-making-your-own-low-cost-lab-equipment.html MTU Prof writes 3D printing guide to making your own low-cost lab equipment] - 3Drs, [http://www.b3dgeable.com/2013/11/18/mtu-prof-writes-3d-printing-guide-to-making-your-own-low-cost-lab-equipment/ B3D]
+* [http://www.nanowerk.com/news2/gadget/newsid=33287.php 3D printing can reduce science lab equipment costs by 90%] - Nanowerk
+* [http://www.encoretechresources.com/insights/2013/11/18/3d-printers-open-source-enablers-indeed/ 3D Printers – Open Source Enablers Indeed] - Encore
+* [http://www.geek.com/science/3d-printing-used-to-create-a-basement-laboratory-on-the-cheap-1577594/ 3D printing used to create a basement laboratory on the cheap] - Geek.com
+* [http://www.labmanager.com/?articles.view/articleNo/38353/title/How-Scientists-Can-Cut-Costs-by-Making-Their-Own-Lab-Equipment/    How Scientists Can Cut Costs by Making Their Own Lab Equipment] - Lab Manager Magazine
+* [http://www.rapidreadytech.com/2013/11/rapid-ready-roundup-microsoft-3d-builder-open-source-lab-dmg-mori-and-victorias-secret/Rapid Ready Roundup: Microsoft 3D Builder, Open Source Lab, DMG Mori, and Victoria’s Secret] - Rapid Ready Tech
+* [http://www.labonline.com.au/articles/64439-Equip-your-lab-for-less-3D-print-your-equipment Equip your lab for less - 3D print your equipment] -Labonline
+* [http://3dprintinginsider.com/a-diy-guide-for-3d-printed-lab-equipment_b11841A DIY Guide for 3D Printed Lab Equipment] - 3D Printing Insider
+* [http://www.shareable.net/blog/top-15-new-books-about-sharing-cities-and-happiness Top 15 New Books About Sharing, Cities and Happiness] - Shareable
+* [http://www.the-scientist.com/?articles.view/articleNo/38546/title/Opinion--Science-Counterculture/ Opinion: Science Counterculture - On taking DIYbio to the next level] - The Scientist (great op ed with biohack examples)
+* [http://blog.p2pfoundation.net/book-of-the-day-how-to-build-your-own-hardware-and-reduce-research-costs/2013/12/28 Book of the Day] - P2P Foundation blog
+* [http://www.kurzweilai.net/open-source-lab-how-to-build-your-own-hardware-and-reduce-research-costs Kurzweil], [http://labrigger.com/blog/2013/12/12/book-open-source-lab/ Labrigger]
+* [http://machinedesign.com/blog/how-build-lab-equipment-open-source-hardware How to build lab equipment with open-source hardware] - Machine Design
+* [http://powerelectronics.com/blog/book-covers-diy-open-source-hardware-science-projects Book Covers DIY Open-Source Hardware for Science Projects ] - Power Electronics
+* [http://diy3dprinting.blogspot.com/2014/01/3d-printing-low-cost-open-source.html 3d printing low cost open source laboratory equipment by Dr. Joshua Pearce] -DIY 3D Printing
+* [http://www.usinlife.com/index.php/component/k2/item/290-open-source-laboratory-equipment Open Source Laboratory Equipment] - Usin'Life
+* [http://www.scidev.net/global/innovation/news/3-d-printing-could-offer-savings-on-replica-lab-kit.html 3-D printing could offer savings on replica lab kit] -- Sci Dev Net, [http://www.trust.org/item/20140218104407-sbg3z/ Thomson Reuters Foundation], [http://allafrica.com/stories/201402190418.html All Africa], [http://www.theguardian.com/global-development/2014/feb/21/3d-printing-offer-developing-savings-replica-kit The Guardian], [http://aidnews.org/technology-could-create-replica-lab-kit/ Aid News]
+* [http://www.huffingtonpost.com/michel-bauwens/beyond-jeremy-rifkin-how-_b_5185948.html Beyond Jeremy Rifkin: How Will the Phase Transition to a Commons Economy Actually Occur?] - Huffington Post
+* [http://scitechconnect.elsevier.com/rewards-for-open-source-scientific-hardware-designs-in-the-build-my-lab-contest/#.U2jwjBB418E How to 3D Print Your Own Lab Equipment] - SciTech Connect
+* [http://www.linux.com/news/hardware/peripherals/772120-3d-printings-success-points-to-a-rosy-future-for-open-hardware 3D Printing's Success Points to a Rosy Future for Open Hardware] - Linux.com
+* [http://blog.f1000research.com/2014/07/18/open-science-news-18-july-2014/ Open Science News] - F1000 Research
+* [http://www.laboratoryequipment.com/articles/2014/08/printing-better-community Printing a Better Community] - Laboratory Equipment
+* [http://www.open-electronics.org/building-your-science-lab-with-open-source/ Building your Science Lab with Open Source] - Open Electronics
+* [http://www.iypf.org/a-bottom-up-global-shift.html Open-source coops as a bottom-up global shift] - International Young Professionals Foundation
+* [http://www.bikcha.com/watch/design-your-own-lab Design your own lab] - Bikcha
+* [http://www.laboratoryequipment.com/articles/2014/12/predicting-lab-future Predicting the Lab of the Future] - Laboratory Equipment
+* [http://issuu.com/washdiplomat/docs/final.paper.feb15  World of 3-D Printing Brings Medical Breakthroughs to Life] - Washington Diplomat's Magazine pages 25-28.
+* [http://3dprintingindustry.com/2015/02/19/can-open-source-really-work-scientific-research/ Can Open Source Really Work in Scientific Research?] - 3D Printing Industry, [http://internetmedicine.com/2015/02/24/can-open-source-really-work-in-scientific-research/ Internet Medicine], [http://www.bioportfolio.com/news/article/2238717/Can-Open-Source-Really-Work-in-Scientific-Research.html Bioportfolio]
+* [http://www.examiner.com/article/what-ever-you-need-chances-are-a-3d-printer-can-print-it What ever you need, chances are a 3D printer can print it] - The Examiner
+* [http://www.openhealthnews.com/story/2015-08-26/3-d-printing-could-offer-savings-replica-lab-kit 3-D Printing Could Offer Savings On Replica Lab Kit]- Open Health News
+* [http://3dprintingindustry.com/2016/02/01/prof-pearces-open-source-lab-unleashes-the-power-of-3d-printed-lab-equipment/ Prof. Pearce’s “Open-Source Lab” Unleashes the Power of 3D Printed Lab Equipment] - 3D Printing Industry
+* [http://3dprintingindustry.com/2016/02/08/ourobotics-releases-fully-open-source-renegade-bioprinter-built-for-900/ The $900 Renegade: Ourobotics Releases Fully Open Source Bioprinter] - 3D Printing and Industry
+* [http://www.nature.com/news/open-hardware-pioneers-push-for-low-cost-lab-kit-1.19518#/ ‘Open-hardware’ pioneers push for low-cost lab kit] -Nature News, [http://www.open-electronics.org/open-hardware-pioneers-push-for-low-cost-lab-kit/ Open Electronics]
+* [http://www.middlesexconsulting.com/blog/will-open-source-movement-disrupt-your-industry#.WUCGnEe1vrc Will The Open-Source Movement Disrupt Your Industry?] Middlesex Consulting
+* [http://www.nature.com/articles/s41684-018-0066-z DIY goes in vivo] - Nature News
+
+==International Media==
+
+Czech
+* [http://www.o3d.cz/3d-tisk/2013/11/profesor-mtu-je-autorem-pruvodce-3d-tiskem-pro-vedce/ Professor MTU is the author of the 3D printing guide for scientists] - O3D
+
+Ecuador
+* [http://en.wiki.floksociety.org/w/Open_Technical_Infrastructures Open Technical Infrastructures] -  Free/Libre Open Knowledge Society
+
+Europe
+* [https://scienceisshiny.wordpress.com/2016/09/11/gosh-thats-handy-open-science-hardware/ GOSH, that’s handy: open-science hardware] - Science is Shiny, [http://www.labtimes.org/epaper/LT_16_04.pdf Lab Times] 
+
+Italy
+* [http://oggiscienza.wordpress.com/2013/11/27/open-source-for-open-science-abbattere-i-costi/ Open-source for open-science: cut costs] - Oggiscienza (Science Today), [http://247.libero.it/bfocus/356374/0/open-source-for-open-science-abbattere-i-costi/  Libero 24x7]
+
+Lithuania
+* [http://mokslasplius.lt/naujienos/2013/11/24/pasidaryk-pats-ir-sutaupyk-vadovas-mokslininkams-kaip-patiems-pasigaminti-laboratorinę-įr Do it yourself and save - guide researchers to make their own laboratory equipment] -Science for  business and society: Mokslas verslui ir visuomenei
+* [http://www.technologijos.lt/n/mokslas/idomusis_mokslas/S-37270/straipsnis?name=S-37270&l=2&p=1 Open-Source Lab: a guide for researchers to make their own laboratory equipment] - Technologijos
+* [http://www.balsas.lt/naujiena/764083/kaip-patiems-pasigaminti-laboratorine-iranga How to cook their own laboratory equipment] - Balsas, [http://www.elektronika.lt/naujienos/ivykiai/42338/kaip-patiems-pasigaminti-laboratorine-iranga/ Elektronkika]
+
+
+Netherlands
+* [http://www.u-landsnyt.dk/nyhed/20-02-14/3-d-print-kan-spare-laboratorier-i-u-lande-store-b 3-D-print kan spare laboratorier i u-lande store beløb] - u-landsnyt
+
+Russia
+* [http://www.cnews.ru/news/line/index.shtml?2013/11/20/550442 Laboratory equipment with their own hands] - CNews - the largest online publication in the field of high technologies in Russia, [http://www.russianelectronics.ru/leader-r/news/51820/doc/65339/ Russian Electronics], [http://just-hiend.ru/cience/3821-laboratornoe_oborudovanie_svoimi_rukami.html Just-Hiend]
+
+Scotland
+* [http://www.studentnewspaper.org/the-culture-of-open-source-architecture-no-copyrights-no-patents/ The culture of open source: No copyrights, no patents] - The Student (University of Edinburgh)
+
+Later on open source hardware for citizen science:  Do-it-yourself Science is taking off. [https://www.economist.com/news/christmas-specials/21732703-growing-movement-seeks-make-tools-science-available-everyone-including The Economist]
+
+== Quote ==
+“What I have found with all kinds of devices that I have put out there is that people will make improvements on them for their own experiments, and when I go back to do another experiment, I can start where they left off. By sharing my work, it becomes better. It’s like having an international team of engineers constantly hammering on your project,” says Pearce. [http://www.nature.com/articles/s41684-018-0066-z Nature News] - 
+
+{{Pearce-pubs}}
+
+==References==
+<References/>
+
+[[category:MOST completed projects and publications]]
+[[Category:Science]]
+[[Category:Open source hardware]]
+[[Category:Technology]]
+[[Category:Engineering]]
+[[Category:DIY]]
+[[Category:Open source scientific hardware]]

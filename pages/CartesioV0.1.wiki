@@ -1,0 +1,95 @@
+{{Development
+|name = Cartesio V0.1
+|status = working
+|description = Printed CNC machine
+|image = tr12_190.jpg
+|license = Attribution - ShareAlike
+|author = jos
+|categories = [[:Category:Cartesio|Cartesio]] [[Category:Cartesio]], [[:Category:Cartesian-XY-head|XY-head]] [[Category:Cartesian-XY-head]]
+|cadModel = see files
+|url =[http://www.mauk.cc MaukCC]
+}}
+
+
+=Description=
+
+Latest version of [[Cartesio]]
+
+Cartesio is a printed 3D router (CNC machine), which happens to be able to print as well (in 2 & 3D).
+
+The machine is designed  to hold multiple tools at its toolhead.
+
+This way one could connect a mill and/or a 3Dprint extruder and/or....
+
+The axis are powered by NEMA23 steppers.
+
+When milling the block of wood (below on this page) I set the feedrate to 100, and the depth of the layer to 0.6mm.
+
+Travel speeds were 2400 and 660.
+
+This gave nice results.
+
+
+For up to date information, follow my [http://www.mauk.cc blog]
+
+For purchasing or more information, please contact [http://www.mauk.cc MaukCC], or one of the resellers.
+
+All parts are licensed under [http://creativecommons.org/licenses/by-sa/3.0/ Attribution - ShareAlike.]
+
+
+
+
+Rather then having one long (endless) page here, I divided the assembly instructions in to separate pages in the wiki.
+Please follow the links
+
+=Cartesio images=
+
+[[File:cartesio2.jpg]]
+
+[[File:cartesio5.jpg]]
+
+It is not exactly "Hello world" but it`s still the first milling experience for Cartesio.
+
+The G-code was made with Skeinforge41. I`m still tweaking.
+
+
+[[File:cartesio3.jpg]]
+
+Cartesio uses 3 [[Hall-Θ]] endstop sensors
+
+
+[[File:cartesio4.jpg]]
+
+Cartesio uses a CNC Arduino shield that can connect to a Uno or a Mega.
+
+It is still in prototype state, but information can be found at [http://www.mauk.cc MaukCC]
+
+=Files=
+
+Files will be added at the appropriate pages of the assembly instructions.
+
+Here [[File:CartesioSpindleV01.zip]] is the iges file for the complete V0.1 spindle edition
+
+=Parts List=
+Parts will be added at the appropriate pages of the assembly instructions.
+
+=Assembly Instructions=
+
+Assembling the Cartesio is a relative easy process.
+
+There are however a couple of things that have to be done in a certain sequence, otherwise you will be (dis)assembling again and again.
+
+If you have not bought the machined parts you will have to go through the [[Cartesio prebuild]] instructions.
+
+
+Now we will begin our journey at the [[Cartesio Base]].
+
+After that we will go to the [[Cartesio Z-axis]].
+
+Then straight to the [[Cartesio X-axis]].
+
+And finish at the [[Cartesio Y-axis]]
+
+=Setup=
+
+So now that you have setup the individual base and axis, now it is time to connect them all together.

@@ -1,0 +1,219 @@
+{{RepRapPro_Huxley_Contents/fr}}
+
+
+=Objectif=
+
+A la fin de cette étape, votre machine devrait ressembler à celà: 
+
+[[File:reprappro-huxley-y-axis-finished.jpg|500px]]
+
+=Outils=
+
+Vous aurez besoin des outils suivants:
+
+*Tournevis Philips (cruciforme)
+
+*Clé à molette
+
+*Clé hexagonale 1.5mm (Allen) pour jeu de vis M3
+
+=Etape 1: Assemblage du traineau=
+
+{| border="1" style="text-align:center;"
+|'''Pièces RP'''	
+|'''Quantité'''
+|rowspan="13"|[[File:reprappro-huxley-section-1-components.jpg|300px]]
+|-
+|[[File:reprappro-huxley-bearing-holder-fixed.png|150px]]	
+|1
+|-
+|[[File:reprappro-huxley-bearing-holder-float.png|150px]]	
+|1
+|-
+|[[File:reprappro-huxley-belt-clamp.jpg]]
+|2
+|-
+|[[File:reprappro-huxley-belt-tensioner.jpg|150px]]
+|1
+|-
+|'''Matériel'''	
+|'''Quantité'''
+|-
+|Lasercut frog	
+|1
+|-
+|Tiges lisses M6 270 mm
+|2
+|-
+|Roulements linéaires LM6UU	
+|3
+|-
+|vis M3 x 12
+|4
+|-
+|vis M3 x 25	
+|4
+|-
+|écrous M3 nylstop	
+|5
+|-
+|écrous M3	
+|4
+|}
+
+Assemblez les pièces du traineau Y comme indiqué:
+
+[[File:reprappro-huxley-section-1-assembled.jpg|300px]]
+
+Introduisez les roulements en les poussant depuis le côté.  N'essayez pas de les insérer depuis le dessus.  Il doit y avoir un intervalle et ils doivent rester bien en place.
+
+[[File:reprappro-huxley-bearings-from-the-side.jpg|300px]] [[File:reprappro-huxley-bearings-from-the-side-b.jpg|300px]]
+
+Une fois correctement inséré, le roulement linéaire soit dépasser de la même façon des deux côté des supports de roulement.
+
+
+The screws should be inserted from the top of the frog (the side without the markings). Use the 12mm M3 screws and nuts for the bearing holders and the 25mm M3 screws and nylock nuts for the Y Belt Clamps. This image is showing the bottom of the frog (the side '''with''' the markings).
+
+[[File:reprappro-huxley-section-1-assembled-b.jpg|300px]]
+
+Fit an M3 nyloc nut inside the hexagonal recess of the belt tensioner, then loosely attach this to the frog assembly using four M3 nyloc nuts.
+
+[[File:reprappro-huxley-section-1-assembled-c.jpg|300px]]
+
+
+Adjust the gap between the 270mm Y rods at both ends so they are parallel and their inner edges are 103mm apart.  Don't tighten their clamps yet. 
+
+Slide the 270mm Y rods partly out of the machine, put the sled onto them, and refit their free ends into the frame: 
+
+[[File:reprappro-huxley-section-1-sliding.jpg|300px]]
+
+Ensure the linear bearings slide freely along the smooth rods. If the bearings are a little tight, insert the smooth rod into a power drill, then spin the rod for a few seconds whilst holding a scouring pad over it. Clean the rod with a cloth, then try the bearing fit again.
+
+Slide the Y sled back and forth.  It should run completely freely.  If it doesn't, that means that the rods are not quite parallel - move their ends a little bit using the nuts either side.
+
+Gradually tighten the ends of the rods, checking for free running right from end to end all the while as you do so.
+
+=Step 2: Y motor and idler brackets=
+
+{| border="1" style="text-align:center;"
+|'''RP parts'''	
+|'''Quantity'''
+|rowspan="8"|[[File:reprappro-huxley-y-section-2-components.jpg|300px]]
+|-
+|[[File:reprappro-huxley-y-idler-cad-1.png|150px]]	
+|1
+|-
+|[[File:reprappro-huxley-y-idler-cad-2.png|150px]]
+|1
+|-
+|[[File:reprappro-huxley-y-motor-cad-1.png|150px]]	
+|1
+|-
+|[[File:reprappro-huxley-y-motor-cad-2.png|150px]]
+|1
+|-
+|'''Hardware'''	
+|'''Quantity'''
+|-
+|623 bearing	
+|1
+|-
+|M3 x 16mm screw	
+|3
+|-
+|M3 x 20mm screw	
+|1
+|-
+|M3 washer	
+|5
+|-
+|M3 nut	
+|1
+|-
+|NEMA 14 stepper motor	
+|1
+|-
+|Toothed drive pulley	
+|1
+|}
+
+The next stage is to fit the Y axis idler and motor assemblies. Each end is made up of two printed parts and some hardware. Each end is in two parts to enable printing these components without the need for support material.
+
+==Motor end==
+
+Begin by pushing one of the MXL printed pulley onto the motor shaft, taking care to note its orientation.
+
+[[File:reprappro-printed-pulleys.jpg|300px]]
+
+The bore of the pulley is D shaped to match the motor shaft. One end of the pulley bore is round to make it easier to slide it onto the motor shaft. The pulley should therefore be pushed onto the motor shaft, round end first.
+
+It should be a tight fit, and you may have to tap it into place. Use a soft hammer, or a wood block. If you place a tube against the pulley that will fit over the motor shaft, you can tap the end of the tube to place the pulley. Support the motor shaft, not the motor body, from the other end as you tap. You can secure it with a drop of superglue if you like (make sure the shaft is completely free of grease). Take care that no glue gets near the shaft's entry to the motor. 
+
+Leave a gap of about a millimetre between the pulley and the motor body, so the pulley can turn freely, and not rub against the motor body. 
+
+[[File:reprappro-huxley-pulley.jpg|300px]]
+
+Screw the motor to the Y motor bracket using the three M3x16mm screws with washers under their heads (if the screws are a little short leave out the washers).
+
+[[File:reprappro-huxley-y-motor.jpg|300px]]
+
+The Y motor goes at the back of the machine, with the motor to the left when looking from the front of the machine and the wires pointing in towards the 626 bearing slot.
+
+Fit the the Y motor bracket either side of the 626 bearing, and between the serrated washers on the top cross bar.
+
+Move the Y sled to be at the same end, and make sure that the motor is positioned so that the bearings line up with the centre of the two holes in the sled that will hold the toothed-belt clamp.
+
+The Y axis motor end will now look like this:
+
+[[File:reprappro-huxley-y-motor-fitted.jpg|300px]] [[File:reprappro-huxley-y-motor-fitted-b.jpg|300px]]
+
+Note the orientation of the stepper motor, with the wires pointing in towards the machine and the motor on the left of the bracket when looking at the machine from this end.
+
+==Idler end==
+
+
+[[File:reprappro-huxley-y-idler.jpg|300px]]
+
+
+The Y axis idler end is also constructed from two printed parts.  Screw them together with the bearing inside as shown, using the 20mm screw.
+
+Move the Y sled to the front of the machine (i.e. the opposite end to the Y motor you just fitted) and use the Y belt holes to get the idler bracket in roughly the right place.
+
+Measure the gap from one of nuts holding the motor bracket to the nut along from it that holds one of the smooth Y bar clamps.
+
+Adjust the idler bracket so that the gap between its corresponding nut and its Y-bar-clamp nut is the same.  Tighten the nuts to hold the Y idler bracket.
+
+[[File:reprappro-huxley-y-idler-fitted.jpg|300px]] [[File:reprappro-huxley-y-idler-fitted-b.jpg|300px]]
+
+=Step 3: Y axis belt=
+
+{| border="1" style="text-align:center;"
+|'''Hardware'''	
+|'''Quantity'''
+|-
+|MXL belt	
+|600mm
+|-
+|M3 set screw	
+|1
+|-
+|}
+
+For this step you just need one 600mm toothed belt. Your belt may have been supplied as a single piece used for both the Y axis and X axis assemblies, so when you cut off the excess belt you'll want to retain as much as possible of the remainder.
+
+[[File:reprappro-huxley-y-belt-fitted_2.jpg|300px]] [[File:reprappro-huxley-y-belt-fitted.jpg|300px]]
+
+Route the belt through the Y axis motor end, around the toothed drive pulley, under the bearing, along to the idler end with one twist so that the flat edge then goes under the 626 bearing, around the 623 bearing and back to the belt clamp. Feed the ends through and overlap the two ends of the belt by pulling it lightly and overlapping by about 5 or 6 teeth. Secure this overlap in the belt clamp by tightening the screws. 
+
+Line the belt up by eye.  The top should be in line with the bottom and the belt should be square where it sits under the clamps.
+
+Hand-turn the Y motor by holding the hub of the toothed drive pulley between your fingers. You will be able to feel the clicks as the motor's rotor magnets run past the ends of its stator coils.  Make sure everything on the Y axis stays in line and runs freely right from one end to the other and back.
+
+Screw an M3 set screw (also known as a 'grub' screw) into the central captive nyloc nut to act on the belt to tension it. One side of the tensioner has the two belts clamped, the other should be free to run through the clamp. The M3 set screw pushes the belt up to tension it.
+
+=Next step=
+
+[[RepRapPro Huxley x axis assembly|X axis assembly]]
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]

@@ -1,0 +1,227 @@
+== Proceso de construcción ==
+Orden cronológico descendente
+{| class="wikitable" style="width:100%"
+| '''Fecha'''
+| '''Componente'''
+| '''Foto'''
+| '''Observaciones'''
+|-
+| 27/07/2013
+|Base caliente
+| <center>[[File:Solo_Construccio_043_Mirall_Thumb.jpg|thumb|Halcon Milenario en posición.]]</center> 
+| Para tener una base super plana se colocó un espejo. Tener varios espejos sujetados con las pinzas es un buen sistema para dejar enfriar las piezas y poder despegarlas sin problemas mientras se siguen imprimiendo otras.
+|-
+| 27/07/2013
+|Eje Z
+| <center>[[File:Solo_Construccio_042_EixZAfinador_Thumb.jpg|thumb|Afinador altura eje Z.]]</center> 
+| Se incorporó la pieza para controlar mejor el homing del eje Z. Con el tornillo és mas fàcil alinear a ras el cabezal del extrusor.
+|-
+| 18/07/2013
+|Electrónica
+| <center>[[File:Solo_Construccio_041_ElectronicaEnsamblada.jpg|thumb|Electrónica colocada.]]</center> 
+| Una vez impresas las piezas de sujeción, la electrónica quedó colocada de forma defintiva.
+|-
+| 16/07/2013
+|Pruebas y calibración
+| <center>[[File:Solo_Construccio_040_EquipTreball.jpg|thumb|Equipo de trabajo.]]</center> 
+| Por fin llegó el dia de ponerla en funcionamiento y realizar las pruebas.
+|-
+| 13/07/2013
+| Extrusión automática
+| <center>[[File:Solo_Construccio_039_ExtrusioAutomatica.jpg|thumb|Primera extrusión mediante el Pronterface.]]</center> 
+| Se repite la operación anterior pero con el cuerpo encajado y utilizando el software Pronterface.
+|-
+| 13/07/2013
+| Extrusión manual
+| <center>[[File:Solo_Construccio_038_ExtrusioManual.jpg|thumb|Primera extrusión de filamento.]]</center> 
+| Calentado el Buddha's, el ABS fluyó corectamente impulsado con la mano.
+|-
+| 12/07/2013
+| Extrusor
+| <center>[[File:Solo_Construccio_037_ExtrusorTraccio.jpg|thumb|El extrusor traccionó correctamente.]]</center> 
+| Tras unos ajustes del sistema de tracción, no se registraron problemas.
+|-
+| 06/07/2013
+| Extrusor tracción
+| <center>[[File:Solo_Construccio_036_ExtrusorCos.jpg|thumb|Cuerpo del extrusor]]</center> 
+| Todo encajado a la perfección.
+|-
+| 04/07/2013
+| Base caliente en funcionamiento
+| <center>[[File:Solo_Construccio_035_BaseCalentaEnfuncionament.jpg|thumb|Base caliente en acción]]</center> 
+| La Base caliente llegó hasta los 90º. Se debe descubrir porqué no alcanza los 110. Será porqué no hay agujero para el termistor?
+|-
+| 04/07/2013
+| Base caliente termistor
+| <center>[[File:Solo_Construccio_034_BaseCalentaTermistor.jpg|thumb|Termistor de la Base caliente]]</center> 
+| De modo provisional, el termistor está conectado y se sujetará mediante cinta Kapton.
+|-
+| 04/07/2013
+| Base caliente conectada
+| <center>[[File:Solo_Construccio_033_BaseCalentaConnexio.jpg|thumb|Base caliente debidamente cableada.]]</center> 
+| Soldada y cableada. Faltan la resistencia y el led ya que deben ser SMT y no dispongo de ellos.
+|-
+| 28/06/2013
+| Base caliente presentada
+| <center>[[File:Solo_Construccio_032_BaseCalenta.jpg|thumb|Base caliente sobre eje Y]]</center> 
+| Sin problemas para la primera acción con la base caliente.
+|-
+| 27/06/2013
+| CNC final carrera Z
+| <center>[[File:Solo_Construccio_031_CNCFinalCarreraZ.jpg|thumb|Final de carrera Z]]</center> 
+| Final de carrera en posición temporal a la espera de la ubicación del Buda's.
+|-
+| 27/06/2013
+| CNC final carrera X
+| <center>[[File:Solo_Construccio_030_CNCFinalCarreraX.jpg|thumb|Final de carrera X]]</center> 
+| Final de carrera pequeño para tener mas espacio.
+|-
+| 27/06/2013
+| CNC final carrera Y
+| <center>[[File:Solo_Construccio_029_CNCFinalCarreraY.jpg|thumb|Final de carrera Y]]</center> 
+| Final de carrera un poco grandes y por eso tiene una posición particular.
+|-
+| 24/06/2013
+| Eje Z completado
+| <center>[[File:Solo_Construccio_028_EixZCompletat.jpg|thumb|Eje Z, completado. Queda ascendida a 'Padawan']]</center> 
+| Todos los ejes montados y tocando la 'Marcha Imperial' en 3D.
+|-
+| 24/06/2013
+| Tubitos en ejes motores
+| <center>[[File:Solo_Construccio_027_EixZMotorsTubs.jpg|thumb|Eje Z, ejes con tubitos.]]</center> 
+| Acoplado un tubito de 3mm cortado y pegado para ajustarlo.
+|-
+| 22/06/2013
+| Eje Y completado
+| <center>[[File:Solo_Construccio_026_EixYCorretja.jpg|thumb|Eje Y, completado. Detalle polea y correa.]]</center> 
+| Cuidar mucho la alineación de polea, guías y belt-camps.
+|-
+| 22/06/2013
+| Base montada en eje Y
+| <center>[[File:Solo_Construccio_025_EixYBaseMuntada.jpg|thumb|Eje Y, con la base encajada.]]</center> 
+| La base fué encajada a los cojinetes.
+|-
+| 22/06/2013
+| Base con soportes
+| <center>[[File:Solo_Construccio_024_EixYBaseAmbSuports.jpg|thumb|Eje Y, base con soportes.]]</center> 
+| Los soportes encajaron a la perfección.
+|-
+| 21/06/2013
+| Varillas y cojinetes eje Y
+| <center>[[File:Solo_Construccio_023_EixYVaretes.jpg|thumb|Eje Y, varillas y cojinetes.]]</center> 
+| Las varillas, debidamente centrada con sus respectivos cojinetes lineales.
+|-
+| 21/06/2013
+| Base de madera
+| <center>[[File:Solo_Construccio_022_EixYBase.jpg|thumb|Eje Y, base de madera.]]</center> 
+| La base de madera se ha agujereado siguiendo la plantilla.
+|-
+| 21/06/2013
+| Carrete eje X
+| <center>[[File:Solo_Construccio_021_Carret.jpg|thumb|Eje X, carrete completado.]]</center> 
+| El carrete del eje X se ha completado tocando la Marcha Imperial.
+|-
+| 21/06/2013
+| Ejes de motores
+| <center>[[File:Solo_Construccio_020_MotorsEixosAplanats.jpg|thumb|Preparativos, motores con los ejes aplanados.]]</center> 
+| Los ejes de los 3 motores (eje x, y y extrusor) se han aplanado para un mejor giro de las poleas.
+|-
+| 21/06/2013
+| Finales de carrera
+| <center>[[File:Solo_Construccio_019_FinalsCarrera.jpg|thumb|Electrónica, finales de carrera.]]</center> 
+| Los finales de carrera son mas grandes y estan conectados con fasters.
+|-
+| 19/06/2013
+| Marcha imperial!
+| <center>[[File:Solo_Construccio_018_MotorsMarxaImperial.jpg‎|thumb|Electrónica, tocando la Marcha Imperial.]]</center> 
+| Ha sonado a la perfeción. Que buena sensación de pensar que las soldaduras estan correctamente hechas. Gran sinfonía la Marcha Imperial!
+|-
+| 19/06/2013
+| Ajuste de corriente de los pololus
+| <center>[[File:Solo_Construccio_017_PololusAjustAmperatge.jpg‎|thumb|Electrónica, ajuste del amperaje de los pololus.]]</center> 
+| Mediante un polímetro en serie, se han ajustado la corriente de los pololus: eje X e Y a 200 mA, eje Z y extrusor a 400 mA.
+|-
+| 19/06/2013
+| Conexiónes de los motores
+| <center>[[File:Solo_Construccio_016_MotorsConnexio.jpg‎|thumb|Electrónica, conexiones de los motores.]]</center> 
+| Se han soldado las conexiones de quatro pines hembras a los cables de los motores. Han sido comprobados mediante un led que se ilumina por la corriente inducida por el giro del eje.
+|-
+| 14/06/2013
+| Pronterface
+| <center>[[File:Solo_Construccio_015_Pronterface.jpg‎|thumb|Electrónica, pronterface Windows.]]</center> 
+| El Pronterface se ha conectado a la electrónica y se ha cargado un cubo de prueba.
+
+|-
+| 14/06/2013
+| Arduino y RAMPS funcionando
+| <center>[[File:Solo_Construccio_014_RAMPS.jpg‎|thumb|Electrónica, RAMPS on-line.]]</center> 
+| Cargado el 'Sprinter Super Estable' con la versión 0022 del Arduino, la dupla funciona!
+|-
+| 14/06/2013
+| Pololus soldados
+| <center>[[File:Solo_Construccio_013_Pololus.jpg‎|thumb|Electrónica, pololus.]]</center> 
+| Es la primera vez que sueldo alguna cosa y sin embargo he soldado los cuatro pololus (las tiras de pines). Antes y como preparación, había buscado algunos manuales por Internet. Parece que ha ido bastante bien, tienen buen aspecto la mayoria de soldaduras. Esperemos a las pruebas de los motores!
+|-
+| 12/06/2013
+| Chasis completado
+| <center>[[File:Solo_Construccio_012_XassisCompletat.jpg‎|thumb|Chasis básico, completado. Queda ascendida a 'Aspirante de Padawan']]</center> 
+| Problemas: al alinear las barras verticales del eje Z no cuadraban los soportes de los motores con los rodamientos del carro. Estos estaban a menor distancia que las bearing-guides. Para resolverlo tuve que estrechar el chasis. No acabo de entender lo que passó, quizás las varillas lisas del carro estan demasiado entradas en el x-end-motor y en el x-end-idler.
+Atencion: repasar bien los extremos de la varillas lisas con una lima ya que me ha saltado alguna bolitat de un rodamiento.
+|-
+| 10/06/2013
+| Superior del chasis
+| <center>[[File:Solo_Construccio_011_XassisAmbSuperior.jpg‎|thumb|Chasis básico, incorporación del superior]]</center> 
+| Atención: es el momento de apretar todas las tuercas. Debe tenerse en cuenta la alineación de cada sección ya que si no el chasis cojeará o los soportes de los motores no estaran correctamente alineados. Sin problemas pero con atención.
+|-
+| 10/06/2013
+| Posterior del chasis con varilla inferior
+| <center>[[File:Solo_Construccio_010_XassisAmbPosteriorInferior.jpg‎|thumb|Chasis básico, incorporación del posterior inferior]]</center> 
+| Muy fácil.
+|-
+| 10/06/2013
+| Posterior del chasis con varilla superior
+| <center>[[File:Solo_Construccio_009_XassisAmbPosteriorSuperior.jpg‎|thumb|Chasis básico, incorporación del posterior superior]]</center> 
+| Ninguna complicación.
+|-
+| 10/06/2013
+| Posterior del chasis
+| <center>[[File:Solo_Construccio_008_Posterior.jpg‎|thumb|Chasis básico, posterior]]</center> 
+| Fácil. No debemos olvidarnos ninguna arandela!
+|-
+| 10/06/2013
+| Chasis con el frontal
+| <center>[[File:Solo_Construccio_007_XassisAmbFrontal.jpg‎|thumb|Chasis básico, incorporación del frontal]]</center> 
+| Imagen completa del chasis con la incorporación del frontal.
+|-
+| 10/06/2013
+| Frontal del chasis
+| <center>[[File:Solo_Construccio_006_Frontal.jpg‎|thumb|Chasis básico, frontal]]</center> 
+| Fácil. La polea tiene que fijarse al eje mediante un tornillo allen y es muy pequeño, seguramente una llave número 1.
+|-
+| 09/06/2013
+| Añadir cojinetes lineales al carro
+| <center>[[File:Solo_Construccio_005_CarretCoixinets.jpg‎|thumb|Montaje eje X, cojinetes]]</center> 
+| Muy senzillo y sin incidencias.
+|-
+| 09/06/2013
+| Montaje del carro
+| <center>[[File:Solo_Construccio_004_Carret.jpg‎|thumb|Montaje eje X, carro]]</center> 
+| Atención: la introducción de las barras lisas en los extremos es una tarea realmente complicada, ya que debe realitzarse mucha fuerza y las piezas de los extremos son relativamente delicadas. Sufrí bastante!
+|-
+| 08/06/2013
+| Preparando guias de correas
+| <center>[[File:Solo_Construccio_003_Politges.jpg‎|thumb|Preparativos, guías y rodamientos]]</center> 
+| Incidencia: los cojinetes costaron mucho de insertar en las guias. Al final, forzando con cuidado encajaron pero al utilizar la acetona para soldar las dos partes de la guia, solo con poner unas gotas se rompio la guía interna por la fuerza de estampación del cojinete. Da la sensación que no causarà efecto en las correas, pero debe tenerse en cuenta.
+|-
+| 08/06/2013
+| Incrustado de tuercas
+| <center>[[File:Solo_Construccio_002_FemellesEncastades.jpg‎|thumb|Preparativos, incrustado tuercas]]</center> 
+| Método de trabajo: las tuercas se han incrustado utilizado el método de tuerca-arandela-tornillo haciendo girar el tornillo hasta quedar la tuerca en su posición correcta. Se tiene que ser delicado para no estropear la forma del encaje.
+|-
+| 07/06/2013
+| Triángulo lateral
+| <center>[[File:Solo_Construccio_001_TriangleLateral.jpg‎|thumb|Chasis bàsico, triángulo lateral]]</center> 
+| Primera pieza construida. Sin incidentes.
+|}
+
+[[Category:Clone wars]]

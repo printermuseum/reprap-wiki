@@ -1,0 +1,67 @@
+{{Development
+|description = Duex4, 4 channel expansion for the [[Duet]] electronics
+|status = working
+|license = CERN OHL
+|author = T3P3
+|reprap = Duet
+|cadModel = https://github.com/T3P3/Duet
+|categories = {{tag|Electronics}}, {{tag|Electronics development}}, {{tag|surface-mount electronics}}
+|image = Duex4v2a_32bit_Electronics_for_3dprinters.jpg
+|url = https://www.think3dprint3d.com/Duex4-Duet-Expansion-Board
+}}
+
+The Duex4 was developed by Tony from [http://www.think3dprint3d.com/ Think3dPrint3d] in conjunction with [http://www.reprappro.com RepRapPro]. It adds a further 4 stepper, heater and endstop channels to the [[Duet]] 32 bit electronics allowing for a total of 9 stepper channels and 7 heater channels.
+
+==Overview==
+
+The Duex4 has 2 versions, the original version as described in this [http://blog.think3dprint3d.com/2013/12/Duet-Arduino-Due-compatible-3DPrinter-controller.html blog post], and the version 2a as [http://blog.think3dprint3d.com/2015/04/duex4-v02a-minor-updates.html described here.]. The main difference between the original version and the version 2a is the addition of analog ground to reduce the noise on the thermistor readings.
+
+==Open hardware==
+
+The Duex4 hardware design is licensed under the [http://www.ohwr.org/documents/294 CERN OHW License 1.2]: the design is free to be distributed and modified within the terms of this license. All the design files are available on [https://github.com/T3P3/Duet Github]. The Duet was completely designed using the Open Source software package [http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite KiCAD] so hacking and building on this design is accessible to all.<br>
+
+==Duex4 v2a==
+
+
+=== Wiring ===
+[[File:Duet 0.8.5 Duex4 wiring 0.2.svg|480px]]
+
+This is the same file as on the [[Duet page]]
+
+=== Pinouts ===
+
+The pinouts are on the back of the board, a KiCAD export shows the back below for reference (this is the view from the bottom of the board, so is mirrored):
+
+[[File:Duetx4_2a_back_silkscreen.png|601px]]
+
+Note that the board is labelled with E1 to E4 which applies to the Duet 0.6 with only 1 extruder on the main board (E0). When used with the Duet 0.8.5, which has two extruders on the main board (E0 and E1) the Duex4 provides E2,E3, D4 and E5. To maintain backward compatibility E5 is now in the slot labelled E1.
+
+The detailed information on the pinouts is available on the [[Duet pinout]] page
+
+=== Dimensions ===
+Size 123 x 77.4mm, hole spacing 115 (input), 116.9 (output) x 61.23mm 
+The 50way input header is directly in line with the 50way expansion header on the [[Duet]].
+
+The export from KiCAD shows the board and hole dimensions:
+
+[[File:Duetx4_2a_dims.png|420px|Duetx4 Board Dimensions]]
+
+=== Analog Jumper ===
+
+The Duex4 2a has a jumper that allows the source of analog ground to be selected:
+
+[[File:DX4-02a-VSSA-01.jpg|320px|Duetx4 to Duet 0.6 flylead]]
+[[File:DX4-02a-VSSA-02.jpg|240px|Duetx4 end of flylead]]
+[[File:DX4-02a-VSSA-03.jpg|240px|Duet 0.6 end of flylead]]
+
+The pictures here shows a flylead connected which is required for Duet 0.6, for Duet 0.8.5 a simple jumper is all that is required.
+
+== Duex4 original ==
+
+=== Wiring and Pinouts ===
+
+Other than no VSSA jumper being present, the wiring is the same as the Duex4 v2a.
+
+=== Dimensions ===
+
+Same as 0.2a

@@ -1,0 +1,57 @@
+<br>
+
+== Introduction ==
+This tutorial will guide you through tuning your retraction settings with Slic3r.<br>  Other tutorials and videos for Slic3r can be found [http://reprap.org/wiki/Slic3r_Tutorials here].<br><br>
+Retraction is used in 3D printing to stop the flow of melted filament when the nozzle must be moved between islands, and a string or ooze is not wanted.<br>
+<br>
+Retraction also has the benefit of preserving the nozzle pressure - when the un-retract happens the pressure is restored to near the previous level.  
+If a part has many frequent non-printing moves - then pressure is lost if retraction is not used.
+<br><br>
+Tuning Retraction Distance, Speed, and Acceleration is an iterative process.  <br>
+Bowden extruders use between 2mm and 7mm for retraction length.  Longer bowden tubes require more retraction length to take up the slack.  Non-bowden extruders can use less retraction length.<br>
+<br>
+
+==Basic Retraction Tuning - Distance==
+*Use two small, single walled objects a considerable distance apart, for instance two small single-wall rectangles or cylinders. <br>
+*In Printer Settings, General - make sure "Use Firmware Retraction" is off for this.<br>
+*Start with a small retraction length (in proportion to how long your bowden tube is), if in doubt start at 2mm.<br>
+<br>
+1) Set your retraction length in Printer Settings, Extruder 1.<br>
+2) Slice.<br>
+3) Print until you see how much stringing is happening, and then stop it.<br>
+4) Increase retraction distance by .5 to 1mm, slice and repeat, until stringing just stops.  <br>
+Back it off if you went too far.  If you retract too much then the beginning of the next extrusion can start cold (it will appear starved).<br>
+<br>
+
+==Basic Retraction Tuning - Speed==
+Keep that same retraction distance:<br>
+1) Increase the retraction speed in Printer Settings, Extruder 1.<br>
+2) Slice<br>
+3) Print until you can tell how well your extruder is handling the faster retraction speed.  You will tell this by ear.  If it is too fast then the stepper will start to sound odd (it will be going into mid-band resonance), back the speed off a bit from the danger zone (you don't want it to miss steps).<br>
+<br>
+After finding the best fast speed, test slightly shorter retraction distance now - faster retraction is better retraction because less ooze blob is created while the retraction is happening (and the nozzle is stationary).<br>
+<br>
+Some folks will warn you about chewed up filament if the retraction speeds are too high.  Keep that in mind and watch for it.  If you have that problem then it's advisable to get an extruder gear that is not so sharp that it shreds the filament... that's not the best design.  Or slow the retraction speed down a bit.<br>
+<br>
+==Advanced Retraction Tuning - Acceleration==
+After you have done the above tuning, using the last gcode with the perfected retraction length and speed:<br>
+1a) Increase the extruder acceleration parameter in your firmware, compile and upload to your controller, or<br>
+1b) If you do not have Repetier firmware you can insert an [http://reprap.org/wiki/G-code M204 command] in your gcode to set the retraction acceleration like this:
+<pre>M204 R500 ; Set retraction acceleration to 500mm/s^2</pre>
+2) Test again.<br>
+3) Pay close attention to the extruder motor.  When acceleration is increased you may hear a more abrupt sound when retraction and unretract starts.  This is desirable for quicker retract/unretract, but too much acceleration can cause missed steps.<br>
+<br>
+
+==Advanced Retraction Tuning - Extra Length on Restart==
+When filament is pushed through the extruder - the teeth on the extruder gear deform the filament (some worse than others).  <br>
+So when the filament is retracted and unretracted, the filament may not be quite as far advanced as it had been, leading to a very slight loss of pressure.  <br>
+This will show as a starved/under extruded segment where the next segment started and the unretract happened.  If there are a lot of retracts in a row then there will be greater loss of pressure.<br>
+*The answer to this is to enter a very small amount in Printer Settings, Extruder 1, Extra Length on Restart.  Only enter this if you need to, and start with a small amount, perhaps .1mm or less.<br>
+*If too much Extra Length is used, then the nozzle will become more and more pressurized with each retract/unretract sequence, leading to over extrusion.<br>
+<br>
+==To Do==
+*Add information about calibration objects, or links to objects?  The issue with this is different extruders would require different width walls for the single wall objects.<br>
+*Examples of setting extruder acceleration in firmware
+==Updates to this page==
+You are welcome to improve this page.  If you do not wish to do so yourself, you can post your comments and suggestions to  [http://forums.reprap.org/read.php?263,615744 this thread].
+[[Category:Tutorials]]

@@ -1,0 +1,445 @@
+<div class="LanguageLinks">
+<table width="100%" style="clear: both; border-collapse: collapse; padding: 0; margin: 0; font-size: 85%;">
+<tr valign="top" style="background: #ffffff">
+<!--td style="width: 25px; padding-left: 0.5em;"></td>
+<td style="width: 10px; white-space: nowrap; padding: 4px 1em 0 0.5em; border-right: 1px solid #ffffff;">'''Languages:'''&nbsp;</td--><td style="padding: 1px 1em 0; background: #ffffff;">
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}|{{#language:es}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/en|{{#language:en}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/fr|{{#language:fr}}]]&nbsp;&bull;&nbsp;
+</td></tr></table></div>
+
+{{RepRapNavigation_ES|name=LabRap}}
+
+{{DesarrolloMultiple
+|name = LabRap 1.0
+|status = Funcionando
+|image = LabRap_1.0_Perspective.jpg
+|description = LabRap 1.0, Construido por RepRap Chile <br>Inspirado en [[P3Steel]].
+|license = [[GPLv2]]
+|author1 = Labotecno
+|author2 = Hanlest
+|author3 = Ricardo Pinto
+|Contributors = RepRap Chile
+|reprap = P3Steel
+|categories = {{tag | Prusa i3 Derivate}}, <br> {{tag | Cartesian-XZ-head}}
+|cadModel = [[File:LapRap_Plano_corte.zip]]
+|url = 
+}}
+
+== Introduction ==
+
+Diseñado y construido por el grupo 'Reprap Chile',
+
+[[File:LabRapIntro.jpg|1000px]]
+
+=== Armado del prototipo  ===
+
+[[File:Prototipo_(25).jpg|500px]]
+[[File:LapRap_Piezas_Cortadas.jpeg|500px]]
+
+[[File:Prototipo_(1).jpg|100px]]
+[[File:Prototipo_(2).jpg|100px]]
+[[File:Prototipo_(3).jpg|56px]]
+[[File:Prototipo_(4).jpg|133px]]
+[[File:Prototipo_(5).jpg|42px]]
+[[File:Prototipo_(6).jpg|42px]]
+[[File:Prototipo_(7).jpg|42px]]
+[[File:Prototipo_(8).jpg|133px]]
+[[File:Prototipo_(9).jpg|133px]]
+[[File:Prototipo_(10).jpg|133px]]
+[[File:Prototipo_(12).jpg|42px]]
+
+[[File:Prototipo_(13).jpg|133px]]
+[[File:Prototipo_(17).jpg|133px]]
+[[File:Prototipo_(18).jpg|133px]]
+[[File:Prototipo_(19).jpg|133px]]
+[[File:Prototipo_(21).jpg|32px]]
+[[File:Prototipo_(22).jpg|133px]]
+[[File:Prototipo_(23).jpg|133px]]
+[[File:Prototipo_(24).jpg|133px]]
+
+== Mejoras incluidas ==
+
+*Se unieron en una sola pieza los soportes superiores de las barras lisas del eje Z
+[[File:Modificacion_soporte_superior.jpg|500px]]
+
+*Se cambiaron las barras roscadas por husillos para mejorar la calidad de impresión en el eje Z
+[[File:Modificacion_husillo.jpg|500px]]
+
+*Se modifica el brazo que sujeta el filamento para soportar rollos de 200mm de diametro y 100mm de ancho.
+*Se modifica el marco para permitir el uso de un solo rollo de filamento o dos según las necesidades.
+*Se agregan dos pequeñas piezas para el carro del extrusor que permite elegir entre un extrusor simple o uno doble.
+*Se extendió unos milímetros el soporte del motor del eje Y para evitar que este tope con la tuerca de anclaje.
+*Se agrego un tensor de correa para el eje Y.
+*Se agregan perforaciones para montar la electrónica vertical y horizontalmente.
+*Se deja el espacio disponible para luego montar la carcasa de acrílico.
+[[File:Modificacion_carcasa_acrilico.jpg|500px]]
+
+
+== Proteínas ==
+La impresora LabRap no requiere piezas impresas, excepto si se utiliza un extrusor directo MK8.
+
+[http://www.thingiverse.com/thing:835475 Adaptador para extrusor directo]
+
+{| class="wikitable sortable" border="1"
+| Descripción
+| Ruta
+| Imagen
+|-
+| Adaptador para extrusor directo|| http://www.thingiverse.com/thing:835475 || [[File:Mk8_mount_preview_featured.jpg|100px]]
+|}
+
+== Vitaminas ==
+
+{| class="wikitable sortable" border="1"
+| Partes
+| Cantidad
+| Descripción
+| Imagen
+|-
+| Tornillos allen M3x12|| 90 || Permite unir las piezas de aluminio || [[File:M3x10inox-500x500.jpg|100px]] [[File:Tornillos-Din-7380-inox-500x500.jpg|100px]]
+|-
+| Tuercas allen M3|| 100 || Permite unir las piezas de aluminio || [[File:Tuerca_cuadrada.jpg|100px]] [[File:Tuerca exagonal.jpeg|100px]]
+|-
+| Tornillos allen M3x8|| 12 || Permite montar los motores || [[File:M3x10inox-500x500.jpg|100px]] [[File:Tornillos-Din-7380-inox-500x500.jpg|100px]]
+|-
+| Tornillos allen M3x25|| 3 || Permite unir las piezas de aluminio || [[File:M3x10inox-500x500.jpg|100px]] [[File:Tornillos-Din-7380-inox-500x500.jpg|100px]]
+|-
+| Tornillos allen M3x20|| 14 || Permite unir las piezas de aluminio || [[File:M3x10inox-500x500.jpg|100px]] [[File:Tornillos-Din-7380-inox-500x500.jpg|100px]]
+|-
+| Tornillos allen M8x25|| 2 || Permite montar los rodamientos || [[File:M3x10inox-500x500.jpg|100px]] [[File:Tornillos-Din-7380-inox-500x500.jpg|100px]]
+|-
+| Tuercas allen M8|| 2 || Permite montar los rodamientos || [[File:Tuerca_cuadrada.jpg|100px]] [[File:Tuerca exagonal.jpeg|100px]]
+|-
+| Tornillos allen M4x8|| 3 || Permite montar la fuente de poder || [[File:M3x10inox-500x500.jpg|100px]] [[File:Tornillos-Din-7380-inox-500x500.jpg|100px]]
+|-
+| Arandelas M8x24|| 7 || Permite montar los rodamientos || [[File:3036-74.jpg|100px]]
+|-
+| Tubo termorectráctil negro de Ø 2.5 x 500mm || 2|| Para proteger las uniones de cables || [[File:Tubo_termoretráctil.png|100px]]
+|-
+| Brida negra 100 x 2.5 mm || 10|| Para sujetar los rodamientos lineales || [[File:Brida_Negra.png|100px]]
+|-
+| Eslabón cadeneta recogecables Igus (opcional) || 52|| para proteger y guiar los cables del eje X y el eje Y || [[File:Eslabón_cadeneta_recogecables_Igus.png|100px]]
+|-
+| Cristal 220x220x3mm || 1 || Para imprimir sobre él y no sobre la cama caliente || [[File:C05I070083.png|100px]]
+|-
+| Binder Clip Negro (35x10mm) || 4 || Para sujetar el cristal a la cama caliente || [[File:Binder_Clip_Negro_(35x10mm).png|100px]]
+|}
+
+
+=== Herramientas ===
+
+{| class="wikitable sortable" border="1"
+|-
+| Nombre
+| Cantidad
+| Descripción
+| Imagen
+|-
+| LLave Allen larga Ø 2 mm || 1 || - || [[File:Llave Allen 2mm.png|100px|]]
+|-
+| LLave Allen larga Ø 2.5 mm || 1 || - || [[File:Llave Allen 2,5mm.png|100px|]]
+|-
+| Destornillador cerámico trimmer || 1 || Destornillador cerámico trimmer para el ajuste de la corriente de los pololus. || [[File:Destornillador trimmer.PNG|100px|]]
+|-
+| Aguja acupuntura 0.32 x 100mm || 2 || Necesaria para el mantenimiento del hotend, previene atascos del mismo. || [[File:Aguja acupuntura.png|100px|]]
+|-
+| Llave fija impresa 10 (M6) - 13 (M8) - 17 (M10) || 1 || LLave fija impresa para el montaje de tuercas M6, M8 y M10. || [[File:Llave fija impresa.png|100px|]]
+|-
+| Soldador y estaño || 1 || Para soldar los cables de motores y endstop || [[File:Soldador_y_estaño.png|100px|]]
+|-
+| Lima de metal || 1 || Para aplanar el eje de los motores X e Y || [[File:Lima_metal.png|100px|]]
+|-
+| Mordaza || 1 || Para aplanar el eje de los motores X e Y || [[File:Mordaza.png|100px|]]
+|-
+| Tijeras || 1 || - || [[File:Tijeras.png|100px|]]
+|}
+
+== Electronica ==
+
+{| class="wikitable sortable" border="1"
+| Partes
+| Cantidad
+| Precio unitario
+| Precio total
+| Imagen
+|-
+| [http://reprap.org/wiki/Arduino_Mega Placa Arduino Mega 2560 (o compatible)]|| 1|| -|| - || [[File:Arduino_mega.jpg|100px]]
+|-
+| [http://reprap.org/wiki/RAMPS_1.4/es Placa RAMPS 1.4]|| 1|| -|| - || [[File:RAMPS1-3_fin.JPG|100px]]
+|-
+| [http://reprap.org/wiki/Pololu_stepper_driver_board Controladores motores paso a paso (Pololu).]|| 4|| -|| - || [[File:0J4575.1200.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Mechanical_Endstop Final de carrera(EndStop)]|| 3|| -|| - || [[File:EndStopMecanico.jpeg|100px]]
+|-
+| Cable USB tipo B de 1.8 metros || 1|| -|| - || [[File:Cable_USB_tipo_B_1,8_metros.png|100px]]
+|-
+| Cable motor Nema 17 || 4|| -|| - || [[File:Cable_motor_Nema_17.png|100px]]
+|-
+| Cable final de carrera 40 cm || 2|| -|| - || [[File:Cable_para_final_de_carrera.png|100px]]
+|-
+| Cable final de carrera 85 cm || 1|| -|| - || [[File:Cable_para_final_de_carrera.png|100px]]
+|-
+| Ventilador de 50 x 50 mm || 1|| -|| - || [[File:Ventilador_50x50mm.png|100px]]
+|-
+| [http://reprap.org/wiki/RepRapDiscount_Smart_Controller Pantalla de control LCD] || 1|| -|| - || [[File:SmartAdapter.JPG|100px]]
+|-
+| [http://reprap.org/wiki/PCB_Heatbed Cama caliente 200x200 (HeatBed)]|| 1|| -|| - || [[File:PCB_HEATBED.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Thermistor Termistores 100K (1xHeatBed 1xHotEnd)]|| 2|| -|| - || [[File:Cache-R4840127-01.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Power_Supply Fuente de poder (12v 20-30A)]|| 1|| -|| - || [[File:Oem_type_psu.jpg|100px]]
+|}
+
+== Partes mecanicas  ==
+
+{| class="wikitable sortable" border="1"
+| Partes
+| Cantidad
+| Precio unitario
+| Precio total
+| Imagen
+|-
+| [http://reprap.org/wiki/Linear_bearing Rodamientos lineales LM8UU] || 11|| -|| - || [[File:LM8UU.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Ball_bearing Rodamientos axiales 608zz] || 2|| -|| - || [[File:608zz.JPG|100px]]
+|-
+| [http://reprap.org/wiki/Choosing_Belts_and_Pulleys Poleas GT2] || 2|| -|| - || [[File:Polea-gt2.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Choosing_Belts_and_Pulleys Correa GT2, 6mm] || 2mt|| -|| - || [[File:Correa-gt2.jpg|100px]]
+|-
+| [http://reprap.org/wiki/Coupling Acople flexible 5mm a 8mm]|| 2|| -|| - || [[File:Acople_flexible_5mm_a_8mm.jpg|100px]]
+|-
+| [http://reprap.org/wiki/NEMA_17_Stepper_motor Motores paso a paso NEMA 17]|| 5|| -|| - || [[File:RepRap-NEMA-17.jpg|100px]]
+|-
+| Husillos THSL-300-8D || 2|| -|| - || [[File:Modificacion_husillo.jpg|100px]]
+|}
+
+== Barras lisas ==
+
+Son necesarias 6 Varillas de acero de 8mm de los siguientes tamaños:
+
+*2x Ø8x395 mm para el eje X.
+*2x Ø8x341 mm para el eje Y.
+*2x Ø8x320 mm para el eje Z.
+
+== plano de corte laser  ==
+
+*58 piezas cortadas en aluminio de 3mm de espesor.
+
+[[File:LapRap_Plano_corte_Final_Model.jpg|300px|center]]
+
+Archivo DWG con el plano de las piezas a cortar.
+
+[[File:LapRap_Plano_corte.zip]]  LapRap_Plano_corte Autocad 2010-2013
+
+
+== Carcasa acrílica  ==
+
+*piezas para corte en acrílico transparente de 3mm de espesor.
+
+[[File:LabRap_CarcasaAcrilicaRender1.jpeg|200px]]
+[[File:LabRap_CarcasaAcrilicaRender2.jpeg|200px]]
+[[File:LabRap CarcasaAcrilica.jpeg|500px]]
+
+Archivo DWG con el plano de las piezas a cortar.
+
+[[File:LabRap_20x20_Carcasa_acrilica_3mm.zip]]  LapRap_Plano_carcasa_acrilica
+
+== Marlin Firmware ==
+
+[[File:Marlin_Logo.png|300px|center]]
+[http://reprap.org/wiki/Marlin RepRap Marlin] 
+
+Firmware con los parámetros probados.
+[[File:LabRap_v1.0-200mm-Marlin-Release.zip]]
+
+== Extrusor ==
+
+El modelo LabRap esta diseñado para el uso de un extrusor bowden MK8 y un [http://e3d-online.com/E3D-v6 hotend E3D V6]
+
+[[File:MK8_V6_Bowden.JPG|200px]]
+[[File:E3d_v6_hotend_versions.png|200px]]
+
+Tambien es posible utilizar un extrusor MK8 directo con el adaptador correspondiente
+[http://www.thingiverse.com/thing:835475 Descargar adaptador]
+[[File:Mk8_Extruder_mount_for_Prusa_i3_Rework.zip Mirror]]
+
+[[File:MK8_extruder.jpg|200px]]
+[[File:Adaptador_MK8.JPG|200px]]
+[[File:Adaptador MK8 2.JPG|200px]]
+[[File:Adaptador_MK8_3.JPG|200px]]
+
+Otro modelo de adaptador es el siguiente
+[http://www.thingiverse.com/thing:723656 Descargar adaptador alternativo Sintron]
+
+[[File:Sintron_RepRap_MK8.jpeg|200px]]
+
+[https://www.youmagine.com/designs/direct-extruder-motor-mount Descargar adaptador alternativo 2]
+
+[[File:Direct-extruder-motor-mount.jpeg|200px]]
+
+
+=== Otros  extruders ===
+
+====MK8 extruder + HotEnd V6====
+
+[http://www.thingiverse.com/thing:1093639 Extrusor MK8+V6 (hanlest)]
+
+[[File:MK8_V6_direct_1.jpeg|200px]]
+[[File:MK8_V6_direct_2.jpeg|200px]]
+
+
+==== Extrusor bowden compacto Kuro ====
+
+[http://www.thingiverse.com/thing:364734 Extrusor compacto Kuro]
+
+[[File:Kuro%27s_Compact_Bowden_Geared_Extruder.jpeg|200px]]
+[[File:Kuro_Compact_Bowden_Geared_Extruder_2.jpeg|200px]]
+[[File:Kuro_Compact_Bowden_Geared_Extruder_3.jpeg|200px]]
+
+
+==== Extrusor compacto bowden ====
+
+[http://www.thingiverse.com/thing:275593 Extrusor compacto bowden]
+
+[[File:Compact_Bowden_Extruder_1.jpeg|200px]]
+[[File:Compact_Bowden_Extruder_2.jpeg|200px]]
+[[File:Compact_Bowden_Extruder_3.jpeg|200px]]
+
+
+==== Prusa i3 Extrusor bowden directo ====
+
+[http://www.thingiverse.com/thing:26817 Extrusor bowden directo]
+
+[[File:Extrusor_bowden_directo.jpeg|200px]]
+
+
+==== Geared extruder v.3 ====
+
+[http://www.thingiverse.com/thing:1039445 Extrusor Geared V3]
+
+[[File:Extruder-17-1.jpg|200px]]
+[[File:Extruder-17-2.jpg|200px]]
+[[File:Extruder-17-3.jpg|200px]]
+
+== Videos ==
+
+<videoflash>mb4Pr4k5BpU</videoflash>
+<videoflash>MXxVImFkHi4</videoflash>
+
+== Mejoras opcionales ==
+
+=== Cubierta para rodamientos 608ZZ: ===
+Permite que la polea se mantenga siempre en el centro del rodamiento.
+[http://www.thingiverse.com/thing:398999 Cubierta para rodamientos 608ZZ]
+
+[[File:GT2_Pulley_for_608ZZ_1.jpg|200px]]
+[[File:GT2_Pulley_for_608ZZ_blueprint.jpg|200px]]
+[[File:GT2_Pulley_for_608ZZ_2.jpg|200px]]
+[[File:GT2_Pulley_for_608ZZ_3.jpg|200px]]
+
+
+=== Sistema para el endstop del eje Z ===
+Este pieza es para mejorar  el endstop del eje Z , esta compuesto de una perilla y de un resorte.
+[http://www.thingiverse.com/thing:1116502 EndStop eje Z]
+
+[[File:Endstop_z_system_spring_preview_featured.jpg|200px]]
+[[File:Endstopsistema.jpg|84px]]
+[[File:Endstopejez.jpg|148px]]
+[[File:Perilla.jpg|148px]]
+
+
+=== Conversor barra roscada M5, M8 a husillo: ===
+Permite utilizar una barra roscada M5, M8 en vez de un husillo
+
+[http://www.thingiverse.com/thing:1094926 Adaptador M5 - husillo] - -
+[http://www.thingiverse.com/thing:1122626 Adaptador M8 - husillo]
+
+[[File:Adaptador-M5-Husillo-1.jpg|200px]]
+[[File:Adaptador-M5-Husillo-2.jpg|64px]]
+[[File:Adaptador-M5-Husillo-3.jpg|64px]]
+[[File:Adaptador-M8-Husillo-1.jpg|195px]]
+
+
+=== Clip para cristal ===
+Esta pieza reemplaza a los clip metálicos de toda la vida.
+[http://www.thingiverse.com/thing:1030257 Clip imprimibles]
+
+[[File:CAM00688_preview_featured.jpg |200px]]
+[[File:CAM00686_preview_featured.jpg |200px]]
+
+
+=== Cadena para cables ===
+Esta pieza permite ordenar mejor los cables y evitar que se enreden entre si al imprimir.
+[http://www.thingiverse.com/thing:666118 Opcion 1]
+[http://www.thingiverse.com/thing:279091 Opcion 2]
+
+[[File:Chain_isometric_v1.3.jpg|200px]]
+[[File:Cable_chain_heatbed_Prusa_i3.jpg|200px]]
+
+
+=== Soporte para cables ===
+Esta pieza permite ordenar mejor los cables y evitar que se enreden entre si al imprimir.
+[http://www.thingiverse.com/thing:1598321 Opcion 1]
+
+[[File:soporte cable laprap 1.jpg|200px]]
+[[File:soporte cable laprap 2.jpg|200px]]
+[[File:soporte cable laprap 3.jpg|200px]]
+[[File:soporte cable laprap 4.jpg|200px]]
+
+=== Ventilador de capa ===
+Esta pieza permite instalar un ventilador de capa en un extrusor MK8.
+[http://www.thingiverse.com/thing:1011692 Ventilador de capa]
+
+[[File:Ventilador_de_capa_MK8.jpeg|200px]]
+[[File:Ventilador_de_capa_MK8_model.jpeg|200px]]
+
+[http://www.thingiverse.com/thing:7138332 Segunda opción]
+
+[[File:Eeetech_MK8_compatible_fan_duct.jpeg|200px]]
+
+[http://www.thingiverse.com/thing:948333 Tercera opción]
+
+[[File:Geeetech_prusa_i3_fan_duct_1.jpeg|200px]]
+[[File:Geeetech_prusa_i3_fan_duct_2.jpeg|200px]]
+
+
+=== Protector para electronica ===
+Esta pieza permite proteger la electronica dentro de una caja a su medida.
+[http://www.thingiverse.com/thing:10827 RAMPS Case]
+
+[[File:RAMPS_Case_1.jpeg|200px]]
+[[File:RAMPS_Case_2.jpeg|200px]]
+[[File:RAMPS_Case_3.jpeg|200px]]
+
+
+=== Montura para fuente ATX-PSU ===
+Esta pieza permite montar una fuente de poder tipo ATX.
+[http://www.thingiverse.com/thing:566041 Montura ATX]
+
+[[File:Montura_ATX_P3steel_1.jpeg|200px]]
+[[File:Montura_ATX_P3steel_2.jpeg|200px]]
+[[File:Montura_ATX_P3steel_3.jpeg|200px]]
+
+
+=== Rodamientos LM8UU impresos ===
+Esta pieza permite reemplazar los rodamientos LM8UU por una versión impresa
+[http://www.thingiverse.com/thing:12238 Rodamientos LM8UU impresos]
+
+[[File:100_1817_display_large_preview_featured.jpg|200px]]
+
+
+=== Adaptador para endstop de placa impresa ===
+Esta pieza permite utilizar los endstop normales en vez de los micro-swith.
+
+[http://www.thingiverse.com/thing:82519 Adaptador endstop eje Z]
+
+[[File:Endstop_Z_Support_1.jpg|200px]]
+[[File:Endstop_Z_Support_2.jpg|200px]]
+[[File:Endstop_Z_Support_3.jpg|200px]]
+[[File:Endstop_Z_Support_4.jpg|200px]]
+[[File:Endstop_Z_Support_5.jpg|200px]]
+
+== Enlaces ==
+* [http://forums.reprap.org/list.php?411 Foro RepRap Chile]

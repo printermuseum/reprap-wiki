@@ -1,0 +1,27 @@
+[[file:parts.reprap.org Today.png | 300px | thumb | parts.reprap.org seen as of this writing]]
+
+[http://parts.reprap.org parts.reprap.org] died the death of bitrotting. D'oh.
+
+In the days when RepRap moved from the very first printer design, [[Darwin]] to the [[Mendel | Original Mendel]], one of the (back then) RepRap key guys, [[User:Zach Smith | Zach Smith]] (now [[Makerbot]]), set up this site which contained a quite nice parts managing system. Today, the owner of the server in unknown (it's not the same server which runs reprap.org), so this wiki page was created to archive it's contents.
+
+== Where's the data? ==
+
+[http://reprap.org/wiki/File:RepRap_Master_BOM.pdf PDF Backup] and [http://reprap.org/wiki/File:RepRap_Master_BOM.ods.zip ODS Backup] of the [http://spreadsheets.google.com/ccc?key=pmEMxYRcQzzATwbOb71BmGA Google Spreadsheet] which acted as a database. The table is named "RepRap Master BOM".
+
+[http://reprap.org/wiki/File:reprap-bill-of-materials.sql.zip Backup] of the [http://parts.reprap.org/reprap-bill-of-materials.sql Intermediate SQL dump].
+
+[http://reprap.org/wiki/File:reprap-part-lister.tar.gz Backup] of the [http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/old_files/web/part-lister/ web page source code].
+
+== How to find the part I need? ==
+
+Open either the Google spreadsheet or the backup of it and watch out for table tabs. The first tabs list all parts, countries and such stuff. After that you'll find a table dedicated to each piece of electronics. Review a parts' name in the list with all parts to find vendors.
+
+''Extra bonus if you bring the result of this simple research into a table on the wiki page pointing to the data!''
+
+== How did parts.reprap.org work? ==
+
+As of this writing, the [http://parts.reprap.org/about About page of parts.reprap.org] still works and describes many of the internals nicely. In case it stops doing so, see a pixel-exact copy of it in the picture below. The links mentioned there match the [[#Where.27s the data.3F | ones given above]].
+
+[[file:parts.reprap.org About Short.png | 500px | center | link=file:parts.reprap.org About.png]]
+
+[[Category:Community]]

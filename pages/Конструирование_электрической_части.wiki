@@ -1,0 +1,32 @@
+{{Template:Mendel Documentation Header Ru}}
+{{notice|Это не проверенный перевод статьи. Пожалуйста, сделайте свой вклад в перевод документации.}}
+
+[[Image:motherboard.jpg|thumb|300px|Motherboard]]
+
+Это страница описывает стандартные электронные компоненты RepRap.  Вы можете так же использовать  [[Pololu_Electronics| альтернативный проект электроники]] (возможно более простой и дешевый в исполнении).
+
+Если вы купили готовые печатные платы для "Менделя" у [http://makerbot.com  MakerBot Industries], то вы получили модели предназначенные для их [http://store.makerbot.com/cupcake-cnc/cupcake-cnc-basic.html CupCake machine].  Они могут быть использованы в данном виде, но можно сделать их более аккуратными для данной модели".Информация как сделать это:
+
+* [[PCB adaptions for Mendel |Преобразование печатной платы для "Менедля" здесь]].
+
+
+Вы можете использовать готовые комплекты электроники. Так же вы можете сами собрать комплект из приобретенной без элементной печатной плате, используя собственные компоненты. Далее предоставлены инструкции по сборке печатной платы, а так же принципиальная и монтажная схема. 
+
+* 1 [[Материнская_плата_RepRap|Материнская плата RepRap]] (''mendel/electronics/motherboard'', [http://store.makerbot.com/electronics/pcbs/motherboard-v1-2.html купить PCB online]),
+* 1 [[Mendel USB and power connector]] (Очень проста, вы можете сами изготовить её),
+* 3 [[Stepper_Motor_Driver_2_3|Драйвер шагового двигателя RepRap]] (''mendel/electronics/stepper-motor-driver'', [http://store.makerbot.com/electronics/pcbs/stepper-motor-driver-v2-3-pcb.html купить PCB online]),
+* 3 [[OptoEndstop_2_1|Оптические энкодеры RepRap]] (''mendel/electronics/opto-endstop'', [http://store.makerbot.com/electronics/pcbs/opto-endstop-v2-1.html купить PCB online]), и
+* И большое количество [http://dev.www.reprap.org/bin/view/Main/Extruder_Controller_2_2 схем контроллера экструдера RepRap] (''mendel/electronics/extruder-controller'', [http://store.makerbot.com/electronics/pcbs/extruder-controller-v2-2-pcb.html купить PCB online]).
+
+Для чтения принципиальных и монтажных схем используйте [http://www.cadsoft.de САПР Eagle] файлы проектов находится в предшедствующих ссылках.
+
+Используйте  [[Testing RepRap Electronics|инструкцию по проверке электроники]] для детальной проверки вашей платы.
+
+<hr>
+
+Вы можете посмотреть альтернативный электронику для "Менделя" - [[Pololu Electronics]].
+<hr>
+
+Вернутся [[RepRap_II_"Мендель"_Как_создать|RepRap II "Мендель" Как создать]].
+
+[[Category:Categories/ru]]

@@ -1,0 +1,38 @@
+{{Languages|Unclog}}
+----
+
+This will be a guide for a basic unclogging procedure. You would want to unclog your hotend if debris such as dirt has entered your hotend. This is also useful in removing partial clogs.
+
+== Procedure ==
+
+This procedure will explain an unclogging procedure for PLA. Adjust the temps to something appropriate for your material.
+
+# Heat the hotend to 200°C
+# Extrude 10mm of filament
+# Let it sit for five minutes at temp
+# Lower the temperature to ~85°C
+# Let it sit for five minutes at temp
+# Loosen your extruder tensioner
+# Pull the filament out
+
+If it is ABS, soaking the nozzle in acetone can also help.
+
+== Prevention ==
+
+'''Filament Cleaners'''
+
+basic: https://www.youmagine.com/designs/universal-filament-filter
+
+for mounting on an extrusion: https://www.youmagine.com/designs/aluminum-extrusion-filament-cleaner
+
+==See also==
+* [[Clog]]
+
+==External links==
+
+Reference guides with images and more details:
+
+* [https://www.lulzbot.com/unclogging-your-hot-end Unclogging Your Hot End | LulzBot]
+
+
+[[Category:3D printing]]

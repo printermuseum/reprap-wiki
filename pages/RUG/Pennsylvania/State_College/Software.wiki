@@ -1,0 +1,120 @@
+{|  align="center"
+ | [[File:Scrug_logo_small.png|500 px|link=RUG/Pennsylvania/State_College/Main]]
+ |}
+
+{{RUG/Pennsylvania/State_College/Navbar}}
+
+[[File:PrintingWorkflow.png|thumb|3D Printing Software workflow [[:File:PrintingGraph.pdf|Download the pdf version]]]]
+
+__TOC__
+
+=Tutorials=
+
+*[[RUG/Pennsylvania/State_College/Linux |Guide to printing on Linux]]
+*[[User:Jfo5039/installingonwindows7 | Guide to printing from Windows 7]]
+*[[RUG/Pennsylvania/State_College/Software/Python_scripts|Guide to using Python scripts]]
+*[[RUG/Pennsylvania/State_College/PID | How to tune PID and prevent extruder temperature swings]]
+
+=Slicers=
+
+==Slic3r==
+Slicing software which takes a 3D model and converts it into a gcode toolpath.  
+[http://slic3r.org/about More about Slic3r]. [https://github.com/alexrj/Slic3r/wiki/Calibration Calibration questions?]
+This software can also be used for dual extruder printers.
+
+==Skeinforge==
+Skeinforge is a collection of python scripts that is used to generate Gcode for the printers. Custom plugins can be added to Skeinforge to allow more functionality. To learn more see [[Installing Skeinforge Plugins]].  It is no longer being updated.  
+
+=G-code senders= 
+
+==Pronterface==
+Pronterface is G-code sending tool used to communicate with the printer and send commands and toolpaths.  
+
+More details can be found [[Printrun|here]].
+A ready-to-use build can be found [http://koti.kapsi.fi/~kliment/printrun/ here].
+
+==Repetier-Host==
+Repetier is a combination slicer and gcode sender. [http://www.repetier.com/ This link] goes to the webpage anyone can download repetier from.
+More information can be found [http://www.repetier.com/documentation/repetier-host/ here].
+
+==RepSnapper==
+[[RUG/Pennsylvania/State College/RepSnapper|Repsnapper]] Zero is a combination slicer and gcode sender. For more information on how to use RepSnapper, there is a [http://www.youtube.com/watch?v=JL1NFGRR4rY basic tutorial] up on the official [http://www.youtube.com/user/PSURepRap Penn State RepRap YouTube channel] that you should check out.
+
+=CAD=
+[[RUG/Pennsylvania/State_College/CAD|This page]] is for documentation of all projects, issues, and fixes regarding the design and modeling portion of RepRap.
+
+==SolidWorks==
+How to upload .stl files into SolidWorks.
+
+1. Save .stl file on computer
+
+2. In SolidWorks click on Open File
+
+3. Click on 'Options' button
+
+4. Select to import as Solid Body
+
+5. Choose correct Units
+
+6. Check to Import texture information
+
+7. Click on Okay and Open
+
+
+You have successfully opened a .stl file into SolidWorks.
+
+==OpenSCAD==
+OpenSCAD is used for parametric modelling.  It can be downloaded [http://www.openscad.org here].  The benefit of OpenSCAD is the ability to define a part based on variable parameters which can be changed or adapted based on different needs or even user preference.  
+
+A good set of instructions can be found [http://www.reprap.org/wiki/Openscad here] along with some sample code.
+
+==Blender==
+[http://www.blender.org/ Blender] is open source modelling and animation software.  It can import and export STL files and works directly with the mesh structure of objects.  
+
+===Miscellaneous Downloads===
+{|class="wikitable" border="1" style="border-collapse:collapse
+|[[File:EMFApr29profiles.rar]] || Skeinforge Profiles
+|-
+|[[File:EMFApr29alterations.rar]] || Skeinforge Alterations
+|-
+|[[File:Fix.rar]] || AWK Script for fixing Skeinforge
+|-
+|[[File:EMFapr29awk.rar]] || Happy Valley AWK Directory
+|-
+|[[File:FirmwareforOneWireAD_heatbed_brnrd_20110317.zip | Alternate extruder with heated bed]] || documented [http://forums.reprap.org/read.php?146,74307 here]
+|-
+|[[File:Emf_Bestextruder4_07.rar | Bestextruder 4-7-11]] || A copy of the extruder code we have been using with max endstops enabled.
+|-
+|[[File:Psu_Bestmobocode2_24_2011.rar | Bestmobo 4-7-11]] || TZ Gen3 Mobo code altered for our machines
+|-
+|[[File:Extruder_class_jpj12_2011-04-07_temp_fix.pde]] || Modified version of Bestextruder4_07 with brnrd's fix for temp overflow bug. DOES NOT WORK
+|-
+|[[File:SC_Skeinforge_Mar24.rar]] || Skeinforge Settings as of March 24
+|-
+|}
+
+===[[/Parts|Parts]]===
+{|class="wikitable" border="1" style="border-collapse:collapse
+|[[Useful_Items_to_Print | Useful Items]] || Links to useful Thingiverse things.
+|-
+|[[Print_Demonstration_Models | Demo Models]] || Complex models that can be used for conventions (or test your mad printing skillz).
+|-
+|[[/Parts/Hybrid_Parts|Hybrid Parts]] || OHM Parts List & STL Links
+|-
+|[[/Parts/Pen_Plotter|Pen Plotter]] || Pen Plotter Info
+|-
+|[[/Parts/Spool_Arm|Spool Arm]] || Spool Arm Info
+|-
+|[[/Parts/Dual_Extruder|Dual Extruder]] || Dual Extruder Info
+|-
+|[[/Parts/Z_Opto_Holder|Z Opto Holder]] || New Z Opto Holder
+|-
+|[[File:TEDxCard1.stl]]||Larger TEDx Logo STL file 
+|-
+|[[File:TEDxCard2.stl]]||75% smaller TEDx Logo STL file
+|-
+|[[File:reprap-mendel-20110509.zip]]||Everything about Mendel include electronics, firmware, solid-models and so on.
+|-
+|}
+
+[[Category:RUG, Pennsylvania, State College]]

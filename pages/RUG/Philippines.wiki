@@ -1,0 +1,41 @@
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?220 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?220,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=Meetings=
+==Location==
+RepRap [[Map]] link.
+San Pedro, Laguna
+
+==Time==
+''Arbitrarily: 7pm Tuesday every other week, starting with the second Tuesday in January. (edit this)''
+
+=Nearby Robot Hobby Clubs=
+* local First Robotics Competition
+* local [[RoboOne]] and [[Robot]] hobby group.
+
+=Official RepRap Suppliers=
+*http://dev.forums.reprap.org/index.php?93
+*[[Suppliers]]
+
+=Local Suppliers=
+
+=Members=
+*Billy Joy Ortega
+*Guil Ortega
+*
+
+=Projects=
+
+[[Category:RUG]]

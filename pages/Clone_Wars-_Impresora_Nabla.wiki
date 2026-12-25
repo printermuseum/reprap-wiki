@@ -1,0 +1,191 @@
+[[File:Reprap-gen2.png|right|300px]]
+
+__TOC__ 
+
+==Introducción==
+Impresora 3D construida desde cero siguiendo la '''Guía de montaje de la Prusa Iteration 2 elaborada por <font color="#FF0000">Juan González Gómez (Obijuan)</font>'''[http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2].
+
+==Ficha==
+{| class="wikitable" style="width:100%"
+|-
+|----------
+
+| <center>[[File:Nabla.jpg|350px]]</center>
+|
+* '''Nombre:''' <font color="#0000FF">Nabla</font> 
+* '''Familia:''' [http://reprap.org/wiki/Prusa_Mendel Prusa I2]
+* '''Generación:''' 2
+* '''Material:''' Plástico ABS
+* '''Color:''' Negro
+* '''Impresora progenitora:''' Grbot_3D[http://www.reprap.org/wiki/Clone_Wars:_Impresora_GrBot3D]
+* '''Descendencia:''' Yavin[http://www.reprap.org/wiki/Clone_wars:Impresora_Yavin]
+* '''Electrónica:''' [http://reprap.org/wiki/RAMPS_1.4 RAMPS 1.4]  + [http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560]
+* '''Firmware:''' Sprinter superestable [http://www.iearobotics.com/downloads/2012-08-31-R2-Reloaded/R2-Reloaded-Sprinter-Superestable-0.2.zip]
+* '''Extrusor:''' [http://reprap.org/wiki/J_Head_Nozzle J-head] con boquilla de 0.5 mm
+* '''Nacimiento''': el 30/04/2013 imprusó su primera ficha de casino decente.
+| <center>[[File:Nabla.png]]</center>
+|---------
+
+|}
+
+==Autor==
+'''Miguel Ángel Fernández Rodríguez (MAfernandezCW)'''
+
+==Historia==
+Llevo un par de años detrás de construir una CNC, que por causa principal de ser un manazas quedaba atrasado. El diseño de la prusa 2 y el fenomenal ambiente de la lista CloneWars y los tutoriales de Obijuan terminaron por convencerme. Soy un apasionado del software libre y ahora lo soy del hardware libre.
+
+Gracias a los pruseros granadinos aumentó mi SAV hasta límites insospechados, con lo que en 5 días tras la donación de las piezas de Federico Coca ya tenía la prusa 2 montada :)
+Ahora estamos montando una asociación en Granada para potenciar el proyecto RepRap y en general la impresión 3D libre.
+
+===<font color="#FF0000">Donación Clon Wars RECIBIDA</font>===
+* '''Jueves 25/04/2013:''' Federico Coca me dona las piezas para la construcción de Nabla
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:PiezasMAFernandez.jpg|300px|thumb|center|'''Juego de piezas donado con el extrusor Jonakuehling incluido!!!''']]</center>
+| <center>[[File:DonacionMAFernandez.jpg|400px|thumb|center|'''La donación Clon Wars''']]</center>
+|---------
+|}
+
+===<font color="#FF0000">Donación Clon Wars</font>===
+* '''Lunes 13/05/2013:''' Donación de un juego completo de prusa i2 con extrusor Jonaskhueling y soporte RAMPs para David Colmenero (DskywalkCW) para construir a [http://reprap.org/wiki/Clone_wars:Impresora_Yavin Yavin]. El 5 de julio de 2013 Yavin imprime su primera pieza. Nabla asciende a Miembro del consejo Jedi.
+{| class="wikitable" style="width:100%"
+
+|----------
+| <center>[[File:Piezas_Nabla_Yavin.jpg|300px|thumb|center|'''Prusa i2 con extrusor Jonakuehling y soporte para RAMPs''']]</center>
+| <center>[[File:Donacion_David.jpg|300px|thumb|center|'''Entrega de las piezas a David Colmenero (DskywalkCW).''']]</center>
+|---------
+|}
+
+== Piezas impresas ==
+{| class="wikitable" style="width:100%"
+|----------
+| <center>[[File:Pulsera.jpg|300px|thumb|center|'''Pulsera con un poco más de complicación para probar la impresora [http://www.thingiverse.com/thing:78629]''']]</center>.
+| <center>[[File:Ventilador_barclamps.jpg|300px|thumb|center|'''Detalle del ventilador [http://www.thingiverse.com/thing:31213] mientras hace 6 barclamps.''']]</center>
+|---------
+| <center>[[File:Nabla_spool.jpg|300px|thumb|center|'''Nabla con el spool holder [http://www.thingiverse.com/thing:22131] y el logotipo ''']]</center>
+| <center>[[File:Nabla_logotipo.jpg|300px|thumb|center|'''Logotipo de Nabla [http://reprap.org/wiki/File:Logonabla_fixed.stl] (en homenaje a [http://www.nablanoesunvector.org Nablanoesunvector]). ''']]</center>
+|---------
+|}
+
+== Lista de materiales ==
+Una de las cosas que más nos gustaría saber cuando vamos a montar una impresora 3D es por cuanto nos saldrá la broma. Aquí he detallado cuánto me gasté. A toro pasado sé que hay muchos aspectos en los que podría haber ahorrado (tornillería por ejemplo, cortarme las barras yo mismo, etc.), pero no me puedo quejar del presupuesto final que he tenido. Por cierto, nunca olvides que junto a estos gastos iniciales también están los de bobinas de plástico (no menos de 20 € por kilo más unos gastos de envío de ~10 € euros porque abultan bastante).
+
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+|---------
+! scope="col" width="300px" | '''Pieza'''
+! scope="col" width="50px" | '''Vendedor'''
+! scope="col" width="50px" | '''Cantidad'''
+! scope="col" width="50px" | '''Envío'''
+! scope="col" width="50px" | '''Precio'''
+|---------
+|Electrónica RAMPs 1.4 + Taurino (Mega compatible) + 5 Stepstick + Disipadores stepstick + 2 termistores + SDramps + Cableado motores y finales de carrera + Ventilador (vino mal la RAMPs, el gasto de envío extra es la devolución del kit que salió mal).
+|Lucas de los Ríos (clonewars [https://groups.google.com/d/msg/asrob-uc3m-impresoras-3d/a32yCHMRGD8/umCDI4jgV0oJ])
+|<center> 1 </center>
+|<center> 6 + 4 € </center>
+|<center> 100 € </center>
+|---------
+|Motor paso a paso Nema 17 (Unipolares 6 cables)
+|Ebay [http://www.ebay.com/itm/Lot-of-5-Stepper-motors-NEMA-17-DIY-CNC-ROUTER-MILL-ROBOT-REPRAP-MAKERBOT-Prusa-/111005363513?]<br>Thingibox [http://store.thingibox.com/en/motors/6-stepper_nema17_39mm.html]
+|<center> 5 </center>
+|<center> 19.34 € </center>
+|<center> 34.72 € </center>
+|---------
+|Heat Bed MK2A
+|Ebay [http://www.ebay.com/itm/New-RepRap-3D-Printer-PCB-Heatbed-MK2A-Heat-Bed-Hot-Plate-For-Prusa-Mendel-/251238673977?]<br>Thingibox [http://store.thingibox.com/en/temperature/30-heated_bed_rectangluar.html]
+|<center> 1 </center>
+|<center> 0 € </center>
+|<center> 16.14 € </center>
+|---------
+|Rodamientos axiales
+| Ebay [http://www.ebay.es/itm/ws/eBayISAPI.dll?ViewItem&item=261018069851#ht_500wt_971]<br>Thingibox [http://store.thingibox.com/es/mecanica/20-Rodamientos_Axiales.html]
+|<center> 8 </center>
+|<center> 2.5 € </center>
+|<center> 5.66 € </center>
+|---------
+|Correa T2.5 (2m) y poleas T2.5 aluminio (pagué dos veces el envío porque por el ordinario nunca llegó, tuve que pagar un certificado)
+|Ebay [http://www.ebay.co.uk/itm/T2-5-Timing-belt-aluminium-pulleys-for-RepRap-Prusa-Mendel-MendelMax-Huxley-/151015680083?var=450160267817]<br>Thingibox[http://store.thingibox.com/es/mecanica/7-correa_gt2.html]
+|<center> 2 </center>
+|<center> 2.45+8.52 € </center>
+|<center> 19.58 € </center>
+|---------
+|Kit Varillas lisas y roscadas prusa I2 
+|Ebay [http://www.ebay.es/itm/ws/eBayISAPI.dll?ViewItem&item=321098155731#ht_556wt_1190]<br>Thingibox[http://store.thingibox.com/es/mecanica/115-varilla_roscada.html]
+|<center> 1 </center>
+|<center> 15 € </center>
+|<center> 15 € </center>
+|---------
+|Rodamientos lineales (se me han roto 2 ya, son muy frágiles, si le metes la varilla rápido, saltan las bolas)
+|xyzprinters [http://xyzprinters.com/en/metals/154-linear-bearing-kit.html]
+|<center> 12 </center>
+|<center> Junto con Hotend </center>
+|<center> 20.29 € </center>
+|---------
+|Hotend J-Head MK IV-B
+|xyzprinters [http://xyzprinters.com/en/home/173-j-head-mk-iv-b-05mm.html]<br>Thingibox [http://store.thingibox.com/es/extrusor/130-extrusor_jhead_peek.html]
+|<center> 1 </center>
+|<center> 11.50 € </center>
+|<center> 51 € </center>
+|---------
+|Espejo 20x20cm
+|Ikea [http://www.ikea.com/es/es/catalog/products/60074007/]<br>Thingibox[http://store.thingibox.com/es/temperatura/161-espejo_base_caliente.html]
+|<center> 4 </center>
+|<center> 0 € </center>
+|<center> 6.99 € </center>
+|---------
+|Hobbed bolt
+|Ebay [http://www.ebay.nl/itm/ws/eBayISAPI.dll?ViewItem&item=360634026640]
+|<center> 1 </center>
+|<center> 1.8 € </center>
+|<center> 3 € </center>
+|---------
+|Fuente de alimentación 20A
+|Tienda informática local<br>Thingibox [http://store.thingibox.com/es/electricidad/162-fuente_de_alimentacion.html]
+|<center> 1 </center>
+|<center> 0 € </center>
+|<center> 22.80 € </center>
+|---------
+|Acetona 1L
+|Droguería local
+|<center> 1 </center>
+|<center> 0 € </center>
+|<center> 4 € </center>
+|---------
+|Cinta Kapton 20mm (en una tienda de reparaciones informáticas pude comprar lo mismo por 2 euros :S)
+|Ebay [http://www.ebay.co.uk/itm/High-Temperature-Kapton-Polyimide-Tape-10mm-20mm-50mm-x-33m-BGA-UK-/121095217224?var=420133270827]<br>Thingibox [http://store.thingibox.com/es/temperatura/78-poliamida_cinta.html]
+|<center> 1 </center>
+|<center> 3.61 € </center>
+|<center> 5.87 € </center>
+|---------
+|Superglue+Acelerante (super importante para reparar ipso facto las piezas)
+|Ferretería local
+|<center> 1 </center>
+|<center> 0 € </center>
+|<center> 9 € </center>
+|---------
+|Tornillería (de sobra), tubos de plástico 4mm, tablero mdf base (en AKI te cortan el tablero mdf a 22x22cm sin coste)
+|Ferretería local y AKI 
+|<center> - </center>
+|<center> 0 € </center>
+|<center> ~29 € </center>
+|---------
+|Total
+|colspan="4" |<center> 417.73 € </center>
+|---------
+|}
+
+= Enlaces =
+
+{| class="wikitable"
+|-
+|[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|-
+|[[File:Clone-Wars-granadaimprusa-logo.png|100px|link=:Category:Granada Imprusa]]
+| [[:Category:Granada Imprusa|Granada Imprusa @ RepRap]]
+|}
+
+[[Category:Clone wars/es]]
+[[Category:Granada Imprusa]]

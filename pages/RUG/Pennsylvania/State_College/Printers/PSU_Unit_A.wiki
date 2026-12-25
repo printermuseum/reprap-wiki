@@ -1,0 +1,88 @@
+[[File:Unit_Alfa.JPG|right|x142px]]
+
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|[[File:Unit_alpha_small.png‎|frameless|x110px]]
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+|[[RUG/Pennsylvania/State_College/Printers/PSU_Unit_A | Alpha]] <includeonly> <!-- PRINTER'S LOGO --> [[File:Unit_alpha_small.png|link=RUG/Pennsylvania/State_College/Printers/PSU_Unit_A|25px|alt=Alpha]] </includeonly>
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|Wood 
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|?
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+|?
+</onlyinclude>
+|}
+|}
+
+
+Alpha is a wooden Mendel printer currently placed in room 312 of Hammond building on campus. Alpha uses skeinforge to slice the STl file in to G code, which gives alpha better capability printing out circular parts. Alpha was brought to the 2013 EXPO to be a sample printer to show how does a RepRap printer work. As the Fall 13 semester closes, we did not get to finish adding new electronics. The plan for us was to add on and an Arduino and a RAMPS board.  This is not one of our more prefered printers due to the fact it only has one Z-axis motor.
+
+=Log=
+
+{|class="wikitable" border="1" style="border-collapse:collapse; 
+!Date
+!Modification / Problem
+|-
+
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+|-
+|12/05/2013
+|Belts are reattached. Work of bed almost complete. The still printer needs new electronics and extruder
+|-
+|09/02/2013
+|The printer needs new electronics and extruder
+|-
+|align="center" |Unknown 
+|Both alpa and beta may experience extrusion problems that are not temperature related, please follow these guides to fix it [http://reprap.org/wiki/RUG/Pennsylvania/State_College/Trouble_Shooting_Guide Trouble Shooting Guide]
+|-
+|align="center" |Unknown
+|Y axis is replaced with Ohm design
+|-
+|4/20/14
+|Many parts including hot tip, electronics, extruder and power and USB cables scavenged.  Parts were spread out to different projects to help finish them one of which is Delta.
+|}
+
+=Operating Specifications=
+
+{|class="wikitable" border="1" style="border-collapse:collapse; 
+|Design
+|TechZone [[Mendel]]
+|-
+|Electronics
+|
+|-
+|Firmware
+|
+|-
+|Extruder
+|
+|}
+
+
+=Gallery=
+<gallery mode="packed-hover">
+File:Alpha5_12.jpg| Spring 2012
+File:Unit_Alfa.JPG| As of 9/15/11
+File:M1_wk6.jpg| Week 6
+File:M1_wk4.jpg| Week 4
+File:M1_wk2.jpg| Week 2
+File:Y_axis.JPG|March 2013
+</gallery>
+<br><br><br><br>
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

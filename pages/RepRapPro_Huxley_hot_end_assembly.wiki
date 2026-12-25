@@ -1,0 +1,27 @@
+{{Languages|RepRapPro_Huxley_hot_end_assembly}}
+{{RepRapPro_Huxley_Contents}}
+
+=Goal=
+
+By the end of this stage you will have finished all the mechanical construction!  Your hot end will be fitted to your Huxley like this:
+
+[[File:reprappro-huxley-hotend-finshed.jpg|500px]]
+
+{{RepRapPro_hot_end_assembly}}
+
+=Step 5: Installation=
+
+Use the two free screws in the aluminium cooling block to attach the extruder hot end to the X carriage of your Huxley.  The PTFE tube clips into the printed vertical channel in the X carriage.
+
+Put the free end of the PTFE tube back in the extruder drive and re-secure it with the tongue that you undid at the end of the previous page.
+
+The tube runs outside the machine.  It does not run between the threaded rods.
+
+By hand run the X carriage to X-motor end of its travel and check that the fan does not strike the extruder motor.  If it does, wedge a small spacer between the M6 rod of the frame and the extruder motor mounting block.  The cable tie that holds the mounting block should be flexible enough to allow this.
+
+=Next step=
+
+[[RepRapPro Huxley wiring|Wiring]] 
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]

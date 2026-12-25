@@ -1,0 +1,82 @@
+{{Languages|Clone_Wars_Distro}}
+
+== Introduction ==
+Creating a Linux distribution that meets the necessary software to print prusamente.
+
+==Suggested Programs==
+* Packages in Ubuntu:
+** [Http://www.arduino.cc/es/ Arduino 1]
+** [Http://www.blender.org/ Blender]
+** [Http://sourceforge.net/apps/mediawiki/free-cad/index.php?title=Main_Page FreeCAD]
+** [Http://librecad.org/cms/home.html Librecad]
+** [Http://www.gpleda.org/ Geda]
+** [Https://github.com/ git]
+** [Http://inkscape.org/?lang=es Inkscape]
+** [Http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite Kicad]
+** [Http://mercurial.selenic.com/ Mercurial]
+** [Http://meshlab.sourceforge.net/ MeshLab]
+** [Http://www.wings3d.com/ Wings3d]
+
+* They are not in the Ubuntu packages:
+** [Https://github.com/ErikZalm/Marlin/ Marlin]
+** [Http://www.openscad.org/ OpenSCAD]
+** [Https://github.com/kliment/Printrun Pronterface] (add packages python-serial python-python-pyglet wxgtk2.8)
+** [Http://fabmetheus.crsndoo.com/ Skeinforge]
+** [Http://slic3r.org/ Slic3r]
+** [Https://github.com/kliment/Sprinter Sprinter]
+** [Http://www.arduino.cc/es/ Arduino 22] (add packages avrdude binutils-avr avr-libc gcc-avr)
+
+Distro used == ==
+* [Http://www.ubuntu.com/ Ubuntu]
+* [Http://www.debian.org/index.es.html Debian]
+* [Http://www.caelinux.com/ CaeLinux]
+
+Possible desktop environments == ==
+* Gnome
+* KDE
+* Xfce
+* Unity
+
+Mounted with == ==
+* [Ubuntu Costumization http://uck.sourceforge.net/ Kit] (ubuntu)
+* [Http://packages.debian.org/stable/utils/bootcd BootCD] (debian)
+* [Http://mklivecd.sourceforge.net/ mklivecd] (debian)
+* [Http://www.remastersys.com/ remastersys] (debian and ubuntu)
+* [Http://wiki.debian.org/LiveCD More]
+
+Tests == Ubuntu == Costumization Kit
+
+* Using as the latest image [http://xubuntu.org/ Xubuntu] (ubuntu + xfce):
+
+* Change this line to the file: / usr / lib / uck / remaster-live-cd.sh
+
+- Cp-f / etc / resolv.conf "$ REMASTER_DIR / etc / resolv.conf" | |
++ Cp-f - remove-destination / etc / resolv.conf "$ REMASTER_DIR / etc / resolv.conf" | |
+
+* Options chosen:
+Chosen ** "is" on all screens.
+Chosen ** "Other" in GUI.
+Select the downloaded image ** Xubuntu.
+Name the distro **: "Clone Wars Ubuntu"
+Costumizar ** manually? "If"
+Clear ** booting Windows? "No"
+Booting from USB **? "If"
+
+* "Run package manager" -> Installed all packages that can be installed with Synaptic (add packages python-serial python-python-pyglet wxgtk2.8).
+
+* Open a console (no console UCK!)
+
+* Copy the folder'' printrun of our Ubuntu in the / usr / local / picture.''
+Sudo su **
+Cp-r ** / <path-to-printrun> / printrun / home / <user> / tmp / remaster-root / usr / local /
+
+*'' We create a shortcut on the desktop of every new user to view the folder printrun''
+** Cd / home / <user> / tmp / remaster-root / etc / skel /
+Desktop mkdir **
+Cd Desktop **
+Ln-ds ** / usr / local / printrun printrun
+
+*'' We change the desktop background image'' (ALL)
+*'' Changed'' xfce menu (ALL)
+
+[[Category:Clone wars]]

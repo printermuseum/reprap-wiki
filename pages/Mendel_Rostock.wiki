@@ -1,0 +1,91 @@
+<div class="LanguageLinks">
+<table width="100%" style="clear: both; border-collapse: collapse; padding: 0; margin: 0; font-size: 85%;">
+<tr valign="top" style="background: #ffffff">
+<!--td style="width: 25px; padding-left: 0.5em;"></td>
+<td style="width: 10px; white-space: nowrap; padding: 4px 1em 0 0.5em; border-right: 1px solid #ffffff;">'''Languages:'''&nbsp;</td--><td style="padding: 1px 1em 0; background: #ffffff;">
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}|{{#language:en}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/ar|{{#language:ar}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/bg|{{#language:bg}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/ca|{{#language:ca}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/cs|{{#language:cs}}]]&nbsp;&bull;&nbsp;
+<!--[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/da|{{#language:da}}]]&nbsp;&bull;&nbsp;-->
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/de|{{#language:de}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/el|{{#language:el}}]]&nbsp;&bull;&nbsp;
+<!--[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/eo|{{#language:eo}}]]&nbsp;&bull;&nbsp;-->
+<!--[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/ee|{{#language:et}}]]&nbsp;&bull;&nbsp;-->
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/es|{{#language:es}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/fa|{{#language:fa}}]]&nbsp;&bull;&nbsp;
+<!--[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/fi|{{#language:fi}}]]&nbsp;&bull;&nbsp;-->
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/fr|{{#language:fr}}]]&nbsp;&bull;&nbsp;
+<!--[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/he|{{#language:he}}]]&nbsp;&bull;&nbsp;-->
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/hr|{{#language:hr}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/hu|{{#language:hu}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/it|{{#language:it}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/ro|{{#language:ro}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/ja|{{#language:ja}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/kr|{{#language:ko}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/lt|{{#language:lt}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/nl|{{#language:nl}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/no|{{#language:no}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/pl|{{#language:pl}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/pt|{{#language:pt}}]]&nbsp;&bull;&nbsp;
+<!--[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/ro|{{#language:ro}}]]&nbsp;&bull;&nbsp;-->
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/ru|{{#language:ru}}]]&nbsp;&bull;&nbsp;
+<!--[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/se|{{#language:sv}}]]&nbsp;&bull;&nbsp;-->
+<!--[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/sk|{{#language:sk}}]]&nbsp;&bull;&nbsp;-->
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/tr|{{#language:tr}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/ua|{{#language:uk}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/zh_cn|{{#language:zh-cn}}]]&nbsp;&bull;&nbsp;
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/zh_tw|{{#language:zh-tw}}]]&nbsp;&bull;&nbsp;
+<!--[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/eu|{{#language:eu}}]]-->
+[[{{{1|:{{NAMESPACE}}:{{BASEPAGENAME}}}}}/he|{{#language:he}}]]&nbsp;&bull;&nbsp;
+</td></tr></table></div>
+<noinclude>
+{{Development
+|name = Mendel Rostock
+|status = working
+|image = Mendel_Rostock.jpg 
+|description = Mendel Rostock (modified in Jena).
+|license = GPL
+|author = electronic things
+|reprap = Mendel Rostock
+|categories =
+{{tag|Mendel Rostock}},
+{{tag|Mendel Rostock Development}},
+{{tag|Mendel Variations}}
+|cadModel = [http://www.thingiverse.com/thing:1369364/#files thingiverse]
+|url = [https://www.electronic-things.de/shop/RepRap-Shop/3D-printer-sets/Mendel-Rostock-DIY-Kit.html electronic things]
+}}
+This articel is for all, who are interested in the RepRap model '''Mendel Rostock''' (modified in Jena by electronic things) and want to know how this 3D-printer will be constructed. Hereinafter we will explain step by step how the printer will '''be built up''' and this procedure will be illustrated with pictures.
+
+== '''Building up the printer chassis''' ==
+
+In order to build up a 3D printer the '''framework''' has to be arranged together with the '''mounting of the end-effector'''. Wooden panels form the body of the printer. It consists of a '''base plate''', a '''top plate''' and '''four side walls'''. The original consists of two side walls, but for stability reasons, we use more. First, these panels we be fitted. '''Silver steel bars''' and '''ABS printed filament parts''' form the so-called tower (guide rails of the suspensions). In a next step the top and base plate will be connected together with the four side walls (see '''Figure 2'''). The walls serve the stability and are useful for the attachment of subsequent components such as the electronics. Thereafter, the silver steel bars and the corresponding brackets from ABS filament are mounted. Before attaching the cover, make sure that the '''plain bearings''' are pushed onto the bars.
+[[File:IMG 3425.jpg |100px|thumb|none|Figure 2: The printer frame]]
+
+== '''End-effector''' ==
+
+The end-effector consists of '''penholder''', '''platform''' and '''hotend'''. The penholder here represents the support for the hotend. First, '''the joints''' are inserted into the gaps of the platform. Later on there will be the '''attachment of the printer arms'''. The '''hose clip''' is screwed directly into the hotend and the assembly is fixed in the penholder. Concerning the hose clip, we have introduced a new system with a screw. The already built-up end-effector will be pictured in '''Figure 3'''. 
+[[File:Endeffektor.jpg |100px|thumb|none|Figure 3: End-effector]]
+
+== '''Suspension''' ==
+
+The '''production of arms''' is done by the installation of '''6 mm aluminum hollow tubes''' into the '''jaws'''. Jaws thereby designate the ends of the printer arms through which the '''arms''', the '''end-effector''' as well as the extended '''sledges''' (carriages) are joined together. The carriages are located on the vertical guide rails, the '''towers'''. They are hung through '''cable ties''' on the bearings on the silver steel bars. 
+When attaching the '''strapes''' one end is clamped and fixed between the carriage and belt tensioner. After turning the belt around '''pulley''' and ball bearings, the other end of the strap is clamped in the second tensioner and fixed. '''Figure 4''' illustrates the entire suspension. This allows the tensioning of the belt, as opposed to the original Rostock. In addition to the slides a screw will be screwed in, which will later limit the '''end triggers'''. 
+[[File:Aufhängungl.jpg |100px|thumb|none|Figure 4: The suspension]]
+
+== '''Electronics''' ==
+
+Regarding the electronic components, the '''end switches''' are attached to the ABS-parts at the top of the tower and the '''stepper motors''' mounted at the feet of the printer under the base plate. On top of the bottom plate will be the attachment of the heat bed. The use of compression springs is an important factor to level the heater bed at any time. In '''Figure 5''', the heat bed incl. glass plate is illustrated.
+[[ File:Heizpad mit Glasplatte.JPG |100px|thumb|none|Figure 5: Heatbed with glass plate]]
+
+== '''Extruder''' ==
+
+Our '''extruder''' is a modified wade extruder, which will be used to drive the filament. The material opening has been modified in order to screw a hose clamp into. By connecting both hose clamps (+extruder and effector) with the help of the Teflon tube, the filament can be shipped through. The drive is realized by a stepping motor, which drives the filament via translation. In order that the screw grasps the filament, a '''ball bearing''' will be installed on the opposite side, wherein the sideways force exerted on the material by pressure springs is adjustable. In '''Figure 6''', the extruder is ready. After building and installing the electronics and the configuration / calibration of repeating firmware and software, the printer is ready. 
+[[File:Extruder.png |100px|thumb|none|Figure 6: Extruder]]
+
+
+If you have questions about the structure in detail, please contact us via '''E-Mail''' to: '''[email removed]''' or by '''phone''': '''+49 (0) 3641 50 96 06'''. A detailed assembly instruction will be in the attached '''pdf-Document''' on our blog: '''[https://electronic-things.de/35-news/reprap/56-wie-baue-ich-den-mendel-rostock-auf.html electronic things]''' .
+
+
+Here is full metal extruder [http://www.reprap.cn/full-metal-extruder-with-motor-p-203.html?cPath=20]

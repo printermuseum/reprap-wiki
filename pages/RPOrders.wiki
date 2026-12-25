@@ -1,0 +1,24 @@
+-- Main.EdSells - 08 Jun 2006
+
+== RP Orders for the RepRap team ==
+
+This page is for the RepRap team to upload their components to be built on the RP m/c.
+
+Detailed design methods for RP builds can be found at [[HintsForUsingTheStratasysDimensionRPMachine|Hints For Using The Stratasys Dimension RP Machine]].
+
+* After you have uploaded the STL (filename style defined in the [[StyleGuide|Style Guide]]), please enter the details into the table below
+* Email Ed to let him know there's an order on the wiki
+* Your STL will be deleted from the wiki after it has been built so please keep your own backup.
+
+{| border="1"
+|-
+| '''Qty''' || '''Filename'''   || '''Owner'''  ||  '''Component's ETA before postage'''  
+|-
+| 1 ||  [[[[image:RPOrders-railed_poly-holder.stl|railed_poly-holder.stl]]  ||  Vik  ||  Completed  |thumb]]
+|-
+| 3 ||  [http://reprap.org/pub/Main/Screw-drivenLinearStage/stage_linkage_1_of.stl Stage linkage]  ||  Vik  ||  Completed  
+|-
+| 1 ||  [http://reprap.org/pub/Main/RPOrders/drive-coupling.stl Drive coupling]  ||  Vik  ||  Completed  
+
+[[Category:Other 3D printers]]
+[[Category:3D model manufacturing]]

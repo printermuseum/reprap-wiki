@@ -1,0 +1,30 @@
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]]Forum/Mailing List</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?53,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=Please Log In and Edit=
+
+=Meetings=
+To be determined.
+
+=People=
+*[[User:Ablainey|Ablainey]]   Hi guys!..........just me then ;o)
+*[[User:Bodgeit|Bodgeit]]   Then there were two... ;-)
+
+== Related ==
+
+* [[UK Suppliers]]
+
+
+[[Category:United Kingdom RUG| ]]

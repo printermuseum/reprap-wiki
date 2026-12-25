@@ -1,0 +1,94 @@
+[[File:Reprap-gen2.png|right|300px]]
+
+__TOC__
+
+== Ficha ==
+{| class="wikitable" style="width:100%"
+|- 
+| <center>[[File:Solo_001_Thumb.jpg|thumb|Impresora Solo.]]</center>
+|
+* '''Nombre''': '''<font color="#0000FF">Solo</font>'''
+* '''Rango''': Jedi (16/07/2013)
+* '''Familia''': [[Prusa Mendel (iteration 2)|Prusa Mendel Iteration 2]]
+* '''Generación''': 2
+* '''Material''': Plástico ABS
+* '''Color''': Crema / negro
+* '''Electrónica''': [[RAMPS|RAMPS 1.4]]
+* '''Firmware''': [https://github.com/ErikZalm/Marlin Marlin 1.0.0]
+* '''Extrusor''': [http://www.thingiverse.com/thing:18379 Jonaskuehling Extruder]
+* '''Hot-End''': Buddha's head
+* '''Nacimiento''': 16/07/2013
+* '''Impresora Progenitora''': [http://www.reprap.org/wiki/Clone_wars:Impresora_PacleMAKER PacleMAKER]
+* '''Hijos''': 
+| <center></center>
+|}
+
+== Almacen de piezas fabricadas ==
+
+[http://www.reprap.org/wiki/Clone_wars:Impresora_J%26JSolo/Impressions Reporte de impresiones completo]
+
+Última actualización:
+
+{| class="wikitable" style="width:100%"
+| '''Fecha'''
+| '''Pieza'''
+| '''Fotos'''
+| '''Observaciones'''
+|-
+| 07/08/2013
+| [http://www.reprap.org/wiki/Clone_wars:_Prusa_iteraci%C3%B3n_3#Estructura_completa Clone wars: Prusa iteración 3]
+| <center>[[File:Solo_Impressio_AAG_i3_8-14_Z-axis with ball bearing socket_Thumb.jpg|thumb|z-axis with ball bearing socket]]</center>
+| Piezas Prusa i3. Soportes alternativo eje Z.
+|}
+
+== Proceso de construcción ==
+
+[http://www.reprap.org/wiki/Clone_wars:Impresora_J%26JSolo/Construccio Reporte completo]
+
+Última actualización:
+{| class="wikitable" style="width:100%"
+| '''Fecha'''
+| '''Componente'''
+| '''Foto'''
+| '''Observaciones'''
+|-
+| 27/07/2013
+|Base caliente
+| <center>[[File:Solo_Construccio_043_Mirall_Thumb.jpg|thumb|Halcon Milenario en posición.]]</center> 
+| Para tener una base super plana se colocó un espejo. Tener varios espejos sujetados con las pinzas es un buen sistema para dejar enfriar las piezas y poder despegarlas sin problemas mientras se siguen imprimiendo otras.
+|}
+
+== Compras de material ==
+
+[http://www.reprap.org/wiki/Clone_wars:Impresora_J%26JSolo/Compres Reporte de compras completo]
+
+Última actualización:
+
+{| class="wikitable" style="width:100%"
+| '''Compra'''
+| '''Recepción'''
+| '''Material'''
+| '''Foto'''
+| '''Observaciones'''
+|-
+| 11/07/2013
+| 12/07/2013
+| Filamento ABS
+|<center>[[File:Solo_Compres_080_Filament.jpg|thumb|ABS natural]]</center>
+| Lugar de compra: LEAPto3D
+
+|}
+
+== Cronología ==
+* '''16/10/2012''' - Inicio del proyecto.
+* '''26/10/2012''' - Compra de primeros materiales.
+* '''21/02/2013''' - Finalización de compra de todos los materiales.
+* '''06/06/2013''' - Inicio del montaje.
+* '''12/06/2013''' - Ascendida a 'Aspirante Padawan' (chasis finalizado).
+* '''24/06/2013''' - Ascendida a 'Padawan' (ejes completados y funcionando con la 'Marcha Imperial').
+* '''13/07/2013''' - Ascendida a 'Aspirate Jedi' (extruyendo con el Pronteface).
+* '''16/07/2013''' - Ascendida a 'Jedi' (cubo de calibración perfecto).
+* '''17/07/2013''' - Primera impresión útil: RAMPS holder (2 piezas).
+* '''23/07/2013''' - Firmware actualizado a Marlin 1.0.0.
+
+[[Category:Clone wars]]

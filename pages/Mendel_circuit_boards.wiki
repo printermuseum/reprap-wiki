@@ -1,0 +1,90 @@
+{{Template:Mendel Documentation Header|Mechanical Construction}}
+
+You may find the [[Mendel assembly data sheet]] useful during assembly. 
+
+== Top circuits ==
+
+=== BOM ===
+
+Total # of assemblies: 1		
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Name'''
+| align="center" style="background:#f0f0f0;"|'''Qty/assembly'''
+| align="center" style="background:#f0f0f0;"|'''Total Qty'''
+| align="center" style="background:#f0f0f0;"|'''Type'''
+|-
+| motherboard-plate.par||1||1||Sheet [[Media:Mendel motherboard-plate.par.png|image]] [[Media:Motherboard-plate.par.dxf‎|DXF]]
+|-
+| extruder-controller-v2-2.par||1||1||PCB
+|-
+| reprap-mother-board-v1.1.par||1||1||PCB
+|-
+| m3-capx20.par||6||6||Fastener
+|-
+| m3-nut.par||12||12||Fastener
+|-
+| m3-nylock.par||6||6||Fastener
+|-
+| m3-washer.par||24||24||Fastener
+|-
+| 
+|}
+
+=== Assembly ===
+
+M3 nuts are used as spacers to elevate the boards slightly. This will help get your wiring neater later.
+
+[[Image:circuit-board-top-assembly.PNG|500px]]
+
+
+== Bottom circuits ==
+
+=== BOM ===
+
+Total # of assemblies: 1		
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Name'''
+| align="center" style="background:#f0f0f0;"|'''Qty/assembly'''
+| align="center" style="background:#f0f0f0;"|'''Total Qty'''
+| align="center" style="background:#f0f0f0;"|'''Type'''
+|-
+| stepper-plate.par||1||1||Sheet [[Media:Stepper-plate.par.png|Image]] [[Media:Stepper-plate.par.dxf‎|DXF]]
+|-
+| xlr-bracket_1off.par||1||1||RP
+|-
+| stepper-motor-driver-v2-3.par||3||3||PCB
+|-
+| usb-female-pcb.par||1||1||PCB
+|-
+| xlr-3-pin-male-d-type.par||1||1||Electronics
+|-
+| m4-nylock.par||12||12||Fastener
+|-
+| m4-nut.par||2||2||Fastener
+|-
+| m4-washer.par||52||52||Fastener
+|-
+| m4x16-cap.par||12||12||Fastener
+|-
+| m4x40-cap.par||2||2||Fastener
+|-
+| 
+|}
+
+=== RP parts ===
+
+[[Image:circuit-board-bottom-printed-parts.PNG]]
+ 
+
+=== Assembly ===
+
+Stepper driver PCBs are elevated from the sheet by two washers.
+
+[[Image:circuit-board-bottom-assembly.PNG|500px]]
+
+The power and USB connections are held on by two 40mm M4 cap screws with their heads under the board pointing upwards.  First secure the XLR male connector using two ordinary nuts and washers.  Then add the USB board (no washers underneath) and secure that with nylocks and washers on top. 
+
+----
+Back to [[Mendel mechanical construction]] root.
+
+[[Category:Mendel]]

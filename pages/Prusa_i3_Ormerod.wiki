@@ -1,0 +1,44 @@
+{{Languages}}
+
+{{Development
+|name = Prusa i3 Ormerod
+|status = working
+|image = Prusa i3 Ormerod.jpg
+|description = Prusa Mendel Iteration 3 rework based Prusa i3 Rework and Ormerod 2.
+|license = [[GPL]]
+|author = Replikeo
+|reprap = Prusa i3
+|categories = {{tag | Prusa i3 Derivate}}, {{tag | Ormerod}}, {{tag | Cartesian-XZ-head}} 
+|cadModel = [https://github.com/replikeo/Prusa-i3-Ormerod gitHub]
+}}
+
+The '''Prusa i3 Ormerod''' is a fusion of two famous 3D printers, Prusa i3 and Ormerod. It is completely open source including extruder (Quick set hotend) and electronics (Duet board). 
+
+The aim of this project is to come back to the roots of the Reprap project, a completely open source 3D printer and to keep the best results and features on the market. 
+
+The machine's design files and the assembly instructions are licensed [https://github.com/replikeo/Prusa-i3-Ormerod under the GPL licence].
+
+== Assembly instructions ==
+
+[[Image:Prusa i3 Ormerod.jpg|right|thumb|400px|Overview of the Prusa i3 Ormerod.]]
+
+# [http://wiki.replikeo.com/index.php?title=Prusa_i3_Ormerod_-_Single_Extruder Prusa i3 Ormerod documentation] 
+
+== Features ==
+
+* Open source Extruder [https://github.com/reprappro/Quick-set-hot-end Quick set hot end] - Bowden type
+* Prusa i3 frame and mechanics;
+* Z auto bed leveling with inductive sensor & MK3 aluminium heatbed
+* Current electronics based on Arduino + Ramps 1.4
+
+=== Under development ===
+
+* Duet board controller with web browser
+
+==How to get it?==
+
+* [https://github.com/replikeo/Prusa-i3-Ormerod All sources on github]
+* [http://www.replikeo.com/en/12-3d-printer-kits Kits available]
+
+[[Category:Prusa i3 Ormerod| ]]
+[[Category:Prusa i3| ]]

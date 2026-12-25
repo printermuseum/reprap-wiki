@@ -1,0 +1,48 @@
+
+[[Category:Thames Valley RUG]]
+
+== First Steps FAQ ==
+'''This page is intended to create an introductory guide for those new to RepRap, please add links or text that you think will help'''
+
+== YouTube Tutorials==
+For those new to RepRap you should watch the two parts of Malcolm Napier's presentation recorded at OGGCamp11
+[http://www.youtube.com/watch?v=kEyFmMt9tRU Part1]
+[http://www.youtube.com/watch?v=IWyesE01x9c Part2]
+
+Follow on with this
+[http://www.youtube.com/watch?v=B3D56IpACME introduction to 3D printing]
+
+Visual guide to [http://www.youtube.com/watch?v=7C43gYagkws Makergear Prusa Mendel]
+
+Learning about  [http://www.youtube.com/watch?v=mO5pxgNHWsU different machines and price points]
+
+== Useful Documents ==
+
+* [http://garyhodgson.com/reprap/prusa-mendel-visual-instructions/ Prusa Mendel Visual Instructions]
+* [[The_incomplete_reprap_beginner%27s_guide]]
+
+== FAQ ==
+
+Q: How do I get to the main wiki page, is there a short url?
+
+A: there is a bitly shortlink, just type "j.mp/tvrrug" into your browser
+
+Q: What electronics are used for the TVRRUG RepRap
+
+A: @folknology is leading a project to create a custom set of e-modules. They will be Arduino compatible.
+   [http://solderpad.com/folknology/open-motion-controller Main controller unit]
+   [http://solderpad.com/folknology/dual-stepper-motor-module Dual Stepper Controller unit (at least 2 required per machine)]
+   [http://solderpad.com/folknology/numeric-controller Optional Numeric unit]
+   [http://solderpad.com/folknology/atx-psu-adaptor-widget Power Adapter unit]
+
+@folknology gave a [https://groups.google.com/forum/?hl=en#!topic/tvreprapug/pVm2vDT1D9A tour of the electronics at an IRC meeting on 04/10/11], the minutes of which are on the google group.
+
+Since then the [https://groups.google.com/forum/?hl=en#%21topic/tvreprapug/1HjUv1DieAY design has been modified], which has also been discussed on the google group.
+
+Q: Why are we not using Arduino?
+
+A: the TVRRUG E-Mods will be more functional and lower cost, modular and easy to solder.
+
+Q: What software tools are available?
+
+A: There is a good list at [[Useful_Software_Packages]] We are using OpenSCAD for print design and EagleCAD for electronics.

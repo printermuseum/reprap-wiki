@@ -1,0 +1,102 @@
+== Ficha ==
+
+{| class="wikitable" style="width:100%"
+|- 
+| <center>[[File:Eje_x_z.jpg|150px]]</center>
+|
+* '''Nombre''': '''<font color="#0000FF">Zeus</font>'''
+* '''Rango''': Jedi (23/02/2014)
+* '''Familia''': [[Prusa i3/es|Prusa i3]]
+* '''Creador''': Antonio Alcocer
+* '''Generación''': 
+* '''Material''': Metacrilato
+* '''Color''': Transparente
+* '''Electrónica''': Mega2560 + [[RAMPS|RAMPS 1.4]]
+* '''Firmware''': Marlin
+* '''Extrusor''': Jonaskuehling 3mm
+* '''Hot-End''': J-Head MKiv 0.35mm
+* '''Nacimiento''': 02/02/2014
+* '''Hijos''': 
+| <center>[[File:Logo cuadrado.jpg|150px]]</center>
+|}
+
+== Cronología ==
+* '''23/02/2014''' - Ascendido a 'Jedi'.
+* '''02/02/2014''' - Ascendido a 'Aspirantes a Jedi'.
+* '''02/02/2014''' - Montaje del hot end.
+* '''25/01/2014''' - Preparación de la fuente de alimentacion de un pc.
+* '''22/01/2014''' - Soldado del cableado para conectarlo a la ramps.
+* '''16/01/2013''' - Soldado y montaje de la cama caliente.
+* '''12/01/2014''' - Soldado de las patillas de los drivers StepStick Pololu A4988
+* '''29/12/2013''' - Terminado el montaje del extrusor.
+* '''28/12/2013''' - Ascendida a 'Padawan' (ejes completados).
+* '''28/12/2013''' - Terminado el eje X y el eje Z.
+* '''20/12/2013''' - Ascendido a 'Aspirante Padawan' (Terminada la estructura de la base).
+* '''20/12/2013''' - Inicio del montaje.
+* '''17/12/2013''' - Recogida de los materiales.
+* '''17/12/2013''' - Inscrito en la academia Jedi.
+* '''13/12/2013''' - Compra de primeros materiales.
+* '''05/12/2013''' - Inicio del proyecto.
+<!--
+* '''17/07/2013''' - Primera impresión útil: RAMPS holder (2 piezas).
+-->
+
+== Compras de material ==
+
+[http://www.reprap.org/wiki/Clone_wars:Impresora_Zeus/Compras Reporte de compras completo]
+
+Última actualización: 02/01/2014
+
+{| class="wikitable" style="width:100%"
+| '''Compra'''
+| '''Recepción'''
+| '''Material'''
+| '''Foto'''
+| '''Comprado en'''
+| '''Observaciones'''
+|-
+| 30/12/2013
+| 02/01/2014
+| Kit 5 Disipadores driver A4988 Pololu
+| <center>[[File:pi3_kit_5_disipadores.jpg|150px]]</center>
+| 3despana.synology.me
+| 
+|}
+
+== Proceso de construcción ==
+
+[http://www.reprap.org/wiki/Clone_wars:Impresora_Zeus/Construccion Reporte completo]
+
+Última actualización: 12/01/2014
+{| class="wikitable" style="width:100%"
+| '''Fecha'''
+| '''Componente'''
+| '''Foto'''
+| '''Descripcion'''
+|-
+| 12/01/2014
+|A4988 con patillas
+| <center>[[File:A4988_empatillados.jpg|thumb]]</center>
+|Soldado de las patillas de los drivers StepStick Pololu A4988.
+|}
+
+== Almacen de piezas fabricadas ==
+
+[http://www.reprap.org/wiki/Clone_wars:Impresora_Zeus/Impresiones Reporte de impresiones completo]
+
+Última actualización: 05/03/2014
+{| class="wikitable" style="width:100%"
+|
+| '''Fecha'''
+| '''Pieza'''
+| '''Fotos'''
+| '''Descripcion'''
+|-
+| 5
+| 05/03/2014
+| [http://www.thingiverse.com/thing:82480 Minions]
+| <center>[[File:Zeus_minions.jpg|thumb]]</center>
+| Minions.
+|}
+
+[[Category:Clone wars]]

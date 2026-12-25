@@ -1,0 +1,94 @@
+{{Languages|iTopie}}
+
+{{RepRapNavigation|name=iTopie}}
+
+{{Development
+|name = iTopie
+|status = Working
+|image = ITopie_RepRap_2.png
+|description = Prusa i3 evolution.
+|license = [[GPL]]
+|author = Skarab
+|reprap = Prusa i3
+|categories = {{tag|iTopie}}
+|cadModel = [https://github.com/lautr3k/RepRap-iTopie GitHub]
+|url = [http://forums.reprap.org/read.php?151,443928 RepRap Forum]
+}}
+
+[[Category:development]]
+[[Category:Prusa i3]]
+[[Category:Prusa i3 Development]]
+[[Category:Prusa Mendel Development]]
+[[Category:Prusa Mendel]]
+[[Category:Mendel_Development]]
+[[Category:Mendel Variations]]
+[[Category:Cartesian-XZ-head]]
+
+=== Introduction ===
+The iTopie is a derivative of the very popular [[Prusa i3]], the main purpose of this new machine is to save assembly time, especially for workshops. The second goal is to increase rigidity.
+100% MDF structure seems to be the best solution, rigid, cheap, no vibration and if we accept that a 3D printer is a CNC with an extruder, then this machine becomes more self-replicant. 
+'''Note:''' The plastic parts of the X and Z axes are compatible with the [[Prusa i3]].
+
+
+=== Specifications ===
+{| class="wikitable" width="50%"
+ |----
+ ! scope="row" | Envelope (x/y/z)
+ | align="center" | 390 x 440 x 440 mm
+ |----
+ ! scope="row" | Print volume (x/y/z)
+ | align="center" | 200 x 200 x 230 mm
+ |----
+ ! scope="row" | Printed parts<br/>(min + optionals)<br/>(exc. extruder)
+ | align="center" | 14 pcs + 6 pcs
+ |}
+
+=== Sources ===
+All source files are available and maintained on GitHub at https://github.com/lautr3k/RepRap-iTopie.
+
+OpenSCAD version (cnc and laser cut) :
+[[Image:ITopie_OpenSCAD.png|450px]]
+
+Onshape version by Kabir Costa : [http://grabcad.com/library/itopie-3d-printer-onshape-cad-1 GrabCAD] [http://cad.onshape.com/documents/5828f903961f70108c588554/w/a2c2a86dc69e1a6ad89ee0fa/e/aa64340aebc66319abedbd3c Onshape]
+
+=== Videos ===
+'''Tom's 3D - Build your own 3D Printer:'''
+
+1 - [http://toms3d.org/2016/03/22/build-3d-printer-frames-linear-motion/ Frames and Linear Motion!]
+<videoflash>E5FqrycYL40</videoflash>
+
+=== Discussions ===
+[http://forums.reprap.org/read.php?151,443928 Forum] (en)
+[http://forums.reprap.org/read.php?110,444349 Forum] (fr)
+[http://webchat.freenode.net/?channels=reprap-fr IRC] (fr)
+
+=== 3D Views ===
+<gallery widths=200px heights=200px perrow=3>
+Image:ITopie_RepRap_1.png
+Image:ITopie_RepRap_2.png
+Image:ITopie_RepRap_3.png
+Image:ITopie_RepRap_4.png
+Image:ITopie_RepRap_5.png
+Image:ITopie_RepRap_6.png
+</gallery>
+
+
+=== Photos ===
+more pictures here https://plus.google.com/photos/110888182764874196538/albums/6092202487244778161
+<gallery widths=200px heights=200px perrow=3>
+Image:ITopie_RepRap_7.png
+Image:ITopie_RepRap_8.png
+Image:ITopie_RepRap_9.png
+Image:ITopie_RepRap_10.png
+Image:ITopie_RepRap_11.png
+Image:ITopie_RepRap_12.png
+Image:ITopie_RepRap_14.jpg
+Image:ITopie_RepRap_15.jpg
+Image:ITopie_RepRap_16.jpg
+Image:ITopie_RepRap_18.jpg
+Image:ITopie_RepRap_19.jpg
+Image:ITopie_RepRap_20.jpg
+Image:ITopie_RepRap_21.jpg
+Image:ITopie_RepRap_22.jpg
+Image:ITopie_RepRap_23.jpg
+</gallery>

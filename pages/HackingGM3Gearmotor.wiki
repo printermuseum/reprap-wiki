@@ -1,0 +1,134 @@
+= Hacking the GM3 Gearmotor =
+
+[ <img src="" align="right">]
+
+The GM3 gearmotor is the standard motor for the RepRap extruder.  There are a couple things you can do to make it function better.  One simple thing you can do is lock the internal clutch which allows the motor to generate more torque without slipping.  You can also lubricate the gears and make the motor easier to mount / attach.
+
+[http://flickr.com/photos/hoeken/sets/72157605941433921/ You can view the full flickr set online.]
+
+<br clear="all"/>
+
+== Take it Apart ==
+
+=== Remove the main screws ===
+
+[http://flickr.com/photos/hoeken/2612724641/in/set-72157605941433921/ [[image:cache-2612724641_2af66b7ecc.jpg|thumb]]]
+
+These screws hold the two halves of the case together.  Remove them with a small screwdriver and put them in a tray for safekeeping.
+
+<br clear="all"/>
+
+=== Remove the retaining strap ===
+
+[http://flickr.com/photos/hoeken/2613559716/in/set-72157605941433921/ [[image:cache-2613559716_40d9459bd4.jpg|thumb]]]
+
+This plastic retaining strap holds the motor into the plastic housing.  The easiest way to remove it is by using a thin flathead screwdriver to pry one end of the strap over the holding tabs.  Once you get one side, it comes off very easily.  To put it back on, simply put one end over the tab, put it over the motor, and push it over the other tab with your finger.
+
+<br clear="all"/>
+
+=== Remove the motor ===
+
+[http://flickr.com/photos/hoeken/2612730953/in/set-72157605941433921/ [[image:cache-2612730953_7818910ddb.jpg|thumb]]]
+
+Removing the motor is simple.  Just pull it directly out of the housing.  Inserting it back in is similarly easy.
+
+<br clear="all"/>
+
+=== Open the case ===
+
+[http://flickr.com/photos/hoeken/2613566120/in/set-72157605941433921/ [[image:cache-2613566120_0e9c810684.jpg|thumb]]]
+
+This is the trickiest part.  DO NOT USE TOO MUCH FORCE!  Insert your thumbs into the motor housing and gently pry apart.  There are plastic 'rods' that keep the housing together and they will 'pop' out.  If you use too much force, everything inside will go flying.  The key is to open it in a calm and controlled manner.  Also, you don't want to break the rods.
+
+<br clear="all"/>
+
+=== Look at the gearbox ===
+
+[http://flickr.com/photos/hoeken/2613569946/in/set-72157605941433921/ [[image:cache-2613569946_524ea897c6.jpg|thumb]]]
+
+This is the gearbox.  The order and positioning is important.  If you were doing this on your own, you would need to memorize it or take a picture.  Luckily, I have a picture of it right here for you.  It's pretty, right?
+
+<br clear="all"/>
+
+=== Remove the 'D' shaft ===
+
+[http://flickr.com/photos/hoeken/2631490412/in/set-72157605941433921/ [[image:cache-2631490412_0781bed105.jpg|thumb]]]
+
+The second, 'D' shaped shaft is only lightly attached.  Grab it and rotate it to remove it.  It should come off with very little force.
+
+<br clear="all"/>
+
+=== Remove the gear train ===
+
+[http://flickr.com/photos/hoeken/2631490964/in/set-72157605941433921/ [[image:cache-2631490964_83fa2ef76c.jpg|thumb]]]
+
+With the D shaft removed, the gear train will easily slide out.
+
+<br clear="all"/>
+
+=== Remove the lower drive gear ===
+
+[http://flickr.com/photos/hoeken/2631491320/in/set-72157605941433921/ [[image:cache-2631491320_c789075a16.jpg|thumb]]]
+
+Pull the green gear off the drive shaft and put it to the side.  An easy way is to hold the drive shaft on the table vertically and push down on the 2nd gear.
+
+<br clear="all"/>
+
+=== Remove the upper drive gear ===
+
+[http://flickr.com/photos/hoeken/2631491594/in/set-72157605941433921/ [[image:cache-2631491594_40178371d6.jpg|thumb]]]
+
+The upper drive gear has an integrated clutch.  Remove the drive gear just like you did above by pushing down on the gear itself, sliding it away from the clutch.
+
+<br clear="all"/>
+
+== Lock the clutch ==
+
+The drive gear has inner notches that match up with the clutch / flat drive shaft.  When the torque is too high, the clutch compresses and 'slips' to the next notch.  Our goal is to make it so that the drive gear is directly locked to the clutch.  We'll do that in 2 different ways:  gluing the drive gear to the clutch, and filling the gaps between the clutch that allow it to slip.
+
+=== Clean the drive gear / clutch ===
+
+[http://flickr.com/photos/hoeken/2630670577/in/set-72157605941433921/ [[image:cache-2630670577_2c53a11814.jpg|thumb]]]
+
+Use a Q-tip and some rubbing alcohol to clean the surfaces of the drive gear and clutch.  This will allow you to get a better bond between the two.  Make sure you clean off all the rubbing alcohol when you're done.  If you wait a few minutes, it will evaporate.
+
+<br clear="all"/>
+
+=== Score the drive gear / clutch ===
+
+[http://flickr.com/photos/hoeken/2630670865/in/set-72157605941433921/ [[image:cache-2630670865_eb0baeee06.jpg|thumb]]]
+
+'''Carefully''' take an X-acto knife, or other sharp tool and score the top of the drive gear and the bottom of the clutch.  This will give better surface area, and provide better adhesion for the superglue.  Make sure you dont cut yourself!
+
+<br clear="all"/>
+
+=== Glue it! ===
+
+[http://flickr.com/photos/hoeken/2630671361/in/set-72157605941433921/ [[image:cache-2630671361_02a9ae3b7f.jpg|thumb]]]
+
+Using some superglue, glue the drive gear to the bottom of the clutch.  Hold it tightly for a few minutes to guarantee a solid bond.  You may need to do this twice to get a really solid bond.
+
+<br clear="all"/>
+
+=== JBWeld / Epoxy it! ===
+
+[http://flickr.com/photos/hoeken/2630671665/in/set-72157605941433921/ [[image:cache-2630671665_4c8b0a5d53.jpg|thumb]]]
+
+Mix up some JBWeld, or ideally some epoxy. I used some JBWeld because it is easy to see. Make sure you mix it thoroughly.  You'll then want to apply it to the crevices between the clutch and the drive gear.  You need to be very careful during this step, otherwise you'll get it into the gear teeth (as I did.)  This isn't fatal, but it means you have to clean things a bit and its a hassle.
+
+<br clear="all">
+
+=== Re-assemble it ===
+
+[http://flickr.com/photos/hoeken/2631493680/in/set-72157605941433921/ [[image:cache-2631493680_a89068f812.jpg|thumb]]]
+
+Put all the gears back in the proper order.  Use the pictures if you dont remember.  Once you have them together, turning the drive shaft should turn all the gears.  Once you are satisfied you have the gears in right, simply follow the directions, but in reverse.  Everything should fit together gently.  DO NOT FORCE ANYTHING!  If it doesn't fit right, chances are that you are doing it wrong.  Just relax, figure out where things go and take your time.  Breaking a motor will just cause more problems.
+
+<br clear="all"/>
+
+== Further reading ==
+
+* [[Nophead's Extruder Tweaks]] have some more tips for tweaking this motor and the extruder it drives.
+* [[Magnetic Rotary Encoder 1.0]] was designed to mount to this GM3 gear motor.
+
+[[Category:General motion control]]

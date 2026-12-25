@@ -1,0 +1,54 @@
+<includeonly>
+{{#widget:if|a={{{status|Unknown}}}|b=Unknown|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Abandoned|then=<style>.devBox{background-color:#000000;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Obsolete|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Concept|then=<style>.devBox{background-color:#FF9933;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Experimental|then=<style>.devBox{background-color:#00B;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Working|then=<style>.devBox{background-color:#009200;}</style>}}
+
+<div class="devBox" style="float: right; width:240px;color: white; padding-top: 3px; padding-bottom: 5px; font-weight: bold;">
+[[Image:Crystal Clear action run.png|left|40px]] <span style="font-size: 130%;">{{{name|{{PAGENAME}}}}}</span><br />
+Release status: {{{status|unknown}}}[[Category:{{{status|Unknown status}}} developments]]
+<div style="background-color: white; margin-left: 5px; margin-right: 5px; padding-top: 5px; color: black; font-weight: normal;">
+[[Image:{{{image|No image available.png}}}|center|190px]]
+</div>
+</div>
+[[Category:Development]]
+</includeonly><noinclude>
+
+{| style="float: right"
+|{{Development
+<!--Header-->
+|name = Portable Skeinforge
+|status = Experimental
+<!--Image-->
+|image = Skeinforge.jpg
+<!--General-->
+|description = A portable version of Skeinforge
+|license = GNU Affero General Public License
+|author = Kliment
+|reprap = 
+|categories = 
+|cadModel = 
+|url = http://koti.kapsi.fi/~kliment/sfwin/
+}}
+|}
+
+==About==
+Thumb drive executable Skeinforge.  It does not touch your home directory, and saves all changes locally. You do not need to have Python installed to run this, so will run on any computer, even those where you do not have permissions to install Python (for example locked-down work machines). Use the exe file on Windows machines (that have no Python installed by default) and the skeinforge.py file as usual on Mac OS or Linux.
+
+==Why use it?==
+This is a compiled version of [[Skeinforge]] which provides some functionality not available in standard Skeinforge 40:
+
+* Able to run in Windows from an .exe file
+* The settings are saved into the same directory that you uncompress the file, so it allows you to run as many different versions of skeinforge as you want without them clobbering each other's profiles.
+* Python is compiled into the .exe so you can run this skeinforge on a machine without Python installed, which makes use of skeinforge on public computers much easier.
+
+==The Future==
+?
+
+==See Also==
+* [[Development]]
+* [[:Category: Development]]
+
+</noinclude>

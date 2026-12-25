@@ -1,0 +1,86 @@
+Collection of information about TMC2130 stepper driver boards. <br>
+And in particular; how to use solder jumpers on the driver board to switch between Standalone mode and SPI mode on TMC2130 driver boards
+
+==On-chip 5V regulator==
+Please note that there is an internal 5V linear regulator, on the chip itself, and the about 20mA that the logic on the chip uses, will cause the following heat dissipation at different stepper supply voltages[https://learn.watterott.com/silentstepstick/faq/#what-is-the-difference-between-silentstepsticks-with-3-5v-and-5v-logic-voltage]. 
+
+*0.1W @ VM=12V
+*0.3W @ VM=24V
+*0.6W @ VM=36V
+*0.8W @ VM=45V
+
+So a heat sink, that can help remove this heat from the board/chip, should always be used. 
+
+Good Heat Sink sizes. The bigger the better: 
+* Heatsink 9 x 9 x 12mm [https://shop.watterott.com/SilentStepStick-Heatsink-9-x-9-x-12]
+* Heatsink 14,5 x 15 x 13mm [https://shop.watterott.com/SilentStepStick-heatsink-145-x-15-x-13]
+
+=Hardware=
+==Watterott==
+Design files: https://github.com/watterott/SilentStepStick
+
+Versions: [https://github.com/watterott/SilentStepStick/blob/master/hardware/SilentStepStick-TMC2130_v11.pdf V1.0], [https://github.com/watterott/SilentStepStick/blob/master/hardware/SilentStepStick-TMC2130_v11.pdf V1.1], [https://github.com/watterott/SilentStepStick/blob/master/hardware/SilentStepStick-TMC2130_v20.pdf V2.0]
+
+Pictures: 
+
+:[[File:TMC2130-SPI-solder-jumper-1.jpeg|200px]]
+
+Pinout details:
+
+==makerbase==
+Design files: https://github.com/makerbase-mks/MKS-StepStick-Driver/tree/master/MKS%20TMC2130
+
+Versions: V1.0
+
+Pictures: <br>
+:[[File:mks-2130-SPI.jpg|200px]]<br>
+(R3 is typically a 0 ohm jumper chip)
+
+
+Pinout details:
+
+==BTT==
+Design files: 
+
+Versions: [https://github.com/bigtreetech/BIGTREETECH-TMC2130-V1.1 V1.1], [https://github.com/bigtreetech/BIGTREETECH-TMC2130-V2.0 V2.0], [https://github.com/bigtreetech/BIGTREETECH-TMC2130-V3.0 V3.0]
+
+Pictures: 
+<gallery>
+Image:BTT-2130-V11-SPI.jpg|V1.1
+Image:BTT-2130-V20-SPI.jpg|V2.0
+Image:BTT-2130-V30-SPI.jpg|V3.0
+</gallery>
+
+Pinout details:
+
+==Fysetec==
+Design files: https://wiki.fysetc.com/TMC2130
+
+''Versions:'' V1.0, V1.1, V1.2
+
+: V1.0 default is set up for Standalone mode, 
+: V1.1 default is set up for SPI mode.   
+: V1.2 is prepared with some of the pins going up. Default is set up for SPI mode. 
+Modes can be adjusted by changing solder jumpers, but maybe it is easier to simply get the the version that corresponds with your intended mode of use.
+
+''Pictures:'' 
+
+:A picture from [https://discuss.toms3d.org/hardware-f6/be-aware-with-chinese-fysetc-tmc2130-t384.html Tom's 3D Forum]<br>
+:[[File:fysetec-2130-SPI-forum.jpg|150px]]<br>
+:Suggestion: use a 0R (zero ohm) 0603 or 0402 chip, to connect the CFG5 and CFG6 jumpers
+
+''Pinout details:''
+
+See Fysetec wiki: [https://wiki.fysetc.com/TMC2130/#wiring-diagram Wiring Diagram]
+
+''Max current:''
+
+There is a 'Max current' to 'Voltage reference' calculator on the Fysetec wiki: [https://wiki.fysetc.com/TMC2130/#calculator Calculator]
+
+I like to have a low default setting, and then adjust using SPI commands
+
+0.3A => 0.42V on the adjusting screw<br>
+0.6A => 0.85V on the adjusting screw
+
+
+[[Category:Information Compilation| ]]

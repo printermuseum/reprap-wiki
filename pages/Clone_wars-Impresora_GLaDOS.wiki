@@ -1,0 +1,84 @@
+[[File:Reprap-gen1.png|right|300px]]
+
+== Introducción ==
+GLaDOS es el clon número 6. 
+
+== Méritos ==
+
+* [[File:Icono premio.png]] '''1er Clon de tipo Repstrap'''. Es la adaptación de un proyecto de CNC casero
+* [[File:Icono premio.png]] Se ha fabricado su propio Hot-end
+* [[File:Icono premio.png]] Es el primer clon en imprimir en PLA
+
+== Autor ==
+* Miguel Angel Herranz
+
+== Ficha ==
+{| class="wikitable" style="width:100%"
+|- 
+| <center>[[File:Clon GLaDOS.jpg|250px]]</center>
+|
+* '''Nombre''': '''<font color="#0000FF">GLaDOS</font>'''
+* '''Familia''': [http://reprap.org/wiki/RepStrap Repstrap]. Adaptación de un proyecto de CNC casera
+* '''Generación''': 1
+* '''Material''': 
+* '''Color''': 
+* '''Electrónica''': 
+* '''Firmware''': Propio
+* '''Extrusor''': [http://reprap.org/wiki/Wade%27s_Geared_Extruder Wade's extruder] (plástico de 3mm)
+** Piezas del extrusor impresas en Medialab-Maker, [[Makerbot Thing-o-matic: MADRE|MADRE]] y [[Makerbot_Thing-o-matic:_PADRE|PADRE]]
+* '''Hot-End''':  
+* '''Nacimiento''': 02/Febrero/2012 (primera pieza impresa), a las ??
+| <center>[[File:Glados.png|150px]]</center>
+|}
+
+== Fotos ==
+
+== Vídeos ==
+
+== Historial ==
+
+* Ultima hora: GLaDOS ha imprimido su primera pieza de una nueva Prusa!
+
+[[File:Mherranz_primera_pieza_001.JPG|300px]]
+
+Ver más a abajo para los detalles.
+
+* 2011-??-?? Hace unos meses ... :
+
+De momento he empezado a comprar materiales para hacer el fusor: barra de latón, brocas, nicromo, etc
+
+Esta imagen es del cabezal, con 0.5mm de diámetro:
+
+[[File:Mherranz_nozzle_001.JPG|200px|nozzle v001]]
+
+* 2011-01-25
+
+El anterior nozzle no funcionó muy bien. El PTFE dilataba y el nozzle se salia del PTFE al llevar un rato.
+
+Voy a probar un nuevo diseño, con el PTFE por dentro y usando aluminio.
+
+[[File:Mherranz_hotend_v002_parts.jpg|200px|hotend v002 despiece]]
+
+[[File:Mherranz_hotend_v002_assembled.jpg|200px|hotend v002 montado]]
+
+* 2011-02-01
+
+Hoy es un día para la historia (de GLaDOS, se entiende)
+
+Tras imprimir una moneda y un cubo de calibración bastante decentes ... ha imprimido su primera pieza! que emoción!
+
+Estos días atrás hubo un intento fallido, debido a que la base caliente no agarraba y problemas de disipación del heater-block, pero ahora parece que todo va bien.
+
+Pondré fotos en cuanto pueda, de momento solo esta la de portada de la impresora :)
+
+
+== Enlaces ==
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

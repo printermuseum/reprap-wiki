@@ -1,0 +1,235 @@
+
+
+{{Development
+<!--Header-->
+|name = Lalita
+|status = Working
+<!--Image-->
+|image = Lalita.jpg
+<!--General-->
+|description = a foldable RepRap 3D printer.
+|license = GPL
+|author = DiegoLale
+|Contributors =
+|reprap = FoldaRap
+|categories =
+{{tag|Mendel Variations}},
+{{tag|Foldable RepRap}},
+{{tag|Cartesian-XZ-head‎}},
+{{tag|RepRap machines}}
+|cadModel = 
+|url = https://github.com/DiegoLale/LALITA
+}}
+==Advertisement==
+'''''This is the first time this design is being published. PLEASE WAIT and give me time to publish all the information, please don't start to buy or build this design. I'm working on this page.''
+'''
+==Introduction==
+
+==Non printed parts==
+
+MAKERBEAM :
+{| border="1"
+|'''10mm x 10mm profile'''
+|'''Quantity'''
+|----
+|300mm long
+|4 pcs
+|----
+|200mm long
+|6 pcs
+|----
+|150mm long
+|4 pcs
+|----
+|60mm long
+|6 pcs
+|----
+|'''Others from makerbeam'''
+|'''Quantity'''
+|----
+|Square headed bolts 6mm
+|42 pcs
+|---
+|Regular nuts m3
+|58 pcs
+|----
+|Countersunk bolts m3 10mm
+|36 pcs
+|----
+|Cap head allen bolts m3 10mm
+|20 pcs
+|---- 
+|threaded rod m4 200mm
+|2 pcs
+|----
+|}
+
+MECHANICS:
+{| border="1"
+|'''Description'''
+|'''Quantity'''
+|----
+|stepper NEMA14
+|5 pcs
+|----
+|linear bearing lm6uu
+|10 pcs
+|----
+|bearing 623
+|4 pcs
+|----
+|Screw M5 x 40mm
+|4 pcs
+|----
+|Regular nuts M5
+|6 pcs
+|----
+|}
+'''This is not a complete list of all the parts and materials yet... i'm sorry, working on it!!'''
+
+==Printed Parts==
+{| border = "1"
+|'''Piece'''
+|'''Quantity'''
+|'''Description'''
+|'''link'''
+|----
+|[[File:Lalita_corner.jpeg|200px|thumb|left]]
+|12 pcs
+|print this w/o support material
+|[[File:Lalita_corner.stl]]
+|----
+|[[File:Y bar support.jpeg|200px|thumb|left]]
+|4 pcs
+|
+|[[File:SoporteBarra.stl]]
+|----
+|[[File:Motor Y.jpeg|200px|thumb|left]]
+|1 pc
+|Don't need support
+|[[File:MotorY.stl]]
+|----
+|[[File:Y forward.jpeg|200px|thumb|left]]
+|1 pc
+|
+|[[File:RodamientoY.stl]]
+|----
+|[[File:Y belt.jpeg|200px|thumb|left]]
+|1 pcs
+|Y belt holder for gt2
+|[[File:Correa.stl]]
+|----
+|[[File:Y bearing enclosure.jpeg|200px|thumb|left]]
+|3 pcs
+|
+|[[File:Linear bearing.stl]]
+|----
+|[[File:Base_giro.jpeg|200px|thumb|left]]
+|1 pcs + 1pcs mirroed
+|Print one normal and one mirroed
+|[[File:Basegiro.stl]]
+|----
+|[[File:Giro.jpeg|200px|thumb|left]]
+|1 pcs + 1pcs mirroed
+|Print one normal and one mirroed
+|[[File:Giro.stl]]
+|----
+|[[File:Barra sup.jpeg|200px|thumb|left]]
+|1 pcs + 1pcs mirroed
+|Print one normal and one mirroed
+|[[File:Barra sup.stl]]
+|----
+|[[File:Z motor.jpeg|200px|thumb|left]]
+|1 pcs + 1pcs mirroed
+|Print one normal and one mirroed
+|[[File:Z motor.stl]]
+|----
+|[[File:IdlerX motor.jpeg|200px|thumb|left]]
+|1 pcs
+|Remove the support material after print
+|[[File:IddlerX motor.stl]]
+|----
+|[[File:IddlerX i.jpeg|200px|thumb|left]]
+|1 pcs
+|
+|[[File:IddlerX i.stl]]
+|----
+|[[File:CarroX v2.jpeg|200px|thumb|left]]
+|1 pcs
+|
+|[[File:CarroX v2.stl]]
+|----
+|[[File:AluHotend.jpeg|200px|thumb|left]]
+|1 pcs
+|
+|[[File:Alu hot end.stl]]
+|----
+|[[File:E3d part A image.png|200px|thumb|left]]
+|1 pcs
+|
+|[[File:E3d part A.stl]]
+|----
+|[[File:E3d part B image.png|200px|thumb|left]]
+|1 pcs
+|
+|[[File:E3d part B.stl]]
+|----
+|[[File:Polea.jpeg|200px|thumb|left]]
+|6 pcs
+|
+|[[File:Correa623.stl]]
+|----
+|[[File:Y lock.jpeg|200px|thumb|left]]
+|2 pcs
+|
+|[[File:Y lock1.stl]]
+|----
+|[[File:Lalita Palometa.jpeg|200px|thumb|left]]
+|2 pcs
+|
+|[[File:Lalita Palometa.stl]]
+|----
+|[[File:Lalita Cono Palometa.jpeg|200px|thumb|left]]
+|2 pcs
+|
+|[[File:Cono palomenta.stl]]
+|----
+|}
+
+==Extruder==
+
+This extruder works with a [[MK8]] 1.75 drive gear and a 1/8" Male Thread Quick Connect
+
+PRINTED PARTS
+
+{| border = "1"
+|'''Piece'''
+|'''Quantity'''
+|'''Description'''
+|'''link'''
+|----
+|[[File:Bisagra.jpeg|200px|thumb|left]]
+|1
+|
+|[[File:Bisagra.stl]]
+|----
+|[[File:Soporte.jpeg|200px|thumb|left]]
+|1
+|
+|[[File:Soporte.stl]]
+|----
+|[[File:Cuerpo.jpeg|200px|thumb|left]]
+|1
+|You have to end drills with a 3mm drill
+|[[File:Cuerpo.stl]]
+|----
+|[[File:Palanca.jpeg|200px|thumb|left]]
+|1
+|You have to end drills with a 3mm drill
+|[[File:Palanca.stl]]
+|----
+|}
+
+'''This is not a complete list of all the printed parts... i'm sorry, working on it!!'''
+==External links==
+[https://groups.google.com/forum/?hl=es#!topic/asrob-uc3m-impresoras-3d/PGsidORiUXY]link to spanish reprap comunity. Topic of lalita.

@@ -1,0 +1,24 @@
+{{RAMPS}}
+
+{{Languages|RAMPS 1.5}}
+
+{{Развитие
+|image = ramps1-5.jpg
+|status = Действующий
+|name = RAMPS 1.5
+|описание = RepRap Arduino Mega Pololu Shield
+Arduino MEGA based modular RepRap electronics.
+|license = [[GPL]]
+|author = Edlab
+|reprap = Pololu Electronics
+|categories = {{tag|RAMPS}}  {{tag|8/16-bit board}}
+}}
+
+<br/>
+
+RAMPS 1.5 является вариацией популярных [[RAMPS]] плат, которая, как и все другие RAMPS платы, подключается к [[Arduino Mega]] для управления. Компоновка RAMPS 1.5 практически идентична компоновке [[RAMPS 1.4]]. Единственное реальное различие между ними - это МОП-транзисторы и предохранители.
+
+Both use the same mosfet but simply have them installed differently: the RAMPS 1.4 has them oriented sideways with a heatsink in away that allows it to be easily plugged and unplugged; the RAMPS 1.5 has the mosfets soldered flush to the surface with flush heatsinks on the bottom of the board.
+
+
+RAMPS 1.5 используют маленькие запаянные предохранители, а не крупные желтые предохранители, склонные к поломке на RAMPS 1.4.

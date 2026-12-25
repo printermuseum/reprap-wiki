@@ -1,0 +1,72 @@
+{{RepRapNavigation|name=HackerBot}}
+
+
+====Extruder====
+
+{| {{table}} border=1
+|+ '''Extruder support plate'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || AluExtruder Kit || https://opensourcehardware.it/en/extruders/548-bowden-full-metal-extruder-kit-175mm.html
+|-
+| align=center | 1 || nema17 2.5A stepper motor ||
+|-
+| align=center | 2 || M4x10 socket head screw || 
+|-
+| align=center | 2 || HNTF6-4 || T-nut
+|}
+
+
+[[File:AluExtruder.jpg|600px|thumb|center]]
+
+
+----
+
+
+Extruder Motor Wiring:
+
+<table border=1>
+<tr><td>'''MOTOR'''</td><td>'''PANEL CONNECTOR'''</td><td>'''CABLE (LiYY 4x0.25)'''</td><td>'''A4988/DVR8825'''</td></tr>
+<tr><td>RED</td><td align=center>&raquo; 1 &laquo;</td><td>Yellow</td><td>1A</td></tr>
+<tr><td>BLU</td><td align=center>2</td><td>White</td><td>1B</td></tr>
+<tr><td>GREEN</td><td align=center>3</td><td>Green</td><td>2A</td></tr>
+<tr><td>BLACK</td><td align=center>4</td><td>Brown</td><td>2B</td></tr>
+</table>
+
+
+[[File:Hackerbot step 41.2b.jpg|600px|thumb|center|Hackerbot Extruder motor wiring]]
+
+
+
+'''Cable wiring scheme:'''
+
+<table border=1>
+<tr><td>'''PANEL CONNECTOR'''</td><td>'''CABLE'''</td><td>'''note'''</td></tr>
+<tr><td align=center>1 &laquo;</td><td>SILICON RED</td><td>Extruder power +</td></tr>
+<tr><td align=center>2 &laquo;</td><td>SILICON BLACK</td><td>Extruder power ground</td></tr>
+<tr><td align=center>3 &laquo;</td><td>LiYY BROWN</td><td>NTC</td></tr>
+<tr><td align=center>4 &laquo;</td><td>LiYY WHITE</td><td>NTC</td></tr>
+</table>
+
+
+
+====Extruder bowden====
+
+PTFE bowden tube is 2mm inner diameter, 4mm outer diameter and total length of one bowden tube is 900mm
+
+[[File:Hackerbot step 43.jpg|600px|thumb|center|Hackerbot bowden]]
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #FFFBCC; border: 1px solid #FFCC01; text-align:center; font-size:x-large;">'''** EXTRUDERS COMPLETE **</div>
+
+
+----
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #00FF00; border: 1px solid #808080; text-align:center; font-size:x-large;">'''** GO TO >> [[HackerBot pre-flight check]] **</div>
+
+[[Category:HackerBot|extruder]]

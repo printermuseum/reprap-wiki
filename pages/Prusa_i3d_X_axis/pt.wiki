@@ -1,0 +1,325 @@
+<big><u> LINGUA / LANGUAGE </u></big>
+
+{{Prusa i3d Language}}
+
+{{Prusa i3d sumario_PT}}
+{{Note|Esta página está em desenvolvimento... Porque o nome mk2b poderia confundir com a MK2 alteramos o nome para [[Prusa i3d]]}}
+
+==Montagem dos eixos==
+
+===Eixo X===
+
+====Introduzir os rolamentos====
+
+::'''Materiais necessários:'''
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" | Descrição
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] ou [[File:DrylinRJ4JP-01-08.JPG|100px|]] || Rolamento linear de esferas LM8UU ou RJ4JP-01-08 || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- || 4
+|-align="center"
+| [[File:Eixoxesq.JPG|200px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/x-axis-motor-end-husilloTR8.stl x-axis-motor-end-husilloTR8.stl] || Peça da extremidade esquerda do Eixo X onde está fixado o motor Nema 17 desse eixo. || 1
+|-align="center"
+| [[File:Eixoxdir.JPG|200px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/x-axis-idler-end-husilloTR8_v2.stl x-axis-idler-end-husilloTR8_v2.stl] || Peça da extremidade direita do Eixo X onde está fixado o tensor da correia para esse eixo. || 1
+|-align="center"
+| [[File:Porca8.jpg|200px|]] || Porca com Flange || Porca para veio maquinado com passo de passo 2mm de 8mm dia || 2
+|-align="center"
+| [[File:M3paraf.jpg|100px|]] || M3x10mm || Parafuso Sextavado interior M3 com compprimento de 10mm || 4 ou 8
+|-
+|}
+
+::'''Montagem:'''
+::<gallery>
+File:Eje X-Paso 1 A.png|Passo A
+File:Eje X-Paso 1 B.png|Passo B
+File:Eje X-Paso 1 C.png|Passo C
+File:01Passo.jpg|Passo D
+File:02_Passo.jpg|Passo E
+File:02Passo.jpg|Passo F
+</gallery>
+
+====Preparar o tensor do Eixo X====
+
+::'''Materiais necessários'''
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" | Descrição
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:DSC00082.JPG|200px|]] || Polia GT2 20 dentes || Polia para alinhamento da correia Gt2 dia interno 3mm 20 dentes || 1
+|-align="center"
+| [[File:Tensor rodamiento B623ZZ.png|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/EixoX_tensor_de_rolamento.stl] ||  || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || M3x20 Parafuso sextavado interior ou de fendas ||  || 1
+|-align="center"
+| [[File:PorcaM3.jpg|200px|]] || Porca M3 ||  || 1
+|-align="center"
+| [[File:Tornillo M6x40.png|100px|]] || M6x40mm Parafuso - DIN 912 Classe 8.8 (com rosca até metade)||  || 1
+|-align="center"
+|}
+
+
+::'''Montagem:'''
+::<gallery>
+File:Eje X-Paso 2 A.png|Passo A
+File:Eje X-Paso 2 B.png|Passo B
+File:Eje X-Paso 2 C.png|Passo C - Use o auxilio a porca de um dos lados para prender o parafuso M5, atravesando a polia GT2 20 dentes.
+File:Eje X-Paso 2 D.png|Passo D
+</gallery>
+
+====Introduzir o tensor do Eixo X====
+
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje X-Paso 1 C.png|100px|]] || Conjunto do Penúltimo Passo ||1
+|-align="center"
+| [[File:Eje X-Paso 2 D.png|100px|]] || Conjunto do Último Passo || 1
+|-align="center"
+| [[File:Tuerca M6.png|100px|]] || M6 Porca - DIN 934 Classe 8 Preta || 3
+|-
+|}
+
+::O objectivo dos tensores é o de esticar ou distender facilmente a correia quando posta.
+
+::'''Nota: Faz falta limar um pouco as peças uma vez que o tensor deve deslizar perfeitamente com a peça que o alberga.'''
+
+::'''Montagem:'''
+::<gallery>
+File:Eje X-Paso 3 A.png|Passo A
+File:Eje X-Paso 3 B.png|Passo B
+File:Eje X-Paso 3 C.png|Passo C
+</gallery>
+
+::'''Nota: As duas porcas que estão na extremidade apertar-se entre si. Para tal, com a ajuda da chave, apertam-se uma contra a outra,  para que estas fiquem solidárias ao parafuso. Agora, ao introduzir a chave como mostra a imagem, obtém-se uma manivela para actuar o tensor.'''
+
+::<gallery>
+File:Eje X-Paso 3 D.PNG|Passo D
+File:Eje X-Paso 3 E.png|Passo E
+File:Eje X-Paso 3 F.png|Passo F
+</gallery>
+
+::'''Nota: Com a ajuda da chave apertam-se a porca e a contra-porca, para se conseguir umas "orelhas" no parafuso.'''
+
+====Colocar os rolamentos nas hastes lisas====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Haste lisa cromada Ø 8mm x 370mm ||2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Rolamento linear de esferas LM8UU ou RJ4JP-01-08|| 3
+|-
+|}
+
+
+::'''Montagem:'''
+::<gallery>
+File:Eje X-Paso 4 A.png|Passo A
+File:Eje X-Paso 4 B.png|Passo B
+</gallery>
+
+====Preparar o sensor de fim de curso do Eixo X====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje X final de carrera.png|100px|]] || Eixo X fim de curso ||1
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Fim de curso || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || M3 Porca - DIN 934 || 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 Parafuso - DIN-912 || 2
+|-
+|}
+
+
+::'''Montagem:'''
+::<gallery>
+File:Eje X-Paso 5 A.png|Passo A
+File:Eje X-Paso 5 B.png|Passo B
+</gallery>
+
+====Introduzir o sensor de fim de curso do Eixo X na haste lisa====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|100px|]] || Conjunto do penúltimo passo ||1
+|-align="center"
+| [[File:Eje X-Paso 5 B.png|100px|]] || Conjunto do último passo || 1
+|-
+|}
+
+::'''Montagem:'''
+::<gallery>
+File:Eje X-Paso 6 A.png|Passo A
+File:Eje X-Paso 6 B.png|Passo B
+</gallery>
+
+
+====Introduzir as hastes lisas nas peças laterais====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Conjunto do passo || 1
+|-align="center"
+| [[File:Eje X-Paso 3 D.PNG|100px|]] || Conjunto do passo || 1
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|100px|]] || Conjunto do passo || 2
+|-
+|}
+
+::'''Montagem:'''
+
+O comprimento da haste quando unidas as peças laterais deverá ser de aproximadamente 31cm.
+
+::<gallery>
+File:Eje X-Paso 7 B.png|Passo A
+File:Eje X-Paso 7 C.png|Passo B
+</gallery>
+
+====Montar o motor do Eixo X====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Motor Nema 17 ||1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 Parafuso - DIN-912 Classe 8.8 Preto|| 2
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || M3x16 Parafuso - DIN-912 Classe 8.8 Preto|| 2
+|-align="center"
+| [[File:Eje X-Paso 7 C.png|100px|]] || Conjunto do passo 7.3.1.7 || 1
+|-align="center"
+| [[File:Eje X acople cadenenta izquierda.png|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/Eje_X_acople_cadeneta_izquierda_v2.stl Eje_X_acople_cadeneta_izquierda_v2.stl] || 1
+|-
+
+
+|}
+
+::'''Montagem:'''
+
+::'''Nota: Passar o cabo do motor pela parte superior.'''
+
+::<gallery>
+File:Eje X-Paso 8 A.png|Passo A
+File:Eje X-Paso 8 B.png|Passo B
+File:Eje X-Paso 8 C.png|Passo C
+</gallery>
+
+==== Introduzir o parafuso de ajuste no sensor de fim de curso do Eixo X====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje X-Paso 8 C.png|100px|]] || Conjunto do passo anterior || 8
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || M3x25 Parafuso - DIN-912 || 1
+|-align="center"
+| [[File:PorcaM3.jpg|200px|]] || Porca M3 || 1
+|-
+
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje X-Paso 9 A.png|Passo A
+File:Eje X-Paso 9 B.png|Passo B
+</gallery>
+
+
+==== Introduzir a polia no motor do Eixo X====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Motor Nema 17 || 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Polia de 20 dentes para correia GT2|| 1
+|-
+
+
+|}
+
+::'''Montagem:'''
+
+::'''Nota: Apertar com chave Allen 2mm a polia ao eixo pela zona chanfrada.'''
+
+::<gallery>
+File:Eje X-Paso 10 A.png|Passo A
+File:Eje X-Paso 10 B.png|Passo B
+File:Eje X-Paso 10 C.png|Passo C
+</gallery>
+
+
+{{Prusa i3d sumario_PT}}
+
+
+== Fonte ==
+
+* Prusa i3 Hephestos VARIANT a partir de [[Prusa i3 Hephestos/pt|Prusa i3 Hephestos]]
+
+[[Category:Prusa i3 Derivate]]

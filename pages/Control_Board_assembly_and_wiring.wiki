@@ -1,0 +1,163 @@
+{{Languages}}
+
+<center> [[Bill of materials]]   |   [[The main panel frame assembly]]   |   [[Y-axis assembly]]   |   [[X-axis assembly]]  |  [[Z-axis assembly]]
+[[Connecting X-axiz and Z-axiz]]  |  [[Power and LCD assembly]]  |  [[Extruder assembly]]  |  [[Heating bed assembly]]    
+[[power switch and end stops assembly]]  |  [[Control Board assembly and wiring]]  |  [[Circuit Diagram]]</center>
+
+
+==Board assembly==
+
+Need parts:
+
+[[Image:Prusa i3 control board assembly.jpg|600px]]
+
+* 1. 1×2004 LCD
+* 2. 1×RAMPS 1.4
+* 3. 1×Mega 2560
+* 4. 4×A4988 driver
+* 5. 2×M3*30 screw
+* 6. 2×M3 flat gasket
+* 7. 2×M3 lock nut
+* 8. 2×plastic spacer
+* 9. 4×heat sink
+
+'''Step 1'''
+
+Insert RAMPS 1.4 to Mega 2560.
+[[Image:Prusa i3 control board assembly1.jpg|center|thumb|500px|]]
+
+'''Step 2'''
+
+Insert motor chip(A4988).
+[[Image:Prusa i3 control board assembly2.jpg|center|thumb|500px|]]
+
+'''Step 3'''
+
+Install the heatsink.
+[[Image:Prusa i3 control board assembly3.jpg|center|thumb|500px|]]
+
+'''Step 4'''
+
+Install the M3 * 30 screws.
+[[Image:Prusa i3 control board assembly4.jpg|center|thumb|500px|]]
+[[Image:Prusa i3 control board assembly5.jpg|center|thumb|500px|]]
+
+'''Step 5'''
+
+Install the plastic spacer.
+[[Image:Prusa i3 control board assembly6.jpg|center|thumb|500px|]]
+
+'''Step 6'''
+
+Inserted into the left side of the acrylic plate.
+[[Image:Prusa i3 control board assembly7.jpg|center|thumb|500px|]]
+
+'''Step 7'''
+
+Install M3 lock nut, and tighten.
+[[Image:Prusa i3 control board assembly8.jpg|center|thumb|500px|]]
+
+==Wiring==
+
+===Extruder wiring===
+'''Step 1'''
+
+Extrusion motor wires was cut plug,, and connect 4P Dupont line and weld, the fan connect black,
+Red parallel lines, then and nozzle double red, double white tangled together with the tube.
+[[Image:Prusa i3 wring.jpg|center|thumb|500px|]]
+[[Image:Prusa i3 wring1.jpg|center|thumb|500px|]]
+
+'''Step 2'''
+
+Plug the motor wires connect into EO on the control board.
+[[Image:Prusa i3 wring2.jpg|center|thumb|500px|]]
+
+===Nozzle wiring===
+
+'''Step 1'''
+
+The nozzle heat resistance double red wires connect D10.
+[[Image:Prusa i3 wring3.jpg|center|thumb|500px|]]
+
+'''Step 2'''
+
+Nozzle thermistor double white wires insert control board T0.
+[[Image:Prusa i3 wring4.jpg|center|thumb|500px|]]
+
+===X-axis wiring===
+
+Double green wires connect 2P Dupont insert control board end stops bottom 1, x axis motor wires
+Insert control board X.
+[[Image:Prusa i3 wring5.jpg|center|thumb|500px|]]
+[[Image:Prusa i3 wring6.jpg|center|thumb|500px|]]
+
+===Heated bed wiring===
+
+'''Step 1'''
+
+Heat bed thermistor double insert control board T1.
+[[Image:Prusa i3 wring7.jpg|center|thumb|500px|]]
+
+'''Step 2'''
+
+Heat bed twisted pair cable insert control board D8, note that the positive and negative electrodes.
+[[Image:Prusa i3 wring8.jpg|center|thumb|500px|]]
+
+===Y-axis wiring===
+
+'''Step 1'''
+
+Y axis motor wire insert control board “ Y”
+[[Image:Prusa i3 wring9.jpg|center|thumb|500px|]]
+
+'''Step 2'''
+
+End stop double blue insert third row from bottom to up on control board ”END STOPS”.
+[[Image:Prusa i3 wring10.jpg|center|thumb|500px|]]
+
+'''Step 3'''
+
+Y axis end stops double black wires insert the fifth row from bottom to up.
+[[Image:Prusa i3 wring11.jpg|center|thumb|500px|]]
+
+===green terminals wiring===
+
+Red,blue,red,black wires connect into green terminals(note that the positive and negative electrodes),the other end connect 12v 250w power supply(note that the positive and negative electrodes).
+[[Image:Prusa i3 wring12.jpg|center|thumb|500px|]]
+
+===Z-axis wiring===
+
+'''Step 1'''
+
+Z axis motor left side blue wire connect right side red,left side green connect right side black,and then weld.
+[[Image:Prusa i3 wring13.jpg|center|thumb|500px|]]
+
+
+'''Step 2'''
+
+Right motor green blue wires connect another wire and weld to extend longer.
+[[Image:Prusa i3 wring14.jpg|center|thumb|500px|]]
+
+'''Step 3'''
+
+Above extended wires connect left side motor dupont plug geer,blue wire.
+[[Image:Prusa i3 wring15.jpg|center|thumb|500px|]]
+
+'''Step 4'''
+
+Z axis motor wires insert control board “Z”.
+[[Image:Prusa i3 wring16.jpg|center|thumb|500px|]]
+
+===Fan wiring===
+
+The fan black,red wire connect control board D8 (note that the positive and negative electrodes).
+[[Image:Prusa i3 wring17.jpg|center|thumb|500px|]]
+
+
+
+
+
+
+
+
+[[Category:XI3]]

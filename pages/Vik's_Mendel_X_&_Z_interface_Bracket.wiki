@@ -1,0 +1,23 @@
+{{Development
+|image = Mendel x z Interface bracket display medium.jpg
+|description = A simplified OpenScad Mendel X/Y interface design
+|author = Vik
+|reprap = Mendel
+|categories = 
+|url = [http://www.thingiverse.com/thing:1825 Thing #1825]
+}}
+
+== Overview ==
+This bracket combines all 11 parts for an X axis end piece and Z axis nut holder into just 3 parts requiring no bearings and only 6 screws to assemble. Two M8 nuts are used with internal printed anti-backlash springs to attach the Z drive rods. The limit sensor is glued to the face of the bracket, pointing at the X Carriage.
+
+== Pulley Design ==
+The pulleys on the corners are made from stacks of small washers slightly taller than your belt width. These are capped top & bottom with a wider washer. To reduce friction against the M4x40 screw thread, you can insert a piece of 3/16" brass tube (from model shops) so that it fits between the small washers, which now have to be M5. The large washers are still M4. Securing with an M4 nylok nut is recommended as this allows you to leave some play in the washer stack.
+
+== Useful Pictures ==
+[[File:20100519_004.jpg|thumb|left]] View of end furthest from X Motor from side.
+<BR CLEAR="ALL">
+[[File:20100519_005.jpg|thumb|left]] View of end furthest from X Motor from above.
+<BR CLEAR="ALL">
+
+== Work in Progress ==
+'''See Thingiverse [http://www.thingiverse.com/thing:1825 Thing #1825] for instructions and download'''

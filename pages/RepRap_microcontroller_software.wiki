@@ -1,0 +1,33 @@
+{{Deprecated|List_of_Firmware}}
+
+= OUTDATED: UPDATE ME... =
+An overview over available firmware is available in [[List_of_Firmware]] [[User:SarahMiller|SarahMiller]] 19:12, 13 November 2011 (UTC)
+
+= RepRap Firmware =
+
+
+
+== Introduction ==
+
+Each set of electronics for RepRap contains some sort of microcontroller (uC).  Each uC is a miniature computer which needs its own software in order to do useful things. The term for the type of software that runs on a microcontroller is 'firmware'.  The reason is that ideally, the software doesn't change very often as it is fairly simple and the code should be very robust. Uploading this software to the chip is called 'burning' or 'programming' the microcontroller.
+
+Due to the physical and electronic setup of each generation of electronics, new firmware generally must be written for each set.  The various firmwares for each are discussed below.
+
+{{merge to | List of Abandoned and Deprecated Firmware}}
+
+== Generation 3 Firmware ==
+
+This is the firmware for the [[Generation3Electronics|third generation electronics]] based on the Sanguino. You can read more on the [[Generation3Firmware|third gen documentation page]]. It is currently a work-in-progress.
+
+== Generation 2 Firmware ==
+
+This is the firmware for the [[Generation2Electronics|second generation electronics]] based on the Arduino / Sanguino.  Read more on the [[Generation2Electronics#Program_the_Arduino_or_Sanguino|second gen documentation page]].
+
+== Generation 1 Firmware ==
+
+This is the firmware for the first generation electronics based on the [[PIC16F648]].  Read more on the [[Generation1Firmware|first gen firmware documentation page]].
+
+-- Main.AdrianBowyer - 02 Dec 2007
+
+[[Category:Darwin]]
+[[Category:Deprecated firmware]]

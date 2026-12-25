@@ -1,0 +1,784 @@
+{{Languages|Clone wars: Ronquío}}
+
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Bienvenido a <span id="projectName" style="color:#005288;">La tierra del Ronquío en español</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+
+'''La tierra del Ronquío''' es la historia de la impresora Prusa Mendel iteración 2 de la universidad de Jaén llamada, dentro del [[Proyecto Clone Wars|Proyecto Clone Wars]], Ronquío. Esta máquina es una [http://es.wikipedia.org/wiki/M%C3%A1quina_autoreplicante maquina auto-replicante] de Software y Hardware abierto.
+
+
+<br/>
+<br/>
+[[File: Ronquio24113.JPG|400px|center]]
+<small>Foto de la impresora en proceso de montaje.</small>
+
+</td>
+<td valign="top">
+<br/>
+<videoflash type="youtube">itsu_MVIHh0</videoflash>
+</td>
+</tr>
+</table>
+
+<center style="font-weight:bold;">[[About|Acerca de RepRap]]   |   [[Proyecto Clone Wars|Acerca de Clone Wars]]   |   [[Community portal|Comunidad RepRap]]   |   [http://groups.google.com/group/asrob-uc3m-impresoras-3d Comunidad Clone Wars]</center>
+</div>
+</div>
+<br/>
+<br>
+
+<center>
+{|
+<!-- |+ <big>'''Secciones'''</big> -->
+|width="150px" | [[File:CloneWars_Main_Icons_CloneWars.png|link=Clone Wars: Partes de la impresora/es]]
+|width="220px" padding="3px" |'''[[Clone_wars:_Ronqu%C3%ADo/es#Introducci.C3.B3n| Presentación]]'''
+Datos básicos del Clon
+* [[Clone_wars:_Ronqu%C3%ADo/es#Introducci.C3.B3n|Introducción]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Menciones|Menciones]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Autor|Autor]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Ficha|Ficha]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Descendencia|Descendencia]]
+|width="150px" | [[File:CloneWars_Main_Icons_CloneWars.png|link=Clone_wars:_Ronqu%C3%ADo/es#Partes_imprimibles]]
+|width="220px" padding="3px" |'''[[Clone_wars:_Ronqu%C3%ADo/es#Partes_imprimibles| Partes de la impresora]]'''
+Todas y cada una de las piezas utilizadas para hacer esta RepRap
+* [[Clone_wars:_Ronqu%C3%ADo/es#Partes_imprimibles|Partes imprimibles]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Estructura_completa|Estructura completa]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Extrusor:_Jonaskuehling|Extrusor: Jonaskuehling]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Vitaminas|Vitaminas]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Vitaminas_para_el_extrusor|Vitaminas para el extrusor]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Varillas_roscadas|Varillas roscadas]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Varillas_Lisas|Varillas Lisas]]
+|-
+|width="150px" | [[File:CloneWars_Main_Icons_CloneWars.png|link=Clone_wars:_Ronqu%C3%ADo/es#RAMPS_1.4]]
+|width="220px" | '''[[Clone_wars:_Ronqu%C3%ADo/es#RAMPS_1.4 | Electrónica]]'''
+Detalle de la electrónica, firmware y software
+* [[Clone_wars:_Ronqu%C3%ADo/es#Electromec.C3.A1nica|Electromecánica]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#RAMPS_1.4|RAMPS 1.4]]
+* [http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Fuente_de_alimentaci.C3.B3n|Fuente de alimentación]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Calibraci.C3.B3n_Pololu.2FStepstick|Calibración controlador motor PaP]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Firmware_y_Software| Firmware y Software]]
+|width="150px" | [[File:CloneWars_Main_Icons_CloneWars.png|link=Clone_wars:_Ronqu%C3%ADo/es#Im.C3.A1genes]]
+|width="220px" | '''[[Clone_wars:_Ronqu%C3%ADo/es#Im.C3.A1genes | Multimedia]]'''
+* [[Clone_wars:_Ronqu%C3%ADo/es#Im.C3.A1genes|Imágenes]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Videos|Videos]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Historia|Historia]]
+* [[Clone_wars:_Ronqu%C3%ADo/es#Links|Links]]
+|-
+|}
+</center>
+
+== Introducción ==
+* Esta impresora está siendo construida en y para  la [http://www.ujaen.es Universidad de Jaén] y está dentro del [http://www.reprap.org/wiki/Proyecto_Clone_Wars  proyecto Clone Wars]. Todas las piezas imprimibles se han obtenido como [http://www.reprap.org/wiki/Clone_Wars_Bank/es donación] por parte del proyecto [http://iearobotics.com/multixtruder/doku.php?id=home multiXtruder], en el cual participan [http://iearobotics.com/alberto/doku.php Alberto Valero Gómez] y [https://plus.google.com/104587103147874729320/posts Juan Pablo Rodríguez].
+* Para el montaje de esta Reprap se ha seguido [http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2 la guía de montaje de la Prusa 2] de [http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main Juan González Gómez(Obijuan)]
+* En esta página se intentará documentar todas las peculiaridades que tiene esta Reprap así como todas las modificaciones que se le hagan con respecto a la [http://reprap.org/wiki/Prusa_Mendel_Assembly_(iteration_2) Prusa 2 original]
+* Clon número 133
+
+== Menciones ==
+[[File:Reprap-gen3.png|right|300px]]
+* Ser la primera impresora REPRAP de la Universidad de Jaén
+
+== Autor ==
+* [https://plus.google.com/102628467211458177040/posts/p/pub José Antonio Pérez Caparrós]
+
+== Ficha ==
+{| class="wikitable" style="width:100%"
+|---------
+| <center>[[ File: Ronquio24113.JPG|250px]]</center>
+|
+* '''Nombre:''' '''Ronquío''' (Antes llamada Tron&Co).
+* '''Lugar:''' [http://www.ujaen.es Universidad de Jaén]
+* '''Familia:''' [http://reprap.org/wiki/Prusa_Mendel_Assembly_(iteration_2) Prusa Iteración 2]
+* '''Generación''': 3
+* '''Material''': ABS
+* '''Color''': Piezas blancas.
+* '''Impresora progenitora:''' JPi
+* '''Electronica''': [http://reprap.org/wiki/RAMPS_1.4 RAMPS 1.4] + [http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560]
+* '''Firmware''': Marlin
+* '''Extrusor''': [http://www.thingiverse.com/thing:18379 Jonas Kuehling's Greg's Wade reloaded - Guidler, Tilt Screws, Fishbone Gears extruder] (3mm plastic)
+* '''Hot-End''': [http://www.reprap.org/wiki/Jhead#Mk_V-B Jhead Mk V-B] (0,5 mm orificio nozzle) 
+* '''Nacimiento''': 01/28/2013
+| |<center>[[File:Escudo Bit UJAxp.gif|200px|link=http://www10.ujaen.es/]]</center> 
+|---------
+|}
+
+==Partes imprimibles==
+
+===Estructura completa===
+
+{| class="wikitable" 
+! Imagen !! Pieza (STL) !! Cantidad !! Imagen !! Pieza (STL) !! Cantidad
+|- align="center"
+| [[File:R-bar-clamp-x8.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/01-bar-clamp-x8.stl Bar Clamp]
+| 8
+| [[File:R-Frame-vertex-foot-x4.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/02-frame-vertex-foot-x4.stl Frame vertex with foot]
+| 4
+
+|- align="center"
+| [[File:R-Frame-vertex-x2.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/03-frame-vertex-x2.stl Frame vertex]
+| 2
+| [[File:R-ybrac-t-x1.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/13-ybrac-t-x1.stl Y motor bracket]
+| 1
+
+|- align="center"
+| [[File:R-z-motor-mount-barclamp-x1.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/10-z-motor-mount-barclamp-x1.stl Z motor mount]
+| 2
+| [[File:R-endstop-holder-x3.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/12-endstop-holder-x3.stl Endstop holder]
+| 3
+
+|- align="center"
+| [[File:R-belt-clamp-x2.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/14-belt-clamp-x2.stl Belt clamp]
+| 2
+| [[File:R-belt-clamp-nut-holder-x2.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/15-belt-clamp-nut-holder-x2.stl Belt clamp nut holder]
+| 2
+
+|- align="center"
+| [[File:R-bearing-guide-x3.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/09-bearing-guide-x3.stl Bearing guide]
+| 3
+| [[File:R-lm8uu holder-x4.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/07-lm8uu_holder-x4.stl LM8UU Holder]
+| [http://www.thingiverse.com/thing:33279 4]
+
+|- align="center"
+| [[File:R-jonaskuehling x-ends threadedrod idler-x1.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/05-jonaskuehling_x-ends_threadedrod_idler-x1.stl Ends threadedrod idler]
+| [http://www.thingiverse.com/thing:18384 1]
+| [[File:R-jonaskuehling x-ends threadedrod motor-x1.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/06-jonaskuehling_x-ends_threadedrod_motor-x1.stl Ends threadedrod motor]
+| [http://www.thingiverse.com/thing:18384 1]
+
+|- align="center"
+| [[File:R-x-carriage-reversed-nutsx1.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/08-x-carriage-reversed-nutsx1.stl X carriage]
+| 1
+| [[File:R-coupling-x2.PNG|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/04-coupling-x2.stl Coupling]
+| 2
+
+|}
+
+=== Extrusor: Jonaskuehling ===
+
+* [http://www.thingiverse.com/thing:18379 Extrusor en thingiverse]
+
+{| class="wikitable" 
+! Imagen !! Pieza (STL) !! Cantidad !! Comentarios
+|- align="center"
+| [[File:Jonas-body.png|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/jonas_extruder/jonaskuehling_gregs-wade-v3_jhead.stl jonaskuehling_gregs-wade-v3_jhead]
+| 1
+| Greg's Wade reloaded
+|- align="center"
+| [[File:Jonas-big-gear.png|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/jonas_extruder/biggearmod_fixed.stl biggearmod_fixed]
+| 1
+| Engranaje grande
+|- align="center"
+| [[File:Jonas-small-gear.png|100px]]
+| [https://github.com/JAPC0006/IT2/blob/master/jonas_extruder/smallgearmod_fixed.stl smallgearmod_fixed]
+| 1
+| Engranaje pequeño
+|- align="center"
+|}
+
+== Vitaminas ==
+
+En el ámbito de las impresoras auto-replicantes (repraps) se denominan vitaminas a todas aquellas partes que '''NO SON IMPRIMIBLES''' y que hay que comprarlas.
+
+{| class="wikitable" 
+
+|- align="center"
+! Imagen !!Pieza !! Cantidad !! Imagen !!Pieza !! Cantidad
+|- align="center"
+| [[File:Correas-T2 5.png|100px]]
+| Correas T2.5 abiertas. Longitudes: 840mm (eje Y), 920mm (eje x)
+| 2
+| [[File:Polea T2 5.png|100px]]
+| Poleas T2.5 metálicas o de SLS
+| 2
+
+|- align="center"
+| [[File:DSC05575.JPG|100px]]
+| Rodamientos Lineales LM8UU
+| 11
+| [[File:2011-04-11-rodamiento.jpg|100px]]
+| Rodamientos 608 zz blindados
+| 6
+
+|- align="center"
+| [[File:Varilla-roscada-r1.jpg|100px]]
+| Varilla roscada M8 1m largo
+| 6
+| [[File:DSC04769.JPG|100px]]
+| Varillas lisas M8 de acero inoxidable (1m de largo)
+| 3
+
+|- align="center"
+| [[File:Tuerca-M8.jpg|100px]]
+| Tuercas M8
+| 100
+| [[File:Arandelas-M8.jpg|100px]]
+| Arandelas M8 normales
+| 100
+
+|- align="center"
+| [[File:Bridas.png|100px]]
+| Bridas de 2.5mm de ancho y 120mm de largo
+| 14
+| [[File:M3x10.png|100px]]
+| Tornillos M3 x 10mm
+| 20
+
+|- align="center"
+| [[File:M3x12.png|100px]]
+| Tornillos M3 x 12mm
+| 3
+| [[File:M3x16.png|100px]]
+| Tornillos M3 x 16mm
+| 8
+
+|- align="center"
+| [[File:M3x20.png|100px]]
+| Tornillos M3 x 20mm
+| 4
+| [[File:M3x25.png|100px]]
+| Tornillos M3 x 25mm
+| 8
+
+|- align="center"
+| [[File:M3-nut.png|100px]]
+| Tuercas M3
+| 23
+| [[File:Arandela-M3.png|100px]]
+| Arandelas M3, ancho normal
+| 35
+
+|- align="center"
+| [[File:Piezasit2-tornilloM3x40.jpg|100px]]
+| Tornillo M3 y 40mm de largo
+| --
+| [[File:Piezasit2-prisioneroM3.jpg|100px]]
+| Prisionero M3 cabeza allen
+| 3
+
+|- align="center"
+| [[File:Piezasit2-tornilloM4x20.jpg|100px]]
+| Tornillo M4 20mm de largo
+| 2
+| [[File:Piezasit2-arandelaM4.jpg|100px]]
+| Arandela M4
+| 4
+
+
+|- align="center"
+| [[File:Piezasit2-tuercaM4.jpg|100px]]
+| Tuerca hexagonal M4
+| 2
+| [[File:Base madera 22x22cm.png|100px]]
+| Base de madera de 22x22 cm y entre 3-4mm de espesor
+| 1
+
+|- align="center"
+| [[File:clema.jpg|100px]]
+| Clemas
+| 4
+| [[File:pinzas.jpg|100px]]
+| Pinzas de papelería
+| 4
+
+|- align="center"
+| [[File:vidrio.jpg|100px]]
+| Cristal o espejo de 20x20cm
+| 1
+| [[File:cinta.jpg|100px]]
+| Cinta Kaptom
+| 1
+
+|- align="center"
+| [[File:Tubo goma 5mm int.png|100px]]
+| Tubo de goma, de 5mm de diámetro interior y 2cm de largo
+| 2
+
+|}
+
+=== Vitaminas para el extrusor ===
+{| class="wikitable" 
+
+|- align="center"
+! Imagen !!Pieza !! Cantidad !! Comentarios
+|- align="center"
+| [[File:Tornillo Hyena.jpg|100px]]
+| Perno M8
+| 1
+| 1 para el extrusor
+|}
+
+=== Varillas roscadas ===
+
+En total se necesitan '''6 varillas roscadas M8''' de 1m de largo. Hay que cortarlas de los siguientes tamaños:
+<br>
+[[File:Threaded-rods.png|500px|Longitudes de las varillas roscadas (''Click para ampliar'')]]
+
+=== Varillas Lisas ===
+
+{| class="wikitable"
+|-
+|[[File:DSC04768.JPG|200px|Varillas lisas de 420, 406 y 350 mm]]
+|
+Se necesitan '''6 varillas''', de los siguientes tamaños:
+* 4 x 410mm para el eje X y eje Y
+* 2 x 350mm para el eje z
+|}
+
+== Electromecánica ==
+
+{| class="wikitable" 
+
+|- align="center"
+! Imagen !!Pieza !! Cantidad !! Imagen !!Pieza !! Cantidad 
+|- align="center"
+| [[File: R A4982.JPG |100px]]
+| Allegro 4982
+| 4
+| [[File:R Arduino mega 2560.jpg|100px]]
+| [http://arduino.cc/en/Main/arduinoBoardMega2560 Arduino Mega 2560]
+| 1
+
+|- align="center"
+| [[File:R Ramps1 4.jpg|100px]]
+| [http://www.reprap.org/wiki/RAMPS_1.4 RAMPS 1.4]
+| 1
+| [[File:R JHead MK VB.jpg|100px]]
+| [http://www.reprap.org/wiki/J-head#Mk_IV-B Hot End JHead Mk VB]
+| 1
+
+|- align="center"
+| [[File:R Motor Ext.JPG|100px]]
+| Motores paso a paso Nema 17
+| 5
+| [[File:R MK2Hotbed.jpg|100px]]
+| Base caliente MK2
+| 1
+
+|- align="center"
+| [[File:R Final de carrera.JPG|100px]]
+| Final de carrera
+| 3
+| [[File:R Termistor Hotbed.jpg|100px]]
+| Termistor base caliente 100K
+| 1
+
+|}
+
+== [http://www.reprap.org/wiki/RAMPS_1.4/es RAMPS 1.4] ==
+
+RepRap Arduino Mega Pololu Shield, o RAMPS para abreviar. Está diseñada para albergar toda la electrónica de una REPRAP en un pequeño pack de bajo coste. Es una placa de una sola capa diseñada para poder ser impresa en su REPRAP mediante un lápiz resistente a ataques químicos o grabándola mediante tóner. Al mismo tiempo que se basa en la potente plataforma Arduino MEGA y tiene espacio suficiente para su expansión. El diseño modular del shield de Arduino MEGA incluye conectores para los controladores de los motores PaP y la electrónica del extrusor, para facilitar el mantenimiento, sustitución, actualización de piezas y capacidad de expansión. Además, siempre y cuando se mantenga la RAMPS en la parte superior de la pila, se pueden añadir otros escudos o tarjetas de expansión a Arduino.
+
+=== Finales de carrera mecánicos ===
+
+[[File:MechSwitches 2Wire.JPG|thumb]]
+El firmware recomendado proporcionará una configuración para utilizar finales de carrera mecánicos con sólo dos cables.
+
+Localice el área denominada "endstops" en la esquina superior derecha de la placa y para cada uno de los ejes X, Y, y Z habrá un par de conectores de 3 pins (la etiqueta debería estar por debajo de cada pin), haga lo siguiente:
+
+Conecte S (fila superior, etiquetada a la izquierda) en las RAMPS a C en el interruptor.
+Conecte GND en las RAMPS a NC en el interruptor.
+
+Nota: El firmware más reciente, como Marlin parece usar NO como el pin por defecto en el interruptor. Revíselo, puede que tenga que invertir los finales de carrera en el firmware. Usted puede utilizar el código M119 para comprobar su estado de tope. 
+
+===  Cables del motor ===
+
+#* Soldar un conector hembra en los extremos de cada cable.
+#* Los utilizados en nuestra REPRAP son del tipo utilizado para los servos en los proyectos de RC. Véase [[http://www.reprap.org/wiki/Stepper_Motors Motores paso a paso]] para obtener información sobre los motores.
+
+=== Cables del Termistor ===
+
+Utilice un zócalo hembra de 2 pins y aísle bien los cables para asegurar que no se hace ningún corto. Tenga en cuenta la elevada temperatura.
+#* Conecte los cables de modo que los dos lleguen a T0 para el HotEnd.
+# Conecte los cables de modo que los dos lleguen a T1 para la Hotbed.
+#* Si cambia de firmware verifique el estado del termistor.
+
+=== Carril de Controlador o driver ===
+
+[[image: R A4982.JPG|thumb]]
+Inserte dos conectores macho 1x8 en los conectores hembra de la RAMPS como si estuviese colocado el controlador. Asegúrese de que el lado largo es el que queda encajado en la base y el corto el que requiere la soldadura, al igual que la parte del chip es la que queda visible en la placa. Coloque la placa de modo que los rótulos de la base del controlador coinciden con los de la RAMPS. Recuerde colocar un disipador de calor sobre el chips. 
+
+
+=== Cableado ===
+
+Es relativamente fácil cablear las RAMPS. Solo hay que añadir la resistencia del extrusor a D10, el termistor a T0, y cablear los motores PaP y finales de carrera. Para los motores, de izquierda a derecha, el orden de los cables es rojo, azul, verde y negro, junto a los pins de los drivers o controladores. Cuando conecte los cables a los finales de carrera (si utiliza 3 finales de carrera, tiene que conectarlos al slots MIN (-) correspondiente a cada eje, asegúrese de que coincida con las etiquetas.
+
+[[Image:Rampswire14.svg|500px|]] [[Image:Arduinomega1-4connectors.png|500px|]]
+[[Image:RAMPS1.4schematic.png|500px|]]
+
+==== Advertencias ====
+<font color="red">Conectar incorrectamente o la inversión de +/- puede destruir sus equipos electrónicos y causar riesgo de incendio.
+
+La incorrecta inserción de los controladores paso a paso puede destruir sus equipos electrónicos y causar riesgo de incendio. Asegúrese de desconectar el USB y la fuente de alimentación al retirar o ajustar los controladores paso a paso. Siempre asegúrese de conectar los cables en la orientación adecuada y en el zócalo correcto.</font>
+
+=== Conexión de la alimentación ===
+
+Conecte la fuente de alimentación de 12V en el shield RAMPS. <font color="red">Asegúrese de conectar correctamente el + / - ó de lo contrario puede destruir sus equipos electrónicos y causar riesgo de incendio</font>.
+
+El par de conectores  inferiores marcados por 5A alimentan los controladores paso a paso y la resistencia de extrusión y / o ventilador (D9, D10). La fuente debe poder entregar 5A
+
+El par de conectores de alimentación  de 11A alimenta la base caliente, u otra salida (D8). La fuente debe poder entregar como mínimo 11A.
+
+Si ambos carriles de alimentación están conectados a la misma fuente de alimentación debe tener una capacidad mínima de 16A.
+
+El conector cilíndrico, en el Arduino MEGA, no suministra energía para alimentar la RAMPS  ni para los motores paso a paso, cama caliente, etc
+
+Al conectar la alimentación fíjese en la polaridad que está marcada en la placa. Si esta no se pudiese ver, mirando a la conexión de alimentación, el positivo es el de la izquierda y el negativo está a la derecha de la clavija.
+
+== Fuente de alimentación ==
+[[Image:D1D2.jpg|thumb|Donde encontrar el diodo D1 (Nota D2 se muestra a la izquierda]]
+
+La RAMPS tiene de sobra con la línea de 12 V de una [[http://www.reprap.org/wiki/PCPowerSupply Fuente de alimentación de PC]]. también puede utilizar una fuente de alimentación portátil de 12V. <font color="red">Asegúrese de que puede dar 5A o más</font>. Se necesitan 11A adicionales para la base caliente.
+
+Consulte [http://reprap.org/wiki/Clone_wars:_Ronqu%C3%ADo/es#Conexi.C3.B3n_de_la_alimentaci.C3.B3n Conexión a la alimentación] en la parte superior.
+
+Los 3 pins al lado del botón de reinicio están destinados a conectarse, opcionalmente, a su fuente de alimentación [https://groups.google.com/forum/?fromgroups=#!topic/asrob-uc3m-impresoras-3d/B-mU4hfmA1M (Correo del grupo donde se comenta)]. En caso de utilizarlos, el pulsador PS_ON servira para apagar y encender la fuente. Muchos Firmwares soportan esta función bajo el comando M80 para activar la fuente de alimentación y M81 para apagarla. Este uso se reserva para fuentes de alimentación ATX y puede ser modificada en el firmware para soportar fuentes de 5V de alta potencia, como la de una Xbox.
+
+Sin D1 instalado, o cuando el 12Vin no está conectado, el Arduino obtiene su energía del USB. Si usted quiere que su equipo funcione sin el USB conectado tiene que soldar el diodo D1 o conectar VCC a su fuente de alimentación.
+
+El pin VCC puede ser conectado a la salida de 5Vsb de su ATX para alimentar de forma continua al Arduino, desde esta misma. Tendrá que asegurarse que D1 no está instalado o se producirá un corto. El Arduino no está diseñado para ser alimentado directamente en el riel de VCC y el adaptador de VIN al mismo tiempo.
+
+El pin de 5V de ese conector en las RAMPS sólo proporciona los 5V a los conectores de los servos auxiliares. Está diseñado para que pueda puentearlo al pin VCC y usar la fuente de alimentación de Arduino para suministra 5V para los servos adicionales sí esta alimentando por USB o 5V. Dado que no es una gran carga extra la que pueden suponer estos servos, se puede conectar directamente a la fuente de 5V, en caso que disponga de una. También puede dejar este pin desconectado si no tiene planes de  utilizar servos extra.
+
+En el caso de usar una fuente ATX y que se opte por no usar los 3 pins anteriormente mencionados habrá que trucarla para que encienda al conectarla a la red. Para prepararla ver el video tutorial de [http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main Obijuan]: [http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2#Preparando_la_fuente_de_alimentaci.C3.B3n Preparando la fuente de alimentación]
+
+=== Voltaje de entrada máximo ===
+==== Fuente de alimentación sin diodo ====
+
+El diodo 1N4004 conecta la tensión de entrada de la RAMPS a ArduinoMEGA. Si su tarjeta no tiene este diodo soldado,  con seguridad puede ser alimentada hasta por 35V. (La mayoría de  controladores pueden trabajar hasta con 35V, asegurar la tensión máxima antes de alimentar)
+
+==== Fuente de alimentación con diodo ====
+
+Si su placa tiene un diodo 1N4004 soldado, no aplique más de 12 V a la misma. Originalmente ArduinoMega está preparado para una entrada de 12 V. Mientras Arduino Mega 2560 puede llegar hasta los 20 V, aunque no se recomienda.
+
+== Calibración Pololu/Stepstick ==
+
+Si cree que puede tener algún error en la conexión de la electrónica, puede instalar un solo controlador paso a paso durante la prueba inicial, poniendo en riesgo solo uno de esos controladores.
+
+El potenciómetro de los controladores paso a paso, regula el límite de corriente para los motores. Gire en sentido contrario a las agujas del reloj completamente y después 1/4 de vuelta en el sentido contrario. Tenga cuidado de no forzar los tornillos, son muy delicados. Usted tendrá que ajustar el límite de corriente después. Tenga en cuenta que desde la conexión el controlador entrega al motor la intensidad máxima, incluso cuando no se mueven, así que si nota que sus controladores se ponen caliente, es posible que desee bajar un poco la corriente. Es aconsejable poner disipadores de calor a los controladores.
+
+Conectar los finales de carrera mínimos para X, Y, Z.
+
+Conectar motores (No conecte o desconecte los motores mientras tenga tensión; Si las conexiones están sueltas, esto hará que el motor vibre o se mueva incorrectamente y posiblemente se estropee su controlador paso a paso).
+
+Instalar el firmware (mas información arriba). El flasheo del firmware se puede hacer sin la alimentación de 12V conectada.
+
+=== Método A ===
+
+[https://docs.google.com/viewer?a=v&pid=forums&srcid=MTEwOTQ1MzA1MzA4MDUwMjA2MDEBMDA2NDE2NDc2MzE1NDk0OTkzNzQBc29HNGxGbDFhaFlKATQBAXYy Manual Jon Goitia Hernández]. Método documentado por el equipo de [http://leapto3d.com LEAPto3D]. Hace falta un amperímetro y la fuente de alimentación. Las desventajas de este método es que tienes que ir cambiando  uno a uno los drivers para calibrarlos y debe estar la fuente de alimentación conectada para ver el valor real de corriente que consumen los motores PaP.
+
+=== Método B === 
+
+Método de Miguel Sánchez (misan).En esta forma de calibrar los '''Pololus''' se toma como referencia la tensión en el potenciómetro, que es una tensión de referencia para el control de corriente. En los Pololus es de 0.4V por amperio. Se puede ajustar esa tensión con la ventaja de no tener los 12V conectados y pudiendo hacerlo con todos los driver conectados a la vez.
+Para ello, se pone el pin común (GND) del polímetro a la carcasa del USB y el positivo al tornillo que regula la corriente del motor PaP. Esta regulación es lineal, 0.4v equivalen a 1 amperio así que 0.1v=250mA, 0.2v=500mA.
+
+=== Valores recomendados ===
+
+{| class="wikitable" style="width:40%"
+|- 
+| '''Eje'''
+| '''X'''
+| '''Y'''
+| '''Z'''
+| '''Extrusor'''
+|--------
+| '''Método A Corriente (mA)'''
+| 200
+| 200
+| 400-500
+| 350-500
+|-------
+| '''Método B Tensión (V)'''
+| 0,08
+| 0,08
+| 0,16-0,2
+| 0,14-0,2
+|}
+
+== Firmware y Software ==
+Veáse: [http://reprap.org/wiki/CAM_Toolchains/es cadena de herramientas CAM RepRap].
+=== Firmware ===
+
+<font color="red">La RAMPS 1.4 utiliza la misma definición para los pines que la 1.3.</font>
+
+Necesitará el software de Arduino en [http://www.arduino.cc/en/Main/Software http://www.arduino.cc/en/Main/Software] para cargar el firmware para Arduino Mega. Arduino Mega 2560 Rev3 requiere la versión 0023 del software.
+
+Sprinter y Marlin son los firmwars más populares y estables para RAMPS en 12/28/2012.
+
+Se puede descargar un firmaware preconfigurado en http://www.iearobotics.com/downloads/2012-08-31-R2-Reloaded/R2-Reloaded-Sprinter-Superestable-0.2.zip. (Esta es la versión super estable que usa Obijuan en su impresora R3)
+
+Otros  finales de carrera, distintos a los mecánicos, necesitan pins establecidos en el firmware de la siguiente manera:
+# define OPTO_PULLUPS_INTERNAL 1 , que se añaden a configuration.h si no existe de forma predeterminada.
+
+Estos son los pins definidos para esta placa.
+<pre>
+// For RAMPS 1.4
+#define X_STEP_PIN         54
+#define X_DIR_PIN          55
+#define X_ENABLE_PIN       38
+#define X_MIN_PIN           3
+#define X_MAX_PIN           2
+
+#define Y_STEP_PIN         60
+#define Y_DIR_PIN          61
+#define Y_ENABLE_PIN       56
+#define Y_MIN_PIN          14
+#define Y_MAX_PIN          15
+
+#define Z_STEP_PIN         46
+#define Z_DIR_PIN          48
+#define Z_ENABLE_PIN       62
+#define Z_MIN_PIN          18
+#define Z_MAX_PIN          19
+
+#define E_STEP_PIN         26
+#define E_DIR_PIN          28
+#define E_ENABLE_PIN       24
+
+#define SDPOWER            -1
+#define SDSS               53
+#define LED_PIN            13
+
+#define FAN_PIN            9
+
+#define PS_ON_PIN          12
+#define KILL_PIN           -1
+
+#define HEATER_0_PIN       10
+#define HEATER_1_PIN       8
+#define TEMP_0_PIN          13   // ANALOG NUMBERING
+#define TEMP_1_PIN          14   // ANALOG NUMBERING
+</pre>
+
+==== Sprinter ====
+
+[http://reprap.org/wiki/Sprinter Sprinter] por [https://github.com/kliment/Sprinter Kliment y Caru]
+
+==== Marlin ====
+
+* [http://www.reprap.org/wiki/Marlin Marlin]
+* [https://github.com/JAPC0006/IT2/tree/master/Firmware/Marlin_v1_Universidad Versión propia]
+
+=== Programas de laminado ===
+
+Convierte los archivos .stl en ficheros G-code.
+
+==== Skeinforge ====
+
+[http://fabmetheus.crsndoo.com/ Skeinforge]
+
+[http://www.reprap.org/wiki/Calibracion_Skeinforge_CW Guía de calibración] de Santiago López [http://darkomen.es/ (Darkomen)]
+http://reprap.org/wiki/Clone_Wars:_Guia_de_calibracion/es
+
+[http://blog.reclone3d.com/2012/12/skeinforge-guia-para-la-identificacion-de-fallos/ Guía] realizada por Reclone3d con gran cantidad de enlaces muy interesantes e imágenes para aprender a identificar los fallos más comunes.
+
+==== Slic3r ====
+
+* [http://slic3r.org/ Slic3r]
+* [https://github.com/JAPC0006/IT2/tree/master/Configuraciones%20Slicer Configuraciones]
+
+=== Software ===
+
+==== Pronterface ====
+
+Forma parte del conjunto de aplicaciones que es [http://reprap.org/wiki/Printrun Printrun].
+
+Un fallo común en el programa es que al intentar hacer movimientos con el GCODE G1, los desplazamientos no corresponden, para solucionarlo verifica si estás utilizando coordenadas absolutas o relativas. Para poner coordenadas relativas, usa el comando G91.
+
+==== Cura ====
+
+Cura es un software que nos va a permitir convertir los archivos STL que contienen nuestro diseño 3D en piezas físicas en un solo entorno de trabajo. [http://www.arduteka.com/2012/12/software-cura-para-impresion-3d-sprinter-vs-marlin/ Configurando Cura] de [http://es.gravatar.com/arduteka Pablo Murillo]
+
+== Consejos ==
+
+=== Como insertar o extraer el filamento ===
+
+*Insertando
+
+# Afloje los tornillos con los muelles del extrusor.
+# Inserte el filamento suavemente con la mano hasta que no se mueva.
+# Establezca la temperatura de extrusión a 185ºC para PLA y 230ºC para ABS.
+# Cuando se alcance la temperatura, empuje suavemente con la mano el filamento hacia abajo hasta que salga por la boquilla.
+# Apriete los tornillos con los muelles del extrusor.
+# Pruebe la extrusión mediante el programa instalado.
+
+*Extrayendo
+
+# Afloje los tornillos con los muelles del extrusor.
+# Establezca la temperatura de extrusión a 130ºC para PLA y 185ºC para ABS.
+# Cuando se alcance la temperatura, tire del filamento hacia arriba con la mano.
+# Desconecte de inmediato la alimentación del fusor o Hot end.
+
+=== Cómo cambiar de ABS a PLA y viceversa ===
+
+*Digamos que usted imprime con ABS.
+
+# Fijar temperatura a 230 º C.
+# Afloje y retire todo el filamento de  ABS (ver "insertar / extraer filamento)
+# Inserte el PLA
+# La temperatura es de 230ºC
+# Empuje suavemente el filamento hasta que salga por el nozzle.
+# Cambie la temperatura para extruir PLA (185ºC).
+# Apriete los tornillos con muelles del extrusor y haga una prueba.
+
+
+*Digamos que usted imprime con PLA.
+
+# Fijar temperatura a 185ºC
+# Afloje y retire todo el filamento de  PLA (ver "insertar / extraer filamento).
+# Inserte el ABS.
+#  Cambie la temperatura para extruir ABS (230ºC).
+# Empuje suavemente el  filamento hasta que salga por el nozzle.
+# Apriete los tornillos con muelles del extrusor y haga una prueba.
+
+== Imágenes ==
+
+{|
+|| [[File:Escudo Bit UJAxp.gif|thumb|150px| (''Click para ampliar'')]]
+|| [[File:Escudo UJA.PNG|thumb|150px| (''Click para ampliar'')]]
+|| [[File:R acople bowden.JPG|thumb|150px| (''Click para ampliar'')]]
+|| [[File:R 29 abril.JPG|thumb|150px| (''Click para ampliar'')]]
+|}
+
+<gallery caption="Desarrollo" widths="150px" heights="110px" perrow="4">  
+File:Piezas Tron&Co.JPG
+File:R-triangulos.JPG
+File:R-frontal.JPG
+File:DSC01923.JPG
+File:R ejeX.JPG
+File:R eje X.JPG
+File:R elect.JPG
+File:R RAMPS1.JPG
+File: R Base madera.JPG
+File: R Piezas extrusor.JPG
+File: R PExtrusor.JPG
+File: R Motor Ext.JPG
+File: R P2Extrusor.JPG
+File: R P3Extrusor.JPG
+File:Extrusor R.JPG
+File: R Endstop.JPG
+File: R Hotbed.JPG
+File: R Hotbed2.JPG
+File:R Fusor.JPG
+File: R casa.JPG
+File: R casa2.JPG
+File:Ronquio24113.JPG
+File:R imprimiendo1.JPG
+File:R Primera Impresion.JPG
+
+</gallery>
+
+<gallery caption="Primeras Impresiones" widths="150px" heights="110px" perrow="4">
+File:R Ficha casino.JPG
+File:R Cubo20x20x10.JPG
+File:R Ruedecillas BC.JPG
+File:R Soporte bobina.JPG
+File:R Piezas Pdia.JPG
+
+</gallery>
+
+== Videos ==
+
+{| class="wikitable"
+|- 
+|  <videoflash>8L41vD2cV1A|300|250</videoflash> 
+|  <videoflash>CFVAdDz-5E0|300|250</videoflash>
+|  <videoflash>itsu_MVIHh0|300|250</videoflash>
+|--------
+|  <videoflash>iHj-40V30js|300|250</videoflash>
+|  <videoflash>A2QMMpSw2ns|300|250</videoflash>
+|--------
+|}
+
+== Historia ==
+
+*'''11/16/2012''': Recibidas set de piezas impresas de [http://iearobotics.com/multixtruder/doku.php multiXtruder]
+
+*'''11/28/2012''': Compradas tuercas, arandelas, tornillos, prisioneros, varillas roscadas, varillas lisas, tubo de vinilo, muelles, abrazaderas, terminales, fuente de alimentación Tooq 500W, etc..
+*'''11/03/2012''': Recibidas RAPMS 1.4 con Clon Mega2560, LCD 20x4, Keypad v1.0, Thermistor 100K, 2x Ventilador 50x50x12mm 12V, 2m tubo de PTFE and adaptador recto de neumática de [http://reprapworld.com/ Reprapworld].
+*'''11/05/2012''': Recibidos 4x Allegro 4982 con disipadores, Thermistor, Heat Bed MK2, 3x finales de carrera, 5x Nema17, Jhead Mk V-B, cables, 2x poleas, 2m correa dentada, rodamientos 608zz and LM8UU, tornillo Hyena, 2x ABS 1kg y PLA 1kg de [http://leapto3d.com/ LEAPto3d].
+*'''12/07/2012''': Recibida cinta Kapton de [http://www.incopia2.com/shop/ Incopia2].
+*'''12/08/2012''': Varillas cortadas y piezas de plástico revisadas.
+*'''12/13/2012''': Soldados Allegro 4982 y tuercas empotradas.
+*'''12/18/2012''': Montaje de la estructura básica a falta del eje X.
+{|
+|| [[File:DSC01923.JPG|thumb|150px| (''Pulsa para ampliar'')]]
+|}
+*'''12/19/2012''': Montaje del eje X.
+{|
+|| [[File:R eje X.JPG|thumb|150px| (''Pulsa para ampliar'')]]
+|}
+*'''12/20/2012''': Electrónica montada y comprobada. Ya suena la marcha imperial.
+{|
+|| [[File:R elect.JPG|thumb|150px| (''Pulsa para ampliar'')]]
+|}
+*'''01/09/2013''': Montada la base de madera, aunque los rodamientos lineales no se terminan de quedar bien, parece que le cuesta avanzar. El ordenador de la universidad de me juega una mala pasada. Antonio M. y Funes vienen a ver a Ronquío.
+*'''01/17/2013''': Extrusor montado y parece ser que se ha roto un driver. Viene Miguel Ángel R. y solucionamos el fallo del ordenador, me comenta que conoce a “Mecano”. Día lento : (
+{|
+|| [[File:Extrusor R.JPG|thumb|150px| (''Pulsa para ampliar'')]]
+|}
+*'''01/18/2013''': Reajusto el eje Z, quitándole la holgura que tenía. Destenso la correa del eje Y, parece que se mueve con más ligereza, pero sin perder pasos. Escribo a LEAPto3D para informarme sobre el driver A4982. Endstop soldados (los 3 cables) y comprobados. El eje Z e Y van en sentido contrario, giro el conector en la RAMPS y listo. Calibro los ejes X e Y.
+*'''01/21/2013''': Montados los endstop con los tres cables, creo que tendré que cambiar algo en el firmware para que funcione. Algo va mal, el motor del eje Y no hace lo que se le dice. Iceflow me asesora por el chat, me recomienda solo dos cables en los endstop, C a S de la RAMPS y NC a -. Hago la prueba con uno, y con un Sprinter preconfigurado por él, no obtengo cambios.
+*'''01/22/2013''': Pongo todos los endstop solo con dos cables, C/NC conectados a S/- en la RAMPS respectivamente, cambio en configuration.h para los tres ejes el parámetro “ENDSTOP_INVERT” a false. Se soluciona en gran parte, pero el eje Y cuando le digo que avance en sentido positivo retrocede antes de avanzar. Se calibra el eje Z. Se monta la hotbed con su resistencia y sus led y se comprueba junto con el termistor de 100K, 110º en 7-8 minutos, primer nivelado. Montado el termistor en el J-Head.
+*'''01/23/2013''': Desmonto la electrónica y la inspecciono, vuelvo a montar y se soluciona el problema del eje Y, ¡No he hecho nada! Desmonto el extrusor para acoplar el hotend, acoplo y termino de montarlo y lo pruebo con ABS negro de LEAPto3D. Me doy cuenta  de que las dos bobinas de filamento (negro y morado de 3mm) tiene partes huecas en su interior y les escribo para comentárselo, el PLA parece estar bien. Compruebo con un termopar que la lectura del termistor del hotend es correcta. Salto de alegría al ver su primer churrito. 
+Conozco a Mecano en persona y por primera vez hablo cara a cara con alguien que entiende lo que digo xD. Me da consejos y dice ver la impresora muy bien.
+*'''01/24/2013''': Cambio el recorrido del eje X a 190mm en Sprinter pues el hotend se sale de la base. Los led ocupan más sitio del que me gustaría. Vuelvo a nivelar la base y ahora si tengo 0.1mm entre la punta del nozzle y la hotbed. Nota mental: primero usar los niveles, luego el ojo!!! LEAPto3D me contesta y me comentan que no hay problema, que imprima con ese ABS y si me da fallos me lo cambian sin problemas.
+{|
+|| [[File:Ronquio24113.JPG|thumb|150px| (''Pulsa para ampliar'')]]
+|}
+*'''01/28/2013''': Ronquío hace sus primeras impresiones xDD, pero no sin fallos. El acople izquierdo del eje Z se descuelga, parece ser que el acople impreso no hace suficiente presión. He de nivelar la base caliente mejor, posiblemente le quite los muelles y la baje más. He de tener mucho cuidado con las temperaturas de impresión, pues el termistor parace que no está bien configurado o montado ya que he terminado bajando 30 grados la temperatura de impresión, y aun así le tendre que bajar más para eliminar las burbujas del ABS.
+Falta cablearla en condiciones.
+{|
+|| [[File:R Primera Impresion.JPG|thumb|150px| (''Pulsa para ampliar'')]]
+|}
+
+== Descendencia ==
+
+*[https://sites.google.com/site/electronicaiea/home/prusa Antares[1]] [http://www.redfp.org/2013/06/una-prusa-en-clase.html [2]]
+* The Purpple Angel Clon Nº 284
+
+== Links ==
+
+* [https://github.com/JAPC0006/IT2 GitHub Ronquío]
+* [http://www.reprap.org/wiki/Clone_Wars:_Prusa3_Pulpo Clone virtual Pulpo].
+* [http://reprap.org/wiki/Clone_wars:_Glosario/es Glosario de terminos].
+* [http://reprap.org/wiki/Clone_Wars:_Partes_de_la_impresora/es Partes de la impresora].
+* [http://www.reprap.org/wiki/RAMPS_1.4 RAMPS 1.4]
+* [http://reprap.org/wiki/The_incomplete_reprap_beginner%27s_guide The incomplete reprap beginner´s guide].
+* [http://reprap.org/wiki/Color_mixing Color mixing].
+* [http://reprap.org/wiki/CAM_Toolchains/es CAM Toolchains/es].
+
+{| class="wikitable"
+|-
+|
+[[File:Escudo_Bit_UJAxp.gif|border|100px|link=http://www10.ujaen.es/]]
+| [http://www10.ujaen.es/ Universidad de Jaén]
+|-
+|
+[[File:RepRap-Logo.jpg|border|100px|link=Main_Page]]
+| [[Main_Page|Proyecto RepRap]]
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

@@ -1,0 +1,14 @@
+
+[[Image:LaserCut_Extruder.jpg|right|LaserCut Extruder image]]
+
+The STL files for this are available from the [http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/reprap/mechanics/bits-from-bytes-designs/STLs-for-reprapping RepRap Subversion repository here], so you can print them in a RepRap machine.  The [http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/reprap/mechanics/bits-from-bytes-designs/DXFs-for-laser-cutter/ lasercutter DXF files are here].  In a lasercutter cut them from acrylic.  In a RepRap machine print them in PLA or ABS (note - we haven't tried this yet; it should work fine, but watch [http://blog.reprap.org/ the blog] for details).
+
+The PDF file [[Image:LaserCutExtruderAssembly.pdf|LaserCutExtruderAssembly.pdf]] gives complete diagrammatic instructions on how to assemble the extruder.
+
+In addition, there's a [http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/reprap/mechanics/bits-from-bytes-designs/DXFs-for-laser-cutter/ video tutorial on putting together the heater barrel] at the Bits from Bytes site.
+
+
+-- Main.AdrianBowyer - 28 Jul 2008
+
+[[Category:Darwin]]
+[[Category:Extruders]]

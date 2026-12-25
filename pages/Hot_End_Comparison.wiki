@@ -1,0 +1,90 @@
+[[File:Hotend_collection.jpg|thumb|right|600px| [http://jheadnozzle.blogspot.com/2013/11/hot-end-collection.html reifsnyderb's hot-end collection] (Used with permission. Picture legend listed below.) ]]
+[[File:hotendssrek.png|thumb|right|600px| [http://b.bonkers.de/?p=237 Some hotends from Srek] (Used with permission) ]]
+
+Hot end designers are encouraged to add their hot ends in the table below. 
+
+* Please consider starting a wiki page for your design.
+* This table is for hot ends only, it is not a supplier list. 
+* Add your supplier list to the wiki page associated with the hot end.
+
+
+
+{| class="wikitable sortable"
+|- style="background-color:#f0f0f0;"
+! Hotend name !! Designer !! Mount type !! Direct/Bowden!! Build Material !! Filament Sizes (mm) !! Nozzle Sizes (mm) !! license  !! Wikipage/Link !! Reviews & Additional notes 
+|-
+| J-Head Farmer || Nick Stratton || [[Groove Mount]] || Both (all-in-one) || All-Metal || 1.75 || Full Range || unspecified || || 
+|- 
+| 1730 Full Metal Hotend || Achatz Industries, Kai Parthy || Modified [[Groove Mount]], Round Mount, Heatsink || Both (all-in-one) || Full Metal || 1.75 & 3 || 0.25/0.3/0.4/0.6/0.8/1.0 || unspecified ||[http://www.1730hotend.com/media/files/1730-FMH-datasheet.pdf Product data sheet], [http://www.1730hotend.com Webstore]  || Modular Full Metal Hotend. Print 1.75 & 3 mm filament with interchangeable Filament Nozzle Units
+|-   
+| E3D - V5 || Sanjay || Modified [[Groove Mount]] || Both || All Metal || 1.75/3 || 0.25/0.3/0.35/0.4/0.6/0.8 || [http://creativecommons.org/licenses/by-nc-sa/3.0/deed.en_GB CC BY-NC-SA 3.0] ||[[E3d_hotend|Wiki Page]], [http://e3d-online.com/ E3D Online]  || [http://forums.reprap.org/read.php?1,197736 forum discussion]
+|-   
+| Aluhotend V7 || Thejollygrimreaper || 4.6mm [[Groove Mount]] (same as jhead) || direct / bowden || stainless/aluminium/brass/ptfe liner || 1.75/3 || 0.4  ||NC  ||[[Aluhotend|Wiki Page]], [http://3d-industries.myshopify.com/collections/hotends Webstore] ||[https://www.youtube.com/watch?v=XZWDEdypqjE Zenmaster youtube reviews],[https://www.youtube.com/watch?v=j1wDWgOr-1o Zennmaster review pt2]
+|-
+| J-Head Mk V || [[User:Reifsnyderb|Brian Reifsnyder]] || [[Groove Mount]] || Direct; Bowden with Adapter || PEEK/PTFE/Metal || 1.75/3 || 0.35/0.45/0.5 || [https://gnu.org/licenses/gpl.html GPL] ||[[J Head Nozzle|Wiki Page]], [http://hotends.com hotends.com] || -
+|-
+| Merlin || [[User:Srek|Srek (Björn Marl)]] || M10/J-Head Adapter || Both || PEEK/PTFE/Brass ||1.75/3 ||0.2/0.3/0.5 || [http://www.ohwr.org/documents/294 CERN OHL 1.2] || [[Merlin Hotend|Wiki Page]], [http://merlin-hotend.de/ Merlin Blog] ||[http://forums.reprap.org/read.php?1,254557 forum discussion]
+|-
+| Argento || jameghino (Javier Ameghino) || Groove Mount same as jhead || Both || stainless steel nozzle/aluminum/brass/PTFE liner|| 1.75/3 || 0.4/0.3/0.8 || [http://creativecommons.org/licenses/by-nc-sa/4.0/ CC BY-NC-SA 4.0] || [[Argento_Hot_End|Wiki Page]], [http://www.jfa3d.com.ar jfa3D.com.ar] || [http://forums.reprap.org/read.php?276,209175 forum discussion]
+|-
+| J-Head Lite V2 || Ohio Plastics || 3/8" Groove Mount || direct (bowden with printed adapter) || PTFE Holder, PTFE Liner, Stainless Steel Barel, Aluminum Heater Block, Brass Nozzle  || 1.75 || .4, .35, .3, .25  || Creative Commons Attribution Share Alike || [[J-head_lite_v2|Wiki Page]], [http://www.ebay.com/usr/ohpakron Ebay] ||[http://forums.reprap.org/read.php?1,342757 forum discussion]
+|-
+| Arcol v4 || [[User:Arcol|Arcol]] || Groove Mount || direct (bowden with printed adapter) || stainless steel/aluminum/brass/PTFE liner || 1.75/3 || 0.35, 0.5 || unspecified || [http://reprap.org/wiki/Arcol.hu_Hot-End_Version_4 Wiki page], [http://wiki.arcol.hu/arcol-hu-hot-end-v4-assembly assembly instructions] || [http://forums.reprap.org/read.php?1,159187 forum discussion]
+|-
+| V3 Hybrid GrooveMount || MakerGear || Groove Mount || direct (bowden with printed adapter) || PEEK, PTFE, stainless steel pins ||1.75/3 || 0.25, 0.35, 0.5 ||unspecified || [http://www.makergear.com/products/groovemounts V3 Hybrid page], [https://github.com/MakerGear github] ||[http://forums.reprap.org/read.php?1,102156 forum discussion]
+|-
+| Budaschnozzle || Aleph Objects || Flat Plate || direct (bowden with printed adapter) || PEEK, PTFE, aluminum, wood || 1.75/3 || 0.15 to 0.75 || GPLv3 || [[LulzBot/Budaschnozzle|Wiki page]] ||-
+|-
+| Pico || B3 innovations || Groove Mount, Groove Mount for Bowden, Flat Plate  || Both || stainless steel/brass (all metal) || 1.75/3 || 0.35, 0.4, 0.5, 0.6 || unspecified || [https://www.b3innovations.com/ Pico page] || [http://forums.reprap.org/read.php?1,281126 forum discussion]
+|-
+| All-Metal Hot End || 3DMPTech || Groove Mount, Groove Mount for Bowden || Both || Aluminium, Stainless Steel ||1.75/ 3 || 0.20 to 0.5 in 0.05s || unspecified || [http://www.ebay.co.uk/itm/271598567741 eBay (Direct)] [http://www.ebay.co.uk/itm/281448269111 eBay Bowden] || includes spare nozzle, fan, hobbed bolt and mounting plate
+|-
+| DyzEND || Dyze Design || Groove Mount  || Both || Titanium / Stainless Steel / Aluminum || 1.75 || 0.20, 0.40, 0.60, 0.80, 1.00, 1.20 || unspecified || [https://dyzedesign.com/ Dyze Design] || -
+|-
+| sample entry || sample || sample || sample || sample ||sample ||sample ||sample || sample ||sample
+|-
+|}
+
+
+==Picture Legend==
+The picture shows [http://jheadnozzle.blogspot.com/2013/11/hot-end-collection.html reifsnyderb's hot-end collection] circa November 2013. This picture does not represent an "official" collection, nor is it intended to endorse any particular design. It is meant to provide new users with an easy at-a-glance comparison of some (but not all) of the many hot-end designs available.
+
+*A.  [[Arcol.hu_Hot-End_Version_3.0|Arcol V3]]
+*B.  [[LulzBot/Budaschnozzle|Budaschnozzle 1.1]]
+*C.  [[E3d_hotend|E3d]]
+*D.  [[RepRapOneDarwinThermoplastExtruder|Darwin/Thermoplast Extruder Nozzle v1.1]]
+*E.  [[Darwin/Thermoplast_Extruder|Darwin/Thermoplast Extruder Nozzle v2]]
+*F.  Darwin/Thermoplast Extruder Nozzle hybrid variant
+*G.  "Big-Head Style" hybrid nozzle
+*H.  "Big-Head Style" hybrid nozzle with brass thermal barrier
+*I.  [http://www.makergear.com/products/groovemounts MakerGear]
+*J.  [[Wildseyed_Simple_Hot_End|Wildseyed]]
+*K.  MakerBot Mk 5
+*L.  J-Head Clone 2012 Mk IV from China
+*M.  J-Head Clone 2013 Mk V fromChina
+*N.  J-Head Mk V from Reprap-UK (~2012)
+*O.  Experimental thermally fused J-Head  (Reifsnyder Precision Works)
+*P.  [[ParCan-Hot-End|ParCan V2]]
+*Q.  [http://wiki.ultimaker.com/Hot_end_v2 Ultimaker]
+*R.  Mini J-Head Mk I  (Reifsnyder Precision Works)
+*S.  J-Head Chess from 2engineers
+*T.  [http://3d-industries.myshopify.com/collections/hotends JGR mostly-metal hot-end] ([[aluhotend]])
+*U.  Trinity Labs Magma ( not in production anymore, trinitylabs gone)
+*V.  Trinity Labs All-Metal J-Head ( not in production anymore, trinitylabs gone)
+*1.  J-Head MK I
+*2.  J-Head MK II
+*3.  J-Head MK III-B
+*4.  J-Head MK IV
+*5.  J-Head MK IV-B
+*6.  J-Head MK V
+*7.  J-Head MK V-B
+*8.  J-Head MK V-BV
+
+==See Also==
+Forum discussion: [http://forums.reprap.org/read.php?1,138316,138316#msg-138316 Best hot end]
+
+RepRap Magazine Issue 3, pages 41-58: [http://reprapmagazine.com/ Hot-Ends review by Richard Horne]
+
+
+
+[[Category:Hot End]]

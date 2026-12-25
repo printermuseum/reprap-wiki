@@ -1,0 +1,310 @@
+{{Vitamin
+|name = Ball bearing
+|image = 2011-04-11-rodamiento.jpg
+|description = Ball bearing are used for low friction movements across an axis.
+|wikipedia = [[Wikipedia:Rolling-element bearing|Rolling-element bearing]]
+}}
+A '''ball bearing''' is a bearing used for low friction movements across an axis. They are cheap and widely available, mostly from the skateboard industry.
+
+== Lubrication ==
+Ball bearings are usually closed and have their own lubrication, so no additional lubrication is needed.
+
+== Name ==
+The first digit of the model name refers to the kind of bearing, the second digit to its robustness. The third digit is usually the bore size in mm. Then follows the bearing type letters.
+
+=== Types ===
+There are several types of ball bearings:
+
+{| class="wikitable"
+|- style="background-color:#f0f0f0;"
+! Abbrev. !! Type !! Notes
+|-
+| <tt>Z</tt> || Shielded, single || &nbsp;
+|-
+| <tt>ZZ</tt> || Shielded, double || Sufficient for most RepRaps.
+|-
+| <tt>RS</tt> || Sealed, single || &nbsp;
+|-
+| <tt>2RS</tt> || Sealed, double || For keeping out generated dust and grit (e.g. from a [[Milling and Drilling Head]])
+|-
+| <tt>V</tt> || Non-contact seal, single || &nbsp;
+|-
+| <tt>VV</tt> || Non-contact seal, double || &nbsp;
+|-
+| <tt>DDU</tt> || Contact seals, double || &nbsp;
+|-
+| <tt>NR</tt> || Snap ring and groove || &nbsp;
+|-
+| <tt>M</tt> || Brass cage || &nbsp;
+|}
+
+=== Sizes ===
+The most common ball bearings are:
+
+{| class="wikitable"
+|- style="background-color:#f0f0f0;"
+! Abbrev. !! Inner D. !! Outer D. !! Thickness !! Notes
+|-
+| <tt>608</tt> || 8 mm || 22 mm || 7 mm || A common roller skate bearing used extensively in RepRaps.
+|-
+| <tt>688</tt> || 8 mm || 16 mm || 5 mm || &nbsp;
+|-
+| <tt>686</tt> || 6 mm || 13 mm || 5 mm || &nbsp;
+|-
+| <tt>626</tt> || 6 mm || 19 mm || 6 mm || &nbsp;
+|-
+| <tt>625</tt> || 5 mm || 16 mm || 5 mm || &nbsp;
+|-
+| <tt>624</tt> || 4 mm || 13 mm || 5 mm || &nbsp;
+|-
+| <tt>623</tt> || 3 mm || 10 mm || 4 mm || &nbsp;
+|-
+| <tt>603</tt> || 3 mm || 9 mm || 5 mm || &nbsp;
+|-
+| <tt>633</tt> || 3 mm || 13 mm || 5 mm || &nbsp;
+|}
+
+The ''608'' size ball bearings in particular are extremely low cost. Their 8 mm bore size almost forces us to mount them on:
+* M8 threaded rod or M8 bolt, as in the [[Mendel Z-axis]]; or
+* 5/16 inch bolts or 5/16 inch threaded rod, as in the [[SAE Prusa Mendel]]; or
+* something like a plastic [[bearing clip 01]] (still experimental).
+They will need shims to fit snugly on threaded rod.  Thin aluminum (pop cans) often works.
+
+The ''626'' size ball bearing have a 6 mm bore size. We can mount them on:
+* M6 bolts and M6 threaded bar, as in the [[RepRapPro Huxley frame assembly]].
+
+The ''624'' bearing have a 4 mm bore size. We can mount them on:
+* M4 bolts, as in the [[Mendel X-axis]]; or
+* #8 bolts (4.1656 mm) with a little tweaking, as in the [[SAE Mendel]].
+
+The 626 and 624 bearings seem to cost more than 608 bearings, but M6 and M4 bolts and threaded bar cost less than M8 threaded bar and bolts, so it's almost a wash.
+
+== Vendors ==
+{| class="wikitable sortable"
+|- style="background-color:#f0f0f0;"
+! Vendor !! From !! 8 mm !! 6 mm !! 5mm !! 4 mm !! 3 mm !! class="unsortable" | Additional notes
+|-
+| [https://alfa-tech3d.com/da/ Alfa-Tech3D] || DK
+| <!-- 8 mm -->  [https://alfa-tech3d.com/en/bearing/skf-608zz-ball-bearing.html 608RS] [https://alfa-tech3d.com/en/bearing/bearing-6082rs.html 608ZZ]<br />
+| <!-- 6 mm -->  [https://alfa-tech3d.com/en/bearing/skf-626zz-ball-bearing.html 626ZZ]<br />
+| <!-- 5 mm -->  [https://alfa-tech3d.com/en/bearing/skf-625zz-ball-bearing.html 625ZZ]<br />
+| <!-- 4 mm -->  [https://alfa-tech3d.com/en/bearing/skf-624zz-ball-bearing.html 624ZZ]<br />
+| <!-- 3 mm -->  [https://alfa-tech3d.com/en/bearing/skf-623zz-ball-bearing.html 623ZZ]<br />
+| From 1 pcs. Delivered Worldwide.
+|-
+| [http://shop.folgertechnologies.com Folger Technologies, LLC] || US
+| <!-- 8 mm --> [http://shop.folgertechnologies.com/608ZZ-000297.htm 608Z]
+| <!-- 6 mm --> [http://shop.folgertechnologies.com/626ZZ-000293.htm 626Z]
+| <!-- 5 mm --> [http://shop.folgertechnologies.com/625ZZ-000292.htm 625Z]
+| <!-- 4 mm --> [http://shop.folgertechnologies.com/624ZZ-000291.htm 624Z]
+| <!-- 3 mm --> [http://shop.folgertechnologies.com/623ZZ-000290.htm 623Z]
+| Offers various other bearings, high quality, and fast shipping.
+|-
+| 3D Acessories Hub || IN
+| <!-- 8 mm --> [http://3dacessorieshub.com/index.php?route=product/product&path=61_81&product_id=87 608z Bearing]
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://3dacessorieshub.com/index.php?route=product/product&path=61_81&product_id=89 624z bearing]
+| <!-- 3 mm --> &nbsp;
+| &nbsp;
+|-
+| [http://webshop.charlies3dtechnologies.be/ Charlie's 3D Technologies] || BE
+| <!-- 8 mm --> [http://www.charlies3dtechnologies.com/webshop/products/608zz-bearing-1-pcs 608ZZ]
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://www.charlies3dtechnologies.com/webshop/products/624zz-bearing-1-pcs 624ZZ]
+| <!-- 3 mm --> &nbsp;
+| &nbsp;
+|-
+| ReprapUniverse.com || NE
+| <!-- 8 mm --> [http://reprapuniverse.com/catalog/index.php?cPath=30_35_76 608ZZ]
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://reprapuniverse.com/catalog/index.php?cPath=30_35_77 624ZZ]
+| <!-- 3 mm --> &nbsp;
+| High Quality Miniature Ball Bearings for Reprap 3D Printers. Sells per 1 piece / 10 pcs / 60 pcs - Cheap International Shipping.
+|-
+| RobotDigg || CN
+| <!-- 8 mm --> [http://www.robotdigg.com/product/12/608ZZ-Ball-Bearing 608ZZ]
+| <!-- 6 mm --> [http://www.robotdigg.com/product/50/626ZZ-Ball-Bearing 626ZZ]
+| <!-- 5 mm --> [http://www.robotdigg.com/product/63/625ZZ-Ball-Bearing 625ZZ]<br />[http://www.robotdigg.com/product/64/625-2RS-Ball-Bearing 625-2RS]
+| <!-- 4 mm --> [http://www.robotdigg.com/product/11/624ZZ-Ball-Bearing 624ZZ]
+| <!-- 3 mm --> [http://www.robotdigg.com/product/62/623ZZ-Ball-Bearing 623ZZ]
+| &nbsp;
+|-
+| [http://www.funreprap.com FunReprap France] || FR
+| <!-- 8 mm --> [http://www.funreprap.com/mecanique/68-roulement-608rs.html 608RS]<br />[http://www.funreprap.com/mecanique/64-roulement-608zz.html 608ZZ]
+| <!-- 6 mm --> [http://www.funreprap.com/mecanique/94-roulement-626zz.html 626ZZ]
+| <!-- 5 mm --> [http://www.funreprap.com/mecanique/125-roulement-625zz.html 625ZZ]
+| <!-- 4 mm --> [http://www.funreprap.com/mecanique/65-roulement-624zz.html 624ZZ]
+| <!-- 3 mm --> [http://www.funreprap.com/mecanique/66-roulement-623.html 623ZZ]<br />[http://www.funreprap.com/mecanique/63-roulement-v623zz.html V-623ZZ]<br />[http://www.funreprap.com/mecanique/86-roulement-603zz.html 603ZZ]
+| Envoi Rapide tous les jours pour toute l'Europe. D'autres references disponibles, Roulements à billes ou linéaire LM6 - 8 - 10 - 12 UU - 16014 etc...
+|-
+| Paoparts || FR
+| <!-- 8 mm --> [http://www.paoparts.com/fr/roulement-a-billes/11-608zz.html 608ZZ]
+| <!-- 6 mm --> [http://www.paoparts.com/fr/roulement-a-billes/66-624zz.html 626ZZ]
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://www.paoparts.com/fr/roulement-a-billes/10-624zz.html 624ZZ]
+| <!-- 3 mm --> [http://www.paoparts.com/fr/roulement-a-billes/65-624zz.html 623ZZ]<br />[http://www.paoparts.com/fr/roulement-a-billes/233-624zz.html 603ZZ]
+| &nbsp;
+| &nbsp;
+|-
+| Reprapsource || DE
+| <!-- 8 mm --> [http://www.reprapsource.com/en/show/6254 608ZZ]
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://www.reprapsource.com/en/show/6252 624ZZ]
+| <!-- 3 mm --> &nbsp;
+| &nbsp;
+|-
+| RepRap Kits || UK
+| <!-- 8 mm --> [http://reprapkit.com/shop/bearings/ 608ZZ]
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://reprapkit.com/shop/bearings/ 624ZZ]
+| <!-- 3 mm --> &nbsp;
+| &nbsp;
+|-
+| 3DMakerWorld || US
+| <!-- 8 mm --> [http://www.3dmakerworld.com/store/parts-accessories/hardware/vxb-608zz-bearing 608ZZ]
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> &nbsp;
+| <!-- 3 mm --> &nbsp;
+| &nbsp;
+|-
+| BOCA Bearings || US
+| <!-- 8 mm --> [http://www.bocabearings.com/bearing-types/radial-bearings many]
+| <!-- 6 mm --> [http://www.bocabearings.com/bearing-types/radial-bearings many]
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://www.bocabearings.com/bearing-types/radial-bearings many]
+| <!-- 3 mm --> [http://www.bocabearings.com/bearing-types/radial-bearings many]
+| &nbsp;
+|-
+| VXB Ball Bearings || US
+| <!-- 8 mm --> [http://www.vxb.com/ many]
+| <!-- 6 mm --> [http://www.vxb.com/ many]
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://www.vxb.com/ many]
+| <!-- 3 mm --> [http://www.vxb.com/ many]
+| &nbsp;
+|-
+| D&D-TOP Bearings || CN
+| <!-- 8 mm --> [http://www.ddb-tech.com/deep-groove-ball-bearings.htm many]
+| <!-- 6 mm --> [http://www.ddb-tech.com/deep-groove-ball-bearings.htm many]
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://www.ddb-tech.com/deep-groove-ball-bearings.htm many]
+| <!-- 3 mm --> [http://www.ddb-tech.com/deep-groove-ball-bearings.htm many]
+| &nbsp;
+|-
+| [https://taotac.com/ TaoTac.com] || VN
+| <!-- 8 mm --> [https://taotac.com/sanpham/608zz-bearing/ 608ZZ]
+| <!-- 6 mm --> [https://taotac.com/sanpham/626zz-bearing/ 626ZZ]
+| <!-- 5 mm --> [https://taotac.com/sanpham/625zz-bearing/ 625ZZ]
+| <!-- 4 mm --> [https://taotac.com/sanpham/624zz-bearing/ 624ZZ]
+| <!-- 3 mm --> [https://taotac.com/sanpham/623zz-bearing/ 623ZZ]
+| &nbsp;
+|-
+| [https://www.makeralot.com/ Makeralot] || CN
+| <!-- 8 mm -->  [https://www.makeralot.com/608zz-ball-bearing-p12/ 608ZZ] [https://www.makeralot.com/688zz-ball-bearing-8-x-16-x-5mm-p68/ 688ZZ]<br />
+| <!-- 6 mm -->  [https://www.makeralot.com/686zz-miniature-bearing-6-x-13-x-5mm-p69/ 686ZZ] [https://www.makeralot.com/626zz-shielded-miniature-ball-bearing-6-x-19-x-6mm-p72/ 626ZZ]<br />
+| <!-- 5 mm -->  [https://www.makeralot.com/625zz-shielded-miniature-bearing-5-x-16-x-5mm-p71/ 625ZZ] [https://www.makeralot.com/695zz-bearing-5-x-13-x-4mm-p73/ 695ZZ]<br />
+| <!-- 4 mm -->  [https://www.makeralot.com/624zz-ball-bearing-p13/ 624ZZ] [https://www.makeralot.com/634zz-deep-groove-ball-bearing-4-x-16-x-5mm-p70/ 634ZZ]<br />
+| <!-- 3 mm -->  &nbsp;<br />
+| Shipping worldwide.  Also available 6900ZZ 10x22x6mm Ball Bearing, 16014 Ball Bearing, etc.
+|-
+| Technobots || UK
+| <!-- 8 mm --> [http://www.technobotsonline.com/miniature-model-bearing-608zz-8x22x7.html 608ZZ]<br />[http://www.technobotsonline.com/bearings/miniature-bearings/miniature-ball-bearings.html more]
+| <!-- 6 mm --> [http://www.technobotsonline.com/miniature-model-bearing-626zz-6x19x6.html 626ZZ]<br />[http://www.technobotsonline.com/bearings/miniature-bearings/miniature-ball-bearings.html more]
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://www.technobotsonline.com/miniature-model-bearing-624zz-4x13x5.html 624ZZ]<br />[http://www.technobotsonline.com/bearings/miniature-bearings/miniature-ball-bearings.html more]
+| <!-- 3 mm --> [http://www.technobotsonline.com/miniature-model-bearing-623zz-3x10x4.html 623ZZ]<br />[http://www.technobotsonline.com/miniature-model-bearing-633zz-3x13x5.html 633ZZ]<br />[http://www.technobotsonline.com/bearings/miniature-bearings/miniature-ball-bearings.html more]
+| &nbsp;
+|-
+| [http://reprap.pt RepRap Portugal] || PT
+| <!-- 8 mm --> [http://shop.folgertechnologies.com/608ZZ-000297.htm 608Z]
+| <!-- 6 mm --> [http://shop.folgertechnologies.com/626ZZ-000293.htm 626Z]
+| <!-- 5 mm --> [http://shop.folgertechnologies.com/625ZZ-000292.htm 625Z]
+| <!-- 4 mm --> [http://shop.folgertechnologies.com/624ZZ-000291.htm 624Z]
+| <!-- 3 mm --> [http://shop.folgertechnologies.com/623ZZ-000290.htm 623Z]
+| Dedicated Portuguese community, we also establish connection between the Portugal local sellers.
+|-
+| CIE Auto Source || CN
+| <!-- 8 mm --> [http://www.auto-part-china.com/ many]
+| <!-- 6 mm --> [http://www.auto-part-china.com/ many]
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://www.auto-part-china.com/ many]
+| <!-- 3 mm --> [http://www.auto-part-china.com/ many]
+| &nbsp;
+|-
+| Wholesale Skateboard Bearings || US
+| <!-- 8 mm --> [http://www.wholesaleskateboard.com/bearings.htm 608SS]
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> &nbsp;
+| <!-- 3 mm --> &nbsp;
+| Minimum 80 pcs.
+|-
+| Imprimante 3D France || FR
+| <!-- 8 mm --> [http://www.imprimante3dfrance.com/en/roulements/ball-bearing-608zz-1-piece-detail.html 608ZZ]<br />[http://www.imprimante3dfrance.com/en/roulements/ball-bearings-608zz-10-piece-detail.html 608ZZ (10 pcs)]
+| <!-- 6 mm --> [http://www.imprimante3dfrance.com/en/roulements/ball-bearing-626zz-1-piece-detail.html 626ZZ]<br />[http://www.imprimante3dfrance.com/en/roulements/ball-bearings-626zz-10-pieces-detail.html 626ZZ (10 pcs)]
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://www.imprimante3dfrance.com/en/roulements/ball-bearing-624zz-1-piece-detail.html 624ZZ]<br />[http://www.imprimante3dfrance.com/en/roulements/ball-bearings-624zz-10-pieces-detail.html 624ZZ (10 pcs)]
+| <!-- 3 mm --> [http://www.imprimante3dfrance.com/en/roulements/ball-bearing-623zz-1-piece-detail.html 623ZZ]
+| Paris area. Also available: MR105ZZ (5-10-4), 6700ZZ, MR126ZZ
+|-
+| chartup.com System Engineering GmbH || DE
+| <!-- 8 mm --> &nbsp;
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> &nbsp;
+| <!-- 3 mm --> [http://shop.chartup.com/product_info.php?products_id=115 533Z]
+| &nbsp;
+|-
+| DIY-India.com || IN
+| <!-- 8 mm --> [http://www.DIY-India.com 608Z]<br />
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> &nbsp;
+| <!-- 3 mm --> &nbsp;
+| &nbsp;
+|-
+| Aus3d.com.au || AU
+| <!-- 8 mm --> [http://aus3d.com.au/index.php?route=product/product&product_id=51 608ZZ]<br />
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://aus3d.com.au/index.php?route=product/product&path=61&product_id=57 624ZZ]<br />
+| <!-- 3 mm --> &nbsp;
+| Sell individually or in packs. Fast $2 shipping within Australia for small orders.
+|-
+| [http://makemendel.com/ Makemendel] || IN
+| <!-- 8 mm --> [http://makemendel.com/608-bearing 608]<br />
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> [http://makemendel.com/624-bearing 624]<br />
+| <!-- 3 mm --> &nbsp;
+| Sell worldwide.
+|-
+| [http://www.think3dprint3d.com/ Think3dPrint3d] || UK
+| <!-- 8 mm --> &nbsp;
+| <!-- 6 mm --> &nbsp;
+| <!-- 5 mm --> &nbsp;
+| <!-- 4 mm --> &nbsp;
+| <!-- 3 mm --> [http://www.think3dprint3d.com/Hardware/Bearings/623ZZ-bearings 623ZZ]<br />
+| Sell worldwide.
+|-
+| [http://www.3dp2go.com/ 3DP2GO] || CN
+| <!-- 8 mm --> [http://www.3dp2go.com/608zz-ball-bearing-p-194.html 608ZZ]<br />
+| <!-- 6 mm --> [http://www.3dp2go.com/626zz-ball-bearing-p-196.html 626ZZ]
+| <!-- 5 mm --> [http://www.3dp2go.com/deep-groove-ball-bearing-625zz-ball-bearing-p-192.html 625ZZ]
+| <!-- 4 mm --> [http://www.3dp2go.com/624zz-ball-bearing-p-193.html 624ZZ]
+| <!-- 3 mm --> [http://www.3dp2go.com/623zz-ball-bearing-p-195.html 623ZZ]
+| Ship to worldwide.
+|-
+|}
+
+== See also ==
+* [[Choosing Belts and Pulleys]]
+
+== External Links ==
+* [http://www.gizmology.net/bearings.htm Notes on Ball Bearings]

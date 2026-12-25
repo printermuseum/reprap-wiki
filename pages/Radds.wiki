@@ -1,0 +1,119 @@
+<includeonly>
+{{#widget:if|a={{{status|Unknown}}}|b=Unknown|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Abandoned|then=<style>.devBox{background-color:#000000;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Obsolete|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Concept|then=<style>.devBox{background-color:#FF9933;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Experimental|then=<style>.devBox{background-color:#00B;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Working|then=<style>.devBox{background-color:#009200;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Prototype|then=<style>.devBox{background-color:#2B60DE;}</style>}}
+
+<div class="devBox" style="float: right; width:240px;color: white; padding-top: 3px; padding-bottom: 5px; font-weight: bold;">
+[[Image:Crystal Clear action run.png|left|40px]] <span style="font-size: 130%;">{{{name|{{PAGENAME}}}}}</span><br />
+Release status: {{{status|unknown}}}[[Category:{{{status|Unknown status}}} developments]]
+<div style="background-color: white; margin-left: 5px; margin-right: 5px; padding-top: 5px; color: black; font-weight: normal;">
+[[Image:{{{image|No image available.png}}}|center|190px]]
+{|-
+| style="vertical-align: top" | '''Description''' || {{{description|none}}}
+|-
+| style="vertical-align: top" | '''License''' || {{{license|GPL 2.0}}}
+|-
+| style="vertical-align: top" | '''Author''' || [[User:{{{author|Yourusernamehere}}}|{{{author|YourusernameHere}}}]]
+|-
+| style="vertical-align: top" | '''Based-on''' || [[{{{reprap|(nothing)}}}]]
+|-
+| style="vertical-align: top" | '''Categories''' || {{{categories|none}}}
+|-
+| style="vertical-align: top" | '''CAD Models''' || {{{cadModel|none}}}
+|-
+| style="vertical-align: top" | '''External Link''' || {{{url|none}}}
+|}
+</div>
+</div>
+</includeonly>
+<noinclude>
+
+{| style="float: right"
+| valign="top" | 
+|{{Development
+<!--Header-->
+|name = RADDS
+|status = working
+<!--Image-->
+|image = radds1.jpg
+<!--General-->
+|description = RADDS für Arduino DUE (32bit)
+|license = kommt nach..
+|author = Willy
+|reprap = -
+|categories = [[:Category:Electronics|Electronics]]
+|cadModel = -
+|url = 
+}}
+|}
+
+=='''RADDS für den Arduino Due'''==
+RADDS ist die Abkürzung für "RepRap Arduino-Due Driver Shield" und ist ähnlich aufgebaut wie das weit verbreitete RAMPS 1.4 von Johnny Russell.
+[[File:radds.jpg]]
+==Anschlussmöglichkeiten==
+Das RADDS-Board bietet folgende Anschlussmöglichkeiten:
+
+*'''6 Schrittmotoren, z.B. 3 Achsen und 3 Extruder (2 Treiber sind mit doppelten Stiftleisten zum Parallel-Betrieb von 2 Motoren ausgestattet, z.B. z-Achse beim Mendel-Prusa)'''
+*'''6 Hochstrom-Verbraucher, z.B.: Heizbett, 3 Hotend-Heizungen und 2 Lüfter'''
+*'''SD-Karte (Micro-SD-Einschub auf dem Board, alternativ externer SD-Einschub)'''
+*'''Standard LCD (5 V) mit z.B. 4x20 Zeichen (Controller HD44780 kompatibel)'''
+*'''Drehencoder mit Drucktaster'''
+*'''6 Endstops (3 x min. und 3 x max.)'''
+*'''5 Thermistoren und ein ADC ohne Vorwiderstand, z.B. Heizbett-Temperatur, 3 x Hotend-Temperatur, Druckraum-Temperatur'''
+*'''3 Servos (externe Stromversorgung erforderlich, 3.3V PWM)'''
+*'''I2C, SPI, CAN, DAC, RS232 und 8 Digital-Pins sind über Stiftleisten zugänglich'''
+
+===Weitere Highlights===
+
+*'''EEPROM, da im Due - anders als im Mega - nicht vorhanden'''
+*'''Kontroll-Leds für Stromversorgung und Hochstrom-Verbraucher'''
+*'''Freilaufdioden an den FETs'''
+*'''Kfz-Sicherungen statt unpräziser Thermosicherungen'''
+*'''Betrieb mit 24 V möglich (die Diode D1 zur Stromversorgung des Due ist dann durch 3 Z-Dioden mit je 4 V und 1.3W zu ersetzen)'''
+*'''Anschluss von Endstops, LCD, Thermistoren und SD-Karte mittels Schneid-Klemm-Buchsen und Flachbandkabel möglich'''
+*'''Belastbarkeit des Heizbett-FETs liegt bei mindestens 15 A ohne Kühlkörper'''
+*'''Hochwertige Schraubklemmen'''
+
+===Bilder vom RADDS mit DUE===
+[[File:RADDS.jpg|miniatur|250px]][[File:radds3.jpg|miniatur|250px]][[File:radds4.jpg|miniatur|250px]][[File:radds5.jpg|miniatur|250px]][[File:radds6.jpg|miniatur|250px]][[File:radds7.jpg|miniatur|250px]][[File:radds8.jpg|miniatur|250px]][[File:radds9.jpg|miniatur|250px]][[File:radds10.jpg|miniatur|250px]]
+
+===Allgemeines===
+
+
+=Dokumentation=
+Dieses Werk bzw. der Inhalt steht unter einer Creative Commons 3.0 Unported License: Namensnennung - Nicht-kommerziell - Weitergabe unter gleichen Bedingungen.
+#'''[[File:Schaltplan.pdf]]'''
+#'''[[File:Anschlussbelegung.pdf]]'''
+#'''[[File:Testprogramm.zip]]'''
+#'''LCD und SD-Karte anschließen (Version 1.1) [[File:LCD_Enc_SD_11.pdf]]'''
+#'''LCD und SD-Karte anschließen (Version 1.0) [[File:LCD_Enc_SD_10.pdf]]'''
+#'''PIN-Belegung des Due-Boards [[File:Pinbelegung.pdf]]'''
+#'''LCD und SD-Karte anschließen (Version 1.0) [[File:LCD_Enc_SD_10.pdf]]'''
+#'''Tipps zum Auflöten der Bauteile bei Version 1.0 [[File:Tipps_loeten.pdf]]'''
+
+'''Verkabelung der Platine (Achtung: Pololus mit dem Poti nach außen aufstecken!)'''
+[[File:Verkabelung-RADDS.jpg|250px]]
+
+
+==RADDS mit 24V betreiben==
+
+Veraltet, Betrieb mit 12V oder 24V ohne Änderungen am Board möglich.
+
+[[File:RADDS.jpg]]
+
+==Firmware==
+
+Marlin 2.0 und Repetier-Firmware
+
+==Wo kann man es kaufen?==
+#Nur die Platine [http://youprintin3d.de/elektronik/32bit/114/radds-board-v1.0.html]
+#RADDS V1.6 [https://youprintin3d.de/upgradekits/384/radds-board-v1.6-12v/24v.html]
+#RADDS V1.6 Set mit Display und RAPS128 Treibern [https://youprintin3d.de/upgradekits/317/radds-1.6-premiumset-display-due-radds-4xraps128-treiber.html]
+
+
+
+</noinclude>

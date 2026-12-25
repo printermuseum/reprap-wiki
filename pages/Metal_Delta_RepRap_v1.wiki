@@ -1,0 +1,16 @@
+{{Development
+|name = Metal Delta RepRap v1
+|status = working
+|image = Metalp.png
+|description = the MOST Metal Delta RepRap v1 is a derivative of the [[Rostock]].
+|license = [[GPL]]
+|author = [http://www.mse.mtu.edu/~pearce/Index.html  Michigan Tech Open Sustainability Technology research group], primarily Jerry Anzalone 
+|reprap = Rostock
+|categories = [[Category:Delta]][[Category:Printers capable of printing with metals]]
+|url = [http://www.appropedia.org/Open-source_metal_3-D_printer Appropedia - Build Instructions/BOM/CAD/etc]
+}}
+
+The Metal Delta RepRap v1 uses a upside down [[Rostock]]-like stage to move a substrate under a MIG welder. We have demonstrated steel printing using standard welding wire. For details see: Gerald C. Anzalone, Chenlong Zhang, Bas Wijnen, Paul G. Sanders and Joshua M. Pearce, “Low-Cost Open-Source 3-D Metal Printing” ''IEEE Access'' (in press). DOI: 10.1109/ACCESS.2013.2293018 [https://www.academia.edu/5327317/A_Low-Cost_Open-Source_Metal_3-D_Printer open access preprint]
+
+== BOM, Build instructions, STL files, etc. ==
+* [http://www.appropedia.org/Open-source_metal_3-D_printer How to build] - the build is pretty easy by RepRap standards - less than a day when you have the full BOM. Total cost, including the welder is <$1200.

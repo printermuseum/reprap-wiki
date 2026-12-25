@@ -1,0 +1,91 @@
+{{Development
+<!--Header-->
+|name = BHead
+|status = Experimental
+<!--Image-->
+|image = BHead5_s.jpg
+<!--General-->
+|description = BHead HotEnd
+|license = GPL
+|author = Balestrino
+|reprap = 
+|categories = [[:Category:Hot End|Hot End]][[Category:Hot End]], [[:Category:Extruders|Extruders]][[Category:Extruders]]
+|cadModel = [https://github.com/Balestrino/BHead github]
+|url = 
+}}
+
+==Introduction==
+
+BHead has been designed to be simple, easily removable and for changing parts quickly.
+
+Uses the groove to connect to the extruder (that's great! no more plates, screws, fancy holders..)
+
+You can customize nozzles (ranging to 0.3mm to 0.7mm) and hotblocks.
+
+
+== Materials ==
+Hotend is made of brass (aluminum under test) and thermal barrier is made of PEEK.
+
+a PTFE tube is inside the thermal barrier (tube outer diamter 6mm / inner diameter 3.18mm)
+
+== Advantages ==
+
+'''Advantages'''
+* Groovemount like J-Head/Makergear
+* very strong and simple design. no fancy parts
+* easy of changing nozzle
+* power heater cartridge 6mm, 12V or 24V, 40W
+* heaterblock have a deep hole for NTC termistor
+
+==Compatible with==
+
+- Wade's and Greg's accessible extruder
+
+- Printrbot Bowden Cable mod (http://www.thingiverse.com/thing:26963)
+
+- any Groovemount
+
+- with all snap-in JHead extruder
+--- http://www.thingiverse.com/thing:27804
+--- http://www.thingiverse.com/thing:29286
+--- http://www.thingiverse.com/thing:42112
+--- http://www.thingiverse.com/thing:39098
+
+- GRRF extruder mount (http://www.thingiverse.com/thing:25035)
+
+
+== CAD Drawing ==
+Updated CAD drawings on [https://github.com/Balestrino/BHead github]
+
+Preview: (may be outdated!)
+[[File:BHead_wireframe.JPG]]
+
+
+==Installation==
+
+===Using A Mounting Groove===
+
+Use a nozzle holder that is machined with the optional mounting groove and a cold-end that is designed for using a mounting groove or an adapter plate [[Mounting_plate | adapter plate]] for a mounting groove.  In this configuration, a mounting groove is normally required.
+
+===Using the Mounting Holes in the Wade Extruder===
+[[Wade's_Geared_Extruder | Wade Extruder]]
+
+TODO
+
+
+==Suppliers==
+contact me on [http://icanbuild.it icanbuild.it blog]
+
+==Photo==
+[[File:BHead5 m.jpg]]
+
+[[File:BHead6 m.jpg]]
+
+[[File:BHead heater.jpg]]
+
+[[File:Dual BHead small.jpg]]
+
+[[File:BHead groovemount.jpg]]
+
+
+[[Category:Extruders in development]]

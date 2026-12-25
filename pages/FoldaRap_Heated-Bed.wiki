@@ -1,0 +1,44 @@
+[[Category:FoldaRap_Development]]
+{{Languages|FoldaRap}}
+
+{{RepRapNavigation|name=FoldaRap}}
+
+> Back to the '''[[FoldaRap_Build_Manual#Bed-plate|Bed-plate]]''' step <
+
+==Goal==
+[[File:Foldarap_bed-done.jpg|600px]]
+[[File:FoldaRap_bed-plate_1.1.jpg|600px]] (we used the same bed as the huxley but finally forked for a 3 point leveling)
+
+==Parts==
+[[File:Aluminium-bed-plate.jpg|200px]] '''x1'''
+[[File:Foldarap_bed-insulation-leveling-plate.jpg|200px]] '''x1''' (optional)
+[[File:Foldaslot_peltier12708.jpg|200px]] '''x1'''
+[[File:M3x30_countersunk-head.jpg|200px]] '''x3'''
+[[File:M3_nut.jpg|200px]]'''x3'''
+
+*thermistor (26awg blue 30cm, ferules, kapton)
+*kapton
+
+==Assembly==
+
+Tip : use the wood plate to center the position of the peltier
+
+<gallery perrow=3  widths=400px heights=300px>
+File:Foldaslot_peltier12708_3.jpg|Plug the peltier in an adequate power supply (e.g : 12v) to check which side is heating. Don't worry if you put it wrong, you can always switch the cold/hot side by inverting the +/- wires on the board at any moment
+File:Foldarap_bed_therm-ferules.jpg
+File:Foldarap_bed-therm-crimp.jpg
+File:Foldarap_bed-therm-cut.jpg
+File:Foldarap_bed-therm-kapton.jpg
+File:Foldarap_bed-heatsink-grease.jpg
+File:Foldarap_bed-therm-grease.jpg
+File:Foldarap_bed-therm-on-grease.jpg
+File:Foldarap_bed-therm-held-kapton.jpg
+File:Foldarap_bed-therm-held-kapton2.jpg
+File:Foldarap_bed-therm-held-kapton3.jpg
+File:Foldarap_bed-wood.jpg
+File:Foldarap_bed-wood-kapton.jpg|don't pay attention to the small bolts
+File:Foldarap_bed-wood-kapton2.jpg
+File:Foldarap_bed-wood-kapton3.jpg
+File:Foldarap_bed-done.jpg
+File:Foldarap_bed-wood2.jpg
+</gallery>

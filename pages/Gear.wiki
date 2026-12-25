@@ -1,0 +1,34 @@
+'''Gear'''
+
+"Herringbone racks and pinions might well be a practical, printable alternative to belts for high speed, NEMA stepper driven Reprap machines." -- Forrest Higgs[http://blog.reprap.org/search?q=herringbone]; [http://forums.reprap.org/read.php?1,33645]; [http://blog.reprap.org/search?q=rack]; [[RBS/Rack]]
+
+A herringbone planetary gear can be used as a thrust roller bearing.[http://lists.canonical.org/pipermail/kragen-tol/2010-July/000924.html]
+
+== basic gear ==
+
+This is a basic gear, it may need some improvements.
+
+[[Image:gear.jpg|thumb|400 px|basic gear, may need some improvements.]]
+
+== Files ==
+{| border="1" cellspacing="0" cellpadding="5" align="center"
+! File format
+! Extension
+! File (click to download)
+! Approx File Size
+! How created
+! Comments
+|-
+| STL || .stl ||[[Image:Gear.STL]]|| 152 kb || Exported from 3d Studio max v8 || 
+|-
+|}
+
+* [[gear design]]
+* [[HandmadeGears]]: How to Make Handmade Gears in a mould
+* [[RBS/Gears]]
+* [[Parametric Involute Bevel and Spur Gears]]
+* [http://woodgears.ca/gear_cutting/template.html "Interactive gear template generator"]
+* [[drive-gear]]
+
+[[Category:Gears]]
+[[Category:3D models]]

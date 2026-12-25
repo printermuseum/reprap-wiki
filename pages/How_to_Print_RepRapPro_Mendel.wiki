@@ -1,0 +1,261 @@
+[[File:Reprappro-Mendel-printed-parts-divided.jpg|right|600px]]
+
+=Introduction=
+
+You can print all the plastic parts for a complete [http://reprappro.com/Mendel RepRapPro Mendel] in another Mendel or any other model of RepRap, of course. 
+
+You can also print them using virtually any other 3D printer such as a [http://www.makerbot.com/ MakerBot], [http://www.stratasys.com/Products.aspx Stratasys] or [http://www.3dsystems.com/personal-3d-printers 3D Systems] printer.  (The only 3D printers known '''not''' to work are [http://www.zcorp.com/en/home.aspx ZCorp powder printers] - their manufactured parts are too weak.)
+
+This page tells you all you need to know in order to print a Mendel for yourself, for a friend, or for sale.
+
+For complete building and commissioning instructions for RepRapPro Mendel, [[RepRapPro_Mendel|go to this wiki page]].  The picture on the right shows all the printed parts, divided into the order in which they are needed for the build.  The ordering is top left, down the columns, then to the next column over to the right, and so on.
+
+RepRapPro Mendel is [http://www.thingiverse.com/thing:50730  here in the Thingiverse].  All the STL files that you need are there, and the number of each item you need to print is in its file name (thus, for example, you print two "xy-endstop-2off.stl").
+
+<!--
+
+====Terminology====
+
+A ''tray'' is a collection of parts to be printed that fills the entire bed of the 3D printer.  Trays are either saved whole as a single file, or are built up interactively by loading and placing the individual STL files for each component on a computer model of the tray.
+
+====How much plastic?====
+
+One complete set of polylactic acid (PLA) printed RepRapPro Mendel parts has a mass of about 260 grams.  (Note that this mass does depend on your print settings: the closer the infill the denser the parts.)
+
+260 grams of 1.75mm diameter PLA is about 87 meters of filament.
+
+260 grams of 3mm diameter PLA is about 30 meters of filament.
+
+ABS has a slightly lower density than PLA, so the mass will be lower for that.  The volumes and filament lengths will be the same, of course.
+
+====Downloading the files====
+
+In the tables below there are links to the files you need in the right-hand columns.  Simply right-click on those links and select "Save link as..." in your browser.
+
+=OK - Got that.  What do I do now?=
+
+That depends on which 3D printer you want to use to print Mendel.
+
+Answer the questions and jump to the right link:
+
+'''IF ''' your printer has a build base smaller than RepRap Mendel's (140mm x 140mm) 
+
+   [[How_to_Print_RepRapPro_Mendel#Print_a_RepRap_Mendel_on_any_other_3D_printer|Go To This Section]]
+
+'''ELSE IF''' your printer is a Mendel or has a build base smaller than (200mm x 200mm)
+
+   [[How_to_Print_RepRapPro_Mendel#Print_a_RepRap_Mendel_on_a_RepRap_Mendel_or_similar_sized_machine|Go To This Section]]
+
+'''ELSE IF''' your printer is a Standard or Prusa Mendel or has a build base of (200mm x 200mm) or bigger
+
+   [[How_to_Print_RepRapPro_Mendel#Print_a_RepRap_Mendel_on_a_RepRap_Mendel_or_similar_sized_machine|Go To This Section]]
+
+'''END'''
+
+=Print a RepRap Mendel on a RepRap Mendel or similar sized machine=
+
+Note that the STL files in this section will also work for any 3D printer with a build bed 140mm x 140mm or bigger.
+
+There are four trays to download and print:
+
+{| border="1" style="text-align:center;"
+|'''Tray'''
+|'''STL file'''
+|-	
+|[[File:reprappro-Mendel-Mendel-tray-1.png|200px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-STLs/Mendel-tray-1.stl Mendel-tray-1.stl]
+|-
+|[[File:reprappro-Mendel-Mendel-tray-2.png|200px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-STLs/Mendel-tray-2.stl Mendel-tray-2.stl]
+|-
+|[[File:reprappro-Mendel-Mendel-tray-3.png|200px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-STLs/Mendel-tray-3.stl Mendel-tray-3.stl]
+|-
+|[[File:reprappro-Mendel-Mendel-tray-4.png|200px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-STLs/Mendel-tray-4.stl Mendel-tray-4.stl]
+|-
+|}
+
+Printing those four will give you one full set of RepRapPro Mendel printed parts.
+
+=Print a RepRap Mendel on a RepRap Mendel or similar sized machine=
+
+This works for both the standard Mendel and the Prusa Mendel.
+
+There are three trays to download and print.  You can either get these trays as single STL files for programs such as [[Pronterface]] or as RFO files for the [[Mendel_User_Manual:_Host_Software|Java RepRap Host Software]].
+
+Note that the STL files in this section will also work for any 3D printer with a build bed 200mm x 200mm or bigger.
+
+{| border="1" style="text-align:center;"
+|'''Tray'''
+|'''STL file'''
+|'''RFO file'''
+|-	
+|[[File:reprappro-Mendel-mendel-tray-1.png|200px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-STLs/mendel-tray-1.stl mendel-tray-1.stl]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-RFOs/mendel-tray-1.rfo mendel-tray-1.rfo]
+|-
+|[[File:reprappro-Mendel-mendel-tray-2.png|200px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-STLs/mendel-tray-2.stl mendel-tray-2.stl]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-RFOs/mendel-tray-2.rfo mendel-tray-2.rfo]
+|-
+|[[File:reprappro-Mendel-mendel-tray-3.png|200px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-STLs/mendel-tray-3.stl mendel-tray-3.stl]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Mendel-trays-RFOs/mendel-tray-3.rfo mendel-tray-3.rfo]
+|-
+|}
+
+Printing those three will give you one full set of RepRapPro Mendel printed parts.
+
+
+=Print a RepRap Mendel on any other 3D printer=
+
+If you have a [http://makerbot.com MakerBot], then PieterBos has done a set of trays that you can print immediately.  They are on Thingiverse here: [http://www.thingiverse.com/thing:17392 http://www.thingiverse.com/thing:17392].
+
+Here are the individual STL files for printing on any other suitable 3D printer.  The left-hand column tells you how many of each part to print.
+
+You can download the files individually, or [https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/RepRapPro_Mendel_STLs.zip get the entire repository with all the files at once in a zip file from this link].
+
+'''Note:''' there are two parts in the STL file pla-coupling.stl below - you want to end up with four parts, so print two copies of that file.
+
+{| border="1" style="text-align:center;"
+|'''Print this many'''
+|'''Part'''
+|'''STL file'''
+|-	
+|2 
+|[[File:Reprappro-Mendel-frame-vertex-150x150.jpg|50px]] 
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/frame-vertex.stl frame-vertex.stl] 
+|-
+|4 
+|[[File:Reprappro-Mendel-frame-vertex-foot-150x150.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/frame-vertex-foot.stl frame-vertex-foot.stl]
+|- 
+|7 
+|[[File:Reprappro-Mendel-bar-clamp-150x150.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/y-bar-clamp.stl y-bar-clamp.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-y-endstop.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/y-endstop-holder.stl y-endstop-holder.stl]
+|- 
+|2 
+|[[File:Reprappro-Mendel-z-motor-bracket-150x150.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/z-motor-bracket.stl z-motor-bracket.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-bearing-holder-fixed.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/bearing-holder-fixed.stl bearing-holder-fixed.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-bearing-holder-float.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/bearing-holder-float.stl bearing-holder-float.stl]
+|- 
+|2 
+|[[File:Reprappro-Mendel-belt-clamp.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/belt-clamp.stl belt-clamp.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-y-idler-cad-1.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/y-idler-split1.stl y-idler-split1.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-y-idler-cad-2.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/y-idler-split2.stl y-idler-split2.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-y-motor-cad-1.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/y-motor-split1.stl y-motor-split1.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-y-motor-cad-2.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/y-motor-split2.stl y-motor-split2.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-x-motor-bracket.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/x-motor-bracket.stl x-motor-bracket.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-x-idler-bracket.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/x-idler-bracket.stl x-idler-bracket.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-x-carriage.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/x-carriage.stl x-carriage.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-idler-cover.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/idler-cover.stl idler-cover.stl]
+|- 
+|1 
+|[[File:nozzle-mount.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/nozzle-mounting.stl nozzle-mounting.stl]
+|- 
+|2 
+|[[File:Reprappro-Mendel-coupling.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/pla-coupling.stl pla-coupling.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-M6_block.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/M6-Block.stl M6-Block.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-large_gear.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/large_gear.stl large_gear.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-small_gear.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/small_gear.stl small_gear.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-idler.jpg|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/idler.stl idler.stl]
+|- 
+|1 
+|[[File:Reprappro-Mendel-extruder-drive-tongue.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/tongue.stl tongue.stl]
+|- 
+|1 
+|[[File:power-clip.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/power-clip.stl power-clip.stl]
+|-
+|1 
+|[[File:Reprappro-Mendel-z-endstop.png|50px]]
+|[https://raw.github.com/reprappro/Mendel/master/Print-Mendel/Individual-STLs/z-endstop-holder.stl z-endstop-holder.stl]
+|}
+
+
+Plus for [[Melzi|Melzi electronics]] you need:
+
+{| border="1" style="text-align:center;"
+|'''Print this many'''
+|'''Part'''
+|'''STL file'''
+|-
+|2 
+|[[File:pcb-clip-left.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/pcb-clip-left.stl pcb-clip-left.stl]
+|- 
+|2 
+|[[File:pcb-clip-right.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/pcb-clip-right.stl pcb-clip-right.stl]
+|- 
+|}
+
+
+Or for [[Sanguinololu|Sanguinololu electronics]] you need:
+
+{| border="1" style="text-align:center;"
+|'''Print this many'''
+|'''Part'''
+|'''STL file'''
+|-
+|4 
+|[[File:pcb-clip-sanguinololu.png|50px]]
+|[https://github.com/reprappro/Mendel/raw/master/Print-Mendel/Individual-STLs/pcb-clip-sanguinololu.stl pcb-clip-sanguinololu.stl]
+|- 
+|}
+
+-->
+
+[[Category:RepRapPro]]

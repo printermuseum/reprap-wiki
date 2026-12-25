@@ -1,0 +1,81 @@
+[[File:Prusa Mold logo.png|right|200px]]
+
+== Introducción ==
+La Prusa Mold es una Prusa iteración 2 en la que sus piezas se han hecho usando '''moldes de Silicona'''. De esta forma su replicación es mucho más rápida. Los moldes de silicona, a su vez, se han creado a partir de '''piezas impresas'''.
+
+Este proyecto ha sido idea de [https://plus.google.com/u/0/111421387442355054591/posts César Augusto Fernandez].
+
+== Piezas para crear los moldes ==
+
+Molde multipieza para generar el x-motor-end iteración 1:
+[http://dl.dropbox.com/u/60399143/molde_completo.scad]
+[http://dl.dropbox.com/u/60399143/molde_circle.scad]
+[http://dl.dropbox.com/u/60399143/molde_square.scad]
+[http://dl.dropbox.com/u/60399143/molde_circle_silicon.scad] 
+[http://dl.dropbox.com/u/60399143/molde_tear.scad]
+
+=== Estructura de la Prusa 2 ===
+
+{| class="wikitable" 
+! Imagen !! Pieza (STL) !! Cantidad !! Tiempo impresión!! Comentarios
+|- align="center"
+| [[File:Bar clamp mold 2x2 scr-freecad.png|150px]]
+| [http://svn.iearobotics.com/prusa_mold/v1/STL/bar_clamp_mold_2x2.stl bar_clamp_mold_2x2.stl]
+| 1
+| xx
+| Molde para 4 bar-clamps
+|- align="center"
+|}
+
+=== Extrusor ===
+
+{| class="wikitable" 
+! Imagen !! Pieza (STL) !! Cantidad !! Tiempo impresión!! Comentarios
+|- align="center"
+| [[Clone wars:100px|100px]]
+| []
+| xx
+| xx
+| xx
+|- align="center"
+|}
+
+== Fotos ==
+
+{|  class="wikitable" style="text-align:center" border="0"
+! align="center" colspan="3" | [https://plus.google.com/u/0/photos/109138697406392447933/albums/5703110307794335617 Álbum de fotos en google+]
+|- align="center"
+| [[File:DSC04193.JPG|250px|thumb|Pieza para crear un molde de silicona para 4 bar-clamps (''Click para ampliar'')]]
+| [[File:DSC04227.JPG|250px|thumb|Fabricando piezas con un molde de silicona (''Click para ampliar'') ]]
+| [[File:2012-01-31-estado-leia.jpg|250px|thumb|Piezas obtenidas mediante molde de silicona (''Click para ampliar'')]]
+|}
+
+== Autores ==
+* Cesar Augusto Fernández
+* [http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main Juan González Gómez] (Obijuan)
+* Jose Hevia
+
+== Repositorio ==
+* http://svn.iearobotics.com/prusa_mold
+
+== Noticias ==
+* '''04/Feb/2012''': Añadido molde positivo para 4 ''bar-clamps''
+* '''03/Feb/2012''': ([https://plus.google.com/u/0/109138697406392447933/posts/bZNQd3TJhz9 Fotos]) Quedada en el MediaLab prado. Probado el molde nuevo para bar-clamps. ¡Funciona!
+* '''31/Enero/2012''': ([http://www.iearobotics.com/blog/2012/02/01/clone-wars-prusa-mold-i/ Blog]) Quedada de Fernando Salceda, Cesar Fernández y Obijuan en el Medilab Prado para sacar algunas piezas de la Prusa Mold 
+* '''30/Enero/2012''': Comenzada esta página
+* '''27/Enero/2012''': ([http://www.iearobotics.com/blog/2012/01/29/clone-wars-quedada-en-el-medialab-prado/ Blog]) ([https://plus.google.com/u/0/photos/109138697406392447933/albums/5702964694904646737 Fotos]) Cuarta quedada de Clone wars. En el MediaLab-Prado Madrid
+
+== Enlaces ==
+
+* [http://open3dp.me.washington.edu/2011/02/prusa-mendel-and-the-clonedels/ Prusa mendel and the clonedels]. Ya tienen moldes hechos
+* [http://www.feroca.com/ Feroca] Suministrador de silicona (para hacer moldes)
+* [http://www.feroca.com/product.php?id_product=76 Kit de iniciación] para hacer los moldes de silicona
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+
+[[Category:Clone wars/es]]

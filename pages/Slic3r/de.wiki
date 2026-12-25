@@ -1,0 +1,41 @@
+{{Languages|Slic3r}}
+----
+
+{{Development
+|status = working
+|image = Slic3r_screenshot_092.png
+|description = STL-to-GCODE translator
+|license = AGPLv3
+|author = Sound
+|categories = {{tag|Software}}
+|url = [http://slic3r.org slic3r.org]
+}}
+
+Slic3r ist das Werkzeug, das Sie benötigen, '''um ein digitales 3D-Modell in Druckanweisungen für Ihren 3D-Drucker zu konvertieren'''. Es schneidet das Modell in horizontale Schnitte (Ebenen) und generiert Werkzeugwege. Entlang dieser Wege wird das Material aufgefüllt, und dazu wird die Menge des zu extrudierenden Materials berechnet. Das Projekt wurde 2011 von Grund auf neu gestartet: Der Code und die Algorithmen basieren nicht auf anderen früheren Arbeiten. Lesbarkeit und Wartbarkeit des Codes gehören zu den Entwurfszielen.<br><br>
+
+Slic3r wird mit den wichtigsten Host-Softwarepaketen gebündelt: [[MatterControl]], [[Pronterface]], [[Repetier-Host]], [[ReplicatorG]] und wurde von fast allen wichtigen 3D-Druckunternehmen der Welt  [http://slic3r.org/donations unterstützt/finanziert].
+
+
+== Verfügbarkeit ==
+Slic3r ist in vorkompilierten Paketen für MacOS X, Windows und Linux verfügbar.<br>
+Es ist auch möglich, Slic3r mittels ''git clone'' herunterzuladen und auszuführen, um auf dem neuesten Stand zu bleiben. Es wird ein einziges Skript bereitgestellt, um alle Abhängigkeiten automatisch über CPAN zu installieren.<br>
+Weitere Informationen finden Sie auf der [http://slic3r.org Homepage] ([http://slic3r.org/download Download]).
+
+== Support == 
+Überprüfen Sie den  [http://slic3r.org/supportSupport-Bereich] der Homepage auf Ressourcen. [http://www.lulzbot.com Lulzbot] (''eines der Unternehmen, das die Entwicklung unterstützt'') hat ein [http://devel.lulzbot.com/Slic3r/Slic3r-Manual.pdf PDF-Handbuch] für Slic3r geschrieben.
+
+== Anleitungen, Dokumentationen und Videos ==
+Die folgende Seite enthält Links zu [http://reprap.org/wiki/Slic3r_Tutorials Slic3r-Anleitungen, Dokumentationen und Videos]
+
+== Technische Details ==
+Der Kern von Slic3r ist mit C ++ geschrieben, während Perl für "High-Level-Flow-Abstraktion, GUI und Testen" verwendet wird. Schauen Sie sich den Quellcode bei [https://github.com/alexrj/Slic3r GitHub] an.<br>
+
+== Bekannte Fehler ==
+Der aktuelle Slic3r (zum Zeitpunkt des Schreibens von V1.3.0) hat einen bekannten Fehler mit den Extrusionseinstellungen unter der Option "Erweitert". Es werden keine optimalen Ergebnisse geliefert, wenn die Parameter für Standard auf "0" belassen werden. Um den Fehler zu vermeiden, müssen Sie Ihren tatsächlichen Düsendurchmesser oder Ihre gewünschte Extrusionsbreite eingeben. 
+Um den Fehler zu bestimmen, suchen Sie nach: <br>
+a) Lücken zwischen den Parametern und der Füllung jeder Schicht <br>
+b) viel zu wenig Extrusion als bei Füllung erwartet (fest und normal)<br>
+
+
+== Weiterentwicklung ==
+Slic3r wird von Prusa für seine 3D-Drucker als PrusaSlicer weiter entwickelt. Davon gibt es eine abgeleitete allgemeine Version als [https://github.com/supermerill/SuperSlicer SuperSlicer].

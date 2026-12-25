@@ -1,0 +1,296 @@
+<center>[[P3Steel Proteins|English]] • [[P3Steel Proteins/es|Español]]</center>
+----
+<center>[[P3Steel/es|Introducción]] | [[P3Steel Bill of materials/es|Listado de componentes]] | [[P3Steel Proteins/es|Proteinas]] | [[P3Steel Vitamins/es|Vitaminas]] | [[P3Steel Y axis assembly/es|Ensamblado del eje Y]] | [[P3Steel Y axis assembly/es|Ensamblado del eje X]] | [[P3Steel Connecting X axis and Z axis/es|Conexión de los ejes X y Z]] | [[P3Steel Motor assembly/es|Ensamblado de los motores]] | [[P3Steel X and Y axis motions/es|Instalación de correas en los ejes X e Y]] | [[P3Steel Heated bed assembly/es|Instalacion de la Heated bed]] | [[P3Steel Extruder assembly/es|Ensamblado del extrusor]] | [[P3Steel Electronics and wiring/es|Electrónica y cableados]]</center>
+----
+
+== Proteinas ==
+
+En el ámbito de las impresoras auto-replicantes (repraps) se denominan proteínas a todas aquellas partes IMPRIMIBLES.
+
+La impresora P3Steel  es una derivación de la Prusa Iteration3 y por lo tanto compatible con la mayoría de sus proteínas. Solamente necesitarás las piezas del eje Z, carro del eje X y el extrusor.
+
+Las piezas incompatibles son aquellas que han sido reemplazadas por piezas de acero y que por lo tanto son innecesarias.
+
+Todos los STLs listados en esta pagina están disponibles en:[https://github.com/jbabio/P3Steel GitHub]
+
+=== Piezas para los carros ===
+----
+
+==== Soportes de final de carrera. ====
+
+Esta pieza permite la fijación de los sensores de final de carrera a marco. Necesitaras 3 para una configuración básica y seis si quieren tener sensores de final de carrera en ambos extremos de cada eje.
+
+Existen diferentes alternativas compatibles con la P3Steel. A continuación listamos algunos.
+
+{| class="wikitable" 
+! !!Endstop 1 !! Endstop 2 !! Endstop 3 !! Endstop 4 !! Endstop 5
+|- align="center"
+| Image
+| [[File:P3s_endstop.png|100px]]
+| [[File:P3S_Endstop_Holder_2.png|100px]]
+| [[File:P3S_Endstop_Holder_3.png|100px]]
+| [[File:P3S_Endstop_Holder_4.png|100px]]
+| [[File:P3s_endstop_holder_5_y_axis.png|100px]]
+|- align="center"
+| Files
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/End_Stop_Holder/01-Josef_Prusa/endstop-holder.stl endstop-holder.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/End_Stop_Holder/02-Schlotzz/Hall_Endstop.stl Hall_Endstop.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/End_Stop_Holder/03-Jridley/hall_endstop_holder.stl hall_endstop_holder.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/End_Stop_Holder/04-Obijuan/endstop-clamp.stl endstop-clamp.stl]
+| [http://www.kitprinter3d.com/files/y_axis.stl endstop_Y_axis_P3Steel.stl]
+|- align="center"
+| Sensor type
+| Mechanical
+| Magnetic
+| Magnetic
+| Not Specific
+| Y Axis
+|- align="center"
+| Author
+| [http://josefprusa.cz/ Josef Prusa]
+| [http://www.thingiverse.com/schlotzz schlotzz]
+| [http://www.thingiverse.com/jridley jridley]
+| [http://www.thingiverse.com/obijuan Obijuan]
+| [http://kitprinter3d.com/blog/?p=23 Kitprinter3d]
+|- align="center"
+|}
+
+==== X-Axis motor end ====
+En esta pieza se monta el motor del eje X, sujeta el lado izquierdo de las varillas lisas de ese eje y lleva dos rodamientos lineales y la tuerca que transmite el movimiento al lado izquierdo del eje Z.
+
+Diferentes X motor ends son compatibles con la P3Steel.  A continuación listamos algunos.
+
+NOTA: EL X Motor End 1 pertenenece a la "Prusa I3 Box Frame", al montarlo en la P3Steel los rodamientos y el motor quedan hacia delante.
+
+{| class="wikitable" 
+! !!X Motor End 1 !! X Motor End 2 !! X Motor End 3 !! X Motor End 4
+|- align="center"
+| Image
+| [[File:P3s_xendmotor.png|100px]]
+| [[File:P3s X end motor 2.png|100px]]
+| [[File:P3S_x_end_motor_3.png|100px]]
+| N/P
+|- align="center"
+| Files
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/X_Motor_End/Motor_End_1/x-end-motor-abs.stl x-end-motor-abs.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/X_Motor_End/Motor_End_2/x_end_motor.stl x_end_motor.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/X_Motor_End/Motor_End_3/x-end-motor.stl x-end-motor.stl]
+| N/P
+|- align="center"
+| Author
+| [http://josefprusa.cz/ Josef Prusa]
+| Unknown
+| [http://www.thingiverse.com/xoan/overview Xoan Sampaiño]
+| N/P
+|}
+
+==== X-Axis idler end ====
+Esta pieza sujeta la polea del eje X y el lado derecho de las varillas lisas de ese eje. También lleva dos rodamientos lineales y la tuerca que transmite el movimiento al lado derecho del eje Z.
+
+Diferentes X idlers son compatibles con la P3Steel. A continuación listamos algunos.
+
+NOTA: EL X Idler End 1 pertenenece a la "Prusa I3 Box Frame", al montarlo en la P3Steel los rodamientos quedan hacia delante.
+
+{| class="wikitable" 
+! !!X Idler End 1 !! X Idler End 2 !! X Idler End 3 !! X Idler End 4
+|- align="center"
+| Image
+| [[File:P3s xendidler.png|100px]]
+| [[File:P3S_X_end_idler_2.png|100px]]
+| [[File:P3S_x_end_idler_3.png|100px]]
+| N/P
+|- align="center"
+| Files
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/X_Idler_End/Idler_End_1/x-end-idler-abs.stl x-end-idler-abs.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/X_Idler_End/Idler_End_2/x_end_idler.stl x_end_idler.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/X_Idler_End/Idler_End_3/x-end-idler.stl x-end-idler.stl]
+| N/P
+|- align="center"
+| Bearing Ø
+| 8mm
+| 4mm
+| 4mm
+| N/P
+|- align="center"
+| Author
+| [http://josefprusa.cz/ Josef Prusa]
+| [http://josefprusa.cz/ Josef Prusa]
+| [http://www.thingiverse.com/xoan/overview Xoan Sampaiño]
+| N/P
+|}
+
+==== Carro del eje X ====
+Es la parte móvil del eje X. Está unida al motor del eje X por una correa dentada y se desliza de izquierda a derecha llevando el extrusor y el hot end.
+
+Diferentes carros son compatibles con la P3Steel. A continuación listamos algunos.
+
+NOTA: EL X Carriage 1 pertenenece a la "Prusa I3 Box Frame".
+
+{| class="wikitable" 
+! !!X Carriage 1 !! X Carriage 2 !! X Carriage 3 !! X Carriage 4
+|- align="center"
+| Image
+| [[File:P3s xcarriage.png|100px]]
+| [[File:P3S_X_carriage_2.png|100px]]
+| N/P
+| N/P
+|- align="center"
+| Files
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/X_Carriage/Carriage_1/x-carriage.stl x-carriage.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/X_Carriage/Carriage_2/x_carriage.stl x_carriage.stl]
+| N/P
+| N/P
+|- align="center"
+| Author
+| [http://josefprusa.cz/ Josef Prusa]
+| [http://josefprusa.cz/ Josef Prusa]
+| N/P
+| N/P
+|}
+
+==== Y-Axis belt holder ====
+Esta pieza se atornilla a la parte inferior del carro Y. Va unida al motor por una correa dentada permitiendo que el carro desplace de adelante a atras la plataforma de impresión (heated bed).
+
+La P3Steel incluye una pieza de acero destinada a este cometido, pero también se pueden montar piezas impresas.
+
+NOTA: EL Y Belt Holder 1 pertenenece a la "Prusa I3 Box Frame".
+
+{| class="wikitable" 
+! !!Y Belt holder 1 !! Y Belt holder 2 !! Y Belt holder 3
+|- align="center"
+| Image
+| [[File:P3s ybeltholder.png|100px]]
+| [[File:P3S_Irobri_Y_Belt_Holder.png|100px]]
+| [[File:P3S_Plahuerta_Y_Belt_Holder.png|100px]]
+|- align="center"
+| Files
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/Y_Belt_Holder/Josef_Prusa/y-belt-holder.stl y-belt-holder.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/Y_Belt_Holder/Irobri/Irobri_Y_Belt_holder.stl Irobri_Y_Belt_holder.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/Y_Belt_Holder/Pedro%20Lahuerta/Sujeccion%20correa%20eje%20Y.stl Sujeccion correa eje Y.stl]
+|- align="center"
+| Author
+| [http://josefprusa.cz/ Josef Prusa]
+| Irobri
+| Pedro Lahuerta
+|}
+
+=== Extruder ===
+
+Different extruders can be fitted to the P3Steel printer. Some fit straight and some need especial X-Carriages or adaptation. The chosen extruder will require specific Vitamins  so you should have clear what hot end will be used, then choose the correct extruder variant and then its vitamins (motors, bearings, hobbed bolt/pulley,etc)
+
+Some extruder examples listed.
+
+==== Gregs Wade Extruder ====
+
+{| class="wikitable" 
+! Image !! Part (STL) !! Quantity !! Commentaries
+|- align="center"
+| [[File:P3s_biggear.png|100px]]
+| [https://github.com/algspd/asimov/blob/master/piezas/impresoras/prusa3_steel/biggearmod_fixed.stl biggearmod_fixed.stl]
+| 1
+| Big Gear
+|- align="center"
+| [[File:P3s_smallgear.png|100px]]
+| [https://github.com/algspd/asimov/blob/master/piezas/impresoras/prusa3_steel/smallgearmod_fixed.stl smallgearmod_fixed.stl]
+| 1
+| Small Gear
+|- align="center"
+| [[File:P3s_extruder.png|100px]]
+| [https://github.com/algspd/asimov/blob/master/piezas/impresoras/prusa3_steel/gregs-wade-v3-motor.stl gregs-wade-v3-motor.stl]
+| 1
+| Extruder
+|- align="center"
+| [[File:P3s_extruder_idler.png|100px]]
+| [https://github.com/algspd/asimov/blob/master/piezas/impresoras/prusa3_steel/gregs-extruder-v3-idler-mod.stl gregs-extruder-v3-idler-mod.stl]
+| 1
+| Extruder idler
+|}
+
+=== Piezas opcionales ===
+
+
+==== Y-Axis Idler end ====
+Sencillo soporte para el rodamiento del eje Y, permite regular la tensión mediante dos tornillos.
+
+{| class="wikitable" 
+! !!Y-Axis Idler 1 !!Y-Axis Idler 2 !!Y-Axis Idler 3
+|- align="center"
+| Image
+| [[File:P3S_Irobri_Y_Idler.png|100px]]
+| [[File:Y-Idler-p3steel.jpg|100px]]
+| N/P
+|- align="center"
+| Files
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/Y_Idler/Irobri/Irobri_Y_Idler.stl Irobri_Y_Idler.stl]
+| [[File:Idler-Y-P3Steel.zip]]
+| N/P
+|- align="center"
+| Author
+| Irobri
+| [http://www.thingiverse.com/AntonioNav Antonio Navarro]
+| N/P
+|}
+
+=== PIEZAS EXPERIMENTALES ===
+
+Hay piezas experimentales no (completamente) probadas pero disponibles por si alguien quiere probarlas o modificarlas.
+
+==== Caja para electrónica RAMPS 1.4 ====
+[[Image:P3S_box_preview.png|left|thumb|300px|Previsualización de la caja montada]]
+Esta caja esta diseñada para albergar un Arduino Mega + RAMPS 1.4 + conector LCD Geetech (o similar) Se atornilla en el lado derecho de la P3Steel aprovechando los orificios para el Arduino mega y dispone de una tapa deslizante con sitio para instalar 2 ventiladores de 40mm y orificios para alimentación y USB.
+
+Las placas se fijan en su interior deslizando hacia el fondo mediante unos carriles en las paredes.
+
+No dispone de ningún orificio para salida de cables para que cada uno los perfore en donde los necesite.
+
+Es un trabajo derivativo de [http://www.thingiverse.com/thing:13979 esta] caja.
+
+
+{| class="wikitable" 
+! !!Caja para RAMPS 1.4 
+! Tapa deslizante
+|- align="center"
+| Image
+| [[File:P3s ramps box.png|100px]]
+| [[File:P3s_ramps_Lid.png|100px]]
+|- align="center"
+| Files
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/Experimental/P3S%20RAMPS%20BOX/p3s_ramps_box_v2.3.stl p3s_ramps_box_v2.3.stl]
+| [https://github.com/jbabio/P3Steel/blob/master/Proteins/Experimental/P3S%20RAMPS%20BOX/p3s_ramps_Lid_v2.stl p3s_ramps_Lid_v2.stl]
+|- align="center"
+| Author
+| [http://www.reprap.org/wiki/User:Jbabio Jbabio]
+| [http://www.reprap.org/wiki/User:Jbabio Jbabio]
+|}
+
+
+
+
+==== Delta panel ====
+[[Image:P3S_Panel_Preview.png|left|thumb|300px|Previsualización del panel montado]]
+Caja para fijar un Smart controller al frontal de la P3Steel. Se atornilla la pletina frontal usando los agujeros libres y tiene dos orificios sobredimensionados para que las cabezas de los tornillos del y-idler no tropiecen. 
+
+Según el modelo 3D, desde la base de la araña a la parte superior del panel hay 1,82mm y la cabeza de un M3 plano son +-1,90mm por lo que si montáis el nivelado en tres puntos con el tornillo hacia adelante posiblemente sea preciso limar un poquito esa zona en la caja. Considero mejor limar un poco la pieza luego, que hacer un canal en el STL, tan fino, que la impresora no podrá hacerlo bien y habrá que limar igualmente.
+
+De todos modos, las chapas de acero con la pintura y los rodamientos metálicos nunca encajan tan bien con un modelo 3D por lo que creo que esa décima de milímetro de altura se ganará y posiblemente no sea preciso retocar nada.
+
+Este panel está pensado para el LCD de Geeetech pero hay muchos iguales.
+
+Es un trabajo derivativo de [http://www.thingiverse.com/thing:30330 este] panel.
+
+{| class="wikitable" 
+! !!P3S Delta Panel
+|- align="center"
+| Image
+| [[File:P3S_Delta_Panel.png|100px]]
+|- align="center"
+| Files
+| [https://github.com/jbabio/P3Steel/tree/master/Proteins/LCD/P3S%20Delta%20Panel]
+|- align="center"
+| Author
+| [http://www.reprap.org/wiki/User:Jbabio Jbabio]
+|}
+
+=== Photos ===
+
+[[Category:P3Steel]]

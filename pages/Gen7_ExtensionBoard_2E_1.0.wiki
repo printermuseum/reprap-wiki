@@ -1,0 +1,30 @@
+{{Development
+|name = ExtensionBoard 2E
+|status = working
+|image = EB-2E 1.0.jpg
+|description = Second extruder support for Generation 7 Electronics
+|license = CC BY-NC-SA
+|author = XoanSampaiño
+|reprap = SevenSwitch
+|categories = [[:Category:Electronics|Electronics]]
+|cadModel = [http://github.com/xoan/Generation_7_Electronics/tree/Gen7Board-AVR-S GitHub]
+}}
+
+This is an extension board for [[Generation 7 Electronics]] designed to be stacked onto [[Gen7 Board 1.4.1]] (and above) to providing support for a second extruder. Closely based on [[SevenSwitch]], but also with temperature sensor input and stepper driver socket with motor output.
+
+== Schematic and Board Images ==
+
+<gallery widths=200px perrow=3>
+File: Gen7 ExtensionBoard 2E 1.0 Schematic.png
+File: Gen7 ExtensionBoard 2E 1.0 Layout.png | Version 1.0
+File: Gen7 ExtensionBoard 2E 1.0 Board.jpg
+File: Gen7 ExtensionBoard 2E 1.1 Layout.png | Version 1.1[http://forums.reprap.org/read.php?181,181601,320795#msg-320795]
+</gallery>
+
+== External links ==
+
+* [http://forums.reprap.org/read.php?181,181601,193314 Development Forum Thread]
+* [https://github.com/xoan/Generation_7_Electronics/tree/Gen7Board-AVR-S Git Repository]
+
+[[Category:Electronics]]
+[[Category:Generation 7 electronics]]

@@ -1,0 +1,102 @@
+{{RepRapNavigation|name=Lautr3k}}
+{{Development
+|name = Lautr3k
+|status = working
+|image = Lautr3k.png
+|description = A reprap without belts
+|license = [[Wikipedia:Share-alike|CC-BY-SA]]
+|author = Skarab
+|reprap = Mendel
+|categories = RepRap
+|cadModel = [http://www.openbuilds.com/builds/lautr3k.379/ openbuilds]
+|url = [http://www.openbuilds.com/builds/lautr3k.379/ openbuilds]
+}}
+[[Category:Lautr3k Development| ]] 
+[[Category:Cartesian-XZ-head‏]]
+[[Category:T-Slot]]
+[[Category:V-Slot]]
+[[Category:Leadscrew]]
+
+== Why ? ==
+Why not ? More seriously, because I wanted an accurate and reliable machine. I am very happy with my Prusa I2, besides it's become a young mother. But it does not allow the speed and accuracy (expected) by his son.
+
+
+
+== Specifications ==
+{| class="wikitable alternance centre"
+ |----
+ ! scope="row" | Envelope (l/w/h)
+ | align="right" | 470 x 525 x 475 mm
+ |----
+ ! scope="row" | Print volume (x/y/z)
+ | align="right" | 320 x 320 x 260 mm
+ |----
+ ! scope="row" | Print speed
+ | align="right" | > 100mm/s
+ |----
+ ! scope="row" | Price
+ | align="right" | ~ 700$<span style="color:DeepPink">*</span>
+ |}
+<span style="color:DeepPink">*</span> for the main mechanical parts, not including : shipping costs, plastic parts, wiring and control board.
+
+
+
+== Medias galleries ==
+
+=== Videos ===
+<videoflash type="youtube">aGMLqTnrT1Y</videoflash>
+<videoflash type="youtube">teWzH3_Moi4</videoflash>
+<videoflash type="youtube">R9E1c9DB1oU</videoflash>
+
+
+
+=== 3D Views ===
+<gallery widths=200px heights=200px perrow=3>
+Image:lautr3k_3d_views_left.png|Left view
+Image:lautr3k_3d_views_front.png|Front view
+Image:lautr3k_3d_views_right.png|Right view
+Image:lautr3k_3d_views_top.png|Top view
+Image:lautr3k_3d_views_back.png|Back view
+Image:lautr3k_3d_views_bottom.png|Bottom view
+</gallery>
+
+
+
+=== Build ===
+<gallery widths=200px heights=200px perrow=3>
+Image:lautr3k_build_x_axis_front.png|X axis front view
+Image:lautr3k_build_x_axis_back.png|X axis back view
+Image:lautr3k_build_y_axis_top.png|Y axis top view
+Image:lautr3k_build_y_axis_iso.png|Y axis 3/4 view
+Image:lautr3k_build_y_axis_bottom.png|Y axis bottom view
+Image:lautr3k_build_base.png|Preparation of the base
+Image:lautr3k_build_base_y_axis.png|Integration of the Y axis
+Image:lautr3k_build_z_axis_first_try.png|First try to mount the Z axis. Not great, too flexible in the horizontal motion (X axis).
+Image:lautr3k_build_z_axis.png|Second try, with a more rigid mounting.
+Image:lautr3k_build_wiring.png|After wiring
+Image:lautr3k_build_wood_plate.png|wooden plate (temporary)
+Image:lautr3k_build_ready_to_print.png|Ready to print (again)
+</gallery>
+
+
+
+=== Prints ===
+<gallery widths=200px heights=200px perrow=3>
+Image:lautr3k_print_1.png|First print
+Image:lautr3k_print_6.png
+Image:lautr3k_print_8.png
+Image:lautr3k_print_16.png|Second print
+Image:lautr3k_print_18.png
+Image:lautr3k_print_19.png
+Image:lautr3k_print_21.png|Third print
+Image:lautr3k_print_22.png
+Image:lautr3k_print_23.png|Fourth print
+Image:lautr3k_print_30.png
+Image:lautr3k_print_33.png
+Image:lautr3k_print_34.png
+Image:lautr3k_print_36.png|100mm/s
+Image:lautr3k_print_37.png
+Image:lautr3k_print_38.png
+Image:lautr3k_print_39.png
+Image:lautr3k_print_40.png
+</gallery>

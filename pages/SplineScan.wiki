@@ -1,0 +1,37 @@
+{{Development
+|name = SplineScanner
+|description = A SplineScanner is a 3D Scanner.
+|license = [[GPL]]
+|author = Andrew Lewis
+|reprap = Sui Generis
+|categories = {{tag|3D scanning}}
+}}
+
+
+This page may be a deep mirror of [http://web.archive.org/web/20101023101443/http://splinescan.co.uk/ http://www.splinescan.co.uk](web.archive.org) , depending on how [[User:Andrew Lewis]] feels about it.
+
+Note that [[user:klattimer]] http://www.splinescan.co.uk/ has been offline for a while. Andrew informed me recently that the code has been branched and continued by someone else and he isn't involved in it any longer. 
+
+Pylatscan - the new code can be downloaded from GitHub here; https://github.com/mvhenten/pylatscan
+
+=====Entrepreneurship (Kits)=====
+Andrew Lewis may have a cottage industry making and selling kits.  He's also the developer.  If you want to buy a kit, he's the best person to buy one from.
+[[Image:Example-of-scanner-in-background-with-scanned-mesh-on-computer-screen.jpg]]
+
+=Description=
+A 'Splinescanner' is a machine that 'Splinescans', that is it makes a laser-scan and 3D model of a real object, like a baby's shoe or a six-foot tall sculpture at the Metropolitan Museum of Art.
+
+'Splinescanning' is the RepRap generic term for laser-scanning.
+
+Note: nomenclature is a little non-obvious.  A RepRap with a scanning head is a 'Splinescanner'.
+
+[[Photogrammetry]] is not Splinescanning, but is functionally equivalent inasmuch as at the end of the day, you have a nice working scanned mesh.
+
+=Functionality=
+Sub-millimeter scans of objects 2m tall.
+
+Ideally, it is easy to build using the [[RBS]].
+
+Splinescan is [[GPL]] so it works well with RBS and RepRap.
+
+Could become a key tool for the [[David Project]].

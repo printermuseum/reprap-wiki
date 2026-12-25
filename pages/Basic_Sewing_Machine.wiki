@@ -1,0 +1,33 @@
+{{Development:Stub}}
+{{Development
+|name = Basic Sewing Machine
+|description = Basic Sewing Machine
+|license = [[GPL]]
+|author = Example_User
+|reprap = ?
+|categories = [[:Category:Useful|Useful]]
+}}
+
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?88,53045,53052 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?88,53045,53052,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=Background=
+* http://www.youtube.com/watch?v=4Jbk1uU_Jkk ('''TL;DL''': ''5:00-7:30''.)
+* http://www.youtube.com/watch?v=THNRuUr4hlo
+* http://www.youtube.com/watch?v=Yq9V8W6tV40
+* via http://www.exploratorium.edu/ronh/SLOM/
+
+[[Category:Useful|Useful]]

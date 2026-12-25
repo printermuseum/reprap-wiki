@@ -1,0 +1,139 @@
+{{Languages|RepRapPro_Huxley}}
+{{RepRapPro_Huxley_Contents/fr}}
+
+=Introduction=
+
+[[Image:reprappro-huxley.jpg|thumb|500px|right|Une RepRapPro Huxley équipée d'une [[Melzi|électronique Melzi]]]]
+
+Ces pages contiennent les instructions complètes pour monter, mettre en service et utiliser la version [http://reprappro.com/ RepRapPro Ltd] de la RepRap Huxley.
+
+Comme toutes les machines RepRap, [http://reprappro.com/Huxley RepRapPro Huxley] est complètement open-source.  Elle possède la licence GPL.  Tous les fichiers de conception et les logiciels sont disponibles depuis le dépôt [https://github.com/reprappro RepRapPro Ltd Github].  Et on la trouve  [http://www.thingiverse.com/thing:16625 ici dans le Thingiverse] et [http://www.rascomras.com/doc/127/reprappro-huxley-completa.html dans RAScomRAS]
+
+Si vous voulez imprimer les pièces en plastique d'une RepRapPro Huxley, [[How_to_Print_RepRapPro_Huxley|visitez ce wiki]].
+
+=Notes générales=
+
+Faites de la place et assurez-vous que votre espace de travail est propre. La poussière et la saleté sont les pires ennemis de l'imprimante 3D.
+Toutes les pièces imprimées l'ont été sur diverses machines RepRap des fournisseurs de la communauté RepRap. Malgré le fait que ces machines sont des imprimantes 3D RepRap ajustées avec précision, certains trous et caractéristiques peuvent nécessiter un léger ébarbage afin d'obtenir des performances optimales de la RepRapPro Huxley. Ceci est particulièrement vrai pour les bagues Igus utilisées pour l'axe Z.  Il existe une vidéo explicative sur l'ébarbage des pièces 3D imprimées, [http://vimeo.com/14492980 ici sur Vimeo]. Cependant, n'ébavurez pas les trous de  3mm sur le [http://reprap.org/mediawiki/images/thumb/5/5a/Reprappro-huxley-x-carriage.jpg/150px-Reprappro-huxley-x-carriage.jpg Chariot-X-Huxley] (nous avons changé les vis d'assemblage sans changer le dessin)!
+
+Avant de commencer la fabrication, vérifiez que vous avez bien tous les composants listés dans la liste de pièces inclue dans le kit. Si quoi que ce soit manque, merci de nous contacter par email: [[File:reprappro-em.png|150px]]
+
+Nous comprenons que certains veuillent changer les aspects du design de la machine, et en fait nous l'encourageons car c'est un des avantages du développement open-source. Avant de changer quoi que ce soit, vous devez être conscient que la RepRapPro Huxley a été conçue de manière à maximiser le volume de construction relativement à l'encombrement de la machine, ce qui fait que beaucoup de ses composants s'ajustent les uns aux autres. Vérifiez donc bien les changements que vous souhaitez effectuer avant d'essayer de les mettre en oeuvre. Et quand vous trouvez des améliorations, merci de nous en faire part de façon à ce que nous puissions les inclure dans de futurs kits, et de façon à ce que les utilisateurs existants puissent mettre à jour leur propres machines
+
+AVANT D'ESSAYER D'ASSEMBLER LES PIECES DE L'IMPRIMANTE RepRapPro HUXLEY 3D, MERCI DE LIRE COMPLETEMENT CES INSTRUCTIONS DE MONTAGE ET DE VOUS ASSURER QUE VOUS LES COMPRENEZ. Bien que toutes les pièces soient couvertes par la garantie, celle-ci sera annulée si vous ne suivez pas ces instructions de montage.
+
+La RepRapPro Huxley est une machine RepRap robuste une fois assemblée; cependant elle demande une certaine attention lors du montage. En cas de doute, rien ne sert de forcer! Il y a différents moyen d'obtenir de l'aide et des conseils; voyez la section Obtenir de l'Aide ci-dessous.
+
+Table des Matières
+# [[RepRapPro_Huxley_frame_assembly/fr|Assemblage châssis]]
+# [[RepRapPro Huxley y axis assembly/fr|Assemblage axe Y]] 
+# [[RepRapPro Huxley x axis assembly|Assemblage axe X]] 
+# [[RepRapPro Huxley z axis assembly|Assemblage axe Z]] 
+# [[RepRapPro Huxley heatbed assembly|Assemblage du plateau chauffant ]]
+# [[RepRapPro Huxley extruder drive assembly|Assemblage de l'extrudeuse]]
+# [[RepRapPro Huxley hot end assembly|Assemblage des pièces chaudes]]
+# [[RepRapPro Huxley wiring|Câblage]]
+# [[RepRapPro Huxley commissioning|Mise en service]]
+# [[RepRapPro_Huxley_printing|Impression]]
+# [[RepRapPro Huxley maintenance|Maintenance]]
+# [[RepRapPro Huxley troubleshooting|Résolution des problèmes]]
+# [[RepRapPro_Huxley_improvements|Améliorations]]
+
+=Obtenir de l'Aide=
+
+Si vous avez besoin d'aide ou de conseil pour le montage, la mise en service ou pour utiliser votre imprimande RepRapPro Huxley 3D, vous pouvez utiliser un des canaux suivants:
+
+* Vérifiez sur les [[RepRapPro_Huxley_troubleshooting|pages de solutions]] pour les problèmes usuels comme la connexion, l'extrusion, les problèmes de collage et d'impression.
+
+* [http://www.emakershop.com/forum?vasthtmlaction=vforum&g=1.0 Notre Forum].  Il est commun avec le forum eMaker Huxley, car les machines se ressemblent beaucoup.
+
+* Le [http://webchat.freenode.net/?channels=reprappro Canal RepRapPro sur freenode irc]
+
+* Envoyez un email à [[File:reprappro-em.png|150px]]
+
+=Documents archivés pour versions précédentes=
+
+Si vous possédez une ancienne RepRapPro Huxley et voulez une copie plus ancienne de cette documentation, voyez ce lien:
+
+* Version antérieure à Juin 2012 : [[File:reprappro-huxley-to-2012-06-07.pdf]]
+
+* [http://www.emakershop.com/RepRapPro_Huxley_Instructions-2013-0314.pdf Version Mars 2013 au format PDF]
+
+=Liste des Outils=
+
+==Mécanique==
+
+[[File:reprappro-huxley-mechanical.jpg|500px|right]]
+
+
+Outils nécessaires pour l'assemblage de l'imprimante 3D RepRapPro Huxley:
+
+*Forêts
+
+*Jeu de tournevis de précision
+
+*Clés allen, 1,5mm et 2,5mm
+
+*Clé de 10mm (écrou M6)
+
+*Clé à molette de 15cm
+
+*Lime
+
+*Limes aiguille fines demi-rondes
+
+*Cutter (de précision)
+
+*Pinces brucelles fines
+
+*Règle de 300mm
+
+*Pied à coulisse
+
+*Equerre
+
+*Pinces plates fines
+
+*Pinces
+
+*Etabli étau
+
+*Pour l'assemblage des parties chaudes vous aurez aussi besoin de ruban PTFE de plombier
+
+<br clear="all">
+
+==Electrique==
+
+[[File:reprappro-huxley-electrical.jpg|500px|right]]
+
+Outils nécessaires pour l'assemblage électrique de l'imprimante 3D RepRapPro Huxley:
+
+*Multimètre Numérique
+
+*Fer à souder à panne fine
+
+*Tournevis de Précision
+
+*Soudure (du flux peut aussi être utile)
+
+*Sèche cheveux (ou tout autre source de chaleur pour chauffer la gaine thermo rétractible; la panne du fer à souder peut suffire)
+
+*Pinces à dénuder/coupante
+
+*Pince à sertir (très utile, mais pas absolument nécessaire; [https://www.youtube.com/watch?v=KEm2PuHBt4Y vous pouvez le faire à la main])
+**SOIT pince Ratchet [http://www.rapidonline.com/Tools-Equipment/Crimping-tool-for-PCB-connectors-30535 Comme celle-ci], que nous utilisons
+**SOIT pince Molex (Comme la 63811-1000, vous aurez peut-être aussi besoin de l'extracteur 11-03-0044, Molexkits.com)
+
+*Ciseaux
+
+<br clear="all">
+
+=Etape Suivante=
+
+[[RepRapPro_Huxley_frame_assembly/fr|Assemblage du chassis]]
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Huxley]]
+[[Category:Huxley_Development]]
+[[Category:Cartesian-XY-head]]

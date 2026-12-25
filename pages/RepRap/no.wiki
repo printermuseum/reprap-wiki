@@ -1,0 +1,253 @@
+{{Languages|RepRap}}
+__NOTOC__
+<div style="border: solid 1px #aaaaaa;">
+<h1 style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Velkommen til <span style="color:#005288;">RepRap.org</span></h1>
+<div style="padding:0px 10px 10px;">
+
+'''RepRap''' er en [https://no.wikipedia.org/wiki/Fri_programvare fri] [https://no.wikipedia.org/wiki/3D-printing 3D printer]  som kan printe objekter av plast. Ettersom en RepRap er laget av for det meste plast, så kan du lage enda en RepRap ved å printe ut mesteparten av delene den er laget av, så kan du gi den til andre som har tiden og materialene til å sette den sammen igjen.  Du kan printe all verdens [[Printable_part_sources| nyttige ting]], eller [[Media:Three_mendels_parent_children.jpg|printe ut enda en]] RepRap for en [[Loaner Program|venn]]...
+
+Det finnes en norsk nettside for prosjektet, [http://www.reprap.no/ http://www.reprap.no/]
+
+
+Du kan selv være med på utvkiklingen av prosjektet. Det finnes ytterligere informasjon på engelsk om du er interessert. Our [[community portal]] and [[Development|New Development]] pages have more information on how to get involved.
+
+<center valign: bottom; style="font-weight:bold;">[[About]]   |   [[The RepRap Object Library|RepRapable Objects]]   |   [[Community portal|Community]]   |   [[RepRap help|Help and support]]</center>
+
+<videoflash type="vimeo">5202148</videoflash>
+</div>
+</div>
+<br>
+<center style="font-weight:Bold;">[[Build_A_RepRap/no | Lag en RepRap maskin]]</center>
+
+<center>Om du ikke har laget en RepRap tidligere, så er [[Prusa|Prusa Mendel]] den du burde lage (om du ønsker å printe store ting) eller [[RepRapPro Huxley|Huxley]] (om du ønsker en mindre maskin).
+</center><br>
+
+<center>
+{| cellpadding="5px"
+|{{Notice2 | '''Prusa Mendel'''|height=auto;padding:10px 20px;|
+[[File:assembled-prusa-mendel.jpg|thumb|Prusa Mendel|x120px]]
+
+Full-sized RepRap, lav pris og tilgjengelige komponenter 
+* [[Prusa|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Prusa}}|align=left|
+}}
+
+
+|{{Notice2|'''MendelMax'''|height=auto;padding:10px 20px;|
+[[File:Mendelmax.jpg|x120px|thumb|MendelMax]]
+
+Full-sized RepRap, stødig og lett å sette sammen
+* [[MendelMax|Overview]]
+{{RepRap Links|
+* |prefix=* |name=MendelMax}}|align=left|
+}}
+
+|-
+
+|{{Notice2|'''Wallace'''|height=auto;padding:10px 20px;|
+[[File:Wallace.jpg|x120px|thumb|Wallace]]
+
+Liten RepRap består av få deler og er enklere å sette sammen
+* [[Wallace|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Wallace}}|align=left|
+}}
+
+|{{Notice2|'''Originale Mendel'''|height=auto;padding:10px 20px;|
+[[File:mendel.jpg|x120px|thumb|Den originale Mendel maskinen]]
+
+RepRap 2.0 Mendel: fungerer som de andre, men mer komplisert enn de nyere versjonene
+* [[Mendel|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Mendel}}|align=left|
+}}
+
+|-
+
+|{{Notice2|align=left|'''RepRapPro Huxley'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-huxley.jpg|x120px|thumb|Huxley]]
+
+Liten RepRap består av få deler og er portabel.
+* [[RepRapPro Huxley|Overview]]
+* [[Mendel_Buyers_Guide|How to get RepRapPro Huxley]]
+* [[RepRapPro Huxley|How to build RepRapPro Huxley]]
+* [[RepRapPro_Huxley_commissioning|How to use RepRapPro Huxley]]
+* [[RepRapPro Huxley improvements]]
+}}
+
+|{{Notice2|align=left|'''RepRapPro Tricolour Mendel'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-Tricolor.jpg|x120px|thumb|Tricolour Mendel]]
+
+RepRap støtter "multi-materialer"/multi-farget 3D printing.
+* [[RepRapPro Tricolour|Overview]]
+* [[Mendel_Buyers_Guide|How to get RepRapPro Tricolour]]
+* [[RepRapPro Tricolour|How to build RepRapPro Mendel]]
+* [[RepRapPro_Tricolour_commissioning|How to use RepRapPro Mendel]]
+* [[RepRapPro Tricolour improvements]]
+}}
+
+
+
+
+|}
+
+</center>
+
+<br>
+
+<hr>
+<br>
+<center style="font-weight:Bold;">Gamle "Legacy" RepRap 3D Printere.  Disse har blitt erstattet med nyere modeller (so build them at your own risk).</center>
+
+<br>
+
+<center>
+{| cellpadding="1px"
+|{{Notice2|'''Originale Huxley'''|height=auto;padding:10px 20px;|
+[[File:Mini-mendel.jpg|x120px|thumb|Den originale Huxley maskinen]]
+
+Den originale Mini RepRap-en
+* [[Huxley|Overview]]
+<br><br><br><br>
+|align=left|
+}}
+
+
+|{{Notice2|'''Darwin'''|height=auto;padding:10px 20px;|
+[[File:All_3_axes_fdmd_sml.jpg|x120px|thumb|Darwin]]
+
+Den første RepRap-en
+* [[Darwin|Overview]]
+<br><br><br><br>
+|align=left|
+}}
+
+|}
+
+</center>
+
+
+
+
+
+
+
+
+<!--
+Om du ikke har laget en RepRap tidligere er [[Prusa|Prusa Mendel]] den du burde lage, den er den enkleste og mest moderne modellen da dette ble skrevet (28.11.2014).
+
+<br>
+{{Notice2|'''Legacy: Darwin'''|
+<center>[[File:All_3_axes_fdmd_sml.jpg|x120px]]</center>
+
+Den første RepRap-en
+* [[Darwin|Overview]]
+<br><br><br><br>
+|align=left|height=260px; padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''Original Mendel'''|
+<center>[[File:mendel.jpg|x120px]]</center>
+
+Mendel 1.0
+* [[Mendel|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Mendel}}|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''Prusa Mendel'''|
+<center>[[File:assembled-prusa-mendel.jpg|x120px]]</center>
+
+En lettlagd Mendel
+* [[Prusa|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Prusa}}|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''Huxley'''|
+<center>[[File:huxley.jpg|x120px]]</center>
+
+En liten portabel RepRap
+* [[Huxley|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Huxley}}|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]]News Feed</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://blog.reprap.org/rss.xml
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+For en historisk oversikt les [http://blog.reprap.org/ Core Team Blog] (engelsk).
+
+Her er andre nyhetskilder [http://pipes.yahoo.com/davidbuzz/reprap_aggregation_pipe Rep Rap Blog Aggregator] og [http://www.google.com/reader/bundle/user/04483651751598287761/bundle/RepRap%20RepStrap%20Aggregate%20Feed Google Reader RepRap Feed].
+
+[[Category:Community]]
+
+<!-- https://no.wikipedia.org/wiki/Fri_programvare -->
+<!-- https://no.wikipedia.org/wiki/3D-printing -->
+<!-- wikipedia:Maker_culture --
+
+
+
+
+'''RepRap is about making self-replicating machines''', and making them freely available for the benefit of everyone.  We are using 3D printing to do this, but if you have other technologies that can copy themselves and that can be made freely available to all, then this is the place for you too.
+
+'''Reprap.org is a community project''', which means you are welcome to edit most pages on this site, or better yet, create new pages of your own.    Use the links below and on the left to explore the site contents. You'll find some content [[Translations|translated into other languages]].
+
+'''RepRap''' was the first of the low-cost 3D printers, and the RepRap Project started the open-source 3D printer revolution.  It has become the most widely-used 3D printer among the global members of the [[|Maker Community]].
+
+{| width="442" align="center"
+| [[File:3D-printing-user-chart.png|center]]
+|-
+| <small>Source: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion ''Statistical Studies of Peer Production''].</small>
+|}
+
+
+
+{| width="80%" align="center"
+| A family using one RepRap to print only 20 domestic products per year (about 0.02% of the products available) can expect to save between  $300 and $2000:<br />
+'''"...the unavoidable conclusion from this study is that the RepRap is an economically attractive investment for the average US household already."'''
+|-
+| <small>Source: B.T. Wittbrodt ''et al''., Life-cycle economic analysis of distributed manufacturing with open-source 3-D printers, [http://dx.doi.org/10.1016/j.mechatronics.2013.06.002 ''Mechatronics''].</small>
+|}
+
+
+
+<center style="font-weight:bold;size=+5px">[[About]]   |   [http://reprap.org/wiki/Printable_part_sources RepRappable Objects]   |   [[Community portal|Community]]   |   [[RepRap help|Help and support]]</center>
+</div>
+</div>
+
+
+[[Image:builder.jpg|800px|frameless|center]]
+
+<center>
+<br><br>
+'''If you want to [[Build A RepRap | Build A RepRap click here]] for details of some of the more popular designs.  There is also a legacy section at the end for our older machines so you can see how the designs have evolved.'''
+</center>
+<br clear="all">
+<br>
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]]News Feed</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://blog.reprap.org/rss.xml
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+
+
+For the full history see [http://blog.reprap.org/ The Core Team Blog].
+
+<!-- See also the [http://pipes.yahoo.com/pipesadrian_reprap_pipe/reprap Rep Rap Blog Aggregator] and the [http://planet.arcol.hu/ Planet Reprap - A RepRap blog aggregator].
+</div>
+</div>
+-->
+
+[[Category:Community/no| ]]
+[[Category:Categories/no| ]]

@@ -1,0 +1,140 @@
+{{Languages|RepRap Options}}
+{{merge from | Resources }}
+这一页试着努力去让你有一些关于如何把一些碎片组合起来成为一个RepRap的感觉
+
+然而，如果你想跳过这些步骤，直接亲手制造的话，你最好看看[[The incomplete RepRap beginner's guide|不完整的RepRap初学者指南]]以及[[build instructions|建造说明]]分类。除了这些指南，你可能也想看一看下面[[RepRap Options/zh cn#模型|模型]]中的链接。
+
+[[file:RepRap_Component_Structure.svg|thumb|upright=2.5|RepRap 组成结构图.]]
+
+话虽如此，为了有一个较高层次的整体概念，我们必须先讨论一下不同的RepRaps模型，然后是RepRap的四个主要组成部分：
+*软件编译工具
+*电子元件
+*机械部分
+*塑料挤出机
+
+
+== 模型==
+
+最近有关于RepRap的优秀而详细的[[build instructions|建造说明]]变得越来越多！点击图片下方的名字去更深入地了解这些设计。
+
+如果你是个蒸汽朋克爱好者或者只是想要远离商业性的成套设备，你同样可以用[[RepStrap]]s.
+
+<gallery widths=200 heights=150 perrow=6>
+File:All 3 axes fdmd sml.jpg|[[Darwin]] (''license: [[GPL]]'')|link=[[Darwin]]
+File:Mendel.jpg|[[Mendel]] (''license: [[GPL]]'')|link=[[Mendel]]
+File:assembled-prusa-mendel.jpg|[[Prusa Mendel]] (''license: [[GPL]]'')|link=[[Prusa Mendel]]
+File:2-i3-Berlin-Perspective-Web-Optimized.jpg|[[i3Berlin]] (''license: [[GPL]]'')|link=i3Berlin
+File:Prusai3-metalframe.jpg|[[Prusa i3]] (''license: [[GPL]]'')|link=[[Prusa i3]]
+File:RRPFisher.jpg|[[Fisher]] (''license: [[GPL]]'')|link=[[Fisher]]
+File:kunprinter_pro.jpg|[[KunPrinter-K86/zh cn|K86]] (''license: [[CC-BY-NC-SA]]'')|link=[[KunPrinter-K86/zh_cn]]
+File:huxley.jpg|[[Huxley]] (''license: [[GPL]]'')|link=[[Huxley]]
+File:Holliger.jpeg|[[Holliger]] (''license: [[GPL]]'')|link=[[Holliger]]
+File:Wolfy11.jpg|[[Wolfy1.1]] (''license: [[GPL]]'')|link=[[Wolfy1.1]]
+File:Mix-g1.jpeg|[[Mix_g1|Mix G1]] (''license: [[GPL]]'')|link=[[Mix_G1]]
+File:DSC0382-682x1024.jpg|[[RepRap Morgan]] (''license: [[GPL]]'')|link=[[RepRap Morgan]]
+File:Simpson2013.jpg|[[Simpson]] (''license: [[GPL]]'')|link=[[Simpson]]
+File:3DPrintMi.JPG|[[3DPrintMi]] (''license: [[GPL]]'')|link=[[3DPrintMi]]
+File:printrbot.jpg|[[Printrbot]] (''license: [[CC-BY-SA]]'')|link=[[Printrbot]]
+File:Wallace.jpg|[[Wallace]] (''license: [[GPL]]'')|link=[[Wallace]]
+File:Microbot.jpg|[[Tantillus]] (''license: [[GPL]]'')|link=[[Tantillus]]
+File:Tantillus_R_001.jpg|[[Tantillus R]] (''license: [[GPL]]'')|link=[[Tantillus R]]
+File:CartesioW1.jpg|[[Cartesio]] (''license: [[CC-BY-NC-SA]]'')|link=[[cartesio]]
+File:SimpleXL.jpg|[[TowerSimpleXL]] (''license: [[GPL]]'')|link=[[TowerSimpleXL]]
+File:Reprappro-Mendel.jpg|[[RepRapPro_Mendel|RepRapPro Mendel]] (''license: [[GPL]]'')|link=[[RepRapPro Mendel]]
+File:Reprappro-huxley.jpg|[[RepRapPro_Huxley|RepRapPro Huxley]] (''license: [[GPL]]'')|link=[[RepRapPro Huxley]]
+File:Eventorbot_reprap_1.jpg|[[Eventorbot]] (''license: [[CC-BY-SA]]'')|link=[[Eventorbot]]
+File:Kossel.jpg|[[Kossel]](''license:[[GPL]]'')|link=[[Kossel]]
+File:3D_Printer1.jpg|[[3drag]] (''license: [[CC-BY-SA]]'')|link=[[3drag]]
+File:MendelMaxPlaceholder.jpg|[[MendelMax]] (''license: [[GPL]]'')|link=[[MendelMax]]
+File:MendelMax2 front.jpg|[[MendelMax 2.0]] (''license: [[GPL]]'')|link=[[MendelMax 2.0]]
+File:EM1-Light_ISO.jpg|[[EAGLEmake_EM1-Light]] (''license: [[CC-BY-NC-SA]]'')|link=[[EAGLEmake EM1-Light]]
+File:Mendel90_Dibond.jpg|[[Mendel90]] (''license: [[GPL]]'')|link=[[Mendel90]]
+File:Lui.png |[[case-rap 2.0]] (''license: [[GPL]]'')
+File:Open-closed.jpg |[[case-rap]] (''license: [[GPL]]'')
+File:GD01 A.jpg|[[GolemD]] (''license: [[CC-BY-SA]]'')|link=[[GolemD]]
+File:LOGO_D180PIX.jpg|[[Wood3D]] (''license: [[CC-BY-NC-SA]]'')|link=[[Wood3d]]
+File:Folda4.0-color.jpg|[[FoldaRap]] (''license: [[GPL]]'')|link=[[FoldaRap]]
+File:AdaptoBIG.jpg|[[Adapto]] (''license: [[GPL]]'')|link=[[Adapto]]
+File:SibRap.jpg|[[SibRap]] (''license: [[GPL|GPLv3]]'')|link=[[SibRap]]
+File:Haeckel1.JPG|[[Haeckel]] (''license: [[GPL]]'')|link=[[Haeckel]]
+File:3DMakerWorld_Artifex_Front.jpg|[[Artifex]] (''license: [[CC-BY-SA]]'')|link=[[Artifex]]
+File:R-360.jpg|[[R_360|R-360]] (''license: [[CC-BY-SA]]'')|link=[[R_360]]
+File:Smartrap 046.jpg|[[Smartrap mini]] (''license: [[GPL]]'')|link=[[Smartrap mini]]
+File:Wilson.jpg|[[Wilson]] (''license: [[GPL]]'')|link=[[Wilson]]
+File:Remix purple fixed smaller.jpg|[[Kiwi remix]] (''license: [[GPL]]'')|link=[[Kiwi remix]]
+File:UDelta.jpg|[[Micro Delta]] (''license: [[CC-BY-NC-SA]]'')|link=[[Micro Delta]]
+File:Ormerod_kit_big1.png|[[Ormerod]] (''license: [[GPL]]'')|link=[[Ormerod]]
+File:sid.jpg|[[Sid]] (''license: [[CC-BY-SA]]'')|link=[[Sid]]
+File:sam-pic_front-iso-1.jpg|[[RepRap_Samuel|Samuel]] (''license: [[GPL]]'')|link=[[RepRap_Samuel]]
+File:Litoneb-2 bd.jpg|[[Litone]] (''license: [[GPL]]'')|link=[[Litone]]
+File:impresoranew.jpg|[[MM1|MM1]] (''license: [[CC-BY-NC-SA|CC-BY-SA-NC]]'')|link=[[MM1]]
+File:Ulticampy2-1.jpeg|[[Ulticampy]] (''license: [[CC-BY-NC-SA]]'')|link=[[Ulticampy]]
+File:Atomxfirst.jpg|[[AtomX]] (''license: [[CC-BY-SA]]'')|link=[[AtomX]]
+File:Funbot_i1.jpg|[[Funbot_i1]] (''license: [[CC-BY-SA]]'')|link=[[Funbot_i1]]
+File:Rostock Mini Pro.jpg|[[Rostock Mini Pro]] (''license: [[GPL]]'')|link=[[Rostock Mini Pro]]
+File:Abbas3d.JPG|[[Abbas]] (''license: [[GPL]]'')|link=[[Abbas]]
+File:AdaptoFlex.jpg|[[Adapto Flex]] (''license: [[GPL]]'')|link=[[Adapto Flex]]
+File:0Z3M2ab.jpg|[[E1x]] (''license: [[CC-BY-NC-SA]]'')|link=[[E1x]]
+File:nelu_Delta_robot_v2.png|[[Nelu]] (''license: [[GPL]]'')|link=[[3d_printer_nelu]]
+File:Molestock_S-3D_printer.jpg|[[Molestock]] (''license: [[CC-BY-NC-SA]]'')|link=[[Molestock]]
+File:2015-08-02_ToyREP-Final.jpg |[[ToyREP]] (''license: [[CC-BY-SA]]'')|link=[[ToyREP]]
+File:I3.jpg |[[XI3]] (''license: [[GPL]]'')|link=[[XI3]]
+File:ITopie.png|[[ITopie]] (''license: [[GPL]]'')|link=[[ITopie]]
+File:magikisfabrikis.png|[[Magikis Fabrikis]] (''license: [[CC-BY-SA]]'')|link=[[Magikis_Fabrikis]]
+File:Snappy_small_v3.0.png|[[Snappy 3]] (''license: [[GPL]]'')|link=[[Snappy 3]]
+File:M Prime One FreeCAD iso.png|[[M Prime One]] (''license: [[CC-BY]]'')|link=[[M_Prime_One]]
+File:3DoneP5.jpg|[[3Done]] (''licence: [[CC-BY-NC-SA]]'')|link=[[3Done]]
+File:JennyPrinter_minimalist.jpg|[[JennyPrinter minimalist]] (''licence: [[CC-BY-NC-SA]]'')|link=[[JennyPrinter_minimalist]]
+File:SpatialOne.jpg|[[SpatialOne]] (''license: [[CC-BY-NC-SA]]'')|link=[[SpatialOne]]
+File:Reprap-Intro.jpg|[[RepRap Intro]] (''license: [[GPL]]v2'')|link=[[RepRap Intro]]
+File:Mendel_Rostock.jpg |[[Mendel Rostock]] (''license: [[GPL]]'')
+File:Prusa i3 ION.PNG|[[Prusa i3 ION]] (''license: [[GPL]]'')|link=[[Prusa i3 ION]]
+File:se1x_rrp.jpg.png|[[sE1X]] (''license: [[gpl]]'')|link=[[sE1x]]
+File:SRJ-I.jpg|[[SRJ]] (''license: [[GPL]]'')|link=[[SRJ]]
+File:EAGLEmake_EM1-Pro_(Light).PNG|[[EAGLEmake_EM1-Pro]] (''license: [[CC-BY-NC-SA]]'')|link=[[EAGLEmake_EM1-Pro]]
+File:reprap_pyramid_1.jpg|[[Reprap Pyramid]] (''license: [[GPL]]'')|link=[[Reprap Pyramid]]
+File:reprap_next_01.jpg|[[Reprap Next]] |link=[[ReprapNext]]
+File:I3-2xz.jpg|[[2Xz]] (''license: [[GPL]]'')|link=[[2xz]]
+File:Chimera-Steel.jpg|[[Chimera]] |link=[[Chimera]]
+File:Kit_web.jpg |[[Egyptian RepRap]] (''license: [[GPL]]'')|link=[[Egyptian RepRap]]
+File:EM One+_1.3_1.png|[[EAGLEmake_EM One+]] (''license: [[CC-BY-NC-SA]]'')|link=[[EAGLEmake EM One+]]
+File:ctor-bot-view.png|[[.ctor-bot]] (''license:  [[GPL]]'')|link=[[.ctor-bot]]
+File:Mulbot.jpg|[[Mulbot]] (''license:  [[GPL]]'')|link=[[Mulbot]]
+File:MPM printer.jpeg|[[MPM]] (''license: [[GPL]]'')|link=[[MPM]]
+</gallery>
+
+== 软件编译工具 ==
+
+软件编译工具可以被粗略地分为3个部分：
+# CAD 工具
+# CAM 工具
+# 电子元件的固件
+
+=== CAD 工具 ===
+ 计算机辅助设计（Computer Aided Design），或者CAD，这是被用来设计3D打印的零件
+
+==== 软件 ====
+真正意义上的[[Wikipedia:Computer-aided_design|CAD]]是为了让你能够根据参数轻松地改变和操作零件而设计的。有时CAD文件往往被称之为''参数化'' 文件。它们通常用[[Wikipedia:Constructive solid geometry|构造立体几何]](Constructive Solid Geometry ，CSG)来表示零件或组件。通过CSG，部件可以被表示为一个布尔运算树，而这些运算在立方体、球体、圆柱体、金字塔等原始形状上执行。
+[[Wikipedia:Free_and_open_source_software|自由/开放源码软件（Free/Libre/Open Source Software，FLOSS）]]
+属于(''[[Wikipedia:Alternative_terms_for_free_software|FLOSS]]'')软件范畴的有[[OpenSCAD]], [[FreeCAD]]以及[[Wikipedia:HeeksCAD|HeeksCAD]]，[[Wikipedia:List_of_computer-aided_design_editors|更多CAD]][[Wikipedia:Proprietary_software|专用]]又全参数化的CAD工具有[[Wikipedia:Creo_(design_software)|PTC Creo]], [[Wikipedia:SolidWorks|Dassault Solidworks]], [[Wikipedia:Autodesk_Inventor|Autodesk Inventor]] 以及[[Wikipedia:List_of_computer-aided_design_editors|更多]].
+
+在这些程序中几何形状通常被储存在一个可以用数字更改尺寸的特征树中，几何形状可以被精确地复现出来。其中的几何形状是一个数学模型，比如，一个圆通过圆心，半径，以及所在平面来确定（因此称为，“参数化”）。无论你如何去放大，圆永远都是弧形的，并且当你点击它时CAD程序可以毫不费力地找到它的中心。 当计算被同心移除了的圆和截面之间的尺寸时，这是非常有益的。
+
+对于CAD软件一个更加广泛的定义是以3D[[线框模型]]来表现立体图形的软件。这些程序被更广泛地应用在特效制作和艺术上。他们看起来更加便于使用。包括在内的FLOSS程序有[[Wikipedia:Blender_(software)|Blender]] 和[[Wikipedia:Art_of_Illusion|Art of Illusion]]. 专用软件有[[Wikipedia:3D_Studio_Max|Autodesk 3ds Max]], [[Wikipedia:Autodesk_AliasStudio|Autodesk Alias]], [[Wikipedia:Google_Sketchup|SketchUp]]等。
+
+此外，你还可以在某些网站上，比如[http://tinkercad.com TinkerCAD.com] (easy)（较为简单）或 [http://3dtin.com 3DTin.com]（更加高级）这些允许你下载生成的图形。
+上面提到的这些程序同样使用参数化的数据去生成几何图形，但大部分只是记录下组成图形的顶点的位置。有些使用参数来生成几何图形，但一旦顶点被放置，这些数据就会被丢弃。因此一条曲线实际上是只是由许多直线间的点近似模拟出来的。就其本身而论，这些程序更适用于那些精确性不如外观和易操作性重要的设计。
+
+如果你想使用尽可能少的材料进行打印，在以体积随应变力变化而变化的关系优化设计时，可以通过非商用软件如Topostruct(见sawapan)进行拓扑优化。 如Topy，这是一个由才华横溢的William Hunter用Python编写的拓扑优化软件(见谷歌代码Topy页面)。  
+有一个会为你创造支撑部件或填充部件来节省材料的网格工程设计软件是很有用的。其中一个被广泛使用的是Materialize Magics，但同样也有Netfabb。它们都是专属软件，需要付费。
+
+==== 文件 ====
+大多数情况下，3D软件都以特定的格式保存文件，而在专有CAD工具中，这种格式通常会频繁更改，并且严格保护商业机密。
+
+只有极少的CAD[[File Formats|文件格式]]是可互换的。[[File Formats|STEP]] 和 [[File Formats|IGES]]两种被最为广泛使用的可互换的CSG文件。两者都将几何图形从参数数据中剥离出来，只提供“死”的图形。特征可以被添加和除去，但是基础的图形是固定的。 ''到目前为止，还没有一种全行业可互换的文件格式可以保留参数数据''
+
+[[File Formats|STL]]是最广泛应用的可交换网格文件。STL文件非常重要，因为，就像我们下面会看到的，它们被CAM工具使用。
+
+网格文件不能被转至为CSG文件，因为它们包含没有参数的文件—只有组成实体体的多边形顶点的坐标。然而，CSG文件格式''可以''被转置为网格文件形式。
+
+因此，如果你在设计一个部件，用一个CSG CAD应用并保存和一起分发其原始参数文件与生成的STL文件

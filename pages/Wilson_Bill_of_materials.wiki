@@ -1,0 +1,18 @@
+{{WilsonNav}}
+
+=== BOM by build variant ===
+
+* [[Wilson RS Bill of Materials]]
+* [[Wilson TS Bill of Materials]]
+
+=== Common Parts ===
+
+The differences between the T Series and R Series builds are the Y axis parts (the ends and the brackets that connect the Y axis to the frame).  
+
+The X axis parts (X ends, carriage, and extruder) are not only common between each Wilson design, but are basically identical to the [[Prusa i3]] components (extruder components specifically are identical to those from [[Prusa i3 Rework]]).  The X ends have been modified somewhat to integrate the X end limit switch, a Z-stop adjustment screw, and the idler bearing was moved outward a little to give the X axis more usable travel.  The distance between the X axis smooth rods, as well as the offset from the Z axis threaded rods to the Z axis smooth rods are identical to the Prusa i3.
+
+The printed parts shown below are common to either R or T series Wilson:
+
+{{Wilson-common-rp}}
+
+[[Category:Wilson]]

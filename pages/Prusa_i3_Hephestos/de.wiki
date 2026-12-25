@@ -1,0 +1,2902 @@
+
+{{Languages}}
+
+{{Development
+<!--Header-->
+|name = Prusa i3 Hephestos
+|status = working
+<!--Image-->
+|image = HEPHESTOS.png
+<!--General-->
+|description = 
+|reprap = Prusa i3
+|license = [[GPL]]
+|author = bq
+|categories = {{tag | bq Prusa i3 Derivate}}
+|url = [https://github.com/bq/prusa-i3-hephestos/ github: bq: Code]
+}}
+
+[[Category:Categories/de| ]]
+
+= Einleitung = 
+:: Der Prusa i3 Hephestos ist ein Open Source 3D-Drucker, der '''von der bq-Abteilung für Innovation und Robotik entworfen und entwickelt wurde'''. Der Hephestos basiert auf dem [[Prusa i3]] und fügt anderen Druckern, wie dem [[PowerCode]], einige Verbesserungen hinzu. Teile wurden von der RepRap-Community entwickelt, während bq Modifikationen und neue Teile beigesteuert hat.
+
+:: Dieses Projekt versucht, ein robustes Drucker-Design anzubieten, welches viele der Mängel früherer Designs, wie die Endstop-Positionierung und Kabelführung, anspricht. Wir haben besonderen Wert darauf gelegt, eine gute Dokumentation zu bieten, um die Montage zu erleichtern.
+
+::Bezugsquellen
+  - [http://www.3despana.com/kit-de-impresora-3d/435-kit-completo-prusa-i3-sunhokey-hephestos-.html 3DEspana.com] From Spain Worldwide Shipping kit 299€
+  - [http://orballoprinting.com/en/home/35-kit-prusa-i3-steel.html Orballo Printing] (Prusa Steel)
+  - [http://www.bqreaders.com/productos/prusa-hephestos.html bq] Spanien - (Autor) - kostenloser Versand
+  - [http://www.iberobotics.com/shop/product_info.php?cPath=94&products_id=397&language=de IBEROBOTICS Shop] Optional Montageservice
+  - [http://ledsandchips.com/3D-Printer/Printers/427 Leds & Chips] Vormontiert - Portugal
+  - [http://ledsandchips.com/3D-Printer/Printers/304 Leds & Chips] Portugal
+  - [http://www.iniciativas3d.com/Iniciativas3D/prusa-i3-hephestos Iniciativas 3D] Spanien
+  - [http://www.wi3dprint.com/Prusa-i3-Hephestos wi3d Print] Spanien
+  - [http://3dproditive.com/market_place/78/impresoras-3d/prusa-i3-hephestos 3D Proditive Shop] Spanien
+  - [http://www.simac.es/index.php/tienda/impresion-3d/impresoras-3d/kit-prusa-i3-hephestos-detail Simac] Spanien
+  - [http://www.crea3dstore.com/index.php?route=product/category&path=83 Crea3D] Italien
+  - [https://www.3dware.ch/bq-Prusa-i3-Hephestos-2016-rot-3D-Drucker-Komplettkit-De.htm 3DWare] Schweiz
+  - [http://www.3d-printerstore.ch/3D-Printer/bq-witbox/PRUSA-i3-Hephestos-red::509.html?language=en 3DPrinter Store] Schweiz
+
+
+[[File:Hephestos 3 Colores 1024x683.jpg]]
+
+
+Video-Bauanleitung (Youtube): 
+
+
+<videoflash type="youtube">nvTeJvRi8Bo</videoflash>
+
+
+Prusa i3: Unboxing-Video (Youtube):
+
+<videoflash type="youtube">c_TUTrBQ2XU</videoflash>
+
+= Galerie =
+
+::<gallery widths=200>
+File:IMG 0053.jpg
+File:IMG 0056.jpg
+File:IMG 0067.jpg
+File:IMG 0073.jpg
+File:IMG 0076.jpg
+File:IMG 0080.jpg
+</gallery>
+
+::<gallery widths=200>
+File:IMG 0091.jpg
+File:IMG 0098.jpg
+File:IMG 0099.jpg
+File:IMG 0107.jpg
+File:IMG 0109.jpg
+</gallery>
+
+= Technische Daten = 
+
+== Abmessungen == 
+
+* Druckerabmessungen: 460(X) x 370(Y) x 510 mm(Z ohne Rolle) 583 mm(Z mit Rolle)
+* Druckbereichabmessungen: 215(X) x 210(Y) x 180 mm(Z) 
+* Verpackungsabmessungen: 400(X) x 400(Y) x 250 mm(Z)
+
+== Mechanische Konstruktion == 
+
+* Pulverbeschichteter Aluminiumrahmen und -boden
+* Glatte Chrom-Linearführungen für Lagerschlitten für X, Y, Z
+* Kugellager LM8UU für X, Y, Z 
+* Axialkugellager-Rollen B623ZZ für X, Y 
+* Kabelführungsketten von Igus
+* Flexibler Aluminium-Koppler für Gewindestange der Z-Achse
+* 4-Punkte-Druckplatten-Nivellierungssystem mit Federung
+* Schnellwechsel-System für Druckplattentausch mit Clips
+* Bürstenloser Lüfter mit Axialkugellagern
+
+== Druckauflösung ==
+
+* Sehr hoch: 60 Mikron
+* Hoch: 100 Mikron 
+* Mittel: 200 Mikron 
+* Gering: 300 Mikron
+
+== Extruder-Mechanik == 
+
+* Eigenes Extruder-Design (Witbox)
+* 0.4mm Düse
+* Lamellen-Kühlkörper mit axialem Lüfter
+* Kühldüse für Druckteile
+
+== Druckgeschwindigkeit == 
+
+* Empfohlene Geschwindigkeit: 50 mm/s 
+* Maximal empfohlene Geschwindigkeit: 80 mm/s 
+
+== Elektronik == 
+
+:: Alle RepRap-Elektroniken, welche dem [[RepRap Interface Standard]] RIS 1 entsprechen.
+* LCD mit Drehregler- und Drucktaster-Navigation
+* Kalte Glas-Druckplatte (Abmessungen:220 x 220 x 3 mm) 
+* Stromversorgung: 220 VAC - 12 VDC 100W 
+* Extruder-Thermistor: 100k
+* Heizelement: 12V 40W
+
+== Software == 
+
+* Firmware von Marlin abgeleitet
+* Empfohlene Umgebung: Cura Software 
+* Unterstützes Dateiformat: .Gcode 
+* Unterstützte Betriebssysteme: 
+** Windows XP und höher
+** Mac OS X und höher
+**Linux 
+
+== Kommunikation == 
+
+* Standard SD-Kartenleser 
+* USB-Buchse Typ B
+
+== Material == 
+
+::1.75mm PLA-Filament
+
+= Veränderungen im Vergleich zu anderen Prusa i3-Modellen = 
+
+
+:: '''Endschalterbefestigung:''' 
+:::: Von der Abteilung speziell für dieses Modell entwickelt.
+
+:: '''Riemenspanner''' 
+:::: Der Spanner für die X-Achse entspricht dem des [[PowerCode]]. Der Spanner für die Y-Achse wurde von Thingiverse heruntergeladen: http://www.thingiverse.com/thing:68185
+
+::'''RAMPS-Halterung'''
+:::: Von der Abteilung speziell für dieses Modell entwickelt. Beinhaltet 3 Anker, um die Kabel, mithilfe eines Kabelbinders, auf einer Seite zu bündeln. Das Führen der Kabel versichert, dass die Steuerungskühlkörper nicht verdeckt werden.
+
+::'''LCD-Halterung''' 
+:::: Von der Abteilung speziell für dieses Modell entwickelt. Das Design wurde durch http://www.thingiverse.com/thing:121640 inspiriert.
+
+::'''Lüfter-Halterung''' 
+:::: Von der Abteilung speziell für dieses Modell entwickelt. 
+
+::'''Kabelführung'''
+:::: Teile wurden modifiziert, um für alle Achsen eine Kabelführung zu beinhalten, welcher das Einklemmen, Einschneiden und Hängenbleiben des Kabels während der Achsenbewegung verhindert. 
+
+::'''Stromversorgung''' 
+:::: Laptop-Netzteil
+
+:: '''Extruder''' 
+:::: Witbox-Extruder.
+
+:: '''Rahmen''' 
+:::: Offizielles Prusa-Design modifiziert. Im Y-Achsenbereich wurde eine Aussparung hinzugefügt, um Reibung zu verhindern, welche vorher beim Ausrichten der Basisplatte, aufgrund einer hervorstehenden Schraube, auftrat. [[File:Frame&base Hephestos.dxf.zip]]
+
+:: '''Druckvolumen''' 
+:::: 215 x 210 x 180 mm
+
+= Gedruckte Teile =
+
+Thingiverse-Seite: http://www.thingiverse.com/thing:371842
+
+
+== Eigene Designs ==
+
+=== Kabelführungsketten-Koppler für die X-Achse ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Acople cadeneta Eje X.png|200px|]]|| [[File:Acople cadeneta Eje X.zip]]
+|-
+|}
+
+=== Mechanische Endschalterbefestigung für die X-Achse ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" class="unsortable" | Downloads
+
+
+|-align="center"
+| [[File:Sujecion para final X.PNG|200px|]]|| [[File:EjeX final de carrera.zip]]
+|-
+|}
+
+=== Mechanische Endschalterbefestigung für die Y-Achse ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Teile
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Sujecion para ele final Y marco.PNG|200px|]]|| [[File:EjeY final carrera marco.zip]] 
+|-align="center"
+| [[File:Sujecion para ele final Y base.PNG|200px|]]|| [[File:EjeY final carrera base.zip]] 
+|-
+|}
+
+=== Mechanische Endschalterbefestigung für die Z-Achse ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Sujecion para final Z.PNG|200px|]]|| [[File:Eje Z final carrera.zip]]
+|-
+|}
+
+=== Hot-End-Schutz ===
+
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Seguridad Hot End.PNG|200px|]]|| [[File:Seguridad Hot end.zip]]
+|-
+|}
+
+=== Werkzeuge ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Llave fija impresa render.PNG|200px|]]|| [[File:Llave fija impresa archivos.zip]]
+|-
+|}
+
+=== LCD-Halterung ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte LCD.PNG|200px|]]|| [[File:Soporte lcd.stl]]
+|-align="center"
+| [[File:Bisagra soporte LCD.PNG|200px|]]|| [[File:Bisagra lcd.stl]]
+|-
+|}
+
+=== Lüfterhalterung ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte para el ventilador.PNG|200px|]]|| [[File:Soporte ventilador archivos.zip]]
+|-
+|}
+
+=== Filament-Halter ===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte filamento derecha.PNG|200px|]]|| [[File:Soporte filamento derecha archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento izquierda.PNG|200px|]]|| [[File:Soporte filamento izquierda archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento union.PNG|200px|]]|| [[File:Soporte filamento union archivos.zip]]
+|-
+|}
+
+== Modifiziert ==
+
+=== X-Achsen-Schlitten ===
+
+:: Die folgenden Änderungen wurden am Originalschlitten vorgenommen:
+
+** Anhang zum Zurückspulen der Igus-Kette auf der oberen Seite (über den Lagern).
+** Hinzufügen einer kleinen Kappe, um den Kontakt mit dem Endschalter der X-Achse sicherzustellen (an der Seite, neben dem unteren linearen Lagerschlitten)
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modifiziert
+
+|-align="center"
+| X-Achsen-Schlitten ([[PowerCode]])|| X-Achsen-Schlitten (Hephestos)
+|-align="center"
+| [[File:Eje X Carro A Power CODE.PNG|200px|]]|| [[File:Eje X Carro A Hephestos.PNG|200px|]]
+|-align="center"
+| || [[File:Eje X carro A archcivos.zip]]
+|-
+|}
+
+=== Befestigung für den linken Z-Achsen-Motor ===
+
+** Kopplung für die Kabelführung eingebaut.
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modifiziert
+
+|-align="center"
+| Befestigung für den linken Z-Achsen-Motor ([[PowerCode]])|| Befestigung für den linken Z-Achsen-Motor (Hephestos)
+|-align="center"
+| [[File:Eje Z soporte inferior izquierdo Prusa i3.PNG|200px|]]|| [[File:Eje Z soporte inferior izquierdo Hephestos.PNG|200px|]]
+|-align="center"
+| [[File:I3-zbottom_izq.stl]] || [[File:Eje Z soporte inferior izquierda archivos.zip]]
+|-
+|}
+
+=== Endstück des X-Achsen-Motors ===
+
+::Trägermaterial zur Schraube hinzugefügt, welches die Höhe der Z-Achse anpasst.
+
+** Die Basis wurde verlängert, um den Abstand der Mutter zu verringern und somit das Bewegen der Schraube zu verhindern.
+** Das Schraubenloch wurde nach außen verschoben, um die Genauigkeit der mechanischen Endschalter-Betätigung zu verbessern.
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modifiziert
+
+|-align="center"
+| X-Achse links ([[PowerCode]])||X-Achse links (Hephestos)
+|-align="center"
+| [[File:Eje X izquierda (Power CODE).PNG|200px|]]|| [[File:CaEje X izquierda(Hephestos).PNG|200px|]]
+|-align="center"
+| || [[File:EjeX izquierda.zip]]
+|-
+|}
+
+=== RAMPS-Halterung ===
+
+::Drei Haken hinzugefügt. Jeder Haken funktioniert durch die Verwendung von Kabelbindern zum befestigen und bündeln aller mit dem RAMPS verbundenen Kabel. Durch das Führen der Kabel durch die Seite und in die Platte an der oberen rechten Ecke, hilft es bei der Kühlung der Steuerungen, indem die Kabel nicht direkt über den Kühlkörpern sind.
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modifiziert
+
+|-align="center"
+| RAMPS-Halterung (Witbox)||RAMPS-Halterung (Hephestos)
+|-align="center"
+| [[File:Soporte RAMPS witbox.PNG|200px|]]|| [[File:Soporte RAMPS hephestos.PNG|200px|]]
+|-align="center"
+| [[File:Suplemento RAMPS(original).stl]] || [[File:Soporte RAMPS archivos.zip]]
+|-
+|}
+
+== Komplettes Set ==
+
+
+Komplettes Teile-Set für Hephestos:
+
+::::::::::::::::'''[[File:Piezas Hephestos.zip]]'''
+
+= Materialliste =
+
+== Werkzeuge ==
+
+::{| style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" | Anzahl
+! scope="col" class="unsortable" | Beschreibung
+
+
+|-align="center"
+| [[File:Llave Allen 2mm.png|200px|]] || Inbus-Schlüssel Ø 2 mm || 1 || -
+|-align="center"
+| [[File:Llave Allen 2,5mm.png|200px|]] || Inbus-Schlüssel Ø 2,5 mm || 1 
+|-align="center"
+| [[File:Destornillador trimmer.PNG|200px|]] || Keramik-Trimmer für Elektronik || 1 || Schraubendreher zum schrittweisen Einstellen der Motorsteuerungen, bipolaren Nema 17-Motoren und des Extruders.
+|-align="center"
+| [[File:Aguja acupuntura.png|200px|]] || Präzisionsnadel Ø 0.4mm || 2 || Benötigt zum Instandhalten des Hot-Ends und zum Entfernen von Blockaden.
+|-align="center"
+| [[File:Llave fija impresa.png|200px|]] || Gedruckter Schraubenschlüssel 10 (M6) - 13 (M8) - 17 (M10) || 1 || Gedruckter Schraubenschlüssel für Muttern M6, M8 & M10 (Entspricht Schraubenschlüssel-Größen 10, 13, und 17)
+|-
+|}
+
+== Elektronik ==
+
+::{| style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" | Anzahl
+! scope="col" class="unsortable" | Beschreibung
+
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|200px|]] ||  [[RAMPS 1.4]] || 1 || Freaduino Mega 2560 v1.2. Design basiert auf dem Arduino Mega 2560 + Ramps 1.4, mit Kühlkörpern auf dem MOSFET des beheizten Druckbettes.
+|-align="center"
+| [[File:Stepsitck Drivers A4988.png|200px|]] || [[StepStick]] A4988 Steuerung || 4 || StepStick A4988 Steuerung mit 4 PCB-Schichten und verbesserter Wärmeableitung und Kühlkörpern zur Vermeidung von Überhitzung.
+|-align="center"
+| [[File:Final de carrera PCB.png|200px|]] || Endschalter || 3 || Auf PCB befestigter Endschalter mit Indikations-LED.
+|-align="center"
+| [[File:Panel de Control LCD.PNG|200px|]] || LCD-Steuerung || 1 || LCD-Steuerung mit SD-Kartenleser für selbstständiges Drucken (SD-Karte nicht inbegriffen) und 30 cm Kabel.
+|-align="center"
+| [[File:Cable USB tipo B 1,8 metros.png|200px|]] || USB-Kabel (Typ B), 1,8 m || 1 || Standard USB-Kabel mit Typ-A- und B-Steckern, 1.8 Meter lang.
+|-align="center"
+| [[File:Cable motor Nema 17.png|200px|]] || Motorkabel für Nema 17 || 4 || 4-poliges Kabel für bipolare Nema 17-Schrittmotoren (2,5 A 1,8 °/Schritt) mit Buchsen.
+|-align="center"
+| [[File:Cable para final de carrera.png|200px|]] || Endschalter-Kabel mit Stecker und Buchse 40 cm|| 2 || 3-poliges Kabel mit Klick-Buchse (3 Pins) für den Endschalter, 40 cm lang.
+|-align="center"
+| [[File:Cable para final de carrera.png|200px|]] || Endschalter-Kabel mit Stecker und Buchse 85 cm || 1 || 3-poliges Kabel mit Klick-Buchse (3 Pins) für den Endschalter, 85 cm lang.
+|-align="center"
+| [[File:Motor Nema 17.png|200px|]] || Nema 17 Motor || 4 || Bipolarer Nema 17-Schrittmotor (2,5 A 1,8 °/Schritt)
+|-align="center"
+| [[File:Kit de cables Extrusor.PNG|200px|]] || Extruder-Kabel-Set (Nema-Motorkabel (mit Stecker) + Thermistor-Kabel mit Stecker + Lüfter- und Gebläsekabel + Heizelement-Kabel) || 1 || Extruder-Kabel-Set (4-poliges Kabel für die Schrittmotoren mit JST XHP-6-Stecker und 4-Pin-Buchse + 2-poliges Extruder-Thermistor-Kabel mit 2-Pin-Buchse +  strand cable for bipolar stepping motor Nema 17 (2.5A 1.8deg/step) with connector JST XHP-6 & female 4 pin connector + 2 strand cable for extruder  thermistor with female 2 pin connector + Lüfter- und Gebläsekabel mit gecrimpten Verbindungshülsen + Heizelement-Kabel mit Verbindungshülsen.
+|-align="center"
+| [[File:150mm de cable flexible de dos hilos bicolor sección 1mm^2.png|200px|]] || 150 mm flexibles Kabel || 1 || 150 mm flexibles Kabel mit zwei bicolor-Adern mit je 1 mm² Querschnitt.
+|-align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|200px|]] || Stromversorgung mit 220 VAC - 12 VDC 100 W   || 1 || 100 W Stromversorgung mit 2,1 mm-Stecker (Eingang: 100-240 VAC 1,8A 50-60Hz & Ausgang: 12 VDC 8 A).
+|-align="center"
+| [[File:Cable fuente de alimentación.PNG|200px|]] || 220 VAC Kaltgerätekabel (Europäisch) || 1 || 1,10 m Kabel mit Schuko-Stecker und IEC-60320-C13-Buchse (Kaltgerätebuchse).
+|-align="center"
+| [[File:Soporte LCD bq.png|200px|]] || Gedruckte LCD-Halterung || 1 || Halterung zum Befestigen der LCD-Steuerung am oberen Teil des Aluminiumrahmens. Eigenes Design.
+|-align="center"
+| [[File:Bisagra LCD bq.png|200px|]] || Gedrucktes Gelenk für LCD-Halterung || 1 || Gelenk für die LCD-Halterung. Eigenes Design. 
+|-align="center"
+| [[File:Soporte para RAMPS.PNG|200px|]] || Gedruckte RAMPS-Halterung || 1 ||  Halterung um die Elektronik von Aluminiumrahmen zu trennen. Wird in Verbindung mit drei Kabelbindern benutzt, um die Verkabelung zu organisieren. Eigenes Design.
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|200px|]] || Gedruckte Lüfterhalterung || 1 || Halterung für 50x50 mm-Lüfter. Befindet sich über der Elektronik, um eine Überhitzun zu vermeiden. Eigenes Design.
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz || 4 || -
+|-align="center"
+| [[File:Tornillo M3x12.png|200px|]] || M3x12 Schraube - DIN-912-Klasse 8.8 Schwarz|| 2 || -
+|-align="center"
+| [[File:Tornillo M3x16.png|200px|]] || M3x16 Schraube - DIN-912-Klasse 8.8 Schwarz || 2 || -
+|-align="center"
+| [[File:Tornillo M3x20.png|200px|]] || M3x20 Schraube - DIN-912-Klasse 8.8 Schwarz || 4 || -
+|-align="center"
+| [[File:Tuerca M3.png|200px|]] || M3 Mutter - DIN-934-Klasse 8 Schwarz || 12 || -
+|-align="center"
+| [[File:Tubo termoretráctil.png|200px|]] || Schrumpfschlauch 2,5 x 500 mm || 1 || -
+|-align="center"
+| [[File:Brida Negra.png|200px|]] || Schwarze Kabelbinder 100 x 2,5 mm || 10 || -
+|-align="center"
+| [[File:Ventilador 50x50mm.png|200px|]] || Bürstenloser Gleichstrom-Kühllüfter - RD5010B12H mit 20cm Kabel ohne Stecker || 1 || -
+|-align="center"
+| [[File:C05I070078.png|200px|]] || Adapter/Steckerverbinder für RAMPS || 1 || Adapter/Steckerverbinder, 2,1 mm, Buchse mit 2-poliger RAMS 1.4-Stiftleiste.
+|-align="center"
+| [[File:Eslabón cadeneta recogecables Igus.png|200px|]] || Plastik Kabelführungskettenglied 15x35 mm || 52 || Glied zur Bau der Igus-Kabelführungskette 045.10.018 (äußere Maße: 15 x 10 mm) 
+|-
+|}
+
+== Extruder ==
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" | Anzahl
+
+
+|-align="center"
+| [[File:Extrusor Witbox.png|200px|]] || Witbox-Extruder ( direkter Extruder für 1,75 mm Filament, mit 0,4 mm Düse) || 1
+|-align="center"
+| [[File:Soporte Extrusor Witbox.png|200px|]] || Extruder-Halterung || 1
+|-align="center"
+| [[File:Seguridad hot End.png|200px|]] || Hot-End-Schutz (Hephestos)|| 1 
+|-align="center"
+| [[File:Tornillo M4x6.png|200px|]] || M4x6 Schraube - DIN-912-Klasse 8.8 (mit 2,5 mm Inbus-Kopf) || 2 
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz || 2 
+|-align="center"
+| [[File:Tornillo M3x12.png|200px|]] || M3x16 Schraube - DIN-912-Klasse 8.8 Schwarz || 1 
+|-align="center"
+| [[File:Tuerca M3.png|200px|]] ||M3 Mutter - DIN-934-Klasse 8.8 Schwarz || 1 
+|-
+|}
+
+== X-Achse ==
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" | Anzahl
+
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|200px|]] || Verchromte, glatte Linearführung 8mm x 370mm || 2
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz|| 4 
+|-align="center"
+| [[File:Tornillo M3x16.png|200px|]] || M3x16 Schraube - DIN-912-Klasse 8.8 Schwarz || 2 
+|-align="center"
+| [[File:Tornillo M3x20.png|200px|]] || M3x20 Schraube - DIN-912-Klasse 8.8 Schwarz || 2 
+|-align="center"
+| [[File:Tornillo M3x25.png|200px|]] || M3x25 Schraube - DIN-912-Klasse 8.8 Schwarz || 1 
+|-align="center"
+| [[File:Tornillo M6x40.png|200px|]] || M6x40 Schraube - DIN-912-Klasse 8.8 Schwarz|| 1 
+|-align="center"
+| [[File:Tuerca M3.png|200px|]] || M3 Mutter - DIN-934-Klasse 8 Schwarz || 7 
+|-align="center"
+| [[File:Tuerca M5.png|200px|]] || M5 Mutter - DIN-934-Klasse 8 Schwarz || 2 
+|-align="center"
+| [[File:Tuerca M6.png|200px|]] || M6 Mutter - DIN-934-Klasse 8 Schwarz || 3 
+|-align="center"
+| [[File:Eje x Carro A.PNG|200px|]] || X-Achsen-Schlitten A - [[PowerCode]]-Modifikation|| 1 
+|-align="center"
+| [[File:Eje x Carro B.png|200px|]] || X-Achsen-Schlitten B - [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Polea rodamiento.png|200px|]] || X-Ache B623ZZ-Lager-Pulley - [[PowerCode]]|| 2 
+|-align="center"
+| [[File:Eje X derecha.png|200px|]] || X-Achse rechts - [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Tensor_rodamiento_B623ZZ.png|200px|]] || X-Achsen-Spanner B623ZZ-Lager - [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Eje X Izquierda.png|200px|]] || X-Achse links - [[PowerCode]] Modified || 1 
+|-align="center"
+| [[File:Eje X acople cadenenta izquierda.png|200px|]] || X-Achse linker Kettenkoppler - [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Eje X final de carrera.png|200px|]] || X-Achse Endschalter-Halterung (Hephestos)|| 1 
+|-align="center"
+| [[File:Rodamiento_axial_de_bolas_B623ZZ.png|200px|]] || B623ZZ axiales Kugellager || 1 
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|200px|]] || GT2-Pulley (20 Zähne) || 1 
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|200px|]] || LM8UU lineares Kugellager || 1 
+|-align="center"
+| [[File:Brida Negra.png|200px|]] || Schwarzer Kabelbinder 100x2,5 mm|| 1 
+|-
+|}
+
+== Y-Achse ==
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" | Anzahl
+
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|200px|]] || Verchromte, glatte Linearführung 8mm x 340mm || 2 
+|-align="center"
+| [[File:Varillas roscada.png|200px|]] || Schwarze Gewindestange M10x370 mm || 2 
+|-align="center"
+| [[File:Varillas roscada.png|200px|]] || Schwarze Gewindestange M8x205 mm || 4 
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz|| 7 
+|-align="center"
+| [[File:Tornillo M3x16.png|200px|]] || M3x16 Schraube - DIN-912-Klasse 8.8 Schwarz || 1 
+|-align="center"
+| [[File:Tornillo M3x20.png|200px|]] || M3x20 Schraube - DIN-912-Klasse 8.8 Schwarz || 1 
+|-align="center"
+| [[File:Tornillo M3x25.png|200px|]] || M3x25 Schraube - DIN-912-Klasse 8.8 Schwarz || 6 
+|-align="center"
+| [[File:Tuerca M3.png|200px|]] || M3 Mutter - DIN-934-Klasse 8 Schwarz || 7 
+|-align="center"
+| [[File:Tuerca M8.png|200px|]] || M8 Mutter - DIN-934-Klasse 8 Schwarz || 22 
+|-align="center"
+| [[File:Tuerca M10.png|200px|]] || M10 Mutter - DIN-934-Klasse 8 Schwarz || 8 
+|-align="center"
+| [[File:Arandela M8.png|200px|]] || M8 Unterlegscheibe - DIN-125-Klasse 6 Schwarz|| 22 
+|-align="center"
+| [[File:Arandela M10.png|200px|]] || M10 Unterlegscheibe - DIN-125-Klasse 6 Schwarz || 8 
+|-align="center"
+| [[File:Tuerca serrado.png|200px|]] || M10 gezahnte Mutter - DIN-6923-Klasse 8 Schwarz|| 4 
+|-align="center"
+| [[File:Arandela Ala Ancha.png|200px|]] || M10 Unterlegscheibe - DIN-125-Klasse 6 Schwarz || 4 
+|-align="center"
+| [[File:Polea rodamiento.png|200px|]] || Y-Achse B623ZZ-Lager-Pulley|| 2 
+|-align="center"
+| [[File:Eje Y sujeta correa.png|200px|]] || Y-Achsen-Riemenhalter - [[Prusa]]|| 1 
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|200px|]] || Y-Achsen-Spanner B623ZZ-Lager - http://www.thingiverse.com/thing:68185|| 1 
+|-align="center"
+| [[File:Eje Y motor.png|200px|]] || Y-Achsen-Motor-Halterung - [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Eje Y esquina.png|200px|]] || Y-Achsen-Ecke - [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Eje Y final carrera base.png|200px|]] || Y-Achse Basis-Endschalter-Halterung (Hephestos)|| 1 
+|-align="center"
+| [[File:Eje Y final de carrera marco.png|200px|]] || Y-Achse Rahmen-Endschalter-Halterung (Hephestos)|| 1 
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|200px|]] || GT2-Pulley (20 Zähne) || 1 
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|200px|]] || LM8UU lineares Kugellager || 3 
+|-align="center"
+| [[File:Brida Negra.png|200px|]] || Schwarze Kabelbinder 100x2,5 mm || 11 
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|200px|]] || GT2-Riemen 6mm x 1m|| 1 
+|-align="center"
+| [[File:Base y marco i3.png|200px|]] || Aluminium-Basis || 1 
+|-align="center"
+| [[File:Base de metacrilato.png|200px|]] || Acryl-Basis 220x220x8 mm mit 3,5 mm-Löchern || 1 
+|-align="center"
+| [[File:Rodamiento axial de bolas B623ZZ.png|200px|]] || B623ZZ axiales Kugellager || 1 
+|-align="center"
+| [[File:Muele base.png|200px|]] || Feder (Länge: 30,5 mm; Außendurchmesser: 4,5 mm; Drahtstärke: 0,45 mm) || 4 
+|-align="center"
+| [[File:C05I070083.png|200px|]] || Glasplatte 220x220x3 mm || 1 
+|-align="center"
+| [[File:Binder Clip Negro (35x10mm).png|200px|]] || Schwarze Klammer (35x10mm) || 4 
+|-align="center"
+| [[File:Brida Negra.png|200px|]] || Schwarze Kabelbinder 100x2,5 mm || 11 
+|-
+|}
+
+== Z-Achse ==
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" | Anzahl
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|200px|]] || Verchromte, glatte Linearführung 8x320 mm || 2 
+|-align="center"
+| [[File:Varillas roscada.png|200px|]] || Schwarze Gewindestange M5x300 mm || 2 
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse Schwarz || 16 
+|-align="center"
+| [[File:Tornillo M3x18.PNG|200px|]] || M3x18 Schraube - DIN-912-Klasse Schwarz || 2
+|-align="center"
+| [[File:Tuerca M3.png|200px|]] || M3 Mutter - DIN-934-Klasse 8 Schwarz || 2 
+|-align="center"
+| [[File:Eje Z soporte superior.png|200px|]] || Z-Achse obere Halterung - [[PowerCode]] || 1 
+|-align="center"
+| [[File:Eje Z soporte inferior derecha.png|200px|]] || Z-Achse untere rechte Halterung - [[PowerCode]] || 1 
+|-align="center"
+| [[File:Eje Z final de carrera.png|200px|]] || Z-Achse Endschalter-Halterung (Hephestos) || 1 
+|-align="center"
+| [[File:Eje Z soporte inferior izquierda.png|200px|]] || Z-Achse untere linke Halterung - [[PowerCode]] modified|| 1 
+|-align="center"
+| [[File:Acoplamiento flexible de aluminio de 5 a 5 mm.png|200px|]] || Flexibler Aluminium-Koppler von 5 auf 5 mm || 2 
+|-align="center"
+| [[File:Base y marco i3.png|200px|]] || Schwarzer Aluminiumrahmen || 1 
+|-
+|}
+
+= Aufbauanleitung =
+
+== Benötigte Werkzeuge, die nicht in der BOM enthalten sind ==
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" class="unsortable" | Bild
+
+|-
+| [[File:Soldador y estaño.png|200px|]] || Lötkolben und Lötzinn
+|-
+| [[File:Mordaza.png|200px|]] || Schraubstock
+|-
+| [[File:Lima metal.png|200px|]] || Metallfeile
+|-
+| [[File:Tijeras.png|200px|]] || Schere
+|-
+|}
+
+== Vorbereiten vor Aufbau ==
+
+=== Pulleys vorbereiten ===
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align='center'
+| [[File:Rodamiento_axial_de_bolas_B623ZZ.png|200px|]]||LM8UU lineares Kugellager|| 1
+|-align='center'
+| [[File:Polea rodamiento.png|200px|]] || X and Y-Achse Pulley bearing B623ZZ  || 2
+|-
+|}
+
+::'''Montage:'''
+
+::Die Kunststoffteile mit einer Feile entgraten. Die Kugellager müssen frei drehen können.
+
+::<gallery widths=200>
+File:Preprarar poleas A.png|Schritt A
+File:Preprarar poleas B.png|Schritt B
+File:Preprarar poleas C.png|Schritt C
+File:Preprarar poleas D.png|Schritt D
+</gallery>
+
+=== Vorbereiten der Motoren ===
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-
+| [[File:Motor Nema 17.png|200px|]]|| Nema 17-Motor || 4
+|-
+| [[File:Lima metal.png|200px|]] || Metallfeile || 1
+|-
+| [[File:Mordaza.png|200px|]] || Schraubstock || 1
+|-
+|}
+<br />
+::'''Wichtig: Wenn die Achse des Motors bereits abgeflacht ist, kann dieser Schritt übersprungen werden.'''<br />
+::'''Montage:'''
+::<gallery widths=200>
+File:Motores A.png|Schritt A
+File:Motores B.png|Schritt B
+File:Motores C.png|Schritt C
+</gallery>
+<br />
+=== Muttern einbetten ===
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Bild
+! scope="col" | Name
+
+|-
+| [[File:Soldador.png|200px|]]|| Lötkolben
+|-
+| [[File:Tensor rodamiento B623ZZ.png|200px|]] || Teil
+|-
+| - || Mutter
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Embutir tuercas A.png|Schritt A
+File:Embutir tuercas B.png|Schritt B
+File:Embutir tuercas C.png|Schritt C
+File:Embutir tuercas D.png|Schritt D
+File:Embutir tuercas E.png|Schritt E
+File:Embutir tuercas F.png|Schritt F
+</gallery>
+
+::'''Teile, in die Muttern eingebettet werden müssen:'''
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Bild
+! scope="col" class="unsortable" | Detailbild
+! scope="col" | Name
+! scope="col" class="unsortable" | Mutter
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje X derecha.png|200px|]]||[[File:Code Xend Idler A M6 TUERCA M5.png|200px|]] || X-Achse rechts || M5 Mutter - DIN-934-Klasse 8 Schwarz ||1
+|-align="center"
+| [[File:Eje X Izquierda.png|200px|]]||[[File:Code Xend Motor Tornillo modificadoV2 TUERCA M3.png|200px|]] || X-Achse links || M3 Mutter - DIN-934-Klasse 8 Schwarz ||1
+|-align="center"
+| [[File:Eje X Izquierda.png|200px|]]||[[File:Code Xend Motor Tornillo modificadoV2 TUERCA M5.png|200px|]] || X-Achse links ||  M5 Mutter - DIN-934-Klasse 8 Schwarz ||1
+|-align="center"
+| [[File:Tensor rodamiento B623ZZ.png|200px|]]||[[File:Code Xend Idler B 623 M6 TUERCA M3.png|200px|]] || X-Achsen-Spanner B623ZZ-Lager|| M3 Mutter - DIN-934-Klasse 8 Schwarz ||1
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|200px|]]||[[File:Y-idler-tensioner3-3mm TUERCA M3.png|200px|]] || Y-Achsen-Spanner B623ZZ-Lager || M3 Mutter - DIN-934-Klasse 8 Schwarz ||1
+|-align="center"
+| [[File:Eje x Carro A.PNG|200px|]]||[[File:CarroX con cadeneta girado TUERCA M3.png|200px|]] || X-Achsen-Schlitten A ||M3 Mutter - DIN-934-Klasse 8 Schwarz ||2
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|200px|]]||[[File:Soporte ventilador Tuerca M3.PNG|200px|]] || Lüfter-Halterung || M3 Mutter - DIN-934-Klasse 8 Schwarz ||2
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|200px|]]||[[File:Soporte ventilador girado 2 TUERCA M3.png|200px|]] || Lüfter-Halterung || M3 Mutter - DIN-934-Klasse 8 Schwarz ||2
+|-align="center"
+| [[File:Y EndStop base.png|200px|]]||[[File:Y EndStop base TUERCA M3.png|200px|]] || Y-Achsen Basis-Endschalter-Halterung || M3 Mutter - DIN-934-Klasse 8 Schwarz||1
+|-align="center"
+| [[File:Seguridad hot End.png|200px|]]||[[File:Seguridad Hot End embutir.PNG|200px|]] || Hot-End-Schutz || M3 Mutter - DIN-934-Klasse 8 Schwarz ||1
+|-
+|}
+
+=== Vorbereiten der Motorkabel ===
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Bild
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|- align="center"
+| [[File:Motor Nema 17.png|200px|]]||Nema 17-Motor || 4
+|- align="center"
+| [[File:Cable motor Nema 17.png|200px|]] || Nema 17-Motorkabel || 4
+|- align="center"
+| [[File:Soldador y estaño.png|200px|]] || Lötkolben und Lötzinn || 1
+|- align="center"
+| [[File:Tubo termoretráctil.png|200px|]] || Schrumpfschlauch 2,5x500 mm || 1
+|-
+|}
+
+::Die Kabel der Motoren auf die angegebene Länge kürzen.
+
+::Gesamtkabellänge = von der Motorbasis bis zum Ende des Steckers.
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Motor
+! scope="col" class="unsortable" | Gesamtkabellänge (cm)
+! scope="col" class="unsortable" | Motorkabellänge (cm)
+! scope="col" class="unsortable" | Verlängerung (cm)
+|- align="center"
+| X|| 85 || 30 || 55
+|- align="center"
+| Y|| 50 || 20 || 30
+|- align="center"
+| Z Rechts || 45 || 15 || 30
+|- align="center"
+| Z Links || 65 || 30 || 35
+|-
+|}
+
+::'''Anmerkung: Schneide jeweils 4 Stücke des Schrumpfschlauches mit je 2cm Länge für die Motorkabel aller 4 Motoren zurecht (=16x).''' <br /><br />
+::'''Tipp1: Stecke alle Schrittmotorkabel in die Motoren und beschrifte die Motoren mit: X,Y,Z Li und Z Re. So besteht später beim Einbau keine Verwechslungsgefahr.'''<br /><br />
+::'''Tipp2: Versuche ob der Schwarze Stecker des Kabels durch das dafür vorgesehene Loch im Aluminiumrahmen passt. Siehe 7.3.3.2 Befestigen der Z-Achsen-Motoren. Wenn das so ist, dann kannst du nun die Motoren wie folgt vorbereiten.'''  <br /><br />
+
+::'''Montage:'''
+::<gallery widths=200>
+File:Cable motores Z1.png|Schritt A
+File:Cable motores Z2.png|Schritt B
+</gallery>
+::'''Anmerkung:Falls die Stecker nicht durch das vorgesehene Loch passen, führe die Kabel der Z-Achsen-Motoren durch die Motorlöcher, bevor du sie verlötest.'''::<br /><br />
+
+
+::'''Montage:'''
+::<gallery widths=200>
+File:Cable motores A.png|Schritt A
+File:Cable motores B.png|Schritt B
+File:Cable motores C.png|Schritt C
+File:Cable motores E.png|Schritt D
+</gallery>
+::<gallery widths=200>
+File:Cable motores F.png|Schritt E
+File:Cable motores G.png|Schritt F
+File:Cable motores H.png|Schritt G
+File:Cable motores I.png|Schritt H
+</gallery>
+::<gallery widths=200>
+File:Cable motores J.png|Schritt I
+File:Cable motores K.png|Schritt J
+</gallery>
+
+'''Beispielmontage X-Motor:'''<br />
+Messe das Kabel von der Motorbasis weg 30cm .<br />
+Schritt A: Trenne das Kabel an dieser Stelle.<br />
+Schritt B: Isoliere die Kabelenden ab.<br />
+Schritt D: Stecke die vorbereiteten Schrumpfschlauchstücke über die Kabel.<br />
+<br />
+Nimm das vorhin abgeschnittene Kabel und messe dies vom Steckerende 55cm. Wiederhole A und B<br />
+Schritt A: Trenne das Kabel an dieser Stelle<br />
+Schritt B: Isoliere das Kabel ab<br />
+Schritt E: Verzwirble die Kabelenden<br />
+Schritt F: Verlöte die Kabel miteinander<br />
+Schritt H: Stülpe den Schrumpfschlauch darüber<br />
+Schritt i: Erhitze den Schrumpfschlauch damit er schrumpft. Dies geht am besten mit einem Heißluftföhn oder einem Feuerzeug (Vorsicht Verbrennungsgefahr!!).<br />
+Verfahre so mit allen Motoren. Beachte Tipp2 (siehe oben). <br />
+Die Gesamtkabellänge müsste nun 85cm betragen.
+
+::<gallery widths=200>
+File:Motorkabel_fertig.JPG|Beispiel des fertig geschnittenen Motorkabels vom X-Achsen-Schrittmotor
+</gallery>
+
+
+=== Vorbereiten des Stromversorgungskabels ===
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Bild
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|- align="center"
+| [[File:Tijeras.png|200px|]]|| Schere || 1
+|- align="center"
+| [[File:C05I070078.png|200px|]] || Adapter/Steckerverbinder für RAMPS || 1
+|- align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|200px|]] || Stromversorgung 220 VAC - 12 VDC 100W || 1
+|- align="center"
+| [[File:150mm de cable flexible de dos hilos bicolor sección 1mm^2.png|200px|]] || 150 mm flexibles bicolor-Kabel (1 mm² Querschnitt) || 1
+|-
+|}
+
+::'''Montage:'''
+::<gallery widths=200>
+File:Preparación del cable de la fuente A.png|Schritt A
+File:Preparación del cable de la fuente B.png|Schritt B
+File:Preparación del cable de la fuente C.png|Schritt C
+File:Preparación del cable de la fuente E.png|Schritt D
+</gallery>
+::<gallery widths=200>
+File:Preparación del cable de la fuente F.png|Schritt E
+File:Preparación del cable de la fuente F.png|Schritt F
+File:Preparación del cable de la fuente G.png|Schritt G
+</gallery>
+
+== Montage der Achsen ==
+
+=== X-Achse ===
+
+==== Montage des Lagers ====
+
+::'''Benötigte Materialien:'''
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|200px|]] || LM8UU lineares Kugellager || 4
+|-align="center"
+| [[File:Eje X Izquierda.png|200px|]] || X-Achse links || 1
+|-align="center"
+| [[File:Eje X derecha.png|200px|]] || X-Achse rechts|| 1
+|-
+|}
+
+::'''Montage:'''
+::<gallery widths=200>
+File:Eje X-Paso 1 A.png|Schritt A
+File:Eje X-Paso 1 B.png|Schritt B
+File:Eje X-Paso 1 C.png|Schritt C
+</gallery>
+
+==== Vorbereiten des X-Achsen-Spanners ====
+
+::'''Benötigte Materialien:'''
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Tensor rodamiento B623ZZ.png|200px|]] || X-Achsen-Spanner B623ZZ-Lager  ||1
+|-align="center"
+| [[File:Preprarar poleas D.png|200px|]] || Pulley || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|200px|]] || M3x20 Schraube - DIN-912-Klasse 8.8 Schwarz || 1
+|-align="center"
+| [[File:Tornillo M6x40.png|200px|]] || M6x40 Schraube - DIN-912-Klasse 8.8 Schwarz || 1
+|-align="center"
+|}
+
+
+::'''Montage:'''
+::<gallery widths=200>
+File:Eje X-Paso 2 A.png|Schritt A
+File:Eje X-Paso 2 B.png|Schritt B
+File:Eje X-Paso 2 C.png|Schritt C
+File:Eje X-Paso 2 D.png|Schritt D
+</gallery>
+
+==== Einstecken des X-Achsen-Spanners ===
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje X-Paso 1 C.png|200px|]] || Montageschritt 1 ||1
+|-align="center"
+| [[File:Eje X-Paso 2 D.png|200px|]] || Montageschritt 2 || 1
+|-align="center"
+| [[File:Tuerca M6.png|200px|]] || M6 Mutter - DIN-934-Klasse 8 Schwarz || 3
+|-
+|}
+
+::Der Zweck des Spanners ist es, einen Riemen einfach zu be- oder entlasten, sobald er einmal eingebaut ist.
+
+::'''Anmerkung: Es ist notwendig, die Teile zu feilen/schleifen. Der Spanner muss sich leicht im äußeren Teil bewegen können. '''
+
+::'''Montage:'''
+::<gallery widths=200>
+File:Eje X-Paso 3 A.png|Schritt A
+File:Eje X-Paso 3 B.png|Schritt B
+File:Eje X-Paso 3 C.png|Schritt C
+</gallery>
+
+::'''Anmerkung: Die zwei Muttern am Ende müssen zusammen festgedreht werden. Verwende zur Unterstützung einen Schraubenschlüssel an der benachbarten Mutter. Auf diese Weise kannst du sicherstellen, dass die Muttern fest mit der Schraube verschraubt sind. Nun kannst du durch Verwenden des Schraubenschlüssels wie im Bild, den Spanner zur Seite kurbeln, um die benötigte Spannung zum Einpassen des Riemens zu erreichen.'''
+
+::<gallery widths=200>
+File:Eje X-Paso 3 D.PNG|Schritt D
+File:Eje X-Paso 3 E.png|Schritt E
+File:Eje X-Paso 3 F.png|Schritt F
+</gallery>
+
+::'''Anmerkung: Verwende den Schraubenschlüssel zum Festziehen der Muttern auf die Schraube.'''
+
+==== Montage der Linearführungen und linearen Kugellager ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|200px|]] || Verchromte, glatte Linearführung d Ø 8x370 mm ||2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|200px|]] || LM8UU lineares Kugellager|| 3
+|-
+|}
+
+
+::'''Montage:'''
+::<gallery widths=200>
+File:Eje X-Paso 4 A.png|Schritt A
+File:Eje X-Paso 4 B.png|Schritt B
+</gallery>
+
+==== Vorbereiten des X-Achsen-Endschalters ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje X final de carrera.png|200px|]] || X-Achsen-Endschalter-Halterung ||1
+|-align="center"
+| [[File:Final de carrera PCB.png|200px|]] || Endschalter || 1
+|-align="center"
+| [[File:Tuerca M3.png|200px|]] || M3 Mutter - DIN-934-Klasse 8 Schwarz|| 2
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz|| 2
+|-
+|}
+
+
+::'''Montage:'''
+::<gallery widths=200>
+File:Eje X-Paso 5 A.png|Schritt A
+File:Eje X-Paso 5 B.png|Schritt B
+</gallery>
+
+==== Anbringen des X-Achsen-Endschalters an die Linearführung ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|200px|]] || Montageschritt 4 ||1
+|-align="center"
+| [[File:Eje X-Paso 5 B.png|200px|]] || Montageschritt 5|| 1
+|-
+|}
+
+::'''Montage:'''
+::<gallery widths=200>
+File:Eje X-Paso 6 A.png|Schritt A
+File:Eje X-Paso 6 B.png|Schritt B
+</gallery>
+
+==== Montage der Linearführungen mit den Seitenteilen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje X Izquierda.png|200px|]] || Montageschritt 1 || 1
+|-align="center"
+| [[File:Eje X-Paso 3 D.PNG|200px|]] || Montageschritt 3|| 1
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|200px|]] || Montageschritt 6|| 2
+|-
+|}
+
+::'''Montage:'''
+
+::Die Länge der Linearführung (im zusammengesetzten Zustand) sollte zwischen den Seitenteilen etwa 31 cm betragen.
+
+::<gallery widths=200>
+File:Eje X-Paso 7 B.png|Schritt A
+File:Eje X-Paso 7 C.png|Schritt B
+</gallery>
+
+==== Befestigen des X-Achsen-Motors ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Motor Nema 17.png|200px|]] || Nema 17-Motor ||1
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz || 2
+|-align="center"
+| [[File:Tornillo M3x16.png|200px|]] || M3x16 Schraube - DIN-912-Klasse 8.8 Schwarz || 2
+|-align="center"
+| [[File:Eje X-Paso 7 C.png|200px|]] || Montageschritt 7|| 1
+|-align="center"
+| [[File:Eje X acople cadenenta izquierda.png|200px|]] || X-Achse linker Kettenkoppler || 1
+|-
+
+
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Richte das Motorkabel von oben aus.'''
+
+::<gallery widths=200>
+File:Eje X-Paso 8 A.png|Schritt A
+File:Eje X-Paso 8 B.png|Schritt B
+File:Eje X-Paso 8 C.png|Schritt C
+</gallery>
+
+==== Einführen der Einstellschraube für den X-Achsen-Endschalter ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje X-Paso 8 C.png|200px|]] || Montageschritt 8 || 8
+|-align="center"
+| [[File:Tornillo M3x25.png|200px|]] || M3x25 Schraube - DIN-912-Klasse 8.8 Schwarz|| 1
+|-
+
+
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje X-Paso 9 A.png|Schritt A
+File:Eje X-Paso 9 B.png|Schritt B
+</gallery>
+
+==== Anbringen des Pulleys an den X-Achsen-Motor ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Motor Nema 17.png|200px|]] || Nema 17-Motor || 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|200px|]] || GT2-Pulley (20 Zähne) || 1
+|-
+
+
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Verwende den 2 mm Inbus-Schlüssel zum Festziehen des Pulleys an der abgeflachten Seite der Motorachse.'''
+
+::<gallery widths=200>
+File:Eje X-Paso 10 A.png|Schritt A
+File:Eje X-Paso 10 B.png|Schritt B
+File:Eje X-Paso 10 C.png|Schritt C
+</gallery>
+
+=== Z-Achse ===
+
+==== Befestigen der Motorhalterung an den Rahmen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Z soporte inferior derecha.png|200px|]] ||Z-Achse rechte untere Halterung || 1
+|-align="center"
+| [[File:Eje Z soporte inferior izquierda.png|200px|]] || Z-Achse linke untere Halterung || 1
+|-align="center"
+| [[File:Marco negro.png|200px|]] || Schwarzer Aluminiumrahmen || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz || 6
+|-
+
+
+|}
+
+'''Anmerkung: Stelle sicher, dass die Linearstangen in die Löcher der Halterung passen und feile diese notfalls etwas größer.'''
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Z-Paso 1 A.png|Schritt A
+File:Eje Z-Paso 1 B.png|Schritt B
+</gallery>
+
+==== Befestigen der Z-Achsen-Motoren ====
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Motor Nema 17.png|200px|]] ||Nema 17-Motor || 2
+|-align="center"
+| [[File:Eje Z-Paso 1 B.png|200px|]] || Montageschritt 1 || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz|| 6
+|-
+
+
+|}
+
+::'''Montage:'''
+
+'''Anmerkung: Richte das Motorkabel zum Rahmen aus.'''
+
+::<gallery widths=200>
+File:Eje Z-Paso 2 A.png|Schritt A
+File:Eje Z-Paso 2 B.png|Schritt B
+</gallery>
+
+==== Befestigen der oberen Halter der Linearführungen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Marco negro.png|200px|]] || Schwarzer Aluminiumrahmen || 1
+|-align="center"
+| [[File:Eje Z soporte superior.png|200px|]] || Z-Achse obere Halterung || 2
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz || 2
+|-align="center"
+| [[File:Tornillo M3x18.PNG|200px|]] || M3x18 Schraube - DIN-912-Klasse 8.8 Schwarz || 2
+|-
+
+
+|}
+
+::'''Montage:'''
+
+'''Anmerkung: Es ist notwendig, die Löcher für die Linearstangen etwas zu schleifen. Die längeren Schrauben kommen auf die linke Seite und werden später zur Befestigung der LCD-Halterung verwendet.'''
+
+::<gallery widths=200>
+File:Eje Z-Paso 3 B.png|Schritt A
+File:Eje Z-Paso 3 C.png|Schritt B
+</gallery>
+
+==== Vorbereiten der Z-Achsen-Endschalter ====
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Final de carrera PCB.png|200px|]] || Endschalter || 1
+|-align="center"
+| [[File:Eje Z final de carrera.png|200px|]] || Z-Achsen-Endschalter-Halterung || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]] || M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz || 2
+|-align="center"
+| [[File:Tuerca M3.png|200px|]] || M3 Mutter - DIN-934-Klasse 8 Schwarz || 2
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Z-Paso 4 A.png|Schritt A
+File:Eje Z-Paso 4 B.png|Schritt B
+File:Eje Z-Paso 4 C.png|Schritt C
+</gallery>
+
+==== Verbinden der X- mit der Z-Achse: Einführen der Gewindestangen ====
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje X hephestos.png|200px|]] || X-Achse || 1
+|-align="center"
+| [[File:Varilla roscada M5x300mm.png|200px|]] || Gewindestange || 2
+|-
+
+
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Z-Paso 5 A.png|Schritt A
+File:Eje Z paso 5.PNG|Schritt B
+</gallery>
+
+==== Verbinden der X- mit der Z-Achse: Einführen der Linearführungen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Z-Paso 3 C.png|200px|]] [[File:Eje Z-Paso 2 B.png|200px|]]|| Montageschritt 2 und 3 || 1
+|-align="center"
+| [[File:Varilla lisa cromada 8mm x 320mm.png|200px|]] || Verchromte, glatte Linearführung 8x320 mm || 2
+|-
+|}
+
+::'''Montage:'''
+
+::Wichtig: Die Linearführungen noch nicht fest in die unteren Halter einführen. Die Führungen müssen nochmal herausgenommen werden um den Endschalter und die X-Achse zu montieren!
+
+::<gallery widths=200>
+File:Eje Z-Paso 6 A.png|Schritt A
+File:Eje Z-Paso 6 B.png|Schritt B
+</gallery>
+
+==== Verbinden der X- mit der Z-Achse: Verbindung mit der X-Achse: ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Z-Paso 6 B.png|200px|]]|| Montageschritt 6 || 1
+|-align="center"
+| [[File:Eje Z paso 5.PNG|200px|]] || Montageschritt 5 || 1
+|-
+|}
+
+::'''Montage:'''
+
+::Die Halter der Linearlager für die X-Achse so justieren, dass die X-Achse leicht und ohne zu klemmen auf den Linearführungen der Z-Achse läuft. Der Abstand zwischen den seitlichen Kunststoffteilen sollte etwa 31 cm betragen.
+
+::<gallery widths=200>
+File:IMG 3149.png|Schritt A
+File:IMG 3152.png|Schritt B
+File:Eje Z-Paso 8 A.png|Schritt C
+</gallery>
+
+==== Verbinden der X- mit der Z-Achse: Flexible Koppler ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Z-Paso 8 A.png|200px|]]|| Montageschritt 7 || 1
+|-align="center"
+| [[File:Acoplamiento flexible de aluminio de 5 a 5 mm.png|200px|]] || Flexible Aluminium-Koppler von 5 auf 5 mm || 2
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Z-Paso 7 A.png|Schritt A
+File:Eje Z-Paso 7 B.png|Schritt B
+File:Eje Z-Paso 8 B.png|Schritt C
+File:Eje Z-Paso 8 C.png|Schritt D
+</gallery>
+
+==== Verbinden der X- mit der Z-Achse: Z-Achsen-Endschalter ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Z-Paso 8 A.png|200px|]]|| Montageschritt 8 || 1
+|-align="center"
+| [[File:Eje Z-Paso 4 C.png|200px|]] || Montageschritt 4 || 1
+|-
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Befestige das Teil aus Montageschritt 4 mit einem Klebstoff für Plastik an den Motorhalter.'''
+
+::'''Wichtig:''' Den Endschalter-Halter NICHT seitlich aufklippsen sondern von unten über die Stange schieben!
+
+::<gallery widths=200>
+File:Eje Z-Paso 9 A.png|Schritt A
+File:Eje Z-Paso 9 B.png|Schritt B
+</gallery>
+
+=== Y-Achse ===
+
+==== Vorbereiten der M10-Gewindestange ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Varillas roscada.png|200px|]]|| Schwarze Gewindestange M10x370 mm|| 2
+|-align="center"
+| [[File:Tuerca M10.png|200px|]] ||M10 Mutter - DIN-934-Klasse 8 Schwarz || 4
+|-align="center"
+| [[File:Arandela M10.png|200px|]] || M10 Unterlegscheibe - DIN-125-Klasse 6 Schwarz || 4
+|-align="center"
+| [[File:Arandela Ala Ancha.png|200px|]] || M10 Unterlegscheibe - (Ø 30 mm)  DIN-9021 Schwarz || 4
+|-align="center"
+| [[File:Tuerca serrado.png|200px|]] || M10 Mutter - DIN-934-Klasse 8 Schwarz || 4
+|-
+
+|}
+
+::'''Montage:'''
+
+
+::<gallery widths=200>
+File:Eje Y-Paso 1 A.png|Schritt A
+File:Eje Y-Paso 1 B.png|Schritt B
+</gallery>
+
+==== Vorbereiten der Linearführungen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|200px|]]|| Verchromte, glatte Linearführung Ø 8x340 mm|| 2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|200px|]] || LM8UU lineares Kugellager || 3
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 2 A.png|Schritt A
+File:Eje Y-Paso 2 B.png|Schritt B
+</gallery>
+
+==== Verbinden der Linearführungen mit den Gewindestangen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Y esquina.png|200px|]]|| Y-Achsen-Ecke|| 4
+|-align="center"
+| [[File:Eje Y-Paso 1 B.png|200px|]] || Montageschritt 1 || 1
+|-align="center"
+| [[File:Eje Y-Paso 2 B.png|200px|]] || Montageschritt 2 || 1
+|-
+
+|}
+
+::'''Montage:'''
+
+
+::<gallery widths=200>
+File:Eje Y-Paso 3 A.png|Schritt A
+File:Eje Y-Paso 3 B.png|Schritt B
+</gallery>
+
+==== Befestigung mit Muttern ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Tuerca M10.png|200px|]]|| M10 Mutter - DIN-934-Klasse 8 Schwarz|| 4
+|-align="center"
+| [[File:Arandela M10.png|200px|]] || M10 Unterlegscheibe - DIN-125-Klasse 6 Schwarz || 4
+|-
+|}
+
+::'''Montage:'''
+
+
+::<gallery widths=200>
+File:Eje Y-Paso 4 A.png|Schritt A
+File:Eje Y-Paso 4 B.png|Schritt B
+File:Eje Y-Paso 4 C.png|Schritt C
+</gallery>
+
+==== Befestigung mit Kabelbindern ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Bridas negras 100x2,5mm x4.png|200px|]]|| Schwarzer Kabelbinder 100x2,5 mm || 4
+|-
+|}
+
+::'''Montage:'''
+
+
+::<gallery widths=200>
+File:Eje Y-Paso 5A.PNG|Schritt A
+File:Eje Y-Paso 5 B.png|Schritt B
+File:Eje Y-Paso 5 C.png|Schritt C
+</gallery>
+
+==== Vorbereiten des Y-Achsen-Spanners ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Preprarar poleas D.png|200px|]]|| Pulley || 1
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|200px|]]|| Y-Achsen-Spanner B623ZZ-Lager || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|200px|]]|| M3x20 Schraube - DIN-912-Klasse 8.8 Schwarz|| 1
+|-align="center"
+| [[File:Tornillo M3x25.png|200px|]]|| M3x25 Schraube - DIN-912-Klasse 8.8 Schwarz|| 1
+|-align="center"
+| [[File:Tuerca M3.png|200px|]]|| M3 Mutter - DIN-934-Klasse 8 Schwarz|| 2
+|-
+
+|}
+
+::'''Montage:'''
+
+'''Anmerkung: Die 25 mm Schraube wird als Achse des Pulleys und die 20 mm Schraube für den Spanner verwendet.'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 6A.PNG|Schritt A
+File:Eje Y-Paso 6 B.png|Schritt B
+</gallery>
+
+==== Vorbereiten des Y-Achsen-Motors ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Motor Nema 17.png|200px|]]|| Nema 17-Motor|| 1
+|-align="center"
+| [[File:Eje Y motor.png|200px|]]|| Y-Achsen-Halter || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]]|| M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz|| 3
+|-
+
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 7 A.png|Schritt A
+File:Eje Y-Paso 7 B.png|Schritt B
+</gallery>
+
+==== Vorbereiten der M8-Gewindestangen - Teil 1 ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Varillas roscada.png|200px|]]|| Schwarze Gewindestange M8x205 mm|| 4
+|-align="center"
+| [[File:Arandela M8.png|200px|]]|| M8 Unterlegscheibe - DIN-125-Klasse 6 Schwarz || 6
+|-align="center"
+| [[File:Tuerca M8.png|200px|]]||M8 Mutter - DIN-934-Klasse 8 Schwarz|| 6
+|-align="center"
+| [[File:Eje Y-Paso 6 B.png|200px|]]|| Montageschritt 6|| 1
+|-align="center"
+| [[File:Eje Y-Paso 7 B.png|200px|]]|| Montageschritt 7|| 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 8 A.png|Schritt A
+File:Eje Y-Paso 8 B.png|Schritt B
+</gallery>
+
+==== Vorbereiten der M8-Gewindestangen - Teil 2 ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Arandela M8.png|200px|]]|| M8 Unterlegscheibe - DIN-125-Klasse 6 Schwarz|| 8
+|-align="center"
+| [[File:Tuerca M8.png|200px|]]|| M8 Mutter - DIN-934-Klasse 8 Schwarz|| 8
+|-align="center"
+| [[File:Eje Y-Paso 8 B.png|200px|]]|| Montageschritt 8|| 1
+|-
+
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 9 A.png|Schritt A
+File:Eje Y-Paso 9 B.png|Schritt B
+</gallery>
+
+==== Verbinden der Stangen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Y-Paso 4 B.png|200px|]]|| Montageschritt 5|| 1
+|-align="center"
+| [[File:Eje Y-Paso 9 A.png|200px|]]|| Montageschritt 9|| 1
+|-
+
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 10 A.png|Schritt A
+File:Eje Y-Paso 10 B.png|Schritt B
+</gallery>
+
+==== Befestigen der Struktur mit Muttern ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Tuerca M8.png|200px|]]|| M8 Mutter - DIN-934-Klasse 8 Schwarz|| 8
+|-align="center"
+| [[File:Arandela M8.png|200px|]]|| M8 Unterlegscheibe - DIN-125-Klasse 6 Schwarz|| 8
+|-align="center"
+| [[File:Eje Y-Paso 10 B.png|200px|]]|| Montageschritt 10|| 1
+|-
+
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 11 A.png|Schritt A
+File:Eje Y-Paso 11 B.png|Schritt B
+File:Eje Y-Paso 11 C.png|Schritt B
+</gallery>
+
+==== Vorbereiten der Aluminiumbasis ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Base de aluminio.png|200px|]]|| Aluminiumbasis || 1
+|-align="center"
+| [[File:Eje Y sujeta correa.png|200px|]]|| Y-Achsen-Riemenhalter || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]]|| M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz|| 2
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 12 A.PNG|Schritt A
+File:Eje Y-Paso 12 B.PNG|Schritt B
+</gallery>
+
+==== Befestigung der Aluminiumbasis mit Kabelbindern ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Y-Paso 11 B.png|200px|]]|| Montageschritt 11|| 1
+|-align="center"
+| [[File:Eje Y-Paso 12 B.PNG|200px|]]|| Montageschritt 12|| 1
+|-align="center"
+| [[File:Brida Negra.png|200px|]]|| Schwarzer Kabelbinder 100x2.5mm|| 3
+|-
+
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 13 A.png|Schritt A
+File:Eje Y-Paso 13 B.png|Schritt B
+File:Eje Y-Paso 13C.PNG|Schritt C
+File:Eje Y-Paso 13 D.PNG|Schritt D
+</gallery>
+::<gallery widths=200>
+File:Eje Y-Paso 13 E.png|Schritt E
+File:Eje Y-Paso 13 F.png|Schritt F
+File:Eje Y-Paso 13 G.png|Schritt G
+File:Eje Y-Paso 13 H.png|Schritt H
+</gallery>
+
+==== Vorbereiten des Endschalters der Basis ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Y final carrera base.png|200px|]]|| Y-Achse Endschalter-Halterung || 1
+|-align="center"
+| [[File:Tornillo M3x25.png|200px|]]|| M3 x25 Schraube - DIN-912-Klasse 8.8 Schwarz|| 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 14 A.png|Schritt A
+File:Eje Y-Paso 14 B.png|Schritt B
+</gallery>
+
+==== Befestigen des Endschalters an der Basis ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Y-Paso 13 H.png|200px|]]|| Montageschritt 13|| 1
+|-align="center"
+| [[File:Eje Y-Paso 14 B.png|200px|]]|| Montageschritt 14|| 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 15 A.png|Schritt A
+File:Eje Y-Paso 15 B.png|Schritt B
+File:Eje Y-Paso 15 C.png|Schritt C
+File:Paso 15 Eje Y C.PNG|Schritt D
+</gallery>
+
+==== Anbringen des Zahnriemens an der Y-Achse ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|200px|]]|| GT2-Riemen 6mm x 1m|| 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|200px|]]|| GT2-Pulley (20 Zähne)|| 1
+|-align="center"
+| [[File:Brida Negra.png|200px|]]|| Schwarzer Kabelbinder 100x2,5 mm|| 4
+|-
+|}
+
+::'''Montage:'''
+
+::Entgegen der gedruckten Anleitung sollte man jetzt schon die äußeren Muttern fest anziehen. Dabei darauf achten, dass die ganze Konstruktion rechtwinklig wird und der Schlitten sich so leicht wie möglich bewegen lässt. Die Muttern für die Befestigung auf dem Portal, den Motor und den Spanner noch nicht festziehen.
+
+::'''Anmerkung: Drehe die Einheit um'''
+::'''Anmerkung: Drehe das Pulley mit dem 2 mm Inbus-Schlüssel fest'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 16 A.png|Schritt A
+File:Eje Y-Paso 16 B.png|Schritt B
+File:Eje Y-Paso 16 C.png|Schritt C
+File:Eje Y-Paso 16 D.png|Schritt D
+</gallery>
+::'''Anmerkung: Drehe die Schraube heraus, um den Spanner zu lockern'''
+::<gallery widths=200>
+File:Eje Y-Paso 16E.PNG|Schritt E
+File:Eje Y-Paso 16 F.png|Schritt F
+File:Eje Y-Paso 16 G.png|Schritt G
+File:Eje Y-Paso 16 H.png|Schritt H
+</gallery>
+::<gallery widths=200>
+File:Eje Y-Paso 16 I.png|Schritt I
+File:Eje Y-Paso 16 J.png|Schritt J
+File:Eje Y-Paso 16 K.png|Schritt K
+File:Eje Y-Paso 16 L.png|Schritt L
+</gallery>
+::'''Anmerkung: Richte den Riemen aus'''
+::<gallery widths=200>
+File:Eje Y-Paso 16 M.png|Step M
+File:Eje Y-Paso 16 N.png|Step N
+File:Eje Y-Paso 16 NN.png|Step Ñ
+File:Eje Y-Paso 16 O.png|Step O
+</gallery>
+::'''Anmerkung: Drehe die Spanner-Schraube fest'''
+
+==== Festdrehen aller Muttern ====
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Llave fija impresa.png|200px|]]|| Gedruckter Schraubenschlüssel 10 (M6) - 13 (M8) - 17 (M10) || 1
+|-
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Es ist notwendig, die Grate abzufeilen.'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 17 A.png|Schritt A
+</gallery>
+
+==== Einsetzen der Acrylbasis ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Base de metacrilato.png|200px|]]|| Acrylbasis 220x220x8 mm mit 3,5 mm-Löchern || 1
+|-align="center"
+| [[File:Tornillo M3x25.png|200px|]]|| M3x25 Schraube - DIN-912-Klasse 8.8 Schwarz || 4
+|-align="center"
+| [[File:Muele base.png|200px|]]|| Feder (Länge: 30,5 mm ; Außendurchmesser: 4,5 mm; Drahtstärke: 0.45 mm) || 4
+|-
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Es ist notwendig, die Grate abzufeilen.'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 18 A.png|Schritt A
+File:Eje Y-Paso 18 C.png|Schritt B
+</gallery>
+
+==== Vorbereiten des Y-Achsen-Endschalters ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Y final de carrera marco.png|200px|]]|| Y-Achsen-Endschalter-Halterung || 1
+|-align="center"
+| [[File:Final de carrera PCB.png|200px|]]|| Endschalter || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]]|| M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz || 2
+|-align="center"
+| [[File:Tuerca M3.png|200px|]]|| M3 Mutter - DIN-934-Klasse 8 Schwarz || 2
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 19 A.png|Schritt A
+File:Eje Y-Paso 19 B.png|Schritt B
+</gallery>
+
+==== Befestigen des Y-Achsen-Endschalters am Rahmen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Y-Paso 19 B.png|200px|]]|| Montageschritt 19 || 1
+|-align="center"
+| [[File:Marco negro.png|200px|]]|| Schwarzer Aluminiumrahmen || 1
+|-align="center"
+| [[File:Tornillo M3x16.png|200px|]]|| M3x16 Schraube - DIN-912-Klasse 8.8 Schwarz || 1
+|-align="center"
+| [[File:Tuerca M3.png|200px|]]|| M3 Mutter - DIN-934-Klasse 8 Schwarz || 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 20 A.png|Schritt A
+File:Eje Y-Paso 20 B.png|Schritt B
+File:Eje Y-Paso 20 C.png|Schritt C
+File:Eje Y-Paso 20 D.png|Schritt D
+File:IMG 3129.png|Schritt E
+</gallery>
+
+==== Verbinden der Y-Achse mit den X- und Z-Achsen: Achsen Einsetzen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Y-Paso 18 C.png|200px|]]|| Y-Achse|| 1
+|-align="center"
+| [[File:EjeXZ.png|200px|]]|| X-Z-Verbund || 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 21 A.png|Schritt A
+File:Eje Y-Paso 21 B.png|Schritt B
+File:Eje Y-Paso 21 C.PNG|Schritt C
+</gallery>
+
+==== Verbinden der Y-Achse mit den X- und Z-Achsen: Einpassen und Festziehen der Muttern ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|200px|]]|| Montageschritt 21 || 1
+|-align="center"
+| [[File:Llave fija impresa.png|200px|]]|| Gedruckter Schraubenschlüssel 10 (M6) - 13 (M8) - 17 (M10)  || 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Eje Y-Paso 22A.PNG|Schritt A
+</gallery>
+
+
+=== Extruder ===
+
+==== Vorbereiten des Schlittens ====
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Eje x Carro A.PNG|200px|]]|| X-Achsen-Schlitten A || 1
+|-align="center"
+| [[File:Eje x Carro B.png|200px|]]|| X-Achsen-Schlitten B || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|200px|]]|| M3x20 Schraube - DIN-912-Klasse 8.8 Schwarz || 1
+|-align="center"
+| [[File:Tuerca M3.png|200px|]]|| M3 Mutter - DIN-934-Klasse 8 Schwarz || 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Extrusor-Paso 1 A.png|Schritt A
+File:Extrusor-Paso 1 B.png|Schritt B
+</gallery>
+
+==== Anbringen des Schlittens an die X-Achse ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Extrusor-Paso 1 B.png|200px|]]|| Montageschritt 1 || 1
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|200px|]]|| Prusa || 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Extrusor-Paso 2 A.png|Schritt A
+File:Paso 2 B extrusor.png|Schritt B
+File:Extrusor-Paso 2 B.png|Schritt C
+File:Extrusor-Paso 2 C.png|Schritt D
+</gallery>
+
+==== Befestigen des Schlittens mit einem Kabelbinder ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Extrusor-Paso 2 B.png|200px|]]|| Montageschritt 2 || 1
+|-align="center"
+| [[File:Brida Negra.png|200px|]]|| Schwarzer Kabelbinder 100x2,5 mm || 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Extrusor-Paso 3 A.png|Schritt A
+File:Extrusor-Paso 3 B.png|Schritt B
+File:Extrusor-Paso 3 C.png|Schritt C
+File:Extrusor-Paso 3 D.png|Schritt D
+</gallery>
+
+::<gallery widths=200>
+File:Extrusor-Paso 3 E.png|Schritt E
+</gallery>
+
+==== Anbringen des Zahnriemens an der X-Achse ====
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|200px|]]|| GT2-Riemen 6mm x 1m || 1
+|-align="center"
+| [[File:Extrusor-Paso 3 E.png|200px|]]|| Montageschritt 3 || 1
+|-align="center"
+| [[File:Brida Negra.png|200px|]]|| Schwarzer Kabelbinder 100x2,5 mm || 4
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Extrusor-Paso 4 A.PNG|Schritt A
+File:Extrusor-Paso 4 B.png|Schritt B
+File:Extrusor-Paso 4 C.png|Schritt C
+</gallery>
+
+::<gallery widths=200>
+File:Extrusor-Paso 4 D.png|Schritt D
+File:Extrusor-Paso 4 E.png|Schritt E
+File:Extrusor-Paso 4 F.PNG|Schritt F
+</gallery>
+
+==== Befestigen der Extruder-Halterung ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Soporte Extrusor Witbox.png|200px|]]|| Extruder-Halterung || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]]|| M3x10 Schraube - DIN-912-Klasse 8.8 Schwarz || 2
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Extrusor-Paso 5 A.png|Schritt A
+File:Extrusor-Paso 5 B.png|Schritt B
+</gallery>
+
+==== Anbringen des Extruders ====
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Extrusor Witbox.png|200px|]]|| Witbox-Extruder || 1
+|-align="center"
+| [[File:Tornillo M4x6.png|200px|]]|| M4x6 mm Schraube DIN-912-Klasse 8.8 (mit 2,5 mm Inbus-Kopf) || 2
+|-
+|}
+
+::'''Montage:'''
+
+
+::'''Anmerkung: Für diesen Schritt ist notwendig, die Düse des Extruders zu entfernen.'''
+::'''Anmerkung: Befestige den Extruder mit Schrauben.'''
+
+::<gallery widths=200>
+File:Extrusor-Paso 6 A.png|Schritt A
+File:Extrusor-Paso 6 B.png|Schritt B
+File:Extrusor-Paso 6 C.png|Schritt C
+</gallery>
+
+==== Anbringen der Lüfterdüse und des Hot-End-Schutzes ====
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Tornillo M3x20.png|200px|]]|| M3x20 Schraube - DIN-912-Klasse 8.8 Schwarz || 1
+|-align="center"
+| [[File:Tobera.png|200px|]]|| Lüfterdüse des Witbox-Extruders || 1
+|-align="center"
+| [[File:Seguridad hot End.png|200px|]]|| Hot-End-Schutz  || 1
+
+|-
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Der Hot-End-Schutz ist ein optionales Teil und wird für einen korrekten Betrieb des Druckers nicht benötigt. Es wird jedoch empfohlen, diesen zu verwenden, um mögliche Verbrennungen zu vermeiden.'''
+
+::<gallery widths=200>
+File:Extrusor-Paso 7AA.PNG|Schritt A
+File:Extrusor-Paso 7BB.PNG|Schritt B
+File:Extrusor-Paso 7CC.png|Schritt C
+</gallery>
+
+==== Befestigen der Glasplatte an der Druckplatte ====
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:C05I070083.png|200px|]]|| Glasplatte 220x220x3 mm || 1
+|-align="center"
+| [[File:Binder Clip Negro (35x10mm).png|200px|]]|| Schwarze Klammer (35x10 mm) || 4
+|-
+|}
+
+::'''Montage:'''
+
+
+::<gallery widths=200>
+File:Extrusor-Paso 7 A.png|Schritt A
+File:Extrusor-Paso 7 B.png|Schritt B
+File:Extrusor-Paso 7 C.png|Schritt C
+</gallery>
+
+=== Elektronik ===
+
+==== Anbringen des RAMPS 1.4 ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|200px|]]|| [[RAMPS 1.4]] || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|200px|]]|| M3x20 Schraube - DIN-912 Class 8.8 Black || 2
+|-align="center"
+| [[File:Soporte para RAMPS.PNG|200px|]]|| Gedruckte RAMPS-Halterung || 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Electrónica-Paso 1 A.png|Schritt A
+File:Electrónica-Paso 1 B.png|Schritt B
+File:Electrónica-Paso 1 D.png|Schritt C
+</gallery>
+
+==== Vorbereiten der LCD-Steuerung ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+
+|-align="center"
+| [[File:Panel de Control LCD.PNG|200px|]]|| LCD-Steuerung || 1
+|-align="center"
+| [[File:Soporte LCD bq.png|200px|]]|| Gedruckte LCD-Halterung || 2
+|-align="center"
+| [[File:Bisagra LCD bq.png|200px|]]|| Gedrucktes Gelenk für LCD-Halterung || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|200px|]]|| M3x10 Schraube - DIN-912 Class 8.8 Black || 4
+|-align="center"
+| [[File:Tornillo M3x20.png|200px|]]|| M3x20 Schraube - DIN-912 Class 8.8 Black || 2
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Electrónica-Paso 2 A.png|Schritt A
+File:Electrónica-Paso 2 B.png|Schritt B
+File:Electrónica-Paso 2 C.png|Schritt C
+File:Electrónica-Paso 2 D.png|Schritt D
+</gallery>
+
+==== Montieren der LCD-Steuerung am Rahmen ====
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+
+|-align="center"
+| [[File:Electrónica-Paso 2 D.png|200px|]]|| Montageschritt 2 || 1
+|-align="center"
+| [[File:Tuerca M3.png|200px|]]|| M3 Mutter - DIN-934-Klasse 8 Schwarz || 2
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Electronica-Paso 3 A.PNG|Schritt A
+File:Electrónica-Paso 3 B.png|Schritt B
+File:Electrónica-Paso 3 C.png|Schritt C
+</gallery>
+
+=== Verstauen der Z-Achsen-Kabel in der X-Achsen-Kabelführungskette ===
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+
+|-align="center"
+| [[File:Cadeneta.png|200px|]]|| Kabelführungskette mit 25 Gliedern || 1
+|-align="center"
+| [[File:Cadeneta.png|200px|]]|| Kabelführungskette mit 27 Gliedern || 1
+|-align="center"
+| [[File:Kit de cables Extrusor.PNG|200px|]]|| Extruder-Kabel-Set (Nema-Motorkabel (mit Stecker) + Thermistor-Kabel mit Stecker + Lüfter- und Gebläsekabel + Heizelement-Kabel) || 1
+|-
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Führe die Kabel einzeln ein'''
+
+::<gallery widths=200>
+File:Electrónica-Paso 4 A.png|Schritt A
+File:Electrónica-Paso 4 B.png|Schritt B
+File:Electrónica-Paso 4 C.png|Schritt C
+File:Electrónica-Paso 5 A.png|Schritt D
+</gallery>
+
+==== Montage der X-Achsen-Kabelführungskette ====
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+
+|-align="center"
+| [[File:Electrónica-Paso 5 A.png|200px|]]|| X-Achsen-Kabelführungskette mit Kabeln|| 1
+|-
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Die Kabelführungskette mit 25 Gliedern verbindet den X-Achsen-Schlitten mit der X-Achse auf der linken Seite.'''
+
+::<gallery widths=200>
+File:Electrónica-Paso 5 A.png|Schritt A
+File:Electrónica-Paso 5B.PNG|Schritt B
+File:Electrónica-Paso 5 C.PNG|Schritt C
+</gallery>
+
+::<gallery widths=200>
+File:Electronica-Paso 5 D.PNG|Schritt D
+File:Electrónica-Paso 5 E.PNG|Schritt E
+File:Electrónica-Paso 5 F.png|Schritt F
+</gallery>
+
+==== Verstauen der Z-Achsen-Kabel in der Z-Achsen-Kabelführungskette ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Electrónica-Paso 5 F.png|200px|]]|| Montageschritt 5|| 1
+|-align="center"
+| [[File:Cable para final de carrera.png|200px|]]|| Endschalter-Kabel mit Stecker und Buchse 85 cm || 1
+|-
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Führe die X-Achsen-Motorkabel und das Endschalter-Kabel in die Z-Achsen-Kabelführungskette ein.'''
+
+::<gallery widths=200>
+File:Electronica-Paso 6 A.PNG|Schritt A
+File:Electronica-Paso 6 B.PNG|Schritt B
+</gallery>
+
+::'''Anmerkung: Die Kabelführungskette mit 27 Gliedern verbindet die linke X-Achse mit der unteren linken Z-Achsen-Halterung.'''
+
+::<gallery widths=200>
+File:Electronica-Paso 6 C.PNG|Schritt C
+File:Electronica-Paso 6 D.PNG|Schritt D
+File:Electronica-Paso 6 E.PNG|Schritt E
+</gallery>
+
+==== Vorbereiten des Lüfters ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+
+|-align="center"
+| [[File:Ventilador 50x50mm.png|200px|]]|| Lüfter 50 x 50 mm|| 1
+|-align="center"
+| [[File:Soporte ventilador RAMPS.PNG|200px|]]|| Gedruckte Lüfter-Halterung || 1
+|-align="center"
+| [[File:Tornillo M3x16.png|200px|]]||M3x16 Schraube - DIN-912-Klasse 8.8 Schwarz|| 2
+|-
+|}
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Electrónica-Paso 8 A.png|Schritt A
+File:Electrónica-Paso 8 B.png|Schritt B
+</gallery>
+
+==== Verkabelung und Kabelführung ====
+
+===== Anschlussplan =====
+
+<br />
+::'''Wichtig:<br />
+::'''Das schwarze Kabel des Schrittmotorkabelsteckers muss wie im Anschlussplan gezeigt angeschlossen werden! <br />
+::'''Es kann sein, dass die Anordnung der restlichen Kabelfarben von dem Schrittmotorkabelstecker nicht mit euren übereinstimmen.'''
+[[File:Diagrama conexionado Prusa i3 v03.jpg|800px|]]
+
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+
+|-align="center"
+| [[File:Brida Negra.png|200px|]]||Schwarzer Kabelbinder 100x2,5 mm || 11
+|-align="center"
+| [[File:Preparación del cable de la fuente G.png|200px|]]|| Stromversorgungskabel || 1
+|-align="center"
+| [[File:Cable para final de carrera.png|200px|]]|| Endschalter-Kabel mit Stecker und Buchse 40 cm || 2
+|-
+|}
+
+===== Extruder-Verkabelung =====
+
+::<gallery widths=200>
+File:Electronica-Paso 8 A.PNG|Schritt A
+File:Electronica-Paso 8 B.PNG|Schritt B
+File:Electronica-Paso 9 C.PNG|Schritt C
+</gallery>
+
+::'''Anmerkung: Verwende einen Kabelbinder für die Extruder-Kabel.'''
+
+::<gallery widths=200>
+File:Electronica-Paso 9 D.PNG|Schritt D
+File:Electronica-Paso 9 E.PNG|Schritt E
+</gallery>
+
+===== Motorkabelführung =====
+
+::'''Anmerkung: Verwende einen Kabelbinder für die Motorkabel.'''
+
+::<gallery widths=200>
+File:Guiadode cables A.png|Schritt A
+File:Guiado de los cables B.PNG|Schritt B
+</gallery>
+
+===== Endschalterkabelführung =====
+
+::<gallery widths=200>
+File:Guiado de los cables AA.PNG|Schritt A
+File:Guiado de los cables AB.PNG|Schritt B
+File:Guiado de los cables AC.PNG|Schritt C
+</gallery>
+
+===== RAMPS-Verkabelung und -Kabelführung =====
+
+::'''Anmerkung: Verwende einen Kabelbinder für die Kabel.'''
+
+::<gallery widths=200>
+File:Guiado de los cables AAA.PNG|Schritt A
+File:Guiado de los cables AAB.PNG|Schritt B
+File:Guiado de los cables AAC.PNG|Schritt C
+</gallery>
+
+::'''Anmerkung: Führe die Kabel durch die gedruckte RAMPS-Halterung und befestige sie mit Kabelbindern.'''
+::'''Anmerkung: Verbinde die Klemmplatte, Lüfterkabel und Stromversorgung.'''
+
+::<gallery widths=200>
+File:Guiado de los cables AAD.PNG|Schritt D
+File:Guiado de los cables AAE.PNG|Schritt E
+File:Guiado de los cables AAF.PNG|Schritt F
+</gallery>
+
+==== Montiere den Lüfter ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+
+|-align="center"
+| [[File:Electrónica-Paso 8 B.png|200px|]]|| Montageschritt 8|| 1
+|-align="center"
+| [[File:Tornillo M3x12.png|200px|]]||M3x12 Schraube - DIN-912 Class 8.8 Black|| 2
+|-
+|}
+
+::'''Montage:'''
+
+::'''Anmerkung: Trenne die LCD-Steuerung von RAMPS, bevor du den Lüfter montierst, und führe die Kabel durch das Loch in der Lüfter-Halterung.'''
+
+::<gallery widths=200>
+File:Colocar ventilador-A.png|Schritt A
+File:Colocar ventilador-B.png|Schritt B
+File:Colocar ventilador-C.png|Schritt C
+</gallery>
+
+==== Montiere den Filament-Halter an den Rahmen ====
+
+::'''Benötigte Materialien:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+
+|-align="center"
+| [[File:Soporte rollos.png|200px|]]|| Filament-Halter || 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery widths=200>
+File:Electrónica-Paso 10 A.png|Schritt A
+File:Electrónica-Paso 10 B.png|Schritt B
+File:Electronica-Paso 10 C.PNG|Schritt C
+</gallery>
+
+== Druckereinstellungen ==
+
+=== Z-Achsen-Justierung ===
+
+
+::Bevor du anfängst zu drucken, musst du die Schraube kalibrieren, die die Höhe der Z-Achse steuert, damit das Hot-End den korrekten Abstand zur Druckplatte hat. Folge dafür folgenden Schritten:
+
+** Stelle die beiden Enden der Z-Achse auf die gleiche Höhe ein. Drehe beide Achsen per Hand, bis sie die gleiche Höhe erreichen.
+
+::::<gallery widths=200>
+File:Ajuste eje Z-Paso A.PNG|Schritt A
+</gallery>
+
+** Drehe die Stellschraube fest, ohne sie zu überdrehen.
+
+::::<gallery widths=200>
+File:Ajuste eje Z-Paso B.PNG|Schritt B
+</gallery>
+
+** Benutze die LCD-Steuerung, um den Extruder in die Grundposition zu bringen.
+
+::::::::'''Control > Move Axis > Auto home'''
+
+::::<gallery widths=200>
+File:Ajuste eje Z-Paso C.PNG|Schritt C
+File:Ajuste eje Z-Paso D.PNG|Schritt D
+</gallery>
+
+::::'''Anmerkung: Stelle sicher, dass die Endschalter von ihrer jeweiligen Achse korrekt betätigt werden.'''
+** Justiere die Position der Endschalter-Stellschraube und wiederhole den vorherigen Schritt (Z-Achse in Grundposition bringen).
+
+::::<gallery widths=200>
+File:Ajuste eje Z-Paso E.PNG|Schritt E
+</gallery>
+
+** Falls die Justierung nicht passt, wiederhole den vorherigen Schritt.
+
+::::<gallery widths=200>
+File:Ajuste eje Z-Paso F.PNG|Schritt F
+</gallery>
+
+=== Druckplatte ausrichten ===
+
+
+::Sobald die Z-Achse justiert ist, muss die Druckplatte ausgerichtet werden.
+
+::::Benutze die LCD-Steuerung, um das Ausrichtprogramm zu starten.
+
+::::::'''Control > Level plate'''
+
+::Das Programm bewegt den Extruder zu vier Punkten der Druckplatte, an denen du jeweils die Schrauben in den Ecken so justieren musst, dass ein Blatt Papier gerade noch zwischen die Hot-End-Düse und die Glasplatte passt. Du solltest eine gewisse Reibung zwischen der Düse und dem Papier spüren.
+
+::<gallery widths=200>
+File:Nivelado de la base A.PNG|Schritt A
+File:Nivelado de la base B.PNG|Schritt B
+File:Nivelado de la base C.PNG|Schritt C
+File:Ajuste eje Z-Paso E.PNG|Schritt D
+</gallery>
+
+=== Hot-End-Blockade ===
+
+::Falls das Hot-End verstopft, führe folgenden Schritt durch:
+::::Erhitze das Hot-End auf 220 °C und führe die 0,4 mm Nadel in die Düse ein, bis du sie auf der anderen Seite rauskommen siehst. Danach musst du die Nadel reinigen, um anhaftende Plastikreste zu entfernen.
+
+
+::<gallery widths=200>
+File:Atasco extrusor.PNG|Schritt A
+</gallery>
+----
+
+== Hello World:  Dein erster Druck ==
+
+::Wenn du allen Schritten dieser Anleitung gefolgt bist, sollte dein Prusa i3 Hephestos bereit sein, seinen ersten Druck durchzuführen! 
+
+::Als erstes musst du das 3D-Design "slicen", wofür das 3D-Design im .stl-Format vorliegen muss. Um dies zu tun, kannst du unseren Anleitungen für die am häufigsten benutzten Programme hierfür folgen.
+
+::::'''Slic3r guide:'''                         https://www-cdn.bq.com/file/Witbox/Manual_Slic3r_DE.pdf
+::::'''Repetier-Host guide:'''    https://www-cdn.bq.com/file/Witbox/Manual_Repetier_DE.pdf
+::::'''Cura 3D guide:'''                    https://www-cdn.bq.com/file/Witbox/Manual_Cura_DE.pdf
+
+::'''Anmerkung: Bedenke, dass das Druckvolumen des Prusa i3 Hephestos 215x210x180 mm beträgt.'''
+
+
+::Sobald du eine .gcode-Datei hast, speichere sie auf eine SD-Karte und stecke diese in den SD-Kartenslot der LCD-Steuerung ein. Wähle im Hauptmenü "Print from SD" und wähle deine .gcode-Datei. Der Drucker fängt automatisch mit dem Druck an. Du kannst dir den Fortschritt des Drucks und die Extrusionstemperatur auf dem LCD ansehen. Sobald der Druck abgeschlossen ist, entferne die Glasplatte, indem du die Klammern entfernst. Wenn du die Platte auf einen festen Untergrund stellst, kannst du die gedruckten Teile durch festes Ziehen ablösen.
+
+::::'''Für einen besseren Halt der Druckteile empfehlen wir, dass du die Glasplatte mit Haarspray einsprühst!'''
+
+==Anhang==
+
+=== Firmware ===
+
+Folge den nachstehenden Schritten, um eine neue Firmware einzuspielen:
+
+1. Lade die Firmware herunter. Im RepRap-Wiki findest du hierzu eine Liste aller verfügbaren Firmwares:
+
+    Link: http://reprap.org/wiki/List_of_Firmware
+
+2. Hier sind einige der beliebtesten Firmwares und unsere Modifikation der Marlin-Firmware:
+  
+	Marlin: http://reprap.org/wiki/Marlin
+	Sprinter: http://reprap.org/wiki/Sprinter
+	Marlin Hephestos: [[File:Marlin Hephestos.zip]]
+
+3. Lade die Arduino-Software herunter und installiere sie:
+	
+	Link: http://www.arduino.cc/en/Main/Software
+
+4. Im Firmware-Ordner findest du eine .ino-Datei, welche du mit der Arduino-IDE öffnen musst.
+ 
+5. Wenn du sie öffnest, sollte in der IDE ein Reiter namens "configuration.h" erscheinen. Hier kannst du die Parameter deines Druckers einstellen.
+
+6. Wenn du die Konfiguration abgeschlossen hast, wähle unter Tools > Boards "Arduino Mega" aus und lade das Programm hoch, indem du den "Upload"-Knopf drückst.
+
+=== Kalibrierung der Motorsteuerungen ===
+
+::'''Benötigte Materialien:'''
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Teil
+! scope="col" | Name
+! scope="col" class="unsortable" | Anzahl
+
+|-align="center"
+| [[File:Motor Nema 17.png|200px|]]||Nema 17-Motor || 2
+|-align="center"
+| [[File:Final de carrera PCB.png|200px|]] || Endschalter || 1
+|-align="center"
+| [[File:Extrusor Witbox.png|200px|]] || Witbox-Extruder || 1
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|200px|]] || RAMPS 1.4 || 1
+|-align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|200px|]] || Stromversorgung mit 220 VAC - 12 VDC 100W || 1
+|-align="center"
+| [[File:Polimetro.png|200px|]] || Multimeter || 1
+|-align="center"
+| [[File:Destornillador trimmer.PNG|200px|]] || Keramik-Trimmer für Elektronik || 1
+|-align="center"
+| [[File:Clemas.png|200px|]] || Lüsterklemmen || 1
+|-align="center"
+| [[File:Cable USB tipo B 1,8 metros.png|200px|]] || USB-Kabel (Typ B), 1,8 m || 1
+|-align="center"
+| - || Computer mit Pronterface || 1
+|-
+|}
+
+Dieser Schritt muss mit allen Steuerungen wiederholt werden. Du benötigst zwei Motoren für die Kalibrierung der Z-Achsen-Steuerungen.
+
+
+::'''Stromstärke für die jeweiligen Steuerungen:'''
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Steuerung
+! scope="col" class="unsortable" | Stromstärke (mA)
+
+|-align="center"
+| X-Achse||250
+|-align="center"
+| Y-Achse ||250
+|-align="center"
+| Z-Achse ||450
+|-align="center"
+| Extruder ||680
+|-
+| Arduino mit RAMPS || ca. 74 (nicht regulierbar)
+|-
+|}
+
+<gallery widths=200>
+File:Drivers correspondencia.png
+</gallery>
+
+==== Verkabelung ====
+
+Aufgrund von Sicherheitsvorkehrungen in der Firmware ist es notwendig, einen Endschalter und den Thermistor anzuschließen.
+
+<gallery widths=200>
+File:Calibracion Drivers-Paso 1 A.png|Schritt A
+File:Calibracion Drivers-Paso 1 B.png|Schritt B
+</gallery>
+
+==== Vorbereiten des Multimeters ====
+
+Schließe das Multimeter in Reihe zwischen den Arduino und die Stromversorgung und stelle es in den Stromstärke-Messmodus.
+
+<gallery widths=200>
+File:Calibracion Drivers-Paso 2 A.png|Schritt A
+File:Calibracion Drivers-Paso 2 B.png|Schritt B
+</gallery>
+
+==== Multimeter-Justierung ====
+
+Verbinde den Arduino Mega mit deinem Computer. Der Stromverbrauch sollte etwa 74 mA betragen (dies kann je nach PCB schwanken). Öffne Pronterface, wähle den richtigen Port und verbinde dich mit dem Arduino.
+
+Bewege den Motor mithilfe der Pronterface-Oberfläche. Miss die Stromstärke und reguliere sie mithilfe des Keramik-Trimmers und Multimeters. Die Stromstärke sollte auf die Summe der zirkulierenden Stromstärke im PCB und Motor eingestellt werden. Z.B. sollte die Stromstärke für die X-Achse 74 ma + 250 mA = 324 mA betragen. 
+
+Zum Abschließen der Hot-End-Kalibrierung, heize dieses vor order sende ein "M302"-Kommando.
+
+Der Arduino muss neugestartet werden, bevor die nächste Steuerung kalibriert wird.
+
+<gallery widths=200>
+File:Polimetro 1.png|Schritt A
+File:Pronterface.PNG|Schritt B
+File:Calibracion Drivers-Paso 1 B.png|Schritt C
+File:Polimetro 2.png|Schritt D
+</gallery>
+
+Pronterface-Downloadlink: http://reprap.org/wiki/Printrun

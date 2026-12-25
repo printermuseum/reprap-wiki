@@ -1,0 +1,27 @@
+{{RepRapNavigation in Japanese|name=Mendel}}
+
+'''以下のリンク先はまだ全て英語です。'''
+
+== 全般 ==
+* [[Builders/Config/Getting Started|RepRap を使い始めるには]]
+
+== 機械 ==
+* [[Mendel User Manual: Extruder|押し出し成形機(Extruder) Help]]
+* [[Mendel User Manual: Cartesian Bot|Cartesian Bot Help]]
+* [[Mendel User Manual: Electronics|Electronics Help]]
+
+==ソフトウェアとファームウェア==
+* [[Installing_RepRap_on_your_computer|RepRap ソフトウェアのインストール]]
+* [[Builders/Config_Methods|RepRap ソフトウェアの設定]]
+* [[Mendel User Manual: Firmware Software|ファームウェアについてのヘルプ]]
+* [[Mendel User Manual: Host Software|部品をプリント（作成）するには]]
+* [[User Manual: Host Software|ホストソフトウェア（PCにインストールするソフトウェア）のヘルプ]]
+
+=== ファイルと、ファイルフォーマット ===
+* [[Mendel User Manual: RepRapGCodes|RepRap Gコード]] - ホストコンピュータから、RepRap への通信に使う Gコードについての説明。
+* [[Java Software Preferences File|Javaソフトウェアの設定ファイル]]
+* [http://reprap.org/bin/view/Main/MultipleMaterialsFiles RFO ファイルフォーマット] - RepRapでのプリントで、複数のオブジェクトを保存・読み出しするフォーマット.
+
+
+
+[[Category:Mendel User Manual]]

@@ -1,0 +1,220 @@
+{{Vitamin
+|name = Mechanical Endstops
+|image = Reprap_limit_switch.jpg
+|description = A category of endstops commonly used in 3D printers.
+|wikipedia = [[Wikipedia:Miniature_snap-action_switch|Micro Switch]]
+}}
+<br/>
+
+
+== Overview ==
+
+The basic job of an [[Endstop|endstop]] is to detect when an axis has reached a minimum or maximum bound. 
+
+A [[Mechanical Endstop|mechanical endstop]] is the simplest type of [[endstop]]: a simple mechanical switch positioned to trigger when a RepRap's axis reaches the end/start of its motion.
+
+RepRap's Cartesian printers and many other 3D printers all move the printer head (axis) relative to a start position. The [[Endstop|endstop]] provides the firmware with an indication of where an origin point is located. The ''homing'' cycle of a printer uses the endstops to locate the origin of each axis.
+
+{{NOTE|icon=printer|A printer may have two endstops in the same axis to identify the other end. Most implementations only use one and the other is computed from the dimensions of the axis.}}
+
+Mechanical switches are less complicated to implement and cheaper than optical endstops because they do not require a circuit board and only use 2 wires for connecting the switch. Pull up and down resistors can be put close to the main board. You can use contact switches and contact-less (usually magnetically actuated) mechanical switches. Contact-less magnetic switches are called [[wikipedia:Reed_switch|reed switches]]. They are proximity switches that close (or switch over) if a magnet comes close enough (usually 1mm or less) and open if the magnet moves away. Reed switches are used as sensors in home alarm systems to detect open windows and doors.
+ 
+== Reasons to use a mechanical switch ==
+
+* Switches are the cheapest endstops in most cases.
+* No need for opto pcb.
+* Simple switches can be used on x and y axis.
+* You could even make your own contact switch from a few pieces of metal.
+* You get to solder stuff.
+
+== Limitations of mechanical switches ==
+
+* Switches have a limited number of on/off cycles. However, most purpose built micro-switches are rated for well over 1,000,000 cycles and will last years.  
+* [[#Switch mounting|Needs new way to mount switch]], which will depend on the switch type.
+* The repeatability of the switch is very important for the z axis, and not all switches will work.
+
+== Design of an endstop using a limit/micro switch ==
+
+The basic operation of these endstops is to set the logical state of a pin in the ATmega (or other controller board) to indicate when the bound was reached. 
+
+The most common design uses a [https://en.wikipedia.org/wiki/Miniature_snap-action_switch micro switch] (also known as lever switch), but the same design works with reed switches, other SPDT switches and is also very similar when using an opto-interrupter  (ex TCST2103).
+
+The lever switch is a single pole double throw ([https://en.wikipedia.org/wiki/Switch#Contact_terminology SPDT]) switch. The switch has a single  output pin called the '''common''' and labeled as {{PIN|C}}. When the lever is not pressed the {{PIN|C}} pin connects to the input pin named '''normally close''' usually labeled as {{PIN|NC}}. When the lever is pressed the {{PIN|C}} pin connects to the input pin named '''normally open''' usually labeled as {{PIN|NO}}.
+
+[[File:Reprap_endstops_schem_mech.png|800px]]
+
+
+The common pin on the switch is attached to an IO pin in the controller, this pin is called the {{SCODE|signal}}. The firmware can select from two types of logic states for this pin. The pin is either HIGH {{SCODE|type=vcc|5V}} to indicate that the endstop is triggered (this is called Normally Open) or the pin is LOW {{SCODE|type=gnd|0V}} when the endstop triggers (this is called Normally Closed).
+
+The Normally Closed logic is the one more commonly used and suggested as it provides an additional safety in case of failure.
+
+In the Normally Closed logic the {{SCODE|signal}} pin is kept HIGH {{SCODE|type=vcc|5V}} to indicate that everything is fine and lowered to LOW {{SCODE|type=gnd|0V}} when the lever is pressed by setting the common to the ground input in {{PIN|NO}}. The common is HIGH due to the [https://en.wikipedia.org/wiki/Pull-up pull-up resistor] connected to the COMMON on the endstop or the internal pull-up resistors in the Arduino. The printer firmware monitors the state of this pin to check if a bound was reached. This configuration is the default for the popular firmware Marlin.
+
+'''Diagram A, Simple Switch'''<br>
+The diagram ''A'' shows a simple design of a switch connected directly to the ''IO'' pin and the {{SCODE|type=gnd}}, this design uses the built-in pull-up resistors of the controller. Microcontrollers like the ATmega328P, ATmega2560 and other controller boards have integrated pull-up resistors on some of their inputs pins. Read more about built-in pull-up resistors in the Arduino [https://www.arduino.cc/en/Tutorial/Foundations/DigitalPins#.UyusMYXDIlp here].
+
+{{NOTE|icon=printer|In firmwares a setting is available to enable or disable built-in pull-ups, for example in Marlin you have the {{SCODE|ENDSTOPPULLUPS}} constant in [https://marlinfw.org/docs/configuration/configuration.html configuration.h], this option is enabled by default.}}
+
+'''Diagram B, Switch with Pull-up Resistor'''<br>
+In diagram ''B'' a pull-up resistor is added and the built-in resistors of the controller are turned off.
+
+{{NOTE|icon=printer|'''Marlin''': 1. Comment the constant {{SCODE|ENDSTOPPULLUPS}} in [https://marlinfw.org/docs/configuration/configuration.html configuration.h] to disable the built-in pull-up resistors.<br>2. Change the value of the constants {{SCODE|X_MIN_ENDSTOP_INVERTING}}, {{SCODE|Y_MIN_ENDSTOP_INVERTING}}, {{SCODE|Z_MIN_ENDSTOP_INVERTING}} to true.}}
+
+'''Diagram C, Switch with Led, Resistor-Capacitor and Pull-up Resistor'''<br>
+This design is commonly referred as a [https://archive.is/UwDFo#selection-569.30-569.42 MakerBot V1.2 Endstop] and used by most common pcb mounted endstops you find at online retailers.
+
+This design deals with electrical noise that may cause false triggers by adding a [https://en.wikipedia.org/wiki/RC_circuit resistor capacitor] circuit that acts as a [https://en.wikipedia.org/wiki/Low-pass_filter low-pass filter]. The RC circuit helps to reduce high frequencies.  
+
+Is also common to find a LED that turns on when the switch is pressed.
+
+{{NOTE|icon=printer|'''Marlin''': 1. Comment the constant {{SCODE|ENDSTOPPULLUPS}} in [https://marlinfw.org/docs/configuration/configuration.html configuration.h] to disable the built-in pull-up resistors.<br>2. Change the value of the constants {{SCODE|X_MIN_ENDSTOP_INVERTING}}, {{SCODE|Y_MIN_ENDSTOP_INVERTING}}, {{SCODE|Z_MIN_ENDSTOP_INVERTING}} to true.}}
+
+{{NOTE|icon=printer|Firmwares like [https://marlinfw.org/docs/hardware/endstops.html Marlin] implement mitigation strategies in the software to reduce the effect of electrical noise.}}
+
+== Wiring Considerations ==
+
+(Updated 31/MARCH/2021)<br>
+
+The following figures shows common endstop implementations we find today driven by the popularity of certain printers and availability of affordable clones.
+
+[[File:Reprap_sample_endstops_mech_circa_2020.png|800px]]
+
+{{NOTE|icon=warn|type=warning|Vendors use arbitrary pinout order. Always check the manufacture's documentation to determine the proper pinouts for an endstop.  Using a multimeter you can trace the pin from the micro switch to the connector. If your endstop has a led trace the anode side of the [https://en.wikipedia.org/wiki/Light-emitting_diode led] to find the {{SCODE|type=vcc|VCC}} pin, endstops with using the Makerbot design  this pin is connected to the {{PIN|NC}}. The Signal connection is always attached to the {{PIN|C}} (common) pin on the switch.}}
+
+{{NOTE|icon=warn|type=warning|Disable the pull-up resistors in your firmware when using an endstop that has a pull-up resistor like the ones using the Makerbot design.}}
+
+{{NOTE|icon=warn|type=warning|Some controller boards already have either a Pull-Up resistor circuit or an RC circuit (ie RAMPS 1.4.4, 1.7 and Duet). With these boards you have to use a simple endstop or check their documentation on how to use a Makerbot design with the board.}}
+
+{{NOTE|icon=printer|Motors are a common source of noise. Keep endstop wiring away from motors or use strategies like twisted cables or or used screened cables to reduce the noise.}}
+
+{{NOTE|icon=printer|Check the [[RAMPS_1.4|Ramps 1.4]] guide for details on wiring endstops.}}
+
+Use GCODE {{SCODE|type=gcode|M119}} to test you endstops ([[G-code#M119:_Get_Endstop_Status|See more info on M119...]]). 
+
+=== Marlin ===
+
+The constant {{SCODE|ENDSTOPPULLUPS}} tells Marlin to set the pin mode to [https://www.arduino.cc/en/Tutorial/Foundations/DigitalPins#.UyusMYXDIlp INPUT_PULLUP].
+
+When using a Makerbot endstop comment the constant {{SCODE|ENDSTOPPULLUPS}} in [https://marlinfw.org/docs/configuration/configuration.html configuration.h] to disable the built-in pull-up resistors.
+
+To determine if a switch is open or pressed the firmware will check the state of {{PIN|SIGNAL}}	pin (Arduino pins 3, 14, 18 for RAMPS 1.4 boards) against the opposite value of the constants {{SCODE|X_MIN_ENDSTOP_INVERTING}}, {{SCODE|Y_MIN_ENDSTOP_INVERTING}}, {{SCODE|Z_MIN_ENDSTOP_INVERTING}}. The pseudo code for this logic in Marlin is:
+
+{{PRE|title=Switch Logic|1=IS_PRESSED = READ(X_MIN_PIN) != X_MIN_ENDSTOP_INVERTING}}
+
+For example in a Normally Closed circuit the {{PIN|SIGNAL}} is HIGH when open and LOW when pressed, thus to get the expected result the value of the constant {{SCODE|X_MIN_ENDSTOP_INVERTING}} must be set to {{SCODE|true}}.
+
+When using a Makerbot endstop or an endstop with pull-up resistors change the value of the constants {{SCODE|X_MIN_ENDSTOP_INVERTING}}, {{SCODE|Y_MIN_ENDSTOP_INVERTING}}, {{SCODE|Z_MIN_ENDSTOP_INVERTING}} to true.
+
+== Firmware Support ==
+
+Following is a list of links to information on endstop configuration for some firmware alternatives.
+
+{| class="wikitable"
+|-
+! Firmware
+|-
+| [https://marlinfw.org/docs/hardware/endstops.html Marlin] 
+|- 
+| [http://smoothieware.org/endstops Smoothieware]
+|-
+| [https://duet3d.dozuki.com/Wiki/ConfiguringRepRapFirmwareCartesianPrinter#Section_Movement_section RepRap Firmware]
+|-
+| [https://reprap.org/wiki/Teacup_Firmware#Endstop_Handling Teacup]
+|-
+| [https://www.klipper3d.org/Config_Reference.html Klipper]
+|-
+| [https://www.repetier.com/documentation/repetier-firmware/rf-installation/ Repetier]
+|- 
+| [https://replicape.github.io/gettingstarted/configuration.html Redeem (Replicape daemon)]
+|}
+
+== Design schematics ==
+
+[[File:reprap_endstops_designs_mech.png|700px]]
+
+
+ Eagle 5.10.0 light schematic: [[File:Mechanical_endstop_wiring_schematic.sch]]
+
+==Switch mounting==
+
+You need a way to mount the switch on the printer. Feel free to share your solutions and designs here. Modular design encouraged to fit different switches.
+
+===[[Mendel]]===
+
+====[[Mendel_X-axis|X axis]]====
+The endstop holder from Prusa Mendel works fine. Take care to solder the wires pointing up, to place the holder as far out as possible, and this maximize the build space.
+
+[[File:Mechanical_endstop_mendel_x_axis.jpg|200px|The way the wires are soldered here takes up a bit of space]]
+
+====[[Mendel_Y-axis|Y axis]]====
+...
+
+====[[Mendel_Z-axis|Z axis]]====
+Needs to sit very securely, but still be easy adjustable in small increments. The endstop holder from Prusa Mendel works fine.  To simplify design, I suggest a very solid mount even if it is very hard to adjust.   It is often easier to set the location of the endstop in firmware than it is to try and move the actual switch around .01 mm at a time!
+
+[[File:Mechanical_endstop_mendel_z_axis.jpg|200px|Would probably be a good idea to attach the switch in two places]]
+
+
+== How to wire a mechanical switch to replace an [[Gen7 Endstop 1.3.1 | optical endstop]]? == 
+
+{{NOTE|Old content for the replacement of [[Gen7 Endstop 1.3.1|optical endstop]] switches used in the [[Generation_3_Electronics/Tech_Zone_Remix]] designs.}}
+
+===Opto Endstop v1.0, v2.1 and Tech Zone Remix===
+
+How to replace [[Opto Endstop v1.0]], [[OptoEndstop_2_1|Opto Endstop v2.1]] and [[Generation_3_Electronics/Tech_Zone_Remix#Opto_Endstop:|Tech Zone Remix Endstop]] which share the same basic design.
+
+Note the [[Generation_3_Electronics/Tech_Zone_Remix#Opto_Endstop:|Tech Zone Remix Endstops]] are working the opposite way (normally closed) as the insctructions below, so you need to change either your firmware or the wiring of the switch to compensate.
+
+====Interface====
+Copied from [[Opto Endstop v1.0#Interface]]
+
+{| border="1"
+|-
+| '''Pin''' || '''Function''' 
+|-
+| +5 || This is the pin to supply +5 volts on. 
+|-
+| S || This is the signal pin.  It will output high (+5) if it is triggered, or low (0v) if it is clear 
+|-
+| G || This is the ground pin. 
+
+|}
+
+====Switch requirements====
+
+You want a normally closed (NC) switch.
+Meaning you need a switch which connects two poles when ''not'' triggered.
+(A single pole double throw (SPDT) switch will work, if you wire up to the NC side of the switch -- ignore the NO pin).
+[http://en.wikipedia.org/wiki/Switch#Contact_terminology Read more at wikipedia.]
+
+"what happens if it's unplugged or my pet rabbit chews through the cable?"
+Design it such that when it's unplugged, it registers as "at the end" rather than "keep going".
+[http://forums.reprap.org/read.php?13,64189,64297#msg-64297]
+
+For the z axis, high resolution (aka short trigger distance) and high repeatability is needed.
+
+The x and y axis resolution is not that important, unless you home the machine during a print. But you are of course encouraged to use a high quality switch if you can, as it certainly won't hurt.
+
+====Switch wiring====
+[[File:Mechanical_endstop_wiring.png]]
+
+ Eagle 5.10.0 light schematic: [[File:Mechanical_endstop_wiring_schematic.sch]]
+
+When the switch is off (like in the schematic above), it connects signal to ground. When the switch is triggered, the ground connection is cut and the signal is connected to 5v through the [http://en.wikipedia.org/wiki/Pull-up_resistor pull up resistor].
+
+Make sure you keep the wires away from the motor leads and / or used screened cable as it is easy to pick up enough noise to get false triggering. [http://forums.reprap.org/read.php?13,64189,64731#msg-64731]
+
+Note: if you use [[Teacup_Firmware | Teacup]] or [[Sprinter | Sprinter]] firmware, then resistor R1 and the connection to 5V are obsolete. The Arduino ATmega has internal pullup resistors which can be turned on in the firmware using the USE_INTERNAL_PULLUPS flag in config.h for Teacup firmware or ENDSTOPPULLUPS in configuration.h for Sprinter and Marlin firmware. Using the internal pullup resistors eliminates the need for external resistors, which simplifies the wiring. If internal pullup resistors are used the switch can simply be connected to the signal and ground pins. Reportedly sometimes the internal pullup resistors have a large tolerance which can in rare cases cause issues. If you are having problems first double check that your wiring is correct and confirm that your firmware is configured correctly before deciding you may have bad internal pullup resistors.
+
+====Optional LED====
+If you want an indicator, you can hook up a LED (and a matching resistor).
+
+==External links==
+* [https://marlinfw.org/docs/hardware/endstops.html Documentation on endstops from the Marlin Firmware]
+* [https://archive.is/UwDFo#selection-569.30-569.42 Archived Makerbot Wiki Page on Endstop design]
+* [http://www.thingiverse.com/thing:762 Mechanical Endstop v1.0]
+* [http://forums.reprap.org/read.php?13,64189 Forum discussion]
+* [http://www.meder.com/sensor-for-screw-mounting5.html Reed-Sensors]
+
+
+[[Category:Electronics]]

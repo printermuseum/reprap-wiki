@@ -1,0 +1,81 @@
+{{Development
+<!--Header-->
+|name = SRJ Opensource 3d printer
+|status = Working
+<!--Image-->
+|image = SRJ-I.jpg
+<!--General-->
+|description = An Opensource FDM 3d printer. 
+|reprap = Reprap
+
+|license = [[GPL]]
+|author = Eric HA
+|
+|categories = [[:Category:SRJ-I|SRJ-I]]
+}}
+
+
+=Introduction=
+
+The SRJ-I is an affordable, accurate, stable RepRap 3d printer.
+
+All of it's parts are metal, so it's structrue is very strong.
+
+=Overview=
+
+* A rigid anodized aluminium profile frame that withstands all kind of transportations.
+* All electronics are integrated, power supply, electronics, and the LCD display are taking as small place as necessary .
+* Wiring is premade, you won't need to solder, there are just plugs and screw terminals. Most wires are protected in a sleeve.
+* The heatbed is fixed with three thumbwheels, leveling is done within less than a minute.prominent.
+* The Borosilicate glass make your printing platform flat enough, so it improves the printing quality 
+* We added a full metal extruder that can print everything that can be melted up to 300°C. Flexible materials too, and no melted filament leak.
+* Improved temperature control takes care of stable temperatures from 0 to 300°C.
+==Features==
+*Print Technology:Fused Deposition Modeling.
+*Build volume:245*160*210mm.
+*Layer Resolution:0.1mm.
+*Filament Diameter:1.75mm.
+*Nozzle Diameter:0.4mm.
+*Heated Bed:24V/100W(resistor:4.5~5.5Ω)
+*Build Surface:Borosilicate glass.
+*Stepper Motors:1.8° step angle with 1/16 micro-stepping.
+*Power supply:DC 24V/360W.
+*Product Weight:15KG.
+*Product Dimensions:44L * 35W * 46H cm.
+=Pictures=
+
+<gallery>
+Image:SRJ-1.jpg|SRJ-1
+Image:SRJ-2.jpg|SRJ-2
+Image:SRJ-3.jpg|SRJ-3
+Image:SRJ-4.jpg|SRJ-4
+Image:3Z5A6191.JPG|SRJ-5
+Image:3Z5A6192.JPG|SRJ-6
+Image:3Z5A6193.JPG|SRJ-7
+Image:extruder parts.JPG|SRJ-8
+</gallery>
+==MODELS==
+<gallery>
+Image:3Z5A6194.JPG|SRJ-M1
+Image:3Z5A6199.JPG|SRJ-M2
+Image:3Z5A6202.JPG|SRJ-M3
+Image:3Z5A6212.JPG|SRJ-M4
+Image:3Z5A6213.JPG|SRJ-M5
+Image:3Z5A6215.JPG|SRJ-M6
+Image:3Z5A6216.JPG|SRJ-M7
+</gallery>
+
+=Electronics=
+<gallery>
+Image:Mainboard v2.1.JPG|Mainboard-1
+Image:LCD.jpg|Mainboard-2
+
+</gallery>
+
+=Video=
+[https://youtu.be/SZhfg0YoMZo]
+
+=Relevant Forum Threads=
+
+
+=Related Wiki Pages=

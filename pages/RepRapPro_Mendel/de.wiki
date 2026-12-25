@@ -1,0 +1,151 @@
+{{Languages|RepRapPro_Mendel}}
+
+{{RepRapPro_Mendel_Contents/de}}
+
+=Einleitung=
+[[Image:reprappro-Mendel.jpg|thumb|500px|right|RepRapPro Mendel ausgestattet mit [[Melzi|Melzi Elektronik]]]]
+
+Auf diesen Seiten finden Sie die Anleitung zum Aufbau und Betrieb der [http://reprappro.com/ RepRapPro Ltd] Version des RepRap Mendel.
+
+Wie alle RepRap Maschinen, ist auch dieser [http://reprappro.com/Mendel RepRapPro Mendel] open Source. Er ist lizensiert unter der GPL. Alle
+für den Aufbau notwendigen CAD Dateien sowie Programme sind verfügbar unter [https://github.com/reprappro RepRapPro Ltd Github] sowie
+[http://www.thingiverse.com/thing:20968  hier im Thingiverse].
+
+Wenn Sie die Kunststoffteile für den RepRapPro Mendel selbst ausdrucken möchten, [[How_to_Print_RepRapPro_Mendel|finden Sie Informationen auf dieser Wiki Seite]].
+
+RepRapPro Mendel basiert teilweise auf dem [[Prusa Mendel]] mit vielen Modifikationen und Ergänzungen. Er wurde von Grund auf für die Unterstützung mehrerer Extruder konzipiert um die Möglichkeit zu bieten, Einzelteile mehrfarbig oder aus verschiedenen Materialien zu drucken.
+
+=Allgemeine Hinweise=
+
+Sorgen Sie für ausreichenden und einen sauberen Arbeitsplatz. Staub und Schmutz sind schlechte Begleiter für einen 3D Drucker.
+Alle gedruckten Kunststoffteile wurden auf verschiedenen 3D Druckern der RepRap Gemeinschaft hergestellt. Obwohl diese fein kalibriert und eingestellt wurden, ist es notwendig, die gedruckten Teile an einigen Stellen (z.B. Bohrungen) nachzubearbeiten. Dies gilt insbesondere für die Gleitlager der Z Achse. Es gibt ein (englischsprachiges) [http://vimeo.com/14492980 Video auf Vimeo], welches diesen Vorgang beschreibt.
+
+Bevor Sie anfangen Ihren RepRapPro Mendel aufzubauen, stellen Sie bitte sicher, daß alle Komponenten im Bausatz enthalten sind. Dem Bausatz liegt eine Teileliste bei, anhand derer Sie dies kontrollieren können. Sollten Teile fehlen, so kontaktieren Sie uns bitte (auf englisch) per Mail unter 
+[[File:reprappro-em.png|150px]].
+
+Wir verstehen, daß es Menschen gibt, die eigene Änderungen und Erweiterungen vornehmen wollen. Dies ist sogar Sinn und Zweck einer open Source Entwicklung. Bitte beachten Sie jedoch, daß der RepRapPro Mendel daraufhin optimiert wurde, einen möglichst großen Druckbereich bei gleichzeitig minimalen Abmessungen zu bieten. Dadurch entstehen z.T sehr geringe Abstände zwischen einigen Komponenten. So bedenken Sie eigene Anpassungen und Änderungen sehr sorgfältig bevor Sie versuchen diese in die Tat umzusetzen.
+Wenn Sie jedoch erfolgreich eigene Ergänzungen und Verbesserungen erstellt haben, dann teilen Sie das uns und der RepRap Gemeinschaft bitte mit, damit wir diese auch in zukünftige Bausätze einfließen lassen können und andere Besitzer diese Ergänzungen an ihren Maschinen nachvollziehen können.
+
+BEVOR SIE DAMIT BEGINNEN, IHREN RepRapPro Mendel AUFZUBAUEN, STELLEN SIE BITTE SICHER, DASS SIE DIESE AUFBAUANLEITUNG VOLLSTÄNDIG GELESEN UND VOR ALLEM AUCH VESTANDEN HABEN! 
+
+Der RepRapPro Mendel ist eine robuste RepRap Maschine wenn sie erst einmal aufgebaut wurde. Während des Aufbaus ist jedoch allergrößte Sorgfalt notwendig. Im Zweifel ist Kraft das falsche Mittel der Wahl.
+
+Wenn Sie auf den Bildern nicht genau erkennen können, was los ist, dann klicken Sie das entsprechende Bild bitte an um eine hochauflösende Version davon zu sehen.
+
+Inhaltsverzeichnis
+
+# [[RepRapPro Mendel frame assembly/de|Rahmenmontage]]
+# [[RepRapPro Mendel y axis assembly/de|Montage der Y Achse]] 
+# [[RepRapPro Mendel x axis assembly/de|Montage der X Achse]] 
+# [[RepRapPro Mendel z axis assembly/de|Montage der Z Achse]] 
+# [[RepRapPro Mendel heatbed assembly/de|Heizbett Montage]]
+# [[RepRapPro Mendel extruder drive assembly/de|Extruder Schlitten Montage]]
+# [[RepRapPro Mendel hot end assembly/de|Hot end Montage]]
+# [[RepRapPro Mendel power supply/de|Stromversorgung]]
+# [[RepRapPro Mendel wiring/de|Verkabelung]]
+# [[RepRapPro Mendel commissioning/de|Inbetriebnahme]]
+# [[RepRapPro_Mendel_printing/de|Drucken]]
+# [[RepRapPro Mendel maintenance/de|Pflege]]
+# [[RepRapPro Mendel troubleshooting/de|Fehlersuche]]
+# [[RepRapPro_Mendel_improvements/de|Erweiterungen]]
+
+=Hilfe erhalten=
+
+Wenn Sie bei der Montage, Inbetriebnahme oder Verwendung Ihres RepRapPro Mendel 3D Druckers Hilfe benötigen, können Sie die folgenden IRC Channels verwenden:
+
+* [http://www.emakershop.com/forum?vasthtmlaction=vforum&g=1.0 Unser Forum].  Dies wird geteilt mit dem eMaker und RepRapPro Huxley Forum, da diese Maschinen sehr ähnlich sind.
+
+* [http://irc.netsplit.de/channels/?net=freenode&chat=emaker RepRapPro/eMaker channel bei freenode irc]
+
+* [[File:reprappro-gm.png]]
+
+=Archivierte Dokumente älterer Versionen=
+
+* [http://www.britishideas.com/2012/07/10/reprappro-mendel-instructions-for-july-2012/ July 2012 Version in PDF format]
+
+=Werkzeugliste=
+
+==Mechanik==
+
+[[File:reprappro-huxley-mechanical.jpg|500px|right]]
+
+Werkzeuge, welche für die mechanische Montage des RepRapPro Mendel 3D Druckers benötigt werden:
+
+*Bohrer in den Größen 2mm, 3mm, 4mm, 5mm, 6mm, 8mm, 10mm
+
+*Präzisions Schraubendreher Satz
+
+*Ein Satz Inbusschlüssel inklusive:
+** M3 Größe
+
+*13mm Gabelschlüssel (M8 Mutter)
+
+*10mm Gabelschlüssel (M6 Mutter)
+
+*5.5mm Gabelschlüssel (M3 Mutter)
+
+*5mm Gabekschlüssel (M2.5 Mutter)
+
+*15cm verstellbarer Gabelschlüssel
+
+*Feile
+
+*Halbrunde Nadel- / Schlüsselfeile
+
+*Balsamesser
+
+*kleine Pinzetten
+
+*300mm Lineal
+
+*Messchieber
+
+*Winkel
+
+*Flachzange
+
+*Zange
+
+*Schraubstock
+
+*Seitenschneider
+
+*Für die Hot End Montage benötigen Sie etwas Teflonband und eine Lötlampe
+
+<br clear="all">
+
+==Elektrik==
+
+[[File:reprappro-huxley-electrical.jpg|500px|right]]
+
+Werkzeuge, welche für elektrische Montake des RepRapPro 3D Druckers benötigt werden.
+
+*Digital Multimeter
+
+*Lötkolben mit feiner Lötspitze
+
+*Präzisions Schraubendreher
+
+*Lötzinn mit Flussmittel
+
+*Fön oder andere Hitzequelle zum erhitzen von Schrumpfschlauch
+
+*Abisolierzange und Seitenschneider
+
+*Krimpzange
+
+*Molex Krimpzange (wie z.B. die 63811-1000)
+
+*Schere
+
+
+<br clear="all">
+
+=nächster Schritt=
+
+[[RepRapPro Mendel frame assembly/de|Montage des Rahmens]]
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Mendel/de]]
+[[Category:Mendel_Development]]

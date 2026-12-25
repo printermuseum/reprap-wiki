@@ -1,0 +1,140 @@
+<big><u> LINGUA / LANGUAGE </u></big>
+
+{{Prusa i3d Language}}
+
+{{Prusa i3d sumario_PT}}
+{{Note|Esta página está em desenvolvimento... Porque o nome mk2b poderia confundir com a MK2 alterei para o nome para [[Prusa i3d]]}}
+
+===Extrusor===
+
+====Preparar o carro====
+
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]]|| Eixo X carro A || 1
+|-align="center"
+| [[File:Eje x Carro B.png|100px|]]|| Eixo X carro B || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| M3x20 Parafuso - DIN-912 Classe 8.8 Preto  || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 Porca - DIN 934 Classe 8 Preta  || 1
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Extrusor-Paso 1 A.png|Passo A
+File:Extrusor-Paso 1 B.png|Passo B
+</gallery>
+
+
+====Montar o carro no Eixo X====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Extrusor-Paso 1 B.png|100px|]]|| Conjunto do passo anterior || 1
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|100px|]]|| Impressora com Eixos XYZ || 1
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Extrusor-Paso 2 A.png|Passo A
+File:Paso 2 B extrusor.png|Passo B
+File:Extrusor-Paso 2 B.png|Passo C
+File:Extrusor-Paso 2 C.png|Passo D
+</gallery>
+
+====Segurar o carro com uma abraçadeira====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Extrusor-Paso 2 B.png|100px|]]|| Conjunto do passo anteior || 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Abraçadeira preta 100x2.5mm || 1
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Extrusor-Paso 3 A.png|Passo A
+File:Extrusor-Paso 3 B.png|Passo B
+File:Extrusor-Paso 3 C.png|Passo C
+File:Extrusor-Paso 3 D.png|Passo D
+</gallery>
+
+::<gallery>
+File:Extrusor-Paso 3 E.png|Passo E
+</gallery>
+
+====Colocar a correia do Eixo X====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]]|| Correia GT2 6mmx1m || 1
+|-align="center"
+| [[File:Extrusor-Paso 3 E.png|100px|]]|| Conjunto do passo anterior || 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Abraçadeira preta 100x2.5mm || 4
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Extrusor-Paso 4 A.PNG|Passo A
+File:Extrusor-Paso 4 B.png|Passo B
+File:Extrusor-Paso 4 C.png|Passo C
+</gallery>
+
+::<gallery>
+File:Extrusor-Paso 4 D.png|Passo D
+File:Extrusor-Paso 4 E.png|Passo E
+File:Extrusor-Paso 4 F.PNG|Passo F
+</gallery>
+
+====Montar Extrusor OPTAR NO ÍNDICE:====
+
+Veja o Índice desta página para optar por extrusão direta ou bowden e o numero de extrusores que pretende:
+
+
+{{Prusa i3d sumario_PT}}
+
+== Fonte ==
+
+* Prusa i3 Hephestos VARIANT a partir de [[Prusa i3 Hephestos/pt|Prusa i3 Hephestos]]
+
+[[Category:Prusa i3 Derivate]]

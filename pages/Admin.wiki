@@ -1,0 +1,108 @@
+{{Languages|Admin}}
+{{Portal Header}}
+
+(Note: See [[Wiki Administration#Wiki Administrators]] - which is a different group than the Core Team - for an up-to-the-second list of RepRap wiki sysops, and also some tips on how you can help us build a more excellent wiki).
+
+
+We try to keep RepRap as open as possible - anyone can create a wiki page describing their design for an improved extruder, or their software for loading into the machine's microcontroller.  Anyone can edit such pages to extend and to improve them.  Such people are you (Hello!), and you are both an engineering creator of RepRap and (through such edits) one of its administrators.
+
+However, you can also see that publishing the superuser passwords for our servers would be taking openness a bit far.
+
+The Core Team are reprappers who have racked up a bit of seniority and who both engineer RepRap machines and sort out administrative problems.  Both these activities are equally important for the success of the project.
+
+== The Core Team - who we are ==
+
+{|class="sortable"
+! Team Member
+! Role
+! Location
+!class="unsortable"| Description
+
+{{Core Team Member|name=Adrian Bowyer|username=AdrianBowyer|image=adrian.jpg|role=Project founder|location=Bath, UK|
+description=This guy is the man. Founder and leader of the RepRap project. (AB: Ahem! One of the advantages of a wiki is that one can dive in an edit things created by one's colleagues when modesty demands; I am but a man...)}}
+
+{{Core Team Member|name=Vik Olliver|username=VikOlliver|image=Vikolliver.jpg|role=Software Dev|location=
+|description=is a longhair programmer/developer/artist with workshops in the Waitakere rainforest. He fights fires, programs [[PIC]] and PCs, raises kids and cats, welds, cuts, cooks and grows hydroponics for space research. He believes that specialisation is just for insects. He can be found at http://diamondage.co.nz}}
+
+
+{{Core Team Member|name=SimonMcAuliffe|image=simonmcauliffe.jpg|role=|location=|description=
+is a software developer from New Zealand who also dabbles with electronics.}}
+
+{{Core Team Member|name=ChrisPalmer|image=chris-palmer-lr.jpg|role=|location=|description=
+is a software developer and electronics designer in the North West of England by day. The rest of my life has been taken over by RepRap, details here http://hydraraptor.blogspot.com.}}
+
+{{Core Team Member|name=SebastienBailard|image=sbailard.jpg|role=|location=|description=
+is a professional student/amateur artist/ex physics grad 
+student located in the wilds of Canada, interested in making a fused filament fabrication reprap for 
+the inherent coolness, and with an eye to figurative and abstract sculpture.  
+Mostly the coolness.}}
+
+{{Core Team Member|name=JonathanMarsden|image=jonathan-portrait-20070604-cropped.jpg|role=|location=|description=
+is sorting out lots of the Java host software and C firmware for RepRap. }}
+
+{{Core Team Member|name=SteveDeGroof|image=stevedegroof.jpg|role=|location=|description=
+is a computer programmer in North Carolina. His interests include [[electronics]], writing, critical thinking, webcomics, chemistry, physics, photography, alternative energy, cooking and figuring out where all his spare time went...}}
+
+{{Core Team Member|name=Chris Meighan|image=chris-meighan.jpg|role=|location=|description=
+is an artist and programmer originally from Scotland but now living in
+Amsterdam, the Netherlands. His website is [http://www.chrismeighan.com/ here].
+}}
+
+{{Core Team Member|name=Philipp Tiefenbacher|image=philipp_tiefenbacher_2009.JPG|role=|location=|description=
+is juggling math studies, a part-time
+programmer job and teaching electronics to art students. What he
+claims to be a healthy obsession for blinking things is only surpassed
+with the passion for the RepRap project.
+Together with Marius he forms the [http://metalab.at/wiki/RepRap RepRap Team] at [http://metalab.at Metalab].}}
+
+{{Core Team Member|name=Marius Kintel|image=marius-kintel.jpg|role=|location=|description=
+is a Norwegian who moved to Austria to be closer to his better half.
+He's writing 3D visualization software by day and hacking all things blinking and moving at the [http://www.metalab.at Metalab] in Vienna by night.
+He forms the [http://metalab.at/wiki/RepRap Metalab RepRap team] together with Philipp.
+}}
+
+{{Core Team Member|name=Bruce Wattendorf|image=bruce-and-nicholas.jpg|role=|location=|description=
+have created the first working RepRap out of wood!!! They have also helped build the [[Pirated CupCake|Makerbot]]. Nick was the youngest kid to build a RepRap successfully. Bruce is currently building parts to make another machine. They have a google group which you can view here  http://groups.google.com/group/new-england-reprap and also now we have a google site http://sites.google.com/site/newenglandreprapgroup/}}
+
+{{Core Team Member|name=Nicholas Wattendorf|image=NicholasWattendorf.jpg|role=|location=|description=Nick still holds the title for being the RepRap kid and starting right from the beginning, with the help of his father we completed the first Darwin in the USA and 3rd in the world. Nick is planning on teaching Music Education, as well as technical education. He is also a very active Amateur Radio Operator as well as Team captain of the runner up to the world's FTC Robotic's team Renegade 154!}}
+
+{{Core Team Member|name=Rhys Jones|image=rhys.JPG|role=|location=|description=
+is a research student at Bath University.  He is working on printing with multiple different [[materials]] in RepRap for his PhD.}}
+
+{{Core Team Member|name=Rob Gilson|username=theOtherRob, D1plo1d|image=AUVSI_AUV_Competition_2008_-_Rob_Poolside.jpg|role=Wiki Admin|location=Toronto, Canada
+|description=Rob is a computer engineering undergrad at the University of Ottawa currently working in Toronto. With the help of [http://hacklab.to Hacklab.To] he has just finished building his first Reprap (a Mendel) and is an avid enthusiast of the interweb, [[Laser Cutter|lasers]] and any combination thereof.}}
+
+{{Core Team Member|name=Bogdan Kecman|username=bogdan.kecman|image=bogdan.kecman.jpg|role=|location=Belgrade, RS|description= is high availability systems consultant with background in both software and hardware spending all hard earned cash on building [[robots]]}}
+
+{{Core Team Member|name=Erik de Bruijn|username=ErikDeBruijn|image=ErikDeBruijn.jpg|role=|location=Netherlands|description=Erik Co-founded [http://www.ultimaker.com three] [http://www.budgetdedicated.com/RepRap IT] [http://www.lowvoice.nl/ companies]. He studied information management at the University of Tilburg and he is fully immersed in the RepRap project for years now. Erik has given talks throughout Europe and in New York and Boston on RepRap and the democratization of fabrication technology and the effects on innovation and wealth. [http://www.google.com/profiles/erikdebruijn1#about Full bio...] See also [http://blog.erikdebruijn.nl/categories/7-RepRap Erik's RepRap blog].}}. He's co-founder and co-designer of the Ultimaker, an open source, large build platform derivative of the RepRap project. For more info, see [[Ultimaker]]...
+
+{{Core Team Member|name=David/Buzz|username=Buzz|image=DavidBuzz.jpg|role=|location=Brisbane, Australia
+|description=David/Buzz is a software developer/programmer,retro-hacker, electronics enthusiast and open-source advocate, who loves making stuff go.  I collect power tools, skydive, scubadive, fly a [[gyrocopter]], hack [[electronics]] and [[software]], and whatever else takes my fancy.  I agree with Vic: specialising is for everyone else. }}
+
+{{Core Team Member|name=Wade Bortz|username=Wade|image=WadeBortz.jpg|role=|location=Vancouver, Canada
+|description=Wade is a maker/engineer, who has worked on inertial nav systems for shoes, hybrid locomotives, CTBTO nuke detection sites in the Pacific and Indian Oceans, and of course, a growing stack of RepRaps. }}
+
+{{Core Team Member|name=Josef Průša|username=Prusajr|image=JosefPrusa.jpg|role=|location=Czech Republic
+|description=Josef is a DJ. He's a webmaster at Nábytek. He's printed 20 sets of Mendel parts, and he's busy making Mendel [[Prusa Mendel|better]]. }}
+
+{{Core Team Member|name=Timothy Schmidt|username=timschmidt|image=Timothyschmidt.jpeg|role=|location=Michigan, USA
+|description=Tim is a co-maintainer of the [[RepSnapper_Manual:Introduction|RepSnapper]] reprap control software, [[Skeinosaur]] developer, and contributor to [[MCAD]] and [[Eiffel]]. }}
+
+{{Core Team Member|name=Neil Underwood|username=Spacexula|image=Underwood%2C_Neil.jpg|role=|location=North Carolina, USA|description=Neil maintains the Google Agregate feed for RepRap, runs RepRapLogPhase blog which does regular reviews of RepRap related products, created a video series describing how to build Sells and [[Prusa Mendel]], designed the [[Brutstruder]], the printable version of the Makergear planetary gear extruder, the printable [[Filament Spindle|Horizontal Filament Spool]], and has contributed to the design of the Prusa Mendel.  Neil is very active member of the [[Loaner Program]]. }}
+
+{{Core Team Member|name=Viktor Dirks|username=VDX|image=VDX-2.jpeg|role=|location=Germany
+|description=... the man for special solutions ... [[Laser_Cutter|Laser Cutter]], [[Paste_Dispenser|Paste Dispenser]]. }}
+
+{{Core Team Member|name=Markus "Traumflug" Hitter|username=Traumflug|image=Traumflug.jpeg|role=|location=Germany
+|description=Traumflug is a self-employed mechanical engineer by profession, a perfectionist and the developer of projects like [[Generation 7 Electronics]], [[Teacup Firmware]] and [[Visolate 3]]. For RepRap, he believes in replicatable and do-it-yourselfable solutions, not only because such solutions have to be simple. And simplicity is what matters to him. }}
+
+|} <!-- table end, don't delete -->
+
+==== Adding Admin Members ====
+
+This is a list of RepRap's Administrators. Please contact Adrian Bowyer for information on getting involved on the core team. Core team member should be added using the following:
+<pre>
+{{Core Team Member|name=|username=|image=|role=|location=
+|description=}}
+</pre>
+[[Category:People]]

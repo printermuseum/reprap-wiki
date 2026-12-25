@@ -1,0 +1,181 @@
+
+=='''Where to Buy, v2'''==
+
+User: jobo, is developing a modified Snappy, the [[http://reprap.org/wiki/Joystick%26Pen Joystick&Pen]], to be controlled by joystick, and with a pen for drawing, for 350 euros. Christmas delivery planned. Suitable for age 3 to 103. Cheap, small motors. No hot end- a marker pen is used for scribbles and svg vector graphics can be converted to gcode. Custom modified [[SinapTec]] electronics will host a [[CHIP]] Pro controller, 1Ghz ARM processor with USB mouse/joystick/gamepad/usb drawing pad/... for control, and an onboard webserver to interact with PC, and your programs for vector graphics like inkscape, tuxpaint and tuxdraw etc. [[Open_source_hardware]] everywhere! Contact Jobo at [[http://reprap.org/mediawiki/index.php?title=User_talk:Jobo&action=edit&redlink=1 user talk]]
+or email at taosubmarines at mail.ru.
+
+==
+
+The links and information below may fall out of date.  The most up-to-date development information can be found at the project's GitHub site:
+* [https://github.com/revarbat/snappy-reprap/tree/master/STLs STL Files] can be downloaded from the project's GitHub repository.
+* A full [https://github.com/revarbat/snappy-reprap/wiki/BOM Bill of Materials (BOM)] is available at the project's Wiki.
+* [https://github.com/revarbat/snappy-reprap OpenSCAD Source Files] are available at the project's GitHub repository.
+* [https://github.com/revarbat/snappy-reprap/wiki/Assembly Assembly Instructions] are also available at the project's GitHub repository.
+
+----
+
+==Required Tools==
+You will need the following tools to assemble this printer.
+
+{|class="wikitable sortable"
+|-
+!Qty
+!Description
+|-
+|1||Multimeter for checking wiring.
+|-
+|1||Soldering iron.
+|-
+|1||Small rubber mallet to help convince some parts to join.
+|-
+|1||Mineral oil for lubrication.
+|-
+|1||Fine grit sandpaper to clean up the rails.
+|-
+|1||Optional cyanoacrylate glue. (super-glue)
+|}
+
+==Electronics==
+You'll need controller electronics to drive the Snappy.  Here's what I recommend.  Prices given are based on what I found on Amazon with a cursory search. All parts found had free shipping options. All costs are in US Dollars.
+
+{|class="wikitable sortable"
+|-
+!Qty
+!Description
+!Total Cost (US$)
+!Where Found
+|-
+|1||Power Supply, 120W. (300W w/ Heated Bed)||20||[http://amzn.com/B00PK0N14M Amazon.com]
+|-
+|1||Controller electronics. (RAMPS1.4+2560+Pololus)||45||[http://amzn.com/B00XY4H6YW Amazon.com]
+|-
+|3||Mechanical microswitch end-stops and wiring.||5||[http://amzn.com/B00T60QK40 Amazon.com]
+|-
+|5||NEMA17 Stepper Motors, 40mm length, 1m cable||65||[http://amzn.com/B00QEXSCE8 Amazon.com]
+|-
+|1||J-Head Extruder hot end w/heater, thermistor.||32||[http://amzn.com/B00KQGOJ6O Amazon.com]
+|-
+|2||40mm 12v 2-pin cooling fan, 10mm thick.||4||[http://amzn.com/B00GYUQP9K Amazon.com]
+|-
+|1m||Wire, dual conductor, 22 gauge, stranded||1||[http://amzn.com/B004WLCK6U Amazon.com]
+|-
+|1||Heated Build Platform. (optional)||9||[http://amzn.com/B00FR1CKVE Amazon.com]
+|}
+
+
+==Hardware==
+You'll need the following Hardware to build the cartesian frame:
+
+{|class="wikitable sortable"
+|-
+!Qty
+!Description
+!Total Cost (US$)
+!Where Found
+|-
+|2.4Kg||Plastic Filament.  (@ $30/Kg)||72||[http://www.matterhackers.com/store/3d-printer-filament/175mm-pla-filament-black-1-kg MatterHackers.com]
+|-
+|2||ACME threaded rod, 3/8"-8 x 12"||18||[http://www.mcmaster.com/#98935a706/ McMaster.com]
+|-
+|1||Extruder Drive Gear||4||[http://amzn.com/B00T3XLFXG Amazon.com]
+|-
+|1||686 bearing.||1||[http://amzn.com/B002BBGWNA Amazon.com]
+|-
+|1||Borosilicate glass build platform. (213x200mm)||22||[http://amzn.com/B00QQ5Q3BI Amazon.com]
+|-
+|4||Mini binder clips.||3||[http://amzn.com/B00006IBK2 Amazon.com]
+|}
+
+==Total Cost==
+Not counting shipping costs, time, and labor.
+* ~$292 without Heated Bed.
+* ~$310 with Heated Bed.
+
+==Printed Parts==
+All parts should be printable inside a 150mm x 135mm x 110mm build volume.
+The sled end-cap part, which is longer than 150mm, can be printed diagonally. 
+
+Recommended slicer settings:
+* 3 perimeters layers
+* 3 top and bottom layers
+* 0.3 or smaller layer height
+* 20% or better infill
+* grid/rectangular infill
+* No support necessary
+* No Raft or brim necessary
+
+You will need to print out the following parts:
+
+{|class="wikitable sortable"
+|-
+!Qty
+!Name
+!Download
+|-
+|1 || Slop Calibrator||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/slop_calibrator_parts.stl download]
+|-
+|2 || Rail X-Y Motor Segment||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_xy_motor_segment_parts.stl download]
+|-
+|1 || Drive Gears||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/drive_gear_parts.stl download]
+|-
+|4 || Motor Mount Plates||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/motor_mount_plate_parts.stl download]
+|-
+|10 || Rail Segment||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_segment_parts.stl download]
+|-
+|4 || X-Y Slider Sled||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/xy_sled_parts.stl download]
+|-
+|2 || X-Y Joiner||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/xy_joiner_parts.stl download]
+|-
+|2 || Sled Endcap||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_endcap_parts.stl download]
+|-
+|1 || Platform Supports||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/platform_support_parts.stl download]
+|-
+|2 || Rail Y Endcap||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_y_endcap_parts.stl download]
+|-
+|2 || Y-Z Bottom Joiner||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/yz_joiner_parts.stl download]
+|-
+|4 || Support Legs||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/support_leg_parts.stl download]
+|-
+|2 || Rail Z Motor Segment||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_z_motor_segment_parts.stl download]
+|-
+|2 || Lifter Rod Coupler||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/lifter_rod_coupler_parts.stl download]
+|-
+|2 || Lifter Lock Nut||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/lifter_lock_nut_parts.stl download]
+|-
+|2 || Z Slider Sled||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/z_sled_parts.stl download]
+|-
+|1 || J-Head Extruder Platform||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/jhead_platform_parts.stl download]
+|-
+|1 || Extruder Motor Clip||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_motor_clip_parts.stl download]
+|-
+|1 || Extruder Idler & Latch||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_idler_parts.stl download]
+|-
+|1 || Extruder Fan Shroud||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_shroud_parts.stl download]
+|-
+|1 || Extruder Fan Clip||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_clip_parts.stl download]
+|-
+|1 || Cooling Fan Shroud||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/cooling_fan_shroud_parts.stl download]
+|-
+|1 || Rail Z Endcap||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_z_endcap_parts.stl download]
+|-
+|1 || Spool Holder||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/spool_holder_parts.stl download]
+|-
+|2 || Cable Chain Links||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl download]
+|-
+|1 || Cable-Chain Mounts||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_mount_parts.stl download]
+|}
+
+And one of the following motherboard mounts, depending on which electronics you use:
+
+{|class="wikitable sortable"
+|-
+!Qty
+!Description
+!Download
+|-
+|1||RAMPS MotherBoard Mount||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/ramps_mount_parts.stl download]
+|-
+|1||RAMBo MotherBoard Mount||[https://github.com/revarbat/snappy-reprap/blob/master/STLs/rambo_mount_parts.stl download]
+|}
+
+So, overall, about 160+ hours of printing.

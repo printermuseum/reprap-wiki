@@ -1,0 +1,104 @@
+{{Languages|EI3_editing}}
+
+
+{{Development
+|name =HE3D-EI3
+|status = working
+|image = Ei3.jpg
+|description = Based on prusa i3.
+|license = [[GPL]]
+|author = he3d
+|reprap = XI3
+|categories = {{tag | Prusa i3 Derivate}}, {{tag | Cartesian-XZ-head}} 
+|cadModel = none
+}}
+
+== Assembly instructions ==
+# Assembling hotend carriage [[I3 01-A-9|01-A-9]] 
+# Mounting motor to hotend carriage [[I3 02-B-6-1|02-B-6-1]]  
+# Left Z-carriage [[I3 03-B-7|03-B-7]]
+# Right z-carriage  with motor [[I3 04-B-5|04-B-5]]
+# Bottom board with Y-carriage [[I3 05-B-4|05-B-4]]
+# Bottom crose frame [[I3 06-B-6-3 |06-B-6-3 ]]
+# Bottom frame and side frame [[I3 07-B-6-2|07-B-6-2]]
+# Mount a wheel to front of bottom frame [[I3 08-B-2|08-B-2]]
+# Mount the motor to bottom frame [[I3 09-B-3|09-B-3]]
+# Horizontal frame(X Axis) [[I3 10|10]]
+# Axle sleeve of z-axis [[I3 11-B-4-1|11-B-4-1]]
+# Top frame ,lead screw  of z-axis, z-motor [[I3 12-B-4-2|12-B-4-2]]
+# Extruder motor and clip [[I3 13-B-7-1|13-B-7-1]]
+# Mount (hotend , bottom board, x-belt, y-belt) to frame [[I3 14 |14 ]]
+# Control panel [[I3 15-A-6|15-A-6]]
+# Main board  heating bed , limited switch [[I3 16-A-10|16-A-10]]
+
+==Product Specifications==
+{| class="wikitable sortable" border="1"
+! scope="col" | Parameters
+! scope="col" | Description
+|-
+| Structure || Aluminum profiles(black)
+|-
+| Frame || Metal
+|-
+| Print Size(X Y Z) || 200×200×200mm/200*280*200mm
+|-
+| Layer Resolution || 100 Microns
+|-
+| Print Precision || 0.1-0.4mm
+|-
+| Print Head || Single/Dual/Triple
+|-
+| XY Axis Positioning Accuracy || 0.012mm
+|-
+| Z Axis Positioning Accuracy || 0.004mm
+|-
+| LCD Screen ||  YES
+|-
+| Nozzle Temperature || 210℃(MAX 260℃)
+|-
+| Power Supply || DC 12v/250W
+|-
+| Connection || SD Card or USB
+|-
+| OS || Windows XP,Windows Vista,Windows 7,MAC OX
+|-
+| Software || Repetier-Host,Cura,Slic3r
+|-
+| Material Type|| PLA,ABS,HIPS,Wood,PVA,Nylon,Flexiable PLA,Copper fill (metal)
+|-
+| Material Specifications || 1.75mm 
+|-
+| Exreuder || Full Metal The Newest Design
+|-
+| Nozzle Size ||  0.2 0.3 0.4 0.5mm 
+|-
+| Machine Size || 430×440×400mm
+|-
+|}
+
+
+
+==Help and Support==
+* You can download the firmware from here：[https://www.repetier.com/firmware/v091/]
+* More technical support: [https://www.facebook.com/groups/488033854735982/]
+* This printer have no any printed part, but if you want to print some parts by yourself,
+* please download the stl file from here:[http://www.thingiverse.com/thing:1778934/] [http://www.thingiverse.com/thing:1793304/][http://www.thingiverse.com/thing:1783145/][http://www.thingiverse.com/thing:1778783/]
+
+==Photos==
+<gallery>
+Image:E09.jpg  
+Image:E06.jpg 
+Image:E05.jpg
+Image:E04.jpg 
+Image:Dual-02.jpg  
+Image:Dual-03.jpg  
+Image:Tricolor -09.jpg 
+Image:Tricolor -03.jpg
+
+</gallery>
+
+
+==Videos==
+'''Unboxing Video - HE3D EI3 3D Printer:''' 
+1 - [https://www.youtube.com/watch?v=Nu__clyW1vs/HE3D EI3 3D Printer]
+{{#ev:youtube|Nu__clyW1vs|480x270|left}}

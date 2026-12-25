@@ -1,0 +1,69 @@
+{{Languages}}
+
+{{Prusa i3 Rework Summary_RU}}
+
+{{Development
+|name = Prusa i3 Rework
+|status = Working
+|image = PRUSA_i3_Front.jpg
+|description= Prusa Mendel Iteration 3 rework основанный на варианте EiNSTeiN.
+|license = [[GPL]]
+|author = eMotion-Tech
+|reprap = Prusa i3
+|categories = {{tag | Prusa i3 Derivate}}, {{tag | Cartesian-XZ-head}} 
+|cadModel = [https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked gitHub]
+}}The [[Prusa_i3|Prusa Mendel i3]] это третья версия открытого 3D принтера Prusa Mendel. Наша версия основана на алюминиевой раме, вырезанной с помощью водной резки или лазерной резки и резьбовых валов. Движение по осям реализовано на линейных подшипниках, ремнях и шкивах или резьбовых валах. А также моторах NEMA 17.
+
+Цель этого документа - обеспечить визуальное руководство и представление о том, как устроен и как произвести самостоятельную сборку 3D принтера Prusa Mendel i3.
+
+Дизайн и инструкция по сборке защищены GPL лицензией.
+
+== Инструкция по сборке ==
+
+[[Image:Visuel_Prusa_i3_Rework.png|right|thumb|400px|Внешний обзор Prusa i3 Rework.]]
+
+# [[Prusa i3 Rework Bill of materials/ru|Список материалов]]
+# [[Prusa i3 Rework Y axis assembly/ru|Сборка оси Y ]] 
+# [[Prusa i3 Rework X axis assembly/ru|Сборка оси X]]
+# [[Prusa i3 Rework Connecting X axis and Z axis/ru|Соединение осей X и Z]]
+# [[Prusa i3 Rework Motor assembly/ru|Установка шаговых двигателей]]
+# [[Prusa i3 Rework X and Y axis motions/ru|Установка ремней осей X и Y]]
+# [[Prusa i3 Rework Heated bed assemblyr/ru|Установка "горячего стола"]]
+# [[Prusa i3 Rework Extruder assembly/ru|Сборка экструдера]]
+# [[Prusa i3 Rework Electronics and wiring/ru|Подключение электроники]]
+# [[Prusa i3 Rework Firmware/ru|Загрузка прошивки]]
+
+== Родители принтера ==
+
+Дизайн принтера был вдохновлён предшествующими моделями:
+
+* Prusa Mendel i3 EiNSTeiN VARIANT на [http://reprap.org/wiki/Prusa_i3_Build_Manual#EiNSTeiN_VARIANT Reprap.org]
+* Модифицированный дизайн экструдера от ch1t0 на [http://www.thingiverse.com/thing:76660 Thingiverse]
+
+== Улучшения ==
+
+В дизайне привнесены некоторые улучшения по отношению к своим родителям.
+
+* Улучшение экструдера: поддержка Magma Hotend (от Trinity Lab).
+* Новый охлаждающий воздуховод для Magma Hotend.
+* Y направляющий шкив с системой натяжения.
+* X конечный направляющий с концевиком.
+* Улучшен X конечный направляющий с целью поддержки подшипника модели 624.
+* Y Мотор с концевиком.
+* Добавление Z концевика на месте.
+* Addition of a Dremel FlexShaft Attachment for 3 Axis CNC Milling. (необходим перевод)
+
+== Помощь и поддержка ==
+
+Вы можете написать нам на данных сайтах: [http://www.emotion-tech.com/ eMotion Tech] или [http://www.reprap-france.com/ Reprap-France.com]
+
+== Как получить? ==
+
+* печатаемые STL файлы частей доступны по следующим ссылкам [http://www.thingiverse.com/thing:119616 Thingiverse] и [https://github.com/eMotion-Tech/Prusai3_EINSTEIN_Reworked Github].
+* файлы DXF для лазерной и водной резки доступны по следующим ссылкам raw.githubusercontent.com/josefprusa/Prusa3-vanilla/master/src/alu-frame.dxf
+
+==Запчасти==
+* [http://www.220v.biz/3d Магазин запчастей для 3д принтеров]
+* [http://www.replikeo.com/ru/3d-printera/9-prusa-i3-3d-printer-full-kit-.html Наборы от $ 249]
+
+[[Category:Prusa i3 Rework| ]]

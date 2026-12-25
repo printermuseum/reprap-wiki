@@ -1,0 +1,31 @@
+{{Template:Mendel Documentation Header ES}}
+
+[[Image:motherboard.jpg|thumb|300px|Placa Base]]
+
+Estas páginas describen la electrónica estándar RepRap.  Quizás te interese comprobar la [[alternative electronics|alternative electronics(en inglés)]].
+
+Si compras la placa del circuito para Mendel impresa de [http://makerbot.com  MakerBot Industries] conseguirás las versiones previstas para las [http://store.makerbot.com/cupcake-cnc/cupcake-cnc-basic.html máquinas CupCake].  Se pueden usar tal y como están, pero haciéndoles unos pequeños retoques (tenazas, pinzas, un pequeño tornillo, y una soldadura de hierro es todo lo que necesitamos) puedes hacer que el cableado de Mendel quede mucho más cuidado.  Estos son los detalles de como hacer esto:
+
+* [[PCB adaptions for Mendel |PCB adaptions for Mendel are here (en inglés)]].
+
+Si consigues kits de placas o compras las PCBs peladas y luego consigues tus propios componentes para soldarlos, puedes construir las placas para Mendel desde el principio, por supuesto.  Aquí están las instrucciones para construir las placas tu mismo.  Un Mendel necesitará:
+
+* 1 [[Motherboard_1_2|Placa base de RepRap(en inglés)]] (''mendel/electronics/motherboard''),
+* 1 [[Mendel USB and power connector|conectores USB y de corriente(en inglés)]] (sin diseño Eagle - es solo una placa de prototipos),
+* 3 [[Stepper_Motor_Driver_2_3|Controladores de motores de RepRap(en inglés)]] (''mendel/electronics/stepper-motor-driver'', [http://store.makerbot.com/electronics/pcbs/stepper-motor-driver-v2-3-pcb.html comprar PCB online]),
+* 3 [[OptoEndstop_2_1| RepRap Opto Endstops(en inglés)]] (''mendel/electronics/opto-endstop'', [http://store.makerbot.com/electronics/pcbs/opto-endstop-v2-1.html comprar PCB online]), y
+* Tantos [[Extruder_Controller_2_2|controladores de extrusores RepRap(en inglés)]] como extrusores tengas (''mendel/electronics/extruder-controller'', [http://store.makerbot.com/electronics/pcbs/extruder-controller-v2-2-pcb.html comprar PCB online]).
+
+Las localizaciones en la descarga que has hecho para [[Instalando RepRap en tu computador|instalar RepRap en tu computador]], con los archivos del diseño [http://www.cadsoft.de Eagle] para esas placas de circuitos, está entre paréntesis después de los enlaces.
+
+Hay una página de [[Testing RepRap Electronics|Test de la electrónica de RepRap(en inglés)]] que contiene detalles de como verificar cada cada placa.
+
+<hr>
+
+Te puede interesar también ver la página experimental [[Pololu Electronics]].
+<hr>
+
+Regresa a [[Como construir RepRap Versión II "Mendel"]].
+
+[[Category:Electronics/es]]
+[[Category:How to make Mendel/es]]

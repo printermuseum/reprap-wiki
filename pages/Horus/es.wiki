@@ -1,0 +1,45 @@
+{{Languages|Horus}}
+
+{{RepRapNavigation|name=Horus}}
+
+{{Development
+<!--Header-->
+|name = Horus
+|status = working
+<!--Image-->
+|image = Horus.png
+<!--General-->
+|description = 
+|reprap = None
+|license = [[GPL]]
+|author = bq
+|categories = {{tag|3D Scanner}}
+|url = [https://github.com/bq/horus/ GitHub]
+}}
+
+==Horus Software Escáner 3D==
+
+[[File:Horus.png]]
+
+'''Horus''' es un programa libre de escaneo 3D. Ha sido desarrollado por bq y liberado a la comunidad bajo licencia GPLv2. Está escrito en Python.
+
+Esta aplicación ofrece una interfaz gráfica de usuario para conectar, controlar, ajustar, calibrar y escanear objetos con un escáner 3D libre. También contiene un visualizador en tiempo real de la nube de puntos en 3D.
+
+En relación con este proyecto, ha sido desarrollado desde cero [[Ciclop]], un kit completo de escáner 3D DIY.
+
+Contacto en '''[https://groups.google.com/forum/#!forum/ciclop-3d-scanner Google Group]'''
+
+
+'''GitHub'''
+
+* '''[http://www.github.com/bq/horus Fuentes]'''
+* '''[http://www.github.com/bq/horus/wiki Wiki]'''
+
+
+'''DIWO'''
+
+* '''[http://diwo.bq.com/presentacion-ciclop-horus/ Presentación]'''
+* '''[http://diwo.bq.com/ciclop-released/ Diseño 3D]'''
+* '''[http://diwo.bq.com/zum-scan-released/ Electrónica]'''
+* '''[http://diwo.bq.com/horus-fw-released/ Firmware]'''
+* '''[http://diwo.bq.com/horus-released/ Software]'''

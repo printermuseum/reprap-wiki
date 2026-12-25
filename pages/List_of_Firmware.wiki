@@ -1,0 +1,274 @@
+{{Languages|List of Firmware}}
+----
+
+This page is the authoritative list of ''active'' firmwares.  
+
+For a list of out-of-date firmwares, see [[List of Abandoned and Deprecated Firmware]]:
+
+== [[Klipper]] ==
+{{firmware|name=Klipper
+|author=KevinOConnor
+|status=Active as of September 2024
+|description=Firmware that runs all calculations on a host and has the MCU execute steps at specified times
+
+|features=
+* High precision stepper movement.
+* High step rates even on 8bit.
+* Kinematics algorithms, the G-code parsing, and more are in Python.
+* Multiple microcontrollers supported on single printer.
+* Configuration via single file, no need to flash MCU.
+* Host software can run on Raspberry Pi.
+* Supports Cartesian, [[Delta]], and [[CoreXY]]. Adding more only requires changes to Python code.
+
+|electronics=
+* ARM, AVR, and PRU (portable code to make adding more easier.)
+* Example configs for:
+** [[CRAMPS]]
+** [[EinsyRambo]]
+** [[Melzi]]
+** [[MiniRambo]]
+** [[Printrboard]]
+** [[RADDS]]
+** [[Rambo]]
+** [[Arduino_Mega_Pololu_Shield|RAMPS]]
+** [[Re-ARM]]
+** [[Replicape]]
+** [[RUMBA]]
+** [[Smoothieboard]]
+
+|download=
+Can download like this:
+ git clone https://github.com/KevinOConnor/klipper
+
+|documentation=
+Documentation on GitHub: https://github.com/KevinOConnor/klipper/blob/master/docs/Overview.md
+}}
+
+
+== [[Prusa Firmware]] ==
+{{firmware|name=Prusa Firmware
+|author=Prusa Research
+|description=Prusa Firmware is provided by Prusa Research for Prusa printers. It is a fork of [[Marlin Firmware|Marlin]] which has been highly tailored for Prusa FDM 3D printers.
+|status=Active as of September 2024
+
+|features=
+* Planner lookahead to maintain fast motion.
+* High stepping rate, ideally 20KHz or higher
+* Interrupt-based movement with real linear acceleration
+* Interrupt-based temperature protection
+* Pressure Advance extrusion
+* Endstops support
+* SD Card support with sub-folders and long filenames
+* 20x4 Character LCD support
+* LCD Menu with Encoder Wheel
+* Persistent storage (EEPROM) for configurable settings
+* Temperature oversampling
+* Dynamic Temperature setpointing aka "AutoTemp"
+* Heater power reporting for PID monitors
+
+|electronics=
+* [[EinsyRambo]]
+* [[MiniRambo]]
+
+|download=
+Can download like this: ?
+ 
+
+|documentation=
+?
+}}
+
+== [[Marlin]] ==
+{{firmware|name=Marlin
+|author=Erik van der Zalm: Active as of February 2014; Bernhard Kubicek: Active as of November 2011
+|description=Development on this firmware appears to be very active.  Forked from [[List of Firmware#Sprinter |Sprinter]] and [[List of Firmware#Grbl |Grbl]].
+|status=Active as of September 2024
+
+|features=
+* Multi-platform (AVR, SAM, LPC, STM32, ESP32, Teensy, BCM283x, BCM2711B0, etc.)
+* Configurable for a wide variety of machines
+* Interrupt-based temperature protection
+* Planner lookahead to maintain fast motion.
+* High stepping rate, ideally 20KHz or higher
+* Interrupt-based movement with real linear acceleration
+* Optimized S-curve acceleration
+* Junction Deviation for smooth direction changes
+* Linear Advance extrusion. (For more info see: [http://reprap.org/pipermail/reprap-dev/2011-May/003323.html this reprap-dev mailing list message].)
+* Endstops support, enhanced for interruptible pins
+* Endstop trigger reporting to the host software.
+* SD Card support with sub-folders and long filenames
+* Host interaction
+* LCDs / Controllers: Character, Graphical, and Serial (Ideally 20x4, but 16x4 and 20x2 are supported.)
+* LCD Menu with Encoder Wheel or Keypad for standalone SD card printing.
+* Persistent storage (EEPROM, Flash, SD) for configurable settings
+* Arc and Bezier Curve support in 3 planes
+* Temperature oversampling
+* Dynamic Temperature setpointing aka "AutoTemp"
+* Heater power reporting for PID monitors
+* [[CoreXY]] and [[Delta]] support.
+
+|electronics=
+* [[Arduino_Mega_Pololu_Shield|RAMPS]]
+* [[CRAMPS]]
+* [[EinsyRambo]]
+* [[Melzi]]
+* [[MiniRambo]]
+* [[Printrboard]]
+* [[RADDS]]
+* [[Rambo]]
+* [[RUMBA]]
+* [[Sanguinololu]] 
+* [[Latest_Ultimaker_Electronics_(Arduino_Mega_Based)|Ultimaker's Electronics version 1.0-1.5]]
+* [[Generation_6_Electronics]]
+* [[Generation 7 Electronics]]
+* [[Arduino Due Based Electronics|Duemilanove 328P]]
+* [[Melzi]] and [[Melzi v2.0]]
+* [[Azteeg X1]], [[Azteeg X3]], and [[Azteeg X3 Pro]]
+* [[Megatronics]] ([[Megatronics 1.0]], [[Megatronics 2.0]], and [[Megatronics 3.0]])
+* [[Smoothieboard]]
+* [[LPC1768]]
+* [[Re-ARM]]
+* [[LPC1769]]
+* [[DUE]]
+* [[SAMD51]]
+* [[STM32]]
+* [[ESP32]]
+* [[Teensy 3.1]]
+* [[Teensy 3.5]]
+* [[PandaPi]]
+
+|download=
+The latest release of Marlin can always be found at [http://marlinfw.org/meta/download/ marlinfw.org].
+
+All Marlin release and development branches are hosted on [https://github.com/MarlinFirmware/Marlin Github].
+
+|documentation=
+* The [http://marlinfw.org/ Marlin Firmware] website.
+* The RepRap Wiki [[Marlin|Marlin page]].
+}}
+
+[[Category:Firmware development| ]]
+[[Category:Firmware| ]]
+[[category:Reference| ]]
+
+== [[Repetier-Firmware]] ==
+{{firmware|name=Repetier
+|author=Repetier
+|description=forked from [[List of Firmware#Sprinter |Sprinter]].  
+|status= v1.0.3 (Active as February 2019, with v 2.x in development)
+
+|features=
+
+* RAMP acceleration support.
+* Path planning (look ahead) for higher print speeds. (since version 0.32, 2011/9/24)
+* Fast ooze prevention system. (since version 0.35, 2011/10/8)
+* Trajectory smoothing for smoother lines. (since version 0.32, 2011/9/24)
+* Nozzle pressure control for improved print quality with RAMPS. (since version 0.32, 2011/9/24)
+* Fast - 16000 Hz and more stepper frequency is possible with a 16 MHz AVR. (since version 0.32, 2011/9/24)
+* Multiple extruder supported (experimental).
+* Standard ASCII and improved binary (Repetier protocol) communication.
+* Autodetect the command protocol, so it will work with any host software.
+* Continuous monitoring of one temperature.
+* Important parameters are stored in EEPROM and can easily modified without recompilation of the firmware.
+* Stepper control is handled in an interrupt routine, leaving time for filling caches for next move.
+* PID control for extruder temperature.
+* Interrupt based sending buffer (Arduino library normally waits for the recipient to receive written data)
+* Small RAM memory print, resulting in large caches.
+* Supports SD-cards.
+* mm and inches can be used for G0/G1
+* Works with Skeinforge 41, all unknown commands are ignored.
+* Dry run : Execute your GCode without using the extruder. This way you can test for non-extruder related failures without actually printing.
+* User defined and generic thermistor table( just set r0,t0,beta,r1,r2) in config (since version 0.31).
+* LCD support
+
+|electronics=
+* [[RAMPS]] 
+* [http://doku.radds.org RADDS]
+* [[Sanguinololu]] 
+* [[Generation_6_Electronics]]
+* [[Generation_7_Electronics]]
+* [[SMART RAMPS]]
+* [[Melzi]]
+* [[Printrboard]]
+
+|download=
+[https://github.com/repetier/Repetier-Firmware github code]
+
+|documentation=
+[https://github.com/repetier/Repetier-Firmware/wiki github wiki]
+}}
+
+== [[RepRap Firmware]] ==
+{{firmware|name=RepRap Firmware
+|author=DC42 and Chrishamm(active) Adrian Bowyer (initial)
+|status=DC42 and Chrishamm forks active as of September 2024
+|description=RepRapFirmware is intended to be a fully object-oriented highly modular control program for a wide variety of machine kinematics
+
+|electronics=
+* [[Duet]]
+* [http://doku.radds.org RADDS] (Arduino Due)
+* [[SMART RAMPS]] (Arduino Due)
+* [[Alligator Board]]
+
+|features=
+* [[Duet Web Control | Web server]]
+* G-Code used for all configuration
+
+|download=
+*[https://github.com/reprappro/RepRapFirmware github] (old version)
+*[https://github.com/dc42/RepRapFirmware/tree/dev Dc42 github]
+
+|documentation=
+*[[:Category:RepRap Firmware | RepRap wiki]]
+*[https://www.duet3d.com/wiki Duet3d wiki]
+*[https://github.com/reprappro/RepRapFirmware github]
+*[https://configurator.reprapfirmware.org Web based firmware configuration tool]
+
+}}
+
+== Smoothie ==
+{{firmware|name=Smoothie
+|author=Jim Morris, Arthur Wolf, Mark Cooper, Triffid Hunter, and an army of others
+|status=Active as of September 2024
+|description=Firmware for 32-bit ARM NXP LPC1768 Cortex-M3 boards (includes a port of [[Grbl]])
+
+|features=
+* Ethernet
+* USB composite
+* Easy configuration without compilation
+* Digital current control
+* Fast an "near-perfect" step generation and acceleration
+* Support for laser and CNC milling also
+* Extremely complete documentation
+* Large and active community
+* Stepper extruder
+* Extruder speed control
+* Movement speed control
+* Heated build platforms
+* SD card support
+
+|electronics=
+* [[SmoothieBoard]]
+* [[Smoothie On A Breadboard]]
+* [[R2C2 RepRap Electronics]]
+* [[Azteeg X5 mini]]
+
+
+|download=
+Can download like this:
+ git clone https://github.com/Smoothieware/Smoothieware.git
+
+|documentation=
+* [http://smoothieware.org/ Smoothie Project]
+* [https://mbed.org/users/scotto/notebook/smoothie-firmware-for-mbed/ Smoothie firmware for mbed]
+}}
+
+== Further reading ==
+
+{{special:PrefixIndex/{{FULLPAGENAME}}/}}
+{{special:PrefixIndex/firmware/}}
+
+* [[Microcontroller Firmware Hints]]
+* [[Builders/Software and firmware]]
+* [[Getting Started with the Arduino GCode Firmware]]
+* [[Microcontroller firmware installation]]

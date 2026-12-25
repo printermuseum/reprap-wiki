@@ -1,0 +1,38 @@
+{{Languages|RepRapPro_Huxley_extruder_drive_assembly}}
+{{RepRapPro_Huxley_Contents}}
+
+=Goal=
+
+By the end of this stage your extruder drive will be mounted on the back of your Huxley like this:
+
+[[File:reprappro-huxley-extruder-drive-finished.jpg|500px]]
+
+{{RepRapPro_mini_extruder_drive_assembly}}
+
+=Step 4: Fitting the drive=
+
+{| border="1"
+|'''Hardware'''	
+|'''Quantity'''
+|-
+|M3x25mm screw
+|2
+|-
+|M3 washers	
+|2
+|-
+|}
+
+Attach the drive to the bracket on the machine.
+
+[[File:reprappro-huxley-extruder-drive-finished.jpg|300px]]
+
+Finally, take a pair of long-nosed pliers and use them gently to remove the tongue.  Take out the PTFE tube and its brass fitting.  You will need these separate for the next step...
+
+=Next step=
+
+
+[[RepRapPro_Huxley_hot_end_assembly|Hot end assembly]]
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]

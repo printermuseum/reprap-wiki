@@ -1,0 +1,2874 @@
+{{Languages}}
+
+{{Development
+<!--Header-->
+|name = Prusa i3 Hephestos
+|status = working
+<!--Image-->
+|image = HEPHESTOS.png
+<!--General-->
+|description = 
+|reprap = Prusa i3
+|license = [[GPL]]
+|author = bq
+|categories = {{tag | bq Prusa i3 Derivate}}
+|url = [https://github.com/bq/prusa-i3-hephestos/ github: bq: Code]
+}}
+
+
+
+= Introduzione = 
+:: La stampante 3D Hephestos è una stampante 3D open source '''disegnata e sviluppata dal dipartimento di Innovazione e Robotica di bq.''' Hephestos è basata sull’architettura della Prusa i3 e include alcuni miglioramenti ispirati da altre stampanti come la PowerCode, parti sviluppate dalla comunità RepRap e poi perfezionate e nuove parti sviluppate direttamente in bq.
+:: Lo scopo finale è quello di offrire un design robusto cercando di colmare alcune lacune presenti in design precedenti come i fine-corsa e l’utilizzo di catene per la raccolta dei cavi di cablaggio. Abbiamo inoltre posto particolare enfasi nel creare una buona documentazione per facilitare l’assemblaggio della stessa.
+ 
+::Dove acquistarla
+  - [http://www.3despana.com/kit-de-impresora-3d/435-kit-completo-prusa-i3-sunhokey-hephestos-.html 3DEspana.com] From Spain Worldwide Shipping kit 299€
+  - [http://orballoprinting.com/en/home/35-kit-prusa-i3-steel.html Orballo Printing] (Prusa Steel)
+  - [http://www.bqreaders.com/productos/prusa-hephestos.html bq] Spagna - (autore) - spedizione gratuita
+  - [http://www.iberobotics.com/shop/product_info.php?cPath=94&products_id=397&language=it IBEROBOTICS Shop] - Servizio di montaggio opzionale.
+  - [http://ledsandchips.com/3D-Printer/Printers/427 Leds & Chips] Assemblata - Portogallo
+  - [http://ledsandchips.com/3D-Printer/Printers/304 Leds & Chips] Portogallo
+  - [http://www.iniciativas3d.com/Iniciativas3D/prusa-i3-hephestos Iniciativas 3D] Spagna
+  - [http://www.wi3dprint.com/Prusa-i3-Hephestos wi3d Print] Spagna
+  - [http://3dproditive.com/market_place/78/impresoras-3d/prusa-i3-hephestos 3D Proditive Shop] Spagna
+  - [http://www.simac.es/index.php/tienda/impresion-3d/impresoras-3d/kit-prusa-i3-hephestos-detail Simac] Spagna
+  - [http://www.crea3dstore.com/index.php?route=product/category&path=83 Crea3D] Italia
+  - [http://www.3d-printerstore.ch/3D-Printer/bq-witbox/PRUSA-i3-Hephestos-red::509.html?language=en 3DPrinter Store] Repubblica ceca
+
+
+[[File:Hephestos 3 Colores 1024x683.jpg]]
+
+
+Video istruzioni dell'assemblaggio (Youtube): 
+
+
+<videoflash type="youtube">nvTeJvRi8Bo</videoflash>
+
+=Galleria=
+
+::<gallery>
+File:IMG 0053.jpg
+File:IMG 0056.jpg
+File:IMG 0067.jpg
+File:IMG 0073.jpg
+File:IMG 0076.jpg
+File:IMG 0080.jpg
+</gallery>
+
+::<gallery>
+File:IMG 0091.jpg
+File:IMG 0098.jpg
+File:IMG 0099.jpg
+File:IMG 0107.jpg
+File:IMG 0109.jpg
+</gallery>
+
+= Specifiche tecniche = 
+
+== Dimensioni == 
+
+::-Dimensioni della stampante: (x) 460 x (y) x 370 (z)  (senza portarotolo) 510mm (con portarotolo) 583mm 
+::-Dimensioni dell'area di stampa  : (x) 215 x (y) 210 x (z) 180mm 
+::-Dimensioni dell'imballaggio: (x) 400 x (y) 400 x (z) 250mm
+
+== Meccanica == 
+
+::-Frame in alluminio e base verniciata a polveri 
+::-Barre cromate lisce per gli assi X, Y, Z 
+::-Cuscinetti a sfera lineari  LM8UU per gli assi X, Y e Z 
+::-Cuscinetti a sfera assiali B623ZZ per gli assi X e Y 
+::-Catena raccoglicavi Igus  
+::-Giunto flessibile in alluminio 5 - 5mm per l'asse Z
+::-Sistema di livellamento della base di stampa a 4 punti con ammortizzazione
+::-Sistema di cambio veloce della base di stampa con Clips
+::-Base in vetro dimensioni 220x220x3mm
+::-Ventole brushless con movimento su cuscinetti a sfera
+
+==Risoluzione di stampa ==
+
+::-Altissima: 60 microns 
+::-Alta: 100 microns 
+::-Media: 200 microns 
+::-Bassa: 300 microns
+
+==Meccanica dell'estrusore == 
+
+::-Estrusore della Witbox
+::-Ugello da 0.4mm
+::-Sistema di raffreddamento con ventilatore assiale 
+::-Sistema di raffredamento del modello stampato
+
+==Velocità di stampa == 
+
+::-Velocità raccomandata: 50mm/s 
+::-Velocità massima raccomandata: 80mm/s
+
+==Elettronica == 
+
+::-Ramps 1.4 [[RepRap conforme allo standard RepRap Interface Standard RIS1]]
+::-Display LCD con encoder rotativo con pulsante di navigazione
+::-Alimentatore 220V AC 12 DC 100W 
+::-Termistore sull’estrusore 100K
+::-Elemento riscaldante 12V 40W
+
+== Software== 
+
+::-Firmware derivato dal Marlin 
+::-Software raccomandato: Cura 
+::-Files supportati: Gcode 
+::-OS supportati: 
+:::: Windows XP e successivi
+:::: Mac OS X e successivi 
+::::Linux
+
+==Comunicazioni== 
+
+::-Lettore di schede SD standard 
+::-Porta USB di tipo B 
+
+== Materiali == 
+
+::Filamento in PLA da 1.75mm
+
+= Differenze rispetto ad altri modelli di Prusa i3 = 
+
+
+:: '''Fine-corsa:''' 
+:::: Disegnato dal dipartimento bq specificatamente per questo modello.
+
+:: '''Tensori della chingia''' 
+
+::::Tendicinghia dell'asse X identico alla Power Code. Tendicinghia dell'Asse Y scaricato da Thingiverse. http://www.thingiverse.com/thing:68185
+
+::'''Supporto per la RAMPS''' 
+
+:::: Disegnato dal dipartimento bq specificatamente per questo modello. Include tre ancoraggi per raccogliere i fili su un lato tramite flangie, guidandoli in modo da non intasare i dissipatori dei drivers. 
+
+::'''Supporto LCD''' 
+
+:::: Disegnato dal dipartimento bq specificatamente per questo modello. Il disegno è stato inspirato da http://www.thingiverse.com/thing:121640 
+
+::'''Supporto della ventola'''  
+
+:::: Disegnato dal dipartimento bq specificatamente per questo modello.
+
+::'''Catena portacavi''' 
+
+:::: E’ stato modificato il disegno originale per includere su tutti gli assi delle catene portacavi.
+
+::'''Alimentatore''' 
+
+:::: Alimentatore PC
+
+:: '''Estrusore''' 
+
+:::: Estrusore della Witbox.
+
+:: '''Frame''' 
+
+:::: E’ stato modificato rispetto all'ufficiale. Presenta una rientranza nell'area dell'asse Y per i bulloni di regolazione per prevenire attriti una volta finito il livellamento. [[File:Frame&base Hephestos.dxf.zip]]
+
+:: '''Volume di stampa''' 
+
+:::: 215x210x180mm
+
+=Parti stampate=
+
+Pagina Thingiverse http://www.thingiverse.com/thing:371842
+
+
+==Disegni proprietari==
+
+===Accoppiamento della catena dell'asse X===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Acople cadeneta Eje X.png|100px|]]|| [[File:Acople cadeneta Eje X.zip]]
+|-
+|}
+
+===Bloccaggio del fine-corsa dell'asse X===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Sujecion para final X.PNG|100px|]]|| [[File:EjeX final de carrera.zip]]
+|-
+|}
+
+===Bloccaggio del fine-corsa dell'asse Y===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" |Parti
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Sujecion para ele final Y marco.PNG|100px|]]|| [[File:EjeY final carrera marco.zip]] 
+|-align="center"
+| [[File:Sujecion para ele final Y base.PNG|100px|]]|| [[File:EjeY final carrera base.zip]] 
+|-
+|}
+
+===Bloccaggio del fine-corsa dell'asse Z===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Sujecion para final Z.PNG|100px|]]|| [[File:Eje Z final carrera.zip]]
+|-
+|}
+
+===Protezione dell'Hot End===
+
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Seguridad Hot End.PNG|100px|]]|| [[File:Seguridad Hot end.zip]]
+|-
+|}
+
+===Strumenti===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Llave fija impresa render.PNG|100px|]]|| [[File:Llave fija impresa archivos.zip]]
+|-
+|}
+
+===Supporto LCD===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte LCD.PNG|100px|]]|| [[File:Soporte lcd.stl]]
+|-align="center"
+| [[File:Bisagra soporte LCD.PNG|100px|]]|| [[File:Bisagra lcd.stl]]
+|-
+|}
+
+===Supporto della ventola===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte para el ventilador.PNG|100px|]]|| [[File:Soporte ventilador archivos.zip]]
+|-
+|}
+
+===Supporto del filamento===
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte filamento derecha.PNG|100px|]]|| [[File:Soporte filamento derecha archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento izquierda.PNG|100px|]]|| [[File:Soporte filamento izquierda archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento union.PNG|100px|]]|| [[File:Soporte filamento union archivos.zip]]
+|-
+|}
+
+==Modifiche==
+
+===Carrello asse X===
+
+::All'originale sono state apportate le seguenti modifiche:
+
+::::-Attacco per riavvolgere la catena portacavi Igus nella parte superiore (sopra i cuscinetti).
+::::-Aggiunta di una piccola sporgenza per assicurare il contatto con il fine-corsa dell'asse X (Situato al lato del cuscinetto lineare verso il basso rispetto al carrello.)
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Originale
+! scope="col" | Modifcato
+
+|-align="center"
+| X Axis carriage (Power CODE)|| Asse X carrello (Hephestos)
+|-align="center"
+| [[File:Eje X Carro A Power CODE.PNG|100px|]]|| [[File:Eje X Carro A Hephestos.PNG|100px|]]
+|-align="center"
+| || [[File:Eje X carro A archcivos.zip]]
+|-
+|}
+
+===Bloccaggio del motore del'asse Z sinistro ===
+
+::::-Catena portacavi incorporata.
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Originale
+! scope="col" | Modificata
+
+|-align="center"
+| Clamping the left Z Axis motor (Power CODE)|| Bloccaggio del motore del'asse Z sinistro (Hephestos)
+|-align="center"
+| [[File:Eje Z soporte inferior izquierdo Prusa i3.PNG|100px|]]|| [[File:Eje Z soporte inferior izquierdo Hephestos.PNG|100px|]]
+|-align="center"
+| [[File:I3-zbottom_izq.stl]] || [[File:Eje Z soporte inferior izquierda archivos.zip]]
+|-
+|}
+
+===Fine dell'asse X con motore===
+
+::Per fornire robustezza al bullone che permette di regolare l'altezza dell'asse Z.
+
+::::-Si è allungata la base e si è ridotto l'allentamento del dado per evitare che il bullone si muova.
+::::-Si è spostato il foro del bullone per ottenere una maggiore precisione nell'attivazione del fine-corsa.
+
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Originale
+! scope="col" | Modificato
+
+|-align="center"
+| X Axis left (Power CODE)||Asse X sinistro (Hephestos)
+|-align="center"
+| [[File:Eje X izquierda (Power CODE).PNG|100px|]]|| [[File:CaEje X izquierda(Hephestos).PNG|100px|]]
+|-align="center"
+| || [[File:EjeX izquierda.zip]]
+|-
+|}
+
+===Supporto RAMPS===
+
+::Sono stati aggiunti tre ganci. Ogni gancio permette attraverso una fascetta, di trattenere e raccogliere tutti i cavi  verso la RAMPS. In questo modo viene favorito il raffredamento dei drivers.
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Originale
+! scope="col" | Modificato
+
+|-align="center"
+| RAMPS support (Witbox)||RAMPS supporto (Hephestos)
+|-align="center"
+| [[File:Soporte RAMPS witbox.PNG|100px|]]|| [[File:Soporte RAMPS hephestos.PNG|100px|]]
+|-align="center"
+| [[File:Suplemento RAMPS(original).stl]] || [[File:Soporte RAMPS archivos.zip]]
+|-
+|}
+
+==Kit completo==
+
+
+Kit completo di tutte le parti dell'Hephestos:
+
+::::::::::::::::'''[[File:Piezas Hephestos.zip]]'''
+
+=Lista dei materiali=
+
+==Strumenti==
+
+::{| style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" | Quantità
+
+
+|-align="center"
+| [[File:Llave Allen 2mm.png|100px|]] || Chiave Allen Ø 2 (Brugola da 2mm) || 1 
+|-align="center"
+| [[File:Llave Allen 2,5mm.png|100px|]] || Chiave Allen Ø 2.5 (Brugola da 2.5mm) || 1 
+|-align="center"
+| [[File:Destornillador trimmer.PNG|100px|]] || Cacciavite ceramico per taratura. || 1 
+|-align="center"
+| [[File:Aguja acupuntura.png|100px|]] || Ago per agopuntura con diametro di 0.4mm|| 2 |
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]] || Chiave stampata 10 (M6) - 13 (M8) - 17 (M10) || 1 
+|-
+|}
+
+==Elettronica==
+
+::{| style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" | Quantità
+
+
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]] ||  Ramps 1.4 || 1 
+|-align="center"
+| [[File:Stepsitck Drivers A4988.png|100px|]] || Stepstick Drivers A4988 || 4 
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Fine-corsa || 3 
+|-align="center"
+| [[File:Panel de Control LCD.PNG|100px|]] || Pannello di controllo LCD || 1 
+|-align="center"
+| [[File:Cable USB tipo B 1,8 metros.png|100px|]] || CAVO USB (Tipo B), 1.8 m. || 1 
+|-align="center"
+| [[File:Cable motor Nema 17.png|100px|]] || Cavo del motore Nema 17 || 4 
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]] || Cavo del fine-corsa con connettore 3pin femmina con lunghezza di 40 cm|| 2
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]] || Cavo del fine-corsa con connettore 3pin femmina con lunghezza di 85 cm || 1 
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Motore Nema 17 || 4
+|-align="center"
+| [[File:Kit de cables Extrusor.PNG|100px|]] || Kit cavi estrusore (Cavo del motore Nema (con connettore) + Cavo del Termistore con connettore + cavo ventola e cavo del ventilatore + elemento riscaldante) || 1 
+|-align="center"
+| [[File:150mm de cable flexible de dos hilos bicolor sección 1mm^2.png|100px|]] || 150mm di cavo flessibile bicolore da 1mm² || 1 
+|-align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|100px|]] || Alimentatore 220 AC 12 DC 100W  || 1 
+|-align="center"
+| [[File:Cable fuente de alimentación.PNG|100px|]] || Cavo 220AC (Europeo) || 1 
+|-align="center"
+| [[File:Soporte LCD bq.png|100px|]] || Supporto LCD|| 1 
+|-align="center"
+| [[File:Bisagra LCD bq.png|100px|]] || Supporto LCD|| 1 
+|-align="center"
+| [[File:Soporte para RAMPS.PNG|100px|]] || Supporto Ramps || 1 
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|100px|]] || Supporto ventola || 1 
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3x10 - DIN-912 Class 8.8 Nero || 4 
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]] || Bullone M3x12 - DIN-912 Class 8.8 Nero|| 2 
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || Bullone M3x16 - DIN-912 Class 8.8 Nero || 2 
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || Bullone M3x20 - DIN-912 Class 8.8 Nero || 4 
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Dado M3 - DIN 934 Class 8 Nero || 12 
+|-align="center"
+| [[File:Tubo termoretráctil.png|100px|]] || Guaina termorestringente 2.5 x 500mm || 1 
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Fascetta nera 100 x 2.5mm || 10 
+|-align="center"
+| [[File:Ventilador 50x50mm.png|100px|]] || Ventola di raffreddamento Brushless DC - RD5010B12H con 20cm di cavo senza connettore || 1 
+|-align="center"
+| [[File:C05I070078.png|100px|]] || Adattatore/connettore Jack-Ramps || 1 
+|-align="center"
+| [[File:Eslabón cadeneta recogecables Igus.png|100px|]] || Catena portacavi Igus 15x10mm || 52 
+|-
+|}
+
+==Estrusore==
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" | Quantità
+
+
+|-align="center"
+| [[File:Extrusor Witbox.png|100px|]] || Estrusore Witbox ( estrusione diretta per 1.75mm di filamento, con 0.4mm ugello) || 1
+|-align="center"
+| [[File:Soporte Extrusor Witbox.png|100px|]] || Supporto dell'estrusore || 1
+|-align="center"
+| [[File:Seguridad hot End.png|100px|]] || Protezione dell'Hot End || 1 
+|-align="center"
+| [[File:Tornillo M4x6.png|100px|]] || Bullone M4 x 6mm DIN-912 8.8 Class (con intaglio perl'Allen 2.5mm) || 2 
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3x10 - DIN-912 8.8 Class Nero || 2 
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]] || Bullone M3 x16 - DIN-912 8.8 Class Nero || 1 
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] ||Dado M3 - DIN 934 Class 8 Nero || 1 
+|-
+|}
+
+==Asse X==
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" | Quantità
+
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Barra cromata liscia 8mm x 370mm || 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3x10 - DIN-912 8.8 Class Nero || 4 
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || Bullone M3x16 - DIN-912 8.8 Class Nero || 2 
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || Bullone M3x20 - DIN-912 8.8 Class Nero || 2 
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || Bullone M3x25 - DIN-912 8.8 Class Nero || 1 
+|-align="center"
+| [[File:Tornillo M6x40.png|100px|]] || Bullone M6x40 - DIN-912 8.8 Class Nero || 1 
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Dado M3 - DIN 934 Class 8 Nero || 7 
+|-align="center"
+| [[File:Tuerca M5.png|100px|]] || Dado M5 - DIN 934 Class 8 Nero || 2 
+|-align="center"
+| [[File:Tuerca M6.png|100px|]] || Dado M6 - DIN 934 Class 8 Nero || 3 
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]] || Carrello dell'asse X A || 1 
+|-align="center"
+| [[File:Eje x Carro B.png|100px|]] || Carrello dell'asse X B || 1 
+|-align="center"
+| [[File:Polea rodamiento.png|100px|]] || Cuscinetto dell'asse X B623ZZ || 2 
+|-align="center"
+| [[File:Eje X derecha.png|100px|]] || Asse X destro || 1 
+|-align="center"
+| [[File:Tensor_rodamiento_B623ZZ.png|100px|]] || Cuscinetti del tendicinghia dell'asse X B623ZZ || 1 
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Asse X sinistro || 1 
+|-align="center"
+| [[File:Eje X acople cadenenta izquierda.png|100px|]] || Cavo catena portacavi dell'asse X sinistro || 1 
+|-align="center"
+| [[File:Eje X final de carrera.png|100px|]] || Fine-corsa dell'asse X || 1 
+|-align="center"
+| [[File:Rodamiento_axial_de_bolas_B623ZZ.png|100px|]] || Cuscinetto assiale B623ZZ || 1 
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Cuscinetto (20 denti) GT2 || 1 
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Cuscinetti lineari LM8UU || 1 
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Fascetta nera 100x2.5mm|| 1 
+|-
+|}
+
+==Asse Y==
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" | Quantità
+
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Barra cromata liscia 8mm x 340mm || 2 
+|-align="center"
+| [[File:Varillas roscada.png|100px|]] || Barra filettata cromata M10x370mm || 2 
+|-align="center"
+| [[File:Varillas roscada.png|100px|]] || Barra filettata cromata M8 x 205mm || 4 
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3 x10 - DIN-912 8.8 Class Nero || 7 
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || Bullone M3 x16 - DIN-912 8.8 Class Nero || 1 
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || Bullone M3 x20 - DIN-912 8.8 Class Nero || 1 
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || Bullone M3 x25 - DIN-912 8.8 Class Nero || 6 
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Dado M3 - DIN 934 Class 8 Nero || 7 
+|-align="center"
+| [[File:Tuerca M8.png|100px|]] || Dado M8 - DIN 934 Class 8 Nero || 22 
+|-align="center"
+| [[File:Tuerca M10.png|100px|]] || Dado M10 - DIN 934 Class 8 Nero || 8
+|-align="center"
+| [[File:Arandela M8.png|100px|]] || Rondella M8 - DIN-125 Class 6 Nera|| 22 
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || Rondella M10 - DIN-125 Class 6 Nera || 8 
+|-align="center"
+| [[File:Tuerca serrado.png|100px|]] || Dado flangiato dentellato M10  - DIN 6923 Class 8 Nero || 4 
+|-align="center"
+| [[File:Arandela Ala Ancha.png|100px|]] || Rondella M10 - DIN-125 Class 6 Nera || 4 
+|-align="center"
+| [[File:Polea rodamiento.png|100px|]] || Supporto cuscinetti dell'asse Y B623ZZ || 2 
+|-align="center"
+| [[File:Eje Y sujeta correa.png|100px|]] || Supporto cinghia dell'asse Y || 1 
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|100px|]] || Cuscinetti tendicinghia dell'asse Y  B623ZZ   http://www.thingiverse.com/thing:68185|| 1 
+|-align="center"
+| [[File:Eje Y motor.png|100px|]] || Motore dell'asse Y || 1 
+|-align="center"
+| [[File:Eje Y esquina.png|100px|]] || Angolo dell'asse Y || 1 
+|-align="center"
+| [[File:Eje Y final carrera base.png|100px|]] || Fine-corsa base dell'asse Y || 1 
+|-align="center"
+| [[File:Eje Y final de carrera marco.png|100px|]] || Fine-corsa frame dell'asse Y || 1 
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Cuscinetto (20 denti) GT2 || 1 
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Cuscinetti lineari LM8UU || 3 
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Fascetta nera 100x2.5mm || 11 
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]] || Cinghia 6mmx1m GT2|| 1 
+|-align="center"
+| [[File:Base y marco i3.png|100px|]] || Base in alluminio || 1 
+|-align="center"
+| [[File:Base de metacrilato.png|100px|]] || Base acrilica 220x220x8mm con fori 3.5mm || 1 
+|-align="center"
+| [[File:Rodamiento axial de bolas B623ZZ.png|100px|]] ||  Cuscinetti assiali B623ZZ || 1 
+|-align="center"
+| [[File:Muele base.png|100px|]] || Molla (lunga: 30,5mm ; diametro esterno: 4,5mm; Spessore filo: 0.45mm) || 4 
+|-align="center"
+| [[File:C05I070083.png|100px|]] || Vetro 220x220x3mm || 1 
+|-align="center"
+| [[File:Binder Clip Negro (35x10mm).png|100px|]] || Clips (35x10mm) || 4 
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Fascetta nera 100x2.5mm || 11 
+|-
+|}
+
+==Asse Z==
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" | Quantità
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Barra cromata liscia 8mm x 320mm || 2 
+|-align="center"
+| [[File:Varillas roscada.png|100px|]] || Barra filettata cromata nera  M5x300mm || 2 
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3x10 - DIN-912 8.8 Class Nero || 16 
+|-align="center"
+| [[File:Tornillo M3x18.PNG|100px|]] || Bullone M3 x18 - DIN-912 8.8 Class Nero || 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Dado M3 - DIN 934 Class 8 Nero || 2 
+|-align="center"
+| [[File:Eje Z soporte superior.png|100px|]] || Supporto superiore asse Z || 1 
+|-align="center"
+| [[File:Eje Z soporte inferior derecha.png|100px|]] || Supporto superiore destro per l'asse Z || 1 
+|-align="center"
+| [[File:Eje Z final de carrera.png|100px|]] || Fine-corsa dell'asse Z || 1 
+|-align="center"
+| [[File:Eje Z soporte inferior izquierda.png|100px|]] || Supporto superiore sinistro per l'asse Z || 1 
+|-align="center"
+| [[File:Acoplamiento flexible de aluminio de 5 a 5 mm.png|100px|]] || Giunto flessibile in alluminio 5 - 5mm || 2 
+|-align="center"
+| [[File:Base y marco i3.png|100px|]] || Frame nero in alluminio || 1 
+|-
+|}
+
+=Assemblaggio delle Guide=
+
+==Strumenti richiesti non inclusi nel BOM==
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" class="unsortable" | Immagine
+
+|-
+| [[File:Soldador y estaño.png|100px|]] || Saldatore e stagno
+|-
+| [[File:Mordaza.png|100px|]] || Morsa
+|-
+| [[File:Lima metal.png|100px|]] || Lima di metallo
+|-
+| [[File:Tijeras.png|100px|]] || Forbici
+|-
+|}
+
+==Preparazione prima dell'assemblaggio==
+
+===Preparazione dei cuscinetti===
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+
+! scope="col" class="unsortable" | Quantità
+
+|-align='center'
+| [[File:Rodamiento_axial_de_bolas_B623ZZ.png|100px|]]||Cuscinetto a sfera LM8UU|| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1
+|-align='center'
+| [[File:Polea rodamiento.png|100px|]] || Puleggia asse X,Y e cuscinetto B623ZZ  || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2
+|-
+|}
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Preprarar poleas A.png|Step A
+File:Preprarar poleas B.png|Step B
+File:Preprarar poleas C.png|Step C
+File:Preprarar poleas D.png|Step D
+</gallery>
+
+===Preparazione dei motori===
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-
+| [[File:Motor Nema 17.png|100px|]]||Motore Nema 17 || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4
+|-
+| [[File:Lima metal.png|100px|]] || Lima || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1
+|-
+| [[File:Mordaza.png|100px|]] || Morsa || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1
+|-
+|}
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Motores A.png|Step A
+File:Motores B.png|Step B
+File:Motores C.png|Step C
+</gallery>
+
+===Inserimento dei dadi===
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Immagine
+! scope="col" | Nome
+
+|-
+| [[File:Soldador.png|100px|]]||Saldatore
+|-
+| [[File:Tensor rodamiento B623ZZ.png|100px|]] || Parte
+|-
+| - || Dado
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Embutir tuercas A.png|Step A
+File:Embutir tuercas B.png|Step B
+File:Embutir tuercas C.png|Step C
+File:Embutir tuercas D.png|Step D
+File:Embutir tuercas E.png|Step E
+File:Embutir tuercas F.png|Step F
+</gallery>
+
+::'''Parti dove inserire i dadi:'''
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Immagine
+! scope="col" class="unsortable" | Immagine dettagliata
+! scope="col" | Name
+! scope="col" class="unsortable" | Dado
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje X derecha.png|100px|]]||[[File:Code Xend Idler A M6 TUERCA M5.png|100px|]] || Asse X destro || Dado M5 - DIN 934 Class 8 Nero ||1
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]]||[[File:Code Xend Motor Tornillo modificadoV2 TUERCA M3.png|100px|]] || Asse X sinistro || Dado M3 - DIN 934 Class 8 Nero ||1'
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]]||[[File:Code Xend Motor Tornillo modificadoV2 TUERCA M5.png|100px|]] || Asse X sinistro  ||  Dado M5 - DIN 934 Class 8 Nero ||1
+|-align="center"
+| [[File:Tensor rodamiento B623ZZ.png|100px|]]||[[File:Code Xend Idler B 623 M6 TUERCA M3.png|100px|]] || Tendicinghia dell'asse X B623ZZ cuscinetto|| Dado M3 - DIN 934 Class 8 Nero ||1
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|100px|]]||[[File:Y-idler-tensioner3-3mm TUERCA M3.png|100px|]] || Tendicinghia dell'asse Y B623ZZ cuscinetto|| Dado M3 - DIN 934 Class 8 Nero ||1
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]]||[[File:CarroX con cadeneta girado TUERCA M3.png|100px|]] || Carrello dell'asse X A|| Dado M3 - DIN 934 Class 8 Nero ||2
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|100px|]]||[[File:Soporte ventilador Tuerca M3.PNG|100px|]] || Supporto ventola|| Dado M3 - DIN 934 Class 8 Nero ||2
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|100px|]]||[[File:Soporte ventilador girado 2 TUERCA M3.png|100px|]] || Supporto ventola|| Dado M3 - DIN 934 Class 8 Nero ||2
+|-align="center"
+| [[File:Y EndStop base.png|100px|]]||[[File:Y EndStop base TUERCA M3.png|100px|]] || Fine-corsa base dell'asse Y || Dado M3 - DIN 934 Class 8 Nero||1
+|-align="center"
+| [[File:Seguridad hot End.png|100px|]]||[[File:Seguridad Hot End embutir.PNG|100px|]] || Protezione Hot End || Dado M3 - DIN 934 Class 8 Nero ||1
+|-
+|}
+
+===Preparazione dei cavi del motore===
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Immagine
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|- align="center"
+| [[File:Motor Nema 17.png|100px|]]||Motore Nema 17 || 4
+|- align="center"
+| [[File:Cable motor Nema 17.png|100px|]] || Cavo Motore Nema 17 || 4
+|- align="center"
+| [[File:Soldador y estaño.png|100px|]] || Saldatore e stagno || 1
+|- align="center"
+| [[File:Tubo termoretráctil.png|100px|]] || Guaina termorestringente 2.5 x 500mm || 1
+|-
+|}
+
+::Lunghezza cavo (dalla base del motore al connettore)
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Motore
+! scope="col" class="unsortable" | Lunghezza totale (cm)
+! scope="col" class="unsortable" | Lunghezza motore(cm)
+! scope="col" class="unsortable" | Lunghezza estensione(cm)
+
+|- align="center"
+| X|| 85 || 30 || 55
+|- align="center"
+| Y|| 50 || 20 || 30
+|- align="center"
+| Z Destro || 45 || 15 || 30
+|- align="center"
+| Z Sinistro || 65 || 30 || 35
+|-
+|}
+
+::'''Nota: Tagliare quattro pezzi di guaina termorestringente per il cavo del motore di 2 cm.'''
+::'''Nota: Preparare i motori degli assi X e Y prima di montare la Prusa e i motori dell'asse Z dopo averla montata.'''
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Cable motores A.png|Step A
+File:Cable motores B.png|Step B
+File:Cable motores C.png|Step C
+File:Cable motores E.png|Step D
+</gallery>
+::<gallery>
+File:Cable motores F.png|Step E
+File:Cable motores G.png|Step F
+File:Cable motores H.png|Step G
+File:Cable motores I.png|Step H
+</gallery>
+::<gallery>
+File:Cable motores J.png|Step I
+File:Cable motores K.png|Step J
+</gallery>
+
+::'''Nota: Prima di saldare i motori dell'asse z, passare il cavo nudo del motore attraverso il foro.'''
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Cable motores Z1.png|Step A
+File:Cable motores Z2.png|Step B
+</gallery>
+
+===Preparazione del cavo dell'alimentatore===
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Immagine
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|- align="center"
+| [[File:Tijeras.png|100px|]]|| Forbici || 1
+|- align="center"
+| [[File:C05I070078.png|100px|]] || Adattatore/connettore Jack-Ramps || 1
+|- align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|100px|]] || Alimentatore 220 AC 12 DC 100W || 1
+|- align="center"
+| [[File:150mm de cable flexible de dos hilos bicolor sección 1mm^2.png|100px|]] || 150mm di cavo flessibile bicolore da 1mm² || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Preparación del cable de la fuente A.png|Step A
+File:Preparación del cable de la fuente B.png|Step B
+File:Preparación del cable de la fuente C.png|Step C
+File:Preparación del cable de la fuente E.png|Step D
+</gallery>
+::<gallery>
+File:Preparación del cable de la fuente F.png|Step E
+File:Preparación del cable de la fuente F.png|Step F
+File:Preparación del cable de la fuente G.png|Step G
+</gallery>
+
+==Assemblaggio dell'asse X==
+
+===Asse X===
+
+====Introdurre i cuscinetti====
+
+::'''Materiali necessari:'''
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Cuscinetti lineari LM8UU || 4
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Asse X sinistro || 1
+|-align="center"
+| [[File:Eje X derecha.png|100px|]] || Asse X destro||  1
+|-
+|}
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Eje X-Paso 1 A.png|Step A
+File:Eje X-Paso 1 B.png|Step B
+File:Eje X-Paso 1 C.png|Step C
+</gallery>
+
+====Preparare il tendicinghia dell'asse X====
+
+::'''Materiali necessari:'''
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Tensor rodamiento B623ZZ.png|100px|]] || Cuscinetti tendicinghia dell'asse X B623ZZ ||1
+|-align="center"
+| [[File:Preprarar poleas D.png|100px|]] || Puleggia || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || Bullone M3x20 - DIN-912 8.8 Class Nero || 1
+|-align="center"
+| [[File:Tornillo M6x40.png|100px|]] || Bullone M6x40 - DIN-912 8.8 Class Nero || 1
+|-align="center"
+|}
+
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Eje X-Paso 2 A.png|Step A
+File:Eje X-Paso 2 B.png|Step B
+File:Eje X-Paso 2 C.png|Step C
+File:Eje X-Paso 2 D.png|Step D
+</gallery>
+
+====Introdurre il tendicinghia dell'asse X====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+|-align="center"
+| [[File:Eje X-Paso 1 C.png|100px|]] || Assemblaggio step 1 ||1
+|-align="center"
+| [[File:Eje X-Paso 2 D.png|100px|]] || Assemblaggio step 2|| 1
+|-align="center"
+| [[File:Tuerca M6.png|100px|]] || Dado M6 - DIN 934 Class 8 Nero || 3
+|-
+|}
+
+::L'obiettivo del tendicinghia è tendere o rilasciare in maniera semplice la cinghia una volta installata.
+
+::'''Nota: È necessario limare le parti. Il tendicinghia deve scorrere perfettamente con la parte che trattiene.'''
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Eje X-Paso 3 A.png|Step A
+File:Eje X-Paso 3 B.png|Step B
+File:Eje X-Paso 3 C.png|Step C
+</gallery>
+
+::'''Nota: I due dadi vanno stretti fermamente assieme. Utilizzare la chiave come da figura per ottenere la tensione necessaria quando viene installata la cinghia.'''
+
+::<gallery>
+File:Eje X-Paso 3 D.PNG|Step D
+File:Eje X-Paso 3 E.png|Step E
+File:Eje X-Paso 3 F.png|Step F
+</gallery>
+
+::'''Nota: Con l'aiuto della chiave avvitare il dado per ottenere un dado a farfalla sul bullone.'''
+
+====Introdurre i cuscinetti nelle barre lisce====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Barra cromata liscia Ø 8mm x 370mm ||2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Cuscinetti lineari LM8UU|| 3
+|-
+|}
+
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Eje X-Paso 4 A.png|Step A
+File:Eje X-Paso 4 B.png|Step B
+</gallery>
+
+====Preparare il sensore del fine-corsa dell'asse X====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje X final de carrera.png|100px|]] || Fine-corsa asse dell'asse X ||1
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Fine-corsa|| 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Dado M3 - DIN 934 Class 8 Nero|| 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3x10 - DIN-912 8.8 Class Nero|| 2
+|-
+|}
+
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Eje X-Paso 5 A.png|Step A
+File:Eje X-Paso 5 B.png|Step B
+</gallery>
+
+====Introdurre il sensore del fine-corsa dell'asse X nella barra liscia====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|100px|]] || Assemblaggio step 4 ||1
+|-align="center"
+| [[File:Eje X-Paso 5 B.png|100px|]] || Assemblaggio step 5|| 1
+|-
+|}
+
+::'''Assemblaggio:'''
+::<gallery>
+File:Eje X-Paso 6 A.png|Step A
+File:Eje X-Paso 6 B.png|Step B
+</gallery>
+
+====Introdurre le barre lisce nelle parti laterali====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Assemblaggio step 1 || 1
+|-align="center"
+| [[File:Eje X-Paso 3 D.PNG|100px|]] || Assemblaggio step 3|| 1
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|100px|]] || Assemblaggio step 6|| 2
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::La lunghezza della barra, una volte unite le parti laterali, dovrebbe essere approssimativamente di 31 cm.
+
+::<gallery>
+File:Eje X-Paso 7 B.png|Step A
+File:Eje X-Paso 7 C.png|Step B
+</gallery>
+
+====Montare il motore dell'asse X====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Motore Nema 17 ||1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3x10 - DIN-912 8.8 Class Nero|| 2
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || Bullone M3x16 - DIN-912 8.8 Class Nero|| 2
+|-align="center"
+| [[File:Eje X-Paso 7 C.png|100px|]] || Assemblaggio step 7|| 1
+|-align="center"
+| [[File:Eje X acople cadenenta izquierda.png|100px|]] || Attacco dell'asse X con la catena portacavi sinistra|| 1
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: Allineare il cavo del motore in alto.'''
+
+::<gallery>
+File:Eje X-Paso 8 A.png|Step A
+File:Eje X-Paso 8 B.png|Step B
+File:Eje X-Paso 8 C.png|Step C
+</gallery>
+
+====Inserire il bullone di regolazione per il sensore del fine-corsa dell'asse X====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje X-Paso 8 C.png|100px|]] || Assemblaggio step 8 || 8
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || Bullone M3x25 - DIN-912 8.8 Class Nero|| 1
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje X-Paso 9 A.png|Step A
+File:Eje X-Paso 9 B.png|Step B
+</gallery>
+
+==== Inserire la puleggia nel motore dell'asse X====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Motore Nema 17 || 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Puleggia (20 denti) GT2|| 1
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: Stringere con la chiave Allen da 2mm la puleggia all'asse nella zona smussata.'''
+
+::<gallery>
+File:Eje X-Paso 10 A.png|Step A
+File:Eje X-Paso 10 B.png|Step B
+File:Eje X-Paso 10 C.png|Step C
+</gallery>
+
+===Asse Z===
+
+====Attaccare il fine-corsa del motore al frame====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Z soporte inferior derecha.png|100px|]] ||Supporto inferiore destro dell'asse Z|| 1
+|-align="center"
+| [[File:Eje Z soporte inferior izquierda.png|100px|]] || Supporto inferiore sinistro dell'asse Z|| 1
+|-align="center"
+| [[File:Marco negro.png|100px|]] || Frame nero in alluminio|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3x10 - DIN-912 8.8 Class Nero|| 6
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Z-Paso 1 A.png|Step A
+File:Eje Z-Paso 1 B.png|Step B
+</gallery>
+
+====Unire i motori dell'asse Z====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] ||Motore Nema 17 || 2
+|-align="center"
+| [[File:Eje Z-Paso 1 B.png|100px|]] || Assemblaggio step 1 || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3x10 - DIN-912 8.8 Class Nero|| 6
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+'''Nota: Allineare il cavo del motore al frame'''
+
+::<gallery>
+File:Eje Z-Paso 2 A.png|Step A
+File:Eje Z-Paso 2 B.png|Step B
+</gallery>
+
+====Fissaggio del morsetto superiore delle barre lisce====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Marco negro.png|100px|]] ||Frame nero in alluminio || 1
+|-align="center"
+| [[File:Eje Z soporte superior.png|100px|]] || Supporto superiore dell'asse Z || 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Bullone M3x10 - DIN-912 8.8 Class Nero|| 2
+|-align="center"
+| [[File:Tornillo M3x18.PNG|100px|]] || Bullone M3x18 - DIN-912 8.8 Class Nero|| 2
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+'''Nota: E' necessario limare alcuni fori.'''
+
+::<gallery>
+File:Eje Z-Paso 3 B.png|Step A
+File:Eje Z-Paso 3 C.png|Step B
+</gallery>
+
+====Preparare il fine-corsa dell'asse Z====
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || fine-corsa || 1
+|-align="center"
+| [[File:Eje Z final de carrera.png|100px|]] || fine-corsa asse Z || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] ||Bullone M3x10 - DIN-912 8.8 Class Nero|| 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Dado M3 - DIN 934 Class 8 Nero|| 2
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Z-Paso 4 A.png|Step A
+File:Eje Z-Paso 4 B.png|Step B
+File:Eje Z-Paso 4 C.png|Step C
+</gallery>
+
+====Unione dell'asse X con Z: Inserire le barre filettate====
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje X hephestos.png|100px|]] || Asse X || 1
+|-align="center"
+| [[File:Varilla roscada M5x300mm.png|100px|]] || Fine-corsa dell'asse Z || 1
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Z-Paso 5 A.png|Step A
+File:Eje Z paso 5.PNG|Step B
+</gallery>
+
+====Unione dell'asse X con Z: Inserire le barre lisce====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Z-Paso 3 C.png|100px|]] [[File:Eje Z-Paso 2 B.png|100px|]]|| Assemblaggio step 2 and 3 || 1
+|-align="center"
+| [[File:Varilla lisa cromada 8mm x 320mm.png|100px|]] || Barre cromate lisce 8mm x 320mm || 2
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Z-Paso 6 A.png|Step A
+File:Eje Z-Paso 6 B.png|Step B
+</gallery>
+
+====Unione dell'asse X con Z: Unione con l'asse X: ====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Z-Paso 6 B.png|100px|]]|| Assemblaggio step 6|| 1
+|-align="center"
+| [[File:Eje Z paso 5.PNG|100px|]] || Assemblaggio step 5 || 1
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:IMG 3149.png|Step A
+File:IMG 3152.png|Step B
+File:Eje Z-Paso 8 A.png|Step C
+</gallery>
+
+====Unione dell'asse X con l'asse Z: Giunti flessibili====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Z-Paso 8 A.png|100px|]]|| Assemblaggio step 7|| 1
+|-align="center"
+| [[File:Acoplamiento flexible de aluminio de 5 a 5 mm.png|100px|]] || Giunto flessibile in alluminio 5 - 5mm || 2
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Z-Paso 7 A.png|Step A
+File:Eje Z-Paso 7 B.png|Step B
+File:Eje Z-Paso 8 B.png|Step C
+File:Eje Z-Paso 8 C.png|Step D
+</gallery>
+
+====Unione dell'asse X con l'asse Z: Fine-corsa dell'asse Z====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Z-Paso 8 A.png|100px|]]|| Assemblaggio step 8|| 1
+|-align="center"
+| [[File:Eje Z-Paso 4 C.png|100px|]] || Assemblaggio step 4 || 1
+|-
+
+
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: Incollare con colla cianoacrilica il set dello step 4 alla staffa del motore.'''
+
+::<gallery>
+File:Eje Z-Paso 9 A.png|Step A
+File:Eje Z-Paso 9 B.png|Step B
+</gallery>
+
+===Asse Y===
+
+====Preparazione della barra filettata M10====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Varillas roscada.png|100px|]]|| Barra nera filettata M10x370mm|| 2
+|-align="center"
+| [[File:Tuerca M10.png|100px|]] || Dado M10 - DIN 934 Class 8 Nero || 4
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || Rondella M10 - DIN-125 Class 6 Nera || 4
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || Rondella M10 - (Ø 30mm)  DIN-9021 Nera || 4
+|-align="center"
+| [[File:Tuerca M10.png|100px|]]| || Dado M10 - DIN 934 Class 8 Nero|| 4
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+
+::<gallery>
+File:Eje Y-Paso 1 A.png|Step A
+File:Eje Y-Paso 1 B.png|Step B
+</gallery>
+
+====Preparazione delle barre lisce====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]]|| Barra cromata liscia Ø 8mm x 340mm|| 2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Cuscinetti lineari LM8UU|| 3
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 2 A.png|Step A
+File:Eje Y-Paso 2 B.png|Step B
+</gallery>
+
+====Unione delle barre lisce e delle barre filettate====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Y esquina.png|100px|]]|| Angolo asse Y|| 4
+|-align="center"
+| [[File:Eje Y-Paso 1 B.png|100px|]] || Assemblaggio step 1 || 1
+|-align="center"
+| [[File:Eje Y-Paso 2 B.png|100px|]] || Assemblaggio step 2 || 1
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+
+::<gallery>
+File:Eje Y-Paso 3 A.png|Step A
+File:Eje Y-Paso 3 B.png|Step B
+</gallery>
+
+====Fissaggio con i dadi====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Tuerca M10.png|100px|]]|| Dado M10 - DIN 934 Class 8 Nero|| 4
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || Rondella M10 - DIN-125 Class 6 Nera || 4
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+
+::<gallery>
+File:Eje Y-Paso 4 A.png|Step A
+File:Eje Y-Paso 4 B.png|Step B
+File:Eje Y-Paso 4 C.png|Step C
+</gallery>
+
+====Fissaggio con le fascette====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Bridas negras 100x2,5mm x4.png|100px|]]|| Fascetta nera 100x2.5mm|| 4
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+
+::<gallery>
+File:Eje Y-Paso 5A.PNG|Step A
+File:Eje Y-Paso 5 B.png|Step B
+File:Eje Y-Paso 5 C.png|Step C
+</gallery>
+
+====Preparazione del tendicinghia dell'asse X====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Preprarar poleas D.png|100px|]]|| Puleggia || 1
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|100px|]]|| Cuscinetto tendicinghia dell'asse Y B623ZZ|| 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| Bullone M3 x20 - DIN-912 8.8 Class Nero|| 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| Bullone M3 x25 - DIN-912 8.8 Class Nero|| 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Dado M3 - DIN 934 Class 8 Nero|| 2
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+'''Nota: Il bullone da 25mm è usato come asse per la puleggia e quello da 20mm per il tendicinghia.'''
+
+::<gallery>
+File:Eje Y-Paso 6A.PNG|Step A
+File:Eje Y-Paso 6 B.png|Step B
+</gallery>
+
+====Preparazione del motore dell'asse Y====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]]|| Motore Nema 17|| 1
+|-align="center"
+| [[File:Eje Y motor.png|100px|]]|| Motore asse Y|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Bullone M3 x10 - DIN-912 8.8 Class Nero|| 3
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 7 A.png|Step A
+File:Eje Y-Paso 7 B.png|Step B
+</gallery>
+
+====Preparazione delle barre filettate M8 - Parte 1====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Varillas roscada.png|100px|]]|| Barra filettata nera M8 x 205mm|| 4
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| Rondella M8 - DIN-125 Class 6 Nera|| 6
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| Dado M8 - DIN 934 Class 8 Nero|| 6
+|-align="center"
+| [[File:Eje Y-Paso 6 B.png|100px|]]|| Assemblaggio step 6|| 1
+|-align="center"
+| [[File:Eje Y-Paso 7 B.png|100px|]]|| Assemblaggio step 7|| 1
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 8 A.png|Step A
+File:Eje Y-Paso 8 B.png|Step B
+</gallery>
+
+====Preparazione della barra filettata M8 - Parte 2====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| Rondella M8 - DIN-125 Class 6 Nera|| 8
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| Dado M8 - DIN 934 Class 8 Nero|| 8
+|-align="center"
+| [[File:Eje Y-Paso 8 B.png|100px|]]|| Assemblaggio step 8|| 1
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 9 A.png|Step A
+File:Eje Y-Paso 9 B.png|Step B
+</gallery>
+
+====Unione delle barre====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Y-Paso 4 B.png|100px|]]|| Assemblaggio step 5|| 1
+|-align="center"
+| [[File:Eje Y-Paso 9 A.png|100px|]]|| Assemblaggio step 9|| 1
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 10 A.png|Step A
+File:Eje Y-Paso 10 B.png|Step B
+</gallery>
+
+====Fissaggio della struttura con i dadi====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| Dado M8 - DIN 934 Class 8 Nero|| 8
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| Rondella M8 - DIN-125 Class 6 Nera|| 8
+|-align="center"
+| [[File:Eje Y-Paso 10 B.png|100px|]]|| Assemblaggio step 10|| 1
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 11 A.png|Step A
+File:Eje Y-Paso 11 B.png|Step B
+File:Eje Y-Paso 11 C.png|Step B
+</gallery>
+
+====Preparazione della base in alluminio====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Base de aluminio.png|100px|]]|| Base in alluminio|| 1
+|-align="center"
+| [[File:Eje Y sujeta correa.png|100px|]]|| Supporto cinghia dell'asse Y|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Bullone M3 x10 - DIN-912 8.8 Class Nero|| 2
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 12 A.PNG|Step A
+File:Eje Y-Paso 12 B.PNG|Step B
+</gallery>
+
+====Fissaggio della base in alluminio con le fascette====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Y-Paso 11 B.png|100px|]]|| Assemblaggio step 11|| 1
+|-align="center"
+| [[File:Eje Y-Paso 12 B.PNG|100px|]]|| Assemblaggio step 12|| 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Fascetta nera 100x2.5mm|| 3
+|-
+
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 13 A.png|Step A
+File:Eje Y-Paso 13 B.png|Step B
+File:Eje Y-Paso 13C.PNG|Step C
+File:Eje Y-Paso 13 D.PNG|Step D
+</gallery>
+::<gallery>
+File:Eje Y-Paso 13 E.png|Step E
+File:Eje Y-Paso 13 F.png|Step F
+File:Eje Y-Paso 13 G.png|Step G
+File:Eje Y-Paso 13 H.png|Step H
+</gallery>
+
+====Preparare il fine-corsa della base====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Y final carrera base.png|100px|]]|| Fine-corsa asse Y|| 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| Bullone M3 x25 - DIN-912 8.8 Class Nero|| 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 14 A.png|Step A
+File:Eje Y-Paso 14 B.png|Step B
+</gallery>
+
+====Fissaggio del fine-corsa alla base====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Y-Paso 13 H.png|100px|]]|| Assemblaggio step 13|| 1
+|-align="center"
+| [[File:Eje Y-Paso 14 B.png|100px|]]|| Assemblaggio step 14|| 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 15 A.png|Step A
+File:Eje Y-Paso 15 B.png|Step B
+File:Eje Y-Paso 15 C.png|Step C
+File:Paso 15 Eje Y C.PNG|Step D
+</gallery>
+
+====Inserire la cinghia dell'asse Y====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]]|| Cinghia 6mmx1m GT2|| 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]]|| Puleggia (20 denti) GT2|| 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Fascetta nera 100 x 2.5mm|| 4
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: Girare il set'''
+::'''Nota: Fissare la puleggia con la chiave da 2mm Allen'''
+
+::<gallery>
+File:Eje Y-Paso 16 A.png|Step A
+File:Eje Y-Paso 16 B.png|Step B
+File:Eje Y-Paso 16 C.png|Step C
+File:Eje Y-Paso 16 D.png|Step D
+</gallery>
+::'''Nota: Svitare il bullone per allentare il tendicinghia'''
+::<gallery>
+File:Eje Y-Paso 16E.PNG|Step E
+File:Eje Y-Paso 16 F.png|Step F
+File:Eje Y-Paso 16 G.png|Step G
+File:Eje Y-Paso 16 H.png|Step H
+</gallery>
+::<gallery>
+File:Eje Y-Paso 16 I.png|Step I
+File:Eje Y-Paso 16 J.png|Step J
+File:Eje Y-Paso 16 K.png|Step K
+File:Eje Y-Paso 16 L.png|Step L
+</gallery>
+::'''Nota: Allineare la cinghia'''
+::<gallery>
+File:Eje Y-Paso 16 M.png|Step M
+File:Eje Y-Paso 16 N.png|Step N
+File:Eje Y-Paso 16 NN.png|Step Ñ
+File:Eje Y-Paso 16 O.png|Step O
+</gallery>
+::'''Nota: Stringere la cinghia avvitando il bullone del tendicinghia'''
+
+====Stringere tutti i dadi====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]]|| Chiave stampata fissa 10 (M6) - 13 (M8) - 17 (M10) || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: E' necessario limare un po' eventuali sbavature.'''
+
+::<gallery>
+File:Eje Y-Paso 17 A.png|Step A
+</gallery>
+
+====Posizionare la base acrilica====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Base de metacrilato.png|100px|]]|| Base acrilica 220x220x8mm fori 3.5mm || 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| Bullone M3 x25 - DIN-912 8.8 Class Nero || 4
+|-align="center"
+| [[File:Muele base.png|100px|]]|| Molla (lunga: 30,5mm ; Diametro esterno: 4,5mm; Spessore del filo: 0.45mm) || 4
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: E' necessario limare eventuali sbavature.'''
+
+::<gallery>
+File:Eje Y-Paso 18 A.png|Step A
+File:Eje Y-Paso 18 C.png|Step B
+</gallery>
+
+====Preparare il fine-corsa dell'asse Y sul frame====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Y final de carrera marco.png|100px|]]|| Fine-corsa asse Y || 1
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]]|| Fine-corsa || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Bullone M3x10 - DIN-912 8.8 Class Nero || 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Dado M3 - DIN 934 Class 8 Nero || 2
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 19 A.png|Step A
+File:Eje Y-Paso 19 B.png|Step B
+</gallery>
+====Fissaggio del fine-corsa dell'asse Y sul frame====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Y-Paso 19 B.png|100px|]]|| Assemblaggio step 19 || 1
+|-align="center"
+| [[File:Marco negro.png|100px|]]|| Frame nero in alluminio || 1
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]]|| Bullone M3x16 - DIN-912 Class 8.8 Nero || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Dado M3 - DIN 934 Class 8 Nero || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 20 A.png|Step A
+File:Eje Y-Paso 20 B.png|Step B
+File:Eje Y-Paso 20 C.png|Step C
+File:Eje Y-Paso 20 D.png|Step D
+File:IMG 3129.png|Step E
+</gallery>
+
+====Unione dell'asse Y con l'asse X e Z: installare gli assi====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Y-Paso 18 C.png|100px|]]|| Asse Y|| 1
+|-align="center"
+| [[File:EjeXZ.png|100px|]]|| Assi X e Z || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 21 A.png|Step A
+File:Eje Y-Paso 21 B.png|Step B
+File:Eje Y-Paso 21 C.PNG|Step C
+</gallery>
+
+====Unione dell'asse Y X e Z: Montare e avvitare i dadi====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|100px|]]|| Assemblaggio step21 || 1
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]]|| Chiave stampata fissa 10 (M6) - 13 (M8) - 17 (M10)  || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Eje Y-Paso 22A.PNG|Step A
+</gallery>
+
+
+===Estrusore===
+
+====Preparare il carrello====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]]|| Carrello asse X A || 1
+|-align="center"
+| [[File:Eje x Carro B.png|100px|]]|| Carrello asse X B || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| Bullone M3x20 - DIN-912 8.8 Class Nero || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Dado M3 - DIN 934 Class 8 Nero  || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Extrusor-Paso 1 A.png|Step A
+File:Extrusor-Paso 1 B.png|Step B
+</gallery>
+
+====Posizionare il carrello nell'asse X====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Extrusor-Paso 1 B.png|100px|]]|| Step assemblaggio 1 || 1
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|100px|]]|| Prusa || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Extrusor-Paso 2 A.png|Step A
+File:Paso 2 B extrusor.png|Step B
+File:Extrusor-Paso 2 B.png|Step C
+File:Extrusor-Paso 2 C.png|Step D
+</gallery>
+
+====Fissaggio del carrello con una fascetta====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Extrusor-Paso 2 B.png|100px|]]|| Step assemblaggio 2 || 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Fascetta nera 100 x 2.5mm || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Extrusor-Paso 3 A.png|Step A
+File:Extrusor-Paso 3 B.png|Step B
+File:Extrusor-Paso 3 C.png|Step C
+File:Extrusor-Paso 3 D.png|Step D
+</gallery>
+
+::<gallery>
+File:Extrusor-Paso 3 E.png|Step E
+</gallery>
+
+====Posizionare la cinghia sull'asse X====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]]|| Cinghia 6mmx1m GT2 || 1
+|-align="center"
+| [[File:Extrusor-Paso 3 E.png|100px|]]|| Step assemblaggio 3 || 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Fascetta nera 100 x 2.5mm || 4
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Extrusor-Paso 4 A.PNG|Step A
+File:Extrusor-Paso 4 B.png|Step B
+File:Extrusor-Paso 4 C.png|Step C
+</gallery>
+
+::<gallery>
+File:Extrusor-Paso 4 D.png|Step D
+File:Extrusor-Paso 4 E.png|Step E
+File:Extrusor-Paso 4 F.PNG|Step F
+</gallery>
+
+====Avvitare il supporto dell'estrusore====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Soporte Extrusor Witbox.png|100px|]]|| Supporto estrusore || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Bullone M3x10 - DIN-912 8.8 Class Nero || 2
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Extrusor-Paso 5 A.png|Step A
+File:Extrusor-Paso 5 B.png|Step B
+</gallery>
+
+====Posizionare l'estrusore====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Extrusor Witbox.png|100px|]]|| Estrusore della Witbox || 1
+|-align="center"
+| [[File:Tornillo M4x6.png|100px|]]|| Bullone M4 x 6mm DIN-912 8.8 Class (con intaglio per Allen 2.5mm) || 2
+|-
+|}
+
+::'''Assemblaggio:'''
+
+
+::'''Nota: Questo step è necessario per rimuovere l'ugello dall'estrusore.'''
+::'''Nota: Fissare con il bullone l'estrusore.'''
+
+::<gallery>
+File:Extrusor-Paso 6 A.png|Step A
+File:Extrusor-Paso 6 B.png|Step B
+File:Extrusor-Paso 6 C.png|Step C
+</gallery>
+
+====Posizionare l'ugello e l'Hot end====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| Bullone M3 x20 - DIN-912 8.8 Class Nero || 1
+|-align="center"
+| [[File:Tobera.png|100px|]]|| Ugello blower dell'estrusore della Witbox || 1
+|-align="center"
+| [[File:Seguridad hot End.png|100px|]]|| Hot End || 1
+
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: L'Hot end è un componente opzionale e non è necessario per una corretta stampa, ma il suo utilizzo è molto raccomandato per evitare surriscaldamenti.'''
+
+::<gallery>
+File:Extrusor-Paso 7AA.PNG|Step A
+File:Extrusor-Paso 7BB.PNG|Step B
+File:Extrusor-Paso 7CC.png|Step C
+</gallery>
+
+====Posizionare il vetro sulla base====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:C05I070083.png|100px|]]|| Vetro 220x220x3mm || 1
+|-align="center"
+| [[File:Binder Clip Negro (35x10mm).png|100px|]]|| Clip (35x10mm) || 4
+|-
+|}
+
+::'''Assemblaggio:'''
+
+
+::<gallery>
+File:Extrusor-Paso 7 A.png|Step A
+File:Extrusor-Paso 7 B.png|Step B
+File:Extrusor-Paso 7 C.png|Step C
+</gallery>
+
+===Elettronica===
+
+====Posizionare la RAMPS 1.4====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]]|| Ramps 1.4 || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| Bullone M3x20 - DIN-912 Class 8.8 Nero || 2
+|-align="center"
+| [[File:Soporte para RAMPS.PNG|100px|]]|| Supporto stampato per la Ramps || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Electrónica-Paso 1 A.png|Step A
+File:Electrónica-Paso 1 B.png|Step B
+File:Electrónica-Paso 1 D.png|Step C
+</gallery>
+
+====Preparare il pannello di controllo LCD====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+
+|-align="center"
+| [[File:Panel de Control LCD.PNG|100px|]]|| Pannello di controllo LCD || 1
+|-align="center"
+| [[File:Soporte LCD bq.png|100px|]]|| Supporto stampato per LCD || 2
+|-align="center"
+| [[File:Bisagra LCD bq.png|100px|]]|| Cerniera stampata per LCD || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Bullone M3x10 - DIN-912 Class 8.8 Nero || 4
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| Bullone M3x20 - DIN-912 Class 8.8 Nero|| 2
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Electrónica-Paso 2 A.png|Step A
+File:Electrónica-Paso 2 B.png|Step B
+File:Electrónica-Paso 2 C.png|Step C
+File:Electrónica-Paso 2 D.png|Step D
+</gallery>
+
+====Montare il pannello di controllo LCD sul frame====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Electrónica-Paso 2 D.png|100px|]]|| Assemblaggio step 2 || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Dado M3 - DIN 934 Class 8 Nero || 2
+
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Electronica-Paso 3 A.PNG|Step A
+File:Electrónica-Paso 3 B.png|Step B
+File:Electrónica-Paso 3 C.png|Step C
+</gallery>
+
+===Inserire i cavi nella catena portacavi dell'asse X===
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Catena portacavi 25|| 1
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Catena portacavi 27|| 1
+|-align="center"
+| [[File:Kit de cables Extrusor.PNG|100px|]]|| Kit cavi estrusore (Cavo del motore Nema (con connettore) + Cavo del Termistore con connettore + cavo ventola e cavo del ventilatore + elemento riscaldante) || 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: Introdurre i cavi singolarmente'''
+
+::<gallery>
+File:Electrónica-Paso 4 A.png|Step A
+File:Electrónica-Paso 4 B.png|Step B
+File:Electrónica-Paso 4 C.png|Step C
+File:Electrónica-Paso 5 A.png|Step D
+</gallery>
+
+====Posizionare la catena portacavi dell'asse X====
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+
+|-align="center"
+| [[File:Electrónica-Paso 5 A.png|100px|]]|| Catena portacavi con cavi dell'asse X|| 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: La catena portacavi da 25 collega il carrello dell'asse X con la fine dell'asse X.'''
+
+::<gallery>
+File:Electrónica-Paso 5 A.png|Step A
+File:Electrónica-Paso 5B.PNG|Step B
+File:Electrónica-Paso 5 C.PNG|Step C
+</gallery>
+
+::<gallery>
+File:Electronica-Paso 5 D.PNG|Step D
+File:Electrónica-Paso 5 E.PNG|Step E
+File:Electrónica-Paso 5 F.png|Step F
+</gallery>
+
+====Introdurre i cavi dell'asse X nella catena portacavi dell'asse Z.====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+|-align="center"
+| [[File:Electrónica-Paso 5 F.png|100px|]]|| Assemblaggio step 5|| 1
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]]|| Cavo del fine-corsa con connettore 3pin femmina con lunghezza 85 cm|| 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: Introdurre nella catena portacavi dell'asse Z il motore dell'asse Z e il cavo del fine-corsa.'''
+
+::<gallery>
+File:Electronica-Paso 6 A.PNG|Step A
+File:Electronica-Paso 6 B.PNG|Step B
+</gallery>
+
+::'''Nota: La catena portacavi da 27 unisce la fine dell'asse X sinistro con  la parte dell'asse Z in basso a sinistra.'''
+
+::<gallery>
+File:Electronica-Paso 6 C.PNG|Step C
+File:Electronica-Paso 6 D.PNG|Step D
+File:Electronica-Paso 6 E.PNG|Step E
+</gallery>
+
+====Preparare le ventole====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+
+|-align="center"
+| [[File:Ventilador 50x50mm.png|100px|]]||Ventola 50 x 50mm|| 1
+|-align="center"
+| [[File:Soporte ventilador RAMPS.PNG|100px|]]|| Supporto stampato per la ventola|| 1
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]]|| Bullone M3 x16 - DIN-912 8.8 Class Nero|| 2
+|-
+|}
+::'''Assemblaggio:'''
+
+::<gallery>
+File:Electrónica-Paso 8 A.png|Step A
+File:Electrónica-Paso 8 B.png|Step B
+</gallery>
+
+====Cablaggio e guida dei cavi====
+
+=====Schema di collegamento dei cavi=====
+
+
+[[File:Diagrama conexionado Prusa i3 v03.jpg|800px|]]
+
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+
+|-align="center"
+| [[File:Brida Negra.png|100px|]]||Fascetta nera 100 x 2.5mm|| 11
+|-align="center"
+| [[File:Preparación del cable de la fuente G.png|100px|]]|| Cavo alimentatore|| 1
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]]|| Cavo del fine-corsa con connettore 3pin femmina con lunghezza 40 cm|| 2
+|-   
+|}
+
+=====Collegamento dell'estrusore=====
+
+::<gallery>
+File:Electronica-Paso 8 A.PNG|Step A
+File:Electronica-Paso 8 B.PNG|Step B
+File:Electronica-Paso 9 C.PNG|Step C
+</gallery>
+
+::'''Nota: Usare una fascetta per i cavi dell'estrusore.'''
+
+::<gallery>
+File:Electronica-Paso 9 D.PNG|Step D
+File:Electronica-Paso 9 E.PNG|Step E
+</gallery>
+
+=====Cablaggio dei motori=====
+
+::'''Nota: Usare una fascetta per i cavi dei motori.'''
+
+::<gallery>
+File:Guiadode cables A.png|Step A
+File:Guiado de los cables B.PNG|Step B
+</gallery>
+
+=====Cablaggio del fine-corsa=====
+
+::<gallery>
+File:Guiado de los cables AA.PNG|Step A
+File:Guiado de los cables AB.PNG|Step B
+File:Guiado de los cables AC.PNG|Step C
+</gallery>
+
+=====Cablaggio e guida dei cavi della RAMPS=====
+
+::'''Nota: Usare una fascetta per i cavi.'''
+
+::<gallery>
+File:Guiado de los cables AAA.PNG|Step A
+File:Guiado de los cables AAB.PNG|Step B
+File:Guiado de los cables AAC.PNG|Step C
+</gallery>
+
+::'''Nota: Guidare i cavi attraverso il pezzo stampato che tiene la RAMPS e fissarli con le fascette.'''
+::'''Nota: Collegare il piatto fisso ai cavi delle ventole e dell'alimentatore.'''
+
+::<gallery>
+File:Guiado de los cables AAD.PNG|Step D
+File:Guiado de los cables AAE.PNG|Step E
+File:Guiado de los cables AAF.PNG|Step F
+</gallery>
+
+====Posizionare le ventole====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+
+|-align="center"
+| [[File:Electrónica-Paso 8 B.png|100px|]]|| Assemblaggio step 8|| 1
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]]|| Bullone M3x12 - DIN-912 Class 8.8 Nero|| 2
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota:  Disconnettere il pannello di controllo LCD della Ramps prima di posizionare la ventola e passalo nel foro del pezzo in lavorazione.'''
+
+::<gallery>
+File:Colocar ventilador-A.png|Step A
+File:Colocar ventilador-B.png|Step B
+File:Colocar ventilador-C.png|Step C
+</gallery>
+
+====Posizionamento del supporto del filamento====
+
+::'''Materiali necessari:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+
+|-align="center"
+| [[File:Soporte rollos.png|100px|]]||Supporto del filamento|| 1
+|-
+|}
+
+::'''Assemblaggio:'''
+
+::'''Nota: Disconnettere il pannello di controllo LCD della Ramps prima di posizionare la ventola e passarlo nel foro predisposto.'''
+
+::<gallery>
+File:Electrónica-Paso 10 A.png|Step A
+File:Electrónica-Paso 10 B.png|Step B
+File:Electronica-Paso 10 C.PNG|Step C
+</gallery>
+
+==Impostazioni della stampa==
+
+===Impostazione dell'asse Z===
+
+
+::Prima di iniziare a stampare è necessario regolare il bullone che regola l'altezza dell'asse Z in modo che l'estrusore sia all'altezza giusta dalla base. Per fare ciò, seguire le seguenti istruzioni:
+
+::::-Bilanciare gli estremi dell'asse Z e assicurarsi che entrambi siano alla stessa altezza.
+
+::::<gallery>
+File:Ajuste eje Z-Paso A.PNG|Step A
+</gallery>
+
+::::-Stringere il bullone di regolazione senza forzare.
+
+::::<gallery>
+File:Ajuste eje Z-Paso B.PNG|Step B
+</gallery>
+
+::::-Utilizzando il pannello di controllo LCD e portare l'estrusore all'origine.
+
+::::::::'''Control > Movimento degli assi  > Portare all'origine'''
+
+::::<gallery>
+File:Ajuste eje Z-Paso C.PNG|Step C
+File:Ajuste eje Z-Paso D.PNG|Step D
+</gallery>
+
+::::'''Nota: Verificare manualmente che tutti i sensori dei fine-corsa tocchino i rispettivi assi.'''
+::::-Aggiustare la posizione del bullone  del sensore del fine-corsa e ripetere lo step precedente (portare l'asse Z all'origine).
+
+::::<gallery>
+File:Ajuste eje Z-Paso E.PNG|Step E
+</gallery>
+
+::::-Se qualcosa non è ben impostato ripetere gli steps precedenti, fino a quando non tocca la base. 
+
+::::<gallery>
+File:Ajuste eje Z-Paso F.PNG|Step F
+</gallery>
+
+===Livellamento della base===
+
+
+::Dopo avere impostato l'asse Z, è necessario livellare la base, in modo che sia completamente parallela all'asse X. 
+
+::::Utilizzando il pannello di controllo LCD avviare il programma di livellamento. 
+
+::::::'''Control > Livellare base'''
+
+::Il programma sposta l'estrusore in tre punti della base. Per ogni punto, con l'ausilio di un foglio di carta tra l'estrusore e la base in vetro regolare i bulloni con la molla fino a quando si percepisce una leggera frizione.
+
+::<gallery>
+File:Nivelado de la base A.PNG|Step A
+File:Nivelado de la base B.PNG|Step B
+File:Nivelado de la base C.PNG|Step C
+File:Ajuste eje Z-Paso E.PNG|Step D
+</gallery>
+
+===Otturazione dell'estrusore===
+
+::Se si ottura il filamento nell'estrusore, seguire i seguenti steps: 
+::::Riscaldare l'estrusore a 220°C e inserire l'ago da 0.4mm nell'ugello. Introdurlo fino a farlo uscire dall'altro estremo e cercare di rimuovere completamente la plastica incastrata.
+
+
+::<gallery>
+File:Atasco extrusor.PNG|Step A
+</gallery>
+----
+
+==Ciao mondo: La tua prima stampa==
+
+::Se si sono seguiti tutti i passaggi la Prusa i3 Hephestos è pronta per realizzare la prima stampa 3D! 
+
+::Il primo passo è trasformare il disegno 3D in formato .stl. Per fare questo, è possibile utilizzare uno dei seguenti programmi:
+
+::::'''Guida Slic3r:'''                         https://www-cdn.bq.com/file/Witbox/Manual_Slic3r_ES.pdf
+::::'''Guida Repetier-Host:'''    https://www-cdn.bq.com/file/Witbox/Manual_Repetier_ES.pdf
+::::'''Guida Cura 3D:'''                    https://www-cdn.bq.com/file/Witbox/Manual_Cura_ESP.pdf
+
+::'''Nota: Ricorda che l'area di stampa della Prusa i3 Hephestos è di 215x210x180mm.'''
+
+
+::Dopo aver ottenuto il g-code per il pezzo, salvare il file su una scheda SD. Inserire la scheda SD nello slot del pannello di controllo LCD. Accedi al menu principale e seleziona "Menu dell'SD". Ora seleziona il g-code del file. La stampante si avvierà automaticamente.  È possibile visualizzare i progressi del pezzo e della temperatura di estrusione dal pannello LCD della stampante.  Quando la stampa è completata togliere la base di vetro allentando i clip. Con la base in vetro appoggiata su un tavolo rimuovere i pezzi con molta attenzione. 
+
+::'''Per fare in modo che il pezzo aderisca bene alla base è importante applicare un sottile strato di lacca!'''
+
+==Allegati==
+
+===Caricamento del firmware===
+
+Per caricare un nuovo firmware seguire i seguenti steps: 
+
+1. Scaricare il firmware. Nel RepRap wiki puoi trovare una lista di firmware disponibili:
+
+    Link: http://reprap.org/wiki/List_of_Firmware
+
+2. Questi sono alcuni dei firmware più conosciuti più il Marlin con le modifiche Hephestos:
+      
+        Marlin: http://reprap.org/wiki/Marlin
+        Sprinter: http://reprap.org/wiki/Sprinter
+        Marlin Hephestos: [[File:Marlin Hephestos.zip]]
+
+3. Scarica e installa il software Arduino dal sito:
+
+         Link: http://www.arduino.cc/en/Main/Software
+
+4. All'interno della cartella del firmware prescelto,aprire con l'IDE di Arduino il file con estensione .ino. 
+ 
+5. Una volta aperto, apparirà una scheda con il nome di "configuration.h". Qui è possibile modificare le impostazioni della stampante. 
+
+6. Quando sono state effettuate tutte le modifiche collegare il computer alla scheda Ramps 1.4 attraverso il cavo USB e selezionare nel menu strumenti dell'IDE di Arduino il tipo di scheda (Arduino Mega 2560) e la porta seriale corrispondente. Cliccare sul tasto upload per caricare il firmware sulla stampante.
+
+===Calibrazione delle guide===
+
+Materiali necessari
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Parte
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantità
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]]||Motore Nema 17 || 2
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Fine-corsa || 1
+|-align="center"
+| [[File:Extrusor Witbox.png|100px|]] || Estrusore della Witbox || 1
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]] || Ramps 1.4 || 1
+|-align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|100px|]] || Alimentatore 220 AC 12 DC 100W || 1
+|-align="center"
+| [[File:Polimetro.png|100px|]] || Multimetro || 1
+|-align="center"
+| [[File:Destornillador trimmer.PNG|100px|]] || Cacciavite ceramico per taratura || 1
+|-align="center"
+| [[File:Clemas.png|100px|]] || Morsetto || 1
+|-align="center"
+| [[File:Cable USB tipo B 1,8 metros.png|100px|]] || Cavo USB tipo B di 1.8 m || 1
+|-align="center"
+| - || Computer con Pronterface || 1
+|-
+|}
+
+Questo step dev'essere ripetuto per tutti i drivers, avrai bisogno di due motori per la calibrazione del driver dell'asse Z.
+
+Corrente per ogni driver
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Guida
+! scope="col" class="unsortable" | Corrente (mA)
+
+|-align="center"
+| X Axis||250
+|-align="center"
+| Y Axis ||250
+|-align="center"
+| Z Axis ||450
+|-align="center"
+| Extruder ||680
+|-
+| Arduino con RAMPS|| apross. 74 (non regolabile)
+|-
+|}
+
+<gallery>
+File:Drivers correspondencia.png
+</gallery>
+
+====Cablaggio====
+
+È necessario collegare un sensore di fine-corsa e il termistore (Questo è dovuto alla protezione del firmware.) 
+
+<gallery>
+File:Calibracion Drivers-Paso 1 A.png|Step A
+File:Calibracion Drivers-Paso 1 B.png|Step B
+</gallery>
+
+====Preparazione multimetro====
+
+Collegare il multimetro in serie tra la scheda e l'alimentatore, e configurarlo per misurare la corrente (A) in continua.
+
+<gallery>
+File:Calibracion Drivers-Paso 2 A.png|Step A
+File:Calibracion Drivers-Paso 2 B.png|Step B
+</gallery>
+
+====Calibrazione dei drivers====
+
+Alimentare la scheda come da immagine sopra. La tensione misurata sarà di circa 74mA (Se è inferiore non preoccuparsi, il valore è specifico per ogni scheda e può variare). Aprire il programma Pronterface (Link sotto). Dal programma selezionare la porta corrispondente. Per misurare la corrente per ogni motore passo-passo è necessaria l'attivazione dello stesso; Per attivare un motore è necessario inviare il comando di movimento dal programma (Utilizzare le frecce dell'interfaccia Pronterface per spostare ogni asse). Fare riferimento alla tabella precedente e per ogni asse, regolare il trimmer del driver corrispondente con l'ausilio di un cacciavite ceramico e fare in modo che la tensione letta sul multimetro sia (assorbimento motore)+74mA; per esempio per l'asse X: 250ma+74ma = 324 mA.
+Per calibrare il motore dell'estrusore bisogna pre-riscaldarlo (Con il pulsante corrispondente nell'interfaccia HEAT o inviare il comando M302); Questo è dovuto alla protezione del firmware per evitare un'estrusione fredda.
+Prima di calibrare il driver successivo bisogna resettare la scheda; In questo modo si misurerà esclusivamente la corrente richiesta dal driver che si sta calibrando.
+
+
+<gallery>
+File:Polimetro 1.png|Step A
+File:Pronterface.PNG|Step B
+File:Calibracion Drivers-Paso 1 B.png|Step C
+File:Polimetro 2.png|Step D
+</gallery>
+
+Pronterface donwload link: http://reprap.org/wiki/Printrun

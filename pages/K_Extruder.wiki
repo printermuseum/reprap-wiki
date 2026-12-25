@@ -1,0 +1,62 @@
+{{Development
+|image = K Extruder.jpg|100px
+|status = working
+|description = 42 Stepper motor Extruder Driver
+|license = GPL
+|author = Chris
+|reprap = Mendel
+|cadModel = [http://www.rdmcu.com/data/K_Extruder/K_Extruder_STLs.zip cad files]
+|categories = [[:Category:Extruders|Extruders]][[Category:Extruders]], [[:Category:Cold End|Cold End]][[Category:Cold End]],[[:Category:Hot End|Hot End]][[Category:Hot End]]
+}}
+
+
+== Introduction ==
+
+This page describes the K extruder for RepRap Mendel.
+
+This extruder is designed to work with a supply of 3mm diameter plastic feedstock.  If you want to use 1.75mm diameter plastic, [[RepRap_Universal_Mini_Extruder|see this extruder instead]].
+
+The K Extruder is based on [http://www.thingiverse.com/thing:15718 Minimalistic Mk7 replacement].
+
+[[File:K Extruder.jpg|500px]]
+
+I wanted to design a single extruder driver that could
+
+# Be bolted to the X carriage of Mendel and run as a normal extruder,
+# Be mounted with [[J Head Nozzle]], and
+# it is easy to assembly.
+
+== Features ==
+
+# A small filament driver means that the motor runs on low current; 
+# We use screw tap to make the filament driver;
+# A large motor with high torque, do not need gears;
+# Uses the 623 bearing;
+# Designed to work at higher extrude speeds than the old Mendel extruder, giving shorter build times;
+# The back is open to make it easy to clean the teeth of the drive gear.
+
+== Where to get it ==
+#rp3d.com: [http://www.rp3d.com/index.php?main_page=product_info&cPath=4_8&products_id=9&zenid=864skac9bkmu48q85rmtrit682 rp3d.com]
+
+== Documents ==
+The PDF version can be found here:[http://www.rdmcu.com/data/K_Extruder/K_Extruder.pdf K_Extruder.pdf]
+
+[[File:K extruder_01.jpg|1024px]]
+[[File:K extruder_02.jpg|1024px]]
+[[File:K extruder_03.jpg|1024px]]
+[[File:K extruder_04.jpg|1024px]]
+[[File:K extruder_05.jpg|1024px]]
+[[File:K extruder_06.jpg|1024px]]
+[[File:K extruder_07.jpg|1024px]]
+[[File:K extruder_08.jpg|1024px]]
+[[File:K extruder_09.jpg|1024px]]
+[[File:K extruder_10.jpg|1024px]]
+[[File:K extruder_11.jpg|1024px]]
+[[File:K extruder_12.jpg|1024px]]
+[[File:K extruder_13.jpg|1024px]]
+[[File:K extruder_14.jpg|1024px]]
+[[File:K extruder_15.jpg|1024px]]
+[[File:K extruder_16.jpg|1024px]]
+[[File:K extruder_17.jpg|1024px]]
+[[File:K extruder_18.jpg|1024px]]
+[[File:K extruder_19.jpg|1024px]]

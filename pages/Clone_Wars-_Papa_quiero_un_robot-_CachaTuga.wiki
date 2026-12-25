@@ -1,0 +1,104 @@
+[[File:CachaTuga.jpg|thumb|250px]]
+==Objetivo==
+
+El objetivo es hacer un cacharro tipo tortuga de [http://es.wikipedia.org/wiki/Logo_(lenguaje_de_programaci%C3%B3n)  logo] con las siguientes características:
+*Que se pueda programar fácilmente con herramientas de programación gráfica
+*Barato
+*Reproducible y modificable
+*Que cumpla el principio de <math>Hardware Libre^2</math> (by [http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main Obijuan])
+
+===Idea inicial===
+*Herramienta de programación gráfica: [http://seaside.citilab.eu/scratch/arduino S4A]
+*Cerebro del cacharro: Arduino Uno
+*Conexión arduino/S4A: módulo bluetooth [http://www.instructables.com/id/Cheap-2-Way-Bluetooth-Connection-Between-Arduino-a/ HC05]
+*Ruedas: dos servos de rotación continua
+*Accionador del lápiz: servo normal
+*Retroalimentación: ¿[http://ferretrobotics.blogspot.com.es/2011/01/interfacing-optical-mouse-usb-with-pic.html ratón óptico]?
+
+===Fuentes===
+Las fuentes que voy generando se pueden encontrar en el repositorio de [https://bitbucket.org/jmartinz/cachatuga/src bitbucket]
+
+==Iteración 0==
+===Objetivos===
+# Conectar S4A con Arduino a través del módulo bluetooth HC05
+# Crear un prototipo físico funcional
+# Crear las siguientes primitivas en S4A para mover el cacharro:
+#* ''Mover tortuga'' n pasos hacia:
+#** adelante
+#** atrás
+#* ''Girar tortuga'' n grados a la: 
+#** izquierda
+#** derecha
+#* ''Lápiz de tortuga arriba''
+#* ''Lápiz de tortuga abajo''
+
+===Implementación===
+La conexión Arduino-Scratch ya lo tienen solucionada la gente de [http://seaside.citilab.eu/scratch/arduino S4A]. Para utilizar S4A con CachaTuga hay que solucionar un par de temas:
+*Hacer funcionar S4A con un módulo bluetooth HC05:
+**<span style="color: green; ">Solucionado en WIN 7</span>. "Sólo" hay que cambiarle al módulo la velocidad de operación a 38.400 bps
+**<span style="color: red; ">En Ubuntu 12.01 no soy capaz de hacerlo funcionar</span>. He hecho un enlace simbólico de /dev/ttyACM1 a /dev/rfcomm0 (parece que Scratch sólo lee  ttyUSBX en el caso de que sea una versión anterior a las Uno o ttyACMX si es posterior).  Al arrancar S4A salta la ventana que pide la contraseña para emparejar el módulo, pero después lo "desempareja"... Supongo que pasará algo parecido a lo que cuentan en este artículo de [http://letsmakerobots.com/node/30915 LMR]...
+*Retroalimentación: Toda la lógica se hace en el PC, en el arduino "sólo" hay un sketch que escucha y envía información. Esto habría que cambiarlo para que el  μC haga el trabajo de calcular cuando el robot ha avanzado "un paso" o detecte un borde y en squeak se haga la programación tipo logo (andar 4 pasos, girar 30 grados...). Este tema se intentará resolver en otra iteración.
+
+==== Prototipo físico ====
+Para conectar el módulo HC05 al Arduino he utilizado el [http://txapuzas.blogspot.com.es/2009/12/paperbluetooth-bluetooth-shield-para.html PaperBluetooth: Bluetooth Shield para Arduino] de Txapuzas.
+
+He utilizado cartón-pluma como base para todo y para la estructura donde va montado el bolígrafo.
+
+De un [http://www.robotshop.com/Images/xbig/en/dagu-adventure-robot-kit-B.jpg Dagu Adventure Robo Kit] he canibalizado los servos.
+
+==== Modificación del código  S4A ====
+
+Más detalles en [[Clone_Wars:_Papa_quiero_un_robot:_CachaTuga:_S4A#Iteración 0]]
+
+===== Nuevos Bloques añadidos =====
+
+Para añadir los nuevos bloques correspondiente a las cuatro primitivas hay que hacerlos siguiente:
+
+#En la clase ArduinoScratchSpriteMorph bajo el protocolo  cachatuga commands crear las nuevas variables:
+#*turtleBotDirections
+#*turtleBotDirections  
+#Para poder utilizarlas hay que añadirla en el método uncoloredargMorphFor de la clase CommandBlockMorph  de la categoría  Scratch-Blocks
+# Finalmente se pueden añadir los bloques en la categoría de sistema  S4A en la clase ArduinoScratchSpriteMorph en el método blockSpecs. He añadido los siguientes bloques:
+#*turtle move %n steps
+#*turtle turn %n grades %j
+#*turtle pen up
+#*turtle pen down
+
+===== Nuevos Métodos añadidos ===== 
+En la categoría de sistema  S4A en la clase ArduinoScratchSpriteMorph  en el protocolo cachatuga commands he añadido los siguientes métodos:
+*turtleGo: steps direction: direction
+*turtlePenDown
+*turtlePenUp
+*turtleTurn: grades direction: direction
+
+===Resultado===
+
+Prototipo funcional. Desde S4A se le puede decir que vaya hacia adelante, hacia atrás, que gire a izquierda o derecha o que levante y baje el boli. Seguirá avanzando en la dirección indicada hasta que no se le diga lo contrario. Al no estar calibrados los servos, hacia adelante una rueda va más rápida que otra.
+
+*Foto del prototipo CachaTuga v0:
+[[File:CachaTugaProtov0.jpg|400px|thumb|center]]
+
+
+*Vídeo del prototipo:
+<videoflash type="youtube">rUURbmR_Hpo|320|240</videoflash>
+
+
+*Pantalla de S4A con las nuevas primitivas:
+[[File:S4Amod.JPG|800px|thumb|center]]
+
+==Proyectos==
+
+{| class="wikitable"
+|-
+|
+[[File:Papaquierounrobot.jpg|border|100px|link=Clone Wars: Papa quiero un robot]]
+| [[Clone Wars: Papa quiero un robot|¡Papá quiero un robot!]]
+|}
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category :Papa quiero un robot/es |Papá quiero un robot]]

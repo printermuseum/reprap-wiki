@@ -1,0 +1,195 @@
+{{Languages|RepRap_Morgan_extended_BOM}}
+
+This article is the extended version of a material list for the [[RepRap Morgan]]. By [[User:RobertKuhlmann|Robert Kuhlmann]].
+
+Thanks to Quentin Harley for his permission and for his outstanding RepRap Morgan-project.
+
+= Introduction =
+I've decided to start this page not only to show my Morgan-project, but to enable a seperate development branch of Quentin Harleys outstanding work and to post my ideas without intervening with Quentin's work.
+I would be honored, of course, if some of the ideas that may evolve over here, finally make it into Quentin's project.
+
+On the other hand I'll try to keep this project up to date with Quentin's progresses and ideas to make this a very progressive and attractive Morgan-project.
+
+This side is still under construction, but I've decided to give it to the public now, because some files and ideas may already be of interest for the community.
+
+You may use all the files and ideas for free and with no restrictions, except of claiming they were your own work.
+If you want to derive your own Morgan-project from here, feel free to do so, but please let this project go its own path. You can, of course, discuss any aspect on the discussion page here and I'd be very happy and thankful for comments, critics and recommendations.
+
+The parts published here are used in my own RepRap Morgan project. My [[User:RobertKuhlmann/RepRap Morgan|virtual Morgan]] has a real brother in a similar state. The virtual Morgan is used as proof for the measurements of the parts in this BOM. While building the virtual Morgan, many corrections on the parts have been done already. If you find mismatches or faults, please let me know, so I can update this BOM and keep it in the best possible state.
+
+= News =
+This section will give some brief information about the last changes.
+
+*Update 08/20/2013:
+:News-section established.
+:Regarding to an idea in Quentin Harleys forum ([http://reprap.harleystudio.co.za/?forum=morgan-builders-forum Morgan Builders Forum]) I designed a new version of the bed-z-mount-bracket to fit with the "Threadless Ball Screw"-project from Mark Sollack ([http://www.thingiverse.com/thing:112718 Thingiverse Thing 112718]). It raises the vitamin count for the Morgan a bit, but you don't need any threaded rod or trapezoid rod, no anti backlash spring and no z-axis-nuts any more, just 3 small bearings (size 624 or 623), some nuts and screws and one printed part.
+:I love that thing, because its as charming as the Morgan itself.
+
+*Update 09/06/2013:
+:After Quentin checked the assembly instructions, he noticed some minor flaws, that are corrected now.
+:In Detail:
+:- The Theta arm b has no 608-bearing hole anymore and therefore the assembly needs one 608-bearing less.
+:- There were two extra M8 nuts in the assembly of the PSI arm, that are removed now.
+:- As a follow up I had to modify the V3-toolhead.
+:The respective files and drawings are all up to date now. Thanks to Quentin for the tips.
+
+= Printed parts =
+You find the original SCAD-file from Quentin Harley, that does all his original parts, over here:
+[https://github.com/qharley/Morgan/blob/master/source/Reprap_Morgan-v1.00.scad Original Morgan SCAD-file]
+
+I've redrawn all printed parts to ease modifications for me, because I'm working with Autodesc Inventor.
+
+<gallery>
+File:01-pvc pipe support a.png|01-pvc_pipe_support_a [http://reprap.org/mediawiki/images/8/8b/01-pvc_pipe_support_a.pdf pdf] [http://reprap.org/mediawiki/images/d/d5/01-pvc_pipe_support_a.ipt ipt] [http://reprap.org/mediawiki/images/4/4c/01-pvc_pipe_support_a.stl stl] Qty: 2
+File:02-pvc_pipe_support_b.png|02-pvc_pipe_support_b [http://reprap.org/mediawiki/images/1/13/02-pvc_pipe_support_b.pdf pdf] [http://reprap.org/mediawiki/images/d/d2/02-pvc_pipe_support_b.ipt ipt] [http://reprap.org/mediawiki/images/1/11/02-pvc_pipe_support_b.stl stl] Qty: 2
+File:03-z_mount_bottom_8mm.png|03-z_mount_bottom_8mm [http://reprap.org/mediawiki/images/9/98/03-z_mount_bottom_8mm.pdf pdf] [http://reprap.org/mediawiki/images/a/a3/03-z_mount_bottom_8mm.ipt ipt] [http://reprap.org/mediawiki/images/a/ac/03-z_mount_bottom_8mm.stl stl] Qty: 1
+File:04-z_mount_top_8mm.png|04-z_mount_top_8mm [http://reprap.org/mediawiki/images/f/f8/04-z_mount_top_8mm.pdf pdf] [http://reprap.org/mediawiki/images/5/56/04-z_mount_top_8mm.ipt ipt] [http://reprap.org/mediawiki/images/2/27/04-z_mount_top_8mm.stl stl] Qty: 1
+File:05-motormount short.png|05-motormount short [http://reprap.org/mediawiki/images/7/7b/05-motormount_short.pdf pdf] [http://reprap.org/mediawiki/images/7/7a/05-motormount_short.ipt ipt] [http://reprap.org/mediawiki/images/3/31/05-motormount_short.stl stl] Qty: 1
+File:06-motormount tall.png|06-motormount tall [http://reprap.org/mediawiki/images/4/4a/06-motormount_tall.pdf pdf] [http://reprap.org/mediawiki/images/2/21/06-motormount_tall.ipt ipt] [http://reprap.org/mediawiki/images/d/d6/06-motormount_tall.stl stl] Qty: 1
+File:07-drivewheel rod.png|07-drivewheel rod [http://reprap.org/mediawiki/images/b/b0/07-drivewheel_rod.pdf pdf] [http://reprap.org/mediawiki/images/2/23/07-drivewheel_rod.ipt ipt] [http://reprap.org/mediawiki/images/e/eb/07-drivewheel_rod.stl stl] Qty: 1
+File:08-drivewheel_tube.png|08-drivewheel_tube [http://reprap.org/mediawiki/images/9/9d/08-drivewheel_tube.pdf pdf] [http://reprap.org/mediawiki/images/7/72/08-drivewheel_tube.ipt ipt] [http://reprap.org/mediawiki/images/4/47/08-drivewheel_tube.stl stl] Qty: 1
+File:09-22mm 6805 bearing adaptor.png|09-22mm 6805 bearing adaptor [http://reprap.org/mediawiki/images/f/fa/09-22mm_6805_bearing_adaptor.pdf pdf] [http://reprap.org/mediawiki/images/0/0c/09-22mm_6805_bearing_adaptor.ipt ipt] [http://reprap.org/mediawiki/images/a/a2/09-22mm_6805_bearing_adaptor.stl stl] Qty: 1
+File:10-bed arm left 8mm.png|10-bed arm left 8mm [http://reprap.org/mediawiki/images/c/c5/10-bed_arm_left_8mm.pdf pdf] [http://reprap.org/mediawiki/images/8/8d/10-bed_arm_left_8mm.ipt ipt] [http://reprap.org/mediawiki/images/6/60/10-bed_arm_left_8mm.stl stl] Qty: 1
+File:11-bed arm right 8mm.png|11-bed arm right 8mm [http://reprap.org/mediawiki/images/8/82/11-bed_arm_right_8mm.pdf pdf] [http://reprap.org/mediawiki/images/c/c4/11-bed_arm_right_8mm.ipt ipt] [http://reprap.org/mediawiki/images/d/d4/11-bed_arm_right_8mm.stl stl] Qty: 1
+File:12-bed z mount bracket.png|12-bed z mount bracket [http://reprap.org/mediawiki/images/7/73/12-bed_z_mount_bracket.pdf pdf] [http://reprap.org/mediawiki/images/c/c1/12-bed_z_mount_bracket.ipt ipt] [http://reprap.org/mediawiki/images/3/32/12-bed_z_mount_bracket.stl stl] Qty: 1
+File:12-bed z mount bracket for threadless ball screw 8mm.png|alternative z-bracket for [http://www.thingiverse.com/thing:112718 this] ball screw [http://reprap.org/mediawiki/images/1/15/12-bed_z_mount_bracket_for_threadless_ball_screw_8mm.pdf pdf] [http://reprap.org/mediawiki/images/4/4f/12-bed_z_mount_bracket_for_threadless_ball_screw_8mm.ipt ipt] [http://reprap.org/mediawiki/images/1/1e/12-bed_z_mount_bracket_for_threadless_ball_screw_8mm.stl stl] Qty: 1
+File:12-bed z mount bracket for threadless ball screw 8mm ver2.png|alternative z-bracket for [http://www.thingiverse.com/thing:112718 this] ball screw version 2  (needs extra support mat.) [http://reprap.org/mediawiki/images/d/dc/12-bed_z_mount_bracket_for_threadless_ball_screw_8mm_ver2.pdf pdf] [http://reprap.org/mediawiki/images/8/8c/12-bed_z_mount_bracket_for_threadless_ball_screw_8mm_ver2.ipt ipt] [http://reprap.org/mediawiki/images/1/15/12-bed_z_mount_bracket_for_threadless_ball_screw_8mm_ver2.stl stl] Qty: 1
+File:13-bed rear mountclips.png|13-bed rear mountclips [http://reprap.org/mediawiki/images/6/63/13-bed_rear_mountclips.pdf pdf] [http://reprap.org/mediawiki/images/6/6a/13-bed_rear_mountclips.ipt ipt] [http://reprap.org/mediawiki/images/3/36/13-bed_rear_mountclips.stl stl] Qty: 2
+File:14-bed front mountclips.png|14-bed front mountclips [http://reprap.org/mediawiki/images/b/be/14-bed_front_mountclips.pdf pdf] [http://reprap.org/mediawiki/images/c/c9/14-bed_front_mountclips.ipt ipt] [http://reprap.org/mediawiki/images/1/12/14-bed_front_mountclips.stl stl] Qty: 2
+File:15-hall endstop holder.png|15-hall endstop holder [http://reprap.org/mediawiki/images/e/e2/15-hall_endstop_holder.pdf pdf] [http://reprap.org/mediawiki/images/0/01/15-hall_endstop_holder.ipt ipt] [http://reprap.org/mediawiki/images/8/84/15-hall_endstop_holder.stl stl] Qty: 3
+File:16-leadscrew shaft motor mount.png|16-leadscrew shaft motor mount [http://reprap.org/mediawiki/images/a/a2/16-leadscrew_shaft_motor_mount.pdf pdf] [http://reprap.org/mediawiki/images/5/5a/16-leadscrew_shaft_motor_mount.ipt ipt] [http://reprap.org/mediawiki/images/c/c0/16-leadscrew_shaft_motor_mount.stl stl] Qty: 1
+File:17-Morgan arm PSI a.png|17-Morgan arm PSI a [http://reprap.org/mediawiki/images/6/6c/17-Morgan_arm_PSI_a.pdf pdf] [http://reprap.org/mediawiki/images/e/ee/17-Morgan_arm_PSI_a.ipt ipt] [http://reprap.org/mediawiki/images/3/3b/17-Morgan_arm_PSI_a.stl stl] Qty: 1
+File:18-Morgan arm PSI b.png|18-Morgan arm PSI b [http://reprap.org/mediawiki/images/1/13/18-Morgan_arm_PSI_b.pdf pdf] [http://reprap.org/mediawiki/images/c/c8/18-Morgan_arm_PSI_b.ipt ipt] [http://reprap.org/mediawiki/images/3/31/18-Morgan_arm_PSI_b.stl stl] Qty: 1
+File:19-Morgan arm Theta a.png|19-Morgan arm Theta a [http://reprap.org/mediawiki/images/5/5c/19-Morgan_arm_Theta_a.pdf pdf] [http://reprap.org/mediawiki/images/4/4f/19-Morgan_arm_Theta_a.ipt ipt] [http://reprap.org/mediawiki/images/c/c2/19-Morgan_arm_Theta_a.stl stl] Qty: 1
+File:20-Morgan arm Theta b.png|20-Morgan arm Theta b [http://reprap.org/mediawiki/images/c/c1/20-Morgan_arm_Theta_b.pdf pdf] [http://reprap.org/mediawiki/images/8/86/20-Morgan_arm_Theta_b.ipt ipt] [http://reprap.org/mediawiki/images/8/84/20-Morgan_arm_Theta_b.stl stl] Qty: 1
+File:21-Morgan toolhead.png|21-Morgan toolhead [http://reprap.org/mediawiki/images/a/a9/21-Morgan_toolhead.pdf pdf] [http://reprap.org/mediawiki/images/a/aa/21-Morgan_toolhead.ipt ipt] [http://reprap.org/mediawiki/images/b/b2/21-Morgan_toolhead.stl stl] Qty: 1
+File:21-Morgan_toolhead_V3.png|21-Morgan_toolhead_V3 [http://reprap.org/mediawiki/images/f/f8/21-Morgan_toolhead_V3.pdf pdf] [http://reprap.org/mediawiki/images/8/8f/21-Morgan_toolhead_V3.ipt ipt] [http://reprap.org/mediawiki/images/6/6f/21-Morgan_toolhead_V3.stl stl] Qty: 1
+File:22-Leadscrew-nut Alpen8mmSDS.png|22-Leadscrew-nut Alpen8mmSDS [http://reprap.org/mediawiki/images/c/c6/22-Leadscrew-nut_Alpen8mmSDS.pdf pdf] [http://reprap.org/mediawiki/images/7/71/22-Leadscrew-nut_Alpen8mmSDS.ipt ipt] [http://reprap.org/mediawiki/images/f/f0/22-Leadscrew-nut_Alpen8mmSDS.stl stl] Qty: 2
+File:23-extruder bowden adaptor.png|23-extruder bowden adaptor [http://reprap.org/mediawiki/images/5/58/23-extruder_bowden_adaptor.pdf pdf] [http://reprap.org/mediawiki/images/f/fd/23-extruder_bowden_adaptor.ipt ipt] [http://reprap.org/mediawiki/images/e/e2/23-extruder_bowden_adaptor.stl stl] Qty: 1
+File:24-Morgan Spool holder.png|24-Morgan Spool holder [http://reprap.org/mediawiki/images/d/d6/24-Morgan_Spool_holder.pdf pdf] [http://reprap.org/mediawiki/images/c/cf/24-Morgan_Spool_holder.ipt ipt] [http://reprap.org/mediawiki/images/7/7a/24-Morgan_Spool_holder.stl stl] Qty: 1
+File:Cap 2.png|Cap 2 [http://reprap.org/mediawiki/images/9/9a/Cap_2.pdf pdf] [http://reprap.org/mediawiki/images/d/d0/Cap_2.ipt ipt] [http://reprap.org/mediawiki/images/c/ca/Cap_2.stl stl] Qty: 2
+File:Eckstruder Big Gear Herringbone.png|Eckstruder Big Gear Herringbone [http://reprap.org/mediawiki/images/e/e5/Eckstruder_Big_Gear_Herringbone.pdf pdf] [http://reprap.org/mediawiki/images/1/13/Eckstruder_Big_Gear_Herringbone.ipt ipt] [http://reprap.org/mediawiki/images/6/6c/Eckstruder_Big_Gear_Herringbone.stl stl] Qty: 1
+File:Eckstruder Block for Prusa.png|Extruder block for Prusa [http://reprap.org/mediawiki/images/f/f4/Eckstruder_Block_for_Prusa.pdf pdf] [http://reprap.org/mediawiki/images/6/64/Eckstruder_Block_for_Prusa.ipt ipt] [http://reprap.org/mediawiki/images/1/11/Eckstruder_Block_for_Prusa.stl stl] Qty: 1
+File:Eckstruder Idler Block for Prusa.png|Extruder idler block for Prusa [http://reprap.org/mediawiki/images/7/78/Eckstruder_Idler_Block_for_Prusa.pdf pdf] [http://reprap.org/mediawiki/images/3/32/Eckstruder_Idler_Block_for_Prusa.ipt ipt] [http://reprap.org/mediawiki/images/8/8c/Eckstruder_Idler_Block_for_Prusa.stl stl] Qty: 1
+File:TighteningCone 2.png|Tightening cone 2 [http://reprap.org/mediawiki/images/b/b8/TighteningCone_2.pdf pdf] [http://reprap.org/mediawiki/images/4/44/TighteningCone_2.ipt ipt] [http://reprap.org/mediawiki/images/1/12/TighteningCone_2.stl stl] Qty: 1
+</gallery>
+ZIP-Archives with all files can be downloaded here:
+[http://reprap.org/mediawiki/images/e/ea/RepRap_Morgan_Drawings.zip All drawings]
+[http://reprap.org/mediawiki/images/b/bf/RepRap_Morgan_Inventor_Files.zip All Inventor files]
+[http://reprap.org/mediawiki/images/c/c1/RepRap_Morgan_STL-files.zip All STL-files]
+
+== New versions ==
+Here are some suggestions for modifications on the original parts.
+
+== New Drivewheels ==
+Beside a different look, the new design is intended to
+* ease montage of the belt. It is sticked into one of the wheel's arms and can be fixed with a cable tie through a hole in the arm.
+* offer more possible positions for the end-stop magnets. Instead of separate holes, there's a circular notch, so you can place the magnets in almost any position around the wheel.
+* allow better guidance of the belt, for which the entrance to the holes for the belt have rounded edges. This allows a montage of the belt without buckling.
+
+The two models are derived from a common parent-component, adding the different hole-types for their specific role (as PSI/rod- or Theta/tube-wheel).
+<gallery>
+File:Drivewheel base.png|Drivewheel base/parent [http://reprap.org/mediawiki/images/7/70/Drivewheel_base.ipt ipt]
+File:Drivewheel Rod.png|Drivewheel rod [http://reprap.org/mediawiki/images/4/42/Drivewheel_Rod.stl stl] [http://reprap.org/mediawiki/images/e/ea/Drivewheel_Rod.ipt ipt]
+File:Drivewheel Tube.png|Drivewheel tube [http://reprap.org/mediawiki/images/c/c2/Drivewheel_Tube.stl stl] [http://reprap.org/mediawiki/images/5/55/Drivewheel_Tube.ipt ipt]
+</gallery>
+
+= Hardware =
+<gallery>
+File:Bottom platform.png|Bottom platform [http://reprap.org/mediawiki/images/3/36/Bottom_platform.pdf pdf] [http://reprap.org/mediawiki/images/f/fd/Bottom_platform.ipt ipt]
+File:Top platform.png|Top platform [http://reprap.org/mediawiki/images/9/98/Top_platform.pdf pdf] [http://reprap.org/mediawiki/images/c/c8/Top_platform.ipt ipt]
+File:Pvc-pipe a.png|PVC-Pipe 446,92 mm [http://reprap.org/mediawiki/images/1/1a/Pvc-pipe_a.pdf pdf] [http://reprap.org/mediawiki/images/4/4b/Pvc-pipe_a.ipt ipt]
+File:Pvc-pipe b.png|PVC-Pipe 437,57 mm [http://reprap.org/mediawiki/images/e/ee/Pvc-pipe_b.pdf pdf] [http://reprap.org/mediawiki/images/2/25/Pvc-pipe_b.ipt ipt]
+File:Smooth rod 429mm.png|Smooth rod 429mm [http://reprap.org/mediawiki/images/9/9f/Smooth_rod_429mm.pdf pdf] [http://reprap.org/mediawiki/images/7/7d/Smooth_rod_429mm.ipt ipt] Qty: 2
+File:22mm steel pipe 460mm.png|22mm steel pipe 460mm for Theta arm [http://reprap.org/mediawiki/images/8/83/22mm_Stahlrohr.pdf pdf] [http://reprap.org/mediawiki/images/a/a4/22mm_Stahlrohr.ipt ipt]
+File:15mm steel pipe 440mm.png|15mm steel pipe 440mmfor PSI arm [http://reprap.org/mediawiki/images/b/bf/15mm_Stahlrohr_440mm.pdf pdf] [http://reprap.org/mediawiki/images/1/16/15mm_Stahlrohr_440mm.ipt ipt]
+File:15mm steel pipe 200mm.png|15mm steel pipe 193mm for bed-arm [http://reprap.org/mediawiki/images/f/f7/15mm_steel_pipe_200mm.pdf pdf] [http://reprap.org/mediawiki/images/b/b7/15mm_steel_pipe_200mm.ipt ipt] Qty: 2
+File:RepRap Morgan Hardware Liste.png|Hardware list [http://reprap.org/mediawiki/images/7/7c/RepRap_Morgan_Hardware.pdf pdf]
+File:Pcb heated bed.png|PCB heated bed [http://reprap.org/mediawiki/images/0/09/Pcb_heated_bed_files.zip zip]
+File:Build base.png|Build base plate [http://reprap.org/mediawiki/images/9/9e/Build_base.pdf pdf][http://reprap.org/mediawiki/images/8/83/Build_base.ipt ipt]
+File:Building platform.png|Building platform [http://reprap.org/mediawiki/images/9/90/Building_platform.pdf pdf] [http://reprap.org/mediawiki/images/e/e3/Building_platform.ipt ipt]
+</gallery>
+
+I'm using steel- instead of brass- or copper-pipes for the vertical PSI- and Theta-axis, because I can get them in a very slim variant, making them more lightweight, while being more stable and even less expensive, compared to their copper pendants.
+
+<todo>
+2mm self tapping coach screws, 40mm
+
+hard spring (idler compression) 7mm 
+
+cabinet coach screws, 5mm
+</todo>
+== PCB heated bed ==
+I've uploaded my own design of a heated bed here. The archive contains the assembly group and the discrete parts. You need to create an idw-file from "pcb heated bed copper.ipt" to get the layout.
+
+
+Tips for that:
+
+You should set the line-thickness of the drawing to 0.01mm, color white. If you want a lower resistance with the same layout, just set the line-color back to black.
+
+The hole-marks of the PCB fit with the OpenHW-plate as well as with my own here in the BOM.
+
+
+The building platform can be fine adjusted with three screws. The usage of more screws for adjustment is optional (not recommended though).
+
+You should isolate the heated bed by covering it with e.g. Polyurethane lacquer. You can then glue it with a thermo conductive adhesive under the top-Platform. Of course this is just a suggestion, if you want to use an aluminum-platform, like I do. Other configurations e.g. with glass need different solutions for platform adjustment and heated bed montage.
+
+= Assembly instructions =
+
+In this section you'll find detailed instructions on how to assemble the parts to a functioning RepRap Morgan 3D-printer.
+
+== Morgan Arm Drive PSI ==
+
+The 15mm pipe strengthens the threaded rod over its length, so it doesn't bend while printing. The rod alone wouldn't be strong enough. To form the ends of the pipe to hold M8 nuts, just press an M8 nut into the end of the pipe, using an M8 bolt and a small hammer. Use a different M8 nut for the final montage, because the M8 nut may have been damaged by forming the pipe. The result should look like shown in chapter "Hardware".
+<imagemap>
+File:Morgan arm drive PSI assembly.png|RepRap Morgan arm drive PSI assembly|300px|center
+default [http://reprap.org/mediawiki/images/f/f4/RepRap_Morgan_Arm_Drive_PSI_assemby_instruction_and_BOM.pdf]
+desc bottom-left
+</imagemap>
+Just download the PDF-file by clicking the image. The PDF-file also contains the BOM for the arm drive.
+
+== Morgan Arm PSI ==
+
+The PSI arm is assembled easily. You only have to be careful while pressing the M8 nuts and bearings into the plastic. If it's too tight you should file down the fittings a bit instead of using brute force.
+Be shure the M8 washers are small enough, so they don't touch the outer part of the bearings. They will block them otherwise.
+The 28mm washers may be a bit smaller than 28mm. You'll find 24mm washers more easily in your DIY-market.
+<imagemap>
+File:Morgan arm PSI assembly and BOM.png|RepRap Morgan arm PSI assembly|300px|center
+default [http://reprap.org/mediawiki/images/5/51/RepRap_Morgan_Arm_PSI_assembly_instruction_and_BOM.pdf]
+desc bottom-left
+</imagemap>
+
+
+== Morgan Arm Theta ==
+
+Assembling the Theta arm is very simple. You only need to be careful when pressing the bearings in.
+<imagemap>
+File:Morgan arm Theta assembly and BOM.png|RepRap Morgan arm Theta assembly|300px|center
+default [http://reprap.org/mediawiki/images/d/da/RepRap_Morgan_Arm_Theta_assembly_instruction_and_BOM.pdf]
+desc bottom-left
+</imagemap>
+
+You can use a 6805 (JIS B 1521) bearing instead of the 61805 (DIN 125). Use what you can buy more easy or cheaper.
+
+
+== Platform adjustment ==
+
+Here some details about how to adjust the platform (there are several solutions for that, this is just one of them).
+<imagemap>
+File:RepRap Morgan Platform Adjustment.png|RepRap Morgan platform adjustment|300px|center
+default [http://reprap.org/mediawiki/images/5/54/RepRap_Morgan_Platform_adjustment.pdf]
+desc bottom-left
+</imagemap>
+
+
+== Leadscrew nuts and the anti-backlash spring ==
+
+The two leadscrew nuts and the spring are configured as shown here in the drawing. The tension of the spring against the to nuts reduces the backlash, when the direction of the z-axis-rotation changes.
+The spring should be app. 26mm long and have an inner diameter of app. 8.5mm to 9mm (9.5mm to 10mm outer diameter).
+<imagemap>
+File:Leadscrew nuts and anti-backlash spring montage.png|RepRap Morgan leadscrew nuts and anti-backlash spring|300px|center
+default [http://reprap.org/mediawiki/images/f/f1/RepRap_Morgan_leadscrew_nuts_and_anti-backlashspring_montage.pdf]
+desc bottom-left
+</imagemap>
+
+[[Category:RepRap Morgan]]

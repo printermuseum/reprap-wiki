@@ -1,0 +1,94 @@
+{{Development:Stub}}
+
+
+{{Development
+|name = Example Development
+|image = 10-31_03.png
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Watanabe
+|reprap = Sui Generis
+|categories = {{tag|T-Slot}} [[Category:Has Files]][[Category:Needs Render|Needs Render]], {{tag|RepStrap}}, [[:Category:Cartesian-XYZ-head|XYZ-head]] [[Category:Cartesian-XYZ-head]] [[Category:CNC Mill]] 
+}} 
+
+[[Image:10-31_02.png|left|300px|This is 300 pixels wide, and on the left.]]
+
+----
+
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:watbot_solid_model.xml.zip|.xml.zip]], [[media:watbot_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:watbot_many_parts.zip|.xml.zip]], [[media:watbot_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:watbot_even_more_files.zip|.xml.zip]], [[media:watbot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+[[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+
+
+=Goals=
+
+1. Provide a way for me (an architecture master's student) to learn, and take with me, the *equipment* that is becoming essential to our practice-my school has a 6 axis Kuka robot, 4 laser cutters and a bunch of CNC mills/water-jets/etc, but for most of us, after graduation we work in offices/design practices without the budgets for these sorts of gear.
+
+2. 3D printer: makes having a higher Z-axis useful
+
+3. CNC router: MDF, plywood, aluminum, maybe zinc sheeting(no idea about how tough this is, just thinking of architectural materials) drilling holes in steel?
+
+4. Modularity: swapping out plastic extruder for spindel for laser - have not tackled this but imaging some sort of steel sleeve with grooves and maybe a bottom shelf with a hole and a top that can be clamped on.
+
+5. Build platform: constrained by equipment already purchased (see below)
+[[Image:10-31_03.png|left|300px|This is 300 pixels wide, and on the left.]]
+
+=Means=
+
+Although it can't self-replicate, hoping that this can be made through the cheap commoditization of the materials used (ie: cheapest ballscrews available sourced from Chinese ebayers) with the goal of decentralizing means of production.
+[[Image:10-31_04.png|left|300px|This is 300 pixels wide, and on the left.]]
+
+=Forum Posts=
+http://www.cnczone.com/forums/diy-cnc_router_table_machines/114483-router_3d_printer_1x0_7x0_3meter_modular_design.html
+[[Image:10-31_05.png|left|600px|This is 600 pixels wide, and on the left.]]
+
+=Progress=
+
+Software-side, it looks like [[EMC]] or any RepRap software will work --
+firmware and host software -- see [[CAM Toolchains]].
+It looks like all of them support the [[Prusa]],
+and the WatBot uses exactly the same 4-motor arrangement --
+software drives XYZ plus spindle/extruder,
+and a slaved axis is hard-wired in parallel to one of the main axis.
+
+BoM:<BR>
+3060, 6060 and 6090 misumi aluminum extrusions+brackets+screws/nuts shown in renders below<BR>
+Chinese 2.2kw spindle<BR>
+Hitachi 2.2kw VFD<BR>
+x4 425oz-in Keling NEMA23<BR>
+12.5A 48V Keling PSU<BR>
+Gecko G540<BR>
+x2 1100mm, x1 750mm, x1 350mm linearmotion2008 ballscrews/nuts + supported rail/bearing block/mount/couplings kit<BR>

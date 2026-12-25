@@ -1,0 +1,306 @@
+[[File:mamabot.jpg|right|300px]]
+
+== ¿Qué es mamabot? ==
+
+'''Mamabot''' es la máquina de impresión 3D open source progenitora de otras máquinas, chasis y elementos que se utilizarán de base para el proyecto de documentación '''Papá quiero un robot'''.
+
+Como pureza en su especie es una máquina construida por muchos integrantes de CloneWars gracias a sus respectivas donaciones en esta campaña de donación. Por lo que se convertirá en la máquina que servirá al proyecto '''Papá quiero un robot''' y a '''CloneWars'''. Mamabot acudirá allá donde haya una necesidad que cubrir para '''Papá quiero un robot'''. Inicialmente estará bajo la tutela de '''Marcos Castillo (MOZ)''', promotor del proyecto '''Papá quiero un robot'''.
+
+El logo representa una máquina humanoide con rasgos femeninos que emplea filamento (tubería roja que entra en su cabeza) con sistema bowden.
+
+Originalmente se trata de una máquina de impresión 3D open source modelo Prusa Mendel Iteración 2. Antes siquiera de comenzar esta campaña, esta impresora ha sido apadrinada, en cuanto a piezas impresas originales se refiere, por '''Pablo Murillo''' y su máquina '''clon #41 Geek-X-truder''' de '''3º''' generación de la dinastía '''R''', cuyo modelo es una ''Printrbot imprusada'' por '''Úterus''' que a su vez es hija de '''R2D2''', ahora fallecida aunque reencarnada '''R2-Reloaded''',  y que a su vez nació de la fallecida '''R1''', la CupCake número 8 de la empresa Makerbot.
+
+== Campaña donación Mamabot ==
+
+<center>[[File:Campana-donacion-vitaminas.jpg]]</center>
+
+A continuación se muestra una serie de tablas de los componentes necesarios para construir a '''mamabot'''.
+
+Si deseas realizar la donación de uno o más componentes sustituye el texto '''<introduce tu nick>''' de la tabla por '''nick o nombre real''' en CloneWars.
+
+== Piezas imprimibles ==
+
+{| class="wikitable" 
+
+|- align="center"
+! Imagen !!Pieza !! Cantidad !! Donante
+|- align="center"
+| [[File:R3-printable-parts.jpg|100px]]
+| [http://www.reprap.org/wiki/Clone_wars:_Prusa_Iteraci%C3%B3n_2#Estructura_completa_.28piezas_originales.29 Estructura completa (piezas originales)]
+| 51
+| Pablo Murillo - Arduteka
+
+|- align="center"
+| [[File:Sanguinololu-holder.png|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Prusa-iteration-2/Parts-stl/21-sanguinololu-holder.stl Soportes para la placa sanguinololu (pieza opcional)]
+| 2
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:X-carriage-RRWWv5.png|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Prusa-iteration-2/Parts-stl/x-carriage-RRWv5.stl Carro del eje x para el hot-end de Reprap World V5 (pieza opcional)]
+| 1
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:Ramps_holder.jpg|100px]]
+| [http://www.thingiverse.com/thing:26956 Soporte para la placa RAMPS (pieza opcional)]
+| 2
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:Ramps_clip.jpg|100px]]
+| [http://www.thingiverse.com/thing:11075 Soporte para la placa RAMPS (pieza opcional)]
+| 2
+| <introduce aquí tu nick>
+
+|}
+
+== Vitaminas ==
+
+En el ámbito de las impresoras auto-replicantes (repraps) se denominan vitaminas a todas aquellas partes que '''NO SON IMPRIMIBLES''' y que hay que comprarlas.
+
+{| class="wikitable" 
+|- align="center"
+! Imagen !!Pieza !! Cantidad !! Donante
+
+|- align="center"
+| [[File:Hot-end.png|100px]]
+| Hot-end
+| 1
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:Hotbed.jpg|100px]]
+| Heatbed o cama caliente MK2
+| 1
+| Moz-Marcos Castillo
+
+|- align="center"
+| [[File:ArduinoMEGA2560.jpg|100px]]
+| Arduino MEGA 2560
+| 1
+| Moz-Marcos Castillo
+
+|- align="center"
+| [[File:RAMPS.png|100px]]
+| RAMPS 1.4
+| 1
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:Pololus.png|100px]]
+| Controladores de motor paso a paso. Pololus o stepstick.
+| 4
+| jmartinz-Jose M. Martín
+
+|- align="center"
+| [[File:powersupply.png|100px]]
+| Fuente de alimentación ATX 450W o superior
+| 1
+| Moz-Marcos Castillo
+
+|- align="center"
+| [[File:endstops.png|100px]]
+| End-stops o interruptores mecánicos finales de carrera
+| 3
+| Aisflou
+
+|- align="center"
+| [[File:Motor-pap.png|100px]]
+| Motores paso a paso Nema 17
+| 5
+| (ºLe
+
+|- align="center"
+| [[File:Correas-T2 5.png|100px]]
+| Correas T2.5 abiertas, 50mm de ancho. Longitudes: 840mm (eje Y), 920mm (eje x)
+| 2
+| Alex Martín
+
+|- align="center"
+| [[File:Polea T2 5.png|100px]]
+| Poleas T2.5 metálicas o de SLS
+| 2
+| Alex Martín
+
+|- align="center"
+| [[File:DSC05575.JPG|100px]]
+| Rodamientos Lineales LM8UU
+| 10
+| Aisflou
+
+|- align="center"
+| [[File:2011-04-11-rodamiento.jpg|100px]]
+| Rodamientos 608 zz blindados
+| 6
+| Aisflou
+
+|- align="center"
+| [[File:Varilla-roscada-r1.jpg|100px]]
+| Varilla roscada M8 1m largo
+| 6
+| Bairesport
+
+|- align="center"
+| [[File:DSC04769.JPG|100px]]
+| Varillas lisas M8 de acero inoxidable (1m de largo)
+| 3
+| Bairesport
+
+|- align="center"
+| [[File:Tuerca-M8.jpg|100px]]
+| Tuercas M8
+| 100
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:Arandelas-M8.jpg|100px]]
+| Arandelas M8 normales
+| 100
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:Bridas.png|100px]]
+| Bridas de 2.5mm de ancho y 120mm de largo
+| 14
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:M3x10.png|100px]]
+| Tornillos M3 x 10mm
+| 20
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:M3x12.png|100px]]
+| Tornillos M3 x 12mm
+| 3
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:M3x16.png|100px]]
+| Tornillos M3 x 16mm
+| 8
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:M3x20.png|100px]]
+| Tornillos M3 x 20mm
+| 4
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:M3x25.png|100px]]
+| Tornillos M3 x 20mm
+| 8
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:M3-nut.png|100px]]
+| Tuercas M3
+| 23
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:Arandela-M3.png|100px]]
+| Arandelas M3, ancho normal
+| 35
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:Piezasit2-tornilloM3x40.jpg|100px]]
+| Tornillo M3 y 40mm de largo
+| --
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:Piezasit2-prisioneroM3.jpg|100px]]
+| Prisionero M3 cabeza allen
+| 3
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:Piezasit2-tornilloM4x20.jpg|100px]]
+| Tornillo M4 20mm de largo
+| --
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:Piezasit2-arandelaM4.jpg|100px]]
+| Arandela M4
+| --
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:Piezasit2-tuercaM4.jpg|100px]]
+| Tuerca hexagonal M4
+| --
+| <Moz-Marcos Castillo>
+
+|- align="center"
+| [[File:Base madera 22x22cm.png|100px]]
+| Base de madera de 22x22 cm y entre 3-4mm de espesor
+| 1
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:clema.jpg|100px]]
+| Clemas
+| 4
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:pinzas.jpg|100px]]
+| Pinzas de papelería
+| 4
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:vidrio.jpg|100px]]
+| Cristal o espejo de 20x20cm
+| 1
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:cinta.jpg|100px]]
+| Cinta Kaptom
+| 1
+| <introduce aquí tu nick>
+
+|- align="center"
+| [[File:Tubo goma 5mm int.png|100px]]
+| Tubo de goma, de 5mm de diámetro interior y 2cm de largo
+| 2
+| <introduce aquí tu nick>
+
+|}
+
+=== Vitaminas para el extrusor ===
+{| class="wikitable" 
+
+|- align="center"
+! Imagen !!Pieza !! Cantidad !! Donante
+|- align="center"
+| [[File:Piezasit2-tornilloM8.jpg|100px]]
+| Perno M8 o hobbed bolt
+| 1
+| <introduce aquí tu nick>
+|}
+
+
+{| class="wikitable"
+|-
+|
+[[File:Papaquierounrobot.jpg|border|100px|link=Clone Wars: Papa quiero un robot]]
+| [[Clone Wars: Papa quiero un robot|¡Papa quiero un robot!]]
+|}
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

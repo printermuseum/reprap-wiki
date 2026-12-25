@@ -1,0 +1,50 @@
+{{Languages|Mendel User Manual}}
+
+{{RepRapNavigation|name=Mendel}}
+
+== General ==
+* [[Builders/Config/Getting Started|Powering up the RepRap]]
+
+== Using RepRap ==
+
+* [[Mendel User Manual: Host Software|How to print parts]]
+
+== Designing things to make ==
+
+=== Converting a simple 2D image into a printed object ===
+
+See [[Mendel_User_Manual/Converting_a_simple_2D_image_into_a_printed_object]] for detailed instructions.
+
+=== More ===
+
+* [[File:FFFDesignGuide.pdf]]
+
+If you are designing things to be made in RepRap, Ed's guide on to how to design for FFF above may be useful.  It's written for the Stratasys Dimension proprietary RP machine, but almost all of what it says is relevant to RepRap too.  One difference: ignore the section on adjusting hole diameters to get them to come out right.  On RepRap, if you specify a 3mm hole, it comes out as 3mm...
+
+Rather than design things completely from scratch,
+you might save a bit of time by starting from something in the [[Available Files]] and tweaking it to fit your needs.
+
+See also the [[Useful Software Packages]] to create STL models.
+
+== Mechanical ==
+* [[Mendel User Manual: Extruder|Extruder Help]]
+* [[Mendel User Manual: Bed|Bed Help]]
+
+==Software and Firmware==
+{{notice|The pages linked here contain some duplication of material and topics. Please help us to clean this up.}}
+* [[Installing_RepRap_on_your_computer|Installing RepRap Host Software]]
+* [[Builders/Config_Methods|Configuring your RepRap]]
+* [[Mendel User Manual: Firmware Software|Firmware Help]]
+* [[User Manual: Host Software|Host Software Help]]
+* [[Mendel User Manual: Host Software]]
+
+=== Files and Formats ===
+* [[Mendel User Manual: RepRapGCodes|RepRap G Codes]] - This defines all the G Codes used to communicate from the host computer to the RepRap machine.
+* [[Java Software Preferences File]]
+* [http://reprap.org/bin/view/Main/MultipleMaterialsFiles RFO file format] - Saving and loading multiple objects on RepRap's build base.
+
+
+== Translations of this page ==
+Deutsch: [[Mendel_Gebrauchsanleitung]]
+
+[[Category:Mendel User Manual]]

@@ -1,0 +1,155 @@
+{{Development
+|status = experimental
+|image = EMAKER_Huxley.JPG
+|description = 
+|reprap = Huxley
+|author = jmgiacalone
+|cadModel = [https://github.com/emaker/Huxley github.com/emaker/Huxley]
+|categories = [[Category:Huxley|Huxley]]
+|url = [https://emaker.io eMAKER.io]
+}}
+[[Category:Huxley_Development]]
+[[Category:Huxley]]
+
+This is a redesigned Huxley inspired by the [[Prusa Mendel|Prusa simplified Mendel]]. The information on this wiki page is not yet complete, so do not attempt to build this machine. I will keep updating this page over the next few days until there is enough information on here for a complete build of the eMAKER Huxley design.
+
+
+__TOC__
+<div style="clear:both"></div>
+
+== Brief specification ==
+* 140x140x110mm build vollume
+* Heated build surface
+* Bowden fed extruder for 1.75mm filament
+
+== History ==
+* http://www.emakershop.com/blog
+
+== Bill of Materials ==
+
+=== Printed Parts ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" | Description
+! scope="col" | Type
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Diagram
+|-
+| 2 || coupling || RP || || [[File:Ehux_coupling.png|80px]]
+|-
+| 1 || x-idler-bracket || RP || || [[File:Ehux-x-idler-bracket.png|80px]]
+|-
+| 1 || x-motor-bracket || RP || || [[File:Ehux-x-motor-bracket.png|80px]]
+|-
+| 1 || x-carriage || RP || || [[File:Ehux-x-carriage.jpg|80px]]
+|-
+| 1 || nozzle-mount || RP || || [[File:Ehux-nozzle-mount.jpg|80px]]
+|-
+| 1 || idler-cover || RP || || [[File:Ehux-idler-cover.jpg|80px]]
+|-
+| 1 || y-motor-bracket || RP || || [[File:Ehux-y-motor-bracket.jpg|80px]]
+|-
+| 1 || y-idler-bracket || RP || || [[File:Ehux-y-idler-bracket.jpg|80px]]
+|-
+| 2 || frame-vertex || RP || || [[File:Ehux-frame-vertex.jpg|80px]]
+|-
+| 4 || frame-vertex-foot || RP || || [[File:Ehux-frame-vertex-foot.jpg|80px]]
+|-
+| 2 || z-motor-mount || RP || || [[File:Ehux-z-motor-mount.jpg|80px]]
+|-
+| 8 || bar-clamp || RP || || [[File:Ehux-bar-clamp.jpg|80px]]
+|-
+| 2 || belt-clamp || RP || || [[File:Ehux-belt-clamp.png|80px]]
+|-
+| 1 || z-endstop-holder || RP || ||  [[File:Ehux-z-endstop-holder.jpg|80px]]
+|-
+| 1 || spring-anchor-single || RP || ||  [[File:Ehux-spring-anchor-single.jpg|80px]]
+|-
+| 1 || spring-anchor-double || RP || ||  [[File:Ehux-spring-anchor-double.jpg|80px]]
+|-
+| 4 || bearing-holder || RP || || [[File:Ehux-bearing-holder.jpg|80px]]
+|-
+| 1 || M6-extruder-block || RP || || [[File:Ehux-M6-extruder-block.png|80px]]
+|-
+| 1 || idler || RP || || [[File:Ehux-idler.png|80px]]
+|-
+| 1 || small-gear || RP || || [[File:Ehux-small-gear.png|80px]]
+|-
+| 1 || large-gear || RP || || [[File:Ehux-large-gear.png|80px]]
+|}
+
+=== Non-Printed Parts ("vitamins") ===
+ 4x Nema 14 bipolar stepper motor, 14Ncm
+ 50x Small cable binder/ziptie       Misc.
+ 6x 6mm Linear bearings
+ 4x 6mm Igus clip bearings
+ 1x 140x140x5mm milled Aluminium build surface
+ 2x T2.5 16 tooth Aluminium timing pulleys
+ 2x T2.5 timing belts
+ 1x [[Sanguinololu|Sanguinololu]] v1.3a + endstops.
+
+(The eMAKER Huxley uses the 4 drivers in the standard Mendel electronics package to drive 5 motors by using "two steppers wired in parallel to one driver"[http://blog.reprap.org/2010/10/story-of-simpler-mendel-y-and-z-axes.html]).
+
+More hardware (aka the list I wish I'd had):
+
+Rods (frame and axes)
+ 6mm smooth rods: 
+ 2x 235mm, 
+ 2x 265mm, 
+ 2x 270mm
+
+ 6mm threaded rods:
+ 3x 285mm,
+ 6x 250mm,
+ 4x 190mm
+
+  5mm threaded rods: 
+ 2x 165mm
+Fasteners (frame and axes)
+ 80 M6 nuts
+ 80 M6 washers
+ 2 M5 nuts
+
+Fasteners and connectors (other assemblies)
+ 40 M3 nuts
+ 60 M3 washers
+ 5 M3x8 bolts
+ 10 M3x10 bolts
+ 10 M3x12 bolts
+ 30 M3x16 bolts
+ 10 M3x20 bolts
+ 10 M3x25 bolts
+ 10 M3x30 bolts
+
+Bearings and other hardware:
+ 2 626zz bearings
+ 5 623zz bearings
+  3 endstop switches
+ 6 screws for endstop switches
+
+ 1 M3x5 set screw
+ 1 M3x8 set screw
+ 2 M3x10 set screws
+ 1 M3 nylock nut
+ 1 hobbed bolt (made of brass)
+ 1 m heater wire
+ different cable end sleeves (for crimping heater wire to the normal wire)
+ 8cm of 5/8mm tube
+
+ 2 short springs (z-axis)
+ 3 long springs (for the printbed - maybe you must shorten them)
+
+(This list copied from a listing on [http://www.emakershop.com eMAKERshop] from 3D Andy, one of a few listings of sets of Huxley parts for sale.)
+
+== Printing the Parts ==
+[[File:EMAKER Huxley.JPG|right|thumbnail|300px|The assembled eMAKER Huxley prototype]]
+
+=== Buy the printed parts ===
+Often available at [http://www.emakershop.com eMAKERshop]
+
+==Test Videos==
+<br>
+[http://www.youtube.com/watch?v=vOlVES6wVaE XY axes test]<br>
+[http://www.youtube.com/watch?v=KPJoeSWaPuU First print]<br>
+[http://www.youtube.com/watch?v=B17bTF7sgDY Printing a frame vertex]<br>

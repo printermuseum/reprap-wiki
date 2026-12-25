@@ -1,0 +1,101 @@
+==Testing Math==
+
+<math> 1 + 1 = 2 </math>
+
+Math stuff: <math>\beta = \frac{\ln\left ( \frac{R}{R_{0}} \right )}{(\frac{1}{T + 273.15}) - (\frac{1}{T_{0} + 273.15})}
+</math>
+
+<math> \left [ - \frac{\hbar^2}{2 m} \frac{\partial^2}{\partial x^2} + V \right ] \Psi
+= i \hbar \frac{\partial}{\partial t} \Psi </math>
+
+
+End of math stuff
+
+== Testing file upload ==
+
+(please don't actually upload these files)
+
+[[File:SomePicture.jpeg]]
+
+[[File:SomePicture.jpg]]
+
+[[File:SomePicture.png]]
+
+== Testing non-picture files ==
+
+This one shouldn't show the file name, but the explicitely given name:
+
+[[File:Traumflug_Granulat-Extruder.pdf|Granulat-Extruder]] (german), held at [https://www.manupool.de/OS3DC OS3DC] on 21 Sept. 2013.
+
+== Testing References ==
+
+Sometimes it's a good idea to use references.<ref>This is the reference.</ref>
+----
+<references />
+
+== Testing Iframe Widget ==
+
+Iframe to reprap.org (should work):
+
+{{#widget:Iframe
+|url=http://forums.reprap.org/read.php?1,352069
+|width=90%
+|height=150px
+|border=1
+}}
+
+Iframe to somewhere else (should ''not'' work):
+
+{{#widget:Iframe
+|url=https://duckduckgo.com/
+|width=90%
+|height=150px
+|border=1
+}}
+
+== Testing Parser Extentsions ==
+
+{{#ifeq:a|a
+   |true
+   |false
+}}
+
+This does not work:
+
+<nowiki><a href="http://www.flickr.com/photos/hoeken/1759831242/in/photostream/"><img src="http://farm3.static.flickr.com/2189/1759831242_10430da3ac.jpg?v=0" align="right"/></a></nowiki>
+
+
+<img>http://some.site.com/with/an/image.png</img>
+
+http://lh6.google.co.uk/VikOlliver/RtD40_TKzHI/AAAAAAAAAKs/ttS1AG5IyN8/s400/dsc03254.jpg
+
+
+{{#widget:Picasa
+|user=victor.laskin
+|album=5196794879516869825
+|width=600
+|height=400
+|captions=1
+|autoplay=0
+}}
+
+This does:
+
+----
+
+<flickr>1759831242</flickr>
+
+
+----
+
+
+<videoflash type="vimeo">373787</videoflash>
+
+
+----
+
+
+<nowiki>
+<div style="display: inline; float: right"><object type="application/x-shockwave-flash" width="400" height="300" data="http://vimeo.com/moogaloop.swf?clip_id=373787&amp;server=vimeo.com&amp;fullscreen=1&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=01AAEA">   <param name="quality" value="best" />   <param name="allowfullscreen" value="true" />   <param name="scale" value="showAll" />   <param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=373787&amp;server=vimeo.com&amp;fullscreen=1&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=01AAEA" /></object></div></nowiki>
+
+[[Category:Community]]

@@ -1,0 +1,80 @@
+
+[[Category:Blocks zero| ]]
+
+
+{{Development
+|name = Blocks zero
+|status = working
+|image = Maxresdefault.jpg
+|description = Blocks zero 3D printer.
+|license = [[GPL]]
+|author = Blocks
+|reprap = Blocks zero
+|categories =
+[[:Category:Blocks|Blocks zero]],
+{{tag|Cartesian-XZ-head}}
+|cadModel = [https://github.com/BlocksTechnology/Blocks-zero github]
+|url = [http://blockstec.com/zero.html blockstec.com]
+}}
+
+The Blocks zero is the second 3D printer launched by [http://www.blockstec.com Blocks]. The zero is designed to be a small and portable printer, which can be assembled from a kit. We provide a thorough [https://github.com/BlocksTechnology/Blocks-zero/raw/master/Assembly%20Manual.pdf assembly guide] to simplify the assembly.
+
+
+==Specifications==
+
+{| class="wikitable"
+! scope="col"|Specs
+! scope="col"|Blocks zero
+|-
+! scope="row"|Print volume
+|120 x 140 x 120 mm
+|-
+! scope="row"|Dimensions
+|200 x 210 x 300 mm
+|-
+! scope="row"|Print materials
+|1.75mm PLA and PLA based (wood, copper, etc)
+|-
+! scope="row"|Cost
+|350€
+|-
+! scope="row"|Layer Resolution
+|Between 300 and 40 microns
+|-
+! scope="row"|Print speed
+|40-60 mm/s
+|-
+! scope="row"|Travel speed
+|150 mm/s
+|-
+! scope="row"|Electronics
+|Arduino Mega + Ramps 1.4
+|-
+! scope="row"|Firmware
+|Marlin based ([https://github.com/BlocksTechnology/Blocks-zero github])
+|-
+! scope="row"|Hotend
+|Nozzle 0.4 mm (180-225 ºC)
+|}
+
+==Blocks zero==
+The printer was designed to greatly simplify the assembly process and 3d printing experience for new enthusiasts and experienced users. The main features are:
+ - Do-it-yourself KIT with all the parts and tools included.
+ - Easy assembly with very simple visual instructions.
+ - Optimized print volume so it is portable and still able to print the majority of our needs.
+ - Good print quality: mechanical sturdiness and NEMA17 motors so high print speeds can be achieved.
+ - No heated platform: prints only PLA based filaments.
+ - Removable acryllic platform that has good results sticking PLA filaments.
+
+==Where to buy==
+You can buy a kit at [http://www.blockstec.com/zero.html blockstec.com]. It is made and shipped from Portugal.
+
+==How to assemble==
+The assembly guide can be downloaded here: [[File:Assembly_Manual.pdf]]
+
+==Cura printer profiles==
+Before your first print, please download the [https://github.com/BlocksTechnology/Blocks-zero/tree/master/Slicer%20profiles/Cura profile] for your needs.
+
+==Firmware, Printed parts, Frames and BOM==
+The current firmware was developed based on Marlin 1.0x.
+The Firmware, STLs of the printed parts, DXFs and BOM can be downloaded from [https://github.com/BlocksTechnology/Blocks-zero github] page.

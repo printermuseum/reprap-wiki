@@ -1,0 +1,28 @@
+{{MultiDevelopment}}
+{{Development
+|status = 
+|name = RapMan Patches
+|description = Various patches for the RapMan RepStrap.
+|license = 
+|author = Dbaechi
+|reprap = Darwin
+|categories = [[Category:RapMan]][[:Category:RapMan]]
+}}
+Rapman is a most ingenious Repstrap kit so my thanks and congratulations go to the BfB development team! Thanks god there is still some room for improvements … would not be half as much fun without!
+
+If you experience problems every other day with your printer producing parts like the upper one in the picture below (a replacement for the acrylic 10107) the reason may be the washers in the y-axis, which are fixed relative to timing belt and ball bearing.
+[[Image:pic1.jpg|center]]
+
+So here is my solution to the problem, printed on rapman
+[[Image:pic2.jpg|center]]
+
+I also have successfully fitted the z-axis with a similar solution.
+
+Also don't fall in despair if suddenly ABS mushrooms appear on your extruder nozzle like the one shown below after a few prints:
+[[Image:pic3.jpg|center]]
+
+Let you inspire by the latest findings of nophead et al and try your luck with your own creation. Hint: try to avoid PTFE and PEEK, these are thermoPLASTS, so not really mechanically stable at temperatures an ABS extruder works.
+The body is essentially an M6 stainless filament guide tightly screwed to an aluminum nozzle with an integrated 7W high temperature resistor and thermistor. It is working for more than 100 parts now. Keep the aluminum part compact (i.e. max height 8 mm) and you will have no problem!
+[[Image:pic4.jpg|center]]
+
+[[Category:Development]]

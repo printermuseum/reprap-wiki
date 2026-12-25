@@ -1,0 +1,53 @@
+{{RepRapNavigation|name=HackerBot}}
+
+
+===Base structure===
+
+* Hackerbot 2.0 uses MISUMI profile, but you can also use Bosch-Rexroth 
+* 600mm profile should be M8 threaded one side (length of thread about 40mm)
+* Assemble the frame structure checking the squareness and assemble it also on a flat workbench
+* Insert first all the pre assembly nuts into the slots, then assemble all the pre assembly brackets
+* Last step is the n.4 Brackets post assembly (red brackets, check the photo)
+* TODO: two brackets for internal PMMA cover
+
+{| {{table}} border=1
+|+ '''Structure BOM'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 11 || EFSFB6-3030-450 || 3-slots 30mm aluminum extrusion 450mm
+|-
+| align=center | 4 || EFSTB6-3030-600 || 2-slots 30mm aluminum extrusion 600mm
+|-
+| align=center | 2 || EFSB6-3030-450 || 4-slots 30mm aluminum extrusion 450mm
+|-
+| align=center | 40 || HBLFSB6-C-SET || Bracket set (pre assembly)
+|-
+| align=center | 2 || HBLFSB6-C-SET || Bracket set (pre assembly)
+|-
+| align=center | 2 || HBLBS6 || Internal bracket 8mm slot
+|-
+| align=center | 4 || FBF33-8-30 || M8 rubber foot
+|-
+| align=center | 4 || HFCB6-3030-B || Set plugs profile
+|-
+|}
+
+
+[[File:Structure-dim.jpg|800px|Structure assembly]]
+
+----
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #FFFBCC; border: 1px solid #FFCC01; text-align:center; font-size:x-large;">'''** STRUCTURE COMPLETE **</div>
+
+
+----
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #00FF00; border: 1px solid #808080; text-align:center; font-size:x-large;">'''** GO TO:  [[HackerBot XY system]] **</div>
+
+[[Category:HackerBot|structure]]

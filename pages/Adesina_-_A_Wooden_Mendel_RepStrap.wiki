@@ -1,0 +1,112 @@
+{{Development:Stub}}
+{{Development
+|image = Adesina_logo.png
+|description = Adesina - A Wooden Mendel RepStrap
+|author = Nudel
+|reprap = Mendel
+|categories = [[:Category:Mendel RepStrap|Mendel RepStrap]][[Category:Mendel RepStrap]], [[:Category:RepStrap|Repstrap]] [[Category:RepStrap]], [[:Category:Wood|Wood]][[Category:Wood]], [[:Category:Cartesian-XZ-head|XZ-head]] [[Category:Cartesian-XZ-head]] 
+|url = [http://www.diskusjon.no/index.php?showtopic=1220355 Worklog at Norwegian forum diskusjon.no]
+}}
+
+
+ Note: [[Mendel]] is optimized to be printed.  [[WolfStrap]] is optimized to be made
+ from wood.  If you're making a machine from wood, consider WolfStrap.  And then make a 
+ Mendel from wood anyway, for aesthetics and love of the art.  
+ --[[User:Sebastien Bailard|Sebastien Bailard]] 03:27, 22 July 2010 (UTC)
+
+==Say hello to Adesina==
+Adesina is a Nigerian name which means "first of many children" or "she opens the way". She is a Wooden Mendel RepStrap, built close to the likeness of the [[Official|official]] Mendel. Although some parts have been [[Adesina_-_A_Wooden_Mendel_RepStrap#Modifications|modified]] to better suit a wooden construction, the idea is to be able to print Mendel prostheses for Adesina, if needed.
+The original worklog is posted at [http://www.diskusjon.no/index.php?showtopic=1220355 this Norwegian forum.] Pictures are in spoiler tags throughout that thread.
+
+Ideas and feedback in the [http://forums.reprap.org/read.php?152,45753 reprap.org forum thread] is very much appreciated!
+
+Update 2012.07.21 - Adesina is getting rebuilt with proper printed parts.
+
+[[Image:Adesina_-_A_Wooden_Mendel_RepStrap_current_state.jpg|600px|center| Really big example images with lots of descriptive text are a fun part of documentation.]]
+
+==Worklog==
+A more thorough build log with notes will be made here when Adesina can print. For now, please refer to the pictures in [http://www.diskusjon.no/index.php?showtopic=1220355 the running worklog.]
+
+===Bought parts===
+To avoid building the extruder as well as ensure reliable extrusion, a sweet [http://reprap.org/wiki/Geared_Nema17_Extruder Wade's Extruder] was bought from [http://forums.reprap.org/read.php?175,44081 MarcusWolschon.]
+
+The heater barrel, nozzle and PTFE barrier was bought from [http://forums.reprap.org/read.php?94,31706 reifsnyderb.]
+{|
+[[Image:heater_barrel_nozzle_PTFE.jpg|100px|left|thumb|Extruder parts]]
+|}
+
+===Molding Gears===
+Inspired by [http://reprap.org/wiki/HandmadeGears] here are the first test with molding gears with polymorph thermoplastic suitable for a T1.5 belt from an old AGFA snapscan.
+The initial results was really great, very simple to make and fully mechanically functional. A modified mold design is tested, which produces gears a bit simpler and faster.
+{|
+| [[Image:Adesina_gear_mold_setup.jpg|100px|left|thumb|Mold setup]]
+| [[Image:Adesina_gear_mold_setup2.jpg|100px|left|thumb|Mold setup]]
+| [[Image:Adesina_gear_mold_in_use.jpg|100px|left|thumb|Mold in use]]
+| [[Image:Adesina_gear_mold_finished_gear_large.jpg|100px|left|thumb|Large gear]]
+| [[Image:Adesina_gear_mold_finished_gear_small.jpg|100px|left|thumb|Small gear]]
+|}
+
+===Modifications===
+The bed and x-axis have been simplified. The rest is as close as possible to the original Mendel parts.
+
+====X-Axis====
+Version 4 seems to be working. Not tested with proper belts, gears or motor though.
+This versions have more measurements, and some commentaries. Please look at the photos to understand where the different parts go.
+
+[[Media:Adesina_x-axis-bracket.svg|X-Axis - Adesina style - SVG]] This is the SVG file made in [http://reprap.org/wiki/Useful_Software_Packages#Inkscape Inkscape.] Printing it through [http://reprap.org/wiki/Useful_Software_Packages#Inkscape Inkscape] ensures proper size.
+
+{|
+| [[Image:Adesina x bracket.png|100px|left|thumb|X-Axis - Adesina style - PNG]]
+| [[Image:Adesina_-_x_bracket_-_motor_top.jpg|100px|thumb|X-Axis motor side top view]]
+| [[Image:Adesina_-_x_bracket_-_motor_bottom.jpg|100px|thumb|X-Axis motor side bottom view]]
+| [[Image:Adesina_-_x_bracket_-_axis_top.jpg|100px|thumb|X-Axis axis side top view]]
+| [[Image:Adesina_-_x_bracket_-_axis_bottom.jpg|100px|thumb|X-Axis axis side bottom view]]
+|}
+
+====Bed====
+No frogs have been squashed in the process of making this bed.
+
+{|
+| [[Image:Adesina_y_axis_1.jpg|100px|left|thumb|Y-Axis - Adesina style]]
+| [[Image:Adesina_y_axis_2.jpg|100px|left|thumb|Y-Axis - Adesina style]]
+|}
+
+===Recommended tools===
+There are some tools which felt invaluable to build Adesina.
+:''Drill press''
+::You need to be able to make straight holes. A cheap ~70$ was used here, which works just fine.
+:''High quality drill bits''
+::Cash out for a good set, you will not regret it. A ~100$ set on sale is worth it. (150$ retail, Norwegian prices).
+:''Band saw''
+::A friend used his band saw on some of the more difficult, precise cuts. Thanks!
+:''Jigsaw''
+::Useful with many cuts when you don't have a band saw available.
+::Put on a new blade, and it's a breeze to use. Good for thick sheet.
+:''Mitre saw''
+::Good for the more heavy, precise cuts from your stock wood.
+:''Calliper''
+::Measure twice, cut once.
+::They have a excellent and cheap digital caliper at [http://www.dealextreme.com/details.dx/sku.2306 dealextreme.com] as well as some [http://www.dealextreme.com/details.dx/sku.3032 spare batteries.]
+
+===Cost===
+Approximately 1000$ (~$180 USD). (Not including tools already in the workshop).
+
+[https://spreadsheets.google.com/ccc?key=0Aim6CWrnffrudGxKWlpIVjNadDFLOEpoU2JoU080c2c&hl=no Here is a Google spreadsheet with all expenses.] The currency is NKR (Norwegian kroner). Norwegian language only, "delenummer" means part number.
+
+====Norwegian suppliers====
+{{split section|Norwegian suppliers}}
+
+When possible, local suppliers was used.
+
+[http://www.biltema.no Biltema]
+
+[http://www.clasohlson.no Clas Ohlson]
+
+[http://plastkompaniet.no/ Plastkompaniet AS] was '''not''' able to supply PLA.
+
+==Inspiration==
+[http://reprap.org/wiki/Wooden_Mendel Other wooden Mendels], especially [http://wooden-mendel.blogspot.com/ the one by triffid.hunter]
+
+==External links==
+[http://www.diskusjon.no/index.php?showtopic=1220355 Worklog at Norwegian forum diskusjon.no] (Norwegian)
+[http://www.hardware.no/artikler/kreative_sjeler/76326 Press coverage on hardware.no] (Norwegian)

@@ -1,0 +1,41 @@
+{{UltimakerPCB}}
+
+{{Development
+|name = Ultimaker RAMPS v1.3 PCB
+|description = A 5 axis RepRap ArduinoMega Pololu Shield
+|license = [[GPL|GPLv3]]
+|author = Jan-Jaap S., ErikDeBruijn
+|reprap = RAMPS
+|categories = 
+|external_link = [[https://shop.ultimaker.com/ Buy it here!]]
+}} 
+
+Version 1.3 replaces v1.1 and 1.2 PCBs, though the [[Erik's_Ultimaker's_v1.1_PCB|v1.1 version]] currently is documented most extensively. Apart from being an [[Ultimaker]] board, it is [[Official Electronics|officially supported RepRap electronics]] as it is directly "[[RAMPS]]" based: RepRap [[Arduino Mega]] [[Pololu]] Stepper. It will be available from the [https://shop.ultimaker.com/ Ultimaker store] and other stores that want to carry it.
+
+== The CAD files ==
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Ultimaker_shield_protospace-v1.3-rc1.zip
+| ULTIMAKER RAMPS v1.3 PCB
+| These are Eagle CAD files
+| [[Media:Ultimaker_shield_protospace-v1.3-rc1.zip|.zip]]
+| [[User:Jan-Jaap Schuurman|Jan-Jaap Schuurman]], December 2010
+|}
+
+
+Designer: [[User:Jan-Jaap Schuurman|Jan-Jaap Schuurman]], contributions by [[User:ErikDeBruijn|Erik de Bruijn]] and [[User:Siert Wijnia|Siert Wijnia]].
+
+== Instruction ==
+Still to be done! We're working on it. Please help out if you feel like it!
+
+== Changes since v1.1 ==
+* Can carry a piezo buzzer for making sounds. We all know 3D printers aspire to be like R2D2, so this is only fair.
+* Fixed the mistake at the Mosfets (no need for cutting the LED's leads' islands at the bottom of the PCB)
+
+[[Category:Ultimaker electronics]]

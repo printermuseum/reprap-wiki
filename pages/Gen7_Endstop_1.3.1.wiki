@@ -1,0 +1,165 @@
+{{Languages|Gen7 Endstop 1.3.1}}
+{{Gen7Endstop}}
+{{Development
+|name = Gen7 Endstop
+|status = working
+|image = Gen7 Endstop 1.2 Assembled.jpeg
+|description = General purpose optical endstop.
+|license = GPL v2 
+|author = Traumflug
+|categories = {{tag|Generation 7 electronics}}, {{tag | Electronics}}
+|cadModel = [http://github.com/Traumflug/Generation_7_Electronics GitHub]
+|url = [http://reprap-diy.com/gen7_endstop RepRap DIY]
+}}This is an optical endstop compatible with [[RAMPS]], [[Sanguinololu]], [[Generation 7 Electronics]] and any other controller running on 5&nbsp;V or 3.3&nbsp;V. Simple, affordable and easy to build.
+
+{{Note | Gen7 Endstop has moved | This page shows Gen7 Endstop up to year 2015. Documentation has moved since then to [http://reprap-diy.com/gen7_endstop_1.3.1 RepRap DIY].}}
+
+
+== How to get it ==
+
+==== PCBs ====
+
+Get Gen7 Endstop PCBs from [http://www.reprap-diy.com/ RepRap DIY] (Traumflug's outlet).
+
+If you want to make them yourself you can find production files in the [https://github.com/Traumflug/Generation_7_Electronics/tree/release-1.3.1/release%20documents release documents folder of the Github repository] and manufacturing instructions [[Generation_7_Electronics#PCB_Manufacturing | on the Gen7 main page]].
+
+==== Electronic components ====
+
+Get Gen7 Endstop Parts Kits from [http://www.reprap-diy.com/ RepRap DIY] (Traumflug's outlet).
+
+==== Assembled Boards ====
+
+
+== Parts List ==
+
+{| border="1"
+|-
+! Name
+! Count
+! Designations
+! Remarks
+|-
+! Resistor 180&nbsp;Ohms
+| align="right" | 1
+| R1
+|
+|-
+! Resistor 1&nbsp;kOhms
+| align="right" | 1
+| R2
+|
+|-
+! Resistor 2.2&nbsp;kOhms
+| align="right" | 1
+| R3
+|
+|-
+! LED 3&nbsp;mm Red
+| align="right" | 1
+| LED1
+|
+|-
+! Photointerrupter TCST1103
+| align="right" | 1
+| U1
+| This one is without mounting flange.
+|-
+! Alternative Photointerrupter TCST2103
+| align="right" | 1
+| U1
+| This one has a mounting flange which might help mounting.
+|-
+! Molex KK100 3&nbsp;Pin Header
+| align="right" | 1
+| CONN1
+| Reichelt are tested to be fully compatible with Molex
+|-
+! Cable Connector for the above
+| align="right" | 1
+|
+|
+|-
+! Crimp Contact for the above
+| align="right" | 3
+|
+|
+|}
+
+== Assembly Instructions ==
+
+* '''You'll need a [[SolderingToolKit|soldering toolkit]] to do most of this.'''
+* '''Read our [[ElectronicsFabricationGuide|Electronics Fabrication Guide]] if you're new.'''
+
+* To find out which components to put where, have the layout on your PC screen available.
+* PCBs fabricated with Voronoi paths need more heat, so raise your soldering iron's temperature by about 20 deg Celsius.
+* Start with the flattest parts, usually wire bridges or resistors. This way, components won't fall out when you lay the PCB on it's front for soldering. Then continue with parts of raising height, connectors are usually among the last ones.
+* To ease soldering jumper headers and similar components, put a small drop of cyanacrylate glue onto the component side before inserting them. As the PCB is single-sided, this won't hurt the solder point.
+* Take care to not overheat the photo sensor. Solder one pin on each side then pause for a minute before continuing.
+* As LEDs have to be inserted the right way they have legs of different length to indicate polarity. The longer leg (+) goes into the hole closer to the photo sensor and the shorter one (-) into the hole closer to the border.
+
+==== Assembly in Pictures ====
+
+Click on the pictures to view them bigger.
+
+<gallery widths=200px perrow=3>
+File: Gen7 Endstop 1.2 Layout.png | If you're unsure, always refer to this picture of the layout. The designators match those in the parts list.
+
+File: Gen7 Endstop 1.2 PCB.jpeg | This is the bare PCB. Milled with the traditional, non-voronoi method.
+
+File: Gen7 Endstop 1.2 Assembly 01.jpeg | For best solder quality, tin all solder points before inserting components.
+
+File: Gen7 Endstop 1.2 Assembly 02.jpeg | First, insert and solder R1, which is 180&nbsp;ohms, so it's color-coded '''brown-grey-brown'''.
+
+File: Gen7 Endstop 1.2 Assembly 03.jpeg | Now R2, which is '''brown-black-red'''.
+
+File: Gen7 Endstop 1.2 Assembly 04.jpeg | R3 is '''red-red-red'''.
+
+File: Gen7 Endstop 1.2 Assembly 05.jpeg | Because it matters which direction LEDs are inserted, they have legs of different length. The longer leg is +, which is inserted closer to the mouting holes.
+
+File: Gen7 Endstop 1.2 Assembly 06.jpeg | Now insert the light barrier. Watch out for the letters on the housing, they should be readable from the mounting hole side. Solder one pin on the left, then one on the right, then make a pause of a minute before fixing the remaining ones.
+
+File: Gen7 Endstop 1.2 Assembled.jpeg | Last, insert the cable header. Again, direction matters.
+</gallery>
+
+Now we're done, these pictures show the work of [[User:StevBrennan | StevBrennan]]:
+
+[[File:Gen7_Endstop_1.2_Front.jpeg | 200px]]&nbsp;[[File:Gen7_Endstop_1.2_Back.JPG‎ | 200px]]
+
+== Assembly on Veroboard in Pictures ==
+If you don't want to etch or buy an endstop board, here is a veroboard version.
+
+Click on the pictures to view them bigger.
+
+<gallery widths=200px perrow=3>
+File: gen7_endstop_1.3_veroboard_schematic.jpg | A drawing of the Gen7 Endstop 1.3 Veroboard Version. Cut the tracks at the red lines. Each cross on the squared paper coresponds to a hole in the veroboard. The designators match those in the parts list.
+
+File: Gen7_Endstop_1.3_Veroboard_Bottom.jpg | This is the bottom of the veroboard. Mounting holes are already drilled and tracks are cut in the middle under the light barrier. Tracks are also cut towards the mounting holes for preventing shorts because of the mounting screws.
+
+File: Gen7_Endstop_1.3_Veroboard_Top1.jpg | Start with the wire bridges, because two will be under the light barrier. Use some left over component legs.
+
+File: Gen7_Endstop_1.3_Veroboard_Top2.jpg | Now insert the light barrier. It will sit atop of the left two wire bridges. Watch out for the letters on the housing, they should be readable from the mounting hole side. Solder one pin on the left, then one on the right, then make a pause of a minute before fixing the remaining ones.
+
+File: Gen7_Endstop_1.3_Veroboard_Top3.jpg | Insert the cable header. Mind the direction. Pins face to the border of the bord. 
+
+File: Gen7_Endstop_1.3_Veroboard_Top4.jpg | Insert and solder R1, which is 180&nbsp;ohms, so it's color-coded '''brown-grey-brown'''. 
+
+File: Gen7_Endstop_1.3_Veroboard_Top5.jpg | R3 is '''red-red-red'''. Mount it standing, for minimizing the size of the veroboard.
+
+File: Gen7_Endstop_1.3_Veroboard_Top6.jpg | R2, which is '''brown-black-red'''.
+
+File: Gen7_Endstop_1.3_Veroboard_Top7.jpg | Because it matters which direction LEDs are inserted, they have legs of different length. The longer leg is +, which is inserted closer to the mouting holes. 
+</gallery>
+
+== Setup ==
+
+TBD
+
+== Testing ==
+
+A first test would be to connect Vcc and GND, only.
+
+* With the light barrier open, LED should stay dark, putting (opaque) cardboard into it should light the LED up.
+* Low signal (light barrier open) on the signal pin should be around 0.3&nbsp;V, well below 1.0&nbsp;V, when operated on 3.3&nbsp;V.
+* High signal (light barrier interrupted) should be around 2.8&nbsp;V, well above 2.3&nbsp;V, when connected to 3.3&nbsp;V.
+
+With everything wired correctly, it should run through the [[Endstop#Endstop Testing | general endstop test]] just fine.

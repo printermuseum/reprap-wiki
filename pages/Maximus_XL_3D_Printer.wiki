@@ -1,0 +1,95 @@
+
+This 3D printer is fully scalable , so if you need a big printing surface you can build it.
+
+This work is still in progress .
+
+
+{{Development
+
+|name = Maximus XL 3D Printer
+|image = DSC0636.JPG
+|description = How to build a Maximus XL 3D Printer
+|license = [[GPL]]
+|author = Mytechno3D
+|status=Working
+|reprap = OXCNC
+|categories = [[:Category:Examples|Examples]][[Category:Examples]],[[:Category:Has Files|Has Files]][[Category:Has Files]]
+}}This page represents an example [[:Category:Development|development page]] and showcases many features that can be used in creating new development pages.
+
+<!-- notice how the first paragraph is right behind the template, no newline in between. This is required to have the first line of text to the left aligned vertically (top boundary) with the Development box to the right. -->
+
+
+This XL 3D printer is build with openbuild extrusion.
+It use 20x20 , 20x60 and 20x80 [[vslot]] extrusions.
+Based dimensions are 500x500x500 , but you can scale them as you want ( why not 1m x1m x 0,5m)
+== Goals ==
+
+Build a fully scalable 3D printer
+
+Big printing area
+
+Low cost as possible
+
+Build with a minimum of specifics parts
+
+And of course Opensource
+
+== Features ==
+Size 500mm x 500mm x 500mm
+
+Big Printing area
+
+Bed Autoleveling function
+
+Print PLA ( and ABS with an optionnal heated bed)
+
+Bowden Hotend (E3D V6)
+
+Fast Movement ( thanks to openbuild products )
+
+Wireless with a raspberry pi
+
+attractive appearance ( for me ...)
+
+== Pictures ==
+
+<gallery widths=200px perrow=3>
+File:spool.JPG | Extruder.
+
+File:Maximus.jpg | Full Frame.
+
+File:DSC0636.JPG | Full Frame.
+
+File:DSC0584.JPG | X and Y axis
+
+File:DSC0638.JPG|  Z Axis
+
+File:DSC0605.jpg|  Autolevel Probe
+
+
+</gallery>
+
+== Forum thread? ==
+
+http://forums.reprap.org/read.php?110,374734
+
+
+
+== Files and Parts ==
+
+== Downloads ==
+
+*[[Image:Maximus_leadscrew_plate.zip]]
+ 5 mm Aluminium  plate
+
+*[[Image:Maximus_E3D_retainer.zip]]
+ You need  2 Maximus E3D retainer , 1 printed in PLA and 1 in aluminium , thickness of each part must be 3mm
+
+== First Print ==
+
+[[Image:raspi.jpg|frame|right| Raspberry Pi addon.]] 
+
+
+First print for the Maximus XL 3D printer  
+
+<videoflash type="youtube">vu_Uf3a5s4g</videoflash>

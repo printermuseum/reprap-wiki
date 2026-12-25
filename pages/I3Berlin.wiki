@@ -1,0 +1,78 @@
+{{Languages}}
+
+
+{{Development
+|name = i3 Berlin
+|status = working
+|image = 2-i3-Berlin-Perspective-Web-Optimized.jpg
+|description = The i3 Berlin is a <br>improved Prusa i3.
+|license = GPLv2
+|author = Laydrop 
+|reprap = Prusa i3
+|categories = {{tag | Prusa i3 Derivate}}, <br> {{tag | Cartesian-XZ-head}} 
+|cadModel = [https://github.com/laydrop/i3-Berlin github/laydrop]
+|url = [https://www.i3berlin.com www.i3berlin.com]
+}}
+
+
+
+<div style="text-align: justify;">
+
+The i3 Berlin is a improved and tested successor of the original [[Prusa_i3|Prusa Mendel i3]]. 
+
+{{Note|There is an updated version of the I3 Berlin available: the [http://reprap.org/wiki/YOUin3D_pro_one YOUin3D pro one].}}
+
+
+We met Josef Prusa late 2012 at the open knowledge conference in Berlin,  where he proudly presented the Prusa i3, an improved version of the Prusa Mendel. Just a few month later we as Laydrop started to build that version with 5 to 10 teams in a monthly Workshop at the Fablab Berlin. 
+
+
+As soon as we identified the first shortcomings in the original design, we started to improve it. 
+Our aims were raising the overall printing quality, making it easier to build and of course, making it better looking. 
+
+
+After one and a half years of constant work, based on feedback from our monthly workshops, we realized that time had come to rename it: the i3 Berlin was born.    
+</div>
+
+== Assembly instructions ==
+
+# [https://github.com/laydrop/i3-Berlin/blob/master/BOM.csv Bill of materials] 
+# [https://github.com/laydrop/i3-Berlin/wiki Assembly manual] 
+
+
+== Improvements ==
+All improvements where done after identifying problems of users during our workshops.
+
+* A rigid anodized aluminium frame that withstands all kind of transportations.
+* All electronics are integrated, power supply, electronics, and the LCD display are taking as small place as necessary .
+* Wiring is premade, you won't need to solder, there are just plugs and screw terminals. All wires are protected in a sleeve.
+* The heatbed is fixed with three thumbwheels, leveling is done within less than a minute.
+* We added a full metal extruder that can print everything that can be melted up to 300°C. Flexible materials too.
+* Improved temperature control takes care of stable temperatures from 0 to 300°C.
+
+
+
+==How to get it?==
+
+{{Note|The I3 Berlin is being discontinued, you can order an upgraded and readily assembled version [http://3d-druck-shop.youin3d.com/online-kaufen/3d-drucker/youin3d-pro-one-single-extruder/ here].}}
+
+* You can order a kit on [https://www.i3berlin.com www.i3berlin.com].
+* Manuals and part lists are available on our [https://github.com/laydrop github page].
+
+[[Image:I3-Berlin-Building-Kit-Web-Optimized.jpg|600px|link=]]
+[[Image:2-i3-Berlin-Perspective-Web-Optimized.jpg|600px|link=]]
+
+[[Category:i3 Berlin| ]]
+
+== What can you do with it. ==
+
+Some prints from the i3 Berlin:
+
+[[Image:I3-Berlin-Print-Dog.jpg|600px|link=]]
+[[Image:I3-Berlin-Print-Frog.jpg|600px|link=]]
+[[Image:I3-Berlin-Print-RC_rims.jpg|600px|link=]]
+[[Image:I3-Berlin-Print-Robo_Hand.jpg|600px|link=]]
+ 
+
+== Get in contact with us! ==
+
+Please contact us through our [https://www.i3berlin.com/ website] there is a contact form in the footer.

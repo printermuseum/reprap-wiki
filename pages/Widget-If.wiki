@@ -1,0 +1,15 @@
+<noinclude>
+Usage:
+<pre>
+{{#Widget:if|value1 equals|value2|then=do this|else=do this}}
+</pre>
+</noinclude><script type="text/javascript">
+if ( '<!--{$a|escape:'quotes'}-->'.replace('&lt;'+"script","script").toLowerCase() == '<!--{$b|escape:'quotes'}-->'.replace('&lt;'+"script","script").toLowerCase() )
+{
+document.write('<!--{$then|escape:'quotes'}-->'.replace('&lt;'+"script","_script"));
+}
+else
+{
+document.write('<!--{$else|escape:'quotes'}-->'.replace('&lt;'+"script","_script"));
+}
+</script>

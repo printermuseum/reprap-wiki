@@ -1,0 +1,61 @@
+{{Languages}}
+
+
+{{Development
+|name = i3 2Xz+
+|status = working
+|image = I3-2xz.jpg
+|description = The i3 2Xz+ is an <br>improved and enlarged Prusa i3.
+|license = GPLv2
+|author = Iran
+|reprap = Prusa i3
+|categories = {{tag | Prusa i3 Derivate}}, <br> {{tag | Cartesian-XZ-head}}
+|cadModel = [https://github.com/reprap3d/3i2XZ github/reprap3d/3i2XZ]
+|url = [http://www.reprap.ir www.reprap.ir]
+}}
+
+
+
+
+<div style="text-align: justify;">
+
+The i3 2Xz+ is an improved and enlarged tested successor of the original [[Prusa_i3|Prusa Mendel i3]].
+
+
+Either you want to create a huge 40x20x30 machine from scratch or you want to upgrade your existing Prusa i3 (or its derivatives) to a machine with dual heated beds and more than doubled printing space, i3 2Xz+ is a well documented and tested machine suitable for you.
+
+
+</div>
+
+== Improvements ==
+All improvements where done after identifying problems of various prusa i3 based machines during 2 years of creating and selling reprap 3d printers. Many Open Hardware projects were used in this version, Which are carefully selected among a huge number of tested open source 3d printer parts and upgrades available online.
+
+* An enlarged rigid 10mm acrylic frame (any other suitable material can be used).
+* All electronics are supported, preferably 12v 30A power supply, Ramps 1.4, and the full graphic smart controller LCD display.
+* Wiring is managed perfectly, all the paths and routes are reconsidered, you won't need to invent any solution for managing wires.
+* Uses two separate [[http://reprap.org/wiki/PCB_Heatbed standard PCB mk2 heatedbeds]] .
+* Dual Geared bowden extruder using MK7 extruder gears, Provide precision and power at the same time.
+* PSU switching is completely shielded and secured, There is a PC style On/off switch and power inlet added.
+* There are two well mounted ON/OFF Switches, one for the LED lights under the extruder heads, and the other one for manually enabling the second heated bed, in order to save energy on smaller prints.
+* Sufficient cooling system on ramps 1.4 board including two dedicated cooling fans one for regulators and one for stepper drivers.
+
+
+
+==How to get it?==
+
+* You can order a kit on [http://www.reprap.ir reprap.ir].
+* Manuals and part lists are available on our [https://github.com/reprap3d/3i2XZ github page].
+
+
+
+[[Category:i3 2Xz+| ]]
+Some Videos of i3 2Xz+ working:
+===  ===
+visit [https://www.youtube.com/channel/UChxv31tt8wwZzLjzEQDpzqA i32Xz+ youtube chanel]
+{{#ev:youtube|kB88AeT0NjE|480x270|left}}
+{{#ev:youtube|6XHytc8BfAc|480x270|left}}
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+== Get in contact with us! ==
+
+Please contact us through our [http://www.reprap.ir website] trough the contact form.

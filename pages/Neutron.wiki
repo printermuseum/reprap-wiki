@@ -1,0 +1,69 @@
+{{Development
+|name = Neutron
+|status = working
+|image = Neutron Huge.jpg
+|description = Delta robot 3D printer
+|license = [[CC-BY-SA]]
+|author = ATOM 3D printer
+|categories = {{tag|ATOM}}
+|cadModel =  [http://www.thingiverse.com/thing:2149660 Thingiverse]
+
+[https://cad.onshape.com/documents/58235f06ec5f9e10edc676dc/w/282a1c673de4934bb346bbee/e/211878d0211e9f9af8d21661 Onshape]
+|url = [http://]
+}}
+
+
+
+Neutron is one of two open source 3D printers designed by Layer One, the creator of Atom 3D Printers (Link to [[Proton]] )
+
+
+While the RepRap project produced some functional printers, it was clear that nobody had intended to produce something for the desktop of the discerning designer. That’s where Layer One’s Proton and Neutron come in. If you're an open-source advocate, a tinkerer, and a designer with an eye for aesthetics, you’ll want one of these on your desk.  All the printed parts of the printer is right here. Neutron was built in OnShape. Log in to remix your own version of Neutron!
+
+
+
+
+== Specification == 
+
+
+* Bounding volume: 320 x 330 x 540mm
+* Assembled weight: 3.75kg
+* Max print volume: Φ140 x 200mm
+* Accuracy: 0.1 ~ 0.3mm
+* Printed Parts: 17 (19 with Extruder)
+* Speed: 20mm/s perimeter, 30mm/s infill
+
+==  Gallery ==
+
+There are some details of Neutron:
+
+{| width="90%" align="center"
+| [[File:Neutron-03.jpg | center | 400px | thumb | ]]
+| [[File:Neutron-04.jpg | center | 400px | thumb |  ]]
+| [[File:Neutron 01.jpg  | center | 400px | thumb | This is Neutron]]
+|-
+| [[File:Neutron-06.jpg  | center | 400px | thumb | ]]
+| [[File:Neutron-all.jpg | center | 400px | thumb | ]]
+| [[File:Neutron-05.jpg | center | 400px | thumb | ]]
+|}
+
+== Documentation ==
+
+*[[File:Neutron stl files.zip]]
+*[[File:Neutron_Effector_for_E3D.zip]]
+*[[File:Neutron_step_files.zip]]
+*[[File:Neutron Assembly Drawing.pdf]]
+*
+
+== Videos ==
+
+<videoflash type="youtube">l8m3tsg24e8</videoflash> 
+
+== Links ==
+
+*  [http://www.atom3dp.com/en/atom25_en_home/  ATOM website]
+*  [http://www.atom3dp.com/zh/mini/  Neutron and Proton website]
+*  [https://docs.google.com/spreadsheets/d/1UEhFiFNLGvxVD7K-1csiZHJPYxvtOYTrkuhcW4PcAmE/edit?usp=sharing  Neutron BOM 1.0.0 ]
+
+== Related Projects ==
+
+Check this page [[Proton]] and you will find another RepRap printer designed by ATOM as well.

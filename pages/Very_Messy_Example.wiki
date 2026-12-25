@@ -1,0 +1,160 @@
+{{Languages}}
+{{Development
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Example_User
+|reprap = Sui Generis
+|categories = {{tag | Examples}}, {{tag | Has Files}}, {{tag | Missing Files}}
+}}This page represents an example [[:Category:Development|development page]] and showcases many features that can be used in creating new development pages.
+
+<!-- notice how the first paragraph is right behind the template, no newline in between. This is required to have the first line of text to the left aligned vertically (top boundary) with the Development box to the right. -->
+
+{{Note|This page is a tutorial and resource for creating a new page|This page is a tutorial and resource for creating a new page in this wiki. See how things are done, see basic layout strategies, use its code (click "Edit") as a copy & paste template.}}
+
+
+== Actually Creating the Page ==
+
+Admittedly, actually creating a new page (the place where you put your contents in), isn't exactly obvious. There are two ways:
+
+==== Red Link ====
+
+Instead of creating the page first, just link to it (from another page) as if it'd already exist. The link will be created and it'll be red. Clicking on the red link will offer you to create the page.
+
+This is the way Mediawiki developers had in mind when designing this wiki software. The idea is simple and straightforward for an encyclopedia: while writing contents, just [[make a link]] for every [[interesting term]]. This way you either get [[these pages]] linked, or a red link, encouraging others to create the page. And all pages become automatically interconnected, no loose ends. Collaboration at it's best!
+
+Is the RepRap wiki an encyclopedia? Yes, definitely! With emphasis on 3D printers, related technical knowledge, build instructions and user activity, of course.
+
+==== Search for the page ====
+
+The other way is to search for the (non-existing) page. Type the desired page name into the search field, hit ''search'' and you'll see similar pages as well as a red link to create the page.
+
+== Forum Integration ==
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">[http://forums.reprap.org/feed.php?31 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?31,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+== Embedding Pictures ==
+
+Pictures (often) express more than a thousand words! Here are three of the most common ways to view them to the user. To see how it's done, view this pages' source code by hitting the ''Edit'' button above.
+
+==== Pictures as side notes ====
+
+[[File:Example.jpg | thumb | A short description goes here.]]
+The most basic way to embed pictures is to add them as a thumbnail. Clicking onto them shows them bigger. Typically used in instructions, because there you usually have quite some text, too.
+
+As most browsers wrap text around thumbnails, you likely want to put in a <nowiki>{{Clear}}</nowiki> before continuing with the next chapter. This ensures the next chapter starts on a new line.
+{{Clear}}
+
+==== Pictures in a gallery ====
+
+If you have a real lot of pictures and not more than a few words of text for them, using a gallery is a good idea:
+
+<gallery widths=200px perrow=3>
+File:Example.jpeg | First picture.
+
+File:Example.jpeg | Second picture.
+
+File:Example.jpeg | Third picture.
+
+File:Example.jpeg | Fourth picture.
+
+File:Example.jpeg | And so on ...
+</gallery>
+
+==== Pictures in a Table ====
+
+As an intermediate between the above two, you can use a table to focus on a number of pictures:
+
+{| width="90%" align="center"
+| [[File:Example.jpeg | center | 200px | thumb | If you add a "thumb", you can still make the picture large, but also add some descriptive text.]]
+| [[File:Example.jpeg | center | 200px | thumb | "center" makes sure pictures align by their centers in such a picture-table. ]]
+|-
+| [[File:Example.jpeg | center | 300px]]
+| [[File:Example.jpeg | center | 300px | thumb | On how to do all this, see source code of this section.]]
+|}
+
+== Embedding Videos ==
+
+This wiki provides the [https://www.mediawiki.org/wiki/Extension:EmbedVideo EmbedVideo extension]. Basically, use this line:
+<pre>{{#ev:service|id|dimensions|alignment|description|container|urlargs|autoresize|valignment}}</pre>
+and remove the unused parts. For example, this code:
+<pre>{{#ev:vimeo|5202148|480x360|center}}</pre>
+embeds a video like this:
+
+{{#ev:vimeo|5202148|480x360|center}}
+
+For more details on formatting and supported services (YouTube, etc.), see the [https://www.mediawiki.org/wiki/Extension:EmbedVideo extension's page].
+
+== Text ==
+
+You want text, of course. Pictures should be understood. See how large amounts look like:
+
+Text text text text text text text text text text text text text text text text. 
+Text text text text text text text text text text text text text text text text. 
+Text text text text text text text text text text text text text text text text. 
+Text text text text text text text text text text text text text text text text. 
+Text text text text text text text text text text text text text text text text.
+Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text.
+
+== Forum thread? ==
+
+http://forums.reprap.org/
+
+== Text ==
+
+Text text text text [[Example]] text text text!  I, ([[User:Example User|Example_User]]) made it because it's cool and [[Interesting]], because I made it with a [[RepRap]], text text text text text text text text innovative new RepRap.  Share and Enjoy!  (This page was made using the wiki page [[Example]] as a model.)  text text text text text text text text.
+
+== Image Example ==
+
+[[Image:example.jpg|thumb|This is a thumbnail]]
+
+== Related Projects ==
+
+Text text text text [[New Example]]. [[Another Example]] text text text text text text text text.
+
+== Files and Parts ==
+
+== Sub Assemblies and Related ==
+
+Text text text text [[Example/SubAssembly]] and [[Related Example]] text text text text text text text text text text text text text text text.  
+
+== Downloads ==
+
+*[[Image:uploaded_files_example.zip]]
+*[[Image:even_more_example_files.zip]]
+*[[Image:example_part.stl]]
+*[[Image:other_example_part.stl]]
+
+== Photos and Drawings ==
+
+<gallery>
+Image:Wiki.png
+Image:Example.jpg|Captioned
+Image:Wiki.png
+Image:Example.jpg|[[Help:Contents/Links|Links]] can be put in captions.
+Image:Wiki.png
+Image:Example.jpg|Full [[MediaWiki]]<br />[[syntax]] may now be used…
+</gallery>
+
+== More Examples ==
+
+*[[Flickr Example]]
+*[[Video Example]]
+
+== Huge Image ==
+
+[[Image:example.jpg|frame|right| Really big example images with lots of descriptive text are a fun part of documentation.]] Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. 
+
+{{Example Artifacts}}

@@ -1,0 +1,9 @@
+# Manual de usuario de Darwin
+
+> From the RepRap wiki, <https://reprap.org/wiki/Manual_de_usuario_de_Darwin>, revision 17787 of 2010-07-05. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
+
+1.  REDIRECT <a href="../pages/Darwin_User_Manual.md">Darwin User Manual</a>
+
+---
+
+First version 2010-07-05, 1 revision. Written by Enen.

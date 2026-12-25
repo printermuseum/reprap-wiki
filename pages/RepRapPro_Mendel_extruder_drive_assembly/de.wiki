@@ -1,0 +1,66 @@
+{{RepRapPro Mendel Contents/de}}
+
+=Alternativen=
+
+[[File:Reprappro_multi-materials-alternate-drives.jpg|500px]]
+
+Es gibt zwei verschiedene Typen von Extruder Antrieben für den RepRapPro Mendel. Sie sehen diese auf den obigen Abbildungen.
+
+Diese Seite beschreibt die links abgebildete Version. Sollten Sie die rechts abgebildete Version haben, [[RepRapPro_Mendel_Mini_Extruder|dann lesen Sie bitte hier weiter]].
+
+=Ziel=
+
+Am Ende dieses Bausabschnittes wird der Extruder Antrieb an der Rückseite Ihres Mendel montiert sein wie in der folgenden Abbildung zu sehen.
+
+[[File:Reprappro_mendel_extruder_drive_fitted.jpg|500px]]
+
+Allerdings noch ohne die Verkabelung.
+
+{{RepRapPro_extruder_drive_assembly/de}}
+
+=Schritt 4: Installation des Antriebes=
+
+{| border="1" style="text-align:center;"
+|columnspan="2"|[[File:reprappro-mendel-extruder-drive-fit-parts.jpg|300px]]
+|-	
+|'''Bauteil'''
+|'''Menge'''
+|-
+|gedruckte Antriebs Halteklammer
+|1
+|-
+|gedruckter U Klip
+|1
+|-
+|M3 Unterlegscheiben
+|3
+|-
+|M3 Muttern
+|2
+|-
+|M3 x 35mm Schraube
+|1
+|}
+
+Befestigen Sie unter Verwendung der Muttern an den oberen Gewindestangen die Halteklammer an der Maschine. Er kommt von vorne gesehen auf die linke Seite der Maschine mit dem Haltezylinder nach hinten.
+
+[[File:Reprappro_mendel_extruder_drive_fitted.jpg|400px]]
+
+Diese Ansicht ist von der Maschinenrückseite her.
+
+Verwenden Sie die Schraube, Mutter und zwei Unterlegscheiben um den Antrieb an der Halteklammer zu befestigen.
+
+Setzen Sie den U Klips in den Rahmen ein, so daß er zu der Senkkopfschraube paßt, welche Sie vor dem Motor eingesetzt haben.
+Verwenden Sie eine Mutter und Unterlegscheibe um den U Klip an dem Extruderantrieb zu befestigen. Halten Sie das freie Ende der Schraube mit einer Flachzange wenn Sie die Mutter anziehen. Der Kopf der Schraube ist ja nicht erreichbar.
+
+Entfernen Sie nun mit einer Flachzange die Haltezunge des Bowdenzugs. Diesen benötigen Sie im nächsten Abschnitt separat von dem Antrieb.
+
+=Nächster Bauabschnitt=
+
+[[RepRapPro_Mendel_hot_end_assembly/de|Hot end Montage]]
+
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Mendel]]
+[[Category:Mendel_Development]]

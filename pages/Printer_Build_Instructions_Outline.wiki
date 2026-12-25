@@ -1,0 +1,39 @@
+This is the outline that new 'Official' printer designs should follow, or at least largely follow, so that there is some consistency in how information is presented. It gives a road map for prospective editors, so that they know where to put tidbits of information.
+
+Electronics are not covered, and I think should not be covered, in the printer '''build''' instructions. Electronics development and construction is it's own beast and should have a similar outline to this one. 
+
+Warnings and cautions should be sprinkled liberally throughout the instructions, as people are likely to skip any dedicated '''warnings''' page. New users need to learn of the many ways they can kill or injure themselves and others and destroy property with this seemingly benign hobby. 
+
+Please feel free to edit and flesh out this outline, but remember that it need to encompass as wide a range of designs as possible, so don't get too specific in this page; Create a separate outline page for that particular design, i.e. '''Prusa Build Instructions Outline'''.
+
+Also feel free to comment in the discussion page.
+
+==Outline==
+# Intro
+## design goals
+## who should build this model/why
+# Build instructions
+## procurement
+### Materials
+### dimensions
+### RP parts files
+### Electronics options- links to electronics wiki pages that support this printer
+#### Firmware options- links to firmware wiki pages that support supported electronics
+## Assembly
+### Frame
+### ... Progression depends on particulars of machine
+### Final assembly
+## Calibration
+### First print walk-through
+###Ta-Da! Now help make these instructions better! 
+### design specific troubleshooting
+# Using the printer- resources pages
+## Modeling tools
+## basic tools
+## OpenSCAD
+## Community
+# Updates/Upgrades/Advancements
+## Printer-specific development index
+## How to contribute
+
+[[Category:Reprap.org Layout]]

@@ -1,0 +1,73 @@
+<includeonly>
+{{#widget:if|a={{{status|Unknown}}}|b=Unknown|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Abandoned|then=<style>.devBox{background-color:#000000;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Obsolete|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Concept|then=<style>.devBox{background-color:#FF9933;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Experimental|then=<style>.devBox{background-color:#00B;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Working|then=<style>.devBox{background-color:#009200;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Prototype|then=<style>.devBox{background-color:#2B60DE;}</style>}}
+
+<div class="devBox" style="float: right; width:240px;color: white; padding-top: 3px; padding-bottom: 5px; font-weight: bold;">
+[[Image:Crystal Clear action run.png|left|40px]] <span style="font-size: 130%;">{{{name|{{PAGENAME}}}}}</span><br />
+Release status: {{{status|unknown}}}[[Category:{{{status|Unknown status}}} developments]]
+<div style="background-color: white; margin-left: 5px; margin-right: 5px; padding-top: 5px; color: black; font-weight: normal;">
+[[Image:{{{image|No image available.png}}}|center|190px]]
+{|-
+| style="vertical-align: top" | '''Description''' || {{{description|none}}}
+|-
+| style="vertical-align: top" | '''License''' || {{{license|GPL 2.0}}}
+|-
+| style="vertical-align: top" | '''Author''' || [[User:{{{author|Yourusernamehere}}}|{{{author|YourusernameHere}}}]]
+|-
+| style="vertical-align: top" | '''Based-on''' || [[{{{reprap|(nothing)}}}]]
+|-
+| style="vertical-align: top" | '''Categories''' || {{{categories|none}}}
+|-
+| style="vertical-align: top" | '''CAD Model(s)''' || {{{cadModel|none}}}
+|-
+| style="vertical-align: top" | '''External Link''' || {{{url|none}}}
+|}
+</div>
+</div>
+</includeonly>
+<noinclude>
+
+{{Development:Stub}}
+{{Development
+<!--Header-->
+|name = Watson
+|status = concept
+<!--Image-->
+|image = watson_0.01.jpeg
+<!--General-->
+|description = The Watson RepRap maximizes build envelope and improved printer mechanics.
+|license = GPL
+|author = Jazzymt
+|reprap = Original design
+|categories = 
+|cadModel = 
+|url = 
+}}
+
+= Watson RepRap =
+
+The Watson reprap represents a significant departure from existing printer designs in that it attempts to achieve some uniquely different goals.  Primarily, the Watson is designed to be rigid and scalable.  Rather than taking a "barn raising" approach to build the frame which then requires numerous adjustments and measurements to achieve good perpendicularity, it relies on a single accurate component (the base plate) and builds from the ground up.  Additionally it reduces frame flex and vibration through careful component relocation and mechanical design.  By relocating the Y axis via. a gantry-type design, it also maximizes build envelope for a given size printer and no components move beyond its static footprint (making it more desk-friendly).  Ideally it should be robust and easier to build than current designs, but likely that will take some design iteration to get right and is not the primary focus.
+
+==Design Changes==
+The Watson reprap attempts to achieve its design goals via several specific departures from existing printers.
+
+=== Frame ===
+Perhaps the most defining feature of the Watson reprap is the central baseplate.  It is relatively simple given minimal tools and materials to either buy or fabricate a flat plate with good perpendicularity on the sides - whether made of wood, plastic or metal.  All components are mounted off this one part and by leveraging the simple accuracy of this one component - the overall frame should be stronger, more accurate and simpler to verify than the complex, spindly truss frames of other printers.  Perpendicularity in at least X & Y axes is more reliable because there are fewer components and points of variance between this plate and the motion of the axis.  The potential for twist in the frame is dramatically reduced and wherever possible a focus on increasing torsional rigidity has been made to reduce "tower shake".
+
+=== Motors ===
+Several existing designs transmit the stresses of the motors through the least supported elements of the frame (ie., X & Y motion).  In very small design packages, the strain induced by these motions may be acceptably small - especially at low speeds.  As the size of the frame is increase and/or motor acceleration is pushed to the limit, these deflections become considerable and affect both print quality and component life.  In the Watson RepRap the location of motors and the forces they transmit are specifically located so that they have the most rigidity and support in the frame.
+
+=== Motion ===
+There are disadvantages to moving all 3 axes together vs. splitting them apart (Y stage + X/Z stage vs. X/Y/Z stage).  Namely - the primary axis will be moving considerably more mass.  However, the Watson reprap attempts to leverage the advantages as much as possible by rearranging the common components and stiffening the application of & reaction to force.  Namely - the Z stage is the least demanding in terms of acceleration and so it is run by a single motor with a belt/pulley system.  The Y stage (primary axis) in a gantry setup becomes the most demanding and so the 2nd motor is relocated to this stage to provide maximum acceleration.  Intelligent firmware should also be utilized which uses proportional speed control depending on the Z position.  For example - at low Z heights, low rotational inertia of the print head can allow higher acceleration while at maximum Z height, lower acceleration may be necessary.  This should still net an increase in efficiency since for most parts low heights will equate to more build volume which decreases as the part grows in height (pyramid part geometry).
+
+==See Also==
+* [[Development]]
+* [[:Category: Development]]
+
+[[Category:Development]]
+</noinclude>

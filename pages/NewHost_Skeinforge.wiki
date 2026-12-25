@@ -1,0 +1,54 @@
+{{deprecated | ???}}
+
+This is a Special Skeinforge Build on version:
+2010-04-27 00:14:23 CET	beta
+This is the Last Version with a working Comb-Funktion.
+
+It is for the new RepRap-Host         reprap-mendel-20100806.zip 	   	63.0 MB	2010-08-06	
+
+The Export.py is Patched to delete the M-Codes.
+
+<pre>
+def getNonskipped( gcodelines ):
+
+  "Skip lines containing undesired commands."
+
+  result = ""
+
+  for line in gcodelines.split('\n'):
+    if line.startswith("M101"): continue  #lines to skip
+    if line.startswith("M103"): continue
+    if line.startswith("M105"): continue
+    if line.startswith("M108"): continue
+
+    result += line + '\n'
+
+  return result
+</pre>
+
+Created by Peer	
+
+
+Old Version: [[File:NewHost_Skeinforge.zip]]
+
+
+
+This is a Special Skeinforge Build on version: 2010-09-21 21:28:31 CET	beta This is the Last Version with a working Comb-Funktion.
+
+[[File:31_reprap_python_beanshell-Patched for Mendel.zip]]
+
+[[File:33_reprap_python_beanshell-Patched for Mendel-Host.zip]]
+
+
+http://fabmetheus.crsndoo.com/
+
+Put this in your "alterations" folder and you dont need a Patch :)
+
+[[File:replace.csv]]
+
+
+
+
+--[[User:Stoffel15|Stoffel15]] 12:58, 2 November 2010 (UTC)
+
+[[Category:3D model manufacturing software]]

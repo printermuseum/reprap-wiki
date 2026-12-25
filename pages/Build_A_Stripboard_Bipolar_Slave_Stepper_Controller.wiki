@@ -1,0 +1,61 @@
+= HOWTO: Build A Stripboard Bipolar Slave Stepper Controller =
+
+[[image:StripboardBipolarSlaveStepperController-BipolarWithSlave.jpg|thumb]]
+
+
+
+
+== Introduction ==
+
+The Stepper Slave is used in conjuction with a [[StripboardBipolarStepperController|stepper controller]] to allow control of multiple motors that run in unison.
+
+== Requirements ==
+
+=== Tools and consumables ===
+
+* A soldering iron and accessories (see [[Electronics Fabrication Guide|Electronics Fabrication Guide]]).
+* Solder
+* Electric drill or at least a suitable drill bit
+* Some wire for jumpers/links
+* Wire strippers
+* Small pliers or tweezers
+
+=== Components ===
+
+* C1 0.1&mu;F
+* C2 0.1&mu;F
+* U1 SN754410 (or a stack of two SN754410s, see below)
+
+
+== Schematic ==
+
+== Preparing the board ==
+
+    [[image:StripboardBipolarSlaveStepperController-StepperSlaveStripboardUnder_754410.gif|thumb]]
+
+== Making the board ==
+
+    [[image:StripboardBipolarSlaveStepperController-StepperSlaveStripboardTop_754410.gif|thumb]]
+
+== Board connections ==
+
+== Variations ==
+
+== Troubleshooting ==
+
+If you experience trouble, please share the problems (and resolutions) with us.
+
+=== Testing The Unit ===
+
+== See Also ==
+
+* RepStrap
+* [[StripboardBipolarStepperController|HOWTO Build a Stripboard Bipolar Stepper Controller]]
+* [[Building A Stripboard Comms Controller|HOWTO Build A Stripboard Comms Controller]]
+
+
+-- Main.SimonMcAuliffe - 30 Mar 2006
+
+
+[[Category:Deprecated electronics]]
+[[Category:Stepper motor drivers]]

@@ -1,0 +1,53 @@
+{{Languages|Skeleton3D}}
+
+{{Development
+|name = Skeleton3D
+|image = Capture2.JPG
+|description = Imprimante 3D française, compacte et transportable
+|license = [[CC-BY-NC-SA]]
+|author = Catastrophe & Brams
+|status = Working
+|reprap = none
+|categories = {{tag|RepRap machines/it}}, {{tag|Cartesian-XY-head}}
+|url = [http://skeleton3d.fr Website]
+}}
+
+<!-- notice how the first paragraph is right behind the template, no newline in between. This is required to have the first line of text to the left aligned vertically (top boundary) with the Development box to the right. -->
+
+
+
+
+== Présentation ==
+
+*'''L’architecture de la machine''' 
+*Pièce plastiques + tiges filetés Ø8 (↓€)
+*Déplacement de la hotend en X et Y (course 100x100) et du plateau en Z (course 100 à 150 mm)
+
+*'''Mouvements axiaux + Extrusion'''
+*4 moteurs NEMA 17 de 40 mm
+*1 extruder conçu pour être compact et en directdrive
+
+*'''Guidage axiaux :'''
+*Classique avec des LM8UU
+
+*'''Hotend :'''
+*Aluhotend 1.75
+
+*'''Alimentation :'''
+*72W de pc portable
+
+== Forum thread ==
+
+http://forums.reprap.org/read.php?110,426848
+
+
+== Rendu 3D ==
+
+*[[Image:Skeletonrendurouge.jpg]]
+*[[Image:RenduSkeletonBleu.jpg]]
+*[[Image:RenduSkeleton3D.jpg]]
+
+
+== Vidéo ==
+
+<videoflash type="youtube">tBus38A5YRo</videoflash>

@@ -1,0 +1,44 @@
+{{Development
+|name = EZStruder
+|status = Working
+|image = 70780 EZStruder perspective.jpg
+|description = EZStruder Cold End
+|license = [[GPL]]
+|author = SeeMeCNC
+|reprap = Extruders
+|categories = [[:Category:Extruders]][[Category:Cold_End]]
+|cadModel = See BOM for links to files
+[http://cad.onshape.com/documents/580cf2759ed339106b252d5e/w/aeb0d768780373b03d579626/e/8c7bf8301a0d64406347d906 Onshape]
+
+[http://grabcad.com/library/ezstruder-cold-end-extruder-onshape-cad-1 GrabCAD]
+|url = [http://shop.seemecnc.com/searchquick-submit.sc?keywords=ezstruder]
+
+[http://goo.gl/photos/AX4oroiWjcEUYvnh9 Images - Google Album]
+}}
+
+
+
+[[File:EZStruder.jpg|alt=EZStruder by SeeMeCNC.com|250px]]
+[[File:EZStruder Mount Drawing.png|250px]]
+{{Clear}}
+
+==  Details ==
+
+The EZStruder is a compact and versatile Cold End direct drive by SeeMeCNC. A design by PartDaddy & John Oly of SeeMeCNC. The EZStruder Cold End is manufactured by classic thermoplastic injection molding and CNC machining processes. The design is based on other RepRap style drives, including "Minimalistic Mk8 replacement" by whosawhatis, 10-JAN-2012, Thingiverse. Development advice and credits to Shane Graber and Brian VanDiepenbos. For the EZStruder, PartDaddy captures the spring and filament between the idler arm lever and motor mounting plate; where as many previous designs pass the filament through a hole in the lever.
+
+
+The EZStruder Cold End Kit is comprised of two individual assemblies. The top drive assembly and cold end adapter assembly. The "top drive assembly" has the spring loaded idler arm and motor mount plate. The filament is fed down between the idler arm (red) and motor mounting plate until it is pinched between the idler ball bearing (R2ZZ) and typical RepRap style hobbed drive roller.  The "cold end assembly" is a PartDaddy original and will work with any RepRap groove-mount style Hot End or Prusa Hot Ends. The EZStruder groove is based on the popular [[J Head Nozzle]] specifications. PartDaddy further designed the Cold End parts to be compatible with 1.75 or 3mm filament.  The EZStruder Kit includs a bowden cable adapter and is tapped M5 x .8 for accepting a 4mm tube OD push to connect fitting. Two holes on either side of the hot end allow for mounting and clamping of the extruder.
+
+<videoflash>2bmbvPiY7qM</videoflash>
+{{Clear}}
+
+
+==  BOM & Files & Credits ==
+
+[[File:EZStruder Drawing.pdf]]
+
+[[File:EZStruder STLs.zip]]
+
+[[File:EZStruder SAT.zip]]
+
+[[File:EZStruder Hanger for Original Rostock MAX.zip]]

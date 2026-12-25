@@ -1,0 +1,36 @@
+{{Development
+|name = Tweezers
+|description = [[PLA]] + [[Silicone]] Tweezers
+|license = [[GPL]]
+|author = RhysJones
+|reprap = Sui Generis
+|categories = [[:Category:Useful|Useful]][[Category:Useful]] , [[:Category:Multi-Material|Multi-Material]][[Category:Multi-Material]], {{tag|PLA}}, [[:Category:Silicone|Silicone]][[Category:Silicone]], {{tag|tools}}
+}}
+
+
+I needed a pair of tweezers, so I designed the following pair.  The end of the tweezers consists of a [[PLA]] inner section for rigidity/stiffness, which is then encased in [[Silicon|silicone]] for added grip.  The entire thing is printed in one shot using our highly experimental [[Mendel_Multiple_Extruder|multiple material setup]].
+
+[[Image:Tweezers.jpg|center|500px]]
+For more details see the blog post [http://blog.reprap.org/2010/08/siliconepla-tweezers.html here]
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| N/A - TBD 001?
+| (Multimaterial [[PLA]] and [[Silicone]] Tweezers)
+| This tweezers were created to test [[Mendel_Multiple_Extruder]]
+| 
+[[Image:Tweezers.zip]] - Zip file containing the STLs
+| [[User:RhysJones|--RhysJones]] 04:14, 19 August 2010 (UTC)
+|-
+|  N/A - TBD 002?
+| Original [[CAD]] files
+| This was used to make the stls.
+|[[Image:Tweezers.cad.xml.zip]] 
+|[[User:RhysJones|--RhysJones]] (N/A - TBD) (UTC)
+|}

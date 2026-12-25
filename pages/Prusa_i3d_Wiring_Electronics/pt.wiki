@@ -1,0 +1,248 @@
+<big><u> LINGUA / LANGUAGE </u></big>
+
+{{Prusa i3d Language}}
+
+{{Prusa i3d sumario_PT}}
+{{Note|Esta página está em desenvolvimento... Porque o nome mk2b poderia confundir com a MK2 alterei para o nome para [[Prusa i3d]]}}
+
+===Electrónica===
+
+====Montar RAMPS 1.4====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Stepper drivers a4988 drv8825 3a.jpg|100px|]]|| Stepper Drivers A4988 ou DRV8825 || 4 (5 se for para 2 extrusores)
+|-align="center"
+| [[File:Ramps 1.4.jpg|100px|]]|| RAMPS 1.4 || 1
+|-align="center"
+| [[File:ATMEGA 2560.jpeg|100px|]]|| ATMEGA 2560 || 1
+|-align="center"
+| [[File:Dissipador.jpg|100px|]]|| Dissipadores || 4 (5 no caso de 2 extrusores)
+|-align="center"
+| [[File:Jumper.jpg|100px|]]|| Jumpers || 12 (15 no caso de 2 extrusores)
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery>
+File:P 20170303 101353.jpg|Passo A
+File:P 20170303 101606.jpg|Passo B
+File:P 20170303 101611.jpg|Passo C: verifique se inseriu todos os jumpers, a azul estão os do segundo extrusor opcional.
+File:P 20170303 101946.jpg|Passo D: se optou pelos A4988 esta é a orientação certa. (a imagem apenas mostra o do eixo X deve colocar todos como na imagem seguinte mas com esta orientação)
+File:P 20170303 102131.jpg|Passo E: se optou pelos DRV8825 esta é a orientação certa. (a imagem mostra todos e o opcional do segundo extrusor a azul)
+File:P 20170303 102247.jpg|Passo F: com os dissipadores.
+File:P 20170303 102658.jpg|Passo G: Insira a Ramps sobre os pins da ATMega 2560.
+File:P 20170303 102752.jpg|Passo G: Insira a Ramps sobre os pins da ATMega 2560.
+</gallery>
+
+'''Nota:''' Tenha especial cuidado para que os dissipadores não fiquem em contacto com os pins na periferia dos stepper drivers.
+
+====Inserir Calhas passagem de Cabos Instalar RAMPS====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Corrente 25 elos || 1
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Corrente 27 elos || 1
+|-align="center"
+| [[File:Mk2b RAMPS14Box lcd v2.png|200px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/RAMPS14Box_lcd_v2.stl RAMPS14Box_lcd_v2.stl] ||  1
+|-align="center"
+| [[File:M3paraf.jpg|100px|]] || M3x10mm || 3
+|-align="center"
+| [[File:P 20170303 102752.jpg|100px|]] || Montagem anterior da RAMPS 1.4 || 1
+|-align="center"
+| [[File:P 20170531 172550 1.jpg|100px|]] || Ponteiras 1.5mm Ref: E1508 || 4 (opcional)
+|-align="center"
+| [[File:P 20170531 172550 1.jpg|100px|]] || Ponteiras 0.5mm Ref: E0508 || 2
+|-
+|}
+
+
+::'''Montagem:'''
+
+::<gallery>
+File:Passoele2A.jpg|Passo A - insira os parafusos m3x10mm para prender a caixa à estrutura.
+File:P 20170405 154035.jpg| Passo A1 - Marque cada cabo com uma identificação para mais tarde ser mais fácil conectar. Repare nesta imagem a orientação das cores no motor e na ficha dupont. É importante que as cores sejam diferentes na ficha e no motor e que sejam orientadas de acordo com a imagem: Preto, Vermelho, Verde, Azul no motor. Preto, Verde, Vermelho, Azul na ficha dupont.
+File:Passoele2B.jpg|Passo B - Passe os cabos pela calha de 25 Elos do eixo X, certifique-se que passa os cabos todos até à caixa da RAMPS: Resistência do Extrusor, Termistor, Blower de 50mm, Fan 30mm, Nema 17 do extrusor. 
+File:Passoele2C.jpg|Passo C - Passe os cabos da calha anterior para a calha de 27 elos do eixo Z e adicione os seguintes cabos: Nema 17 do eixo X, Fim de curso do X.
+File:Passoele2D.jpg|Passo D - continuação do passo anterior
+File:Passoele2E.jpg|Passo E - continuação do passo anterior, pode ir fechando os elos do eixo X para manter os cabos arrumados.
+File:Passoele2F.jpg|Passo F - continuação do passo anterior C
+File:Passoele2G.jpg|Passo G - continuação do passo anterior C
+File:Passoele2H.jpg|Passo H - passe pelo interior da base da caixa já as seguintes ligações: Resistência do Extrusor, Blower de 50mm, Cabo da resistência da Mesa Aquecida (que está solta sobre a mesa)
+File:P 20170405 144146.jpg|Passo I - Crave as ponteiras nos cabos. Aperte o cabo da resistência do Extrusor no D10 (não tem polaridade e duas ponteiras de 1.5mm), o Blower de 50mm no D9 (tem polaridade, Usa duas ponteiras de 0.5mm) e por ultimo o cabo da mesa no D8 (sem polaridade mas pode respeitar o + da board e da mesa. Usa duas ponteiras de 1.5mm).
+File:P 20170329 192541.jpg| Passo J - Insira a RAMPS nas ranhuras da caixa.
+File:P 20170329 192504.jpg| Passo K - Deslize até ao fim da caixa.
+File:P 20170329 192636.jpg| Passo K1 - Deslize e verifique onde ficou o botão de Reset como referência.
+</gallery>
+
+'''Nota:''' Pode ser necessário estender os cabos das 2 ventoinhas do extrusor até 1 metro de comprimento. Pode soldar ou cravar o restante para extender o cabo por dentro das calhas. Identifique bem os cabos das ventoinhas para não trocar a polaridade. Para conseguir inserir as ponteiras de 1.5mm é necessário espalmar a ponta antes de inserir no terminal.
+
+'''IMPORTANTE:''' Quando apertar os cabos no passo I é importante que não haja fios a passar de um terminal para o do vizinho, certifique-se que os fios ficam no interior de cada terminal, caso contrário pode gerar um curto circuito.
+
+====Preparar o painel de controlo LCD====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Panel de Control LCD.PNG|100px|]]|| Painel de Controlo LCD || 1
+|-align="center"
+| [[File:P 20170401 191243.jpg|200px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/RAMPS14Box_lcd_v2.stl RAMPS14Box_lcd_v2.stl] ||  1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3x10 Parafuso - DIN-912 || 4
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:P 20170401 191314.jpg|Passo A - Pode ser necessário retirar os cabos.
+File:P 20170401 193305.jpg|Passo B - Insira os 4 parafusos M3x10mm
+</gallery>
+
+'''Nota:''' Os cabos do LCD estão marcados no adaptador da RAMPS e no LCD EXP1 e EXP2, faça corresponder as ligações de acordo com as referências.
+
+====Conexão e caminho dos cabos====
+
+=====Diagrama de conexões de cabos e ligações finais=====
+
+Confirme todas as ligações se estão de acordo com o seguinte diagrama:
+
+[[File:Esquema-de-conexionado-1024x723.jpg|800px]]
+
+'''IMPORTANTE:''' Apesar do circuito não mostrar é recomendável o uso uma placa de expansão da mesa com um Mosfet no circuito que vai da ramps para a mesa (D8).
+
+::'''Materiais necessários para finalizar a eletrónica:'''
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Brida Negra.png|100px|]]||Abraçadeira preta 100x2.5mm|| 11+/-
+|-align="center"
+| [[File:P 20170405 190741.jpg|100px|]]|| espiral de arrumação de cabos || 1m +/-
+|-align="center"
+| [[File:Lidramps.png|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/RAMPS14Lid_lcd.stl RAMPS14Lid_lcd.stl] || 1
+|-align="center"
+| [[File:M3paraf.jpg|100px|]] || M3x16mm || 2
+|-align="center"
+| [[File:PorcaM3.jpg|100px|]] || Porca M3 || 2
+|-align="center"
+| [[File:20160405 120622.jpg|100px|]] || Ventoinha 40mm || 1
+|-align="center"
+| [[File:P 20170405 163728.jpg|100px]] || Pequenos parafusos de madeira || 4
+|-align="center"
+| [[File:P 20170531 172550 1.jpg|100px]] || Ponteiras de 2.5mm Ref: E2508 || 4
+|-
+|}
+
+
+::'''Galeria de imagens para ajudar a perceber a arrumação de cabos e ligações:'''
+
+::<gallery>
+File:P 20170405 144531.jpg|Passo 1 - Nesta imagem tenho alguns cabos a sair da calha, mas o ideal seria estender os cabos cortando e soldando/cravando.
+File:P 20170405 150918.jpg|Passo 2 - colocar a ventoinha de 40mm na porta da caixa do lado de fora com os parafusos M3x16mm e porcas M3.
+File:P 20170405 152916.jpg|Passo 3 - recomenda-se a utilização de 4 ponteiras de 2.5mm
+File:P 20170405 153002.jpg|Passo 4
+File:P 20170405 153019.jpg|Passo 5
+File:P 20170405 154100.jpg|Passo 6
+File:P 20170405 162742.jpg|Passo 7 - verifiquem sempre as ligações dos fins de curso para não ter o positivo em contacto com o negativo.
+File:P 20170405 162754.jpg|Passo 8
+File:P 20170405 162807.jpg|Passo 9
+File:P 20170405 162818.jpg|Passo 10
+File:P 20170405 163709.jpg|Passo 11 - a ventoinha no interior da caixa pode parecer mais arrumada, mas no entanto pode algum cabo ficar em contacto com ela. Acabei por depois mais tarde colocar no exterior da caixa.
+File:P 20170405 163728.jpg|Passo 12 - Usei 4 parafusos de madeira para fechar a caixa
+File:P 20170405 164021.jpg|Passo 13
+File:P 20170405 190901.jpg|Passo 14 - Cabo do endstop do Y passa por baixo da mesa e dos varões roscados M10, e prende-se com atilhos
+File:P 20170405 190910.jpg|Passo 15 - os cabos que vêm da alimentação, enrola-se na espiral até à caixa da ramps e prende-se com atilhos
+File:P 20170405 190914.jpg|Passo 16 - os cabos do motor Y da mesa, vão dentro da espiral com os cabos de alimentação
+File:P 20170405 190922.jpg|Passo 17 - isto é como estão a ficar os cabos por baixo na entrada da caixa da ramps
+File:P 20170405 190927.jpg|Passo 18 - mais uns atilhos aqui e ali para arrumar mais um pouco os cabos
+File:P 20170405 190933.jpg|Passo 19 - colocar a mesma manga em espiral, mas para juntar o termistor com o cabo de aquecimento da mesa
+File:P 20170405 191710.jpg|Resultado da arrumação dos cabos na parte junto à caixa da RAMPS
+File:P 20170405 191501.jpg|Está pronta para o primeiro teste!
+</gallery>
+
+'''Nota:''' Se os motores movimentarem no sentido errado, podemos sempre inverter a ficha de 4 pins do motor para que mova no sentido oposto. Para saber se a orientação está certa, movemos o motor para Home/Origem. Para o fazer podemos clicar na roda do LCD para dentro para entramos no menu e depois escolher ''Preparar > Ir para origem''. A origem fica na posição dos endstops. Que nesta impressora é no ponto mais à esquerda, frente e baixo. O ponto de origem é onde o valor de X(horizontal), Y(mesa) e Z(altura) é igual a zero.
+
+'''IMPORTANTE:''' Quando apertar os cabos no Passo 3 é importante que não haja fios a passar de um terminal para o do vizinho, certifique-se que os fios ficam no interior de cada terminal, caso contrário pode gerar um curto circuito.
+
+'''ATENÇÃO:''' Antes de ligar a impressora verifique e confirme sempre a polaridade na RAMPS, a orientação dos Stepper Drivers e se os fins de curso não têm o positivo ligado com o negativo e teste os fins de curso quanto à continuidade, para que nunca conectem o positivo com o negativo. Os fins de Curso têm 3 fios, dois desses fios (positivo e negativo) NUNCA podem estar em contacto!
+
+====Calibrar Stepper Driver====
+
+Este PDF da BQ ajuda a ver como fazer:
+[[:File:Calibração drivers PT-1450429489.pdf]]
+
+Este video ajuda bastante a calcular o valor de Vref.
+[https://www.youtube.com/watch?v=FlR36dtRrDA&list=PLUwZNf-_5wbHSLfgkLDGMY_zYrLZEAUTl&index=21 Calibrar Steppers]
+
+====Colocação do suporte para a bobine====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Soporte rollos.png|100px|]]||Suporte bobine|| 1
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Electrónica-Paso 10 A.png|Passo A
+File:Electrónica-Paso 10 B.png|Passo B
+File:Electronica-Paso 10 C.PNG|Passo C
+</gallery>
+
+== Notas Finais ==
+
+Agora que a impressora está pronta a fazer o primeiro teste, devemos antes de a ligar verificar o movimento dos 3 eixos de forma manual, lubrificar os eixos sempre que necessário.
+
+Vai ser preciso nivelar a mesa para a primeira impressão. E para o fazer devemos mandar para a origem com o vidro colocado e ver se o primeiro ponto está ao nível da mesa. Com o parafuso do Z podemos ajustar a altura global do Z. Depois desactivamos os motores e com uma folha de papel, vamos movendo a cabeça de impressão para cada canto da mesa enquanto apertamos ou desapertamos os 4 parafusos que seguram a mesa à estrutura do Y. A folha deve estar a tocar no nozzel mas não muito apertada nem muito solta. 
+
+Para esta impressora podemos instalar os drivers da MK2:
+[http://www.prusa3d.com/drivers/ Prusa i3 MK2 Drivers]
+
+Só temos de alterar as dimensões de impressão para 210x210x180mm em vez de 250x220x200.
+
+{{Prusa i3d sumario_PT}}
+
+[[Category:Prusa i3 Derivate]]
+
+
+{{Prusa i3d sumario_PT}}
+
+
+== Fonte ==
+
+* Prusa i3 Hephestos VARIANT a partir de [[Prusa i3 Hephestos/pt|Prusa i3 Hephestos]]
+
+[[Category:Prusa i3 Derivate]]

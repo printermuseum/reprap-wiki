@@ -1,0 +1,162 @@
+= Arduino Breakout Shield v1.4 =
+
+
+
+== Overview ==
+
+The Arduino Breakout Shield is a shield that plugs into an Arduino and provides all the Arduino pins as screw terminals.  It is perfect for semi-permanent Arduino projects, or just general prototyping.  It provides access to all the Arduino pins, as well as providing extra GND, 3.3v, 5v, and Supply voltage pins for convenience.
+
+Version 1.4 fixes a potential short problem, and adds additional female headers to allow shield stacking.
+
+[[image:cache-2967868906_73bf1c7556.jpg|thumb]]
+
+* '''You'll need a [[SolderingToolKit|soldering toolkit]] to do most of this.'''
+* '''Read our [[ElectronicsFabricationGuide|Electronics Fabrication Guide]] if you're new.'''
+
+=== Get It! ===
+
+==== Full Kit ====
+
+* [http://store.makerbot.com/electronics/electronics-kits/arduino-breakout-shield-v1-4-kit.html Buy the full kit (PCB + components) from MakerBot Industries]
+
+==== Raw Components ====
+
+* [http://store.makerbot.com/electronics/pcbs/arduino-breakout-v1-4-pcb.html Buy this PCB from the RRRF]
+* [http://parts.reprap.org/part/module/Arduino+Breakout+v1.4 Buy the components with ease w/ parts.reprap.org]
+
+== Files ==
+
+[[image:cache-2922275353_c13899398d.jpg|thumb]]
+
+You can [http://superb-east.dl.sourceforge.net/sourceforge/reprap/reprap-arduino-breakout-1.4.zip download the electronics files from Sourceforge].  
+
+This file contains the following:
+
+* GERBER files for getting it manufactured
+* PDF files of the schematic, copper layers, and silkscreen
+* Eagle source files for modification
+* 3D rendered image as well as POVRay scene file
+* exerciser code to test your board.
+
+== Schematic ==
+
+[[image:cache-2923127342_eb05419df5.jpg]]
+
+== Interface ==
+
+[http://www.arduino.cc/en/Hacking/PinMapping168 [[image:cache-Atmega168PinMap2.png|thumb]]]
+
+The pins map exactly to the regular Arduino pins.  See the [http://www.arduino.cc/en/Tutorial/Foundations reference on the Arduino site] for more information.
+
+It also provides multiple outputs for the power pins, which helps when hooking up multiple devices.
+
+There is a reset button located on the shield which will reset your Arduino when pressed, as well as a power-on LED that indicates that your Arduino is powered up.
+
+<br clear="all"/>
+
+== Build It ==
+
+=== Board Bugs (listed by version) ===
+
+* No bugs yet, please report any you find to the [http://forums.reprap.org forums].
+
+=== Printed Circuit Board ===
+
+[http://flickr.com/photos/hoeken/2967006623/in/set-72157607828189056/ [[image:cache-2967006623_943ce6cd48.jpg|thumb]]]
+
+You can either [http://store.rrrf.org/product_info.php?products_id=64 buy this PCB] from the RepRap Research Foundation, or you can make your own. The image above shows the professionally manufactured PCB ready for soldering.  Its also cheap, only $5.00 USD.
+
+<br clear="both"/>
+
+=== Components ===
+
+[http://flickr.com/photos/hoeken/2967007631/in/set-72157607828189056/ [[image:cache-2967007631_7e1445e239.jpg|thumb]]]
+
+<iframe src="http://parts.reprap.org/embed/module/Arduino+Breakout+v1.4" width="600" height="400" frameborder="0">Visit http://parts.reprap.org/embed/module/Arduino+Breakout+v1.4</iframe>
+
+==== Soldering Instructions ====
+
+[http://flickr.com/photos/hoeken/2421235300/in/set-72157604585556044/ [[image:cache-2421235300_657908f5a9.jpg|thumb]]]
+
+'''Prepare Arduino Pins'''
+
+Insert the long ends of the pins into the Arduino.  This will allow us to make a perfectly-fitting Arduino shield. There will be a few left over - you get to keep them.
+
+<br clear="all"/>
+
+
+[http://flickr.com/photos/hoeken/2967855160/in/set-72157607828189056/ [[image:cache-2967855160_4dbd07fe3e.jpg|thumb]]]
+
+'''Solder Arduino Pins'''
+
+The Arduino is hiding underneath the breakout board, pins uppermost. Place the board so that the short end of the pins stick through all the holes. Put the pins through the smaller set of holes.  The larger set of holes will be for the second set of headers. Solder it into place.
+
+<br clear="all"/>
+
+
+[http://flickr.com/photos/hoeken/2967010003/in/set-72157607828189056/ [[image:cache-2967010003_5a0e7ccc70.jpg|thumb]]]
+
+'''R1 - 560 ohm - Green Blue Brown'''
+
+Take the board off the Arduino to solder the resistor.  It can be inserted in any orientation.
+
+<br clear="all"/>
+
+[http://flickr.com/photos/hoeken/2967857636/in/set-72157607828189056/ [[image:cache-2967857636_93ec0ac548.jpg|thumb]]]
+
+'''Reset BUTTON'''
+
+You can insert the button in any orientation.  It snaps into place for easy soldering.
+
+<br clear="all"/>
+
+
+[http://farm4.static.flickr.com/3008/2967860000_94ed4ebd8f.jpg [[image:cache-2967860000_94ed4ebd8f.jpg|thumb]]]
+
+'''POWER'''
+
+LEDs have polarity and must be inserted in the right orientation.  Line up the flat side of the LED with the flat part of the circle on the silkscreen.  If your LED has no flat, the short leg goes into the hole nearest the flat.
+
+<br clear="all"/>
+
+
+[http://flickr.com/photos/hoeken/2967015973/in/set-72157607828189056/ [[image:cache-2967015973_bf49c3ed24.jpg|thumb]]]
+
+'''Female Headers'''
+
+Insert the female headers in the corresponding holes.  There are two 1x6 headers and two 1x8 headers.  It should be obvious which goes where.  If you have another Arduino shield, you could put the female headers on it to help with soldering.  Otherwise, just be careful to solder the female headers in so that they are straight and vertical.
+
+<br clear="all"/>
+
+[http://flickr.com/photos/hoeken/2967864740/in/set-72157607828189056/ [[image:cache-2967864740_ce810e5728.jpg|thumb]]]
+
+'''Screw Terminals'''
+
+All 4 sets of terminals are the same size.  Make sure the bigger openings are facing outside.
+
+Clip the protruding legs from the screw terminals next to the large legend "GND" close to the board. They will still contact the top of the Arduino's USB socket but this is also connected to GND anyway.
+
+<br clear="all"/>
+
+
+== Test It ==
+
+[http://flickr.com/photos/hoeken/2967868906/in/set-72157607828189056/ [[image:cache-2967868906_73bf1c7556.jpg|thumb]]]
+
+Now that you have your Arduino shield tested, you'll want to test it.  Plug your Arduino into a computer, and if the POWER LED comes on, then you're good!
+
+=== Use it! ===
+
+You can wire up anything you like to the breakout board and use it for semi-permanent things (like driving a RepRap machine)
+
+<br clear="all"/>
+
+=== Shield Stacking ===
+
+[http://flickr.com/photos/hoeken/2967021191/in/set-72157607828189056/ [[image:cache-2967021191_d00b09899c.jpg|thumb]]]
+
+Thanks to the new, second row of headers, you can now stack another shield on top of this one.  You might have problems with it overlapping over the screw holes but most shields should be okay.  Pictured here is a [http://www.ladyada.net/make/pshield/ Protoshield by Lady Ada] plugged into a breakout shield.  Woo!
+
+<br clear="all"/>
+
+[[Category:Electronics]]

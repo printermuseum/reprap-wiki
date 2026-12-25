@@ -1,0 +1,70 @@
+{{Languages|RepRap}}
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">欢迎访问 <span id="projectName" style="color:#005288;">RepRap.org</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+
+
+[[File:Inside3DPrinting150x150.jpg|left|link=http://inside3dprinting.com/?c=i3dreprap]]'''NEWS: Come to the [http://inside3dprinting.com/?c=i3dreprap Inside 3D Printing event in New York City]!  The event runs from April 22-23 2013.  We have arranged for reprappers (that's you!) to get a special 15% discount on admission - quote the code RRP15.'''
+<br clear="all">
+
+<hr>
+
+<br><br>
+
+<b><font size="+2">RepRap</font></b> 是人类历史上第一部可以[[wikipedia:Self-replicating machine|自我复制型的机器]]。
+
+<b>RepRap</b> 是一部可以生成塑料实物的[[wikipedia:Free_software|免费]][[wikipedia:3D printing|桌面型 3D 打印机]]。由于 RepRap 很多部件都是由塑料制成了，并且 RepRap 都可以进行打印，所以 RepRap 可以自我复制。也就是说，任何人都可以花一些时间收集够材料进行制作。这也意味着，如果您已经有一台 RepRap 了，您可以在打印[http://thingiverse.com 很多有用的物件]的同时，为[[Loaner Program|朋友]]再[[Media:Three_mendels_parent_children.jpg|打印出另一部 RepRap]]……
+
+'''RepRap 致力于自我复制型机器的制作'''，并无偿的提供给大家使用。我们用 3D 打印来实现这些，但如果您使用其它的技术也实现了自我复制并愿意无偿提供给大家使用。那么，这里也将非常欢迎您的加入。
+
+'''Reprap.org 是一个社区项目'''，这意味着欢迎您修改该站点上大多数页面。甚至创建您自己的页面。我们的[[Community portal|社区门户]]和[[Development|新产品]]页面拥有更多的参与机会。使用下方和左边的导航浏览该站点的内容。您也会看到一些[[Translations|被翻译成其它语言]]的内容。
+
+'''RepRap'''是第一款低成本 3D 打印机，并且 RepRap 还开创了开源 3D 打印机的革命。在手工制作类社区的所有成员中被广泛使用的一款 3D 打印机。
+
+[[File:3D-printing-user-chart.png|center]]
+
+<small>Source: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, ''Statistical Studies of Peer Production''.  [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion/ Available here].</small>
+
+
+
+</td>
+<td valign="top">
+<videoflash type="vimeo">5202148</videoflash>
+</td>
+</tr>
+</table>
+
+
+<center style="font-weight:bold;size=+5px">[[About|关于]]   |   [http://thingiverse.com RepRappable Objects]   |   [[Community portal|社区]]   |   [[RepRap help|帮助和支持]]</center>
+</div>
+</div>
+
+[[Image:builder.jpg|800px|frameless|center]]
+
+<center>
+<br><br>
+'''如果您想了解制造一部 RepRap 所需要的细节，可以[[Build A RepRap | 点击这里]]获得很多热门的设计思路。在最后还有一个传统部分，从老式设备中可以让您看到我们的设计的进化过程。'''
+</center>
+<br clear="all">
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Recent Wiki Changes</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[Category:Community/zh cn]]
+[[Category:Categories/zh cn]]

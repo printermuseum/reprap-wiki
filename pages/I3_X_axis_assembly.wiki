@@ -1,0 +1,96 @@
+{{Languages}}
+
+<center> [[Bill of materials]]   |   [[The main panel frame assembly]]   |   [[Y-axis assembly]]   |   [[X-axis assembly]]  |  [[Z-axis assembly]]
+[[Connecting X-axiz and Z-axiz]]  |  [[Power and LCD assembly]]  |  [[Extruder assembly]]  |  [[Heating bed assembly]]    
+[[power switch and end stops assembly]]  |  [[Control Board assembly and wiring]]  |  [[Circuit Diagram]]</center>
+
+
+==Need Parts==
+[[Image:Prusa i3 x axis 1.JPG|800px]]
+* 1. 2×M8*370 mm Axis
+* 2,3,4,5. 4×RP plastic parts
+* 6. 8×8UU Bearing 
+* 7. 2×M5 NUT
+* 8. 1×Pulley
+* 9. 2×Single Bearing 
+* 10.8×M3flat gasket 
+* 11.4×M3 LOCK NUT
+* 12.3×M3*12 screw
+* 13.2×M3*20 Countersunk head
+* 14.1×M3*25 screw 
+* 15.2×M3 NUT  2×M3*6 blunt end headless screws
+* 16.1×Synchronous belt
+* 17.8×Tie
+* 18.1×NEMA 17
+
+==RP Plastic Part==
+'''Step 1'''
+
+You need the 5mm dill, Set counterclockwise rotation and drill progressively and carefully along the axis.
+[[Image:Prusa i3 x axis1.jpg|center|thumb|500px|5mm drill]]
+[[Image:Prusa i3 x axis2.jpg|center|thumb|500px|5mm drill]]
+
+'''Step 2'''
+
+You need 3mm drill.Set counterclockwise rotation and drill progressively and carefully along the axis.
+[[Image:Prusa i3 x axis3.jpg|center|thumb|500px|3mm drill]]
+[[Image:Prusa i3 x axis4.jpg|center|thumb|500px|3mm drill]]
+
+'''Step 3'''
+
+You need 8mm drill.Set counterclockwise rotation and drill progressively and carefully along the axis.
+[[Image:Prusa i3 x axis5.jpg|center|thumb|500px|8mm drill]]
+[[Image:Prusa i3 x axis6.jpg|center|thumb|500px|8mm drill]]
+
+==X End Idler & X End Motor assembly==
+
+'''Step 1'''
+
+You need the 15 parts.First put the M3 nut in the hole, then tighten the M3*6 blunt end headless screws.
+[[Image:X axis plastic parts1.jpg|center|thumb|500px|M3 NUT]]
+[[Image:X axis plastic parts2.jpg|center|thumb|500px|M3*6 blunt end headless screws]]
+
+'''Step 2'''
+
+You need the 9,10,11,14 parts.Please assemble in accordance with the picture.
+[[Image:X axis plastic parts3.jpg|center|thumb|500px|M3*25 screw× 1，M3 LOCK NUT ×4  ，M3 flat gasket ×2 ，Single  Bearing ×2]]
+
+'''Step 3'''
+
+You need the 7 parts.Please install the M5 nut to plastic parts (red mark).
+[[Image:X axis plastic parts4.jpg|center|thumb|500px|M5 Nut ×2]]
+
+
+'''Step 4'''
+
+Push two LM8UU linear bearings in the X End Idler and two LM8UU linear bearings in the X End Motor. They can be pushed with hands but you can use a rubber mallet carefully if necessary.
+[[Image:X axis plastic parts5.jpg|center|thumb|500px|8UU×4]]
+[[Image:X axis plastic parts6.jpg|center|thumb|500px|]]
+
+==X Carriage==
+Insert four LM8UU linear bearings on the X Carriage and fix them with eight zip-ties. Make sure to put the « head » of the zip-tie on bearings side.
+[[Image:X axis plastic parts7.jpg|center|thumb|500px|8UU×4]]
+[[Image:X axis plastic parts8.jpg|center|thumb|500px|]]
+
+==X-Axis assembly==
+'''Step 1'''
+
+Slide the X Carriage assembly carefully through smooth rods. 
+[[Image:X axis plastic parts9.jpg|center|thumb|500px|]]
+
+'''Step 2'''
+
+Push two smooth rods M8x370 mm through the X End Motor. Use a rubber mallet carefully if necessary. 
+[[Image:X axis plastic parts10.jpg|center|thumb|500px|]]
+
+'''Step 3'''
+
+Insert the X End Idler assembly and adjust the distance between both Z-axis。
+[[Image:X axis plastic parts11.jpg|center|thumb|500px|]]
+
+==X-axis motor assembly==
+
+You need the 8,12,18 parts.Please assemble the X axis motor according to the picture.
+[[Image:X axis plastic parts12.jpg|center|thumb|500px|NEMA17 motor × 1，Pulley ×1，M3*12 screw×3]]
+
+[[Category:XI3]]

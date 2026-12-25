@@ -1,0 +1,326 @@
+{{Languages|Mantis Electron 0.9}}
+{{Development
+|name = Mantis Electron
+|status = experimental
+|image = Mantis Electron 0.9.png
+|description = Simple to build precision printer for additive and subtractive manufacturing.
+|license = GPL v2
+|author = Traumflug
+|reprap = Mantis 9.1
+|categories = [[:Category:Mendel_Development|Mendel Development]]
+[[Category:Mendel_Development]]
+|cadModel = No Git repo, yet. Please email [email removed] for a STEP file.
+|url = (none)
+}}The Mantis Electron is a precision RepRap printer. It's based on David Carr's ingenious [[Mantis 9.1]] with gentle modifications towards even more stiffness, less play and a bit more build volume, while keeping it's simplicity.
+
+<!--* [http://forums.reprap.org/read.php?147,33082 Development Forum Thread]
+* [https://github.com/triffid/Teacup_Firmware Git Repository] with source code
+* [https://github.com/bitboxelectronics/R2C2_Firmware/tree/master/R2C2-RepRap_firmware R2C2's port to ARM]-->
+Specifications:
+
+* Build Volume 180&nbsp;x&nbsp;130&nbsp;x&nbsp;90&nbsp;mm.
+* Maximum feedrates (expected): 1'500&nbsp;mm/min (25&nbsp;mm/s) on all three axes.
+* Resolution: 0.00094&nbsp;mm (0.94&nbsp;&mu;m) at 1/16 microstepping.
+* Possible toolheads: filament extruders, milling spindles, EDM/ECM/ECDM heads.
+
+Not an intentional design goal, but a welcome side effect is, the Mantis Electron is very affordable and easy to assemble.
+
+
+== How to get it ==
+
+TBD (there will be shops and a shopping list for general hardware stores)
+
+== Demonstrations ==
+
+{| width="90%" align="center"
+| [[File:Mantis Electron Milled TSOP-28.jpeg | thumb | center | 300px | This is a random TSOP-28 footprint milled with a 0.2&nbsp;mm, 15° V-Bit, demonstrating Mantis Electron's high resolution.]]
+|}
+
+== Parts Lists ==
+
+Commodities like wood screws or washers aren't included, yet.
+
+==== Overall Parts List ====
+
+{| border="1"
+! Name
+! Count
+! colspan="6" | Raw Material / Vendors
+! Remarks
+|-
+! Front Plate
+| align="right" | 1
+| colspan="6" | Plywood 12&nbsp;mm
+|
+|-
+! Side Plate With Motor
+| align="right" | 1
+| colspan="6" | Plywood 12&nbsp;mm
+|
+|-
+! Side Plate Without Motor
+| align="right" | 1
+| colspan="6" | Plywood 12&nbsp;mm
+|
+|-
+! Back Plate
+| align="right" | 1
+| colspan="6" | Plywood 12&nbsp;mm
+|
+|-
+! Z Bottom Plate
+| align="right" | 1
+| colspan="6" | Plywood 12&nbsp;mm
+|
+|-
+! Z Top Plate
+| align="right" | 1
+| colspan="6" | Plywood 12&nbsp;mm
+|
+|-
+! Carriage X
+| align="right" | 1
+| colspan="6" | Plywood 12&nbsp;mm
+|
+|-
+! Foot
+| align="right" | 4
+| colspan="6" | Plywood 12&nbsp;mm
+|
+|-
+! Build Platform
+| align="right" | 1
+|
+|
+|
+|
+|
+|
+|
+|-
+! Rod X
+| align="right" | 2
+| colspan="6" | Steel Cf53 Ø&nbsp;10h6&nbsp;mm&nbsp;x 300&nbsp;mm
+|
+|-
+! Rod Y
+| align="right" | 2
+| colspan="6" | Steel Cf53 Ø&nbsp;10h6&nbsp;mm&nbsp;x 285&nbsp;mm
+|
+|-
+! Rod Z
+| align="right" | 2
+| colspan="6" | Steel Cf53 Ø&nbsp;10h6&nbsp;mm&nbsp;x 200&nbsp;mm
+|
+|-
+! Hohlkehlleiste
+| align="right" | 12
+|
+|
+|
+|
+|
+|
+|
+|-
+! LM10UU
+| align="right" | 12
+|
+|
+|
+|
+|
+|
+|
+|-
+! NEMA&nbsp;17 Stepper Motor
+| align="right" | 2
+|
+|
+|
+|
+|
+|
+|
+|-
+! NEMA&nbsp;14 Stepper Motor
+| align="right" | 1
+|
+|
+|
+|
+|
+|
+|
+|-
+! Motor Shaft Adapter
+| align="right" | 3
+|
+|
+|
+|
+|
+|
+|
+|-
+! Motor Shaft Coupler
+| align="right" | 3
+|
+|
+|
+|
+|
+|
+|
+|-
+! Spindle Rod X
+| align="right" | 1
+|
+|
+|
+|
+|
+|
+|
+|-
+! Spindle Rod Y
+| align="right" | 1
+|
+|
+|
+|
+|
+|
+|
+|-
+! Spindle Rod Z
+| align="right" | 1
+|
+|
+|
+|
+|
+|
+|
+|-
+! Movenut Block
+| align="right" | 6
+|
+|
+|
+|
+|
+|
+|
+|-
+! Igus SHT 1210 TRM10x3
+| align="right" | 6
+|
+|
+|
+|
+|
+|
+|
+|-
+! Proxxon Micromot 50
+| align="right" | 1
+|
+|
+|
+|
+|
+|
+|
+|}
+
+==== Electronics ====
+
+For making the Mantis Electron actually move, you need a powered brain, of course. Any of the many RepRap electronics should do, like [[Generation 7 Electronics]], [[RAMPS]], [[Sanguinololu]], etc.
+
+==== Miscellaneous ====
+
+TBD: spindles, mill bits, extruders, ...
+
+== Assembly Instructions ==
+
+So far this is a picture-free list of the steps to build the Mantis Electrons' frame.
+
+==== Preparing the box plates ====
+
+Start with 4 pieces of laywood:
+* 2x 240&nbsp;mm&nbsp;x 300&nbsp;mm (both side plates)
+* 1x 240&nbsp;mm&nbsp;x 276&nbsp;mm (back plate)
+* 1x 276&nbsp;mm&nbsp;x 50&nbsp;mm (front plate).
+You'll be able to cut the other parts from the remainings of the side plates.
+
+Draw the centers of the drills onto one of the side plates, including the ones for the stepper motors. Also draw the line for what to remove from the rectangle piece to get the L-shaped piece.
+
+Put the side plates on top of each other as exactly as possible. Clamp them together thightly.
+
+Drill the Ø&nbsp;10&nbsp;mm holes for the slider bars through both plates. Match-drilling them is important to make sure both bars are exactly parallel after assembly of the frame. To get a hole as close as possible to 10.0&nbsp;mm and guarantee a snug fit of the bars, I had pretty good success with drilling 3&nbsp;mm first (for positional accuracy), then 9.5&nbsp;mm, then the final 10&nbsp;mm. All drills are of the type usually used for metal; drills for wood likely simplify this process.
+
+Side plates only: also drill the holes at the corners, but only with the 2.5&nbsp;mm drill for now.
+
+Repeat the last 4 paragraphs for front- & backplate.
+
+After parting the plates from each other, bring in the holes for the stepper motors to complete the through hole drills. In case you have no Ø&nbsp;22&nbsp;mm drill or circle saw, drilling something smaller and dremeling it up works as well.
+
+Last not least for drilling, sink most of the holes with a 90° sinker. The holes at the corners sufficiently to make room for the screw heads, the holes for the bars only a little bit for deburring and a bit space for glue.
+
+Cut the side plates to their L-shape. I guess it's the best idea to saw them one by one, then clamp them together again before giving them a common finish. Except for prettyness, this shape doesn't have to be exact.
+
+After this section, you should have four drilled plates and some excess wood for later.
+
+==== Putting the box tegether ====
+
+Before building the box, hold the parts together and look wether all the holes look reasonably.
+
+Put 2 linear bearings onto each of the four rail bars of the X- and Y-axis. All four bars have the same length and the same diameter.
+
+Remove excessive grease or oil from the bars' ends. In case you want to glue them into their position later, this is the right time to degrease the ends completely. In case you don't want to glue them in, a very small amount of oil (wipe with a cloth where you've put a drop of oil into) will prevent rust on the ends.
+
+Now start building the box by sticking two of the bars into their holes in the front- and backplate.
+
+Next step is to mount one of the side plates:
+* Put the plate into place as exactly as possible.
+* With a hand-drill, drill through the already existing hole in the side plate further into the front/backplate. As deep as the screws going into there are long.
+* Remove the side plate and bore the 2.5&nbsp;mm holes ''in the side plate'' up to 4&nbsp;mm ones.
+* Put the plate back into place and drive the screws in. You should have a perfect fit.
+
+Before putting the second side plate into place, don't forget to also stick the X rails in, of course.
+
+After this section, you should have a box with open top and open bottom. The rails for the X- ans Y-axis should be already in place. Squaring this box to make the X- and Y-rails exactly orthogonal to each other is done later.
+
+==== to be continued ====
+
+TBD
+
+==== Assembly in Pictures ====
+
+Click on the pictures to view them larger.
+
+So far a loose collection ...
+
+{| width="90%" align="center"
+| [[File:Mantis Electron Spindle Aligning 1.jpeg | thumb | center | 300px | Eeeek! Do you see how the spindle isn't even close to parallel to the smooth rods? Obviously, you want to avoid that.]]
+| [[File:Mantis Electron Spindle Aligning 2.jpeg | thumb | center | 300px | Here the spindle reasonably aligned to the smooth rods.]]
+| [[File:Mantis Electron Spindle Aligning 2.jpeg | thumb | center | 300px | This is a closeup of the last picture. If it looks the same close to the motor and at the end of the spindle, the spindle is alinged fine.]]
+|-
+| [[File:Mantis Electron Moveblock X.jpeg | thumb | center | 300px | Moveblock of the X axis. You can conveniently reach it through the handle hole in the back.]]
+| [[File:Mantis Electron X And Z Done.jpeg | thumb | center | 300px | This is how Mantis Electron looks after having X and Z axis finished.]]
+| [[File:Mantis Electron First Test.jpeg | thumb | center | 300px | Quite impressive for a first test run!]]
+|}
+
+== Setup ==
+
+TBD
+
+==== Firmware ====
+
+== Customisations & Others ==
+
+TBD
+
+
+[[Category:Mantis Electron]]

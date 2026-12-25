@@ -1,0 +1,59 @@
+=  [[RepRapOneDarwinThermoplastExtruder|Thermoplast Extruder v1.1]] Bill of Materials =
+
+
+[[image:DarwinExtruderBOM-bom-small.jpg|thumb]]
+
+The parts of the RepRap Thermoplast Extruder Version 1.1.  
+<br>
+
+The AoI files for all the extruder's rapid prototyped parts can be found in the [http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/reprap/mechanics/polymer-extruder/AoIs/ RepRap Subversion Repository here.]  AoI can export these as STL files for rapid prototyping.
+
+<iframe width='100%' height='600' frameborder='0' src='http://spreadsheets.google.com/pub?key=pmEMxYRcQzzATwbOb71BmGA&output=html&gid=34&single=true'></iframe>
+[http://spreadsheets.google.com/ccc?key=pmEMxYRcQzzATwbOb71BmGA Edit file on Google Spreadsheets]
+
+
+Where the material says brass/steel you can choose either, but see the [[ExtruderMechanicalParts|ExtruderMechanicalParts]] page for more details.  All the RP parts were originally made that way.  Some in the picture have been subsequently cast in resin.
+
+== Art of Illusion files ==
+
+The files for all the RP parts are in [https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/reprap/mechanics/polymer-extruder https://reprap.svn.sourceforge.net/svnroot/reprap/trunk/reprap/mechanics/polymer-extruder].  There are extra optional and experimental part files in there too, but the parts you need for the standard extruder are:
+
+* clamp.aoi: <br />
+    [[image:DarwinExtruderBOM-clamp.jpg|thumb]]
+
+<br clear="all">
+
+* drive-coupling.aoi <br />
+    [[image:DarwinExtruderBOM-drive-coupling.jpg|thumb]]
+
+<br clear="all">
+
+* gear-bush-holder.aoi <br />
+    [[image:DarwinExtruderBOM-gear-bush-holder.jpg|thumb]]
+
+<br clear="all">
+
+* motor-coupling.aoi <br />
+    [[image:DarwinExtruderBOM-motor-coupling.jpg|thumb]]
+
+<br clear="all">
+
+* motor-holder.aoi <br />
+    [[image:DarwinExtruderBOM-motor-holder.jpg|thumb]]
+
+<br clear="all">
+
+* poly-holder.aoi <br />
+    [[image:DarwinExtruderBOM-poly-holder.jpg|thumb]]
+
+<br clear="all">
+
+* screw-holder.aoi <br />
+    [[image:DarwinExtruderBOM-screw-holder.jpg|thumb]]
+
+<br clear="all">
+
+-- Main.AdrianBowyer - 06 May 2007
+
+[[Category:Darwin]]
+[[Category:Extruders]]

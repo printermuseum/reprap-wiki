@@ -1,0 +1,295 @@
+[[File:Reprap-gen3.png|right|300px]]
+
+__TOC__ 
+
+==Introducción==
+Como todos llevo varios años siguiendo el proyecto de RepRap y ver los tutoriales de obijuan me han terminado de animar. Gracias!
+
+Mi interés es usar la impresora principalmente para mi otro gran hobby a parte del cacharreo, los juegos de mesa, ayudarme a prototipar, etc...
+
+Al principio tenía la idea de hacer una PrusaI3 pero como ví que está en sus comienzos y aun no estaba tan bien documentada como la I2, finalmente preferí irme a la estable y con la vista en aprovechar en un futuro la I2 para convertirla en una I3.
+
+La impresora será construida desde cero siguiendo la '''Guía de montaje de la Prusa Iteration 2 elaborada por <font color="#0000FF">Juan González Gómez (Obijuan)</font>'''[http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2].
+
+==Ficha==
+{| class="wikitable" style="width:100%"
+|-
+|----------
+
+| <center>[[File:Yavin.jpg|150px|Estado Actual]]</center>
+|
+* '''Nombre:''' <font color="#0000FF">Yavin</font> - [ [[Clone_Wars:_El_imperio_de_los_clones/es#Jedi_Masters|Jedi Master]] ] '''Clon #243'''
+* '''Familia:''' [[Prusa_Mendel|Prusa I2]]
+* '''Generación:''' 3
+* '''Material:''' ABS
+* '''Color:''' Blanco
+* '''Impresora progenitora:''' [[Clone Wars: Impresora Nabla|Nabla]]
+* '''Descendencia:''' Kandoriana
+* '''Electrónica:''' [[RAMPS_1.4]]  + [http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560]
+* '''Firmware:''' [http://www.iearobotics.com/wiki/index.php?title=Prusa_Mendel_Iteraci%C3%B3n_2:_R3#Firmware Marlin-1.0-ObijuanR3] modificado para M300 y traducido: [http://github.com/DSkywalk/3dprinter Marlin1.0-ModSky]
+* '''Extrusor:''' Jonas + Budas con boquilla de 0.5 mm + boquilla extra de 0.35mm
+* '''Nacimiento''': 05/07/2013
+| <center>[[File:YavinLogo.jpg|200px|Planeta Yavin 4]]</center>
+|---------
+
+|}
+
+==Autor==
+'''[http://david.dantoine.org David Colmenero] (D_Skywalk) - DskywalkCW'''
+* Ubicación en el mapa de clones: http://goo.gl/maps/wN2Wt
+
+==Configuraciones y Firmware==
+He compartido tanto mi modificación del firmware Marlin como la configuración actual de ''Slic3r'' en github:
+* https://github.com/DSkywalk/3dprinter
+
+=Historia=
+
+== Lista de materiales / Pedidos ==
+Finalmente después de estar una semana mirando webs, componentes ya he realizado mi pedido inicial a bcndynamics.com con la mayoría de vitaminas y con el SAV a tope han caído también las varillas, no sea que me corte un dedete cortándolas :_D
+
+=== bcndynamics.com ===
+
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+|---------
+! scope="col" width="300px" | '''Pieza'''
+! scope="col" width="50px" | '''Cantidad'''
+! scope="col" width="50px" | '''Precio'''
+|---------
+|Electrónica RAMPS v1.4 Kit Completo (Controladora + Arduino Mega (original) + 4 steppers con disipador)
+|<center> 1 </center>
+|<center> 142,78 € </center>
+|---------
+|Rodamiento 608
+|<center> 6 </center>
+|<center> 2,64 € </center>
+|---------
+|Rodamiento Lineal LM8UU
+|<center> 10 </center>
+|<center> 15,10 € </center>
+|---------
+|Polea Aluminio T2.5
+|<center> 2 </center>
+|<center> 13,32 € </center>
+|---------
+|Kit Varillas Lisas (prusa i2)
+|<center> 1 </center>
+|<center> 26,62 € </center>
+|---------
+|Kit Varillas Roscadas (prusa i2)
+|<center> 1 </center>
+|<center> 24,99 € </center>
+|---------
+|Bandeja Caliente PCB (MK1)
+|<center> 1 </center>
+|<center> 29,95 € </center>
+|---------
+|Motor paso a paso Nema 17 con cable RAMPS
+|<center> 5 </center>
+|<center> 72.60 € </center>
+|---------
+!colspan="2"|<div style="text-align: right">TOTAL (+8€ envio)</div>
+!<center> 336 € </center>
+|---------
+|}
+Mi opinión final de [http://store.bcndynamics.com/es/ bcndynamics.com] no es buena, vinieron las varillas mal cortadas, ni siquiera con los bordes lijados, tamaños incorrectos aunque usables. Y luego tanto la versión de los stepstick (he roto uno por error mío, pero los nuevos llevan protección que lo hubiera evitado y este no tenía) y la base caliente (actualmente se montan la MK2) eran antiguas. El soporte es bueno (envían y responden rápido) pero la sensación final no es precisamente positiva, tú compras a una tienda especializada pagando un precio alto esperando una buena calidad y no la obtienes. (2/5 pts) [pedido #000263]
+
+
+=== leapto3d.com ===
+{| class="wikitable" style="width:920px"
+|-
+|-------------
+|---------
+! scope="col" width="300px" | '''Pieza'''
+! scope="col" width="50px" | '''Cantidad'''
+! scope="col" width="50px" | '''Total'''
+|---------
+|Tornillo Extrusor Hyena 
+|<center> 1 </center>
+|<center> 8.00€ </center>
+|---------
+|Termistor Base Caliente 
+|<center> 1 </center>
+|<center> 1.50€ </center>
+|---------
+!colspan="2"|<div style="text-align: right">TOTAL (+3€ envio*)</div>
+!<center> 12.50 € </center>
+|---------
+|}
+En realidad fueron 6€ de envio pero pedí dos rollos de ABS 3mm (Blanco y Rojo) de 1Kg 44.00€ asi que lo dividimos!
+
+=== Otros ===
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+|---------
+! scope="col" width="300px" | '''Pieza'''
+! scope="col" width="50px" | '''Proveedor'''
+! scope="col" width="50px" | '''Cantidad'''
+! scope="col" width="50px" | '''Envío'''
+! scope="col" width="50px" | '''Precio'''
+|---------
+|T2.5 Timing Belt (por metros)
+|<center>[http://cgi.ebay.es/ws/eBayISAPI.dll?ViewItem&item=321056782046 think3dprint3d (ebay)]</center>
+|<center> 2 </center>
+|<center>1,50 € </center>
+|<center> 11,10 € </center>
+|---------
+!colspan="3"|<div style="text-align: right">TOTAL &nbsp;</div>
+!+1,50€ envío
+!<center> 12,60 € </center>
+|---------
+
+|}
+
+* Tornillería entre M3, M4 y M8... me habré gastado unos 20€
+* Sensor Final de Carrera (x3) - Usandos los switches de la máquina arcade ^_^!
+* <s>Budas Gallego de Fidel, con dos boquillas 0.5 y 0.35 por unos 112€ con envío urgente.</s> - Devuelto no conseguí imprusar bien.
+
+{| class="wikitable" style="width:100%"
+|-
+|-------------
+|---------
+! scope="col" width="300px" | '''Pieza'''
+! scope="col" width="50px" | '''Proveedor'''
+! scope="col" width="50px" | '''Cantidad'''
+! scope="col" width="50px" | '''Envío'''
+! scope="col" width="50px" | '''Precio'''
+|---------
+|Budaschnozzle 2.0
+|<center>[https://www.lulzbot.com/?q=products/budaschnozzle-20-w-05mm-nozzle lulzbot]</center>
+|<center> 1 </center>
+|<center>12 € </center>
+|<center> 81,84 € </center>
+|---------
+!colspan="3"|<div style="text-align: right">(realmente el envío son 12€ pero era conjunto) &nbsp; TOTAL</div>
+!+6,00€ envío
+!<center> 93,84 € </center>
+|---------
+
+|}
+
+* <s>Termistor 100K.</s> - Viene con el Hotend.
+
+==Histórico==
+[[File:Donacion_David.jpg|300px|thumb|right|'''Entrega de las piezas de Miguel Ángel Fernández Rodríguez (MAfernandezCW) THX!''']]
+===06/05/2013 - Primer Pedido===
+Pedido a BCNdynamics.com conjunto con Kandor.
+* Hay un pequeño problema con las varillas, todo solucionado.
+
+===<font color="#666600">Donación Clon Wars EN ESPERA</font>===
+* '''Viernes 10/05/2013:''' Miguel Ángel Fernández Rodríguez (MAfernandezCW) y su [[Clone Wars: Impresora Nabla|Nabla]] se ofrecen como padrinos!
+''Casualmente coincide con mi cumpleaños, asi que muchas gracias por el regalo'' ;)
+
+===11/05/2013 - Prueba de Electrónica ===
+Junto con el cuñaete probamos la electrónica, todo ok!
+* Vídeo en Youtube: http://www.youtube.com/watch?v=UT7ANVz0tOI
+
+===<font color="#000066">Donación Clon Wars RECIBIDA!</font>===
+* '''Lunes 14/05/2013:''' Miguel Ángel Fernández Rodríguez (MAfernandezCW) hace entrega de su donación y convierte [[Clone Wars: Impresora Nabla|Nabla]] en Jedi Master!
+
+=== 19/05/2013 - Eje-X Terminado ===
+Me acabo de cargar un stepstick por ponerlo al revés... habrá que agenciarse otro en el siguiente pedido, la parte buena es que finalmente terminé y calibré el eje-x:
+* Vídeo en Youtube: http://www.youtube.com/watch?v=JTw_UwvCDOA
+
+=== 25/05/2013 - Terminado Chasis Básico ===
+Acompañado por un amigo, el viernes por la noche hasta la madrugada estuvimos montando el chasis y parte del eje Y.
+* Nos convertimos en aspirantes a padawans!
+* Vídeo en Youtube: http://www.youtube.com/watch?v=FwXzqGW53AM
+* Medidas de calibración obtenidas para el eje x/y con correas T2.5 y NEMA17 de bcndynamics.
+ float axis_steps_per_unit[] = {79.906, 79.906, ...};
+
+=== 24/06/2013 - Terminada Base Caliente ===
+Pues 5 horas a tope para terminar de soldar finales de carrera, termistor y la base caliente.
+* Impresión en vacío realizada, vídeo en Youtube: http://www.youtube.com/watch?v=jEWL9VoCPNU
+* Testeado Termistor 100K. OK!
+* Cama caliente expuesta por primera vez a 100ºC y el mosfet se caliente, mucho ... hay que refrigerar. Y poner el RELE-SSD en cuanto llegue.
+* De nuevo me he quedado sin tornillos, necesito más de M3x15mm y sus tuercas.
+
+[[File:Yavin-Imprusando.jpg|300px|thumb|right|'''Yavin Imprusando por primera vez''']]
+=== 25/06/2013 - reCableada fuente y colocado extrusor ===
+Otras 5 horas y el SAV a tope, he colocado la fuente (12V - 30A) de DealExtreme que salió baratita (25€) y ya de camino lo he cableado todo mejor, que lo tenía muy temporal todo.
+
+Por último, he colocado el extrusor y ya sólo queda extruir manualmente y cablearlo ([http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2#Calibrando_extrusor tutorial 59/63])
+
+=== 26/06/2013 - Imprusando por primera vez ===
+Primer intento aunque parece que todo va bien en los ejes el extrusor está dando muchos problemas. Realmente no se si es cosa del Budas o del Jonas. [https://groups.google.com/d/topic/asrob-uc3m-impresoras-3d/ojem1iCNBQ8/discussion He puesto un mensaje en la lista pidiendo ayuda], espero que haya suerte y no sea nada.
+* Nuevo estatus: Aspirante a Jedi.
+
+=== 27/06/2013 - Calibrando y actualizando a Marlin ===
+Finalmente el budas parece estar mal, y como aun quedaban cosas por hacer actualicé a Marlin 1.0 de [http://www.iearobotics.com/wiki/index.php?title=Prusa_Mendel_Iteraci%C3%B3n_2:_R3 R3 de obijuan] y ya hice algunas de las calibraciones para mi i2.
+
+ //-- El sensor de que me dijo fidel que montaba
+ #define TEMP_SENSOR_0 5 
+ 
+ //-- M303 S230 C8
+ //-- Autotuning 1 for Yavin: kp = 37.85, ki = 5.16, kd = 69.46
+ //-- Autotuning 2 for Yavin: kp = 35.99, ki = 4.61, kd = 70.17
+ //-- Autotuning 3 for Yavin: kp = 35.65, ki = 4.69, kd = 67.75
+ //-- Autotuning 4 for Yavin: kp = 36.33, ki = 4.82, kd = 68.45
+ //-- M303 S230
+ //-- Finalmente me quedo para mi budas con:
+ #define  DEFAULT_Kp 37.32
+ #define  DEFAULT_Ki  5.04
+ #define  DEFAULT_Kd 69.09
+ 
+ // Travel limits after homing
+ #define X_MAX_POS 190
+ #define Y_MAX_POS 190
+ #define Z_MAX_POS 85
+
+[[File:Yavin-nacimiento.jpg|300px|thumb|right|'''Yavin acaba de nacer''']]
+Buena web para seguir mirando: [http://blog.lincomatic.com/?p=773 Marlin Tuning]
+
+=== 05/07/2013 - Nacimiento!!! ===
+Con el nuevo Budaschnozzle 2.0 de [http://lulzbot.com lulzbot] en mis manos, calibro de nuevo el hotend y...
+
+=== 11/08/2013 - LCD Semi-autonomo [GCODES] ===
+
+Mi idea para iniciar la impresión es:
+# Que se caliente a 98ºC y una vez llegue a esa temperatura pase al punto 2 y permita subir la cama hasta 110ºC
+# Sube el extrusor unos 20mm y espera hasta que el extrusor alcance 235ºC para pasar al punto 3. (puedes cambiar la temperatura por que tú uses fácilmente).
+# Extruye 20mm de plástico, para asegurarte que está todo bien y esperar unos segundos (para que puedas recogerlo).
+# Home y empieza a imprimir!
+
+ G28 ; home all axes
+ G21 ; unidades en mm
+ G90 ; coordenadas absolutas
+ M190 S98    ; setea y espera a que la cama llegue a 98
+ M140 S110   ; setea la cama finalmente a 110
+ M104 S235   ; setea el extrusor a 235 y empieza a calentar
+ M300 S300 P1000 ; BEEP
+ G1 Z20 F100 ; mueve 20mm hacia arriba
+ M109 S235   ; espera hasta que el extrusor llegue a 235
+ G1 E20 F125 ; extruye 20mm de plastico
+ G4 P3000 ; espera 3 segundos
+ G28      ; y finalmente el ultimo home para empezar a imprimir
+
+Al terminar la impresión he preparado otros gcodes que cortan la cama y el extrusor, así no hay que estar atento :)
+
+ M140 S0 ; bed off
+ M104 S0 ; hotend off
+ G28 X0  ; home eje X
+ M300 S300 P1000 ; BEEP -- no rula en mi LCD...
+ G90
+ G1 Y180 F2000  ; Bring the y axis to the front
+ M84     ; disable motors
+
+[[File:Yavin-donacion.jpg|300px|thumb|right|'''Donacion Kandoriana''']]
+=== 13/08/2013 <font color="#FF0000">Donación Clon Wars</font>===
+* '''Martes 13/08/2013:''' Donación de un juego completo de prusa i2 con extrusor Jonaskhueling para el grupo de TDs de KandorGraphics. Yavin asciende a '''Jedi Master'''!!!
+
+= Enlaces =
+
+{| class="wikitable"
+|-
+|[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|-
+|[[File:Clone-Wars-granadaimprusa-logo.png|100px|link=:Category:Granada Imprusa]]
+| [[:Category:Granada Imprusa|Granada Imprusa @ RepRap]]
+|}
+
+[[Category:Clone wars/es]]
+[[Category:Granada Imprusa]]

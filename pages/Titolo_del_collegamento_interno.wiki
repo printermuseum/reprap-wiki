@@ -1,0 +1,57 @@
+{{Development
+<!--Header-->
+|name = nome della stampante
+|status = Working
+<!--Image-->
+|image = rustygears.jpeg
+<!--General-->
+|description = qui inserisco la descrizione.
+|license = GPL
+|author = autore
+|Contributors =
+|reprap = Sui Generis
+|categories = categorie
+|cadModel = none
+|url = 
+}}
+
+[[File:Carico.JPG|200px|thumb|right|testo alternativo]]
+== testo di prova ==
+testo a capo
+
+== Sui Generis ==
+
+==Parameters==
+===Header===
+*'''title''' (required)
+*'''status''' (required)
+:{| class="wikitable"
+!Status Type!!Theme Color
+|-
+|Unknown||style="background-color:#CCCCCC"|#CCCCCC
+|-
+|Concept||style="background-color:#FF9933"|#FF9933
+|-
+|Experimental||style="background-color:#00B"|<span style="color:white"> #00B </span>
+|-
+|Working||style="background-color:#009200"|#00920
+|-
+|Obsolete||style="background-color:#CCCCCC"|#CCCCCC
+|-
+|Abandoned||style="background-color:#000000"|<span style="color:white"> #000000 </span>
+|-
+|Prototype||style="background-color:#2B60DE"|#2B60DE
+|}
+
+===Image===
+*'''image''' (required)
+
+===General===
+*'''description''' (required)
+*'''license''' (required)
+*'''author''' (required)
+*'''Contributors'''
+*'''reprap''' (required)
+*'''categories''' (required)
+*'''cadModel''' (required)
+*'''url''' (required)

@@ -1,0 +1,71 @@
+{{Languages|RepRap}}
+{{Portal Header/ja}}
+
+__NOTOC__
+<div style="border: solid 1px #aaaaaa;">
+<h1 style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;"><span style="color:#005288;">RepRap.org</span> にようこそ</h1>
+<div style="padding: 10px 10px 10px;">
+{{#ev:vimeo|5202148|480x360|right}}
+
+<font size="+2">'''RepRap'''</font> は人類にとって、初の多目的 [[wikipedia:ja:自己複製機械|自己複製マニュファクチャリングマシン]] です。
+
+'''RepRap''' とは、プラスチックの物体を作成することができる、[[wikipedia:ja:フリーソフトウェア|フリー(自由)]] な [[wikipedia:ja:3Dプリンター|デスクトップ 3Dプリンター]] を表しています。RepRap に使われている多くの部品はプラスチックで作られており、RepRap 自身で作成することができます。そのため、RepRap は時間と資材が与えられれば誰でも作成することができる [[wikipedia:ja:自己複製機械|自己複製機械]]であると言えます。 また、RepRapを手に入れると、[[Printable_part_sources|たくさんの便利なもの]] をプリントでき、[[Loaner Program|あなたの友人]]のために、[[Media:Three_mendels_parent_children.jpg|他のRepRapをプリントする]] ことも可能になります。
+
+'''RepRapプロジェクト は自己複製マシンを作り出し'''、自由に利用できるようにすることで、多くの人の利益となるようにすることを目的としています。私たちは3Dプリントを通じてこの活動を行っていますが、もし自己複製に関する誰でも自由にできる他の技術をお持ちであるならば、ここはあなたにとっても最適な場所です。
+
+'''Reprap.org はコミュニティプロジェクトです。''' したがって、このサイトのページを編集したり、新しいページを作成したりすることを歓迎します。[[community portal/ja|コミュニティ]] や [[Category:Development/ja|新規開発]] ページでは、参加方法に関するより多くの情報を提供しています。下や左のリンクから、サイトのコンテンツを探索してみてください。主な言語は英語にて掲載されていますが、いくつかのコンテンツは [[Translations|他の言語に翻訳されています]]。
+
+'''RepRap''' は最初の低価格3Dプリンターです。RepRapプロジェクトはオープンソース3Dプリンターとして進化を続けてきました。これにより、世界中の [[wikipedia:Maker_culture|メーカーコミュニティ]] のメンバーに、最も広範囲で使われている3Dプリンターとなりました。
+
+'''RepRap''' は 2017年の [https://3dprint.com/192706/10-significant-things-results/ the most significant 3D-printed object(最も影響を与えた3Dプリントオブジェクト)] にて投票されました。 これはつまり、多くの人々が3Dプリンターで印刷できるものの中で最も重要なものは3Dプリンターであると考えている、ということです。そしてこれはまさに　'''RepRap''' プロジェクトの存在意義そのものです。また、同年、'''RepRap''' の創始者である [[User:Adrianbowyer|Adrian Bowyer]] は 3D Printing Industryによる [https://3dprintingindustry.com/news/dr-adrian-bowyer-receive-outstanding-contribution-3d-printing-award-107673/ Outstanding Contribution to 3D Printing Award (3Dプリントに対する優れた貢献賞)] を授与され、[https://tctawards.com/hall-of-fame/ 3D Printing Hall of Fame (3Dプリントの殿堂)] に入選しました。
+
+'''RepRap''' 最先端の技術は、このページの最終更新日時点では、[[Snappy| RepRap Snappy]], [[Dollo| RepRap Dollo]] そして [[Generation_7_Electronics|RepRap Generation 7 Electronics]] に集結しています。 '''RepRap'''において最先端ということは、自己複製機として最も優れた機械であるということを意味します。 これらは技術的に最も優れた3Dプリンターとは言えないのかもしれませんが、どの自己複製機も、その大きな特徴から、自己複製ができないどの機械よりも高度なものである、ということは間違いなく言えるでしょう。
+
+<p style="text-align:center">'''あなたはどのプリンター (メーカー) を使ったことがありますか?'''</p>
+{| width="442" align="center"
+| [[File:3D-printing-user-chart.png|center]]
+|-
+| <small>Source: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community (3Dプリントコミュニティの第一回調査結果), [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion ''Statistical Studies of Peer Production''].</small>
+|}
+
+
+
+{| width="80%" align="center"
+| RepRapマシンを一台所有し、年間に約20個の製品(利用可能な製品のうちの約0.02%)をプリントする家族は、300ドルから2000ドルの節約が期待できます。<br />
+'''"...この調査から得られる避けることのできない結論は、アメリカの平均的な世帯にとって、RepRapはすでに経済的に魅力的な投資物件となっている、ということです。"'''
+|-
+| <small>出典: B.T. Wittbrodt ''et al''., Life-cycle economic analysis of distributed manufacturing with open-source 3-D printers (オープンソース3Dプリンタによる分散型製造のライフサイクル経済分析), [http://dx.doi.org/10.1016/j.mechatronics.2013.06.002 ''Mechatronics''].</small>
+|}
+
+
+
+<center style="font-weight:bold;size=+5px">[[About/ja|RepRapについて]]   |   [[Category:Development/ja|開発]]   |   [[Community portal/ja|コミュニティ]]   |   [[RepRap Machines/ja|RepRapマシン]]   |   [[Resources/ja|参考資料]]   |   [[Policy/ja|ポリシー]]</center>
+</div>
+</div>
+
+
+[[Image:builder.jpg|800px|frameless|center]]
+
+
+
+<center>
+'''実際にRepRapマシンを作ってみたくなったら、[[Build A RepRap | RepRapをつくる]] のページにいくつかの有名なモデルの詳細が掲載されています。 ページの最下部には、過去のモデルの情報もまとめてあるため、RepRapマシンがどのように進化してきたのかを辿ることができます。'''
+</center>
+<br clear="all">
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Recent Wiki Changes</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[Category:Community/ja| ]]
+[[Category:Categories/ja| ]]

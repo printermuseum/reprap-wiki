@@ -1,0 +1,240 @@
+{{RepRapNavigation|name=Hugo}}
+{{Development
+<!--Header-->
+|name = Hugo
+|status = working
+<!--Image-->
+|image = Hugo.png
+<!--General-->
+|description = Hugo is a parametric derivate of the [[Printrbot]].
+|license = Dual-licensed under Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA) [http://creativecommons.org/licenses/by-sa/3.0/] and LGPL v2 or later [http://www.gnu.org/licenses/].
+|author = KR2
+|reprap = Printrbot
+|categories = {{tag|Hugo}}
+<!-- |cadModel = [http://www.thingiverse.com/thing:12345 thingiverse page] -->
+|url = [https://github.com/kr2/Hugo Github]}}
+'''This is Hugo'''. Named after Hugo de Vries who introduced the term "mutation".
+
+The entire design is done in [[OpenSCAD]] and all files are hosted on https://github.com/kr2/Hugo.
+
+It is a derivative of the original [[Printrbot]] by abdrumm, but all parts are redesigned and improved.
+
+Some Improvements are:
+* Nut traps everywhere
+* Optional cross braces
+* Centered y belt
+* Carriage with 3 bearings
+* Belt tensioner for x and y Belts
+* Additional support in y direction
+
+'''Build Instructions:''' [[Hugo_Build/de]] (original German)
+
+== Instructions ==
+There is a H-Assembly.scad, which is not perfect but shows a complete setup of the printer. To view this H-Assembly.scad I recommend to use the actual developer release of OpenScad e.g. [http://www.onewheelweb.com/static/openscad/OpenSCAD-2012.02.19-Installer.exe] and to set the value for "Turn off render at ... elements" [edit->Preferences] to a higher value (I use 200000).
+
+This WILL need good hardware acceleration to view in openSCAD, ensure you have a modern graphics card and if your in Linux ensure you have your graphics card drivers working - [[User:Thebaron88|Thebaron88]] 18:49, 14 May 2012 (UTC)
+
+There are several prebuilt .stl files to discover and to put your own assembly together or you build your own via OpenSCAD.
+
+In general if you print H-Set1.stl and H-Set2.stl you should have all mandatory parts to build the printer. If you also print H-Set3.stl you should be able to setup the entire printer with reinforcements as shown in H-Assembly.scad. The H-Set7_PLA.stl contains all necessary linear bearings plus some extra, in case some come out in bad quality. This bearings should be printed in PLA because it is harder then ABS.
+
+Print the H-TestObject.stl first to check the quality of your prints. It has the main difficulties of the printed objects in one part.
+
+== Bill of Materials ==
+
+=== Printer Quality Test ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" class="unsortable" | Picture
+! scope="col" | Description
+! scope="col" | Recommend <br> Material
+! scope="col" class="unsortable" | DownloadLink
+|-
+| 1 || [[File:H-TestObject.png|50px]] || Quality Test Object|| PLA / ABS || stl |
+|}
+
+
+There are 3 different models available:
+
+Pb_Standard: It uses T5 belts which are commonly used.
+
+Hugo_Standard: It uses T2.5 belts. This printer has been successfully sliced with “Slic3r 0.72b” with a 0.32mm Layer Height.
+
+Hugo+: It uses T2.5 Belts and is designed for 12mm Z-Rods. This printer has been successfully sliced with “Skeinforge” and a 0.25mm Layer Height.
+
+The table shows only a selection of parts. You will find extra/additional parts as well as alternative layouts for some parts on “github”.
+
+The file download-links are for Hugo_Standard.
+
+=== Basic Printed Parts ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" class="unsortable" | Picture
+! scope="col" | Description
+! scope="col" | Recommend <br> Material
+! scope="col" class="unsortable" | DownloadLink
+
+|-
+| 1 || [[File:H-BaseSet.png|50px]] || Base Set|| PLA / ABS || stl |
+|-
+| 1 || [[File:H-Y-BeltDivert.png|50px]] ||Y-Belt Divert || PLA / ABS || stl |
+|-
+| 1 || [[File:H-BarEnd.png|50px]] ||Y-Bar End || PLA / ABS || stl |
+|-
+| 1 || [[File:BearingGuideSet.png|50px]] || Bearing Guide Set || PLA / ABS|| stl |
+|-
+| 1 || [[File:H-EndstopHolderSet1.png|50px]] || Endstop Holder Set || PLA / ABS|| stl |
+|-
+| 1 || [[File:H-Y-BeltClamp.png|50px]] || Y-Belt Clamp Set || PLA / ABS || stl |
+|-
+| 1 || [[File:H-X-End.png|50px]] || X-End Set || PLA / ABS || stl |
+|-
+| 1|| [[File:H-X-Carriage.png|50px]] || X-Carriage || ABS || stl |
+|-
+| 1|| [[File:H-XtruderMount.png|50px]] || X-Etruder Mount || ABS || stl |
+|-
+| 1|| [[File:GregsWade_V4.png|50px]] || Gregs Extruder<br>(is this the same as [[Greg's Hinged Extruder]] ?)|| ABS || stl |
+|-
+| 1 || [[File:GregsWadebits.png|50px]] || Extruder Gears Set|| PLA / ABS || stl |
+|-
+| 1 || [[File:H-Y-SupportFoot.png|50px]] || Y-End Foot Set || PLA / ABS || stl |
+|-
+| 1 || [[File:H-BarClamp.png|50px]] || Y-Bar Clamp Set|| PLA / ABS || stl |
+|-
+| 1 || [[File:H-Z-Coupling.png|50px]] || Z Cupling Set || PLA / ABS || stl |
+|-
+| 0 || [[File:H-Set1.png|50px]] || Print Set1 || PLA / ABS || stl |
+|-
+| 0 || [[File:H-Set2.png|50px]] || Print Set2 || PLA / ABS || stl |
+|-
+| 0 || [[File:H-Set3.png|50px]] || Print Set3 || PLA / ABS || stl |
+
+|}
+
+=== Additional Printed Parts ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" class="unsortable" | Picture
+! scope="col" | Description
+! scope="col" | Recommend <br> Material
+! scope="col" class="unsortable" | DownloadLink
+
+|-
+| 1|| [[File:H-Fanduct.png|50px]] || Extruder Cooling Fan ||  ABS || stl |
+|-
+| 1|| [[File:H-BarClampCross.png|50px]] || Z Support|| PLA / ABS || stl |
+|-
+| 1|| [[File:H-RampsHolder.png|50px]] || RAMPS Mount|| PLA / ABS || stl |
+|-
+| 1|| [[File:H-Z-End.png|50px]] || Z-End Support|| PLA / ABS || stl |
+|-
+| 1 || [[File:H-BearingGuide.png|50px]] || Bearing Guide Set Easy Print || PLA / ABS|| stl |
+|-
+| 1 || [[File:H-Y-BeltClamp_alternativ.png|50px]] || Y Belt Clamp Easy Print|| PLA / ABS|| stl |
+|-
+| 1 || [[File:H-X-Carriage_alternative.png|50px]] || X Carriage Alternative|| PLA / ABS|| stl |
+|-
+| 1 || [[File:H-EndstopHolderSet2.png|50px]] || Endstop Holder Set Of 6|| PLA / ABS|| stl |
+
+|}
+
+
+=== Electric and Elektronic ===
+Any of the commonly known boards will do:
+Arduino[http://www.arduino.cc/] with RAMPS[http://reprap.org/wiki/RAMPS]; Sanguinololu [http://reprap.org/wiki/Sanguinololu]; Printrboard [http://reprap.org/wiki/Printrboard]; 
+
+=== Bolts ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Amount
+! scope="col" | Size
+! scope="col" | Lenght
+|-
+|  6 || M2.5 || 12mm  
+|-
+| 13 || M3 || 10mm 
+|-
+| 13 || M3 || 15mm 
+|-
+| 6 || M3 || 25mm 
+|-
+| 3 || M3 || 35mm 
+|-
+| 3 || M8 || 30mm 
+|}
+
+=== Nuts ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Amount
+! scope="col" | Size
+
+|-
+| 6 || M2.5 
+|-
+| 20 || M3 
+|-
+| 48 || M8 
+|}
+
+=== Washers ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Amount
+! scope="col" | Size
+|-
+| 6 || M2.5 
+|-
+| 35 || M3 
+|-
+| 48 || M8 
+|}
+
+===  Threaded Rods ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Place
+! scope="col" | Amount
+! scope="col" | Size
+! scope="col" | Lenght
+
+|-
+| Base ||  4 || M8 || 310mm 
+|-
+| Z-Axis || 2 || M8 || 310mm 
+|}
+
+===  Smooth Rods ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Place
+! scope="col" | Amount
+! scope="col" | Size
+! scope="col" | Lenght
+
+|-
+| X-Axis ||  2 || M8 || 330mm 
+|-
+| Y-Axis || 2 || M8 || 330mm 
+|-
+| Z-Axis || 2 || M8 || 330mm 
+|-
+
+|}
+
+== Sources ==
+
+Bar clamp: Bar clamp by Josef Průša [https://github.com/prusajr/PrusaMendel]
+
+Bearing Guide: Bearing Guide by GregFrost [https://github.com/GregFrost/PrusaMendel]
+
+Also some modules and metric files from the two above.
+
+Extruder: Greg's Wade reloaded - Guidler, Tilt Screws, Fishbone Gears by jonaskuehling [http://www.thingiverse.com/thing:18379]
+
+Printrbot: THE Printrbot by abdrumm [http://www.thingiverse.com/thing:16990]
+
+Thanks to all of them.

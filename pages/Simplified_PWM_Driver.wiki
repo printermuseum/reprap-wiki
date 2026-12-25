@@ -1,0 +1,15 @@
+==Description==
+This is a circuit for a Simplified PWM Driver that is really simple to make. You can use this circuit to drive a heater for an [[Extruder]] or for a [[Heated Bed]].
+
+==Items Needed==
+*N channel logic level power mosfet ([http://www.irf.com/product-info/datasheets/data/irl3803.pdf IRL3803] for example)
+*some wire
+*possibly some connectors.
+
+==Example==
+[[Image:Simplified_PWM_Driver.png]]
+
+==Downloads==
+[[Image:Simplified_PWM_Driver.zip]] - Fritzing prototyping file inside the zip. Can't upload .fz files?
+
+[[Category:Electronics]]

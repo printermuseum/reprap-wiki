@@ -1,0 +1,42 @@
+{{MOST}}
+
+==Source==
+
+* L.Y. Beeker, Adam M. Pringle, Joshua M. Pearce. [http://www.sciencedirect.com/science/article/pii/S221486041730012X Open-source parametric 3-D printed slot die system for thin film semiconductor processing]. ''Additive Manufacturing'' 20 (2018) 90–100. https://doi.org/10.1016/j.addma.2017.12.004 [https://www.academia.edu/35667969/Open-source_Parametric_3-D_Printed_Slot_Die_System_for_Thin_Film_Semiconductor_Processing open access]
+** open hardware source code - Open Source 3-D Printable Slot Die. https://osf.io/m2zqk/
+** [[Franklin]] firmware 
+** OpenSCAD: http://www.openscad.org/ 
+** [[Open-source syringe pump]]
+** Prusa conversion - follow same procedure as [[Open-source Wax RepRap 3-D Printer for Rapid Prototyping Paper-Based Microfluidics]] with the new x carriage provided in this paper. https://osf.io/m2zqk/
+
+==Abstract==
+
+[[image:slotdie.jpg|right|500px]]
+
+Slot die coating is growing in popularity because it is a low operational cost and easily scaled processing technique for depositing thin and uniform films rapidly, while minimizing material waste. The complex inner geometry of conventional slot dies require expensive machining that limits accessibility and experimentation. In order to overcome these issues this study follows an open hardware approach, which uses an open source 3-D printer to both fabricate the slot die and then to functionalize a 3-D slot die printing system. Polymer materials are tested and selected for compatibility with common solvents and used to fabricate a custom slot die head. This slot die is then integrated into a 3-D printer augmented with a syringe pump to form an additive manufacturing platform for thin film semiconductor devices. The full design of the slot die system is disclosed here using an open source license including software and operational protocols. This study demonstrates that functional lab-grade slot dies may be 3-D printed using low-cost open source hardware methods A case study using NiO2 found an RMS value 0.486 nm, thickness of 17–49 nm, and a maximum optical transmission of 99.1%, which shows this additive manufacturing approach to slot die depositions as well of fabrication is capable of producing viable layers of advanced electronic materials. Using this method, a cost savings of over 17,000% was obtained when compared to commercial slot die systems for laboratories.
+
+==Highlights==
+[[image:slotdieprinter.jpg|500px|right]]
+* Open source 3-D printer to both fabricate slot die and functionalize.
+* Created a 3-D slot die printing system.
+*  Functional lab-grade slot dies may be 3-D printed.
+*  Semiconductor films deposited with polymer slot die down to 17 nm.
+
+==Keywords==
+ [[open source]]; [[3D printing]]; [[RepRap]]; [[manufacturing]];  Slot die; Thin film; Semiconductor 
+
+==See Also==
+* [[RepRap]]
+* [[Free and Open-source Control Software for 3-D Motion and Processing]]
+
+==In the News==
+* Michigan Tech的开源参数3D打印槽模具系统比商业产品便宜17,000％ [http://www.3dwang.net/article-275-1.html 3D Wang]
+* 17,000% Cost Reduction with Open Source 3D Printing: Michigan Tech Study Showcases Parametric 3D Printed Slot Die System - [https://3dprint.com/200385/3d-printed-slot-die-system/ 3D Print]
+* 研究员开发出比商业产品便宜17,000％的开源参数化3D打印槽模系统 - [http://www.3dhoo.com/news/guowai/39230.html 3D Hoo]
+* 研究員開發出比商業產品便宜17,000%的開源參數化3D列印槽模系統 -[https://kknews.cc/science/z2lel3q.html KK News]
+* Michigan Technological University per il sistema di fustellatura a fessura con stampa 3D parametrica open source per l’elaborazione di semiconduttori a film sottile - [http://www.stamparein3d.it/michigan-technological-university-per-il-sistema-di-fustellatura-a-fessura-con-stampa-3d-parametrica-open-source-per-lelaborazione-di-semiconduttori-a-film-sottile-18496-2/ Stampare in 3D]
+* Open Source 3D printing cuts cost from $4,000 to only $0.25 says new study -  [https://3dprintingindustry.com/news/open-source-3d-printing-cuts-cost-4000-0-25-says-new-study-127484/ 3D Printing Industry]
+
+[[category:materials]]
+[[Category:Open source hardware]]
+[[category:3D printing]]

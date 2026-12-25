@@ -1,0 +1,334 @@
+An [http://en.wikipedia.org/wiki/Actuator actuator] is a device that takes [http://en.wikipedia.org/wiki/Energy energy] in some form and converts it to perform some type of [http://en.wikipedia.org/wiki/Work_%28physics%29 mechanical work].  One of the most challenging and exciting frontiers in self-replicating machine research is the development of printable actuators - actuators that can be built using the constrained set of materials and processes available to a RepRap-style 3D printer.  This page collects links to various resources that are relevant to this effort.  
+Printable actuators are a big step towards a [[Development Pathway#more self-replicating | more self-replicating RepRap]].
+
+Where possible a link is provided to CAD models and/or a description that is clear enough such that a motivated experimenter could replicate the work.  Currently only a few of these projects are truly "printable" in the pure sense.  But even non-printable actuators that can be made by hand are relevant.  Intrepid experimenters can figure out how to build by machine what they can build by hand.  Some of the links go to academic papers or other sources of information that stop short of detailed design information, but still have useful information.  
+
+Feel free to add your own information, but please try to keep this page focused on projects that people can actually build.  
+
+Even better, do some experiments yourself and link to the results from this page!
+
+
+=Forum Threads=
+Printable actuators are a popular topic in the forums.  For reference here are some of the threads:
+
+[http://forums.reprap.org/read.php?14,44101 Electromagnetic linear actuated beds]
+
+[http://forums.reprap.org/read.php?14,36554 Printable Motors]
+
+[http://forums.reprap.org/read.php?161,37334 Printable BLDC Motors] 
+
+[http://forums.reprap.org/read.php?14,24250 Using Air Motors]
+
+[http://forums.reprap.org/read.php?1,37085 95% reprappable repraps] 
+
+[http://forums.reprap.org/read.php?1,5726 Artificial Muscles]
+
+[http://forums.reprap.org/read.php?1,5119 Reprapping Engines]
+
+[http://forums.reprap.org/read.php?70,27143 Full Mechanical Reprap]
+
+[http://forums.reprap.org/read.php?88,12556 Wire Wound Stepper Motor]
+
+[http://forums.reprap.org/read.php?1,5898 Reprapable linear drives]
+
+=Electromagnetic Actuators=
+The fabrication of traditional electromagnetic motors uses materials that:
+* conduct electricity very well (materials with a low resistivity). See the [[List of conductive materials]].
+* that are magnetic (materials with a high remanent magnetisation). See the [[List of magnetic material]].
+* that can be easily magnetised and demagnetised (materials with a high relative permeability). See the [[List of magnetic material]].
+
+==Rotary Motors==
+===With Magnets===
+A possibly-printable [http://www.thingiverse.com/thing:802 Electric Motor] on Thingiverse
+
+[http://www.thingiverse.com/thing:646 Brushless DC Motor Parts v0.1] on Thingiverse
+
+A pancake motor using printed circuit board coils: [http://www.youtube.com/watch?v=dSkj-OdujoU Flat brushless P.C.B motor experiment] 
+
+Another [http://www.me.berkeley.edu/PREM/PCM.htm Printed Circuit Motor]
+
+[http://www.youtube.com/watch?v=XaNkLhreXMM World's Smallest Brushless Motor]
+
+[http://www.westknoxrc.com/index.php?topic=625.0 Build thread: submicro brushless motors]
+
+There are hundreds of variants of the famous Beakman motor: [http://www.youtube.com/watch?v=Arow3X8Tphc The Beakman Motor].
+
+This page would not be complete without an entry on Bill McLennan's hand-made motor that won the first Feynman Prize: [http://news.bbc.co.uk/2/hi/science/nature/3785509.stm Small world's big achievement].
+
+An example of a reed-switch motor: [http://www.youtube.com/watch?v=_cl17vKS7yc home made brushless motor].
+
+
+===Without Magnets===
+[http://www.youtube.com/watch?v=QFz70sdPf-8 Jedlik Motor]
+
+[http://www.youtube.com/watch?v=rB7ptEUDqw4 Amazing electromagnet electric motor]
+
+[http://www.youtube.com/watch?v=vMtFYbofz8o Home-Made Electric Motor]
+
+[http://www.youtube.com/watch?v=qt1zyn75PWk&NR homemade electric motor]
+
+[http://www.thekeeser.com/Projects/variable_reluctance_motor.htm Variable Reluctance Motor]
+
+[http://www.flickr.com/photos/lemonizer/sets/72157600233213772/ DIY 3-phase AC Induction Motor]
+
+
+==Linear Motors==
+===With Magnets===
+[http://www.youtube.com/watch?v=QqtmBYduOig Maglev Train Demonstration - Linear Synchronous Motor and Disc Magnets]
+
+===Without Magnets===
+[http://www.youtube.com/watch?v=ZzrBDMXBk8g Daniel's Linear Induction Motor]
+
+[http://www.youtube.com/watch?v=TimItkiMZVM Unique Electric Engine]
+
+===Some of Forrest Higgs's Work on a Printable Linear Stepper===
+[http://3dreplicators.com/cgi-bin/cblog/index.php?/archives/439-First-steps-towards-printing-a-stepper-motor.html First steps towards printing a stepper motor]
+
+[http://3dreplicators.com/cgi-bin/cblog/index.php?/archives/440-A-design-charette-for-a-printed-linear-stepper-motor,-part-1.html A design charette for a printed linear stepper motor, part 1]
+
+[http://3dreplicators.com/cgi-bin/cblog/index.php?/archives/441-A-design-charette-for-a-printed-linear-stepper-motor,-part-2.html A design charette for a printed linear stepper motor, part 2]
+
+[http://3dreplicators.com/cgi-bin/cblog/index.php?/archives/467-First-try-at-cutting-steel.html First try at cutting steel]
+
+[http://3dreplicators.com/cgi-bin/cblog/index.php?/archives/491-Building-a-printable-stepper-for-a-next-generation-Tommelise.html Building a printable stepper for a next generation Tommelise]
+
+[http://3dreplicators.com/cgi-bin/cblog/index.php?/archives/501-Going-high-risk-steampunk.html Going high risk steampunk]
+
+[http://3dreplicators.com/cgi-bin/cblog/index.php?/archives/508-First-thrust-plate-for-a-printable-stepper-motor-milled.html First thrust plate for a printable stepper motor milled]
+
+[http://3dreplicators.com/cgi-bin/cblog/index.php?/archives/515-Vitamins-and-minerals.html Vitamins and minerals]
+
+
+==Solenoids and Electromagnets==
+[http://technocraticanarchist.blogspot.com/2009/12/electromagnet-spools.html Printing Electromagnet Spools]
+
+[http://www.thingiverse.com/thing:904 Electromagnet] with castable coils on Thingiverse
+
+[http://www.thingiverse.com/thing:936 Electromagnet Demispool] on Thingiverse
+
+[http://www.youtube.com/watch?v=PE1TBfNIwz4 Electromagnet coil motor]
+
+
+==Ratchet Drives==
+Ratchet drives are mechanical transmissions that can be combined with short-travel actuators to allow long-distance precise motion.
+
+[http://vimeo.com/3169018 A quick test of the printable stepper thrust plate]
+
+[http://www.thingiverse.com/thing:946 Stepping ratchet gear thing] on Thingiverse
+
+[http://www.youtube.com/watch?v=JcfUoUdpeoA Binary mechanical controllerless Stepper motor]
+
+[http://www.thingiverse.com/thing:1800 2 Way Ratchet Mechanism] on Thingiverse
+
+[http://www.thingiverse.com/thing:329 Plastic Experiment] on Thingiverse
+
+[http://jetpress.org/volume13/PinDriveBig.jpg Pin Drive] from [http://jetpress.org/volume13/Nanofactory.htm Design of a Primitive Nanofactory]
+
+
+==Solenoid-driven rotary motors==
+These things are just waiting to be turned into stepper motors:
+
+[http://www.youtube.com/watch?v=1GahOr1XRy0 Four Stroke Solenoid Motor]
+
+[http://www.youtube.com/watch?v=9o6ExL46y54 Homemade Solenoid Motor]
+
+[http://www.youtube.com/watch?v=TEYPw5PHZzs Electric piston engine]
+
+A [http://www.thingiverse.com/thing:22258 printable electric motor] similar to the four stroke solenoid motor above.
+
+=Electrostatic Actuators=
+Electrostatic actuators in theory can deliver a force while barely using any power. However large electric fields are generally needed to obtain useful forces. This requires either large voltages (which are dangerous) or very small features. In traditional fabrication methods complexity is expensive and an actuator consisting of many small features is not an option. In 3d printing however complexity is almost free, which opens up the way for large scale electrostatic actuators.
+
+==Dielectric elastomer actuators==
+Dielectric Elastomer actuators consists of a flexible elastomer in between two electrodes. The elastomer makes it possible to apply larger electric fields than would be possible in air. Dielectric elastomer's have been shown to be capable of high energy densities. Often the elastomer's are pre-stretched to reduce the amount of air inside the material and improve the dielectric strength of the material.
+
+In 2008 Jeremy Risner got his PhD at UC Berkeley on the investigation of Dielectric elastomer actuation for printable mechatronics. His PhD mainly focused on the development of structures that could prestretch conventional dielectric elastomer materials.
+[http://oskicat.berkeley.edu/search/o892835123 Investigation of dielectric elastomer actuation for printable mechatronics ] 
+
+
+Duduta et al. from Harvard university managed to make an dielectric elastomer that had a strain of up to 7 percent. They did this by spin coating 37.7 micrometer thick layers of urethane acrylate oligomer and layers of conductive ink.
+[http://onlinelibrary.wiley.com/doi/10.1002/adma.201601842/abstract;jsessionid=783DE75A0B73A623B7AB669C2E8665D7.f04t04 Multilayer Dielectric Elastomers for Fast, Programmable Actuation without Prestretch]
+
+
+==Air based electrostatic actuators==
+
+===Rotary===
+[http://www.youtube.com/watch?v=oVbezZYNLiM Rotary 3-phase ink-jet printed electrostatic motor]
+
+===Linear===
+[http://www.youtube.com/watch?v=eQrXRCu066c Electrostatic Motor]
+
+=Pneumatic=
+==Reciprocating==
+Detailed plans for a wooden engine: [http://woodgears.ca/air_engine/index.html Air Engine 2]
+
+This is a plastic pneumatic engine that looks almost printable: [http://www.youtube.com/watch?v=w6uiWsipySw 2 Cylinder Air Engine]
+
+A clever way to seal a piston with ferrofluid: [http://www.youtube.com/watch?v=21WzdjqAG0s Ferrofluid Piston]
+
+A variety of functional LEGO engines: [http://www.youtube.com/watch?v=EYCVymoj_xA Lego 2 cylinder LPE engine], [http://www.youtube.com/watch?v=l5DdZ-ar-7E LEGO Pneumatic Engine (LPE) 3 cylinder inline]
+
+An engine made with drillpress, file, and solder: [http://www.youtube.com/watch?v=tB9sUQJuOVk 4-cylinder swash plate air engine]
+
+A [http://www.thingiverse.com/thing:14990 Printed Wobbler Engine]
+
+A [http://www.thingiverse.com/thing:25624 printed reciprocating steam engine]
+
+==Rotary Non-reciprocating==
+A laser-cuttable [http://www.thingiverse.com/thing:615 Simple Air Vane Motor] on Thingiverse
+
+[http://www.thingiverse.com/thing:1526 RotaVac - A Rotary Vacuum Pump] on Thingiverse
+
+[http://www.act.sys.okayama-u.ac.jp/kouseigaku/research/okamoto_wobble_06/english.htm Development of three-chamber micro pneumatic wobble motor]
+
+A LEGO turbine [http://www.youtube.com/watch?v=LbS1QSPQxjo my first lego turbine]
+
+[http://www.thingiverse.com/thing:2642 Tesla Turbine V2] on Thingiverse
+
+
+==McKibben-style air muscles==
+[http://www.youtube.com/watch?v=pDvDfJL3--0 robotic joint moved by pneumatic McKibben muscles]
+
+[http://www.youtube.com/watch?v=WSnsfd_JO_U Silent Flexible Synthetic muscle - Pneumatic...]
+
+[http://www.youtube.com/watch?v=pOaFUoSvXRw Air Muscle test 1]
+
+
+=Hydraulic=
+[http://blog.thingiverse.com/2008/12/02/things-zach-smith-lazzzored-a-peristaltic-pump/ Zach's lasercut peristaltic pump]
+
+[http://www.thingiverse.com/thing:167 Peristaltic Pump] on Thingiverse
+
+These might be printable or laser-cuttable: [http://en.wikipedia.org/wiki/Gear_pump Gear Pump]
+
+
+=Thermal=
+[http://www.sfu.ca/adm/heatuator.html Automated Design for Micromachining: Heatuator]
+
+[http://robotics.eecs.berkeley.edu/~ronf/jat/heatuators/index.html Desktop Fabricated Heatuators]
+
+[http://www.youtube.com/watch?v=iL9Msv7VpGM Ink-jet heatuator]
+
+[http://en.wikipedia.org/wiki/Bimetallic_strip Bimetallic strip]
+
+
+=Electroactive Polymers (EAP)=
+Basic info on [http://en.wikipedia.org/wiki/Electroactive_polymers Electroactive Polymers]
+
+[http://www.youtube.com/watch?v=4ergyPGm5u4 Contractive EAP Actuator]
+
+A paper about 3D printing electroactive polymers:
+
+[http://ccsl.mae.cornell.edu/papers/RPJ06_Malone.pdf Freeform fabrication of ionomeric polymer-metal composite actuatros]
+
+=Piezoelectric=
+[http://www.youtube.com/watch?v=23ntIBNF6Y8 Piezomotor]
+
+[http://www.youtube.com/watch?v=L7BgRTW830g PCB Motor Introduction]
+
+A paper about fabricating piezo actuators: [http://robotics.eecs.berkeley.edu/~ronf/PAPERS/sitti-icra01.pdf Development of PZT and PZN-PT Based Unimorph Actuators for Micromechanical Flapping Mechanisms]
+
+
+=Shape Memory Alloy (SMA)=
+Basic info on [http://en.wikipedia.org/wiki/Shape_memory_alloy Shape memory alloy]
+
+[http://www.youtube.com/watch?v=rmsfQBftXsg SMA Shape Memory Alloy actuator]
+
+[http://www.youtube.com/watch?v=hvmkJ7YCnU0 SMA Manipulator]
+
+[http://micro.seas.harvard.edu/publications.html Composable Flexible Small Actuators Built from Thin Shape Memory Alloy Sheets] 
+by E. Torres-Jara, K. Gilpin, J. Karges, R.J. Wood and D. Rus.
+
+=Interfacing and Control=
+One of the drawbacks of pneumatic, hydraulic and other non-electrical actuators is that they need to be controlled with [http://en.wikipedia.org/wiki/Solenoid_valve valves] (or [http://en.wikipedia.org/wiki/Electromagnetic_clutch clutches] in the case of pure mechanical systems).  Since we are typically using a computer for control, the valves/clutches must ultimately have an electrical interface.  This is often accomplished with some type of solenoid.  But if the motivation for using non-electrical actuators is to avoid the need for making coils, we haven't really solved the problem if we still need solenoid-driven valves and clutches.  
+
+In principle it is possible to build printable, electrically operated valves and clutches based on thermal, piezoelectric, SMA, electrostatic, [http://en.wikipedia.org/wiki/Electrorheological_fluid electrorheological] and other methods.  Unfortunately it seems that there is a lot less activity in this area than there is for actuators in general.  Some different categories are listed below as place-holders for future results.  Maybe with enough material this section could be moved to a new article on [http://en.wikipedia.org/wiki/Transducer transducers].
+
+===Interfacing with fluidics===
+One can interface with fluidic circuit and use the circuit to control actuators.
+
+Fluidic tone and sound sensor can be used for acoustic interfacing.
+
+[http://www.google.com/patents?id=Rqg0AAAAEBAJ&zoom=4&pg=PA1#v=onepage&q&f=false Photofluidic interface]
+
+Putting a heating element in a fluidic amplifier can also be used for electrical interfacing.
+
+===Scratch-built solenoid valves===
+[http://www.youtube.com/watch?v=YGelQVLnHvQ Home made two-way solenoid valve controlling air muscle ]
+
+===Scratch-built solenoid clutches===
+
+===[http://en.wikipedia.org/wiki/Magnetorheological_fluid Magnetorheological] (ferrofluid) valves and clutches===
+
+===[http://en.wikipedia.org/wiki/Electrorheological_fluid Electrorheological] valves and clutches===
+
+===SMA valves and clutches===
+
+===Electroactive Polymer valves and clutches===
+
+===Thermally actuated valves and clutches===
+
+===Piezoelectric valves and clutches===
+
+===Electrostatic valves and clutches===
+
+=Fluidic (fluid logic) and Pure-Mechanical Systems=
+: ''Main article: [[Mechanical Computer]]''
+
+For the truly ambitious among you, consider doing away with the computer entireley.  There are several examples of functional [http://en.wikipedia.org/wiki/Fluidic_logic fluidic] and [http://en.wikipedia.org/wiki/Mechanical_computer mechanical] computing machines, both classical and modern. Fluidics and mechanical logic do have the disadvantage of requiring more power than electronics and having slow speeds. Power requirements for mechanical and fluidic control systems are expected to be more than the 60 watts prescribed in the Gada prize.
+
+Required reading in this area is Chris Phoenix's design proposal for a fluidic controlled [http://groups.google.com/group/sci.nanotech/msg/96a67c84809c9a5d macro-scale machining self-replicator].  
+
+One should also be familiar with the [http://en.wikipedia.org/wiki/Jacquard_loom Jacquard loom].
+
+
+Detailed build information for fluidics is hard to find(on the internet at least), but here are a few sources:
+
+[http://3dreplicators.com/cgi-bin/cblog/index.php?/archives/506-More-steam-punk.html A first try at building a fluidic amplifier]
+
+[http://www.blikstein.com/paulo/projects/project_water.html Programmable Water]
+
+[http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19690013531_1969013531.pdf Design and Performance of Two Integrated Circuits for Fluidic-controlled Pneumatic Stepping-motor System]
+
+[http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19650004265_1965004265.pdf Fluidic element overview]
+
+[http://www.thingiverse.com/thing:14025 Printable Fluidic Logic Element]
+
+[http://miriam-english.org/files/fluidics/FluidControlDevices.html Scientific American Article on Fluidics]
+
+[http://www.tippettsfountains.com/fluidicsbasics.php?width=1920&height=857 Tippetts Fountains short introduction to fluidics]
+
+[http://www.thingiverse.com/thing:11707 Fluidic Full Adder]
+
+[http://www.thingiverse.com/thing:15684 Fluidic Vortex Diode]
+
+[http://www.thingiverse.com/thing:15676 Fluidic Vortex Amplifier]
+
+
+Books
+
+"Fluidics Quarterly" provides useful information on fluidic element design
+
+"Microfluidics: History, Theory and Applications" by William B. J. Zimmerman provides a good overview of fluidic circuit design.
+
+"3D Microfluidic Devices Fabricated in Layered Paper and Tape"
+by Andres W. Martinez, Scott T. Phillips and George M. Whitesides
+[http://www.dfa.org/resources/scientific.papers/martinez.3d.microfluidoc_2008.pdf]
+
+There are several printable designs for machines that might be called "printable proto-computers", meaning that they have many of the buildings blocks needed to make a mechanical computer.  Some examples of these are: 
+
+[http://www.thingiverse.com/thing:2023 waterjet clock] on Thingiverse
+
+[http://www.thingiverse.com/thing:2918 Wind-up Toy] on Thingiverse
+
+
+And if that isn't hard enough for you, you can always make things more interesting by hopping down a few notches in scale:
+
+[http://www.zyvex.com/nanotech/mechano.html Two Types of Mechanical Reversible Logic].
+
+[http://jetpress.org/volume13/Nanofactory.htm Design of a Primitve Nanofactory]
+
+[[Category:Electronics development]]
+[[Category:Stepper motors]]
+[[Category:General motion control]]
+[[Category:Self-Replication]]

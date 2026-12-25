@@ -1,0 +1,43 @@
+{{Development
+|name = 4pi
+|status = working
+|image = 4pi_board.jpg
+|description = ARM-Based reprap electronics
+|author = Kliment
+|license = GPL
+|categories = {{tag|Electronics}}, {{tag|Electronics development}}
+|cadModel = [https://github.com/kliment/reup Github]
+|url = [https://github.com/kliment/4pi-firmware Github]
+}}
+
+== About the 4pi board ==
+The 4pi board is a 4xpi sized controller board for reprap 3D printers.
+It descends from previous reprap electronics like [[RAMPS]] and [[Sanguinololu]], it's main novelties are the use of a more powerful chip ( Atmel 32bits ), and a full-SMT design.
+The driver microstepping is 1/16 uStep (like Pololu)
+
+== About the 4pi firmware ==
+The 4PI firmware is a port of the [[Sprinter]] firmware.
+The G-code parser has been rewritten, and so the sd-card handling, as well as many other improvements.
+Also new G-code commands were added: 
+* [http://reprap.org/wiki/G-code#M109:_Set_Extruder_Temperature_and_Wait M109]. Set extruder temperature and wait.
+
+== Wiring ==
+[[File:4pi_wiring.png]]
+
+== Compiling and uploading ==
+=== Overview ===
+# Grab the firmware [https://github.com/kliment/4pi-firmware here].
+# Compile the firmware OR get a precompiled one
+# Upload the firmware to the hardware
+
+=== Windows ===
+==== Compiler ====
+;Codesourcery
+:Do not use the newest Workbench. There is a problem with no serial device found after flashing. To be sure use version '''arm-2012.03-56-arm-none-eabi.exe'''
+'''Tip:''' Instead of using Codesourcery, you can try [https://launchpad.net/gcc-arm-embedded gcc-arm-embedded].
+
+== Octoprint ==
+The 4pi is not reporting the SD card state when initialization succeeds, in which case octoprint keeps the controls disabled. Try checking "Always assume SD card is present" under Settings > Features and reconnect.
+
+== Cases ==
+* [http://www.thingiverse.com/thing:83882 Prusa I3 Single Sheet Frame]

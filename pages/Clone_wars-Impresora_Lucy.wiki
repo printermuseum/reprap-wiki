@@ -1,0 +1,117 @@
+[[File:Reprap-gen2.png|right|300px]]
+
+== Introducción ==
+Esta impresora la he construido con las piezas impresas por [[Clone wars:Impresora Halcón Milenario|Halcón Milenario]].
+
+== Méritos ==
+
+* [[File:Icono premio.png]] '''1er Clon descendiente de la UAM'''.
+* [[File:Icono premio.png]] '''1er Clon en imprimir con el fusor de RepRapWorld v5'''.
+* [[File:Icono premio.png]] '''Actual récord de altura máxima impresa: 208mm'''.
+
+== Autor ==
+* Carlos García Saura
+
+== Ficha ==
+{| class="wikitable" style="width:100%"
+|- 
+| <center>[[File:Impresora Lucy 2 Junio 2012.jpg|300px]]</center>
+|
+* '''Nombre''': '''<font color="#0000FF">Lucy</font>'''
+* '''Familia''': [http://www.thingiverse.com/thing:16990 Printrbot] métrica
+* '''Generación''': 2
+* '''Material''': Plástico PLA y parte de ABS
+* '''Color''': Blanco y parte de negro
+* '''Impresora Progenitora''': [[Clone wars:Impresora Halcón Milenario|Halcón Milenario]]
+* '''Electrónica''': [http://reprap.org/wiki/Sanguinololu Sanguinololu]
+* '''Firmware''': [https://github.com/ErikZalm/Marlin Marlin]
+* '''Extrusor''': [http://www.thingiverse.com/thing:18379 Greg's Wade reloaded] (plástico de 3mm)
+* '''Hot-End''': [http://reprapworld.com/?products_details&products_id=164 RepRapWorld v5] (Aguja de 0.5mm)
+* '''Nacimiento''': 1/Jun/2012 (primera pieza impresa)
+* '''Software''': Slic3r y Pronterface
+* '''Constructor''': 
+** Carlos García Saura
+| <center>[[File:Lucy.jpg|100px]]</center>
+|}
+
+== Progresos ==
+* 01/06/12 Ha impreso su primera pieza :)
+
+== Anotaciones ==
+* Ha sido necesario instalar unas patas como base para que la impresora sea estable
+* Se ha adaptado el extrusor para que tenga unos agujeros a la medida del fusor de RepRapWorld
+
+== Fotos ==
+<gallery caption="Avances" widths="150px" heights="110px" perrow="5">
+File:Lucy_progreso_1.jpg
+File:Lucy_progreso_2.jpg
+File:Lucy_progreso_3.jpg
+File:Lucy_progreso_4.jpg
+File:Lucy_progreso_5.jpg
+File:Lucy_progreso_6.jpg
+File:Lucy_progreso_7.jpg
+</gallery>
+
+<gallery caption="Primeras impresiones" widths="150px" heights="110px" perrow="5">
+File:Impresora_Lucy_3_Junio_2012.jpg
+File:Lucy_impresiones_1.jpg
+File:Lucy_impresiones_2.jpg
+File:Lucy_impresiones_3.jpg
+File:Lucy_impresiones_4.jpg
+File:Lucy_impresiones_5.jpg
+</gallery>
+
+== Vídeos ==
+
+{| class="wikitable"
+|- 
+|  <videoflash>asVVXAEdd2U|300|250</videoflash> <videoflash>7W9e2wu--xo|300|250</videoflash><br>
+Primera impresión<br> (01/06/12 15:27)
+
+|
+
+|}
+
+== Factura ==
+* Pedido #2 RRW
+** 84.99€ Kit DIY Sanguinololu + Stepstick drivers
+** 49.98€ Motores Stepper (x4)
+** 26.72 Base caliente (pedido #2 RRW)
+** Envío: 4.86€
+* Pedido #4 RRW
+** 13.09€ Motor Stepper (x1)
+** 2.98€ Rodamientos 608 (x10)
+** 12.5€ Rodamientos LM8UU (x12)
+** Envío: 3.78€
+* Pedido individual a RRW
+** Extruder set 3mm v5
+** Axial Fan 30x30x10mm 12V
+** Wire wound power resistor,6R8 2.5W
+** Timing belt 1m x 2.5mm (T2.5)
+** Total: 57.3€
+* 3.95€ Disipadores de calor (con silicona térmica) para la Sanguinololu (http://www.dealextreme.com/p/aluminum-cooler-heat-sink-chipset-for-ram-memory-w-type-8-piece-set-35816 http://www.dealextreme.com/p/adhesive-solder-heatsink-plaster-for-pc-hard-parts-5g-37514)
+* 16.975€ Barras de acero inoxidable lisas (Novoinox, compré 6 barras de 1m, cortadas en dos juegos para Prusa, por un total de 33.95€). En realidad usé menos barras, ya que estaban cortadas para la Prusa Mendel.
+* 3*1.5€ Varillas roscadas M8
+* aprox 25€ cinta Kapton 20cm (usada en ambas impresoras)
+* 8€ Grasa y aceite para lubricar
+* 5€ Tornillos y tuercas en general
+* 1€ Pinzas metálicas para fijar el cristal a la base caliente.
+* Lámina de cristal cortada conseguida en Cristalería AMedida (Alcobendas).
+* Piezas impresas con la otra impresora
+
+Total: 371€ (aprox)
+
+'''Notas:'''
+* Todos los precios incluyen los gastos de envío.
+* El plástico tampoco se incluye en el precio
+
+== Enlaces ==
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

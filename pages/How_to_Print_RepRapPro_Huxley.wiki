@@ -1,0 +1,62 @@
+=Introduction=
+
+This page describes how to print the parts for [[RepRapPro_Huxley|RepRapPro's Huxley]].  
+
+In addition to the parts listed and described here, you will also have to print one extruder.  [[RepRapPro_mini_extruder_drive_printing|Follow this link]] to find how to print that.
+
+=Design files you will need=
+
+To print the printed parts for the extruder drive you need the files that are on Github here: https://github.com/reprappro/Huxley.  To get all the files click the
+
+[[File:github-download.png]]
+
+download button on that page.
+
+Unzip the resulting file somewhere on your computer and move to the folder '''.....Huxley/Print-Huxley/Individual-STLs'''.  There you will find the files:
+
+# bar-clamp-4off.stl
+# bearing-holder-fixed-1off.stl
+# bearing-holder-float-1off.stl
+# coupling-4off.stl
+# extruder-drive-holder-1off.stl
+# frame-vertex-2off.stl
+# frame-vertex-foot-4off.stl
+# frame-vertex-foot-r.stl
+# idler-cover-1off.stl
+# nozzle-mounting-1off.stl
+# optional-fan-mount-1off.stl
+# optional-x-carriage-1off.stl
+# pcb-clip-left-2off.stl
+# pcb-clip-right-2off.stl
+# pcb-clip-set.stl
+# power-bracket-1off.stl
+# pulley-2off.stl
+# x-carriage-1off.stl
+# x-idler-bracket-1off.stl
+# x-motor-bracket-1off.stl
+# y-bar-clamp-3off.stl
+# y-belt-clamp-2off.stl
+# y-belt-tensioner-1off.stl
+# y-endstop-holder-1off.stl
+# y-idler-bracket.stl
+# y-idler-split1-1off.stl
+# y-idler-split2-1off.stl
+# y-motor-bracket.stl
+# y-motor-split1-1off.stl
+# y-motor-split2-1off.stl
+# z-endstop-holder-1off.stl
+# z-motor-bracket-2off.stl
+
+=Printing a Huxley=
+
+As you can see above, the file names have the number of each item off that you need to print to make one RepRapPro Huxley incorporated in their names.  Any file that that has a name that doesn't end with "...Noff.stl" does not need
+to be printed.  They are just provided for convenience in bed layouts and so on.
+
+[[File:huxley-tray1.png|500px]]
+[[File:huxley-tray2.png|500px]]
+
+This pictures show the parts arranged in two sets (or ''trays'') on the build bed of a RepRapPro Mono or Tricolour Mendel, but you can print them individually or in groups on virtually any 3D printer.  (The only printers known not to work are Z Corp powder printers - their parts are too weak.)  On A RepRap or similar FFF-type printer you can print the parts with a nozzle of 0.5mm diameter or finer.  The only exception are the two pulleys, which need an 0.3mm or finer nozzle.
+
+If you want to change the design, the source files are in various other folders in the root Huxley folder.
+
+[[Category:RepRapPro]]

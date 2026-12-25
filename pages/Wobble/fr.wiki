@@ -1,0 +1,56 @@
+[[Category:Calibration/fr]]
+
+== Introduction ==
+Nous allons aborder dans ce wiki les raisons du wobble et comment y remédier.<br>
+Ce wiki n'est peut être pas une approche théorique et mathématique du sujet mais va permettre de donner une idée de ce qu'est le wobble.
+
+== A quoi ça ressemble ? ==
+Voici une photo d'un phénomène de wobble, on observe des vagues qui correspondent au filetage : <br>
+[[File:579.jpg|300px]]
+
+Moins prononcé, ou du moins plus aléatoire : <br>
+[[File:Warm-bed-bang-bang-and-uneven-hobbed-bolt.jpg|300px]]
+
+== Raisons ==
+Un wobble peu apparaître pour diverses raisons, mais est toujours liés à :<br>
+<ul>
+<li>un éléments --> la tige fileté.</li>
+<li>un problème --> sur-contrainte du guidage et de la motorisation du Z.</li>
+</ul>
+
+== Causes/solutions ==
+===== Cause 1 : Sur-contrainte de la tige fileté aux 2 extrémités =====
+[[File:Surcontrainte.png|300px]] <br>
+Sur cet exemple, la tige fileté et lisse sont toutes les 2 maintenues en haut et en bas, ce qui implique que si la tige fileté n'est pas parfaitement droite, <br>
+elle va sur-contraindre l'assemblage en tournant et influencer légèrement le guidage avec la cadence du filetage.
+
+===== Solution 1 : Découpage du maintient supérieur =====
+Une solution radicale, c'est de libérer cette sur-contrainte en découpant le maintient <u>supérieur</u> de la tige fileté.<br>
+Vous obtiendrez alors quelques chose qui ressemble à ceci : <br>
+[[File:I3_Z_top.jpeg|600px]]
+
+===== Cause 2 : Sur-contrainte de la tige fileté sur les X_End =====
+Sur une prusa I3 par exemple, le guidage (tige lisse) et la motorisation de l'axe (tige fileté) se font sur la même pièce (X_end_motor/X_end_idler).<br>
+Cela implique donc que la tige fileté et la tige lisse se doivent d'avoir un parallélisme parfait, ou que la tige fileté soit libre de se fléchir pour rester parallèle à la tige lisse.<br>
+
+On voit bien ici que le guidage et la motorisation sont bien sur la même pièce :<br>
+[[File:X_end.jpg|300px]]
+
+===== Solution 2 : Ajout de patin anti wobble =====
+Pour découpler la motorisation du guidage, une solution simple à mettre en oeuvre est l'ajout de patin anti wobble.<br>
+
+Ca ressemble à ceci :<br>
+[[File:F3733cd41870d351e420cd2de27d26ce.png|300px]]
+
+Et s'installe donc comme ceci : <br>
+[[File:5c4.jpg|300px]]
+
+Une vidéo vaut mieu qu'un long discours : <br>
+https://www.youtube.com/watch?v=YGnn9Kqac6w <br>
+https://www.youtube.com/watch?v=Ix8PHHisDuw
+
+Vous trouverez des anti wobble pour les prusa I3 facilement ici (tige lisse de 8mm, et tige filetés de 5, 6 ou 8mm) : http://www.thingiverse.com/thing:518773<br>
+
+
+Réalisé par la communauté du chan irc #reprap-fr<br>
+http://webchat.freenode.net/?channels=reprap-fr

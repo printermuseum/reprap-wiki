@@ -1,0 +1,102 @@
+{{Languages|Ciclop}}
+
+{{RepRapNavigation|name=Ciclop 3D Scanner}}
+
+{{Development
+<!--Header-->
+|name = Ciclop
+|status = working
+<!--Image-->
+|image = Ciclop.png
+<!--General-->
+|description = 3D Laser Scanner
+|reprap = None
+|license = [[CC-BY-SA]]
+|author = bq
+|contributors = CowTech
+|categories = {{tag|3D Scanner}}
+|url = [https://github.com/bq/ciclop/ GitHub]
+}}
+
+==Ciclop 3D Scanner==
+
+[[File:Ciclop.png]]
+
+'''Ciclop''' is an open source 3D laser scanner with a rotative platform. It has been developed from scratch by BQ, and now it has been released to the community, under Creative Commons Attribution-ShareAlike 4.0 International License.
+
+This 3D Scanner is composed by a structure of 3D printed parts, threaded rod, a Logitech C270 web cam, two line lasers and a turntable platform with a stepper motor.
+
+Related to this device, [[Horus]], a complete desktop application for 3D scanning, has been developed also from scratch.
+
+
+In early 2015, '''[http://www.cowtechengineering.com CowTech Engineering]''' released their version of the Ciclop, raising over $183,000 USD on Kickstarter. They made some changes to the physical design, but still use Horus as the scanning software. The CowTech version uses adjustable laser holders and connects the scanner using laser cut acrylic instead of threaded rod. They also redesigned the printed parts and reduced the 3D printer build volume needed to make the parts at home. 
+
+==Specifications==
+
+{| class="wikitable"
+! scope="col"|&nbsp;
+! scope="col"|CowTech Ciclop
+! scope="col"|BQ Ciclop (via Lulzbot)
+|-
+! scope="row"|Scan Time
+|2-8 min
+|2-8 min
+|-
+! scope="row"|Resolution
+|0.5mm
+|0.5mm
+|-
+! scope="row"|Cost (USD) w/o Printed Parts
+|$119
+|na
+|-
+! scope="row"|Cost (USD) w Printed Parts
+|$159
+|$400
+|-
+! scope="row"|Scan Area (mm)
+|200 x 200 x 205 (h)
+|200 x 200 x 205 (h)
+|-
+! scope="row"|Adjustable Laser Position
+|Yes
+|No
+|-
+! scope="row"|Frame Material
+|Laser Cut Acrylic
+|Steel Threaded Rod
+|-
+|}
+
+
+Both the Ciclop and Horus are works in progress, and the developers at BQ and CowTech would appreciate it if users shared any modifications with the open source community to continue development of these projects.
+
+
+Contact on the '''[https://groups.google.com/forum/#!forum/ciclop-3d-scanner Google Group]''' or send an email to [email removed]
+
+
+'''Resources'''
+
+Most the important resources for assembling, calibrating and using the scanner, CAD models and .stl files, as well as Google and FB communities from BQ and CowTech are compiled in one place  '''[http://www.cowtechengineering.com/downloads at the CowTech Resources tab]'''. For more detailed resources, particularly pertaining to the development of Horus, please explore the GitHub and DIWO links below. 
+
+
+'''GitHub'''
+
+* '''[https://github.com/bq/ciclop Sources]'''
+* '''[https://github.com/bq/ciclop/wiki Wiki]'''
+* '''[https://github.com/Jesus89/3DScanScience Background / Scientific documentation]'''
+
+
+'''DIWO'''
+
+* '''[http://diwo.bq.com/en/presentacion-ciclop-horus/ Presentation]'''
+* '''[http://diwo.bq.com/en/ciclop-released/ 3D Design]'''
+* '''[http://diwo.bq.com/en/zum-scan-released/ Electronics]'''
+* '''[http://diwo.bq.com/en/horus-fw-released/ Firmware]'''
+* '''[http://diwo.bq.com/en/horus-released/ Software]'''
+
+
+'''Where to buy?'''
+* '''[http://www.reprap.cn/diy-reprap-3d-open-source-ciclop-3d-scanner-kit-for-3d-printer-p-138.html    he3d]'''
+* '''[http://www.cowtechengineering.com/ciclop-3d-scanner CowTech Ciclop 3D Scanner  ]'''
+* '''[https://www.3dprintersbay.com/he3d  HE3D Ciclop DIY 3D Scanner Kit  ]'''

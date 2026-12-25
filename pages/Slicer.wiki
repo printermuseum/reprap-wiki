@@ -1,0 +1,14 @@
+{{Languages|Slicer}}
+
+'''Slicers''' create the instructions for the machine([[gcode]]) from a [[3d model]]. The instructions are basically setting temperature, and a path with a rate of flow. How this is generated can in large part effect how the object will come out.
+* [[Skeinforge]] ([http://fabmetheus.crsndoo.com/wiki/index.php/Skeinforge wiki], [http://fabmetheus.crsndoo.com/ download])
+* [[Slic3r]],([http://slic3r.org/ web], [https://github.com/alexrj/Slic3r github])
+* [[Cura]] ([https://www.ultimaker.com/pages/our-software web, [https://github.com/daid/Cura github])
+* [[RepRapPro_Slicer]]
+* [https://grid.space/kiri Kiri] an in-browser JS/WebGL slicer. From [[grid:space]].
+* [http://www.kisslicer.com/ Kisslicer](not open source)
+* [https://github.com/revk/E3D E3D(probably wip)]
+
+The page [[Useful_Software_Packages]] might also contain useful info.
+
+[[Category:Software| ]]

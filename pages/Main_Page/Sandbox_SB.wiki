@@ -1,0 +1,92 @@
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Welcome to <span id="projectName" style="color:#005288;">RepRap.org</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 50%;">
+<tr>
+<td style="width: 60%; vertical-align: top;">
+<b>RepRap</b> is a [[wikipedia:Free_software|free]] [[wikipedia:3D printing|desktop 3d printer]] capable of printing plastic objects. Since a large part of the RepRap is made of this same plastic the RepRap can be considered a [[wikipedia:Self-replicating machine|self-replicating machine]] - one that anyone can build given time and materials.
+
+'''Reprap.org is a community project''', which means you are welcome to edit most pages, or better yet, create new projects of your own.  Our [[community portal]] has more information on how to get involved.
+
+Use the links below to explore the site contents. You'll find some content [[Translations|translated into other languages]], but the primary documentation language is English.
+</td>
+<td valign="top">
+[[Image:Mendel.jpg|400px|link=Mendel]]
+</td>
+</tr>
+</table>
+
+
+<center style="font-weight:bold;">[[About]]   |   [[The RepRap Object Library|RepRappable Objects]]   |   [[Community portal|Community]]   |   [[RepRap help|Help and support]]</center>
+</div>
+</div>
+<br/>
+{{Notice2|'''Current Development'''|
+* [[:Category:Development|Development Index]]
+* [[:Category:RepStrap|RepStrap Development]]|align=left|height=110px;padding-top:10px|width=32%;float: left;}}
+{{Notice2|'''RepRap II: Mendel'''|
+* [[Mendel|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Mendel}}|align=left|height=110px;padding-top:10px|width=32%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''RepRap I: Darwin'''|
+* [[Darwin|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Darwin}}|align=left|height=110px;padding-top:10px|width=32%;float: right;}}
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]]News Feed</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://blog.reprap.org/rss.xml
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+
+
+----
+
+----
+
+
+<center style="font-weight:bold;">[[About]]   |   [[The RepRap Object Library|RepRappable Objects]]   |   [[Community portal|Community]]   |   [[RepRap help|Help and support]]</center>
+</div>
+</div>
+<br/>
+{{Notice2|'''User Works and Research'''|
+*[[Image:GearedNema17.jpg|200px|Geared_Nema17_Extruder]]
+[[Geared_Nema17_Extruder]] by [[User:Wade]]
+*[[Image:FD_L04_pic_03.JPG|200px|link=Sarrus_L04]]
+[[Sarrus_L04]] by [[User:fdavies]]
+*[[Image:Disp-others.jpg|200px|link=VDX Paste Dispenser]]
+[[VDX Paste Dispenser]] by [[User:VDX]]
+*[[Image:File.php%3F0%2Cfile%3D1984%2Cfilename%3DLasediode1-1Watt.jpg|400px|link=Laser_Cutter]]
+[[Laser_Cutter]] by [[Laser Cutter Working Group]] (aka [[User:VDX]])
+
+* [[:Category:RepStrap|RepStrap Development]]|align=left|height=110px;padding-top:10px|width=32%;float: left;}}
+{{Notice2|'''RepRap II: Mendel'''|
+* [[Mendel|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Mendel}}|align=left|height=110px;padding-top:10px|width=32%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''RepRap I: Darwin'''|
+{{Notice2|'''User Works and Research'''|
+*[[Image:GearedNema17.jpg|400px|Geared_Nema17_Extruder]]
+[[Geared_Nema17_Extruder]] by [[User:Wade]]
+*[[Image:FD_L04_pic_03.JPG|400px|link=Sarrus_L04]]
+[[Sarrus_L04]] by [[User:fdavies]]
+*[[Image:Disp-others.jpg|400px|link=VDX Paste Dispenser]]
+[[VDX Paste Dispenser]] by [[User:VDX]]
+*[[Image:File.php%3F0%2Cfile%3D1984%2Cfilename%3DLasediode1-1Watt.jpg|400px|link=Laser_Cutter]]
+[[Laser_Cutter]] by [[Laser Cutter Working Group]] (aka [[User:VDX]])
+* [[Darwin|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Darwin}}|align=left|height=110px;padding-top:10px|width=32%;float: right;}}
+
+
+=User-Developer Research and Works=
+
+[[Category:Community]]

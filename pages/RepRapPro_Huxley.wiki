@@ -1,0 +1,139 @@
+{{Languages|RepRapPro_Huxley}}
+{{RepRapPro_Huxley_Contents}}
+
+=Introduction=
+
+[[Image:reprappro-huxley.jpg|thumb|500px|right|RepRapPro Huxley fitted with [[Melzi|Melzi electronics]]]]
+
+These pages are the complete instructions for building, commissioning and using the [http://reprappro.com/ RepRapPro Ltd] version of RepRap Huxley.
+
+Like all RepRap machines, [http://reprappro.com/Huxley RepRapPro Huxley] is fully open-source.  It is licenced under the GPL.  All the design files and software are available from the [https://github.com/reprappro RepRapPro Ltd Github] repository.  And it is [http://www.thingiverse.com/thing:16625 here in the Thingiverse] and [http://www.rascomras.com/doc/127/reprappro-huxley-completa.html in RAScomRAS]
+
+If you want to print the plastic parts for a RepRapPro Huxley, [[How_to_Print_RepRapPro_Huxley|see this wiki page]].
+
+=General notes=
+
+Give yourself plenty of space and ensure your work area is clean. Dust and dirt are a 3D printer's worst enemy.
+All printed parts have been printed on various RepRap machines from suppliers within the RepRap community. Despite the fact that these machines are highly tuned RepRap 3D printers, some holes and features may need a little fettling to get the best performance from the RepRapPro Huxley. This is especially true for the Igus bushings used for the Z axis.  There is a video how-to on fettling 3D printed parts [http://vimeo.com/14492980 here on Vimeo]. Don't fettle the  3mm holes on the [http://reprap.org/mediawiki/images/thumb/5/5a/Reprappro-huxley-x-carriage.jpg/150px-Reprappro-huxley-x-carriage.jpg Huxley-X-carriage] though (we changed the assembly screws without changing the drawing)!
+
+Before you start the build, please ensure you have all the components as listed on the packing list included in the kit. If anything is missing, please contact us via email: [[File:reprappro-em.png|150px]]
+
+We understand that people may want to change aspects of the machine's design, and in fact we encourage this as it is one of the benefits of open source development. Before changing anything, please be aware that the RepRapPro Huxley has been designed to maximise the build volume relative to the the machine's footprint, and as such many of its components fit closely to others. So consider your changes carefully before you try to implement them. And when you find improvements, please tell us so that we can include them in future kits, and so that existing owners can upgrade their own machines.
+
+BEFORE YOU ATTEMPT TO ASSEMBLE ANY PART OF THE RepRapPro HUXLEY 3D PRINTER, PLEASE READ THESE BUILD INSTRUCTIONS FULLY AND ENSURE YOU UNDERSTAND THEM. Although all parts are covered by warranty, this will be invalidated by your not following these build instructions.
+
+The RepRapPro Huxley is a robust RepRap machine once assembled; however it does require a certain amount of care during assembly. If in doubt, force is usually not the answer! There are many ways to get support and advice; see the Get Support section below.
+
+Table of Contents
+
+# [[RepRapPro Huxley frame assembly|Frame assembly]]
+# [[RepRapPro Huxley y axis assembly|Y axis assembly]] 
+# [[RepRapPro Huxley x axis assembly|X axis assembly]] 
+# [[RepRapPro Huxley z axis assembly|Z axis assembly]] 
+# [[RepRapPro Huxley heatbed assembly|Heated bed assembly]]
+# [[RepRapPro Huxley extruder drive assembly|Extruder drive assembly]]
+# [[RepRapPro Huxley hot end assembly|Hot end assembly]]
+# [[RepRapPro Huxley wiring|Wiring]]
+# [[RepRapPro Huxley commissioning|Commissioning]]
+# [[RepRapPro_Huxley_printing|Printing]]
+# [[RepRapPro Huxley maintenance|Maintenance]]
+# [[RepRapPro Huxley troubleshooting|Troubleshooting]]
+# [[RepRapPro_Huxley_improvements|Improvements]]
+
+=Get support=
+
+If you find you need help or advice with assembling, commissioning or using your RepRapPro Huxley 3D printer, you can use the following channels:
+
+* [http://forums.reprap.org/list.php?214 The Forum].  This is the vanilla Huxley forum, as the machines are so similar.
+
+* [http://webchat.freenode.net/?channels=reprappro RepRapPro channel on freenode irc]
+
+=Archived documents for older versions=
+
+If you have an older RepRapPro Huxley and want a past copy of this documentation see this link:
+
+* [http://www.emakershop.com/RepRapPro_Huxley_Instructions-2013-0314.pdf March 2013 Version in PDF format]
+
+[[RepRapPro Archived Documentation]]
+
+=Tool List=
+
+==Mechanical==
+
+[[File:reprappro-huxley-mechanical.jpg|500px|right]]
+
+
+Tools required for the mechanical build of the RepRapPro Huxley 3D printer:
+
+*Drill bits
+
+*Precision screwdriver set
+
+*Allen keys, 1.5mm and 2.5mm
+
+*10mm spanner (M6 nut)
+
+*15cm adjustable spanner
+
+*File
+
+*Half round needle file
+
+*Craft knife
+
+*Fine tweezers
+
+* 300mm rule
+
+*Vernier or digital callipers
+
+*Square
+
+*Fine nosed pliers
+
+*Pliers
+
+*Bench vice
+
+*For the Hot End Assembly you will also need some PTFE plumber's tape
+
+<br clear="all">
+
+==Electrical==
+
+[[File:reprappro-huxley-electrical.jpg|500px|right]]
+
+Tools required for the electrical build of the RepRapPro Huxley 3D printer:
+
+*Digital Multimeter
+
+*A fine-tipped soldering iron
+
+*Precision screwdrivers
+
+*Solder (flux is also useful)
+
+*Hair dryer (or other heat source for heating heatshrink wire sleeving; the barrel of a soldering iron works OK)
+
+*Wire strippers/cutters
+
+*Ratchet crimp tool [http://www.rapidonline.com/Tools-Equipment/Crimping-tool-for-PCB-connectors-30535 Such as this one]
+
+*Molex crimp tool (such as the 63811-1000, you may also want the extraction tool 11-03-0044, Molexkits.com)
+
+*Scissors
+
+*Heatsink grease
+
+
+<br clear="all">
+
+=Next step=
+
+[[RepRapPro Huxley frame assembly|Frame assembly]]
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Huxley]]
+[[Category:Huxley_Development]]
+[[Category:Cartesian-XY-head]]

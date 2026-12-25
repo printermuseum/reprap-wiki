@@ -1,0 +1,39 @@
+{{Languages|Yaskawa}}
+----
+
+{{Развитие
+<!--Header-->
+|name = Yaskawa
+|status = Действующий
+<!--Image-->
+|image=
+<!--General-->
+|description = поддержка GCode, предоставляемая Yaskawa America Inc.
+|license = 
+|author = YaskawaGCode
+|categories = Yaskawa, {{tag|Firmware}}, {{tag|Firmware development}}
+|url = [https://yaskawa.com]
+}}
+
+[[Category:Yaskawa| ]]
+
+''Yaskawa America Inc. is a manufacturer of PLC's and servo motors that are used to build high-speed 3D Printers and CNC machines.  These machines are controlled using Yaskawa's MP3000iec series controllers.  Yaskawa's Group Toolbox provides the support for running g code on the controller.
+
+The toolboxes can be downloaded from this link:  [https://www.yaskawa.com/products/motion/machine-controllers/software-tools/application-code-toolboxes]
+
+Current Release: Group_Toolbox_v360
+
+
+
+== Краткая Информация ==
+
+*    
+
+
+'''Особенности:'''
+
+*    
+
+
+== Сообщения об ошибках ==
+KNOWN ISSUES:

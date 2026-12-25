@@ -1,0 +1,345 @@
+{{Languages}}
+
+One thing up front: at 300&nbsp;mm/s, precision in the micrometer range is pretty unrealistic. Accordingly, 0.9° stepper motors and 1/32 microstepping don't make much sense. The forces required to achieve such speeds are simply too high for current designs of printer frames and actuators. For high precision you'd have to live with much lower feedrates.
+
+Another point of note is that microstepping beyond 1/16 does not result in higher precision, because the incremental torque becomes too small compared to the required torque to move the stepper i.e. two or more microsteps will be required for the stepper to move at all. This is explained very clearly here: [http://www.micromo.com/microstepping-myths-and-realities Microstepping Myths and Realities]
+
+However, microstepping does reduce noise and vibrations, so it is still a desirable feature for RepRap designers. Note that some stepper driver ICs (e.g. TMC2100) use a high microstepping interpolation mode (1/16th microstepping with 1/256 interpolation) achieving silent, vibration free-running while only requiring 1/16th step rate i.e. you can have the cake and eat it too, in this case.
+
+== Achievable step rates ==
+
+'''Step rate''' means the highest speed at which a particular electronics-firmware combination can send step pulses to the stepper motor driver. It mostly depends on the CPU used on a controller, its clock frequency, the number of motors being stepped at high speed, and the algorithm used by the firmware to calculate motor movements. As this are typically several thousand pulses per second, it's typically given in Kilohertz (kHz).
+
+ATmega-based electronics are, with exception of the clock frequency, all equally fast. Achievable feedrates are always the same, no matter whether you use a big ATmega2560, a small ATmega168, or something in between.
+
+Current (April 2015) discussion about achievable step rates goes as following:
+
+There is a difference between even steppings and multi-stepping, so called double-/quad-stepping. Single stepping means, that any interrupt will only occur one step. On double stepping any interrupt will occur 2 steps... and so on. So in case of multi stepping, the stepper must achieve multiple steps in 'no time'.
+
+'''The first three points were the main discussion in 2015:'''
+* Marlin/Repetier on ATmega 16&nbsp;MHz (e.g. RAMPS) in single-stepping: <10.000 steps/second (10&nbsp;kHz).
+* [[Teacup Firmware]] on ATmega 20&nbsp;MHz (e.g. [[Generation 7 Electronics | Gen7]]): 53&nbsp;kHz.
+* Marlin/Repetier on ATmega 16&nbsp;MHz in Quadstep-Mode (uneven step distribution): <40&nbsp;kHz.
+
+
+In the past came new boards. But be care with apples and oranges. Some is single stepping mode, some multi-stepping, up to octal stepping.
+
+I can only talk for Repetier and Marlin4Due. The numbers are just for single stepping. But both have implemented double and quadstepping and should achieve in theory 4 times the frequency.--[[User:Wurstnase|Wurstnase]] ([[User talk:Wurstnase|talk]]) 13:20, 8 November 2016 (PST)
+
+* Repetier on RADDS with 84MHz ARM Cortex-M3 (no FPU): 96&nbsp;kHz.
+* Smoothie on Smoothieboard with 120MHz ARM Cortex-M3 (no FPU): 120&nbsp;kHz (configurable, 120k is default, rates up to 200 are achievable by tuning other options).
+* Marlin4Due on RAMPS4Due with 84MHz ARM Cortex-M3 (no FPU): >107.7kHz single stepping (how was this measured?: Logicanalyser -Wurstnase). 
+* ? on BeagleBone Black + Replicape with ARM 1GHz Cortex-A8 (with FPU) + 2 x 200MHz PRUs: ? (unknown, but could probably be in the MHz range).
+* RepRapFirmware on Duet WiFi (120MHz ARM Cortex-M4, firmware 1.17d) using up to octal stepping at high speeds: 360kHz with one motor moving, and 180KHz simultaneously on 3 motors
+* Teacup on Nucleo F411RE (100MHz): 480kHz single stepping speed (overclocked to 125MHz 600kHz)
+
+The above step rates assume that no additional delays need to be introduced to satisfy the minimum step pulse width or minimum step pulse interval required by the driver. Some drivers, in particular DRV8825 and most high-power stepper driver modules with optically-isolated inputs, need extended timing and this may reduce the maximum available step rate.
+
+== Measuring step rate ==
+
+'''Method 1 "by ear"'''
+
+# Connect a stepper (without printer) to the controller.
+# Jumper the controller for its highest microstepping to keep actual motor RPM low.
+# Set a very high max feedrate in the firmware (65000&nbsp;mm/min or 1000&nbsp;mm/s).
+# Choose a moderate acceleration, e.g. 100&nbsp;mm/s<sup>2</sup> in firmware (acceleration phase is the critical phase, so don't make it too short).
+# Then send movement commands at raising feedrates:
+
+ G1 X1000 F20000
+ G1 X0 F22000
+ G1 X1000 F24000
+ ...
+
+Raise feedrate until the controller shows hiccups. Either short pauses in stepper sound or sound going away entirely. The achieved feedrate allows to calculate the achieved step rate.
+
+With our fast controllers, stepper max RPM is also a limitation. If the stepper stops moving (i.e. no rotation), but the stepping sound continues to be smooth, the controller can keep up and the measurement is valid.
+
+'''Other methods using electronic instruments'''
+
+Measuring with devices, e.g. an oscilloscope, is less reliable, because there it's hard to notice short dropouts. For example, a poorly coded firmware would show such dropouts while characters come in over the serial line. Dropouts lead to motor stop or at least step losses, so such behaviour isn't usable while printing.
+
+== By step rate achievable feedrates ==
+
+Every step pulse advances a stepper by one step. If microstepping is used, a step pulse advances the stepper by one microstep. Accordingly, maximum achievable feedrates depend directly on the given microstep setting.
+
+Calculation:
+
+# [[Triffid Hunter's Calibration Guide#XY steps | Calculate steps/mm]]. Here microstepping and printer details, like pulley size are taken into account.
+# Achievable feedrate = (achievable step rate) / (steps/mm)
+
+'''Notes''': 
+# In a CoreXY printer for a pure X or pure Y movement, both motors need to move simultaneously at the desired head speed.
+# In a delta printer all 3 motors are generally moving simultaneously, and one of them may be moving at up to about 2.5 times the required travel speed.
+# In many cases there are other feedrate limitations than just the achievable step rate, e.g. a spindles' max RPM. In these cases a controller keeping up with these other limitations is sufficient, an even faster controller brings no additional advantage regarding feedrates.
+
+'''This table is a outdated and should be reworked. The limits for Marlin/Repetier are too high!'''
+
+{| class="wikitable"
+! width="35%" |
+! {{Vertical|3em|11em|&nbsp;Steps/mm}}
+! {{Vertical|3em|11em|&nbsp;Theoretical &nbsp;precision}}
+! {{Vertical|3em|11em|&nbsp;Marlin/Repetier &nbsp;on&nbsp;ATmega&nbsp;16&nbsp;MHz}}
+! {{Vertical|3em|11em|&nbsp;Teacup&nbsp;Firmware &nbsp;on&nbsp;ATmega&nbsp;20&nbsp;MHz}}
+! {{Vertical|3em|11em|&nbsp;Marlin/Repetier &nbsp;in&nbsp;Quadstep-Mode}}
+! {{Vertical|3em|11em|&nbsp;Repetier &nbsp;on&nbsp;RADDS}}
+! {{Vertical|3em|11em|&nbsp;Smoothie}}
+! {{Vertical|3em|11em|&nbsp;RepRapFirmware &nbsp;on&nbsp;Duet&nbsp;WiFi/Duet&nbsp;Ethernet}}
+|-
+| 0,9°-stepper, 14-teeth-GT2-pulley, 1/16 microstepping
+| align="right" | 228,57 || align="right" | 4,38&nbsp;&mu;m
+| align="right" | 70&nbsp;mm/s
+| align="right" | 234&nbsp;mm/s
+| align="right" | 293&nbsp;mm/s
+| align="right" | 420&nbsp;mm/s
+| align="right" | 525&nbsp;mm/s
+| align="right" | 1000&nbsp;mm/s
+|-
+| 0,9°-stepper, 14-teeth-GT2-pulley, 1/32 microstepping
+| align="right" | 457,14 || align="right" | 2,19&nbsp;&mu;m
+| align="right" | 35&nbsp;mm/s
+| align="right" | 117&nbsp;mm/s
+| align="right" | 146&nbsp;mm/s
+| align="right" | 210&nbsp;mm/s
+| align="right" | 262&nbsp;mm/s
+| align="right" | 500&nbsp;mm/s
+|-
+| 0,9°-stepper, 14-teeth-GT2-pulley, 1/128 microstepping
+| align="right" | 1828,6 || align="right" | 0,547&nbsp;&mu;m
+| align="right" | 8,7&nbsp;mm/s
+| align="right" | 29&nbsp;mm/s
+| align="right" | 37&nbsp;mm/s
+| align="right" | 52&nbsp;mm/s
+| align="right" | 65&nbsp;mm/s
+| align="right" | 130&nbsp;mm/s
+|-
+| 0,9°-stepper, 16-teeth-GT2-pulley, 1/16 microstepping
+| align="right" | 200 || align="right" | 5&nbsp;&mu;m
+| align="right" | 80&nbsp;mm/s
+| align="right" | 268&nbsp;mm/s
+| align="right" | 335&nbsp;mm/s
+| align="right" | 480&nbsp;mm/s
+| align="right" | 600&nbsp;mm/s
+| align="right" | 1200&nbsp;mm/s
+|-
+| 0,9°-stepper, 16-teeth-GT2-pulley, 1/32 microstepping
+| align="right" | 400 || align="right" | 2,5&nbsp;&mu;m
+| align="right" | 40&nbsp;mm/s
+| align="right" | 134&nbsp;mm/s
+| align="right" | 168&nbsp;mm/s
+| align="right" | 240&nbsp;mm/s
+| align="right" | 300&nbsp;mm/s
+| align="right" | 600&nbsp;mm/s
+|-
+| 0,9°-stepper, 16-teeth-GT2-pulley, 1/64 microstepping
+| align="right" | 800 || align="right" | 1,25&nbsp;&mu;m
+| align="right" | 20&nbsp;mm/s
+| align="right" | 67&nbsp;mm/s
+| align="right" | 84&nbsp;mm/s
+| align="right" | 120&nbsp;mm/s
+| align="right" | 150&nbsp;mm/s
+| align="right" | 300&nbsp;mm/s
+|-
+| 0,9°-stepper, 16-teeth-GT2-pulley, 1/128 microstepping
+| align="right" | 1600 || align="right" | 0,625&nbsp;&mu;m
+| align="right" | 10&nbsp;mm/s
+| align="right" | 33&nbsp;mm/s
+| align="right" | 42&nbsp;mm/s
+| align="right" | 60&nbsp;mm/s
+| align="right" | 75&nbsp;mm/s
+| align="right" | 150&nbsp;mm/s
+|-
+| 0,9°-stepper, 36-teeth-GT2-pulley, 1/32 microstepping
+| align="right" | 177,78 || align="right" | 5,625&nbsp;&mu;m
+| align="right" | 90&nbsp;mm/s
+| align="right" | 301&nbsp;mm/s
+| align="right" | 377&nbsp;mm/s
+| align="right" | 540&nbsp;mm/s
+| align="right" | 677&nbsp;mm/s
+| align="right" | 1300&nbsp;mm/s
+|-
+| 0,9°-stepper, 36-teeth-GT2-pulley, 1/64 microstepping
+| align="right" | 355,56 || align="right" | 2,8125&nbsp;&mu;m
+| align="right" | 45&nbsp;mm/s
+| align="right" | 150&nbsp;mm/s
+| align="right" | 188,5&nbsp;mm/s
+| align="right" | 270&nbsp;mm/s
+| align="right" | 338&nbsp;mm/s
+| align="right" | 650&nbsp;mm/s
+|-
+| 0,9°-stepper, 36-teeth-GT2-pulley, 1/128 microstepping
+| align="right" | 711,12 || align="right" | 1,4063&nbsp;&mu;m
+| align="right" | 22,5&nbsp;mm/s
+| align="right" | 75&nbsp;mm/s
+| align="right" | 94&nbsp;mm/s
+| align="right" | 135&nbsp;mm/s
+| align="right" | 169&nbsp;mm/s
+| align="right" | 330&nbsp;mm/s
+|-
+| 1,8°-stepper, 14-teeth-GT2-pulley, 1/16 microstepping
+| align="right" | 114,29 || align="right" | 8,75&nbsp;&mu;m
+| align="right" | 140&nbsp;mm/s
+| align="right" | 469&nbsp;mm/s
+| align="right" | 586&nbsp;mm/s
+| align="right" | 840&nbsp;mm/s
+| align="right" | 1052&nbsp;mm/s
+| align="right" | 2000&nbsp;mm/s
+|-
+| 1,8°-stepper, 14-teeth-GT2-pulley, 1/32 microstepping
+| align="right" | 228,57 || align="right" | 4,38&nbsp;&mu;m
+| align="right" | 70&nbsp;mm/s
+| align="right" | 234&nbsp;mm/s
+| align="right" | 293&nbsp;mm/s
+| align="right" | 420&nbsp;mm/s
+| align="right" | 526&nbsp;mm/s
+| align="right" | 1000&nbsp;mm/s
+|-
+| 1,8°-stepper, 14-teeth-GT2-pulley, 1/128 microstepping
+| align="right" | 914,29 || align="right" | 1,09&nbsp;&mu;m
+| align="right" | 17&nbsp;mm/s
+| align="right" | 58&nbsp;mm/s
+| align="right" | 73&nbsp;mm/s
+| align="right" | 105&nbsp;mm/s
+| align="right" | 131&nbsp;mm/s
+| align="right" | 260&nbsp;mm/s
+|-
+| 1,8°-stepper, 16-teeth-GT2-pulley, 1/16 microstepping
+| align="right" | 100 || align="right" | 10&nbsp;&mu;m
+| align="right" | 160&nbsp;mm/s
+| align="right" | 536&nbsp;mm/s
+| align="right" | 670&nbsp;mm/s
+| align="right" | 960&nbsp;mm/s
+| align="right" | 1200&nbsp;mm/s
+| align="right" | 2400&nbsp;mm/s
+|-
+| 1,8°-stepper, 16-teeth-GT2-pulley, 1/32 microstepping
+| align="right" | 200 || align="right" | 5&nbsp;&mu;m
+| align="right" | 80&nbsp;mm/s
+| align="right" | 268&nbsp;mm/s
+| align="right" | 335&nbsp;mm/s
+| align="right" | 480&nbsp;mm/s
+| align="right" | 600&nbsp;mm/s
+| align="right" | 1200&nbsp;mm/s
+|-
+| 1,8°-stepper, 16-teeth-GT2-pulley, 1/64 microstepping
+| align="right" | 400 || align="right" | 2,5&nbsp;&mu;m
+| align="right" | 40&nbsp;mm/s
+| align="right" | 134&nbsp;mm/s
+| align="right" | 168&nbsp;mm/s
+| align="right" | 240&nbsp;mm/s
+| align="right" | 300&nbsp;mm/s
+| align="right" | 600&nbsp;mm/s
+|-
+| 1,8°-stepper, 16-teeth-GT2-pulley, 1/128 microstepping
+| align="right" | 800 || align="right" | 1,25&nbsp;&mu;m
+| align="right" | 20&nbsp;mm/s
+| align="right" | 67&nbsp;mm/s
+| align="right" | 84&nbsp;mm/s
+| align="right" | 120&nbsp;mm/s
+| align="right" | 150&nbsp;mm/s
+| align="right" | 300&nbsp;mm/s
+|-
+| '''1.8°-stepper, 20-teeth-GT2-pulley, 1/16 microstepping *'''
+| align="right" | '''80''' || align="right" | '''12.5&nbsp;&mu;m'''
+| align="right" | '''200&nbsp;mm/s'''
+| align="right" | '''670&nbsp;mm/s'''
+| align="right" | '''837&nbsp;mm/s'''
+| align="right" | '''1200&nbsp;mm/s'''
+| align="right" | '''1500&nbsp;mm/s'''
+| align="right" | '''3000&nbsp;mm/s'''
+|-
+| 1,8°-stepper, 36-teeth-GT2-pulley, 1/32 microstepping
+| align="right" | 88,89 || align="right" | 11,25&nbsp;&mu;m
+| align="right" | 180&nbsp;mm/s
+| align="right" | 603&nbsp;mm/s
+| align="right" | 754&nbsp;mm/s
+| align="right" | 1080&nbsp;mm/s
+| align="right" | 1349&nbsp;mm/s
+| align="right" | 2600&nbsp;mm/s
+|-
+| 1,8°-stepper, 36-teeth-GT2-pulley, 1/64 microstepping
+| align="right" | 177,78 || align="right" | 5,625&nbsp;&mu;m
+| align="right" | 90&nbsp;mm/s
+| align="right" | 301&nbsp;mm/s
+| align="right" | 377&nbsp;mm/s
+| align="right" | 540&nbsp;mm/s
+| align="right" | 674&nbsp;mm/s
+| align="right" | 1300&nbsp;mm/s
+|-
+| 1,8°-stepper, 36-teeth-GT2-pulley, 1/128 microstepping
+| align="right" | 177,78 || align="right" | 2,8125&nbsp;&mu;m
+| align="right" | 45&nbsp;mm/s
+| align="right" | 150&nbsp;mm/s
+| align="right" | 188,5&nbsp;mm/s
+| align="right" | 270&nbsp;mm/s
+| align="right" | 337&nbsp;mm/s
+| align="right" | 650&nbsp;mm/s
+|-
+| 1,8°-stepper, M8 threaded rod, 1/8 microstepping
+| align="right" | 1280 || align="right" | 0,781&nbsp;&mu;m
+| align="right" | 12&nbsp;mm/s
+| align="right" | 41&nbsp;mm/s
+| align="right" | 52&nbsp;mm/s
+| align="right" | 75&nbsp;mm/s
+| align="right" | 93&nbsp;mm/s
+| align="right" | 180&nbsp;mm/s
+|-
+| 1,8°-stepper, M8 threaded rod, 1/32 microstepping
+| align="right" | 5120 || align="right" | 0,195&nbsp;&mu;m
+| align="right" | 3,1&nbsp;mm/s
+| align="right" | 10&nbsp;mm/s
+| align="right" | 13&nbsp;mm/s
+| align="right" | 19&nbsp;mm/s
+| align="right" | 23&nbsp;mm/s
+| align="right" | 45&nbsp;mm/s
+|-
+| 1,8°-stepper, M8 threaded rod, 1/128 microstepping
+| align="right" | 20480 || align="right" | 0,0488&nbsp;&mu;m
+| align="right" | 0,78&nbsp;mm/s
+| align="right" | 2,6&nbsp;mm/s
+| align="right" | 3,3&nbsp;mm/s
+| align="right" | 4,7&nbsp;mm/s
+| align="right" | 5,8&nbsp;mm/s
+| align="right" | 11,6&nbsp;mm/s
+|-
+| 1,8°-stepper, Tr10x3 spindle, 1/8 microstepping
+| align="right" | 533,33 || align="right" | 1,875&nbsp;&mu;m
+| align="right" | 30&nbsp;mm/s
+| align="right" | 100&nbsp;mm/s
+| align="right" | 126&nbsp;mm/s
+| align="right" | 180&nbsp;mm/s
+| align="right" | 225&nbsp;mm/s
+| align="right" | 450&nbsp;mm/s
+|-
+| 1,8°-stepper, Tr10x3 spindle, 1/32 microstepping
+| align="right" | 2133,3 || align="right" | 0,469&nbsp;&mu;m
+| align="right" | 7,5&nbsp;mm/s
+| align="right" | 25&nbsp;mm/s
+| align="right" | 31&nbsp;mm/s
+| align="right" | 45&nbsp;mm/s
+| align="right" | 56&nbsp;mm/s
+| align="right" | 110&nbsp;mm/s
+|-
+| 1,8°-stepper, Tr10x3 spindle, 1/128 microstepping
+| align="right" | 8533,3 || align="right" | 0,117&nbsp;&mu;m
+| align="right" | 1,9&nbsp;mm/s
+| align="right" | 6,3&nbsp;mm/s
+| align="right" | 7,8&nbsp;mm/s
+| align="right" | 11&nbsp;mm/s
+| align="right" | 14&nbsp;mm/s
+| align="right" | 28&nbsp;mm/s
+|-
+| 0.9°-stepper, M5 threaded rod, 1/128 microstepping
+| align="right" | 64000 || align="right" | 0,0156&nbsp;&mu;m
+| align="right" | 0,25&nbsp;mm/s
+| align="right" | 0,83&nbsp;mm/s
+| align="right" | 1,0&nbsp;mm/s
+| align="right" | 1,5&nbsp;mm/s
+| align="right" | 1,8&nbsp;mm/s
+| align="right" | 3.6&nbsp;mm/s
+|}
+
+* : This configuration is the most commonly found in Prusa i3 RepRap builds (for the X and Y axis). For acceptable print quality parts, printing speeds on Prusa i3's are usually kept below 60mm/s, which just goes to show that the slowest controller with the slowest firmware is still able to achieve maximum printing speed while staying far below its maximum achievable step rates.
+
+[[Category:Stepper motors]]
+[[Category:Firmware]]
+[[Category:Calibration]]

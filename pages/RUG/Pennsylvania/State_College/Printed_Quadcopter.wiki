@@ -1,0 +1,63 @@
+[http://reprap.org/wiki/RUG/Pennsylvania/State_College/Main Back to State College RepRap Main]
+
+==Goals==
+
+* Print a quadcopter body and have it fly with human input.
+* Get electronics to make quadcopter semi-autonomous.
+** Create our own controller using an arduino and various sensors.
+* Create our own design for a quadcopter body.
+* Create printed add-ons to allow the quadcopter to have more functionality.
+** Holder for a second battery or a larger battery for a longer flight time.
+** Small speaker(s) and a way to play sounds or receive from a transmitter.
+** Camera for POV drone videos.
+** Claw or similar gripper to drop pamphlets about drones to spread interest.
+
+==Design==
+
+The initial design will be using the open source [http://www.thingiverse.com/thing:29632 Micro Quadcopter R2] by PolakiumEngineering. The design uses ten printed parts, some RC hobby electronics, and a flight controller. Some of the printed parts are very large and flat, so extra caution should be taken to prevent warping during printing. The two sets of arms should be printed in two different colors. This is to allow the pilot to tell which way the drone is facing. PolakiumEngineering printed his drone in ABS and uses CA Glue to affix the parts together. Since we will be printing in PLA, we will need to test the frame to make sure it can handle the stresses since PLA doesn't have the same flexibility as ABS. 
+
+==Bill of Materials==
+'''Warning!!!''': I would highly recommend '''not''' ordering parts from [http://www.hobbyking.com/hobbyking/store/index.asp HobbyKing]. We ordered parts in February 2013 and still have not received them as of late April 2013.
+
+
+{| border="1" cellpadding="2"
+!colspan="4"|'''Microcopter Parts'''
+|-
+|'''Item''' || '''Price''' || '''Quantity''' || '''Total'''
+|-
+|[http://www.hobbyking.com/hobbyking/store/__8142__Turnigy_1811_brushless_Outrunner_2900kv.html Turnigy 2900KV Brushless Outrunner] || $10.41 || 4 || $41.64
+|-
+|[http://www.hobbyking.com/hobbyking/store/__4318__TURNIGY_Plush_6A_8bec_6g_Speed_Controller.html Turnigy Plush 6A ESCs] || $7.98 || 4 || $31.92
+|-
+|[http://www.hobbyking.com/hobbyking/store/__22754__5030_Propellers_Red_3xCW_and_3xCCW_6pcs_per_bag.html 5030 CW & CCW Props] || $3.45 || 1 || $3.45
+|-
+|[http://www.hobbyking.com/hobbyking/store/__11900__Turnigy_nano_tech_1000mah_2S_25_50C_Lipo_Pack.html 1000mAh 2S NanoTech LiPo] || $6.70 || 1 || $6.70
+|-
+|[http://www.hobbyking.com/hobbyking/store/__7637__Turnigy_balancer_Charger_2S_3S.html Turnigy balancer & Charger 2S-3S] || $4.49 || 1 || $4.49
+|-
+|[http://www.hobbyking.com/hobbyking/store/__24723__Hobbyking_KK2_0_Multi_rotor_LCD_Flight_Control_Board.html KK2.0 LCD Flight Controller] or [http://www.hobbyking.com/hobbyking/store/__21977__HobbyKing_Multi_Rotor_Control_Board_V3_0_Atmega328_PA_.html similar] with 45mm hole spacing || $29.99 || 1 || $22.99
+|-
+|[http://www.hobbyking.com/hobbyking/store/__16239__HobbyKing_HK6S_2_4Ghz_FHSS_6Ch_Tx_Rx_Mode_2_.html 6Ch Tx & Rx Mode 2] || $27.75 || 1 || $27.75
+|-
+!colspan="3"|'''Total''' || $138.94
+|}
+
+
+
+{| border="1" cellpadding="2"
+!colspan="3"|'''Additional Parts'''
+|-
+|'''Item''' || '''Price''' || '''Use'''
+|-
+|[http://www.hobbyking.com/hobbyking/store/__10414__Male_XT60_connectors_5pcs_bag_GENUINE.html Male XT60 connectors] || $1.87 || To connect the ESC to the battery.
+|-
+|[http://www.hobbyking.com/hobbyking/store/__21321__USBasp_AVR_Programming_Device_for_ATMEL_proccessors.html USBasp AVR Programming Device] || $4.95 || To update software or make your own custom software.
+|-
+|[http://store.3drobotics.com/products/apm-2-5-kit APM 2.5 Kit] || $159.99 || Allow autonomous drone flight. Since it is open source, we should try to create our own version.
+|}
+
+=== Further reading ===
+
+* [[RepCopter]]
+
+[[Category:RUG, Pennsylvania, State College]]

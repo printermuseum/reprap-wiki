@@ -1,0 +1,269 @@
+{{Development
+<!--Header-->
+|name = Mix G1
+|status = working
+<!--Image-->
+|image = Mix-g1.jpeg
+<!--General-->
+|description = Mix G1
+|license = GPL
+|author = Jing.guo
+|reprap = Wallace
+|categories = {{tag|Cartesian-XZ-head}}
+|url = [http://www.mixshop.com mixshop.com]
+}}
+==About Mix G1==
+The design of Mix G1 is based on [[Wallace]]. The main advantage is the mechanical structure, which is easy to understand, build, and does not need much calibration . Mix G1 has one of the smallest nozzle size(0.34mm) that results great printing quality once you have it running. The printing speed can go up to 150mm/s for infill, and the layer hight is as thin as 0.17mm(can't even see the layers). You can check the picture of printed objects at http://blog.mixshop.com/tagged/mix-g1-printing.
+Download a full archive of parts here: http://file.mixshop.com/forum/upload/g1/Mix%20G1_plastic_parts.zip many seem to be missing below<br/>
+
+==Printed Parts==
+<table cellspacing="0" cellpadding="0" width="100%">
+  <tr>
+    <td width="20%" align="center" valign="top">
+[[File:Z-couple.JPG|link=]]<br/>
+<b>4x Z Holder (2 for each side)</b> <br/>
+[http://reprap.org/mediawiki/images/a/a1/Z-holder.zip STL File]
+</td>
+<td width="20%" align="center" valign="top">
+[[File:Pulley.JPG|link=]]<br/>
+<b>2x Pulley</b> <br/>
+[http://reprap.org/mediawiki/images/3/37/Pulley.zip STL File]
+</td>
+<td width="20%" align="center" valign="top">
+[[File:Print-plate-base-connector.JPG|link=]]<br/>
+<b>4x Plate Base Connector</b> <br/>
+[http://reprap.org/mediawiki/images/2/20/Plate_base_1_pp.zip STL File]
+</td>
+<td width="20%" align="center" valign="top">
+[[File:Base-hook.JPG|link=]]<br/>
+<b>4x Base Threaded Rod clamps</b> <br/>
+[http://reprap.org/mediawiki/images/b/bc/Power-supply-hook-pp.zip STL File]
+</td>
+<td width="20%" align="center" valign="top">
+[[File:X-holder.JPG|link=]]<br/>
+<b>4x X Holder</b> <br/>
+[http://reprap.org/mediawiki/images/7/71/X-holder-pp.zip STL File]
+</td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="top">
+[[File:Base part 1.JPG|link=]]<br/>
+<b>2x Base Part 1</b> <br/>
+[http://reprap.org/mediawiki/images/1/14/Base_part_1_pp.zip STL File]
+</td>
+<td width="20%" align="center" valign="top">
+[[File:Base part 2.JPG|link=]]<br/>
+<b>2x Base part 2</b> <br/>
+[http://reprap.org/mediawiki/images/a/ab/Base_part_2_pp.zip STL File]
+</td>
+<td width="20%" align="center">
+[[File:X-motor-holder.JPG|link=]]<br/>
+<b>1x X Motor Holder</b> <br/>
+[http://reprap.org/mediawiki/images/1/11/X-motor-holder-2-pp.zip STL File]
+</td>
+<td width="20%" align="center" valign="top">
+[[File:X-motor-holder-2.JPG|link=]]<br/>
+<b>1x X Motor Holder 2</b> <br/>
+[http://reprap.org/mediawiki/images/e/e9/X-motor-holder-4_pp.zip STL File]
+</td>
+<td width="20%" align="center" valign="top">
+[[File:Y-motor-holder.JPG|link=]]<br/>
+<b>1x Y Motor Holder</b> <br/>
+[http://reprap.org/mediawiki/images/b/be/Y-motor-holder_pp.zip STL File]
+</td>
+  </tr>
+<tr>
+    <td width="20%" align="center" valign="top">
+[[File:Z-top.JPG|link=]]<br/>
+<b>2x Z Top</b> <br/>
+[http://reprap.org/mediawiki/images/a/a1/Base-top-2_pp.zip STL File]
+</td>
+<td width="20%" align="center" valign="top">
+[[File:Belt-clamp.JPG|link=]]<br/>
+<b>6x Belt Clamp</b> <br/>
+[http://reprap.org/mediawiki/images/4/42/Bar-clamp.zip File]
+</td>
+<td width="20%" align="center" valign="top">
+[[File:Endstop-holder.JPG|link=]]<br/>
+<b>3x Endstop Holder</b> <br/>
+[http://reprap.org/mediawiki/images/d/d0/Endstop-holder.zip STL File]
+</td>
+<td width="20%" align="center" valign="top">
+
+</td>
+<td width="20%" align="center" valign="top">
+
+</td>
+  </tr>
+</table>
+
+==Hardware for Video Part 1==
+<table border="1" cellspacing="0" cellpadding="0">
+  <tr>
+    <td colspan="2" valign="top">
+(*) Printed Part<br/>
+(**) Laser cut (can be replaced by Printed Parts)
+
+</td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>6</p></td>
+    <td valign="top"><p>300 M8 Thread Rod</p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>8</p></td>
+    <td valign="top"><p>LM8UU Linear Bearing</p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>18</p></td>
+    <td valign="top"><p>M8 Nut</p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>16</p></td>
+    <td valign="top"><p>M8 Wahser</p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>Base Part 1 (*)</p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>Base Part 2 (*)</p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>4</p></td>
+    <td valign="top"><p>Laser Cut footer (**) (version 1)<br />
+      Note: It's replaced by    &quot;Base&quot; in version 2</p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>Power plug</p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>Power switch</p></td>
+  </tr>
+  <tr>
+    <td valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>M3x16</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>37</p></td>
+    <td valign="top"><p>M3 Nut</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>74</p></td>
+    <td valign="top"><p>M3 Washer</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>5</p></td>
+    <td valign="top"><p>NEMA 17</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>8</p></td>
+    <td valign="top"><p>M3x10</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>6</p></td>
+    <td valign="top"><p>M3x20</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>623 Ball Bearing</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>3</p></td>
+    <td valign="top"><p>M3x6</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>Pulley (*)</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>4</p></td>
+    <td valign="top"><p>M3x40</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>285mm Smooth Bar for Y-Axis</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>4</p></td>
+    <td valign="top"><p>Plate Base Connector (*)</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>MDF Laser cut base (**)</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>400mm T5 Belt</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>6</p></td>
+    <td valign="top"><p>Belt Clamp - Laser Cut (**) [Can be Printed Part &quot;Belt    Clamp(*)&quot;]</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>20</p></td>
+    <td valign="top"><p>M3x25</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>4</p></td>
+    <td valign="top"><p>X Holder(**)</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>4</p></td>
+    <td valign="top"><p>Z-Holders (*)</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>608 Ball Bearing</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>Z-Top (*)</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>390mm Smooth Bar</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>Assembly Extruder (Check Mix G1 extruder Assembly Video)</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>M4x30</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>2</p></td>
+    <td valign="top"><p>M4 Fender Washer</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>3</p></td>
+    <td valign="top"><p>M4 Washer</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>M4 Nut</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>X Motor Holder 2 (*)</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>X Motor Holder 1 (*)</p></td>
+  </tr>
+  <tr>
+    <td  valign="top" width="30px" align="center"><p>1</p></td>
+    <td valign="top"><p>800mm T5 Belt</p></td>
+  </tr>
+</table>
+
+
+
+==Assembly Videos==
+{{#ev:youtube|vE5kr5HGK6c|480x270|left|Part 1}}
+{{#ev:youtube|AbTtCrYo-xI|480x270|left|Part 2}}
+{{#ev:youtube|ck9F2kqvPQY|480x270|left|Part 2}}

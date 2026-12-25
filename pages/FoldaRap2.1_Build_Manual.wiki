@@ -1,0 +1,884 @@
+[[Category:Build manuals]]
+[[Category:Foldable RepRap]]
+
+[[File:Folda2.1_vecto.jpg|thumb|right|400px|2.1]]
+
+'''Actual Version'''
+
+The build manual for the most recent version of the FoldaRap is [[FoldaRap_Build_Manual|here]]
+
+
+'''Tools required'''
+* 1,5 mm hexagonal wrench (for the pulleys grub screw)
+* 2 mm hexagonal wrench (for M3 counterksunk bolts and pneumatic fittings "MA-12-03-M5")
+* 2,5 mm hexagonal wrench (for normal M3 cap-head bolts and the rounded M4 bolts used for the frame)
+* a flat screwdriver (for the psu's screw terminals)
+* s small screwdriver (to set the drivers current)
+
+You may need also :
+* a 5,5mm flat spanner or a small pliers (for m3 nuts)
+* something to cut wires, and strip them (knife, automatic striper, etc.)
+* a lighter for the heat-shrink sleeves
+* soldering iron (to eventually solder the endstops)
+* small files (round, flat) to eventually ream the printed parts
+
+==BOM==
+[[File:Foldarap_hardware-kit.jpg|250px]]
+
+ 5  20x20mm beam 6mm slot 200mm - [http://www.motedis.com/shop/Slot-profiles/Profile-20-B-Type-slot-6/Profile-20x20-B-type-slot-6::1.html Motedis] or see [[Aluminium profile]]
+ 6  20x20mm beam 6mm slot 300mm
+ 54 M4 T-nut for 6mm slot - [http://www.motedis.com/shop/Slot-profiles-accessories/Accessoiries-20-B-Typ-slot-6/T-nut-B-type-slot-6::555.html Motedis]
+
+ 54 m4x8 round head bolt - [http://www.visseriefixations.fr/catalog/product/view/id/1496/s/tbhc-m4x8-z-blanc-iso-7380/ Fix'n Vis Round Head Bolt]
+ 4  m5 nylon nut / Z-rod (4) [http://www.visseriefixations.fr/catalog/product/view/id/13095/s/ecrou-hu-m5-pa6-6-blanc-din-555/]
+ 3  m3 nylock nut / bed leveling (3) [http://www.visseriefixations.fr/ecrous/ecrous-autofreines/ecrou-hexagonal-autofreine-bague-nylon/ecrou-nylstop-acier-zingue-blanc-din-985.html nylock nut]
+ 15 m3 nut / hinges (2), bed (3), Y-belt-clamp (2), extruder (2), plug (2), psu (4) - [http://www.visseriefixations.fr/ecrous/ecrous-hexagonaux/ecrou-hexagonal-hu/acier-zingue-blanc/ecrou-hu-acier-zingue-blanc-classe-8-din-934.html Fix'n Vis Nuts]
+ 14 m3x8 bolt / Z-motors (4), Y-motor (2), psu (2), male plug (2), board-mount (2), hotend (2) - [http://www.visseriefixations.fr/vis-a-six-pans-creux/tete-cylindrique-hexagonale-creuse/acier-8-8-zingue-blanc/tchc-acier-8-8-zingue-blanc-filetage-total-din-912.html Fix'n Vis Bolts]
+ 8  m3x10 bolt / hotend (4), y-belt-clamp (2), extruder (2)
+ 1  m3x16 bolt / extruder (1)
+ 4  m3x20 bolt / hinges (2), Y-idler (1), extruder (1)
+ 5  m3x25 bolt / hotend-holder (2), fan-holder (1), (extruder 1), z-endstop (1)
+ 4  m3x30 bolt / x-slider (4)
+ 3  m3x30 countersunk bolt / bed (3)
+ 2  m3x35 / extruder (2)
+ 2  230mm threaded rod m5 - [http://www.visseriefixations.fr/catalog/product/view/id/8626/s/tige-filetee-m5-inox-a2-din-975.html Fix'n Vis]
+
+ 2  extruder spring - [http://www.rs-particuliers.com/web/p/ressorts-de-compression/751483/ RS751483] or see [[Springs]]
+ 3  bed spring - [http://ssl.rs-particuliers.com/web/p/ressorts-de-compression/751455/ RS 751455] or [http://ssl.rs-particuliers.com/web/p/ressorts-de-compression/751607/ RS 751607]
+ 1m spiral wrapping band for tidying the wires - [http://www.rs-particuliers.com/WebCatalog/Cable_De_Retention_Polythene_6mm_Dia-227974.aspx RS227874]
+ 7  6,35mm ferule - [http://www.rs-particuliers.com/WebCatalog/Borne_Femelle_%C3%80_Sertir_6_35mm_18_14awg-6831456.aspx Radiospare] to crimp the cable for the plug and the switch
+
+ 2  5mm to 5mm flexible coupling
+ 3  linear bearing, LM6UU or if you can Igus RJMP-01-06 - See [[Bearing]]
+ 2  300mm smooth rod 6mm - (can be salvaged from usual scanners and printers) or see [[Smooth rod]]
+ 5  603zz bearings / X-slider (2), Y-idler (2), extruder-idler (1)  - See [[Bearing]]
+ 1  250mm T2.5 belt 5mm wide - [http://reprapworld.com/?products_details&products_id=175&cPath=1595_1611 RepRapWorld] or see [[Belts_and_Pulleys]]
+ 1  600mm T2.5 belt 5-6mm wide
+ 2  T2.5 pulleys - [[Belts_and_Pulleys]]
+ 330mm PTFE Tubing for bowden extruder (2mm inner diam. and 3mm outer) - See [[Bowden]]
+ 2  Pneumatic fittings for 3mm tubing, with M5 thread - See [[Bowden]] or [http://www.emakershop.com/browse/listing?l=237 emakershop] / I'm using the MA12-03-M5 but others can work
+ 1  direct drive gear - Maritime-models (see [[Drive-gear]])
+ 1 aluminium bed plate (4mm thick)
+ 1  roll of kapton - See [[Kapton Tape#Vendors]]
+ 20 zip-ties
+
+===Electronic===
+ 5 nema14 stepper motors - [http://www.zappautomation.co.uk/sy35st36-1004a-high-torque-hybrid-stepper-motors.html]
+ 3 miniature microswitch endstop 20mm - [http://www.emakershop.com/listing?l=128]
+ 1 standard male plug IEC C13 C14 - [http://www.rs-particuliers.com/WebCatalog/Prise_Cei__A_Visser_6_3mm_Faston_1_5mm-5392045.aspx RS 5392045]
+ 1 standard female cable - [http://www.indipc.fr/connectique,cable-fiche-alimentation-secteur-prise-schuko-nf-10-16a-h05vv-f-3x0-75-1m80-1m80,cordon-alimentation,page,zoom,mod,boutique,gps,57659-524.fr.html EU/C13] - [http://www.rs-particuliers.com/WebCatalog/Cordon_Anglais_Cee_2p_t_25m-6266739.aspx UK RS6266739] / [http://www.rs-particuliers.com/Product.aspx?Product=7316163 US RS7316163]
+ 1 big blue switch - [http://www.rs-particuliers.com/Product.aspx?Product=5287858 RS 5287858]
+ 1 RepRappro Hotend - [http://www.emakershop.com/browse/listing?l=320 emaker]
+ 1 40x40mm heatsink - [http://www.rs-particuliers.com/WebCatalog/Dissipateur_Ick_Bga_40x40x10-6744769.aspx RS 6744769] to make a more compact hotend
+ 1-2 small fan (40 x 40 x 10 mm), for the hotend (can be bought with one) and the extruder motor - [http://reprapworld.com/?products_details&products_id=171 RepRapWorld] or see [[Fan]]
+ 1 100k thermistors - [http://fr.mouser.com/Search/ProductDetail.aspx?R=AL03006-58.2K-97-G1virtualkey52710000virtualkey527-AL3006-100K Mouser]
+ 1m of 18AWG wire (200mm red, 200m black, 150mm green) for the switch/plug/psu - Read also [[WiresAndConnectors]]
+ 10m of 26AWG (3.6m red, 3.2m green, 2.0m blue) for the sensors and fans
+ 1 kapton film heater - [http://openedge.cc/product/kapton-film-heater/ Open Edge]
+
+ 1 Minitronic board [http://reprapworld.com/?products_details&products_id=359&cPath=1591_1647]
+ 1 USB cable A to B [http://reprapworld.com/?products_details&products_id=59&cPath=1591_1647]
+ 1 12V power supply : [http://www.ebay.com/itm/121029223528 5A] (cold bed) or [http://www.ebay.com/itm/261295101016 10A] or [http://www.ebay.com/itm/221266614995] (for heated bed)
+
+or
+
+ 1 [[Azteeg_X1]] board - [http://www.panucatt.com/azteeg_X1_reprap_3d_printer_controller_p/ax13dp.htm] + 4 drivers
+ 1 usb to mini-usb cable - [http://www.indipc.fr/informatique,usb-2-0-type-mini-b,connectique,page,boutique,mod,boutique,gps,5104.fr.html]
+ 1 12V power supply : [http://www.ebay.com/itm/300739370622 10A]
+
+===Laser cut parts===
+<gallery perrow=4  widths=200px heights=150px>
+Foldarap2_underplate.jpg|underplate 3-4mm thick
+Foldarap_y-carriage_lasercut.jpg|y-carriage 3mm thick
+Foldarap_reprap-plate.jpg|reprap.org plate 160x20mm 2-4mm thick / Optionnal but make a nice reference to the wiki :)
+</gallery>
+
+See the [https://github.com/EmmanuelG/Foldarap/tree/master/hardware/2D%20drawings github repo] and [http://www.emakershop.com/browse/listing?l=204 eMakerShop], you can have them from [http://www.ponoko.com/showroom/Watsdesign Ponoko] or [http://store.thingibox.com/en/foldarap/95-foldarap_lasercut_pieces.html ThingiBOX] too
+
+The bed can also be made of acrylic in case of a non-heated bed.
+
+[[File:FoldaRap_bed-plate_1.1.jpg|400px]]
+
+===Printed parts (total : xx)===
+See also the [https://github.com/EmmanuelG/Foldarap/tree/master/hardware/stl github repo]
+
+===Other===
+==== Maintenance ====
+*0.3mm drill bit [http://www.ebay.com/sch/i.html?_trksid=m570.l3201&_nkw=0.3mm+drill+bit+tamiya&_sacat=0] (or 0.5mm, depending of the nozzle)
+
+==General tips==
+*Read the whole manual once or twice before starting, to get an overview of the build
+**Basically we have a main frame and several sub-assemblies, some can be done in parallel : gather your friends and establish a record for minimum building time ! '''(Actual best record : 4 hours)'''
+*Work on a cutting mat if you have one, it will protect your table plus they often show a millimetre grid that will be useful to check the bolts length (with some experience you will recognize them just by looking or holding one).
+*Place you mouse over a picture in a list if you wonder what part it is
+*In case of doubt, don't hesitate to have a look at the 3d model in Sketchup (before/during the build), even if about a next version of the machine it will show you the folded/unfolded state of the machine and you can play around with it :)
+
+ Ok let's start
+ It should take approximately 12 hours to put everything together.
+ From step 1 to 4 : 2-4 hours
+
+===Know the parts===
+Firstly, have a look at all the part and learn what everything is.
+
+<gallery perrow=4  widths=200px heights=150px>
+Foldarap2_foot-front-left.jpg|foot-front left
+Foldarap2_foot-front-right.jpg|foot-front right
+Foldarap2_foot-rear-left.jpg|foot-rear left
+Foldarap2_foot-rear-right.jpg|foot-rear right
+Foldarap2_hinge-outer-left.jpg|hinge-outer left
+Foldarap2_hinge-outer-right.jpg|hinge-outer right
+Foldarap2_hinge-inner-left.jpg|hinge-inner left
+Foldarap2_hinge-inner-right.jpg|hinge-Inner right
+Foldarap2_z-motor-bracket-left.jpg|z-motor-bracket left
+Foldarap2_z-motor-bracket-right.jpg|z-motor-bracket right
+Foldarap2_z-top-left.jpg|z-top left
+Foldarap2_z-top-right.jpg|z-top right
+FoldaRap_y-idler_603zz.jpg|y-idler
+Foldarap_y-carriage_lasercut.jpg|y-carriage
+Foldarap_belt-clamp.jpg|belt-clamp
+Foldarap_y-motor.jpg|y-motor
+Foldarap2_extruder-left_nema14.jpg|extruder left
+Foldarap2_Z-slider-left.jpg|z-slider left
+Foldarap2_Z-slider-right.jpg|z-slider right
+Foldarap2_extruder-right_nema14.jpg|extruder right
+Foldarap2_X-slider.jpg|x-slider
+FoldaRap2_X-slider_hotend-holder.jpg|hotend-holder
+FoldaRap2_X-slider_fan-holder.jpg|fan holder
+Foldarap_board-mount.jpg|board mounts
+FoldaRap-handle.jpg|handle
+FoldaRap_spool-holder.jpg|spool-holder
+Foldarap2_underplate.jpg|underplate
+Foldarap_reprap-plate.jpg|reprap.org plate
+</gallery>
+
+===How to insert a T-nut===
+[[File:T-nut_insertion.jpg]] Tightening torque : 2.5 Nm (+/- 5%)
+
+<videoflash>9CAiVmfO2mk|320|240</videoflash><br clear="all">
+
+==Base Frame==
+===Rear Base===
+[[File:Foldarap2_foot-rear-left.jpg|200px]] '''x1''' foot-rear-left
+[[File:Foldarap2_foot-rear-right.jpg|200px]] '''x1''' foot-rear-right
+[[File:20x20_200mm.jpg|200px]] '''x2''' 200mm profile
+[[File:M4x8_round-head.jpg|200px]] '''x4''' m4x8
+[[File:T-nut.jpg|200px]] '''x4''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+File:foldarap_frame_rear.jpg|exploded view
+File:rear-base-tips.jpg|tips : use the other extrusions to help you while adding the first two nuts
+File:Foldarap_frame_rear_assembled.jpg|assembled
+</gallery>
+
+<br clear="all">
+
+===Front Base===
+[[File:Foldarap2_foot-front-left.jpg|200px]] '''x1''' foot-front-left
+[[File:Foldarap2_foot-front-right.jpg|200px]] '''x1''' foot-front-right
+[[File:20x20_200mm.jpg|200px]] '''x1''' 200mm profile
+[[File:M4x8_round-head.jpg|200px]] '''x2''' m4x8
+[[File:T-nut.jpg|200px]] '''x2''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+File:Foldarap2_frame_front.jpg|exploded
+File:Foldarap_frame_front-tips.jpg|tips: keep it flush by pushing the extrusion in from the flat side of the foot
+File:Foldarap2_frame_front_assembled.jpg|assembled
+</gallery>
+
+<br clear="all">
+
+===Base Frame===
+[[File:Foldarap_frame_rear_assembled.jpg|200px]] '''x1''' rear assembly
+[[File:Foldarap2_frame_front_assembled.jpg|200px]] '''x1''' front assembly
+[[File:Foldarap2_hinge-inner-left.jpg|200px]] '''x1''' hinge-inner-left
+[[File:Foldarap2_hinge-inner-right.jpg|200px]] '''x1''' hinge-inner-right
+
+[[File:20x20_300mm.jpg|200px]] '''x4''' 300mm profile
+[[File:M4x8_round-head.jpg|200px]] '''x10''' m4x8
+[[File:T-nut.jpg|200px]] '''x10''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+File:FoldaRap2_hinge-inner_01.jpg|slide the hinge-inners on two 300mm extrusions, don't lock them yet
+File:FoldaRap2_base-frame_01.jpg
+File:FoldaRap2_base-frame_02.jpg
+File:FoldaRap2_base-frame_03.jpg
+File:FoldaRap2_base-frame_04.jpg
+</gallery>
+
+===Y-idler===
+[[File:FoldaRap_y-idler_603zz.jpg|200px]] y-idler
+[[File:M3x20.jpg|200px]] '''x1''' m3x20
+[[File:623zz.jpg|200px]] '''x2''' 603zz bearing
+[[File:M4x8_round-head.jpg|200px]] '''x2''' m4x8
+[[File:T-nut.jpg|200px]] '''x2''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+File:FoldaRap_y-idler_01.jpg
+File:FoldaRap_y-idler_02.jpg|tips : it's easier to add everything while holding the y-idler in vertical position
+File:FoldaRap_y-idler_03.jpg
+File:FoldaRap_y-idler_04.jpg
+File:FoldaRap_y-idler_05.jpg
+File:FoldaRap_y-idler_06.jpg
+File:FoldaRap_y-idler_07.jpg|then add it on the frame, don't fully tighten the T-nut, you will need to move it slightly later to center it
+File:FoldaRap2_base-frame_y-idler_01.jpg
+</gallery>
+
+===Y-motor===
+====Plug====
+[[File:Foldarap_y-motor.jpg|200px]] '''x1''' y-motor
+[[File:C14_CEI_male-plug.jpg|200px]] '''x1''' plug
+[[File:M3_nut.jpg|200px]] '''x2''' m3 nut
+[[File:M3x8.jpg|200px]] '''x2''' m3x8
+
+<gallery perrow=3  widths=400px heights=300px>
+File:FoldaRap_Y-motor_plug.jpg|add the male plug with 2 m3x8 and 2 m3 nut
+File:FoldaRap_Y-motor_plug_assembled.jpg
+</gallery>
+
+====Motor====
+[[File:M3x8.jpg|200px]] '''x2''' m3x8
+[[File:nema14.jpg|200px]] '''x1''' nema 14 stepper motor
+[[File:Pulley-T2.5_paopart.jpg|200px]] '''x1''' pulley
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_Y-motor_pulley_0.jpg|add the pulley on the motor shaft, and lock it with the grubscrew on the flat of the shaft
+FoldaRap2_Y-motor_pulley_1.jpg
+FoldaRap2_Y-motor_pulley_2.jpg|check that the flange is aligned along the plastic
+FoldaRap2_Y-motor_02.jpg|add the motor with 2 or 3 m3x8, the wires pointing downward
+</gallery>
+
+====Wiring====
+[[File:6,35mm-faston-ferule.jpg|200px]] '''x7''' ferules
+[[File:6432-heatshrink-sleeve.jpg|200px]] heat-shrink sleeve
+[[File:big-blue-power-switch_RS-5287858.jpg|200px]] '''x1''' switch
+[[File:M4x8_round-head.jpg|200px]] '''x3''' m4x8
+[[File:T-nut.jpg|200px]] '''x3''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap_Y-motor_06.jpg
+insulated-ferules.jpg|if you have insulated ferules, you can crimp them over plastic with a big pliers or push them out with a small hex key
+FoldaRap_Y-motor_green-plug-psu.jpg|cut some wires : 1 green wire 18WG one end with ferule, the other end just stripped (male plug Ground to power supply Ground)
+FoldaRap_Y-motor_crimping.jpg|crimp the ferules on the wires
+FoldaRap_Y-motor_solder.jpg|eventually add a drop of solder to make a perfect connection
+faston-ferule_insulated.jpg|don't forget to insulate the ferules with the heatshrink sleeve (or to put back the plastic case)
+FoldaRap_Y-motor_07.jpg|the green wire in place, now to the red/black ones !
+FoldaRap_1.1_Y-motor_red-black-plug-switch.jpg|1 red wire of 9cm, 1 black of 7cm 18AWG, both ends with ferule (male plug Live/Neutral to switch Live/Neutral)
+FoldaRap_1.1_Y-motor_black_plug-to-switch.jpg|
+FoldaRap_1.1_Y-motor_red_plug-to-switch.jpg|
+FoldaRap_1.1_Y-motor_red-black-switch-psu.jpg|1 red and 1 black wire 18AWG one end with ferule, the other end just stripped (blue-switch Live/Neutral to power supply Live/Neutral). You may need longer wires depending of the power supply and it's position on the underplate, it may be good to shorten them later, once the psu is in place.
+FoldaRap_1.1_Y-motor_red_switch-to-psu.jpg
+FoldaRap_1.1_Y-motor_black_switch-to-psu.jpg
+FoldaRap_y-motor_with-t-nut.jpg|add the t-nuts
+Foldarap_switch-in-left-foot.jpg|put the big blue switch in the rear-foot
+FoldaRap_Y-motor_08.jpg|now you can lock the Y-motor while pushing it against the same rear foot (the two small bumps helps to center the Y-motor)
+FoldaRap_Y-motor_09.jpg|pay attention to really lock the t-nut near the plug, as it is easy for now and later you will push against it when you plug the power cable in
+FoldaRap2_Y-motor_10.jpg|
+</gallery>
+
+A part of the wiring depend of the combination of electronic board and power supply, for other version : [[FoldaRap_power-supplies]]
+
+==Z-axis==
+=== Z-Left / Z-Right===
+[[File:Foldarap2_hinge-outer-left.jpg|200px]] '''x1''' hinge-outer-left
+[[File:Foldarap2_hinge-outer-right.jpg|200px]] '''x1''' hinge-outer-right
+[[File:Foldarap2_z-motor-bracket-left.jpg|200px]] '''x1''' z-motor-left
+[[File:Foldarap2_z-motor-bracket-right.jpg|200px]] '''x1''' z-motor-right
+
+[[File:20x20_300mm.jpg|200px]] '''x2''' 300mm profile
+[[File:M4x8_round-head.jpg|200px]] '''x4''' m4x8
+[[File:T-nut.jpg|200px]] '''x4''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+File:FoldaRap2_Z-axis_01.jpg
+File:FoldaRap2_Z-axis_02.jpg
+File:FoldaRap2_Z-axis_03.jpg
+File:FoldaRap2_Z-axis_04.jpg
+</gallery>
+
+=== Z-Motors ===
+[[File:Nema14.jpg|200px]] '''x2''' nema14
+[[File:M3x8.jpg|200px]] '''x4''' m3x8
+
+<gallery perrow=3  widths=400px heights=300px>
+File:FoldaRap2_Z-axis_06.jpg
+File:FoldaRap2_Z-axis_07.jpg
+File:FoldaRap2_Z-axis_08.jpg
+</gallery>
+
+=== Hinges ===
+[[File:FoldaRap2_base-frame_assembled.jpg|200px]]
+[[File:FoldaRap2_Z-axis_08.jpg|200px]]
+[[File:M3x20.jpg|200px]] '''x2''' m3x20
+[[File:M3_nut.jpg|200px]] '''x2''' m3 nut
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_Z-axis_10.jpg
+FoldaRap2_Z-axis_11.jpg
+FoldaRap2_Z-axis_12.jpg
+FoldaRap2_Z-axis_13.jpg
+</gallery>
+
+==Underplate==
+===Power Supply===
+Different kind of power supply have been used in FoldaRap builds, if you don't recognize yours look at this page : [[FoldaRap power-supplies]]
+
+Anyway, the principle is always 1) bolt the power supply on the plate, 2) then the plate on the base of the frame
+
+[[File:Flat-120w-psu.jpg|200px]] '''x1''' power supply
+[[File:M3x8.jpg|200px]] '''x2''' m3x8
+[[File:M3_nut.jpg|200px]] '''x2''' m3 nut
+
+[[File:Foldarap2_underplate.jpg|200px]] '''x1''' lasercut underplate
+[[File:M4x8_round-head.jpg|200px]] '''x3''' m4x8
+[[File:T-nut.jpg|200px]] '''x3''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_underplate_psu-120w-flat_01.jpg
+FoldaRap2_underplate_psu-120w-flat_02.jpg
+FoldaRap2_underplate_psu-120w-flat_03.jpg
+FoldaRap2_underplate_psu-120w-flat_04.jpg
+FoldaRap2_underplate_psu-120w-flat_05.jpg
+FoldaRap2_underplate_psu-120w-flat_06.jpg
+FoldaRap2_underplate_psu-120w-flat_07.jpg|Now you can push the hinge against the plate
+FoldaRap_frame_hinge-inner_locked.jpg
+Foldarap_120W-psu_03.jpg|you can wire the plug to the power supply now or at a later stage, if the psu is not labelled the model is usually Live / Neutral / Ground
+</gallery>
+
+===Z-axis position===
+[[File:M4x8_round-head.jpg|200px]] '''x4''' m4x8
+[[File:T-nut.jpg|200px]] '''x4''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap_frame_right-angle.jpg
+FoldaRap2_underplate_Z_02.jpg|if you remove the support (red zone) the folding/unfolding of the XZ gantry will be easier/quicker
+FoldaRap2_underplate_Z_03.jpg
+FoldaRap2_underplate_Z_04.jpg
+FoldaRap2_underplate_Z_05.jpg
+FoldaRap2_underplate_Z_06.jpg
+</gallery>
+
+==Z-sliders==
+[[File:Foldarap2_Z-slider-left.jpg|200px]] z-slider-left
+[[File:Foldarap2_Z-slider-right.jpg|200px]] z-slider-right
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_z-slider_prep_01.jpg
+FoldaRap2_z-slider_prep_02.jpg|if needed, clean the inner faces of the z-sliders, until it fit on the profile, and slide well without play
+FoldaRap2_z-slider_01.jpg|impregnate the inner faces with oil for better sliding
+FoldaRap2_z-slider_02.jpg
+FoldaRap2.5_z-endstop-bolt.JPG|it may be the occasion to add a m3x25 in the hole under the left slider, it will act later as a trigger for the Z endstop
+</gallery>
+
+==X-axis==
+===X-slider===
+[[File:Foldarap2_X-slider.jpg|200px]] x-slider
+[[File:Nema14.jpg|200px]] '''x1''' nema14 stepper motor
+[[File:Timing_pulley.jpg|200px]] '''x1''' pulley
+
+[[File:M3x30.jpg|200px]] '''x4''' M3x30 countersunk head
+[[File:623zz.jpg|200px]] '''x2''' 603zz bearing
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_x-slider_prep_01.jpg
+FoldaRap2_x-slider_prep_02.jpg|if needed, clean the inner faces of the x-slider
+FoldaRap2_x-slider_prep_03.jpg|until it fit on the profile, and slide well without play
+FoldaRap2_X-slider_01.jpg|
+FoldaRap2_X-slider_02.jpg|add the pulley on the motof shaft
+FoldaRap2_X-slider_03.jpg|use the x-slider to position it at the center of the belt path
+FoldaRap2_X-slider_04.jpg
+FoldaRap2_X-slider_05.jpg|check if the slider slide well on the profile, impregnate the inner faces with oil for better sliding
+FoldaRap2_X-slider_06.jpg|(if the bearing is too loose, you can add one or two washers
+</gallery>
+
+===Fan-holder===
+[[File:FoldaRap2_X-slider_fan-holder.jpg|200px]] fan-holder
+[[File:M3x30.jpg|200px]] '''x1''' m3x25
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_X-slider_fan-holder_01.jpg
+FoldaRap2_X-slider_fan-holder_02.jpg
+</gallery>
+
+===X-belt===
+[[File:20x20_200mm.jpg|200px]] '''x1''' 200mm profile
+[[File:T2.5belt.jpg|200px]] '''x1''' 250mm belt
+[[File:M4x8_round-head.jpg|200px]] '''x2''' m4x8
+[[File:T-nut.jpg|200px]] '''x2''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_X-belt_01.jpg
+FoldaRap2_X-belt_01bis.jpg
+FoldaRap2_X-belt_02.jpg
+FoldaRap2_X-belt_03.jpg
+FoldaRap2_X-belt_04.jpg
+FoldaRap2_X-belt_04_b1.jpg|in addition, before the t-nut, add the small "belt-end" that will offset the belt along the profile (avoiding the uneven tension between the middle and the sides)
+FoldaRap2_X-belt_05.jpg
+FoldaRap2_X-belt_04_b2.jpg
+FoldaRap2_X-belt_06.jpg
+FoldaRap2_X-belt_07.jpg|make sure to tighten well the belt when locking the second point
+FoldaRap2_X-belt_04_b3.jpg
+</gallery>
+
+===XZ-axis===
+[[File:M4x8_round-head.jpg|200px]] '''x2''' m4x8
+[[File:T-nut.jpg|200px]] '''x2''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_XZ-axis_01.jpg
+FoldaRap2_XZ-axis_02.jpg
+FoldaRap2_XZ-axis_03.jpg
+FoldaRap2_XZ-axis_00.jpg|check if the whole X-axis slide well along the vertical profiles
+</gallery>
+
+==Z-rods==
+[[File:M5_nut.jpg|200px]] '''x4'''  M5 nylon nut
+[[File:230-235mm_threaded-rod.jpg|200px]] '''x2''' M5 threaded rod 230mm
+[[File:Flexible-coupling.jpg|200px]] '''x2''' flexible coupling
+
+<videoflash>iZKFV5miQEk|320|240</videoflash><br clear="all">
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_z-rod_00.jpg
+FoldaRap2_z-rod_01.jpg
+FoldaRap2_z-rod_02.jpg
+FoldaRap2_z-rod_03.jpg
+FoldaRap2_z-rod_04.jpg|there should be no play between the nuts and the printed part, too much play will cause Z backlash, but the rod should turn easily, if the nuts are too tightened it constraint the movement of the rod (the open space allow the rod to eventually wobble without transferring it to the part, as you can see on this video [https://www.flickr.com/photos/watsdesign/14029256011/])
+FoldaRap_Z-rod_01.jpg
+FoldaRap_Z-rod_02.jpg
+FoldaRap_Z-rod_03.jpg
+FoldaRap2_z-rod_05.jpg
+FoldaRap_Z-rod_04.jpg
+</gallery>
+
+==Extruder(s)==
+[[File:Foldarap2_extruder-left_nema14.jpg|200px]] '''extruder-left''' [[File:Pneumatic-fitting_MA1203M5.jpg|200px]] '''x1''' pneumatic-fitting
+[[File:M3x16.jpg|200px]] '''x1''' m3x16
+[[File:623zz.jpg|200px]] '''x1''' 603zz bearing
+
+(and/or extruder-right [[File:Foldarap2_extruder-right_nema14.jpg|100px]])
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_extruder2_01.jpg|remove the support (in red)
+Pneumatic-fitting_MA1203M5_cleaning.jpg|if the entrance seems a little rough, you can make a small chamfer
+FoldaRap2_extruder2_02.jpg|screw the pneumatic fitting in the plastic with the 2mm hex key
+FoldaRap2_extruder2_03.jpg
+FoldaRap2_extruder2_04.jpg
+FoldaRap2_extruder2_05.jpg
+</gallery>
+
+
+[[File:nema14.jpg|200px]] '''x1''' nema14 stepper motor
+[[File:Maritime-models_drive-gear.jpg|200px]] '''x1''' knurled insert (juste one)
+[[File:M3x8.jpg|200px]] '''x2''' m3x10
+[[File:M3x20.jpg|200px]] '''x1''' m3x20
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_extruder2_06.jpg|add the drive-gear on the motor shaft (make a flat if there isn't one)
+FoldaRap2_extruder2_07.jpg
+FoldaRap2_extruder2_08.jpg
+FoldaRap2_extruder2_09.jpg
+FoldaRap2_extruder2_10.jpg
+</gallery>
+
+
+[[File:M3x35.jpg|200px]] '''x2''' M3x35
+[[File:Foldarap_extruder-spring_RS751483.jpg|200px]] '''x2''' spring
+[[File:M3_nut.jpg|200px]] '''x2''' M3 nut
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap_extruder2_mounted.jpg
+FoldaRap2_extruder2_11.jpg
+</gallery>
+
+==Top-frame (need update)==
+[[File:Foldarap2_z-top-left.jpg|200px]] '''x1'''
+[[File:Foldarap2_z-top-right.jpg|200px]] '''x1'''
+[[File:20x20_200mm.jpg|200px]] '''x1'''
+[[File:M4x8_round-head.jpg|200px]] '''x4'''
+[[File:T-nut.jpg|200px]] '''x4'''
+
+<gallery>
+</gallery>
+
+[[File:FoldaRap-handle.jpg|200px]] '''x1'''
+[[File:M4x8_round-head.jpg|200px]] '''x2'''
+[[File:T-nut.jpg|200px]] '''x2'''
+
+<gallery>
+</gallery>
+
+[[File:Reprap-org_plate_160mm.jpg|200px]] '''x1'''
+[[File:M4x8_round-head.jpg|200px]] '''x2'''
+[[File:T-nut.jpg|200px]] '''x2'''
+
+
+<gallery perrow=3  widths=400px heights=300px>
+Foldarap_Top_frame_assembly_1.JPG
+Foldarap_Top_frame_assembly_2.JPG
+Foldarap_Top_frame_assembly_3.JPG
+Foldarap_Top_frame_assembly_4.JPG
+Foldarap_Top_frame_assembly_5.JPG
+</gallery>
+
+==Great ! You are almost done !==
+
+[[File:FoldaRap2_almost-there.jpg|600px]]
+
+Have a pause, you need to be relaxed for the next step, or you can also just head to the end :)
+
+== Hotend ==
+
+=== Heater ===
+
+[[File:FoldaRap-hotend Heater-block.jpg|200px]] '''x1''' heater block
+[[File:FoldaRap-hotend nozzle.jpg|200px]] '''x1''' nozzle
+[[File:FoldaRap-hotend Barrel 00.jpg|200px]] '''x1''' barrel
+[[File:Thermistor 100k.jpg|200px]] '''x1''' thermistor
+
+<gallery perrow=3 widths= 400px heights= 300px>
+H1-barrel-heater-bloc-nozzle.JPG
+H2-heater-bloc-nozzle.JPG
+H3-heater-bloc-nozzle.JPG|screw the nozzle into the heater block until the nozzle meplat get aligned with the flat part of the heater block
+H4-heater-bloc-barrel.JPG
+H5-heater-bloc-barrel.JPG|screw the barrel into the heater block until it touches the nozzle  
+H6-thermistor.JPG|wrap the thermistor with a pice of Kapton...
+H7-heater-bloc-thermistor.JPG|... and place it into the heater block
+</gallery>
+
+=== Heatsink ===
+
+[[File:FoldaRap-hotend_Heatsink-v3.jpg|150px]] '''x1''' hotend heatsink (+ tube holder)
+[[File:Tubing.jpg|200px]] '''x1''' PTFE tube
+
+<gallery perrow=3 widths= 400px heights= 300px>
+H8-heatsink-tube-holder.JPG|pass the PTFE tube in the tube holder and pass it through the heatsink hotend
+H9-heatsink-tube-holder.JPG|screw the tube holder in the heatsink hotend
+</gallery>
+
+[[File:FoldaRap2 X-slider hotend-holder.jpg|200px]] '''x1''' hotend holder
+[[File:M3x8.jpg|200px]] '''x4''' m3x8
+
+<gallery perrow=3 widths= 400px heights= 300px>
+H10-heatsink-hotend-holder.JPG|orient the hotend heatsink so that the side with 5 holes is placed on the table (invisible)  
+H11-heatsink-hotend-holder.JPG|screw the m3x8 into the hotend heatsink (on the side with 4 holes) through the hotend holder
+H12-heatsink-heater-bloc.JPG|push the PTFE tube in the barrel as much as possible
+H13-heatsink-heater-bloc.JPG|screw the barrel in the hotend heatsink...
+H14-heatsink-heater-bloc.JPG|... until the thread is aligned with the bottom part of the hotend heatsink and the edges of both metal parts are parallel (the longer part of the heater block is oriented towards the front of the hotend) 
+H15-hotend-x-slider.JPG
+H16-hotend-x-slider.JPG|check the alignment of the heater block with the spout of the x-slider
+H17-hotend-x-slider.JPG
+H18-hotend-x-slider.JPG|the bottom part of the heater block must be aligned with the upper part of the spout holes
+H19-heatsink-barrel.JPG|if the alignment is ok then fix the barrel in the hotend heatsink with a grubscrew
+H20-tube-holder.JPG|tighten the tube holder on the PTFE tube with a spanner: tight enough so that the tube is hold... 
+H21-tube-holder-filament.JPG|... but not too much so that the filament can still pass through it 
+</gallery>
+
+=== Fan ===
+
+[[File:Fan404010.png|200px]] '''x1''' fan
+[[File:Fan-railings.png|200px]] '''x1''' fan railings
+[[File:M3x16.jpg|200px]] '''x4''' m3x16
+[[File:M3 washer.jpg|200px]] '''x4''' m3 washer
+
+<gallery perrow=3 widths= 400px heights= 300px>
+H22-hotend-fan-railings.JPG
+H23-hotend-fan-railings.JPG|pass the 4 screws through the fan railings and the fan (wires oriented downward)
+H24-hotend-fan-railings.JPG|add the 4 M3 washers... 
+H25-hotend-fan-railings.JPG|... and screw the elements in the hotend heatsink
+</gallery>
+
+=== Cartridge heater ===
+
+[[File:Cartridge-heater.jpg|200px]] '''x1''' cartridge heater
+
+<gallery perrow=3 widths= 400px heights= 300px>
+H26-cartridge-heater.JPG|keep 10cm of the cartridge heater wires (and save 70cm for the cable harness)
+H27-cartridge-heater.JPG|insert the cartrige heater in the heater block so that the wires run along the fan wires
+H28-cartridge-heater.JPG|fix the cartridge heater in the heater block with a grubscrew
+H29-cartridge-heater.JPG
+H30-cartridge-heater.JPG
+</gallery>
+
+=== Wires ===
+
+[[File:Ferule.JPG|200px]] '''x2''' 1mm ferrule
+[[File:6432-heatshrink-sleeve.jpg|200px]] '''x2''' heatshrink sleeve
+
+<gallery perrow=3 widths= 400px heights= 300px>
+H31-thermistor.JPG|strip one extremity of a black wire
+H32-thermistor.JPG|crimp firmly the wire on the thermistor extremity with a ferule
+H33-thermistor.JPG|add the heatshrink sleeve over the metal part and heat it with a lighter
+H34-thermistor.JPG
+H35-thermistor.JPG|cut the black wire the same length as the cartridge heater wires
+H36-thermistor.JPG|once again: strip one extremity of a black wire
+H37-thermistor.JPG|crimp firmly the wire on the thermistor extremity with a ferule
+H38-thermistor.JPG|add the heatshrink sleeve over the metal part... 
+H39-thermistor.JPG|... and heat it with a lighter
+H40-thermistor.JPG|bring the black wire together with the others...
+H41-hotend.JPG|... and cut it the same length as the others
+</gallery>
+
+[[File:Male-casing.jpg|200px]] '''x1''' male casing
+[[File:Female-ferrule.jpg|200px]] '''x6''' female ferrule
+
+<gallery perrow=3 widths= 400px heights= 300px>
+H42-hotend.JPG|strip the 6 extremities of the wires
+H43-hotend.JPG|crimp one female ferrule on each extremity...
+H44-hotend.JPG|... and insert them in the male casing just like on the picture - 1: fan (red wire on top)
+H45-hotend.JPG|2: thermistor (wires' position doesn't matter)
+H46-hotend.JPG|3: cartridge heater (wires' position doesn't matter)
+H47-hotend.JPG|your hotend is almost ready! you still need to heat the hotend and tighten the nozzle in the heater block as much as possible but you first have to do the wiring...
+</gallery>
+
+=== Cable harness ===
+
+[[File:2pin-wire connector.JPG|200px]] '''x2''' 2 pin-wire with connector
+[[File:cartridge-wires-70cm-1.jpg|200px]] '''x2''' cartridge wire (70cm)
+
+[[File:Female-casing.jpg|200px]] '''x1''' female casing
+[[File:Male-ferrule.jpg|200px]] '''x6''' male ferrule
+[[File:End-piece.jpg|200px]] '''x2''' end piece
+
+<gallery perrow=3 widths= 400px heights= 300px>
+2pin-wires-70cm-1.jpg|shorten both 2 pin-wires with connector to 70cm
+2pin-wires-70cm-3.jpg|strip the extremities
+cartridge-wires-70cm-1.jpg|take the 70cm cartridge wires that you've saved previously
+cartridge-wires-70cm-2.jpg|strip the extremities
+6-wires-male-ferrules.jpg|crimp firmly the male ferrules on the 6 wires
+6-wires-connector-1.jpg|place the cartridge wires on the left of the female casing...
+6-wires-connector-2.jpg|... and push the male ferrules until they get locked in the casing
+6-wires-connector-3.jpg|place both 2 pin-wires with connector so that the red wire is upward
+6-wires-connector-4.jpg
+wires-end-pieces-1.jpg|place both end-pieces at the extremities of the cartridge wires...
+wires-end-pieces-3.jpg|... and crimp firmly
+wires-end-pieces-2.jpg|your cable harness is ready to be connected
+</gallery>
+
+== Bed-Plate ==
+=== Heater ===
+[[File:Foldarap1.1_bed-plate.jpg|200px]] '''x1''' bed plate
+[[File:Foldarap2_kapton-heater.jpg|200px]] '''x1''' film-heater
+
+[[File:M3x30_countersunk-head.jpg|200px]] '''x3''' m3x30 countersunk
+[[File:M3_nut.jpg|200px]] '''x3''' m3 nut
+[[File:Bed_springs_RS751455.jpg]] '''x3''' springs
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_heated-bed_01.jpg|peel of the paper and stick the film heater on the plate
+FoldaRap2_heated-bed_02.jpg|add the 3 countersunk m3x30
+FoldaRap2_heated-bed_03.jpg|and lock them with m3 nut
+FoldaRap2_heated-bed_04.jpg
+</gallery>
+
+===Y-carriage===
+[[File:Foldarap_y-carriage_lasercut.jpg|200px]] '''x1''' y-carriage
+[[File:LM6UU.jpg|200px]] '''x3''' linear bearing
+[[File:Zipties.jpg]] '''x4''' zip-tie
+
+[[File:Foldarap_belt-clamp.jpg|200px]] '''x1''' belt-clamp
+[[File:T2.5belt.jpg|200px]] '''x1''' belt (600mm)
+[[File:M3x12.jpg|200px]] '''x2''' m3x10
+[[File:M3_nut.jpg|200px]]'''x2''' m3 nut
+[[File:M3_washer.jpg|200px]] '''x2''' m3 washer
+[[File:M3_nut_nylock.jpg|200px]]'''x3''' m3 nylock
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_lasercut-y-carriage_01.jpg|hold the linear bearing in place with zip-ties
+FoldaRap2_lasercut-y-carriage_02.jpg
+FoldaRap2_lasercut-y-carriage_03.jpg|clamp the belt in the middle of it's length
+FoldaRap2_lasercut-y-carriage_04.jpg|try to clamp it on the middle of the belt-clamp too
+FoldaRap2_lasercut-y-carriage_05.jpg|add the three m3 self locking nut (nylock) and tighten them a little (real leveling will be done just after)
+</gallery>
+
+=== Wires ===
+[[File:housing_flat_2pin.jpg|200px]] '''x1''' 2pin housing
+[[File:female-crimp-terminal.jpg|200px]] '''x2''' female crimp terminal
+
+<gallery perrow=3  widths=400px heights=300px>
+2wires_stripped.jpg
+2pin_2.54mm-case.jpg
+</gallery>
+
+== Electronic Board ==
+''Previous instructions for the [[FoldaRap_Y-motor_AzteegX1_240W|AzteegX1]] / [[FoldaRap_Melzi|Melzi]]''
+
+[[File:Minitronicsv1.jpg|200px]] '''x1'''
+[[File:Foldarap_board-mount.jpg|200px]] '''x1''' board-mount
+[[File:M3x8.jpg|200px]] '''x2''' m3x8
+[[File:M4x8_round-head.jpg|200px]] '''x2''' m4x8
+[[File:T-nut.jpg|200px]] '''x2''' t-nut
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap_Minitronics_01.jpg|each ''board-mount'' is mounted to the board with a m3x8 and will use a t-nut to be held on the frame
+FoldaRap_Minitronics_02.jpg
+FoldaRap_Minitronic1_03.jpg
+</gallery>
+
+== Wiring ==
+
+=== Setting the drivers current ===
+
+<gallery perrow=3 widths= 400px heights= 300px>
+Potentiometers_FoldaRap_1.jpg|before pluging the wires on the Minitronics you will have to adjust the potentiometers; at first potentiometers are oriented downward... 
+Potentiometers_FoldaRap_2.jpg|... turn them COUNTERCLOCKWISE and SLOWLY with a small screwdriver to orient them like on the picture. 
+</gallery>
+
+
+Now lets plug everything to the board !
+
+[[File:MinitronicsV1BasicSetup.jpg|600px]]
+
+Look at the '''[[Minitronics_10]]''' page, it is well documented and the wiring should be quite easy with the male/female connectors.
+
+=== Endstops ===
+#cut wires
+#solder wires
+#insulate
+#crimp
+#casing
+#in place
+#wiring
+
+<gallery perrow=3  widths=400px heights=300px>
+Microswitch_NC.jpg|a switch wired this way is usually "normally closed", we will use this option
+Microswitch_NO.jpg|a switch wired this way is usually "normally open"
+FoldaRap2_endstop_05.jpg|the firmware in the github repository is programmed for NC switches, but you can always change this value if needed
+FoldaRap2_endstop_06.jpg
+FoldaRap2_endstop_07.jpg
+</gallery>
+
+==== X ====
+[[File:Micro-switch_with-lever.jpg|200px]] '''x1'''
+
+glued on the side
+
+[[File:FoldaRap2_x-endstop_00.jpg|400px]]
+
+==== Y ====
+[[File:Micro-switch_with-lever.jpg|200px]] '''x1'''
+[[File:Zipties.jpg|200px]] '''x1''' zip-tie
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap_Y-endstop.jpg|Y-endstop
+FoldaRap2_y-endstop_00.jpg
+</gallery>
+==== Z ====
+[[File:Micro-switch_with-lever.jpg|200px]] '''x1'''
+[[File:M4x8_round-head.jpg|200px]] '''x1''' m4x8
+[[File:T-nut.jpg|200px]] '''x1''' t-nut
+[[File:Zipties.jpg|200px]] '''x1''' zip-tie (or 2 m2x10 bolt)
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_z-endstop_00.jpg|Z-endstop
+FoldaRap1.2_07_minitronics_endstops.jpg|endstops use the S and - pins of the connectors
+</gallery>
+
+=== Motors ===
+* Y-motor
+* Z-motors
+* X-motor
+* Extruder-motor
+
+=== Hotend(s) ===
+* thermistor (blue 75cm)
+* heater (red 75cm)
+* fan : on a 12v pin (must be always on)
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap2_wiring_hotend.JPG
+</gallery>
+
+=== Fans ===
+* printed-part cooling fan: if the hotend's fan is alway on, this one is controlled by the electronic board via the "cooling fan" screw terminal (turned on by sending Mcode "M106 Sxxx" (xxx being between 0 and 255), turned off by "M107" but Slic3r automate this)
+* Cooling the [[Minitronics_10]]'s  PCB is mandatory according to RichRap in [http://reprapmagazine.com/issues/2/index.html RepRap Magazine 2]:
+<blockquote>The PCB is used as a heatsink and must be cooled from the underside with a 40mm fan or bigger, this is important to do with such a compact board.</blockquote>
+
+[[File:FoldaRap_minitronics_fans-wiring.png|300px]]
+
+=== Bed-Plate ===
+Finish by this one, as it is moving, the wires need to be above all the other wires.
+
+* thermistor
+* heater element (the two thicker wires)
+
+<gallery perrow=3  widths=400px heights=300px>
+FoldaRap_bed_wiring_00.jpg|tip : you can hold the bed in the front profile while wiring the cables
+FoldaRap_Minitronics_wiring_09.jpg|Voilà ! (from left to right, it's always -/+ | -/+ | -/+ | -/+
+FoldaRap_Minitronic1_wired_2.jpg|It may be a little messy at first but once finished everything is tidy and protected in the base of the machine :)
+FoldaRap_Minitronic1_wired_3.jpg|another example
+</gallery>
+
+==Tidying==
+*spiral wrapping band : for the wires that came out of the base.
+
+(image)
+
+==Y-axis==
+[[File:Smooth-rod-300mm.jpg|200px]] '''x2'''
+[[File:Micro-switch_with-lever.jpg|200px]] '''x1''' (with 32cm green wires for y-endstop)
+[[File:Zipties.jpg]] '''x6'''
+
+<gallery perrow=3  widths=400px heights=300px>
+File:FoldaRap_Y-axis_01.jpg|Slide the smooth rods through one side
+File:FoldaRap_Y-axis_02.jpg|then through the Y-carriage
+File:FoldaRap_Y-axis_03.jpg|and finish on the other side
+File:FoldaRap_Y-axis_04.jpg|The Y-motor was centered by the rear-foot-right, to align the Y-idler too check that the carriage run smoothly. By moving it will tend to center the Y-idler (or look that it seems at an equal distance from each front-foot. Once satisfied you can lock the Y-idler in place.
+File:FoldaRap_Y-axis_05.jpg|Make a loop at each end of the belt with zip-ties (pay attention to the orientation of the zip-ties)
+File:FoldaRap_Y-axis_06.jpg|pass it through the y-idler
+File:FoldaRap_Y-axis_07.jpg|and y-motor
+File:FoldaRap_Y-axis_08.jpg
+File:FoldaRap_Y-axis_09.jpg
+File:FoldaRap_Y-axis_10.jpg|why the orientation is important
+File:foldarap_y-belt-tensioning.jpg|Tighten the belt by closing the loops with zip-ties, then trim everything (video of belt tensioning [http://www.youtube.com/watch?v=M-l_d7NKfRg])
+File:FoldaRap_Y-endstop.jpg|fix the Y-endstop on the smooth-rod with a zip-tie or glue it on the front-foot side
+File:FoldaRap_Y-axis_11.jpg
+</gallery>
+
+==Tape (5-10 min)==
+*Kapton (polyimide) or ''blue tape'' (= outside masking tape, uv resistant usually with acrylic adhesive, PLA stick well to acrylic)
+
+<videoflash>MdCMMt7siy4|640|480</videoflash><br clear="all">
+
+==Making the bed parallel and zeroing==
+The Z-zero is made when making the bed parallel to the nozzle.
+#Start by roughly makin it parallel
+#then move the nozzle to the lowest point
+#and adjust the 3 screws to move it regarding that height (by turning them until the homing move stop lowering the bed)
+#repeat on each corners so the zero is exactly when the nozzle stop touching the bed (true for the four corners+center)
+
+*I like to start with the Y direction with the two bolts, then with the remaining one
+
+<videoflash>35Xv_R8U_hU|320|240</videoflash>
+Here is a video to show what I mean by "the homing move stop lowering the bed"<br clear="all">
+
+<videoflash>rjIMmzltyLQ|320|240</videoflash>
+"Bad" (the bolts need to be tightened)<br clear="all">
+
+*Once the plan is set from left to right you can check front/end
+
+<gallery perrow=3  widths=400px heights=300px>
+File:FoldaRap_Z-leveling_03.jpg
+File:FoldaRap_Z-leveling_04.jpg
+</gallery>
+
+*after that it's supposed to be parallel but may need few more tweaks that will be revealed by observing the first layer of a print
+
+<gallery perrow=3  widths=400px heights=300px>
+[[File:FoldaRap_Z-leveling_05.jpg
+[[File:FoldaRap_Z-leveling_06.jpg
+</gallery>
+
+==Software side==
+*Skeinforge : you will only have to add a little offset (''altitude''), to have the desired height for the first layer, usually the same as your layer height.
+*Slic3r : leave ''z-offset'' at 0, it will add one layer height automatically (you still may have to adjust it slightly to fine tune the Z-zero, depending on where your endstop have been glued).
+
+Another advantage of that : by moving to the center of the bed from the zero height, the nozzle is also wiped by the side of the bed from any purged plastic ;-)
+
+==Go go go first print !!!==
+[[File:FoldaRap007_first-print.jpg|thumb|right|400px]]
+
+This article will probably help you along your first print :)
+
+http://www.sarfata.org/3d-printing/2013/04/First-Steps-In-3D-Printing-With-Foldarap/
+
+Also have a look at the [[FoldaRap_User_Manual|User Manual]]

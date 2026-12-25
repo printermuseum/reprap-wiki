@@ -1,0 +1,205 @@
+<noinclude>{{pp-semi|small=yes}}</noinclude>
+<div align="center">
+{{Help pages header}}
+<!--COMMENT MARKUP. Displays:Edit mode only.-->
+{|align="center" style="width:100%; border:2px #a3b1bf solid; background:#f5faff; text-align:left;"
+|colspan="3" align="center" style="background:#cee0f2; text-align:center;" |{{shortcut|RR:CHEAT}}
+<h2 style="margin:.5em; margin-top:.1em; margin-bottom:.1em; border-bottom:0; font-weight:bold;">Cheatsheet - By Courtesy of [https://secure.wikimedia.org/wikipedia/en/wiki/Wikipedia:Cheatsheet Wikipedia].</h2> 
+|-<!--WORKS ANYWHERE IN THE TEXT-->
+| colspan="3" style="background:#E6F2FF; padding: 0.2em; font-size: 0.9em; text-align:center;" | '''Works anywhere in the text'''
+|-<!--COLUMN HEADINGS-->
+| width="30%" style="background:#E6F2FF; padding:0.3em; font-size: 0.9em; text-align:center;"|Description
+| style="background:#E6F2FF; padding:0.3em; font-size: 0.9em; text-align:center;"|You type
+| width="30%" style="background:#E6F2FF; padding:0.3em; font-size: 0.9em; text-align:center;"|You get
+|-<!--1ST ROW 1ST COLUMN-->
+|Italic text{{Anchor|Italic text}}
+|<!--2ND COLUMN-->
+<tt><nowiki>''italic''</nowiki></tt>
+|<!--3RD COLUMN-->
+''italic''
+|-<!--HORIZONTAL LINE-->
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-<!--2ND ROW 1ST COLUMN-->
+|Bold text{{Anchor|Bold text}}
+|
+<tt><nowiki>'''bold'''</nowiki></tt>
+|
+'''bold'''
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|Bold and italic text{{Anchor|bold and italic}}
+|
+<tt><nowiki>'''''bold & italic'''''</nowiki></tt>
+|
+'''''bold & italic'''''
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+||[[RepRap:Linking|Link to another RepRap page]]{{Anchor|Internal link}}
+|
+<tt><nowiki>[[Name of page]]</nowiki></tt><br />
+<tt><nowiki>[[Name of page|Text to display]]</nowiki></tt>
+|
+[[Name of page]]<br />
+[[Name of page|Text to display]]
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|[[RepRap:Picture tutorial|Add an image]]{{Anchor|Thumbnail image}}
+|
+<tt><nowiki>[[</nowiki>File:Wiki.png|thumb|alt=[[RepRap:Alternative text for images|Alt&nbsp;text]]|Caption<nowiki>]]</nowiki></tt>
+|
+[[File:Wiki.png|thumb|alt=Alt text|Caption]]
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|Add a page to a [[RepRap:FAQ/Categories|category]]{{Anchor|Add a page to a category}}
+|<tt><nowiki>[[Category:Category name]]</nowiki></tt>
+|Categories should be placed at the end of pages. The category name will display in a bar at the bottom when the page is previewed or saved.
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|Signature{{Anchor|Signature}}
+<div style="padding: 0.7em .5em; font-size:0.9em;">''Sign your contributions when posting to a [[RepRap:Tutorial (Talk pages)|Talk Page]].''</div>
+<div style="padding: 0em .5em; font-size:0.9em;">''Do not sign when contributing to an article.''</div>
+|
+<tt><nowiki>~~~~</nowiki></tt>
+|
+[[Special:Mypage|Username]] ([[Special:Mytalk|talk]]) {{CURRENTTIME}}, {{CURRENTDAY}} {{CURRENTMONTHNAME}} {{CURRENTYEAR}} (UTC)
+
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|Use a template {{anchor|Use a template}}
+|
+<tt><nowiki>{{Example}}</nowiki></tt>
+|
+{{example}}
+
+|-<!--WORKS ONLY AT THE BEGINNING OF LINES-->
+| colspan="3" style="background:#E6F2FF; padding: 0.2em; font-size: 0.9em; text-align:center;" | '''Works only at the beginning of lines'''
+|-<!--COLUMN HEADINGS-->
+| width="30%" style="background:#E6F2FF; padding:0.3em; font-size: 0.9em; text-align:center;"|Description
+| style="background:#E6F2FF; padding:0.3em; font-size: 0.9em; text-align:center;"|You type
+| width="30%" style="background:#E6F2FF; padding:0.3em; font-size: 0.9em; text-align:center;"|You get
+|-
+|[[RepRap:Redirect|Redirect to another page]]{{Anchor|Redirect to another page}}
+<div style="padding: 0.7em .5em; font-size:0.9em;">''Redirects must be placed at the start of the first line.''</div>
+|
+<tt><nowiki>#REDIRECT [[Target page]]</nowiki></tt>
+|
+[[Image:Redirect arrow without text.svg|30px|link=]] [[Target page]]
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|[[RepRap:Redirect|Redirect to a section of another page]]
+<div style="padding: 0.7em .5em; font-size:0.9em;">''Redirects must be placed at the start of the first line.''</div>
+|
+<tt><nowiki>#REDIRECT [[Target page#anchorName]]</nowiki></tt>
+|
+[[Image:Redirect arrow without text.svg|30px|link=]] [[Target page#anchorName]]
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|[[Help:Section|Section headings]]{{Anchor|Section headings}}<br />
+<div style="padding: 0.7em .5em; font-size:0.9em;">''A Table of Contents will automatically be generated when four headings are added to an article.''</div>
+<div style="padding: 0em .5em; font-size:0.9em;">''Do not use =Level 1=; it is reserved for page titles.''</div>
+|
+<tt><nowiki>== Level 2 ==</nowiki></tt><br />
+<tt><nowiki>=== Level 3 ===</nowiki></tt><br />
+<tt><nowiki>==== Level 4 ====</nowiki></tt><br />
+<tt><nowiki>===== Level 5 =====</nowiki></tt><br />
+<tt><nowiki>====== Level 6 ======</nowiki></tt>
+|
+
+==Level 2==
+===Level 3===
+====Level 4====
+===== Level 5 =====
+====== Level 6 ======
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|[[Help:List|Bulleted list]]{{Anchor|Bulleted list}}
+|
+<tt>* One</tt><br />
+<tt>* Two</tt><br />
+<tt>** Two point one</tt><br />
+<tt>* Three</tt>
+|
+* One
+* Two
+** Two point one
+* Three
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|[[Help:List|Numbered list]]{{Anchor|Numbered list}}
+|
+<tt># One</tt><br />
+<tt># Two</tt><br />
+<tt>## Two point one</tt><br />
+<tt># Three</tt>
+|
+# One
+# Two
+## Two point one
+# Three
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|Indenting text{{Anchor|Indenting text}}
+<div style="padding: 0.7em .5em; font-size:0.9em;">''This is used when replying on a [[RepRap:Tutorial (Talk pages)|talk page]], to make it easier to follow conversations.''</div>
+|
+<tt><nowiki>no indent (normal)</nowiki></tt><br />
+<tt><nowiki>:first indent</nowiki></tt><br />
+<tt><nowiki>::second indent</nowiki></tt><br />
+<tt><nowiki>:::third indent</nowiki></tt>
+|
+no indent (normal)<br />
+:first indent
+::second indent
+:::third indent
+|-<!--OTHER-->
+| colspan="3" style="background:#E6F2FF; padding: 0.2em; font-size: 0.9em; text-align:center;" | '''Adding references'''
+|-
+| colspan="3" style="text-align:center;"|
+[[Help:Citations quick reference|Cheatsheet for citing a website or publication]]<br />
+[[RepRap:Referencing for beginners|Referencing for beginners]]
+|-
+|colspan="3" style="border-top:1px solid #cee0f2;"|
+|-
+|Insert a reference into a page so it will be automatically formatted
+|
+<tt><nowiki>Hello,<ref>Encyclopædia Britannica</ref> World.<ref>http://www.w3.org/</ref></nowiki></tt>
+<br/><br/>
+<tt><nowiki>
+References:
+
+<references/>
+
+</nowiki></tt>
+|
+Hello,<ref>Encyclopædia Britannica</ref> World.<ref>http://www.w3.org/</ref>
+
+References:
+
+<references/>
+|}
+</div>
+<noinclude>
+
+==See also==
+<!--Please keep this uncluttered. If you wish to add a link, discuss it on the talk page first.-->
+[[File:Welcome2WP_English_Flap_081810.pdf|thumb|Wiki markup quick reference (PDF download)]]
+[[Image:MediaWikiRefCard.png|thumb|right|300px]]
+* For a full list of editing commands, see [[Help:Wiki markup|Wiki markup]]
+* To experiment with editing, use the [[RepRap:Sandbox|sandbox]]
+* For a guide to editing, see [[RepRap:How to edit a page|How to edit a page]]
+* For a PDF, printable cheatsheet, see [[m:WMDOC/Cheatsheet]]
+* For a pre-formatted collapsible cheatsheet with the most commonly used templates, see [[Template:Quicktemplates]]
+* For more quick introductions, see [[:Category:RepRap quick introductions]]
+__NOTOC__ __NOEDITSECTION__
+
+[[Category:Wiki editing]]

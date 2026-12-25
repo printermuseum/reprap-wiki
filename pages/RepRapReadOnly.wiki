@@ -1,0 +1,10 @@
+<accesscontrol>RepRapDevelopers,,anon(ro),,</accesscontrol> If you wish to submit patches, changes, bugfixes, or new work, please create a new page in our [[ Experimental Lab ]] or contact a developer.
+
+
+You can only edit this file if your name is in Usergroup:RepRapDevelopers.
+Everyone should be able to read this, however.
+
+To make other pages read-only (so that only RepRapDevelopers can edit it), add the following line to the top of the page:<p>
+
+<nowiki>
+<accesscontrol>RepRapDevelopers,,anon(ro),,</accesscontrol> If you wish to submit patches, changes, bugfixes, or new work, please create a new page in our [[ Experimental Lab ]] or contact a developer.</nowiki><noinclude>[[Category:Wiki editing]]</noinclude>

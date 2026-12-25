@@ -1,0 +1,115 @@
+{{Development
+|name = KosselHybrid
+|status = experimental
+|image = Kossel.jpg
+|description = Delta robot 3D printer with extrusion frame.
+|license = [[GPL]]
+|author = lkcl
+|reprap = Rostock
+|categories = {{tag|Kossel}}
+|cadModel = [https://github.com/jcrocholl/kossel GitHub]
+|url = 
+}}
+
+== Introduction ==
+
+The KosselHybrid is a planned larger GPL-compliant variant of the [[Kossel]] that uses parts available for the [[Rostock MAX]], Kossel Pro and other kits to give a much larger print base.  
+
+== Design Goals ==
+
+* Zero backlash.
+* Magnetic connecting rods
+* Triple fans on the print head
+* Type: Delta printer
+* Speed: 320 mm/s in all 3 directions.
+* Resolution: 100 steps/mm in all 3 directions.
+* Repeatability: better than 0.03 mm (30 micron)
+* Build volume: cylindrical, 255mm diameter, 240mm height.
+* Footprint: triangle, 450 mm width (360mm OpenBeam + printed corners).
+* Frame height: 600 mm.
+* Print surface: heated round glass, doesn't move.
+* Mass of end effector with hotend: less than 50 grams.
+* Simplicity: fewer than 200 parts.
+* Hardware cost: less than $700 USD.
+* Fully automatic print surface level calibration (autoleveling).
+
+== Bill of Materials ==
+
+=== Printed parts ===
+
+Most parts identical to [[Kossel]]
+
+
+=== Frame ===
+
+TBD
+
+* 3x 600mm vertical [https://www.kickstarter.com/projects/ttstam/openbeam-an-open-source-miniature-construction-sys OpenBeam]  from [http://www.builda3dprinter.eu/shop/parts/openbeam-kit-kossel/ builda3dprinter.eu] or [http://shop.chartup.com/index.php?cPath=1_149 OpenBeam.de] or Misumi HFS3-1515
+* 9x 360mm horizontal [https://www.kickstarter.com/projects/ttstam/openbeam-an-open-source-miniature-construction-sys OpenBeam] from [http://www.makerbeam.eu/epages/63128753.sf/en_GB/?ObjectPath=/Shops/63128753/Products/OB1515-0360B-P09 makerbeam], [http://shop.chartup.com/index.php?cPath=1_149 OpenBeam.de] or Misumi HFS3-1515
+* 1x [http://seemecnc.com/products/onyx-round-pcb-heated-bed Onyx 310mm heated bed] - designed for the Rostock MAX
+* 1x [http://www.3dsupplyworld.com/boroscillicate-glass-build-plate-300mm/ 300mm round borosilicate glass plate] - designed for the Rostock MAX
+
+=== Fasteners ===
+
+TBD
+
+=== Linear motion ===
+
+Identical to [[Kossel]]
+
+=== Diagonal push rods ===
+
+TBD
+
+* 12x [http://www.amazon.com/dp/B000BOLVJY Traxxas 5347 rod ends] [http://www.reprap.cn/traxxas-5347-1-package-free-shipping-p-95.html Traxxas 5347 $14.99]
+* 12x [http://www.amazon.com/dp/B00A795LNU M4x20mm set screws]
+* 6x 180mm Carbon tube ID=4mm
+
+
+=== Bowden ===
+
+Identical to [[Kossel]]
+
+
+=== Endstops ===
+
+Identical to [[Kossel]]
+
+=== Automatic bed leveling probe ===
+
+Identical to [[Kossel]]
+
+
+=== Electronics ===
+
+Identical to [[Kossel]]
+
+=== Tools ===
+
+This is not a comprehensive list, but should give you an idea of what tools may be required. Review all build manuals/videos to ensure you have all necessary tools.
+
+* 1x metric caliper
+* 1x M4 Tap Drill bit
+* 1x M5 Tap Drill bit
+* 1x 1.5 mm allen wrench
+* 1x slow-set epoxy
+
+== Assembly instructions ==
+
+TBD
+
+== Links ==
+
+Reearch purposes:
+
+* [https://groups.google.com/forum/#!topic/kossel-clear/ARwwt0UQZCg kossel clear triple-fan arrangement]
+* [http://www.thingiverse.com/thing:408100 magnetic rod end]
+* [http://www.kosselplus.com/ kosselplus - A-Frame stiffening, magnetic rods and more]
+* [http://www.thingiverse.com/thing:299263 more magnetic rod parts]
+* [http://www.thingiverse.com/thing:155828 magnetic carriage part for kossel 1.5]
+* [http://www.bbman.com/catalog/product/16-2P06M6CA5 GT2 16 tooth pulley] - reduced diameter gives slightly higher resolution.
+* [http://www.ultibots.com/magball-arms-balls-288mm/#reviews 288mm magnetic arms upgrade]
+* [http://reprap.me/extruder/mk8.html MK8 Drive Gear]
+* 42BYGHM809 NEMA-17 stepper motor with 400 steps/revolution and 0.48Nm torque (note warnings about these motors though: [http://forums.reprap.org/read.php?151,136760].  also note warning that normal drivers (RAMPS-14) tend not to be good enough [http://www.diyelectronics.co.za/store/index.php?main_page=product_info&products_id=47].  KosselPlus uses DRV8825 driver boards.
+* [https://www.pololu.com/product/2133 DRV8825 driver boards]
+* Bowden extruder design [http://www.thingiverse.com/thing:245677]

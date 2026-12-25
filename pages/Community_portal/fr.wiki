@@ -1,0 +1,87 @@
+{{Languages|Community portal}}
+
+{{RepRapWiki Meta Header}}
+
+<div style="border-bottom:1px solid #DDD; border-right:1px solid #DDD; margin-right:-1px;">
+<div style="border:1px solid #AAA; background-color:#FFFFFF; padding-left:6px;">
+<div style="float:right; background-color:#F7F7F7; padding:10px; padding-right:20px; border-left:1px solid #CCC; border-bottom:1px solid #DDD; border-right:1px solid #DDD; border-top:1px solid #FAFAFA; margin-left:50px;">
+<div style="font-size:90%; text-align:center;">'''Contents'''</div>
+<div style="text-align:left;">
+[[#Découvrir le projet|1 Découvrir le projet]]<br />
+[[#Apporter son aide|2 Apporter son aide]]<br />
+[[#Blogs et liens externes|3 Blogs et liens externes]]
+</div></div>
+<h1 style="margin-top:.1em; padding-left:5px; text-align:left; margin-bottom:.2em; border-bottom:0; font-weight:bold;">
+Portail communautaire
+</h1>
+<div style="font-size:120%; margin-bottom:10px; text-align:left; padding-right:5%; line-height:150%; color:#222; padding-left:5px;">Bienvenue sur le '''Portail Communautaire'''. C'est l'endroit idéal pour découvrir ce qui se passe dans le projet RepRap. Être en contact avec d'autres RepRappers, découvrir quelles tâches doivent être faites et partager des nouvelles sur les événements récents ou des activités qui se déroulent actuellement dans l'univers de RepRap.
+</div><div style="clear:both;"></div></div></div>
+__NOTOC__
+
+==Découvrir le projet==
+===Canal Internet relay chat===
+Internet relay chat ou plus simplement IRC est un bon moyen de prendre contact avec les reprappers à travers le monde. Si vous avez besoin d'aide ou un renseignement concernant le projet Reprap, posez simplement votre question, le channel IRC [irc://chat.freenode.net/#reprap-fr #RepRap] sur freenode possède une grande communauté active qui se chargera d'apporter réponse à vos questions. 
+
+Si vous n'êtes pas familier avec IRC, vous pouvez simplement vous connecter sur le channel [irc://chat.freenode.net/#reprap-fr #RepRap] directement à partir de votre naviguateur internet.http://webchat.freenode.net/?channels=reprap-fr pour rejoindre le channel.
+
+* '''Lien:''' [irc://chat.freenode.net/#reprap-fr RepRap IRC]
+*[[IRC|Plus de détails]]
+
+===Forum communautaire===
+Le [http://forums.reprap.org/ Forum communautaire de RepRap] regorge d'information concernant les reprappers à travers le monde. N'hésitez pas à aller y faire un tour, et peut-être rencontrer des gens, qui peuvent vous apporter une aide, proche de chez vous. 
+
+
+* '''Lien:''' [http://forums.reprap.org/ RepRap Forums]
+
+===Groupes d'Utilisateurs Locaux et Hackerspaces===
+Parce qu'il n'est pas toujours facile de démarrer seul, d'avoir tout les outils nécessaires ainsi que l'espace pour, il existe des lieux mis en place par des groupes actif de personne en vue de vous faciliter la tâche avec un local, des outils et une aide mis à votre disposition.
+
+Voir :
+[http://forums.reprap.org/index.php?19 RepRap User Group (RUG) forums]
+[http://forums.reprap.org/index.php?19 RUG forum] 
+[http://hackerspaces.org/wiki/List_of_Hacker_Spaces hackerspace]
+
+Il y a aussi [[:Category:RUG|RUG wiki pages]] disponibles pour certains des sujets, même si beaucoup d'entre elles sont incomplètes.
+
+==Apporter son aide==
+===Développement===
+Le projet '''RepRap''' est axé sur la participation collective, ainsi '''participer''' peut être aussi simple que de construire une nouvelle extension, la décrire, la publier et l'afficher dans [[:Category:Development/fr]].
+
+Les sources logicielles et matérielles officielles sont stockées sur [http://sourceforge.net/projects/reprap/develop/ RepRap Sourceforge SVN]. Si vous souhaitez fournir un correctif ou rapporter un bogue sur le projet RepRap utilisez [http://sourceforge.net/tracker/?group_id=159590 Sourceforge's issue tracker], vous pouvez éventuellement contacter [[User:AdrianBowyer|Adrian]] directement si vous êtes intéressés à avoir accès au processus de validation, bien que généralement le '''tracker''' est une voie beaucoup plus rapide pour que votre correctif soit accessible.
+
+===Documentation===
+La documentation ne peut être complétée dans chaque langue et peut contenir certaines fautes. N'hésitez pas à ajouter votre propre contribution.
+
+Le MédiaWiki est ouvert à l'édition, si vous rencontrez certains problèmes ou n'êtes pas sur de la démarche à suivre pour modifier une page, vous pouvez vous référer à cette page [[RepRap_help/fr]]
+
+Pour plus d'information concernant la documentation et les tâches à effectuer, voir là [[Wiki Administration]].
+
+===Donations===
+Les donations sont fortement appréciées et contribuent à l'évolution du projet Reprap
+* [http://sourceforge.net/donate/index.php?group_id=159590 RepRap Donation Page]
+* [http://www.cafepress.ca/reprap RepRap CafePress Shop] pour tout ce qui concerne les goodies (tasse, t-shirt, tapis de souris, ...)
+
+<span id="Guidelines">
+
+== Blogs et liens externes ==
+
+=== RepRapper Blogs ===
+* [http://pipes.yahoo.com/davidbuzz/reprap_aggregation_pipe Reprap Aggregation Pipe ( aka Blog of Blogs )] <- endroit idéal pour trouver toutes les publications concernant RepRap
+* [http://blog.reprap.org/ Core Team Blog ] - Officiel blog des membres '''Core Team''' de RepRap
+* [http://builders.reprap.org/ Builders Blog ] - Blog secondaire de la communauté RepRap
+* [[Builders/Links_and_Blogs|Links and Blogs]] -  Une liste de liens vers différents sites et blogs qui traitent directement avec RepRap, ou sont intéressant aux RepRappers.
+
+=== Contributeurs ===
+* Bien qu'il y ait [[Admin]], nous essayons de ne pas mettre des personnes spécifiques sur un trône. Cela signifie que toute personne qui contribue à ce Wiki ou à un de ces projets est un contributeur. Vous pouvez regarder leur contribution là : [[Special: ActiveUsers]].
+
+=== Autres Ressources ===
+
+* [[MediaMain| Couverture de Presse sur RepRap]]
+* [http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=117099291054388532447.0004409098b1c5b712553  RepRap World Map]
+* [[RelatedSites | Related sites]]
+* [[Builders/Links and Blogs]]
+* [[DeveloperBookshelf | Developer Bookshelf]] - Ensemble de publication recevant l'information sur l'avancement des phases de développement des projets. Actuellement c'est une collection de divers articles du blogue des principaux développeurs de RepRap.
+* [[http://reprap.development-tracker.info RepRap Development Tracker]] - Un site Web externe visant à établir une liste des développements d'imprimante 3D à travers un éventail de sites Web, tels que github, Thingiverse, et ce Wiki.
+
+
+[[Category:Community/fr| ]]

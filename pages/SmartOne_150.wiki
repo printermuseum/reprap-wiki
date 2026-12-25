@@ -1,0 +1,110 @@
+{{Languages|SmartOne 150}}
+{{SmartOne 150}}
+
+{{Development
+<!--Header-->
+|name = SmartOne 150
+|status = experimental
+<!--Image-->
+|image = SmartOne150.jpg
+<!--General-->
+|description = Based on Prime Line rollers.
+|license = [[Wikipedia:Creative_Commons_license|CC-BY-NC-SA]]
+|author = twelvepro.com
+|reprap = 
+|categories = {{tag|SmartOne150}}
+|cadModel = http://github.com/Twelvepro/SmartOne150
+|url = http://twelvepro.com
+}}
+
+==Introduction==
+
+
+
+==Overview==
+Printer size: 340mm x 340mm x 380mm (13"x13"x15").
+Printing Envelop: 150mm x 150mm x 180mm (6"x6"x7").
+Material: PLA 1.75mm (optional heatbed)
+Nozzle: 0.35mm
+
+===Design Goals===
+* High accuracy linear motion.
+* Low cost of build.
+* All printable components have purchasable off-the-shelf counterparts
+* Easy to source components.
+* High speed print.
+* Quiet Operations. 
+
+===Cost===
+
+We plan to sell complete kit for ???
+
+===Component Sourcing===
+Aluminum Extrusion:
+Misumi 
+
+*HFS3-1515-330 - 4
+*HFS3-1515-300 - 12
+
+Rollers:
+
+HomeDepot or Lowes
+
+*Prime Line Nylon Oval Edge Rollers (M-6151 - pack of 4).
+
+We will stock all parts to help others here:
+
+*[http://twelvepro.com/index.php?route=product/category&path=69 Twelvepro Co]
+
+===X-axis===
+[[File:X_Axis_1.jpg]]
+
+
+[[File:X_Axis_2.jpg]]
+
+===Y-axis===
+
+[[File:Y_Axis_1.jpg]]
+
+[[File:Y_Axis_2.jpg]]
+
+[[File:Y_Axis_3.jpg]]
+
+===Z-axis===
+
+
+
+===Printable Components===
+
+
+[[File:printedparts_so150.jpg|Printable components.]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+A number of SmartOne 150 components was 3D printed to reduce build costs.
+
+==Electronics==
+[[File:ramps.jpg|thumb|We mounted electronics on left front corner.]]
+Almost all RepRap electronics such can be used to control the SmartOne. Electronics confirmed to be working include [[RUMBA]], [[Printrboard]], [[Generation 7 Electronics|GEN7]], [[Arduino Mega Pololu Shield|RAMPS]], and [[Rambo]].
+
+RAMPs mounting plate included in plastic parts.
+
+'''Power Supply:'''
+
+For power supply we use modified X Box 360 power supply as it shows bellow:
+
+[[File:SO150_Power_Supply_1.jpg]]
+
+[[File:SO150_Power_Supply_2.jpg]]
+
+[[File:SO150_Power_Supply_3.jpg]]

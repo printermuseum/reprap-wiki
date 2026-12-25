@@ -1,0 +1,30 @@
+{{MOST}}
+
+{{Development
+|name = MOST RepRap
+|status = working
+|image = MOST_HSPrusa_complete_1.jpg‎
+|description = the MOST RepRap is a derivative of the [[Prusa Mendel]].
+|license = [[GPL]]
+|author = [http://www.mse.mtu.edu/~pearce/Index.html  Michigan Tech Open Sustainability Technology research group], primarily Jerry Anzalone 
+|reprap = Mendel
+|categories = [[Category:Prusa Mendel]]
+|url = [http://www.appropedia.org/MOST_RepRap_parallel_build_overview Appropedia - Build Instructions/BOM/CAD/etc]
+}}
+
+
+The MOST RepRap was developed by the [http://www.appropedia.org/Category:MOST Michigan Tech Open Sustainability Technology research group]
+==Main alterations from standard Prusa==
+* A [http://www.thingiverse.com/thing:35596 lightweight carbon fiber rod y-carriage] that has the capacity to increase y-travel to 250mm and increase print speed 
+* 3mm Bowden extruder using a Lulzbot pre-built J-head
+* [http://www.thingiverse.com/thing:24799 Z-motor coupling]
+* Minimal x-carriage for J-head hot end.
+* There are other minor mods like redesigning the end stop holders using non-standard x-axis ends and the handy little [http://www.thingiverse.com/thing:31482 belt terminators] for providing tension and activating limit switches.
+* Cost was minimized by using the [http://reprap.org/wiki/Melzi Melzi board], minimizing the lengths of structural steel components and replacing fasteners with printed components as much as possible.
+* Color coded with easy build instructions
+
+== BOM, Build instructions, STL files, etc. ==
+* [http://www.appropedia.org/MOST_RepRap_parallel_build_overview Tandem Build] - If you want to build a MOST RepRap with a friend ~ 1 working day
+* [http://www.appropedia.org/MOST_RepRap_build Solo] - How to build a MOST RepRap on your own - inexperienced can do it in under 24 hours
+
+[[image:MOST_HSPrusa_complete_1.jpg|center||frame|MOST RepRap‎]]

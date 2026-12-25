@@ -1,0 +1,70 @@
+{{Languages|Meikian Live}}
+
+{{Warning|El desarrollo de Meikian [https://groups.google.com/d/msg/meikian/jDcVL0ow3-4/hR9RMqSLAQAJ ha sido abandonado]. Esta página sirve únicamente como referencia histórica.}}
+{{Development
+|name = Meikian Live
+|version = 1.1
+|status = abandoned
+|image = Meikian Live - Logo.png
+|description = Debian para makers
+|license =  [[GPL]] (véase [http://docs.meikian.eu/en/develop/licenses.html licencias])
+|author = CtemesCW
+|reprap = Proyecto Clone Wars
+|categories = {{tag|Software/es}}
+|url = [https://web.archive.org/web/20160315190545/http://meikian.eu/index-es.html Meikian Live]
+}}
+
+'''Meikian Live''' (antes llamada ''CWLive'') es una distribución ''«live»'' de GNU/Linux centrada inicialmente en la comunidad del [[Proyecto Clone Wars]], pero dirigida a todos los usuarios y desarrolladores [[RepRap]]. Basada en [http://debian.org/ Debian GNU/Linux], incluye la mayoría de {{tag|software/es}}, {{tag|firmware/es}}, enlaces útiles y demás material relacionado que se suele emplear en el día a día como ''«maker»''.
+
+== Aplicaciones ==
+
+* Impresión 3D 
+** [[Cura]]
+** [[OctoPrint]]
+** [[Pronterface]]
+** [[RepSnapper]]
+** [[Skeinforge]]
+** [[Slic3r]]
+* Escaneado 3D
+** [[Horus]]
+* CNC
+** [[CNCGcodeController|CNC Gcode Controller]]
+** [[PCB_Milling#FlatCAM|FlatCAM]]
+** [https://github.com/winder/Universal-G-Code-Sender Universal G-Code Sender]
+* Desarrollo
+** [http://arduino.cc/en/Main/Software Arduino IDE]
+** [https://wiki.gnome.org/Apps/Gitg/ gitg]
+** [https://processing.org/ Processing]
+* Educación
+** [http://s4a.cat/ S4A]
+** [http://scratch.mit.edu/ Scratch]
+** [http://www.visualino.net/ Visualino]
+* Electrónica
+** [http://fritzing.org/ Fritzing]
+** [http://geda-project.org/ gEDA]
+** [[KiCad]]
+* Gráficos 2D
+** [http://gimp.org/ GIMP]
+** [http://inkscape.org/ Inskcape]
+** [http://librecad.org/ LibreCAD]
+* Gráficos 3D
+** [http://blender.org/ Blender]
+** [[FreeCAD]]
+** [http://meshlab.sourceforge.net/ Meshlab]
+** [[OpenSCAD]]
+** [http://dkobozev.github.io/tatlin/ Tatlin]
+** [http://wings3d.com/ Wings3D]
+
+== Galería ==
+
+<gallery widths=300px heights=225px perrow=3>
+File:Meikian Live - Applications.png|Aplicaciones
+File:Meikian Live - Desktop.png|Escritorio
+File:Meikian Live - Boot Menu.png|Menú de arranque
+</gallery>
+
+== Enlaces externos ==
+
+* [http://meikian.eu/index-es.html Sitio web] <sup>(enlace roto: consulta [https://web.archive.org/web/20160315190545/http://meikian.eu/index-es.html])</sup>
+* [http://docs.meikian.eu/es/latest/ Documentación] <sup>(enlace roto: consulta [https://meikian-live.readthedocs.io/es/latest/])</sup>
+* [https://github.com/ctemescw/meikian-dev Desarrollo]

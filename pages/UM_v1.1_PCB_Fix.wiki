@@ -1,0 +1,25 @@
+{{UltimakerPCB}}
+
+The batch of version 1.1 PCB had a small mistake. It creates a situation where indication LEDs for the MOSFET's will be 'always on', instead of when you turn the MOSFET output on. Luckily it's easy to correct it. Here's how:
+
+[[File:UM_PCB_v1.1-correction1.jpg]]
+
+These peninsula's should become real islands. Cross the three copper tracks that lead to them.
+
+[[File:UM_PCB_v1.1-correction2.jpg]]
+
+Here you'll need to do the same.
+
+[[File:UM_PCB_v1.1-correction3.jpg]]
+
+Here you'll need to do the same.
+
+[[File:UM_PCB_v1.1-correction4.jpg]]
+
+Above it the end result of isolating this part of the PCB.
+
+When connecting the LED, instead of clipping the end of the lead, connect it to the one of the terminals as seen in the picture below. When done, the LED will only light up when you turn on one of the MOSFET's.
+
+[[File:Malepinheadconectionsbottom.jpg]]
+
+[[Category:Ultimaker electronics]]

@@ -1,0 +1,64 @@
+revision D is current and supports not only golem printer.
+
+THE GOLEM WAY
+
+I was newer happy with reprap style hotend mount. In my solution hotend is firmly mounted to the cart and greatly separated from accelerated mass forces of extruder. Thin engine mount arms are supposed to bend in worst case scenario.
+
+I chose 8mm diameter pipe as an interface between hotend and cart. X cart is just a sheath of aluminum laser or hack saw cut to the shape. next stage will be bended with press fit F type glide bearings. The 8mm link is fixed with a single screw. You can remove extruder without touching the hot end and vice versa. The key part is alulink which is a simple "pipe with a brim" + mounting holes. Pictures come from golemC and B(different X cart, but same idea). Works fine from mid 2012. You can adapt this to any plastic cart just by making a simple aluminum (2mm i reckon) mounting adapter. It will also stiffen the cart and act as a heat sink ofcourse.
+
+
+[[File:GolemCalulink.JPG|400px]] [[File:GolemCmini_yegahD_s.JPG|400px]] 
+
+''Alulink on golemC Xcart ; same with yegahD exstruder mounted''
+
+[[File:GolemD100W.JPG|400px]]  [[File:GolemB_bowden_retrofit.jpeg|400px]]
+
+''100W+ hotend ; ca. 6A@12V TIG tube style old hotend''
+
+[[File:Golemlink.jpg|400px]]
+
+link "pretends" to be 16mm j-head for back compatibility. A simple central screw in back and front is also an option
+
+
+some more bugs fixed: [[File:YegahD_relJ_01.scad]] 
+
+some bugs fixed :) [[File:YegahD_rel_beta_i.scad]] 
+
+[[File:YegahD_gm.JPG|300px]] [[File:YegahD_gm_b.JPG|300px]] [[File:YegahD.png|300px]] [[File:YegahD_double.png|300px]]
+
+- one block print
+
+- lightweight - 3x 6x13x5 bearings (or smaller, customizable parametric model)
+
+- designed for double mount
+
+- milled bolt with groved idler provide ultra strong (10kg plus @ 1.75mm ABS) grip with little filament deformation
+
+WARNING! still testing, feel free to join or wait a week or two for stable version
+
+[[File:YegahD_rel_beta.scad]] [[Media:YegahD_rel_beta.stl.tar.gz]] [[Media:YegahDidlerNgears.tar.gz]]
+
+[[File:Idler.png|300px]]
+
+you can print the idler but turned out of PA6 or POM should "last forever"
+
+[[File:Yegah_bolt_golemstooth.png|300px]]
+
+yegah bolt (milled bolt) how to and simulator [[Media:Yegah_bolt_simulator_relA.scad]]
+
+reference:
+
+[[File:Cw_yegahDbolt.png|300px]]  [[File:Ccw_yegahDbolt.png|300px]] 
+
+clockwise and counter clockwise bolt visual reference
+
+
+[[File:Yegah_AK_02.jpg|400px]]  [[File:Yegah_AK_01_.jpg|400px]]
+
+''yegahD extruder - 10mm diameter hotend mount version - print,assembly and photo by Andreas Känner - http://www.plastikdrucker.de''
+
+
+see also derivative: http://www.thingiverse.com/thing:38874
+
+[[Category:Extruders]]
+[[Category:GolemD]]

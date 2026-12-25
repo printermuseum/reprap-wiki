@@ -1,0 +1,165 @@
+
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+
+<noinclude>
+|-
+|Name: 
+</noinclude>
+<!-- PRINTER'S Name -->
+|Delta
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|Red/Wood
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|Bowden
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+|Unknown
+</onlyinclude>
+|}
+|}
+
+
+This page is for information about the PSU Unit Delta, which is currently being built. This unit will follow the design of the [[Rostock]]. All of the printable parts are printed in PLA and assembled. 
+This printer is being constructed by Nathan Myer, Zach Cameron and Ben Gorenc. 
+
+=Log=
+{|class="wikitable" border="1" style="border-collapse:collapse;
+!Date
+!Modification / Problem
+|-
+
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+|align="center" |3/11/14 
+|The first mini Rostock parts were printed. 
+|-
+|align="center" |3/25/14 
+|The Rostock mini project was changed to a full sized Rostock. It will actually be about 12 inches higher than a standard Rostock. 
+|-
+|align="center" |4/30/14 
+|Printer is nearing complete assembly, on May 1st, 2014, printer motors will be run for the first time
+|-
+|align="center" |5/1/14 
+|Thermocouple not properly wired and firmware not moving one of the three motors.  Trouble with homing the motors and general movement of the motors.
+|}
+
+=Important Information=
+
+{| class="wikitable" style="text-align: center;"
+!colspan=8 |Operating Specifications
+
+|-
+!Name
+!Status
+!Design
+!Electronics
+!Firmware
+!Extruder
+!Temperature
+!Comments
+|-
+|[http://reprap.org/wiki/RUG/Pennsylvania/State_College/Printers/PSU_Unit_Delta Delta]
+|style="background-color: red;"|Under Construction
+|[[Rostock]]
+|[http://reprap.org/wiki/RAMPS Ramps]
+|[http://reprap.org/wiki/Marlin Marlin]
+| style="text-align: left;"|
+|}
+
+=Builders=
+{|
+|-
+! Build Team
+|-
+|[[User:Npm5073 | Nate Myer]]
+|-
+|[[User:Zac5060 | Zach Cameron]]
+|-
+|[[User:Bdg5110 | Ben Gorenc]]
+|}
+
+=Firmware=
+
+Use the standard Marlin Firmware [https://github.com/jcrocholl/Marlin , found here]. You will need to replace the configuration.h and configuration_adv.h with the two files found [https://github.com/jcrocholl/Marlin/tree/deltabot/Marlin/example_configurations/delta here]. 
+
+You will need to modify the delta section of the firmware based on the geometry of your printer. Below is an example of the configuration for a rostock mini. 
+
+Rod Length:
+
+// Center-to-center distance of the holes in the diagonal push rods.
+#define DELTA_DIAGONAL_ROD 197.0 // mm
+
+// Horizontal offset from middle of printer to smooth rod center.
+#define DELTA_SMOOTH_ROD_OFFSET 142 // mm
+
+// Horizontal offset of the universal joints on the end effector.
+#define DELTA_EFFECTOR_OFFSET 35.0 // mm
+
+// Horizontal offset of the universal joints on the carriages.
+#define DELTA_CARRIAGE_OFFSET 25.0 // mm
+
+Home position:
+
+#define MANUAL_HOME_POSITIONS  // MANUAL_*_HOME_POS below will be used
+// For deltabots this means top and center of the cartesian print volume.
+#define MANUAL_X_HOME_POS 0
+#define MANUAL_Y_HOME_POS 0
+#define MANUAL_Z_HOME_POS 149 // For delta: Distance between nozzle and print surface after homing.
+
+Pins: 
+
+Because a delta will be using only max end stops you will need be sure that the max pins in the pins.h file are turned on.
+
+=Stability=
+
+At the beginning of construction there was a large amount of wobble in the frame of the printer.  Due to this issue the build team improvised by adding 2x4s to the square side of the base to add weight, strength, and stability.  Pictures of this can be seen below in the build images.
+
+=Troubleshooting=
+
+Problems homing - Make sure your motors and endstops are plugged into the corresponding positions on the RAMPS board. 
+
+Problems extruding - make sure the tube of the bowden extruder is as short as possible to reduct friction
+
+Problems tightening belts - due to the long length of the belt system it is difficult to keep the entire belt tight
+
+Problems mounting extrusion motor - due to the fact that it is a bowden extruder, and that the printer is so tall, we are having issues finding a mounting location to avoid kinking the insulation
+
+=Pictures=
+<gallery>
+File:IMG_1757.JPG|Image for Scale
+
+File:PSURostock8.jpg|Nate and Zach at work
+
+File:PSURostock4.jpeg|Idler End
+
+File:PSURostock5.jpg|Motor End
+
+File:PSURostock6.jpg|Vertical Carriage back
+
+File:PSURostock7.jpg|Vertical Carriage front
+
+File:PSURostock3.JPG|Electronics Mounted
+
+File:PSURostock2.jpg|Board Wiring
+
+File:PSURostock1.jpg|Early view
+</gallery>
+
+
+
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

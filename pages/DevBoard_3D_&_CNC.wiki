@@ -1,0 +1,46 @@
+{| width=100% style="background: #F5FAFF;"
+|- style="background: #7AA3CC; text-align: center; font-size: large;" 
+| colspan="2" | '''ELECTRONICS INFO'''
+|- style="background: #B8DBFF;"
+|'''Details''' || '''Description'''
+|- 
+| width=40% |
+'''Name''' : [http://www.dimocore.com/open-3d-printer-project/ DevBoard 3D & CNC Board]<br/>
+'''Creator''' : Do Hyoung Kim / [http://www.dimocore.com DimoCore Corporation]<br/>
+'''Status''' : start at apr 2014
+|| Korea Only Open Source Project 
+( Only Korean Lanaguage Support )
+|- style="background: #B8DBFF;"
+| colspan="2" | '''Features'''
+|-
+| colspan="2" |
+* 32-bit Altera NiOS2 * Custom IP Core
+* stepping motor ( support encoder )
+* extruder speed control & up to 15 nozzle support
+* high speed pwm & fast recovery temperature
+* digital thermocouple & thermo-diode support
+* auto bed level detection & G Code Converting supoort
+* auto tool change & auto posion convering
+* g-code to video converter ( for DLP 3D Printer ) 
+* SD card support
+* USB Host/Target support 
+* Ethernet & Ethercat support
+|- style="background: #B8DBFF;"
+| colspan="2" | '''Compatible Firmware'''
+|-
+| colspan="2" |
+Release Ver 0.1 : 
+[https://github.com/DiMO/DevBoard_3D_and_CNC FPGA, SOPC, Source Code etc..]
+|- style="background: #B8DBFF;"
+|colspan="2" | '''Where to Get Parts and/or Full Assemblies'''
+|-
+| colspan="2" |
+* None
+|- style="background: #B8DBFF;"
+| colspan="2" | '''Documentation/Schematics & Misc. Notes'''
+|-
+| colspan="2" |
+* None
+|}
+[[Category:Development]]
+[[Category:Electronics development]]

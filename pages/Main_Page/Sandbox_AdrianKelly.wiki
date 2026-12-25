@@ -1,0 +1,80 @@
+Here's my ideas for the Main Page. --[[User:AdrianKelly|AdrianKelly]]
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; padding: 0.5em; color:#06088A; font-weight: bold; font-size: 225%;">Welcome to [[file:RepRapLogo-translucent.png|x40px]]</h1>
+<div id="mainPage.intro.text" style="padding:0px 20px 20px 0px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top; padding:0px 20px 0px;">
+<b>RepRap</b> is a [[wikipedia:Free_software|free (as in speech)]] [[wikipedia:3D printing|desktop 3d printer]] capable of printing plastic objects. Since a large part of the RepRap is made of this same plastic the RepRap can be considered a [[wikipedia:Self-replicating machine|self-replicating machine]] - one that anyone can build given time and materials.
+
+'''RepRap is a community project''', which means you are welcome to edit most pages on this site, or better yet, create new projects of your own. Our [[Community portal]] and [[Development|New Development]] pages have more information on how to get involved.
+
+Use the links below to explore the site contents. You'll find some content [[Translations|translated into other languages]], but the primary documentation language is English.
+
+
+<center valign: bottom; style="font-weight:bold;">[[About]]   |   [[The RepRap Object Library|RepRapable Objects]]   |   [[Community portal|Community]]   |   [[RepRap help|Help and support]]</center>
+
+</td>
+<td valign="top">
+<videoflash type="vimeo">5202148</videoflash>
+</td>
+</tr>
+</table>
+</div>
+</div>
+<br/>
+
+=Build a RepRap=
+If you are new to RepRap, you should probably start with a [[Prusa|Prusa Mendel]].
+
+<br>
+{{Notice2|'''Legacy: Darwin'''|
+<center>[[File:All_3_axes_fdmd_sml.jpg|x120px]]</center>
+
+The Original RepRap.
+* [[Darwin|Overview]]
+<br><br><br><br>
+|align=left|height=260px; padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''Legacy: Sells Mendel'''|
+<center>[[File:mendel.jpg|x120px]]</center>
+
+The Completely Redesigned RepRap
+* [[Mendel|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Mendel}}|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''Prusa Mendel'''|
+<center>[[File:assembled-prusa-mendel.jpg|x120px]]</center>
+
+A Simplified Mendel
+* [[Prusa|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Prusa}}|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+{{Notice2|'''Huxley'''|
+<center>[[File:huxley.jpg|x120px]]</center>
+
+A Miniature Mendel
+* [[Huxley|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Huxley}}|align=left|height=260px;padding-top:10px|width=20%; display: inline-block; margin-left: 1.7%;}}
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]]News Feed</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://blog.reprap.org/rss.xml
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+For the full history see [http://blog.reprap.org/ Core Team Blog].
+
+See also the [http://pipes.yahoo.com/davidbuzz/reprap_aggregation_pipe Rep Rap Blog Aggregator] and the [http://www.google.com/reader/bundle/user/04483651751598287761/bundle/RepRap%20RepStrap%20Aggregate%20Feed Google Reader RepRap Feed].
+</div>
+</div>
+
+[[Category:Community]]

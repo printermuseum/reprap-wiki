@@ -1,0 +1,105 @@
+{{Development
+|image = pololu_stripboard_mounted.jpg
+|status = experimental
+|description = Pololu Extruder Stripboard
+|license = GPL
+|author = tbuser
+|reprap = Mendel
+|cadModel = 
+|categories = {{tag|Electronics development}}, {{tag|Pololu electronics}}
+}}
+
+== Introduction ==
+
+The idea is to make a dead simple stripboard mounted [[Pololu stepper driver board]] and connect it to the existing RepRap electronics in order to bypass the noisy inefficient 2 H-bridge hack on the extruder controller (at least until an all [[Pololu Electronics]] PCB design matures).
+
+== Parts ==
+
+{| border="1" cellpadding="10" cellspacing="0"
+|+ align="bottom" style="color:#e76700;"|
+|-
+|'''Quantity'''
+|'''Price'''
+|'''Description'''
+|-
+|1
+|$1.00
+|[http://www.futurlec.com/Connectors/TERM6A.shtml 12 Way 6A PVC Terminal Block] (only need 4 way, so cut 4 off)
+|-
+|1
+|$0.07
+|[http://www.futurlec.com/Connectors/POLHDR2.shtml 2 Pin .100" Straight Male Polarized Headers]
+|-
+|3
+|$0.30
+|[http://www.futurlec.com/Connectors/POLHDR4.shtml 4 Pin .100" Straight Male Polarized Headers]
+|-
+|3
+|$0.51
+|[http://www.futurlec.com/Connectors/POLHDCON4.shtml 4 Pin .100" Polarized Header Connector]
+|-
+|2
+|$1.20
+|[http://www.futurlec.com/cgi-bin/search/qty_price.cgi?part_no=PLHDPIN Crimp Pin for Header Connectors] (need 14)
+|-
+|2
+|$0.32
+|[http://www.futurlec.com/Connectors/FHEADS8.shtml 8 Pin .100" Straight Female Headers]
+|-
+|1
+|$0.15
+|[http://www.futurlec.com/Connectors/POLHDCON2.shtml 2 Pin .100" Polarized Header Connector]
+|-
+|1
+|$0.95
+|[http://www.futurlec.com/ProtoBoards.shtml#STPBRD2 Stripboard - Small] (cut in half)
+|-
+|1
+|$0.08
+|[http://www.futurlec.com/Capacitors/C100U25E.shtml 100uF 25V Radial Electrolytic Capacitor]
+|-
+|1
+|$0.10
+|[http://www.futurlec.com/cgi-bin/search/searchold.cgi?Q=R100R14W&E=1&X=0 100ohm 1/4W 5% Carbon Film Resistor]
+|-
+|1
+|$12.95
+|[[Pololu stepper driver board]]
+|-
+|1
+|$0.70
+|[http://www.newark.com/fischer-elektronik/ick-smd-a-8-sa/heat-sink/dp/34M6428 Heat Sink]
+|-
+|
+|'''$18.33'''
+|'''Total'''
+|}
+
+== Assembly ==
+
+=== Split 12v Power ===
+
+[[File:pololu_stripboard_power.jpg|320px]]
+
+12v needs to split.  Half goes to extruder controller for the heater, etc.  The other half goes to the new Pololu board.  Do the split just like you do for the power plug on your Mendel.
+
+=== Solder Stripboard Mount ===
+
+[[File:pololu_stripboard_diagram.jpg|320px]]
+
+C1 is a 100uF, make sure - connects to GND and + to the Pololu.  R1 is a 100ohm resistor.
+
+[[File:pololu_stripboard_front.jpg|320px]]
+[[File:pololu_stripboard_back.jpg|320px]]
+
+On the bottom right in the picture a 4 pin header is used, but only 2 pins are needed there for the 12v and GND
+
+=== Wiring ===
+
+[[File:pololu_stripboard_mounted.jpg|320px]]
+
+4 pins on top right corner of motherboard.  5v, GND, SDA (to STEP), and SCL (to DIR) on Pololu board.  12v and GND from cholocate block split above.  Make sure you cross over the SCL and SDA wires to the DIR and STEP pins on the stripboard since the Pololu board's 4 pins are in a different order.
+
+=== Firmware Changes ===
+
+In motherboard firmware's configuration.h change E0_STEPS_PER_MM to 32 for 1/16 microstepping.

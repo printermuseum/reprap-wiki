@@ -1,0 +1,196 @@
+{{Development:Stub}}
+{{Development
+|description = T-Slot reprap using leadscrews instead of belts
+|image = ScrewRap_overview.jpg
+|status = Experimental
+|author = samp20
+|reprap = Dual-Struder Fabricator
+|categories = {{tag|T-Slot}}, {{tag|Cartesian-XZ-head}}
+|cadModel = [http://github.com/samp20/ScrewRap ScrewRap on GitHub]
+|url = [http://forums.reprap.org/read.php?177,248020 Forum discussion]
+}}
+
+== Design Goals ==
+The following list summarise what the ScrewRap hopes to achieve:
+*Minimal tools. I want assembly to be as easy as possible. The tools I'm thinking of are Allen (hex) keys, screwdrivers and maybe a drill. This list may increase as time goes on, but not by much.
+*Cheap. Even though I'm using leadscrews, I still want the rest of the printer to be as cheap as possible.
+*Accurate. To achieve this the design requires a sturdy frame and precise linear motion components.
+*Easy to source. I want to avoid custom made parts as much as possible, and use standard parts such as T-Slot, Stepper motors, Bearings etc. Where specialised components are required they will be 3D printed. The leadscrews may be slightly more difficult in sourcing than the rest.
+
+== Specification ==
+*Printed Parts: 37 (needs a re-count)
+*Non-Printed Parts: >88
+*Material Cost: ?
+*Cost: ?
+*Printing Size: 250mm x 260mm x 280mm
+*Resolution : XY = 6.25μm with 20mm pitch leadscrew; Z = 0.625μm with 2mm pitch leadscrew (1/16th microstepping assumed)
+*Accuracy : <0.1mm / 300mm. Limited by the leadscrew
+*Speed: at least 200mm/s
+
+== Parts list ==
+
+=== Printed parts (Needs updating)===
+All STL files can be found on the ScrewRap [http://github.com/samp20/ScrewRap GitHub Repository].
+{| class="wikitable"
+!Part
+!Description
+!Quantity
+|-
+|Top left support
+|
+|1
+|-
+|Top right support
+|
+|1
+|-
+|Z motor mount
+|
+|2
+|-
+|Bearing holder
+|Holder for the Pillow bearings (or "skate" bearings) on all the axis motors
+|4
+|-
+|Gantry brace
+|
+|2
+|-
+|Z clamp
+|Clamp for the bottom of the Z smooth rod. Also includes opposite gantry brace
+|2
+|-
+|Foot
+|
+|4
+|-
+|Frame Brace
+|Corner braces for the lower frame
+|4
+|-
+|Y clamp
+|Clamp for the Y smooth rods
+|4
+|-
+|Y motor mount
+|
+|1
+|-
+|Y bearing block
+|Holder for the Y axis pillow bearing.
+|1
+|-
+|Y bearing holder
+|Holder for the Y axis linear bearings
+|3
+|-
+|Y leadscrew nut holder
+|
+|1
+|-
+|X end motor
+|
+|1
+|-
+|X end idler
+|
+|1
+|-
+|Z linear bearing clamp
+|
+|2
+|-
+|Quickfit extruder
+|The [http://www.thingiverse.com/thing:19590 Quickfit Extruder] by RichRap
+|1
+|-
+|Quickfit part A
+|The half of the quickfit mount with the leadscrew nut mount
+|1
+|-
+|Quickfit part B
+|The other half of the quickfit mount
+|1
+|}
+
+=== Non-printed parts ===
+TODO: Complete this table
+{| class="wikitable"
+!Part
+!Quantity
+!Description
+!Possible suppliers (Feel free to add to this list)
+|-
+|440mm 20x20 aluminium extrusion
+|2
+|rowspan="3"|20x20mm aluminium extrusion with a 6mm slot
+|rowspan="3"|[https://www.store.matara.com/ Matara UK Ltd]
+|-
+|430mm 20x20 aluminium extrusion
+|2
+|-
+|390mm 20x20 aluminium extrusion
+|3
+|-
+|440x10mm ground rod
+|2
+|rowspan="3"|This is the smooth rod for the linear bearings to travel along
+|rowspan="3"|[http://www.zappautomation.co.uk/ Zapp Automation (UK)]
+|-
+|430x10mm ground rod
+|2
+|-
+|510x10mm ground rod
+|2
+|-
+|LM10UU Linear bearings
+|12
+|I bought 4 bearings for each axis. You could get away with 3 bearings for the Y axis.
+|[http://www.zappautomation.co.uk/ Zapp Automation (UK)]
+|-
+|M4x10mm hex screws
+|62
+|These are to hold parts to the aluminium extrusion. I bought a pack of 100 to give a few spares
+|
+|-
+|2mm pitch 8mm diamater leadscrew. 400mm long
+|2
+|These were cut to 400mm long and reduced to 5mm diameter at each end with lengths of 4mm and 17mm. These are for the Z axis
+|[http://www.mooreinternational.co.uk/ Moore International (UK)]
+|-
+|20mm pitch 5mm diamater leadscrew. 393mm long
+|2
+|These were cut to 393mm long and reduced to 5mm diameter at each end with lengths of 4mm and 17mm. These are for the X and Y axes.
+|[http://www.mooreinternational.co.uk/ Moore International (UK)]
+|-
+|5mm ID thrust bearings
+|8
+|5mm internal diameter, 12mm outer diameter, 4mm deep.
+|[http://myworld.ebay.co.uk/technobots-limited Technobots Limited eBay (UK)]
+|}
+
+== Development ==
+Here's a wall of photos showing the development of project. The top ones are newest.
+<gallery perrow=5 widths=400px heights=300px>
+File:ScrewRap_extruder.jpg|Wade extruder borrowed from my old Prusa i2.
+File:ScrewRap_build_platform.jpg
+File:ScrewRap_overview_working.jpg|Working state of the ScrewRap. I should probably find a better way to support the PSU.
+File:ScrewRap_alu_plate_bottom.jpg
+File:ScrewRap_alu_plate_top.jpg|Top of the aluminium baseplate. Protective plastic still to be taken off. The plastic looks dirty because of the spray mount used to glue the drilling template on.
+File:ScrewRap_x_leadscrew.jpg|Detail of the X leadscrew and X carriage
+File:ScrewRap_x_rods.jpg|X ends and rods installed. Y base, Y leadscrew and Z leadscrews added too.
+File:ScrewRap_z_rods.jpg|Z rods now installed
+File:ScrewRap_y_rods.jpg|Y rods installed. Tried out the [[Cura]] slicer with the mounts. Some of the parts had poor infill on the last layers, although thankfully it's only cosmetic.
+File:ScrewRap_gantry_brace.jpg|Gantry braces now added
+File:ScrewRap frame mockup.jpg|A mockup of the frame with the gantry taped together
+File:ScrewRap base.jpg|Early progress assembling the base.
+File:ScrewRap foot.jpg|The foot design for the screwrap
+File:ScrewRap_overview.jpg|Overview of the ScrewRap design
+</gallery>
+
+== Inspiration ==
+The following list contains all the sources I've found inspiration or parts for this design (Currently incomplete):
+# smartroad's [http://forums.reprap.org/read.php?177,221102 Dual-Struder Fabricator]. This is the foundation for my design, with everything else being built on top
+# Jspark's [[Kid Mendel]] has the option to use leadscrews for all axes. He's also used threadless ballscrews which I may investigate in the future as a cheaper alternative.
+# [http://www.thingiverse.com/thing:49192 MendelMax Minimal Y Rod Mount] by cobra18t. My Y mounts are very similar to these.
+# RichRap's [http://www.thingiverse.com/thing:19590 Quick-Fit X carriage] and [http://www.thingiverse.com/thing:24986 this derivative] by PropsFactory. No longer being used in my design, although an option for the future.

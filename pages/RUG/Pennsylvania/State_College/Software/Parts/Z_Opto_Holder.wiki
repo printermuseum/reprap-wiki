@@ -1,0 +1,27 @@
+=Alternative Z-opto Holder=
+This is an alternative holder for the Z opto endstop. Instead of using the screw and spring that is typically packaged with the Mendel kit, this can be used instead. With this design, turning the threaded shaft clockwise lowers the linkage. Turning the shaft counter clockwise raises the linkage. 
+
+One known issue with this design is that the two screws connecting the bottom 2 bars to the base block come loose with time allowing the entire linkage to lean to one side or another. Finding a way to stablize the bars attached to the base block would solidify this design. 
+
+
+[[File:Z_opto_alternative.JPG|500px]]
+
+
+==Solidworks Part files==
+*[http://reprap.org/wiki/File:Diamond_linkage.SLDASM Z-opto Holder (Solidworks Assembly)]
+**[http://reprap.org/wiki/File:Bar.SLDPRT Bar (Solidworks Part)]
+**[http://reprap.org/wiki/File:Blockbase2.SLDPRT Base (Solidworks Part)]
+**[http://reprap.org/wiki/File:Lockblock.SLDPRT LockBlock (Solidworks Part)]
+**[http://reprap.org/wiki/File:Nuttblock2.SLDPRT NuttBlock (Solidworks Part)]
+**[http://reprap.org/wiki/File:Handle.SLDPRT Handle (Solidworks Part)]
+
+==STL files==
+*[http://reprap.org/wiki/File:Bar.STL Bar(STL)]
+*[http://reprap.org/wiki/File:Blockbase2.STL Base(STL)]
+*[http://reprap.org/wiki/File:Lockblock.STL LockBlock(STL)]
+*[http://reprap.org/wiki/File:Nuttblock2.STL NuttBlock(STL)]
+*[http://reprap.org/wiki/File:Handle.STL Handle (STL)]
+<br><br>
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

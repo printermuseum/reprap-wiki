@@ -1,0 +1,87 @@
+{{Languages|Slic3r_Multicolour}}
+{{RepRapPro Tricolour Contents}}
+
+== Introduction ==
+
+Two pieces of software may be used to create the tool paths, or [[G-code]], for multicolour printing; [[RepRapPro Host]] and [[Slic3r]].  RepRapPro host is tremendously versatile, and allows for different areas of the part to be assigned different properties such as temperature or infill percentage. Slic3r on the other hand is not as versatile, but is recommended in all cases for mono prints and generally it produces better quality prints.
+
+If you are new user it is recommended that you start with Slic3r, and progress to the extra versatility of host if required.
+
+
+==Installing Slic3r==
+<!--===Windows===
+
+For Windows, Slic3r is packaged with our Pronterface binary.  This is available to download from [[Media:RepRapPro-Printrun-Slic3r.zip|here]].
+
+Extract this to a folder that is easy to access. Next you need to install the RepRapPro Printing profiles. These are available to download from [https://github.com/reprappro/profiles here]. You can download the entire folder as a ZIP file by clicking the ZIP button in the upper left corner of the page. Copy the profiles folder to the Pronterface directory. 
+
+To run Slic3r, open the slic3r.exe file within the Slic3r folder of the Pronterface directory.
+
+===Mac===
+
+For Mac, Pronterface - the software to control your machine, needs to be installed separately to Slic3r. Our customised version of Pronterface is available to download from  [[Media:RepRapPro-Pronterface-Mac.zip|here]]. Save this App to your Applications folder.
+
+Slic3r must be downloaded and installed separately from [http://www.slic3r.org here]. At the time of writing,the RepRapPro profiles are tuned for version 0.99. It is not recommended to use newer/different versions as often parameters can change/new parameters are introduced that can reduce print quality.  Download Slic3r and save it to your applications folder.
+
+
+Next you need to install the RepRapPro printing profiles.  In order to do this, Slic3r must first create its profiles database. To do this you simply just need to open Slic3r, if you haven't done so already, then close it down. This will create a hidden folder called ".slic3r".
+Open this folder in finder by navigating to your home folder. To open this hidden folder, click on the go to folder option from the Go menu. A window will be displayed. Into this type ".slic3r".  The folder should then launch in a new window. The printing profiles are available to download from [https://github.com/reprappro/profiles here]. You can download the entire folder as a ZIP file by clicking the ZIP button in the upper left corner of the page. Copy the profiles folder into the .slic3r folder
+
+To run Slic3r, simply open the application from your applications folder.
+
+
+===Ubuntu/Debian===
+
+For Ubuntu, Pronterface - the software to control your machine, needs to be installed separately to Slic3r. Our customised version of Pronterface is available to download from  [[https://github.com/reprappro/Software|here]].Save this folder to a convenient location, and the run the following command from the terminal to install dependencies. 
+
+<pre>
+sudo apt-get install python-serial python-wxgtk2.8 python-pyglet python-tk
+</pre>
+
+Slic3r must be downloaded and installed separately from [http://www.slic3r.org here]. At the time of writing,the RepRapPro profiles are tuned for version 0.99. It is not recommended to use newer/different versions as often parameters can change/new parameters are introduced that can reduce print quality.  Download Slic3r and save it's folder within the Pronterface folder.
+
+
+Next you need to install the RepRapPro Printing profiles. These are available to download from [https://github.com/reprappro/profiles here]. You can download the entire folder as a ZIP file by clicking the ZIP button in the upper left corner of the page. Copy the profiles folder to the Pronterface directory. -->
+
+You should have Slic3r already installed from commissioning your printer as a Mono printer. Make sure you have our Profiles installed too. Instructions are [[RepRapPro_Tricolour_printing#Preparing_a_file_to_print|HERE]].
+
+To run Slic3r, simply open the application from your applications folder.
+
+
+== Selecting your profile ==
+
+Before Slicing, you first need to select the appropriate profiles.  These are chosen from the drop down boxed on the main window of Slic3r.
+
+First select the printer profile from the right hand side of the window. For a Tricolour Mendel select "M-PLA-05-03-1mc". This corresponds to a Mendel printing PLA, with a 0.5mm nozzle and a layer height 0f 0.3mm
+
+This will then produce more drop down boxes for the filament settings, one corresponding to each extruder. Again choose the "M-PLA-05-03-1mc" filament setting for each extruder. Finally choose "Mendel PLA 05 nozzle - mc" from the print settings drop down menu.
+
+[[File:Slic3r.png]]
+
+
+== Creating an AMF File ==
+
+Where as single material prints require [[STL file]]s for printing, multimaterial files require AMF files. However, [[AMF file]]s have not yet been adopted by most CAD packages and so STLs need to be converted. If you are designing parts that need to be printing in multiple colours, you need to ensure that the STL files produced share the same coordinates and origin, such that Slic3r knows their relative positions.
+
+To create an AMF select the "Combine multi-material STL files" from the file menu:
+
+[[File:Slic3rAMFMenu.png]]
+
+You will be presented with a file window to choose an individual STL. You need to navigate to your STLs in the order the corresponds to their extruder number. Select your first STL, then click 'Open'. The file window will open again; select your second STL, then click 'Open'. The file window will open again; select your third STL, then click 'Open'. The file window will open again; once you have selected all the STLs you require, hit the cancel button.  A new window will open allowing you to save your AMF file; give it a sensible name, as it usually gives it the name of the first STL you chose. Then click 'Save'. 
+
+The order you choose the STLs relates to the extruder each part will print from; the first STL you pick will be assigned to extruder one, the second STL to extruder 2 and so on.
+
+
+== Plating ==
+
+You may now add your print to the build area.  Choose 'Add' from the build area, or from the main window, and navigate to your AMF file if your are producing a multicolour print, or your STL files for a single colour print.  If you have multiple files, you can keep adding AMFs/STLs to the tray and position them using the window to the left.
+
+[[File:Slic3r file loaded.png]]
+
+
+== Slicing ==
+
+To slice your files, simply choose export GCode, and save the file to a convenient location.  It is highly recommended that this is copied to an SD card for printing rather than over USB.  This file may then be printed from pronterface in the usual fashion.
+
+[[Category:RepRapPro Tricolor]]
+[[Category:Software]]

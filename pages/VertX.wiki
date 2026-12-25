@@ -1,0 +1,259 @@
+{{Development
+<!--Header-->
+|name = VertX
+|status = working
+<!--Image-->
+|image = VertX-081.jpg|200px
+<!--General-->
+|description = an integrated x-carriage/direct-drive-extruder, and a whole vertical x-axis mod for the Mendel
+|license = [[GPL]]
+|author = Emmanuel
+|reprap = 
+|categories = Development
+|cadModel = http://www.thingiverse.com/thing:10711
+|url = [https://flattr.com/thing/383040/X-Carriage-Struder Flattr]
+}}
+
+[[Category:extruders]]
+[[Category:Cold_End]]
+[[Category:development]]
+[[Category:Mendel_Development]]
+
+==Benefits==
+* a very compact (74mm wide x 42mm deep x 83mm tall) and accessible extruder, made of only 2 pieces.
+* with LM8UU, zip-tie locked, and which bearing holders tend less to snap, thanks to the printing orientation
+* active cooling with a little fan (or two), mounted on only one point : just rotate if you need to access behind
+* integrated (but optional) ''Double pulley driven'' x-axis (inspired from the [http://forums.reprap.org/read.php?2,85051 Madkit's double resolution mod]), that don't bend the belt backward
+*the whole x-axis may be assembled without removing any Z-rods (except to put linear-bearings or nuts on it)
+*the x-carriage can move over a distance of 250mm (230mm with the belt loops)
+
+Resulting print volume : 220 x 187 x 94mm
+
+==Weakness of the actual version==
+*By off-centering the hotend, the y-travel is a little reduced (-18mm).
+*The top board (on which the electronic is) need to be mounted on the back, or the fan in front of the x-carriage will touch at maybe Z-60.
+
+*Finally I wouldn't recommend the double pulley system, it's a trade-off between precision/speed, and we don't need that much precision, while the motor's speed will reach it's limit at 150mm/s travel (with a Gen6, at 40-step-per-mm base and 80 with the double pulley)
+
+==[[Vertical_X_Axis_Standard|Sells/Prusa Mendel]]==
+If you upgrade from a classic Sells Mendel, you already have a long belt and most if any of the vitamins required.
+
+{| border="1" align="left" style="text-align:left;"
+|'''Item (and approximate weight/time'''
+|'''Vitamins'''
+|'''Item (and approximate weight/time'''
+|'''Vitamins'''
+|-
+|'''x-carriage''' <br> [[File:VertX_x-carriage.jpg|200px]] <br> ~30gr/80min
+|| 4 LM8UU <br> 4 M3x8 (motor) <br> (1 M3x10 for the optoflag) <br> 1 M4x20 (fan) <br> 2 M4x55 (+ 2springs) <br> 2 624bearing (and 2 M4x16-20 + 2-4 M4 mudgard washer)
+|'''x-end-motor'''<br> [[File:VertX_x-end-motor.jpg|200px]]<br> ~40gr/90min
+|| 2 M8 nuts and 2 LM8UU <br> 4 M3x10 (motor) <br> 2-4 M3x15 (clamping the smooth rods) <br> 1 624bearing + 1 M4x30 + 2 M4 mudgard washer <br> 1 M3x8 (opto-endstop)
+|-
+|'''x-carriage-idler''' <br> [[File:VertX_x-carriage-idler.jpg|200px]] <br> ~4gr/10min
+|| 1 624bearing + 1 M4x20 (to hold the bearing in the idler) <br> 1 M4x40 (axis)
+|'''x-end-idler'''<br> [[File:VertX_x-end-idler.jpg|200px]] <br> ~30gr/60min
+|| 2 M8 nuts and 2 LM8UU <br> 2-4 M3x15 (clamping the smooth rods) <br> 2 624bearing + 2 M4x30 + 2 M4 mudgard washer <br> 1 M3x8 (opto-flag)
+|-
+| z-rod-stabilizer <br> [[File:VertX_z-rod_stabilizer2.jpg|200px]] <br> or [http://www.thingiverse.com/thing:9864 thing:9864] <br> ~xgr/xxmin
+|| 2 608 bearing + 2 M4x20
+| printed opto-flags <br> [[File:.jpg|200px]] <br> ~xgr/xmin
+||(seems to work when printed in black) <br> M3 nuts
+|-
+| Total : ~100gr. and ~4h || || Add some zip-tie and as many washers/nuts as needed
+|-
+|}
+<br clear="all">
+
+Don't forget to change your firmware :
+#calibration for the direct drive (e.g: 325.57 -> 77)
+#invert the extruder direction (e.g: in Marlin #define invert e-dir false -> true)
+#and double the X-Step_mm (e.g: 40 -> 80)
+
+===How to assemble it ?===
+[[File:VertX_unassembling_output.jpg|400px|thumb|At the end you will be able to get rid off a number of parts...]]
+[[File:Sells_Mendel_with_VertX_v07.3.jpg|400px|thumb|...and upgrade to a simpler bot with some interesting features]]
+
+<gallery perrow=5  widths=200px heights=150px>
+File:VertX_unassembling_xends.jpg | First, remove your old x-axis. Begin by the extruder/carriage/belt, then the 180 and 360 bearing plates.
+File:VertX_unassembling_toprodclamp.jpg | Now the important part : remove the M4 bolts on the upper z-rod-clamp (but don't touch at the M8 nuts, thus you keep everything in place).
+File:VertX_unassembling_rodclamp.jpg | Also untighten the two bolts of the rod-clamp at the other end, and that will let you slide the rod to add the linear bearings.
+</gallery>
+
+====X-end-motor====
+<gallery perrow=5  widths=200px heights=150px>
+File:VertX_x-end-motor_optoendstop_rightview.jpg | Opto-endstop (with M3 screw) and bearing (624+M4x30)
+File:VertX_x-end-motor_optoendstop_leftview.jpg
+File:VertX_x-end-motor_assembled.jpg | With motor (don't tighten yet its bolts as it will serve to tighten the x-belt), and bolts (M3) to lock the smooth rods
+File:VertX_x-end-motor_assembled_mounted.jpg
+File:VertX_x-ends_nut-setting.jpg | Assure you that the threaded rod can spin easily. For that, put one nut in place, and then turn and try often to set the other nut. Sometime a 1/4 of turn can make the difference.
+</gallery>
+
+====X-end-idler====
+Same as precedent but simpler (without motor/endstop, but with an additional bearing)
+<gallery perrow=5  widths=200px heights=150px>
+File:VertX_assembling_x-end-idler_opto-endstop.jpg | For the Z-opto-endstop, I reused the plastic part on which it is mounted, and just added the part to hold it onto the smooth-rod
+File:VertX_assembling_x-end-idler_opto-endstop_mounted.jpg
+File:VertX_assembling_x-end-idler_opto-flag.jpg | You can also reuse the z-opto-flag, I had to cut the corners and bend it at 90° to hold a piece of paper which will serve as a flag (can be replaced by a flag printed in black)
+File:VertX_assembling_x-end-idler_opto-flag2.jpg
+File:VertX_assembling_x-end-idler_opto-flag3.jpg
+File:VertX_x-axis_sliding-rods.jpg | Once the x-ends are in place, you can slide the x-smooth-rods. And add the linear bearings, or directly the x-carriage (but it's easier without it at this stage).
+File:VertX_x-axis_sliding-rods2.jpg
+File:VertX_z-rod_stabilizer.jpg | You may want to add two "z-rod-constraint" at the top of the threaded rod to remove any risk for the x-ends to fall off from the M8 nuts.
+File:VertX_z-rod_stabilizer2.jpg
+</gallery>
+
+====X-carriage====
+''picture of a nice exploded view ala Ikea''
+
+[[File:VertX_assembling_extruder-idler_4.jpg|400px|thumb|The extruder can load 1.75 or 3mm filament, in case of snaping/removing the filament, the idler will bump on the body of the extruder without damaging the brass insert.]]
+
+Idler:
+<gallery>
+File:VertX_assembling_extruder-idler_1.jpg|Give some turns at the bolt (M4X20), with the idler already or not on its axis (M4x40)
+File:VertX_assembling_extruder-idler_2.jpg|Put the bearing in place through the back of the idler
+File:VertX_assembling_extruder-idler_3.jpg|Finish screwing
+</gallery>
+
+X-Carriage-Extruder:
+<gallery perrow=7>
+File:VertX_assembling_x-carriage_hotend.jpg|I suggest you to begin with the hot-end
+File:VertX_assembling_x-carriage_idler.jpg|Then add the extruder-idler (details for the idler above)
+File:VertX_assembling_x-carriage_bearings.jpg|Bearings with mudgard washer
+File:VertX_assembling_x-carriage_ziptie.jpg|Prepare 4 zip-tie and mount the carriage on the linear bearing previously added on the rods
+File:VertX_assembling_x-carriage_linearbearing.jpg
+File:VertX_assembling_x-carriage_linearbearing2.jpg
+File:VertX_assembling_x-carriage_linearbearing3.jpg
+File:VertX_assembling_x-carriage_linearbearing4.jpg
+File:VertX_assembling_x-carriage_optoflag.jpg|you can recycle your old opto-flag, cut the end to remove the square and make a new hole (M3)
+File:VertX_assembling_x-carriage_optoflag2.jpg
+File:VertX_assembling_x-carriage_optoflag3.jpg|interaction between the opto-flag and the opto-endstop
+File:VertX_assembling_belt-start.jpg|you'll need 1250-1300mm length of belt, so the 1400mm belt of the Sells mendel is fine <br>make a little loop with two zip-tie and hang it to the x-end-idler
+File:VertX_assembling_belt2.jpg|pass it trough the x-carriage bearing, and the x-end-idler bearings
+File:VertX_assembling_belt3.jpg|
+File:VertX_assembling_belt4.jpg|and then around the pulley of the x-end-motor, the bearing of the x-carriage and finish by another little loop
+File:VertX_assembling_belt-end.jpg|Tighten the belt with the motor on the x-end-motor
+File:VertX_assembling_x-carriage_motor.jpg|Add the extruder motor (4 M3x8 and 4 M3 washer)
+File:VertX_assembling_extruder-wires.jpg|with 3 zip-tie around the motor add one to stick the wires close to the motor
+File:VertX_assembling_extruder_filament.jpg|Push some filament in(optional)
+File:VertX_assembling_extruder_springs.jpg|Put springs in place (2 M4x60)
+File:VertX_assembling_extruder_fan.jpg|add fan(s) (M4x20)
+</gallery>
+
+Note : the "double resolution mod" is optional, you can also use a shorter belt with the same parts just by removing a bearing on the x-ends and hooking the belt loops at the x-carriage instead of the x-ends.
+
+==R&D==
+===VertX 0.8.1===
+
+<videoflash>H24Jyxte9Ak</videoflash>
+
+(I'm not using any more the double pulley trick)
+
+[[File:Vertx_x-carriage_easy-upgrade.JPG|600px]][[File:VertX-081.jpg|600px]]
+
+*x-end-motor v10
+**stiffer
+**little hole added to hold the magnet for a Z Hall-O endstop using that holder : http://www.thingiverse.com/thing:15769
+**enlarged clamp to prevent breaking
+
+*x-end-idler v11
+**enlarged clamp to prevent breaking
+
+<gallery perrow=5  widths=200px heights=150px>
+File:VertX_x-carriage_hotendmounted_detail.jpg
+File:VertX_xcarriage_detail_motorscrew.JPG | integrate 2 m3 screw inside the carriage to gain some z travel
+v0.8.1
+File:VertX_x-carriage_mounting-points.jpg | now have the two majors distance used as mounting points for better compatibility (except for the thermal break diameter, but not hard to change)]]
+v0.8.0 : x-carriage v12 , x-end-idler v9 , x-end-motor v8
+</gallery>
+
+
+<gallery perrow=5  widths=200px heights=150px>
+File:VertX_first-print.jpg | First print !! --[[User:Emmanuel|Emmanuel]] 17:04, 10 November 2011 (UTC)
+The z-opto-endstop will be mounted directly on the smooth rod, but I'll keep using a screw+spring to precisely adjust it. <flickr>6327256102</flickr>
+Adjustable-z-opto-mount
+VertX 0.7.3
+</gallery>
+
+<videoflash>6sF87FcMKyI</videoflash>
+<videoflash>A2Ip-SDKsBQ</videoflash>
+<videoflash>6Hr-rmyoSp0</videoflash>
+<videoflash>PtAVdr6idRY</videoflash>
+<videoflash>zQ1FfjxCEE0</videoflash>
+
+<gallery perrow=6  widths=200px heights=150px>
+Extruding/filament swapping
+Motor move, front and rear
+Manual move : smooth ! : http://www.youtube.com/watch?v=gwKG6C917AE
+<flickr>6295678268</flickr>
+VertX for hotends with mounting points (for the v6 in my case)
+<flickr>6198877704</flickr>
+<flickr>6198878278</flickr>
+X-carriage and idler
+<flickr>6192479889</flickr>
+<flickr>6192480835</flickr>
+X-end-motor
+<flickr>6189576449ft</flickr>
+<flickr>6190095252</flickr>
+X-end-idler
+70mm between x-rods and minors improvements
+In order to center the motor instead of the hotend I had to invert the x-end-motor orientation and thus we are back to the two motor on the same side, but maybe the mass will not be such a problem (or compensated by the  centered extruder)
+VertX 0.7
+<flickr>6104181571</flickr> | Coming changes
+I also tested the heat-resistance of the x-carriage-struder, and thanks to the little fan it can handle 270°C (the resistance couldn't heat more) without any deformation and while the upper part of the v9 is only a little warm (can be touched without problem). Thus I suppose that it can also extrude ABS.
+As expected in a "double-resolution" configuration it only make half of the distance with the old E_Step_MM and we must double it in the firmware.
+It move ! more pictures/videos on flickr : http://www.flickr.com/photos/watsdesign/6093138294/in/photostream
+<flickr>6104725870|left</flickr><br clear="all"> | First move/heat test --[[User:Emmanuel|Emmanuel]] 16:08, 29 August 2011 (UTC)
+Vertical Axis V0.6
+<flickr>6090296087</flickr>
+First assembly
+File:Manu_vertical_x-axis_front-view.jpg
+File:Manu_vertical_x-axis_rear-view.jpg
+File:Manu_x-carriage_v4.jpg | X-carriage-struder v4
+File:Manu_x-carriage_pushspring.jpg | [[Media:Manu_x-carriage_pushspring.stl|manu_x-carriage_pushspring]] optional, for comfort to push on the two springs (hmm finally it feel better without))
+File:Manu_vertical_x-axis_10.jpg
+File:Manu_vertical_x-axis_12.jpg | There is also a version of the x-ends with one added bearing to avoid to bend the belt backward in a "double-resolution" configuration, if you fear for the belt's life (as Droftarts suggested).
+X-ends v6
+File:Manu_x-end-idler_v6.jpg | X-end-idler
+File:Manu_x-end-motor_v6.jpg | X-end-motor
+File:Manu_vertical_x-axis_11.jpg | Detail of the mounting of the opto-switch
+<flickr>6083753400</flickr>
+<flickr>6083752324</flickr>
+<flickr>6083753038</flickr>
+X-end-idler v5 : Only ~30gr (15gr saved from the v2) and ~45min to print (at 40-120mm/s with Marlin)
+Axis v0.5 : A LOT of modification were made (quite time consuming)... but it's on its way ! (some more pics on flickr)
+<flickr>6083737416</flickr>
+<flickr>6083195165</flickr>
+X-end-idler v2 : 33mm between the rods was finally too much, it seems to be ~28mm
+<flickr>6083736386</flickr>
+<flickr>6083194353</flickr> | I inverted the angles of the LM8UU seats for the V3 (to avoid removing the carriage when pushing on the filament by hand by example)
+X-carriage v2
+File:Manu_vertical_x-axis_7.jpg | X-ends also integrate something for the opto/microswitch
+File:Manu_vertical_x-axis_6.jpg | v0.4 And as Action68 suggested, the bearings seats of the X-carriage_v2 are now at an angle to snap them without removing the smooth rods :)
+File:Manu_vertical_x-axis_5.jpg
+File:Manu_vertical_x-axis_4.jpg | v0.3 Yay !
+File:Manu_x-axis_3.jpg | v0.3a Buback suggested to put the motor face to face to center the overall mass :)
+<flickr>6080067127</flickr> | v0.2.2
+<flickr>6080604538</flickr>
+<flickr>6060884422</flickr>
+<flickr>6070660239</flickr>
+File:Manu_x-axis_2.jpg | The spacing between the Z rods are for a Sells Mendel, to replace the classic x-axis (don't checked for a Prusa but if different that may not be difficult to adapt and re-export)
+File:Manu_x-axis.jpg | v0.2.1 : The x-ends that will have to be tested too.
+File:Vertical_x-carriage_V9_LM8UU.jpg
+File:Vertical_x-carriage_V9_LM8UU_rear_view.jpg | When looking back at the eMaker, maybe two LM8UU can be enough ?
+File:Vertical_x-carriage_V9_LM8UU_with_fan.jpg
+File:Vertical_x-carriage_V9_LM8UU_with_fan_off.jpg | v0.1
+</gallery>
+
+== Inspiration ==
+*[[EMAKER_Huxley]]
+*[[Huxley-eg]]
+*The [http://www.skb-kiparis.ru Gen X Skb-Kiparis remix] I discovered on this thread : http://forums.reprap.org/read.php?94,84403,93044#msg-93044
+*[[Orca]] and the v9
+*And all the existing reprap stuff that certainly influenced me
+
+I wanted to design a vertical carriage with linear bearings, but mixed with the ideas behind the V9 (direct drive, no damn PTFE, no mouting block) to make it even simpler. And thus came this "carriage-struder".
+
+==Orca (70mm between x-rods)==
+There is better on thingiverse now :)
+
+[[File:Orca_manu_x-carriage.jpg|400px]]

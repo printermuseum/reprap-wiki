@@ -1,0 +1,338 @@
+{{RepRapNavigation|name=HackerBot}}
+
+====Support plates====
+
+{| class="wikitable"
+|+ Support plates drawings
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Front right support plate || [[File:Support plate 50x50 L.80mm Front-Right.PDF]] 
+|-
+| align=center | 1 || Front left support plate || [[File:Support plate 50x50 L.80mm Front-Left.PDF]]
+|-
+| align=center | 1 || Back right support plate || [[File:Support plate 50x50 L.140mm Back-Right.PDF]]
+|-
+| align=center | 1 || Back left support plate || [[File:Support plate 50x50 L.140mm Back-Left.PDF]]
+|}
+
+----
+
+
+{| class="wikitable"
+|+ Back Right support plate
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Back right support plate ||
+|-
+| align=center | 6 || M6x12 Hex screw ||
+|-
+| align=center | 6 || M6 T-Nut || Misumi HNTF6-6 or Bosch 3842501753
+|-
+|}
+
+
+[[File:Back-Right-support-plate.jpg|600px|thumb|center]]
+
+
+----
+
+{| class="wikitable"
+|+ Back Left support plate
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Back Left support plate ||
+|-
+| align=center | 6 || M6x12 Hex screw ||
+|-
+| align=center | 6 || M6 T-Nut || Misumi HNTF6-6 or Bosch 3842501753
+|-
+|}
+
+
+[[File:Back-Left-support-plate.jpg|600px|thumb|center]]
+
+
+----
+
+{| class="wikitable"
+|+ Front Right support plate
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Back Right support plate ||
+|-
+| align=center | 4 || M6x12 Hex screw ||
+|-
+| align=center | 4 || M6 T-Nut || Misumi HNTF6-6 or Bosch 3842501753
+|-
+|}
+
+
+[[File:Front-Right-support-plate.jpg|600px|thumb|center]]
+
+
+----
+
+{| class="wikitable"
+|+ Front Left support plate
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Front Left support plate ||
+|-
+| align=center | 4 || M6x12 Hex screw ||
+|-
+| align=center | 4 || M6 T-Nut || Misumi HNTF6-6 or Bosch 3842501753
+|-
+|}
+
+
+[[File:Front-Left-support-plate.jpg|600px|thumb|center]]
+
+
+----
+
+'''Support plate assembly'''
+
+[[File:Support-plate-assembly.jpg|600px|thumb|center]]
+
+----
+
+====Cubic Slider====
+
+{| class="wikitable"
+|+ Cubic Slider
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 4 || Cubic slider ||
+|-
+| align=center | 8 || Cubic slider belt clamp || 
+|-
+| align=center | 16 || M3x12 screws || screw + washer + nut
+|-
+| align=center | 4 || Cubic slider bushing || 12mm outside diameter, 8mm internal diameter
+|}
+
+Assemble the cubic sliders: 
+
+[[File:Cubic-slider.jpg|600px|thumb|center]]
+
+
+----
+
+====XY Shafts====
+
+{| class="wikitable"
+|+ XY Shafts
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 2 || Shaft 8mm. length 465mm || PSFJ8-465
+|-
+| align=center | 2 || Shaft 8mm. length 438mm || PSFJ8-438
+|-
+| align=center | 8 || GT2 20 tooth pulley (8mm bore) ||
+|-
+| align=center | 8 || XY Shim || [[File:XY_Shim.pdf]]
+|-
+| align=center | 8 || 608ZZ Bearings || outer diameter: 22mm, inner: 8mm, thickness: 7mm
+|-
+| align=center | 8 || Bearing housing || Aluminum or 3D printed: [[File:Bearing Housing.stl]]
+|-
+| align=center | 32 || M3x14 screw kit || fixes the bearing supports with the plates
+|}
+
+Using the ''cubic sliders'' assemble the shafts as in photo:
+
+[[File:Hackerbot step 20.1.jpg|600px|thumb|center]]
+
+
+[[File:Hackerbot step 20.jpg|600px|thumb|center]]
+
+
+
+'''double check:'''
+* the correct orientation of Cubic sliders
+* shafts should not be touching the Supports plate
+* Cubic sliders should be running well on the shafts, and shafts should turn easily
+
+'''DON'T tighten the screws.'''
+
+
+----
+
+====XY Assembly====
+
+{| class="wikitable"
+|+ XY Belts
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 4 || GT2 open belt length 830mm || XY core belts
+|}
+
+Assembly the XY system with four belts like as show below:
+
+[[File:XY System.jpg|600px|thumb|center|]]
+
+'''DON'T tighten the belts.'''
+
+
+----
+
+====XY Motors====
+
+{| class="wikitable"
+|+ XY Motors
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 2 || Stepper motor Nema 17 || 2.5A shaft 5mm
+|-
+| align=center | 2 || GT2 20 teeth pulley || 5mm bore
+|-
+| align=center | 2 || GT2 20 teeth pulley || 8mm bore
+|-
+| align=center | 8 ||  M3x12 screw + washer || 
+|-
+| align=center | 1 || GT2 closed belt 77 teeth || 
+|-
+| align=center | 1 || GT2 closed belt 66 teeth ||
+|-
+| align=center | 2 || nema17 gasket ||
+|}
+
+=====Y Motor (right side)=====
+
+Use a GT2 closed belt 66 teeth:
+
+[[File:XY-System-belt1.jpg|600px|thumb|center|]]
+
+=====X Motor (backside)=====
+
+Use a GT2 closed belt 77 teeth:
+
+[[File:XY-system-belt2.jpg|600px|thumb|center]]
+
+====Head assembly====
+
+
+{| class="wikitable"
+|+ Head
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 2 || Shaft 8mm length 370mm || Head shaft
+|-
+| align=center | 1 || Compact bowden head kit|| optional 
+|-
+| align=center | 1 || Direct drive extruder|| optional 
+|}
+
+
+----
+
+
+'''Direct driver type extruders'''
+
+
+
+
+{| class="wikitable"
+|+ Head
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Direct drive body  || 
+|-
+| align=center | 1 || Direct drive idler|| 
+|-
+| align=center | 1 || Direct drive holder || 
+|-
+| align=center | 1 || spring || 
+|-
+| align=center | 1 || bearing|| 
+|-
+| align=center | 1 || 11mm geared pulley || 
+|-
+| align=center | 1 || nema17 2.5A motor|| 
+|-
+| align=center | 3 || M3x6 low head || main body part
+|-
+| align=center | 1 || M4x20 + washer|| idler part
+|-
+| align=center | 2 || M3x20 || holder part
+|-
+| align=center | 1 || M4x10 || sping holder
+|-
+| align=center | 1 || M4x10 || bearing part
+|-
+| align=center | 1 || M3x8||   
+|-
+| align=center | 1 || Cable holder|| 
+|}
+
+
+
+{| class="wikitable"
+|+ Head Fan
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || Fan 40x10  || 
+|-
+| align=center | 1 || Fan holder  || 
+|-
+| align=center | 1 || Fan duct  || 
+|-
+| align=center | 4 || M3x8  ||
+|-
+| align=center | 4 || M3x20 + washer + nut||
+|}
+
+----
+
+
+
+
+'''Bowden type extruders'''
+
+[[File:Compact-bowden-head.jpg|600px|thumb|center]]
+
+
+
+[[File:Compact-bowden-head-2.jpg|600px|thumb|center]]
+
+
+Place the ''head assembly'' AND '''take care to not bend shafts when mounting it''':
+
+[[File:XY-assembly-complete.jpg|600px|thumb|center]]
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #FFFBCC; border: 1px solid #FFCC01; text-align:center; font-size:x-large;">'''** XY COMPLETE **</div>
+
+
+----
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #00FF00; border: 1px solid #808080; text-align:center; font-size:x-large;">'''** GO TO >> [[HackerBot Z system]] **</div>
+
+[[category:HackerBot|XY system]]

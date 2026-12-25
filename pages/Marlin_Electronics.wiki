@@ -1,0 +1,25 @@
+{{Development
+|name = Marlin Electronics
+|status = unknown
+|description = ARM-Based reprap electronics
+|author = Erik van der Zalm
+|license = GPL
+|categories = {{tag | Electronics development}}
+|download = [https://github.com/ErikZalm/Marlin-II]
+}}TBD
+
+== About Marlin-II Firmware ==
+
+TBD
+
+== Compiling and uploading ==
+
+
+=== Overview ===
+
+# Grab the firmware [https://github.com/ErikZalm/Marlin-II here].
+# Compile the firmware OR get a precompiled one
+# Upload the firmware to the hardware
+
+
+According to [http://forums.reprap.org/read.php?13,379574,456758#msg-456758 this post], this board actually exists, but is closed source. --[[User:Traumflug|Traumflug]] ([[User talk:Traumflug|talk]]) 02:09, 27 January 2015 (PST)

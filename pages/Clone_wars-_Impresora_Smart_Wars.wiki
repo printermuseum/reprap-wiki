@@ -1,0 +1,48 @@
+__NOTOC__
+[[File:Smart.JPG |right| 250px]]
+
+== Introducción ==
+
+
+== Características ==
+* '''Tipo''': [http://reprap.org/wiki/Prusa_Mendel Prusa Mendel] original
+* '''Material''': Plástico ABS
+* '''Color''': Piezas Amarillas.
+* '''Impresora Progenitora''':  [http://store.makerbot.com/makerbot-thing-o-matic.html Thing-o-Matic] MADRE de la empresa Makerbot ( Impresora de la Asociación de Robótica de la UC3M )
+* '''Electrónica''': [http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560] + [http://reprap.org/wiki/RAMPS_1.2 RAMPs v1.2] (Pololu A4983)
+* '''Firmware''': Tonokip_firmware (EN PRUEBAS)
+* '''Extrusor''': Wade's extruder (plástico de 3mm)
+* '''Hot-End''': Arcol v3.0 (Aguja de 0.35mm)
+* '''Software''':
+
+== Autores ==
+* Igor de Miguel
+
+== Fotos ==
+<gallery caption="" widths="150px" heights="110px" perrow="5">
+File:Prusa_smart_wars.JPG
+File:Extrusor.JPG
+File:Ramps_v1.2.JPG
+File:Base_caliente.JPG
+</gallery>
+
+== Vídeos ==
+
+{| class="wikitable"
+|- 
+||<youtube size=medium>ENlR280kZC8</youtube><br>
+''Comprobación de motores y electrónica''
+|}
+
+== Enlaces ==
+{| class="wikitable"
+|-
+| 
+[[File:Clone Wars logo.png|border|100px|link=Proyecto: Clone wars|Proyecto Clone wars]]
+| [[Proyecto: Clone wars|Proyecto Clone Wars]]
+|-----
+|[[File:Asrob-3d-printer-logo.png|border|100px|link=Impresora-3D Open Source|Impresora-3D Open Source]]
+| [[Impresora-3D Open Source|Grupo de Impresoras 3D]] de la asociación de robótica de la UC3M
+|}
+
+[[Category:Clone wars/es]]

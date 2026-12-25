@@ -1,0 +1,58 @@
+{{Development
+<!--Header-->
+|name = Sanguinololu SD Adapter
+|status = working
+<!--Image-->
+|image = Sanguinololu-sd-card-slot.jpg
+<!--General-->
+|description = Print designs from a MicroSD card on your [[Sanguinololu]].
+|license = CC BY-NC-SA
+|author = Ceriand
+|reprap = SDSL
+|categories = 
+}}
+
+<h1>Sommaire</h1>
+Un lecteur de micro carte SD pour sa Sanguinololu - l'électronique de sa RepRap.  <br />
+
+<h1>Où se procurer ?</h1>
+La plupart du temps vendu déja assemblé, juste besoin de le brancher.<br />
+Printrbot.com: 
+eMAKERshop: [http://www.emakershop.com/browse/listing?l=157]
+
+<h1>Montage sur la carte imprimée</h1>
+[[File:Sanguinololu-SD-card-slot-mounting-location.png‎]]<br />
+
+<h1>Caractéristiques</h1>
+Our design has fewer parts than others out there, can handle up to 100MHz clock rate should the need arise, and has built-in ESD protection as well. Here's the datasheet http://www.ti.com/lit/ds/symlink/txb0104.pdf.  There's a LDO linear regulator on the board for the 3.3V SD supply. SD cards typically use about 80mA  so we went with a smaller regulator than [[User:Kliment| Kliment]] ([[Sanguinololu SD#See Also| SDSL]]) used.
+
+<h1>Pinout</h1>
+1. Chip select<br />
+2. N/C<br />
+3. N/C<br />
+4. N/C<br />
+5. GND<br />
+6. N/C<br />
+7. DI/CMD<br />
+8. CLK<br />
+9. 5V<br />
+10. DO<br />
+
+<h1>Schéma</h1>
+[[File:Sd-adapter.png‎|600px]]<br />
+
+<h1>Compatibilité</h1>
+Fonctionne bien avec [[Teensylu]] (by Steph the designer).  <br /><br />
+Mais ne fonctionne pas nativement avec RAMPS/Arduino Mega. Un adaptateur est nécessaire ou quelque chose comme sa.<br /><br />
+
+Geek note: Gcodes that relate to the SD card here: [http://reprap.org/wiki/GCodes#M20:_List_SD_card]
+
+<h1>License</h1>
+Ce design est sous license : [http://creativecommons.org/licenses/by-nc-sa/3.0/ CC BY-NC-SA]
+
+<h1>Designer</h1>
+Laine Walker-Avina designed this for use with a new printer design, the Printrbot [http://Printrbot.com] designed by Brook Drumm <br />--[[User:Abdrumm|abdrumm]] 17:29, 4 November 2011 (UTC)
+=See Also=
+[[SDSL]]
+
+[[Category:Sanguinololu/fr]]

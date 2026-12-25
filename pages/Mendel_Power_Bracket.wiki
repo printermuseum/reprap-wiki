@@ -1,0 +1,36 @@
+{{Development
+|image = coax_bracket_with_plug.jpg
+|status = working
+|description = Mendel Power Bracket
+|license = GPL
+|author = tbuser
+|reprap = Mendel
+|cadModel = 
+|categories = 
+}}
+
+== Introduction ==
+
+[[File:coax_bracket_with_plug.jpg|320px]]
+
+This [[OpenSCAD]] script is a derivative of the XLR Bracket model that can create either a standard XLR bracket or a coax DC power bracket slot.  This way you can use a commonly available [http://www.amazon.com/Brand-replacement-Adapter-Power-Supply/dp/B0023Y9EQC/ref=sr_1_1?ie=UTF8&s=electronics&qid=1275858964&sr=1-1 12v 5a power brick] instead of splicing an XLR connector onto your power source.
+
+== Instructions ==
+
+Change plug_diameter=8 and type="COAX" in order to mount a [http://mouser.com/ProductDetail/Switchcraft/712A/?qs=I3kMT7EEIOXXob2Ub/zU5g%3d%3d 2.5MM DC Power Connector].
+
+Change plug_diameter=20 and type="XLR" to generate a standard XLR bracket.
+
+Or just download the appropriate stl file if the diameter is right for your sockets.
+
+== Files ==
+
+Requires the mendel.inc and mendel.conf from the [[Parameterized Mendel]] project.
+
+[[File:power-bracket_1off.scad]]
+
+[[File:xlr-bracket_1off_display_large.jpg|320px]]
+[[File:xlr-bracket_1off.stl]]
+
+[[File:coax-bracket_1off_display_large.jpg|320px]]
+[[File:coax-bracket_1off.stl]]

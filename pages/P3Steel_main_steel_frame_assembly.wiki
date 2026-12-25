@@ -1,0 +1,25 @@
+<center>[[P3Steel main steel frame assembly|English]]</center>
+----
+<center>[[P3Steel|Introduction]] | [[P3Steel Bill of materials|Bill of materials]] | [[P3Steel Proteins|Proteins]] | [[P3Steel Vitamins|Vitamins]] | [[P3Steel Steel Frame Parts Painting|Painting the steel frame parts]] | [[P3Steel main steel frame assembly|Main steel frame assembly]] | [[P3Steel Y axis assembly|Y-axis assembly]] | [[P3Steel X axis assembly|X-axis assembly]] | [[P3Steel Connecting X axis and Z axis|Connecting X-axis and Z-axis]] | [[P3Steel Motor assembly|Motor assembly]] | [[P3Steel X and Y axis motions|X and Y-axis motions]] | [[P3Steel Heated bed assembly|Heated bed assembly]] | [[P3Steel Extruder assembly|Extruder assembly]] | [[P3Steel Electronics and wiring|Electronics and wiring]] | [[P3Steel Extras|Extras]]</center>
+----
+
+
+Now that we have all the steel parts painted, and having allowed the last coat of paint to dry for at least 48 hours, we can begin to assemble our P3Steel:
+
+[[File:P3Steel_frame_parts_ready_1.jpg|480px|All the steel parts have been painted and the paint is now dry. We are ready to start the assembly of a new P3Steel.]]
+
+This is the only hardware we need to put together our P3Steel basic structure: an M3 hex key (a.k.a. Allen key, Allen wrench, hex wrench), M3 12mm hex bolts (preferably stainless steel ones), and M3 nyloc nuts. I happened to have the chromed hex key in the photo and it has a ball head at the long end, this came in handy a couple of times. But the short carbon steel hex key will do just fine too. We need approximately 40 bolts and nuts, but I recommend buying 50 of each - inevitably a couple will roll under the table.
+
+[[File:P3Steel-tools_screws_nuts_1a.jpg|480px|M3 hex keys (a.k.a. Allen keys, Allen wrenches, hex wrenches), M3 12mm bolts, M3 nyloc nuts. All that is required to assemble the P3Steel frame!]]
+
+The basic frame assembly goes very fast because there is nothing to adjust or check for accuracy. Also the high precision of the laser cutting process guarantees the perfect fit of all the frame parts. As a result of this, putting together the main steel frame takes less than half an hour:
+
+[[File:P3Steel_frame_assembled_1.jpg|480px|Most of the steel parts can be assembled in less than 30 minutes.]]
+
+Be sure to remember to have the Z-axis 8mm smooth rod hole on the outside of the stepper motor mounts, as shown here:
+
+[[File:P3Steel_frame_assembled_2.jpg|600px|All the steel parts fit perfectly together, thanks to the highly accurate laser cutting process.]]
+
+'''IMPORTANT NOTE:''' if you are going to use the mounting holes for the electronics on the side panels, it is a good idea to check now that the paint has not changed their diameter. In my case I had to re-drill the mounting holes with a 3mm drill bit, and it is much easier to re-drill them at this stage or even before you screw any parts together, than later when the printer is partially or totally assembled.
+
+[[Category:P3Steel]]

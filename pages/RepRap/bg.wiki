@@ -1,0 +1,69 @@
+{{Languages|RepRap}}
+{{Portal Header BG}}
+__NOTOC__
+<div style="border: solid 1px #aaaaaa;">
+<h1 style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Добре дошли в <span style="color:#005288;">RepRap.org</span></h1>
+<div style="padding:0px 10px 10px;">
+<div style="float: right;">
+<videoflash type="vimeo" align="right">5202148</videoflash>
+</div>
+
+
+<font size="+2">'''RepRap'''</font> е първата в историята на човечеството [[wikipedia:Self-replicating machine|самопроизвеждаща и репликираща се машина]].
+
+'''RepRap''' представлява [[wikipedia:Free_software| свободен]] [[wikipedia:3D printing| настолен 3Д принтер]], който принтира пластмасови обекти. Много от частите на RepRap са направени от пластмаса, което означава че RepRap може да се самовъзпроизвежда като принтира собствените си части. Всеки може да ги сглоби стига да има време, желание и ресурси. Щом притежавате RepRap, вие ще можете да произвеждате [http://reprap.org/wiki/Printable_part_sources всякакви полезни неща], или да [[Media:Three_mendels_parent_children.jpg|създадете нов RepRap]] за ваш [[Loaner Program|приятел]]...
+
+
+'''RepRap е самовъзпроизвеждаща се машина''', която е свободно достъпна и е в полза на всички.  Ние използваме 3D печат (3D Printing) за да постигнем това, но ако имате други технологии, които могат сами да се репиликират и искате да ги направите свободно достъпни за всички, то тогава това място е също за вас.
+
+'''Reprap.org е обществен проект ''', което означава, че сте свободни да правите модификации на повечето страници на този сайт, или още по-добре, да правите нови, свои страници. Нашият [[Community portal|портал]] и страницата за [[Development|ново развитие]] предлагат повече информация за това как да се включите в това начинание.  Използвайте линковете долу вляво за да опознаете съдържанието на сайта. Ще намерите и съдържание [[Translations|преведено на други езици]].
+
+'''RepRap''' беше първият евтин 3д принтер, а проекта RepRap беше този, които започна модерната 3Д революция.  Този принтер е най-популярният измежду глобалното [[wikipedia:Maker_culture|Maker Общество]].
+
+{| width="442" align="center"
+| [[File:3D-printing-user-chart-bg.png|center]]
+|-
+| <small>Източник: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion ''Statistical Studies of Peer Production''].</small>
+|}
+
+
+
+{| width="80%" align="center"
+| Семейство което използва един RepRap за да принтира 20 домашни продукта в една година (около 0.02% всички продукти) може да очаква спестявания от $300 до $2000:<br />
+'''"...неизбежния извод от това проучване е, че RepRap е икономически привлекателна инвестиция за едно среднo Американско домакинство."'''
+|-
+| <small>Източник: B.T. Wittbrodt ''et al''., Life-cycle economic analysis of distributed manufacturing with open-source 3-D printers, [http://dx.doi.org/10.1016/j.mechatronics.2013.06.002 ''Mechatronics''].</small>
+|}
+
+
+<center>
+Допълнителни линкове на Английски език.
+</center>
+<center style="font-weight:bold;size=+5px">[[About]]   |   [http://reprap.org/wiki/Printable_part_sources RepRappable Objects]   |   [[Community portal|Community]]   |   [[RepRap help|Help and Support]]</center>
+
+[[Image:builder.jpg|800px|frameless|center]]
+
+
+
+<center>
+'''Ако искате да [[Build A RepRap/bg | построите RepRap  кликенте тук]] за детайли относно някой от най-популярните дизайни на принтери.  
+Има и раздел "наследство" в края с информация за нашите стари машини, така че можете да проследите развитието на нашия проект.'''
+</center>
+<br clear="all">
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Последни промени в Уикито</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[Category:Community/bg| ]]
+[[Category:Categories/bg| ]]

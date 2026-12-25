@@ -1,0 +1,352 @@
+{{Languages|Mondrian}}
+
+{{RepRapNavigation|name=Mondrian}}
+
+{{Development
+<!--Header-->
+|name = Mondrian
+|status = working
+<!--Image-->
+|image = Mondrian2_7.jpg|200px
+<!--General-->
+|description = a compact/modular cartesian RepRap
+|license = [[GPL]]
+|author = Emmanuel
+|reprap = FoldaRap
+|categories = {{tag|Mondrian}}
+|cadModel = [https://github.com/EmmanuelG/Mondrian GitHub]
+|url = [https://flattr.com/profile/Emmanuel Flattr], [http://www.flickr.com/photos/watsdesign/tags/Mondrian/ flickr], [http://www.thingiverse.com/thing:22956 Thingiverse]
+}}
+
+Here is what I wanted to try among the possibilities to make a Foldable RepRap.
+
+I didn't pursued the XY-head + telescopic Z because I couldn't get my head around how to do it properly at this moment.
+
+But after having seen the [[Create]] it gave me some new ideas, for another concept after the [[FoldaRap]], it then evolved toward this cartesian but modular architecture, the folding plane idea will have another name :)
+
+<videoflash>PEaP7HCyGPY</videoflash>
+
+<videoflash>rwdRH7mGj-M</videoflash>
+
+==Specifications==
+*Printed Parts: 30
+*Non-Printed Parts: +/-400 (counting every washer/bolt/etc)
+*Material Cost: 100€
+*Cost: 600€
+*Printing Size: 200 x 200 x 200 mm
+*Resolution : XY = 0.0125 mm ; Z = 0,00025 mm with m5 rods
+*Accuracy : 0.1 mm
+*Speed: 150 - 500 mm/s (print-travel, max speed tested yet)
+
+==Special features==
+*Modular design, with standard components, easy to reuse/recycle
+*Based on standard 20x20mm aluminium extrusion (with 6mm slot)
+*The frame is the linear guide for X, Y, Z axis
+*Easy to build, with few tools
+*1.75mm Direct Driven Bowden Extruders ([[RepRapPro_Dual_Hotend|dual-head]])
+*small footprint : lenght of extrusion plus 40mm (240x240 for 200mm ; 340x340 for 300mm ; etc.)
+
+== To Do==
+*mini-cnc addon : [http://opensourceecology.org/wiki/HydraFabber_CNC_Mill_Spindle_BOM HydraFabber CNC]
+*bio-printing
+
+== R&D ==
+<gallery perrow=3  widths=400px heights=300px>
+Mondrian3_z-slider.jpg|a spring help at adjusting the distance between the two nuts
+Mondrian2.2_z-plate_1.jpg|adding a little engraving on the z-plate
+Mondrian2.2_back_1.jpg
+</gallery>
+
+<gallery perrow=5  widths=200px heights=150px>
+Mondrian2.2_back.jpg|new back/elec-cover, adding a panel-mounted usb plug, a hinged lid to access the electronic and a second spool holder, small holes to add a zip-tie to hold the cables coming from the head and a springed notch for the upper elec cover to lock in the back panel
+Mondrian2_z-foot_3.jpg|need to be tested, a third revision of the z-pulley drive, if it works it will allow to remove the remaining M5 nuts and switch from MR105zz bearings to the more common 605zz. A spring effect in the printed part is taking care of removing any play in Z, but the part need to be adapted for the height of the pulley.
+Mondrian2_plates.png|new plates arrangement, to ease color associations ;) 
+Mondrian2_7.jpg|the latest prototype, now fully carterised :)
+Mondrian2_cable-attachment_0.jpg
+Mondrian2_quick-change-head_0.jpg
+Mondrian2_integrated-endstops_0.jpg|the endstops are being integrated in the printed parts
+Mondrian2_Picam_0.jpg|one of the corner can host the pcb webcam of a RaspberryPi
+Mondrian_mini-blower_2.jpg
+Mondrian_mini-blower_1.jpg|replacing the 40x40mm fan by a mini-blower
+Mondrian_mini-blower_0.jpg
+Mondrian2_6.jpg
+Mondrian2_5.jpg
+Mondrian2_4.jpg
+Mondrian2_3.jpg
+Mondrian2_2.jpg
+Mondrian2_1.jpg|rebuilding, the latest version, in short height (for traveling with)
+FoldaRap-Mondrian_RackPinion_06.jpg|adding holes to allow access to the motor bolts even while the carriage is on the profile and the rack is in place (i.e. : you can remove the motor at any time)
+FoldaRap-Mondrian_RackPinion_05.jpg|videos : [http://www.youtube.com/watch?v=Va5FRuFCvPc],[http://www.youtube.com/watch?v=DjvcZ6JCTyQ],[http://www.youtube.com/watch?v=v300lfhE1dA],[http://www.youtube.com/watch?v=PRZAtKf6o6g],[http://www.youtube.com/watch?v=5pd_jPV0LAs]
+FoldaRap-Mondrian_adjustable_x-slider_1.jpg|video [http://www.youtube.com/watch?v=MtifasBHbDE]
+File:FoldaRap-Mondrian_adjustable_x-slider_0.jpg|adjustable play compensation
+File:FoldaRap-Mondrian_RackPinion_04.jpg
+File:FoldaRap-Mondrian_RackPinion_03.jpg
+File:FoldaRap-Mondrian_RackPinion_02.jpg
+File:Mondrian_direct-drive_01.jpg
+File:Mondrian_direct-drive_00.jpg
+File:Mondrian_RackPinion_01.jpg|rack-n-pinion version, moar printed parts ! and the nice special thing is : it's a part shared with the FoldaRap Mendel design ;)
+File:FoldaRap2_Oussama-Zaz-idea_01.jpg|interesting contribution from Oussama-Zaz (FabLab Ris-Orangis)
+File:FoldaRap2_sci-try3_13.gif|
+File:FoldaRap2_sci-try3_12.jpg|
+File:FoldaRap2_sci-try3_11.jpg|video [http://www.flickr.com/photos/watsdesign/10697601783/]
+File:FoldaRap2_sci-try3_10.jpg|
+File:FoldaRap2_sci-try3_09.jpg|
+File:FoldaRap2_sci-try3_08.jpg|
+File:FoldaRap2_sci-try3_07.jpg|
+File:FoldaRap2_sci-try3_06.jpg|
+File:FoldaRap2_sci-try3_05.jpg|
+File:FoldaRap2_sci-try3_04.jpg|with scissor + video [http://www.flickr.com/photos/watsdesign/10696519016/]
+File:FoldaRap2_sci-try3_03.jpg|video [http://www.flickr.com/photos/watsdesign/10696245475/]
+File:FoldaRap2_sci-try3_02.jpg
+File:FoldaRap2_sci-try3_01.jpg|3rd prototype with scissors (video [http://www.flickr.com/photos/watsdesign/10255392286/]
+File:FoldaRap2_11.jpg|playing with different lenght of scissors
+File:FoldaRap2_10.jpg|also back on the coming 3rd try for the scissor Z version :)
+File:FoldaRap2_cube-10_01.jpg|a simple way to clamp the belt in the extrusion
+File:FoldaRap2_cube-9_14.jpg|nice print during the summer (although a corner was broken, had time to reprint one after)
+File:FoldaRap2_cube-9_13.jpg|all the electronic :)
+File:FoldaRap2_cube-9_12.jpg|rear
+File:FoldaRap2_cube-9_first-print.jpg|First print !! (30-jun-2013)
+File:FoldaRap2_cube-9_11.jpg|quick change head (video [http://www.flickr.com/photos/watsdesign/9281118980/])
+File:FoldaRap2_cube-9_10.jpg|pen plotter mode (videos [http://www.flickr.com/photos/watsdesign/9280910430/], [http://www.flickr.com/photos/watsdesign/9281117538/])
+File:FoldaRap2_cube-9_09.jpg|not foldable yet, but still easy to carry ;-)
+File:FoldaRap2_cube-9_08.jpg|right
+File:FoldaRap2_cube-9_07.jpg|left
+File:FoldaRap2_cube-9_06.jpg|9th prototype born in the night of the 27-28 june, small and beautiful ^^
+File:FoldaRap2_cube-9_05.jpg
+File:FoldaRap2_cube-9_04.jpg
+File:FoldaRap2_cube-9_03.jpg
+File:FoldaRap2_cube-9_02.jpg|the integrated corner-extruder-idler (maybe better to have it separated)
+File:FoldaRap2_cube-9_01.jpg|M222
+File:FoldaRap2_cube-9_00.jpg|9th iteration coming thanks to this reduced Z-slider ;)
+File:FoldaRap2_09.jpg|wondering about different arrangements, moving the XY from the bed (z-motors at the base, or with the XY), or upside-down moving only the bed from the XY at the base
+File:FoldaRap2_cube-8_12.jpg
+File:FoldaRap2_cube-8_11.jpg|video [http://www.flickr.com/photos/watsdesign/8962774811/]
+File:FoldaRap2_cube-8_10.jpg|first and second print (extruder not tensioned, temp. too low)
+File:FoldaRap2_cube-8_09.jpg
+File:Foldarap_dual-reprappro2_07.jpg
+File:Foldarap_dual-reprappro2_06.jpg|second nozzle locked
+File:Foldarap_dual-reprappro2_05.jpg|height adjusted
+File:Foldarap_dual-reprappro2_04.jpg|quick mount, video [http://www.flickr.com/photos/watsdesign/8919567627/]
+File:Foldarap2_pen-plotter_03.jpg|vidéo [http://www.flickr.com/photos/watsdesign/8919571659/]
+File:FoldaRap2_cube-8_08.jpg|back with the Rumba
+File:Foldarap_dual-reprappro2_03.jpg|easy leveling : lock the first, adjust the second and lock it with the pneumatic fitting (using an hex key)
+File:FoldaRap2_modular-head_03.jpg
+File:FoldaRap2_12nozzles-bio-printing-array_la-paillasse.jpg|after a short discussion with Thomas Landrain from [http://www.lapaillasse.org/ La Paillasse] of a possible usage for 10 nozzles
+File:FoldaRap2_modular-head_mounting.jpg|mounting points dimensions
+File:FoldaRap2_modular-head_02.jpg|for those who prefer other kind of nozzle, plotter/j-head/prusa/etc. :)
+File:FoldaRap2_modular-head_01.jpg
+File:FoldaRap2_modular-head_00.jpg|modular assembly of x-carriage and plugins
+File:FoldaRap2_08.jpg
+File:FoldaRap2_rack-pinion_02.jpg|tries at lasercutting a test rack
+File:FoldaRap2_extru-lol_06.jpg
+File:FoldaRap2_extru-lol_04.jpg
+File:FoldaRap2_extru-lol_02.jpg|up to 8 :P
+File:FoldaRap2_prusa-nozzle.jpg|or a prusa nozzle, or many other eventually (easier to adapt on this horizontal mounting than on the huxley/foldarap carriage)
+File:Foldarap_dual-reprappro2_01.jpg
+File:Foldarap_dual-reprappro2_02.jpg
+File:Foldarap_dual-reprappro2_00.jpg|if only the fan could be used also to cool the printed parts
+File:Foldarap2_pen-plotter_02.jpg
+File:FoldaRap2_cube-8_07.jpg
+File:FoldaRap2_cube-8_06.jpg
+File:FoldaRap2_cube-8_05.jpg|video [http://www.flickr.com/photos/watsdesign/8748163350]
+File:FoldaRap2_cube-8_04.jpg
+File:FoldaRap2_cube-8_03.jpg|videos [http://www.flickr.com/photos/watsdesign/8748104448] [http://www.flickr.com/photos/watsdesign/8747009429] [http://www.flickr.com/photos/watsdesign/8748126678] [http://www.flickr.com/photos/watsdesign/8748138746] [http://www.flickr.com/photos/watsdesign/8748136486] [http://www.flickr.com/photos/watsdesign/8748149604] [http://www.flickr.com/photos/watsdesign/8747020899]
+File:FoldaRap2_cube-8_02.jpg|a quick and dirty belt tensioning system :P
+File:FoldaRap2_cube-8_twinY-tip.jpg|as I have one Z-motor and two Y-motors, I switched them (and the according pins in the firmware)
+File:FoldaRap2_cube-8_01.jpg|videos [http://www.flickr.com/photos/watsdesign/8748088074] [http://www.flickr.com/photos/watsdesign/8746969395] [http://www.flickr.com/photos/watsdesign/8748097454]
+File:FoldaRap2_extru-lol.jpg|or many more, just kidding :P
+File:FoldaRap2_dual-hotend_00.jpg|forgot to add that it must use two hotends (material+support) [[RepRapPro_Dual_Hotend]]
+File:FoldaRap2_multi-carriage_00.jpg|just a thought, with a rack you can have several carriages running on it :)
+File:FoldaRap2_cube-8_00.jpg
+File:FoldaRap2_rack-pinion_01.jpg|new strategy, like rack&pinion but with belts and still the printed sliders, I think I'm on something good : [http://www.flickr.com/photos/watsdesign/8736778434] [http://www.flickr.com/photos/watsdesign/8736766942] [http://www.flickr.com/photos/watsdesign/8736766150] (200mm moves at 500mm/s and 3000mm/s²accel, while I was stuck at 100mm/s before)
+File:Foldarap2_cube_26.jpg|much better than the previous try ! but not perfect yet. [http://www.flickr.com/photos/watsdesign/8736577624]
+File:Foldarap2_cube_25.jpg|[http://www.flickr.com/photos/watsdesign/8731414530] [http://www.flickr.com/photos/watsdesign/8730294751] 100mm/s max, linear moves are good but diagonal ones harder (I'm considering to leave the h-bot and have 2 y-motors and 1 x-motor on the carriage if I keep the printed sliders)
+File:Foldarap2_cube_24.jpg|the electronic side will need some tidying
+File:FoldaRap2_cube_23.jpg
+File:Foldarap2_switch-plug2.jpg
+File:Foldarap2_belt-tensioning2.jpg|details of the belt tension system (as on the kosselM, one loop in on the carriage, the other goes through it)
+File:FoldaRap2_cube_Z7_06.jpg|video, manual moves [http://www.flickr.com/photos/watsdesign/8720300774]
+File:FoldaRap2_cube_Z7_05.jpg
+File:FoldaRap2_cube_Z7_03.jpg
+File:FoldaRap2_cube_Z7_02.jpg
+File:FoldaRap2_cube_Z7_04.jpg
+File:FoldaRap2_cube_Z7_01.jpg
+File:FoldaRap2_cube_22.jpg
+File:FoldaRap2_cube_21.jpg|new iteration to assemble, and parts to reprint ^^'
+File:FoldaRap2_cube_20.jpg|after the small printed pulley + igus square bushing -> printed bushing + classic metal pulley
+File:FoldaRap2_rack-pinion_00.jpg|while I still have to assemble my last iteration and three other things to try, I'm also considering a no-belt approach (maybe more suited for huge XY tables) [http://technocraticanarchist.blogspot.fr/2010/01/high-speed-alternative-to-belts.html]
+File:FoldaRap2_cube_Z-corner.jpg|the nice detail is to keep the leadscrew in the hole of the flange ! (an M5 nut snuggly  fit inside)
+File:FoldaRap2_cube_19.jpg
+File:FoldaRap2_cube_18.jpg
+File:FoldaRap2_cube_17.jpg|the previous and current prototype (I also switched to short nema17)
+File:FoldaRap2_cube_Zbed6_02.jpg
+File:Foldarap2_cube_corner-lower_02.jpg
+File:Foldarap2_cube_16.jpg|locked with a nut
+File:Foldarap2_cube_15.jpg|printed 10t2.5 pulley (10mm diam. ^^)
+File:Foldarap2_cube_corner-lower_01.jpg
+File:grabercarsWroller.jpg|may try to use a roller based carriage [http://3d.grabercars.com/]
+File:FoldaRap2_cube_Zbed6_01.jpg|sexy z-stage
+File:FoldaRap2_XY-rp-sliders3.jpg
+File:FoldaRap2_cube_Zbed6_00.jpg|and the resulting 6th iteration that's coming (also with nema17 and larger XY-sliders to try to remove the remaining play that I had with linear bearing pads (see video [http://www.flickr.com/photos/watsdesign/8593174626][http://www.flickr.com/photos/watsdesign/8592074299])
+File:FoldaRap2_cube_14.jpg|igus QJFM-02-20, nice square bushings (video [http://www.flickr.com/photos/watsdesign/8592012593])
+File:FoldaRap2_cube_xy-slider2_01.jpg|forget about them, metal on metal will grind the aluminium they told me
+File:FoldaRap2_cube_xy-slider2_00.jpg|after a talk with albill I wanted to try using bearing instead of pads, but 603zz in this case, not the bulky 608 we usually see on this kind of sliders :)
+File:FoldaRap2_print-cooling_00.jpg|an idea of a different arrangement of the compact reprappro hotend, in which the fan may serve to cool the print at the same time
+File:FoldaRap2_cube_13.jpg|the 3 main plates (base, Z, XY), the Z extrusion are stored in the base plate for transport
+File:FoldaRap2_cube_12.jpg|once disassembled :)
+File:Foldarap2_cube_Zbed5_08.jpg|now we have two independant modules (the XY and the cube-Z) really usable, lets put everything together !
+File:Foldarap2_cube_Zbed5_07.jpg|video [http://www.youtube.com/watch?v=z5YsYz-bbQ0] [http://www.youtube.com/watch?v=g-vbY9t-bUs]
+File:Foldarap2_cube_Zbed5_06.jpg
+File:Foldarap2_cube_Zbed5_05.jpg|the blue tape work surprisingly well at holding the motor down on the plate :)
+File:Foldarap2_cube_Zbed5_04.jpg
+File:Foldarap2_cube_Zbed5_03.jpg
+File:Foldarap2_cube_Zbed5_02.jpg
+File:Foldarap2_cube_Zbed5_01.jpg
+File:Foldarap2_cube_Zbed5_00.jpg|5th iteration, the bearing pad corners are good but finally the Z-stage will be better when supported from both sides (and will be more prone to be scaled a little more before going to 3 leadscrews)
+File:Foldarap2_cube_Zbed4_07.jpg|need to rebuild the XY, some play have been introduced when scaling up from 200 to 300mm
+File:Foldarap2_pen-plotter_01.jpg
+File:Foldarap2_cube_Zbed4_06.jpg|3 points leveling
+File:Foldarap2_cube_Zbed4_05.jpg|I'm not fully satisfied but it's usable to try a second drawing :)
+File:Foldarap2_cube_Zbed4_04.jpg|video [http://www.flickr.com/photos/watsdesign/8529895297]
+File:Foldarap2_cube_Zbed4_03.jpg
+File:Foldarap2_cube_Zbed4_02.jpg
+File:Foldarap2_cube_Zbed4_01.jpg
+File:Foldarap2_cube_Zbed4_00.jpg|4th iteration : back to the 2 points z-stage, nema17 and belt (ready to switch to trapezoidal leadscrew)
+File:Foldarap2_cube_Z-bed3_04.jpg|nice try, but the nema14 are too weak for the whole z-stage at this scale ^^'
+File:Foldarap2_corner-bearing_01.jpg|
+File:Foldarap2_cube_Z-bed3_03.jpg
+File:Foldarap2_cube_Z-bed3_02.jpg|inserting the base plate
+File:Foldarap2_cube_Z-bed3_00.jpg|current version in test, now based on 300mm extrusion (as we already have the little [[FoldaRap]])
+File:Foldarap2_cube_Z-bed3_00.jpg|current version in test, now based on 300mm extrusion (as we already have the little [[FoldaRap]])
+File:Foldarap2_cube_base_02.jpg
+File:Foldarap2_cube_base_01.jpg|new strategy for the base build, the electronic plate now serve to set the distance between the extrusions to make a perfect square
+File:Foldarap2_switch-plug.jpg|need to add something to hold them on the frame like on the Foldarap 1 :)
+File:Foldarap2_bulldog-clip.jpg|thing to integrate : having replacable builds plate to avoid manipulating the z-stage
+File:FoldaRap2_cube_Z-bed3_01.jpg|third Z test : printed part could work, but need a very well built frame, will probably go with the UHMW pads instead
+File:FoldaRap2_oshw.jpg|including a first drawing !! [http://www.youtube.com/watch?v=iblqWGGPKoU]
+File:FoldaRap2_cube_Z-bed2_10.jpg|has been recorded of course ! [http://www.flickr.com/photos/watsdesign/8462311147][http://www.flickr.com/photos/watsdesign/8462329213] (need to eliminate some z wobble)
+File:FoldaRap2_cube_Z-bed2_09.jpg
+File:FoldaRap2_cube_Z-bed2_08.jpg|it will be probably powered by a [[RUMBA]] board
+File:FoldaRap2_cube_Z-bed2_07.jpg
+File:FoldaRap2_cube_Z-bed2_06.jpg|second test for a Z-stage
+File:Foldarap2_cube_Z-bed2_04.jpg|manual sliding video [http://www.flickr.com/photos/watsdesign/8454206626/in/set-72157624579053277/]
+File:FoldaRap2_codename-Mondrian_00.jpg|started some early research for a logo with a friend [https://github.com/EmmanuelG/FoldaRap2/tree/master/com github/com], then found something like I wanted to do on [http://www.thingiverse.com/thing:47288 thingiverse]
+File:FoldaRap2_scalability_01.jpg|at a point the 20x20 extrusion will start to flex a little and we may add some additional feet for a big plotter frame, but we could already scale a machine to a nice size as is :)
+File:FoldaRap2_cube_Z-bed2_03.jpg|with 3 leveling point this time
+File:FoldaRap2_cube_Z-bed2_02.jpg|another way to add the bed plate
+File:FoldaRap2_cube_Z-bed2_01.jpg|will be the second test of the Z-stage
+File:FoldaRap2_cube_Z-bed_08.jpg
+File:FoldaRap2_cube_Z-bed_07.jpg|first iteration of the Z axis (and videos too ! [http://www.flickr.com/photos/watsdesign/8447696641/][http://www.flickr.com/photos/watsdesign/8448782944/][http://www.flickr.com/photos/watsdesign/8448781998/][http://www.flickr.com/photos/watsdesign/8447692949/][http://www.flickr.com/photos/watsdesign/8448778544/])
+File:FoldaRap2_extruder_8off.jpg|(up to 8 just for fun)
+File:FoldaRap2_extruder_2off.jpg|theoretical mounting of the extruder(s)
+File:FoldaRap2_cube_Z-bed_06.jpg|why a z-belt ? -> instant Z-lift (eliminating the need of springs), and if it don't work swaping for a leadscrew is easy.
+File:FoldaRap2_cube_Z-bed_05.jpg
+File:FoldaRap2_cube_11.jpg|I hope to keep it as compact for the foldable version
+File:FoldaRap2_2nd-moving-test_01.jpg|videos ! [http://www.youtube.com/watch?v=fmRBO8UZGwM] [http://www.youtube.com/watch?v=VMFyddUqL4o] [http://www.youtube.com/watch?v=Z_ZIxBe9NYc] [http://www.youtube.com/watch?v=gNkmWfBbvvU] [http://www.youtube.com/watch?v=4wNQFaL75jI]
+File:Foldarap2_belt-tensioning.jpg
+File:Foldarap2_cube_10.jpg
+File:Foldarap2_cube_09.jpg
+File:FoldaRap2_xy-platform_01.jpg
+File:FoldaRap2_cube_08.jpg
+File:FoldaRap2_cube_07.jpg
+File:FoldaRap2_corner-motor_01.jpg|new corner-motor, enclosed
+File:FoldaRap2_07.jpg
+File:FoldaRap2_06.jpg
+File:FoldaRap2_05.jpg
+File:FoldaRap2_04.jpg|the intermediate and long term versions
+File:FoldaRap2_cube_06.jpg
+File:FoldaRap2_bearing-pad_on-extrusion_02.jpg
+File:FoldaRap2_bearing-pad_on-extrusion_01.jpg|with a bolt long enough, we could even fix a pad directly onto an extrusion
+File:FoldaRap2_cube_Z-bed_04.jpg
+File:FoldaRap2_cube_Z-bed_03.jpg
+File:FoldaRap2_cube_Z-bed_02.jpg
+File:FoldaRap2_corner_02.jpg|third iteration, a little sturdier
+File:FoldaRap2_corner_01.jpg|the corner allowed some flex in the cube (since the extrusion profile are not edge to edge), but the new one is much better :)
+File:FoldaRap2_y-slider_pad_01.jpg
+File:FoldaRap2_y-slider_printed_01.jpg
+File:FoldaRap2_cube_05.jpg|sliding video [http://www.flickr.com/photos/watsdesign/8401565163/in/set-72157624579053277/]
+File:FoldaRap2_cube_04.jpg
+File:FoldaRap2_cube_03.jpg
+File:FoldaRap2_cube_02.jpg
+File:80-20_linear-bearing-pads.jpg|80/20 linear bearing pads, the solution taken from the video "MechBass", if printed parts aren't good enough
+File:10mm-leadscrew-2mm-pitch.jpg|I like the simplicity of using m5 rods, but I want to try a real leadscrew just to experience the difference (or a belt-driven Z stage, as in the Printxel)
+File:FoldaRap2_cube_Z-bed_01.jpg|some researches for the Z, sliding on the four corners to avoid the Z wobble of the gantry a la makerbot2
+File:FoldaRap2_cube_parts.jpg|few printed parts, and few type of parts (central symmetry powa)
+File:FoldaRap2_cube_01.jpg|I love the modularity of using extrusions instead of laser cut sheets (300mm extrusion version, similar to an Ultimaker), this one may host 4 hotends (if you place two [[RepRapPro_Dual_Hotend|reprappro dual mod]] on each side of the carriage)
+File:FoldaRap2_cube.jpg|intermediate iteration to validate the [[H-bot]] part of the machine, an easily scalable cube, or just replace some corners and you can make it foldable :)
+File:FoldaRap2_coreXY_test_01.jpg|(once hooked to the Foldarap000 mainboard) and after some tries, it moves as I want to !! ^^ videos [http://www.flickr.com/photos/watsdesign/8301340461/][http://www.flickr.com/photos/watsdesign/8301387177/]
+File:FoldaRap2_coreXY.jpg|fortunately there is only 4 possible combinations of true/false in the firmware, just try and see which one is good
+File:FoldaRap2_comparison_01.jpg|comparing the footprint with the Foldarap000 (same print surface)
+File:FoldaRap2_xy-frame_04.jpg|and a short video to show manual moves [http://www.flickr.com/photos/watsdesign/8300386298/] (you really need to build a h-bot to understand how it works ^^')
+File:FoldaRap2_corner_motor_01.jpg|the pulley need a short grub screw, or it will rub against the printed part sides
+File:FoldaRap2_y-bearings_02.jpg
+File:FoldaRap2_y-bearings_01.jpg|the 603zz are a perfect fit
+File:FoldaRap2_xy-frame_03.jpg|y-sliding video [http://www.flickr.com/photos/watsdesign/8292892518/in/set-72157624579053277/]
+File:FoldaRap2_xy-frame_02.jpg|there is a 2mm gap between the profiles
+File:FoldaRap2_xy-frame_01.jpg
+File:FoldaRap2_corner_bearing_01.jpg
+File:FoldaRap2_03.jpg|starting over... the corners use much less material this time.
+File:FoldaRap2_sci-try2_05.jpg|the sliders are a critical part, for better wear resistance they may be coated with some ptfe tape or even machined in ptfe (if printed pla wear too quickly)
+File:FoldaRap2_sci-try2_04.jpg|we need also a belt-tensioning system, maybe in the corners (at the motors or bearings corners), but I hope the zip-tie trick will be sufficient.
+File:FoldaRap2_sci-try2_03.jpg|for this try the shape of the scissor is very basic, maybe a shape like a "S" could be better
+File:FoldaRap2_sci-try2_02.jpg|ideally (for long term usage) we should add a ptfe insert as an axis and between the two scissors (something like a piece of tube or a machined part)
+File:FoldaRap2_sci-try2_01.jpg|plus two short videos : folding [http://www.flickr.com/photos/watsdesign/8275001331/in/set-72157624579053277/] unfolding [http://www.flickr.com/photos/watsdesign/8276066888/in/set-72157624579053277/]
+File:Foldarap2_Z-sliders_01.jpg
+File:FoldaRap2_sci-try1_04.jpg|and there is a video too [http://www.flickr.com/photos/watsdesign/8258630441/in/set-72157624579053277/] :)
+File:FoldaRap2_sci-try1_03.jpg
+File:FoldaRap2_sci-try1_02.jpg
+File:FoldaRap2_sci-try1_01.jpg
+File:FoldaRap2_02.jpg
+File:FoldaRap2_lego-expended.jpg
+File:FoldaRap2_lego-folded.jpg
+File:FoldaRap2_XY-platform_minicnc.jpg|the xy platform may serve for other light application (mini laser engraver?)
+File:FoldaRap2_belt-path.jpg|H belt path for the XY, and below the one that synchronize the four Z-scissors
+File:FoldaRap2_Z-sliding-scissors_01.jpg
+File:FoldaRap2_XY-H_01.jpg
+File:20x20_T2.5_624zz.jpg
+File:FoldaRap2_01.jpg
+File:FoldaRap_sketch.jpg
+</gallery>
+
+==Exemples of size scaling==
+The Mondrian can be easily scaled in Z but it's more difficult to do the same in XY, that why we also designed the RepRap [[Alto]]
+
+===Small===
+===Medium===
+[[File:Mondrian2_332_333_3310.jpg|400px]]
+
+From left to right (3310, 332, 333)
+
+===XL===
+A huge Mondrian, using 70cm and 100cm profiles. This one needed two motors and two belt for the Z axis
+
+<gallery perrow=3  widths=400px heights=300px>
+File:FoldaRap2_M71010_04.jpg|first print : the usual open-hardware logo
+File:FoldaRap2_M71010_03.jpg|it's working !
+File:FoldaRap2_M71010_03_draw.jpg| video [http://www.flickr.com/photos/watsdesign/10329415743/in/set-72157636655229575]
+File:FoldaRap2_M71010_02.jpg|let's see if it's truly scalable ^^ (note : all the plastic parts are taken from the 300mm prototype, excepted for the red square braces)
+File:FoldaRap2_M71010_01.jpg|a giant Mondrian ! (70x100x100cm)
+</gallery>
+
+
+==External links, media/press, etc.==
+# [https://github.com/blog/1465-stl-file-viewing Github] mentioning an "awesome" project among others ^^
+
+==More inspiration==
+*Scissor Z
+**http://kmoddl.library.cornell.edu/model.php?m=506
+**[[File:Wolfman_wolfhbot_scissorlift.jpg|200px]]
+**from BigBot http://blog.teil3.ch/post/2012/04/29/bigBot-Z-Achse-Scherenlift
+<videoflash>qpffEF9Jew0|320|240</videoflash>
+
+
+*H-XY
+<videoflash>Hc0ADpQ6FBg|320|240</videoflash>
+<videoflash>FP2ciUBT6nY|320|240</videoflash>
+<videoflash>uqW3t7c3u4M|320|240</videoflash>
+<videoflash>_EWfmcWAz-M|320|240</videoflash>
+
+*From http://forums.reprap.org/read.php?1,163243 remember to disable the idle-motor line in marlin to activate properly the CoreXY feature
+
+*Direct sliding on the aluminium frame
+<videoflash>5UYMnzXQEtw|320|240</videoflash>

@@ -1,0 +1,89 @@
+{{Development:Stub}}
+{{Development
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Example_User
+|reprap = ?
+|categories = [[:Category:Examples|Examples]]
+}}
+
+<br/>
+{{notice2|The [[Example]] page is a tutorial and resource for creating a new development page|
+Create your new page by logging in, editing the URL of any wiki page, and then clicking "edit".  By clicking edit on this page you can see how the examples presented here are written and use them in your new page as needed, and deleting unnecessary parts.}}
+
+This page represents an example [[:Category:Development|development page]] and showcases many features that can be used in creating new development pages.
+__TOC__
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?31 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?31,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=Working Notes.  This is a stub!=
+''Everything below this point is working notes.''
+Here is a '''basic photo example''', which is '''resized''' to 400 pixels wide, and on the '''left''' hand side of the screen. 
+
+[[Image:example.jpg|left|400px|This is 400 pixels wide, and on the left.]]
+ 
+'''Here is the Mediawiki code to make that''': <nowiki>[[Image:example.jpg|left|400px|This is 400 pixels wide, and on the left.]]</nowiki>
+
+Text text text text text text text text text text text text text text text text. 
+Text text text text text text text text text text text text text text text text. 
+Text text text text text text text text text text text text text text text text. 
+Text text text text text text text text text text text text text text text text. 
+Text text text text text text text text text text text text text text text text.
+Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text.
+
+=Forum thread?=
+http://dev.forums.reprap.org/
+
+
+
+=Text=
+Text text text text [[Example]] text text text!  I, ([[User:Example User|Example_User]]) made it because it's cool and [[Interesting]], because I made it with a [[RepRap]], text text text text text text text text innovative new RepRap.  Share and Enjoy!  (This page was made using the wiki page [[Example]] as a model.)  text text text text text text text text.
+
+==Image Example==
+[[Image:example.jpg|thumb|This is a thumbnail]]
+
+==Related Projects==
+Text text text text [[New Example]]. [[Another Example]] text text text text text text text text.
+
+=Files and Parts=
+=Sub Assemblies and Related=
+Text text text text [[Example/SubAssembly]] and [[Related Example]] text text text text text text text text text text text text text text text.  
+
+=Downloads=
+*[[Image:uploaded_files_example.zip]]
+*[[Image:even_more_example_files.zip]]
+*[[Image:example_part.stl]]
+*[[Image:other_example_part.stl]]
+
+=Photos and Drawings=
+<gallery>
+Image:Wiki.png
+Image:Example.jpg|Captioned
+Image:Wiki.png
+Image:Example.jpg|[[Help:Contents/Links|Links]] can be put in captions.
+Image:Wiki.png
+Image:Example.jpg|Full [[MediaWiki]]<br />[[syntax]] may now be used…
+</gallery>
+
+=More Examples=
+*[[Flickr Example]]
+*[[Video Example]]
+
+=Huge Image=
+[[Image:example.jpg|frame|right| Really big example images with lots of descriptive text are a fun part of documentation.]] Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. 
+
+{{Example Artifacts}}

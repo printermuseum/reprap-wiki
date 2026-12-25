@@ -1,0 +1,51 @@
+{{MultiDevelopment}}
+{{Development
+|status = Unknown
+|description = 
+|author = 
+|reprap = Darwin
+|categories = Thermoplastic Extruder 1.0
+}}
+
+==Design==
+* [http://reprap.org/bin/view/Main/ExtruderImprovementsAndAlternatives#Direct_drive  Direct Drive -Does not use flexible steel cable]
+* [http://reprap.org/bin/view/Main/ExtruderImprovementsAndAlternatives#No_support_gear_bush_holder  No-support gear bush holder]
+* [http://reprap.org/bin/view/Main/ExtruderImprovementsAndAlternatives#High_temperature_heater_design  High-temperature heater design]
+* [http://reprap.org/bin/view/Main/ExtruderImprovementsAndAlternatives#Very_simple_nozzle  Very simple nozzle]
+* [http://reprap.org/bin/view/Main/ExtruderImprovementsAndAlternatives#Nozzle_valve  Nozzle valve]
+* [http://reprap.org/bin/view/Main/ExtruderImprovementsAndAlternatives#Embedded_bearings  Embedded bearings]
+* [[Hardware Store (HS) Extruder]]
+*Geared - Goes slower, but provide more control on the amount extruded
+*Grub Screw in lower end of PTFE Insulator to help hold the brass barrel when using higher temperatures 
+*Drive screw can be smooth for most of it's length. It reportedly only needs about 7 complete threads to dig in, the rest just add friction.
+* [http://sites.google.com/site/renoirsrants/reprap/renoir1-extruder-0-01?pli=1 Quick and dirty design] - Needs more work
+* [http://sites.google.com/site/renoirsrants/renoir2-extruder Welding tip nozzle v2]
+* [http://sites.google.com/site/renoirsrants/reprap/renoir3-extruder Welding tip nozzle v3] 
+* [http://sites.google.com/site/renoirsrants/reprap/renoir2-extruder-drive Simple star screwdriver drive] - works OK, needs refinement
+* [http://sites.google.com/site/renoirsrants/coach Coach Bolt Drive hack]
+
+==Materials==
+===Barrel===
+**Machined out of a brass bolt. 
+**Aluminum has been used successfully.
+**[http://3dreplicators.com/New%20Front%20Page/Documentation/Extruder/Mk%201%20Extruder%20Barrel.htm  Combination of stiff copper tubing and copper plate brazed together was used by Forrest Higgs].
+
+===Orifice===
+*Mechanical pencil tip was reported to have heating problems.
+*[http://www.halfords.com/webapp/wcs/stores/servlet/product_storeId_10001_catalogId_10151_productId_207231_langId_-1_categoryId_165727 0.6mm MigMate Welding tips from Halfords] (5 for 4.99) - work ok when drilled out to 3mm, premade 0.6mm nozzle with m5 thread
+
+===Barrel dielectric material===
+*Furnace cement is now the officially recommended material.
+*Both High-Temp JB weld and bar-b-que paint degrade after a hundred hours or so.
+===Pump===
+*Piston Pump
+This could handle a liquid, slurry or paste, and even small pellets. Pistons can be either single acting, pushing material through a one-way-valve only on the out stroke, or double acting, having one-way-valves on each side and pumping on both the out and in strokes. There can be 2 or more valves working in sequence to provide a more consistent pressure and rate of delivery. For liquids or pastes, the feed to the piston would also be a one-way-valve, such as a flapper valve. For pellets, it would be easiest to use single acting pistons with an opening on the top at the end of the pull back stroke so that fresh pellets could fall into the now empty piston chamber. Depending on the amount of pressure exerted, heat would also need to be applied.
+*Gear Positive Displacement Pump
+Two identical gears in a figure 8 shaped cavity expel all the liquid (or particles) between the gear teeth when they mesh, but move the material around the outside in the small cavities between the gear teeth and the sides of the chamber. Automotive oil pumps work this way to push the oil out under high pressure to squeeze through the entire engine.
+
+===Insulator===
+*Originally designed to be made from PTFE (Teflon
+*PEEK (w/o fiberglass reinforcement is reported to work) [[Make Thermal Barrier With Drill Press]]
+*Concrete has been reported not to work (tried by vik, who still hasn't supplied details)
+*Drywall mud (shrinks and cracks horribly, tried by John Gilmore)
+*wood - [http://www.flickr.com/photos/mattw/4556588020/ apparently] university of washing ME department is using it successfully

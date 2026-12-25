@@ -1,0 +1,146 @@
+{{Languages|NEMA 17 Stepper motor}}
+----
+
+{{Vitamin
+|name = NEMA 17 Stepper motor
+|image = Motor-pap.png
+|description = A NEMA 17 sized stepper motor.
+|wikipedia = [[Wikipedia:Stepper motor|Stepper motor]]
+}}
+
+[[image:RepRap-NEMA-17.jpg|thumb|another NEMA-17 size motor]]
+
+
+A '''NEMA 17 stepper motor''' is a [[Stepper motor|stepper motor]] with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a [[NEMA 14 Stepper motor|NEMA 14]], but this also means it has more room to put a higher torque. However, its size is ''not'' an indication of its power.
+
+== Dimensions ==
+[[File:Step motor nema 17 stepper motor.jpg|450px]]
+
+
+== Common Stepper Motor Models ==
+
+The most commonly used stepper motors in Reprap&ndash;based 3D printers are the Kysan 1124090/42BYGH4803, Rattm 17HS8401, and Wantai 42BYGHW609.
+ 		 	
+However, motors close to NEMA 17 size, with approximately the following specifications, can also work:
+
+* 1.5A to 1.8A current per phase
+* 1-4 volts
+* 3 to 8 mH inductance per phase
+* 44 N&middot;cm (62oz&middot;in, 4.5kg&middot;cm) or more holding torque
+* 1.8 or 0.9 degrees per step (200/400 steps/rev respectively)
+
+''You are welcome to add information on any stepper motor you encounter, but please add only steppers (not other motors), which were tested to actually work on some or all printers.''
+
+<!-- Please keep the tables in manufacturer-alphabetical order! -->
+{| class="wikitable sortable" 
+
+! Model !! Holding Torque !! Rated voltage !! Shaft !! Step angle !! Motor length !! Rated current !! Inductance
+|-
+| 42HS02 || 0.22 Nm ||   ||  || 1.8° || 1.34（40mm） || 0,4A || 21±20% mH
+|-
+| 42HS03 BiPolar Parallel ||  0.47 Nm ||  ||  || 1.8° || 1.89 (48mm) || 1,4A || 4±20% mH
+|-
+| 42HS03 BiPolar Series || 0.47 Nm ||  ||  || 1.8° || 1.89 (48mm) || 0,7A || 16±20% mH
+|-
+| 42HS03 UniPolar || 0.34 Nm ||  ||  || 1.8° || 1.89 (48mm) || 1.0A || 4±20%  mH
+|-
+|  42HT47|| 44&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm Dual || 1.8° || 47&nbsp;mm
+|-
+| 42SHD0404-22 || 52&nbsp;N&middot;cm || 3.84&nbsp;V || Ø&nbsp;5&nbsp;mm Single || 1.8° || 48&nbsp;mm 
+|-
+| 42BYGH4803(SKU&nbsp;1124030)|| 54.0&nbsp;N&middot;cm || 4.2&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 48&nbsp;mm
+|-
+| 42BYGH4803-DC (SKU&nbsp;1124090) || 54.0&nbsp;N&middot;cm || 4.2&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 48&nbsp;mm 	
+|-	
+| LDO-42STH47-1684A || 50&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm single or dual || 1.8° || 47&nbsp;mm || 1.68A || 2.8 mH
+|-	
+| LDO-42STH47-1684AC || 50&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm single or dual || 1.8° || 47&nbsp;mm || 1.68A || 2.8 mH
+|-	
+| 4118S-62-07|| 31&nbsp;N&middot;cm || &nbsp; || Ø&nbsp;5&nbsp;mm || 1.8° || 34&nbsp;mm 
+|-
+| 17HS4417 || 40.0&nbsp;N&middot;cm || 2.6&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 40&nbsp;mm || 1.7A || 2.8 mH
+|-
+| SM-42BYG011-25 || 23.0&nbsp;N&middot;cm || 12&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 34&nbsp;mm || 0.33A || 46 mH<ref>With such inductance, this stepper is incapable of any speed and is unusable for a printer, as are most very low current steppers.</ref>
+|-	
+| 17HS1011-20B || 28.0&nbsp;N&middot;cm || 4.8&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 34&nbsp;mm 
+|-
+| 17HS3001-20B || 40.0&nbsp;N&middot;cm || 2.0&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 40&nbsp;mm || 1.2 A || 4.5 mH
+|-
+| 17HS5005-S24 || 44.0&nbsp;N&middot;cm || 3&nbsp;V || Ø&nbsp;5&nbsp;mm double || 1.8° || 48&nbsp;mm 
+|-
+| 17HS6002-27B || 65.0&nbsp;N&middot;cm || 4.05&nbsp;V || Ø&nbsp;5&nbsp;mm single flat|| 1.8° || 60&nbsp;mm 
+|-
+| 17HD2038E || 45.0&nbsp;N&middot;cm || &nbsp; || Ø&nbsp;5&nbsp;mm single || 1.8° || &nbsp; 
+|-
+| 17HS19-1684S || 55&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 47&nbsp;mm || 1.68A || 2.8mH
+|-
+| KH42JM2B087C || 33&nbsp;N&middot;cm || 6.7&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 42&nbsp;mm
+|-
+| SY42STH47-1206A || 31.1&nbsp;N&middot;cm || 4.0&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 40&nbsp;mm || 1.2A || 2.8 mH
+|-
+| SY42STH47-1504A || 55.0 N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm || 1.8° || 47&nbsp;mm 
+|-
+| SY42STH47-1684A || 43.1&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm single || 1.8° || 48&nbsp;mm
+|-
+| SY42STH47-1684B || 43.1&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm double || 1.8° || 48&nbsp;mm
+|-
+|TB35HT36-1004A || 35.3&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm single|| 1.8° || 36&nbsp;mm
+|-
+|TB35HT36-1004B || 35.3&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm double|| 1.8° || 36&nbsp;mm
+|-
+|QSH4218-51-049 || 49&nbsp;N&middot;cm || &nbsp; || Ø&nbsp;5&nbsp;mm || 1.8° || 47&nbsp;mm 
+|-
+| 42BYGH W811 || 47.0&nbsp;N&middot;cm || 3.1&nbsp;V || Ø&nbsp;5&nbsp;mm || 1.8° || 48&nbsp;mm || 2.5A || 1.8 mH 
+|-
+| 42HB34F103AB || 23.5&nbsp;N&middot;cm || &nbsp; || Ø&nbsp;5&nbsp;mm single || 1.8° || 34&nbsp;mm 
+|-
+| 42SHD0412-175S || 44&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;8mm&nbsp;mm dual L175mm || 1.8º || 44&nbsp;mm 
+|-
+| 1704HS168A || 54&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm single flat|| 1.8° || 48&nbsp;mm || 1.68A || 2.8mH
+|-
+| 1703HS168A || 44&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm single flat|| 1.8° || 40&nbsp;mm || 1.68A || 3.6mH
+|-
+| 1704HD150AW || 55&nbsp;N&middot;cm || 4.2&nbsp;V || Ø&nbsp;5&nbsp;mm single flat|| 1.8° || 48&nbsp;mm
+|-
+| JK42HS34-1334AC || 22&nbsp;N&middot;cm || 2.8&nbsp;V || Ø&nbsp;5&nbsp;mm single flat|| 1.8° || 34&nbsp;mm || 1.33A || 2.5mH
+|-
+| 17HS16-2004S1 || 45&nbsp;N&middot;cm || - || Ø&nbsp;5&nbsp;mm single flat|| 1.8° || 40&nbsp;mm || 2A || 2.6mH
+|-
+| 17HS24-1206S || 65&nbsp;N&middot;cm || - || Ø&nbsp;5&nbsp;mm single flat|| 1.8° || 60&nbsp;mm || 1.2A || 7mH
+|-
+| 17HS6002-N27BA || 65&nbsp;N&middot;cm || 4.05&nbsp;V || Ø&nbsp;5&nbsp;mm single flat|| 1.8° || 60&nbsp;mm || 1.5A || 6.5mH
+|-
+| 17HS8401B || 52&nbsp;N&middot;cm || - || Ø&nbsp;5&nbsp;mm double || 1.8° || 48&nbsp;mm || 1.8A || 3.2mH
+|-
+|-
+|}
+
+== 0.9° Stepper Motor Models ==
+
+{| class="wikitable sortable" 
+
+! Model !! Holding Torque !! Rated voltage !! Shaft !! Step angle !! Motor length !! Rated current !! Inductance
+|-
+| 42BYGHM809 || 48&nbsp;N&middot;cm || 3.06&nbsp;V || Ø&nbsp;5&nbsp;mm no flat|| 0.9° || 48&nbsp;mm || 1.7A || 2.8mH
+|-
+| 17HM19-2004S || 46&nbsp;N&middot;cm || - || Ø&nbsp;5&nbsp;mm|| 0.9° || 48&nbsp;mm || 2A || 3mH
+|-
+|}
+
+== Geared stepper ==
+
+{| class="wikitable sortable" 
+
+! Model !! Holding Torque !! Rated voltage !! Shaft !! Step angle !! Motor length !! Rated current !! Inductance || Gear ratio
+|-
+| 1040222 || 220&nbsp;N&middot;cm || 2.6&nbsp;V || Ø&nbsp;8&nbsp;mm single flat|| 1.8° || 34+27&nbsp;mm || 1A || 3.5 mH || 5.2:1
+|-	
+| 17HS1070-C5X|| 260&nbsp;N&middot;cm || 2&nbsp;V || Ø&nbsp;8&nbsp;mm single flat|| 1.8° || 34+27&nbsp;mm || 1.3A || 2.4 mH || 5:1
+|-	
+| 1702HS040-AWP518|| 260&nbsp;N&middot;cm || 12&nbsp;V || Ø&nbsp;8&nbsp;mm single flat|| 1.8° || 34+31&nbsp;mm || 0.4A || 37 mH || 5.18:1
+|-
+|}
+
+{{reflist}}
+
+[[Category:Vitamin]] [[Category:Stepper motors]]

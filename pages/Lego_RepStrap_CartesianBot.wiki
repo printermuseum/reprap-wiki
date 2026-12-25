@@ -1,0 +1,43 @@
+{{Development
+|status = experimental
+|name = Lego Rep Strap
+|description = A Cartesian Bot type repstrap built from Lego 
+|license = 
+|author = davidra
+|reprap = Darwin
+|image = LegoRepstrap.jpg
+|categories = [[Category:Lego]][[:Category:Lego|Lego]], [[Category:RepStrap]][[:Category:RepStrap|RepStrap]]
+}}
+
+__TOC__
+== Ethos ==
+
+Use Lego as much as possible. At least use Lego for all parts that aren't off-the-shelf standard hardware, and all moving parts.
+
+OK to use non-Lego for large rigid parts that would require a vast quantity of lego bricks, i.e. the base-board and the stand / pedestal that mounts the Z axis and print head.
+
+== Progress ==
+X,Y and Z axes have smooth movement and no noticeable play. [[OptoEndstop_2.1]] works and senses limits. The Lego extruder can drive a feed rod. Next step is to finish the extruder by adding the hot parts and not melting my Lego bricks.
+
+Will submit details of Lego construction once the entire machine is verified to print accurately.
+
+== Mechanical Design ==
+
+The arrangement of motors and axes is based on the [[McWire_Cartesian_Bot_1_2_%28Death_March:_Do_not_build!!!%29 ]]. The object is printed onto a stage that moves coplanar to the ground plane in X and Y; the print head moves in Z only (ie, up and down).
+
+== Motors ==
+
+Extruder driven by Lego technic motor. Lots of information about [http://www.philohome.com/motors/motorcomp.htm Lego technic motors here].
+
+Axes driven by Keling KL23H276-30-8B in a unipolar configuration using [[Stepper_Motor_Driver_1.1]] and the instructions for the Keling motors on the [[StepperMotor]] page.
+
+== Electronics ==
+
+The electronics are from [[Darwin]] specifically [[Generation_2_Electronics]]. A [http://www.ladyada.net/make/boarduino/ breadboard-compatible Arduino clone] is used.
+
+== Further reading ==
+* [http://lego-repstrap.blogspot.com.au/ Development Blog]
+
+* [[Lego_RepStrap]]
+
+* [[LegoStrap]]

@@ -1,0 +1,156 @@
+== Descrições == 
+
+; '''Borboletas:''':são peças plásticas utilizadas para facilitar o ajuste de nivelamento da base aquecida. Ao girar as borboletas, elas rodam as porcas que estão dentro delas fazendo com que a base suba ou desça, dependendo do sentido de rotação, permitindo assim a calibração do nivelamento da base de impressão.
+; '''Termistor:''' :componente eletrônico em que a relação entre tensão e corrente elétrica é linear, variando com a temperatura. Usado para medir a temperatura.
+; '''Base aquecida:''' :é uma placa de circuito impresso que esquenta por meio da passagem de corrente elétrica.
+
+
+
+
+== Fiação da base aquecida ==
+
+A '''base aquecida''' tem 2 ligações: uma para o '''termistor''', que irá continuamente medir a temperatura da base, cuja fiação será chamada de '''fiação de temperatura''', e outra para passagem da corrente elétrica que aquece a base, denominada '''fiação de aquecimento'''.
+
+
+
+
+==Componentes==
+
+{| class="wikitable sortable" border="1" style="text-align:center;"
+|-
+! scope="col" class="unsortable" | Imagem
+! scope="col" | Quantidade
+! scope="col" | Nome
+|-
+| [[Image:mm3d_baseaquecida.jpg|150px]] || 1 || base aquecida
+|-
+| [[Image:mm3d_cabocristal.jpg|150px]] || 1 || cabo cristal (cabo de aquecimento) 
+|-
+| [[Image:mm3d_cabo90cm_04.jpg|150px]] || 1 || cabo 90cm (cabo de temperatura)
+|-
+| [[Image:mm3d_termistor.jpg|150px]] || 1 || termistor
+|-
+| [[Image:mm3d_conector.jpg|150px]] || 1 || conector
+|-
+| [[Image:mm3d_fitaKapton.jpg|150px]] || 1 || fita kapton
+|}
+
+
+
+
+== Aquecimento ==
+
+Olhando os detalhes da placa, você perceberá que se trata de uma placa de circuito impresso, onde as trilhas do circuito estão dispostas em forma de zigue-zague, de modo a distribuir da forma mais uniforme possível o aquecimento da placa. 
+
+
+1.1) Em um dos extremos deste mesmo lado encontram-se os terminais onde o '''cabo de aquecimento''' deverá ser soldado. Para isso, separe os fios na extremidade do '''cabo cristal''', descasque as pontas e solde-as no local indicado no verso da '''base aquecida'''.
+
+[[File:mm3d_baseaquecidaverso.jpg|200px]]
+[[File:mm3d_cabocritaldividido.jpg|200px]]
+[[File:mm3d_cabocritalsoldado.jpg|200px]]
+
+
+1.2) Dobre o '''cabo de aquecimento''' para a direita, de maneira que ele saia na metade do lado direito da '''base aquecida''' e prenda-o com '''fita Kapton'''.
+
+[[File:mm3d_baseaquecidaecabocrital.jpg|200px]]
+
+
+1.3) Separe os fios da outra extremidade do '''cabo de aquecimento''', descasque as pontas e divida os fios internos em duas partes semelhantes, obtendo-se 4 pontas ao final da divisão. Insira cada ponta em dos terminais do '''conector''', sem ultrapassar a aba retangular (segunda aba do terminal), e dobre as abas sobre o fios.
+
+[[File:mm3d_cabodeaquecimentoeterminaldoconector.jpg|200px]]
+
+
+1.4) Insira as pontas do '''cabo de aquecimento''', preparadas no passo anterior, no '''conector''' e isole os fios descascados, que estão entre o '''conector''' e o '''cabo cristal''', com '''fita kapton'''.
+
+[[File:mm3d_cabodeaquecimentoeconector1.jpg|200px]]
+[[File:mm3d_cabodeaquecimentoeconector2.jpg|200px]]
+
+
+
+
+
+== Temperatura ==
+
+2.1) Separe os fios na extremidade do '''cabo de temperatura''', descasque as pontas e solde-as aos terminais do '''termistor'''.
+
+[[File:mm3d_termistorsoldadoaocabodetemperatura.jpg|200px]]
+
+
+2.2) Isole os terminais do '''termistor''' com '''fita kapton''' para evitar que haja curto-circuito, pois se isso ocorrer a medição de temperatura resultante será incorreta. Portanto, primeiramente, envolva a '''fita kapton''' em um dos terminais para depois passá-la ao redor dos dois, assegurando-se de que o isolamento foi concretizado.
+
+[[File:mm3d_isolamentodosterminaisdotermistor1.jpg|200px]]
+[[File:mm3d_isolamentodosterminaisdotermistor2.jpg|200px]]
+
+
+2.3) Após soldar os terminais do '''termistor''' e fazer o isolamento elétrico, o '''termistor''' deve ser fixado no centro da '''base aquecida''', utilizando '''fita kapton'''. A saída do '''cabo de temperatura''' deve ser do lado direito da '''base aquecida''', assim como o '''cabo de aquecimento'''.
+
+[[File:mm3d_baseaquecidaetermistor.jpg|200px]]
+
+
+
+
+
+== Preparação das '''borboletas''' ==
+
+
+3.1) A '''borboleta''' já tem um furo em forma hexagonal para a inserção de uma '''porca M3'''.
+
+[[Image:MM_nutwing_1.JPG|200px]]
+
+
+3.1.1) Mas nem sempre o formato do furo é perfeito e portanto precisa ser corrigido. Primeiro utiliza-se algum instrumento fino para alargar o furo central da borboleta de forma que passe pelo menos o parafuso.
+
+[[Image:MM_nutwing_2.JPG|150px]]
+[[Image:MM_nutwing_3.JPG|150px]]
+[[Image:MM_nutwing_4.JPG|150px]]
+[[Image:MM_nutwing_5.JPG|150px]]
+
+
+3.1.2) Atarrache uma '''porca M3''' no parafuso e utilize um ferro de solda para esquentar a porca enquanto faz pressão de forma que a porca seja inserida no plástico. O parafuso nesse estágio garante que a porca seja inserida perpendicularmente.
+
+[[Image:MM_nutwing_6.JPG|200px]]
+[[Image:MM_nutwing_8.JPG|200px]]
+[[Image:MM_nutwing_9.JPG|200px]]
+
+[[Image:MM_nutwing_11.JPG|200px]]
+[[Image:MM_nutwing_12.JPG|200px]]
+[[Image:MM_nutwing_13.JPG|200px]]
+
+
+
+
+
+== Instalação da base aquecida ==
+
+
+4.1) A base aquecida é fixada na placa de acrílico usando '''parafusos M3x25'''. A altura inicial da base deve ser aproximadamente a o tamanho do parafuso utilizado, ou seja, a porca com borboleta deve ser colocada o mais perto da extremidade possível. A sequência, a partir da cabeça do parafuso, deve ser:
+* '''arruela M3'''
+* '''base aquecida'''
+* '''mola de diâmetro igual a 3mm'''
+* '''chapa de acrílico'''
+* '''porca com borboleta'''
+
+[[Image:MM_nutwing2.JPG|200px]]
+[[Image:MM_nutwing3.JPG|200px]]
+[[Image:MM_nutwing1.JPG|200px]]
+
+
+4.2) Repita o processo para cada canto da '''base aquecida'''
+
+[[Image:mm3d_baseaquecidapronta2.JPG|200px]]
+
+
+
+
+==Próxima etapa==
+
+
+Você concluiu a montagem da '''base aquecida''' da sua [[Metamáquina 3D]]. 
+
+[[Image:mm3d_baseaquecidapronta.jpg|thumb|400px|Como sua Metamáquina 3D deve estar ao final desta etapa]]
+
+'''Agora, o próximo passo é montar a parte elétrica e eletrônica.'''
+
+'''''[[Metamaquina 3D/Instruções de montagem/Eletrônica e fiação | Clique aqui para avançar para a próxima etapa]].'''''
+
+[[Category:Metamaquina 3D]]

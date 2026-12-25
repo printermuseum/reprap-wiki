@@ -1,0 +1,47 @@
+{{Template:Mendel Documentation Header|Mechanical Construction}}
+
+== Preparation ==
+
+Find a '''flat, horizontal''' surface to set your printer on
+
+
+== Z-axis ==
+
+* Hang a plumb line from the top of the Z-bar to make sure it is vertical. 
+* If you have followed the [http://reprap.org/wiki/Mendel_assembly_notes#Jig_and_Measurement_distances jigging procedure] carefully this axis will be square. 
+* However, if not, perpendicularity is achievable by the following steps:
+# Check that the surface which you're measuring on is horizontal.
+# Adjust the lengths of the frame sides by slackening/tightening the nuts at the frame vertices to change the shape of the triangle. 
+** You will need to loosen the Z-bars before the triangles will change shape.
+
+== Y-axis ==
+
+Use the RP spacer: bed-height-spacer-31mm_1off [http://objects.reprap.org/mediawiki/images/d/dd/Printed-parts-glossary.PNG] to get a consistent distance between the Y-bar and the underside of the bed for all four corners.
+
+== X-axis ==
+
+# Lower the nozzle to one corner of the bed, leaving a nozzle/bed gap thin enough to slide a piece of paper into.
+# Remove the paper. 
+# Disengage the Z-belt by loosening the bearing on the tensioner bracket. 
+# Slide the carriage to the other end of the X-axis and rotate the relevant Z-axis leadscrew until the nozzle/bed gap is the same (using paper again). 
+# Take the carriage back and iterate until the gap is identical. 
+# When happy, re-engage Z-belt.
+
+== X-Y check ==
+
+Move the nozzle to all four corners of the bed. Any discrepancies can be remedied using the four corner adjuster bolts on the bed.
+
+== Smooth Rod Method (SRM) == 
+
+To avoid crashing the nozzle into the bed, you might want to use SRM. [http://hydraraptor.blogspot.com/2010/03/making-mendel.html?showComment=1269709586313#c6070477722341953362] It will smooth out the measurements if there happen to be a tiny dent or a bump on a measure point. SRM is also a bit faster, and theoretically more reliable than paper.
+
+# Cut a ~10cm piece of 8mm smooth rod. (Or any equivalent smooth rod you have available).
+# File off any jagged ends to ensure it rolls properly.
+# Move the z axis so the nozzle is 8mm above the bed, and you're just able to roll the rod under the tip.
+# Do your measurements as described above, while rolling the rod under the nozzle tip at the measuring points of your choice.
+
+
+----
+Back to [[Mendel mechanical construction]] root.
+
+[[Category:Mendel]]

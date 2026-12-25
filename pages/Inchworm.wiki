@@ -1,0 +1,17 @@
+{{Development
+|name = Inchworm printer Mechanism
+|status = concept
+|image = InchwormView1.png|190px
+|description = A new x-y mechanism using two parallel horizontal linear bearings
+|license =
+|author = Maxjets
+|reprap = Not much
+|categories = {{tag|RepRap machines stubs}}, [[:Category:Polar|Polar]] [[Category:Polar]] or [[:Category:Other-Mechanism|Other]] [[Category:Other-Mechanism]]
+|cadModel = 
+|url = 
+}}
+
+=Introduction=
+An interesting reduction of a [[:Category:Delta|delta bot]] to only use two axis of freedom on the main effector.  The build bed would move in the Z-axis as usual for an XY or some polar bots.  The extruder would have similar stiffness issues to the [[:Category:Scara|SCARA]] type bots but with a couple less joints.
+
+Potentially a compact wall bot with linear and polar motion.

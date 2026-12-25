@@ -1,0 +1,30 @@
+{{Languages|Glue gun}}
+----
+
+'''Клеевой пистолет''' прикрепляемый к [[reprap]] или другому [[3D printer| 3D принтеру]].
+
+Оригинальный RepStrap с клеевым пистолетом, возможно [[FTIStrap]], был создан примерно в 2008 году.
+
+[[LegoGlue_Extruder]]. Текущий мотор проталкивает клеящий стержень в клеевой пистолет...
+Чертежи и инструкции с Github отсутствуют.
+
+[[PLA_Glue_Gun]] не существует.
+
+[[Cheese]] стержни...
+
+{{Развитие
+<!--Image-->
+|image = 2013-06-18-150900_1.jpg
+<!--General-->
+|description = Lego Glue Extruder 
+|license = GPL
+|author = MaR1oC
+|categories = [[:Category:Hot End|Hot End]][[Category:Hot End]], [[:Category:Extruders|Extruders]][[Category:Extruders]]
+|url = [https://github.com/MaR1oC/LegoGlueExtruder github - lost] 
+|cadModel = [https://github.com/MaR1oC/LegoGlueExtruder/tree/master/src github - lost]
+}}
+
+[[Category:Hot End]]    
+[[Category:Extruder]]
+[[Category:Toolheads]]
+[[Category:Development]]

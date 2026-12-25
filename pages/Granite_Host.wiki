@@ -1,0 +1,67 @@
+{{Development
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = tesla893
+|reprap = ReplicatorG, RepRap Host, RepRap Utilities by Ralith
+|categories = [[:Category:Examples|Examples]][[Category:Examples]],[[:Category:Has Files|Has Files]][[Category:Has Files]],[[:Category:Files Missing|Files Missing]][[Category:Files Missing]], [[:Category:Needs Render|Needs Render]][[Category:Needs Render|Needs Render]]
+}} 
+
+----
+=About=
+The Granite Host project is designed to be a gradual transition away from [[G Code]] based communications. The first initial step is to take as much processing and conversions away from the [[Arduino]] board as possible. This reduces the code size and the amount of processing the Arduino needs to do, as well as enabling on the fly changes in scaling, etc. Stage two is being developed to the extent required to fulfill the goals established in Stage one. Stage two is to make the communications protocol less dense. Stage three is to introduce new and faster mediums of communication.
+
+=Protocol=
+Granite Host uses [[Granite_Protocol_A]]
+
+G Codes of various types will be supported as input for conversion.
+
+=Project Release Log=
+2010.11.20 - Released the version .01 draft of the GPA 
+
+=Project Target Releases=
+2010.11 - Complete and release all proof of concept software(Parser, firmware) for GPA and documentation.
+
+2010.12 - Unify the separate tools into a program with a serial sender. Try and figure out pseudo acceleration support for GPA.
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:your_bot_solid_model.xml.zip|.xml.zip]], [[media:your_bot_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:your_bot_many_parts.zip|.xml.zip]], [[media:your_bot_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:your_bot_even_more_files.zip|.xml.zip]], [[media:your_bot_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+
+=Supporting Documentation=
+*[[Granite_Protocol_A]]
+
+=More Examples=
+*[[Flickr Example]]
+*[[Video Example]]
+*[[Very Messy Example]]

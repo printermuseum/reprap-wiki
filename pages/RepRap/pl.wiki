@@ -1,0 +1,163 @@
+{{Languages|RepRap}}
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Witamy na <span id="projectName" style="color:#005288;">RepRap.org</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+
+
+<b>RepRap</b> to pierwsza [[wikipedia:Maszyna_samoreplikująca|maszyna samoreplikująca]] ogólnego przeznaczenia.
+
+<b>RepRap</b> przyjmuje formę [[wikipedia:Wolne_Oprogramowanie|otwartej]] użytkowej [[wikipedia:Drukowanie_przestrzenne|drukarki przestrzennej]] umożliwiającą drukowanie plastikowych przedmiotów. W związku z tym, że wiele części składowych RepRapa jest wykonanych z tworzyw sztucznych, a RepRap jest w stanie je wydrukować, RepRap sam się powiela tworząc zestaw do budowy samego siebie - dzięki któremu każdy może go zbudować mając czas i materiały. Oznacza to również, że posiadając RepRapa możesz drukować [http://www.thingiverse.com/tag:reprap wiele przydatnych rzeczy], jak również [http://reprap.org/mediawiki/images/5/5f/Three_mendels_parent_children.jpg wydrukować ponownie RepRap] dla [http://reprap.org/wiki/Loaner_Program kolegi]...
+
+<b>Projekt RepRap polega na tworzeniu samoreplikujących się maszyn</b> i udostępnianiu ich bezpłatnie z korzyścią dla wszystkich. Do osiągnięcia tego celu używamy technologii drukowania przestrzennego, jeżeli jednak posiadasz inną technologię, która pozwala kopiować samą siebie, a także może zostać powszechnie dostępna dla wszystkich, również dla ciebie znajdzie się tutaj miejsce.
+
+<b>Reprap.org to projekt społecznościowy</b>, co oznacza, że masz możliwość edytowania większości stron na tym portalu, albo jeszcze lepiej, tworzenia nowych. [[Community portal|Portal naszej społeczności]] jak i strony [[RepRapWiki:Development|nowych projektów]] zawierają więcej informacji w jaki sposób możesz się zaangażować. Użyj linków znajdujących się poniżej i po lewej stronie w celu poruszania się w obrębie portalu. Niektóre treści znajdziesz  [[Translations|tłumaczone na innej języki]], ale podstawowym językiem dokumentów jest język polski.
+<b>Reprap</b> był pierwszą tanią drukarką przestrzenną i rozpoczął rewolucję drukarek przestrzennych open-source. Stał się najczęściej używaną drukarką 3d w obrębie członków światowej społeczności Makerów:
+
+[[File:3D-printing-user-chart.png|center]]
+
+<small>Źródło: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, ''Statistical Studies of Peer Production''.  [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion/ Dostepne tutaj].</small>
+
+
+</td>
+<td valign="top">
+<videoflash type="vimeo">5202148</videoflash>
+</td>
+</tr>
+</table>
+
+
+<center style="font-weight:bold;size=+5px">[[About|O projekcie RepRap]]   |   [http://thingiverse.com Przedmioty 3D, które można wydrukować]   |   [[Community portal|Społeczność]]   |   [[RepRap help|Pomoc i wsparcie]]</center>
+</div>
+</div>
+
+<br>
+<center style="font-weight:Bold;">Zbuduj drukarkę RepRap</center>
+
+<center>Jeżeli jesteś nowym użytkownikiem, prawdopodobnie powinieneś zacząć od [[Prusa|Prusa Mendel]] (jeżeli chcesz budować większe przedmioty) albo [[RepRapPro Huxley|Huxley]] (jeżeli chcesz mniejszą drukarkę).
+</center><br>
+
+<center>
+{| cellpadding="5px"
+|{{Notice2 | '''Prusa Mendel'''|height=auto;padding:10px 20px;|
+[[File:assembled-prusa-mendel.jpg|thumb|Prusa Mendel|x120px]]
+
+Pełnowymiarowe RepRap skupiające się na niskich kosztach i łatwości programowania
+* [[Prusa|Przegląd]]
+{{RepRap Links|
+* |prefix=* |name=Prusa}}|align=left|
+}}
+
+
+|{{Notice2|'''MendelMax'''|height=auto;padding:10px 20px;|
+[[File:Mendelmax.jpg|x120px|thumb|MendelMax]]
+
+Pełnowymiarowe RepRap skupiające się sztywności konstrukcji i łatwości montażu
+* [[MendelMax|Przegląd]]
+{{RepRap Links|
+* |prefix=* |name=MendelMax}}|align=left|
+}}
+
+|-
+
+|{{Notice2|'''Wallace'''|height=auto;padding:10px 20px;|
+[[File:Wallace.jpg|x120px|thumb|Wallace]]
+
+Mniejszy RepRap zaprojektowany z myślą zmniejszenia ilości części i zminimalizowania trudności montażu
+* [[Wallace|Przegląd]]
+{{RepRap Links|
+* |prefix=* |name=Wallace}}|align=left|
+}}
+
+|{{Notice2|'''Original Mendel'''|height=auto;padding:10px 20px;|
+[[File:mendel.jpg|x120px|thumb|Original Mendel]]
+
+Pierwszy projekt Mendel: pełna funkcjonalności, ale bardziej skomplikowana niż późniejsze wersje
+* [[Mendel|Przegląd]]
+{{RepRap Links|
+* |prefix=* |name=Mendel}}|align=left|
+}}
+
+|-
+
+|{{Notice2|align=left|'''RepRapPro Huxley'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-huxley.jpg|x120px|thumb|Huxley]]
+
+Mniejszy RepRap zaprojektowany z myślą zmniejszenia ilości części design i zapewnienie przenośności
+* [[RepRapPro Huxley|Przegląd]]
+* [[Mendel_Buyers_Guide|Jak zdobyć RepRapPro Huxley]]
+* [[RepRapPro Huxley|Jak zbudować RepRapPro Huxley]]
+* [[RepRapPro_Huxley_commissioning|Jak używać RepRapPro Huxley]]
+* [[RepRapPro Huxley improvements|RepRapPro Huxley - ulepszenia]]
+}}
+
+
+|{{Notice2|align=left|'''RepRapPro Mendel'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-Mendel.jpg|x120px|thumb|Mendel]]
+
+RepRap zaprojektowany aby pozwolić na wykorzystanie wielu materiałów/kolorów podczas druku 3D.
+* [[RepRapPro Mendel|Przegląd]]
+* [[Mendel_Buyers_Guide|Jak zdobyć RepRapPro Mendel]]
+* [[RepRapPro Mendel|Jak zbudować RepRapPro Mendel]]
+* [[RepRapPro_Mendel_commissioning|Jak używać RepRapPro Mendel]]
+* [[RepRapPro Mendel improvements|RepRapPro Mendel - ulepszenia]]
+}}
+
+|}
+
+</center>
+
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Recent Wiki Changes</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+<br>
+<center style="font-weight:Bold;">Spuścizna drukarek 3D RepRap 3D. The projekty zostały zastąpione przez nowsze (więc buduj je na własną odpowiedzialność>).</center>
+
+<center>Jeżeli jesteś nowym użytkownikiem, prawdopodobnie powinieneś zacząć od [[Prusa|Prusa Mendel]] (jeżeli chcesz budować większe przedmioty) albo [[RepRapPro Huxley|Huxley]] (jeżeli chcesz mniejszą drukarkę).
+</center><br>
+
+<center>
+{| cellpadding="1px"
+|{{Notice2|'''Original Huxley'''|height=auto;padding:10px 20px;|
+[[File:Mini-mendel.jpg|x120px|thumb|original Huxley]]
+
+Oryginalny Mini RepRap
+* [[Huxley|Przegląd]]
+<br><br><br><br>
+|align=left|
+}}
+
+
+|{{Notice2|'''Darwin'''|height=auto;padding:10px 20px;|
+[[File:All_3_axes_fdmd_sml.jpg|x120px|thumb|Darwin]]
+
+Pierwszy RepRap
+* [[Darwin|Przegląd]]
+<br><br><br><br>
+|align=left|
+}}
+
+|}
+
+</center>
+
+<br>
+
+[[Category:Community/pl| ]]
+[[Category:Categories/pl| ]]

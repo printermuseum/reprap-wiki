@@ -1,0 +1,394 @@
+<big><u> LINGUA / LANGUAGE </u></big>
+{{Languages}}
+
+{{Prusa i3 mk2b sumario_PT}}
+{{Note|Esta página está em desenvolvimento... Porque o nome mk2b poderia confundir com a MK2 alterei para o nome para [[Prusa i3d]]}}
+
+===Electrónica===
+
+====Montar RAMPS 1.4====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Stepper drivers a4988 drv8825 3a.jpg|100px|]]|| Stepper Drivers A4988 ou DRV8825 || 4 (5 se for para 2 extrusores)
+|-align="center"
+| [[File:Ramps 1.4.jpg|100px|]]|| RAMPS 1.4 || 1
+|-align="center"
+| [[File:ATMEGA 2560.jpeg|100px|]]|| ATMEGA 2560 || 1
+|-align="center"
+| [[File:Dissipador.jpg|100px|]]|| Dissipadores || 4 (5 no caso de 2 extrusores)
+|-align="center"
+| [[File:Jumper.jpg|100px|]]|| Jumpers || 12 (15 no caso de 2 extrusores)
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery>
+File:P 20170303 101353.jpg|Passo A
+File:P 20170303 101606.jpg|Passo B
+File:P 20170303 101611.jpg|Passo C: verifique se inseriu todos os jumpers, a azul estão os do segundo extrusor opcional.
+File:P 20170303 101946.jpg|Passo D: se optou pelos A4988 esta é a orientação certa. (a imagem apenas mostra o do eixo X deve colocar todos como na imagem seguinte mas com esta orientação)
+File:P 20170303 102131.jpg|Passo E: se optou pelos DRV8825 esta é a orientação certa. (a imagem mostra todos e o opcional do segundo extrusor a azul)
+File:P 20170303 102247.jpg|Passo F: com os dissipadores.
+File:P 20170303 102658.jpg|Passo G: Insira a Ramps sobre os pins da ATMega 2560.
+File:P 20170303 102752.jpg|Passo G: Insira a Ramps sobre os pins da ATMega 2560.
+</gallery>
+
+'''Nota:''' Tenha especial cuidado para que os dissipadores não fiquem em contacto com os pins na periferia dos stepper drivers.
+
+====Instalar a RAMPS 1.4====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]]|| Ramps 1.4 || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| M3x20 Parafuso - DIN-912 Classe 8.8 Preto || 2
+|-align="center"
+| [[File:Soporte para RAMPS.PNG|100px|]]|| Suporte Ramps || 1
+|-
+|}
+
+::'''Montage:'''
+
+::<gallery>
+File:Electrónica-Paso 1 A.png|Passo A
+File:Electrónica-Paso 1 B.png|Passo B
+File:Electrónica-Paso 1 D.png|Passo C
+</gallery>
+
+====Preparar o painel de controlo LCD====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Panel de Control LCD.PNG|100px|]]|| Painel de Controlo LCD || 1
+|-align="center"
+| [[File:Soporte LCD bq.png|100px|]]|| Suporte LCD || 2
+|-align="center"
+| [[File:Bisagra LCD bq.png|100px|]]||Dobradiça LCD || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3x10 Parafuso - DIN-912 Classe 8.8 Preto || 4
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]||M3 x20 Parafuso - DIN-912 Classe 8.8 Preto || 2
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Electrónica-Paso 2 A.png|Passo A
+File:Electrónica-Paso 2 B.png|Passo B
+File:Electrónica-Paso 2 C.png|Passo C
+File:Electrónica-Paso 2 D.png|Passo D
+</gallery>
+
+====Montar o painel de controlo LCD no quadro====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Electrónica-Paso 2 D.png|100px|]]|| Conjunto do passo anteior || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 Porca - DIN 934 Classe 8 Preta || 2
+
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Electronica-Paso 3 A.PNG|Passo A
+File:Electrónica-Paso 3 B.png|Passo B
+File:Electrónica-Paso 3 C.png|Passo C
+</gallery>
+
+====Colocar os cabos na corrente do Eixo X====
+
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Corrente 25 elos || 1
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Corrente 27 elos || 1
+|-align="center"
+| [[File:Kit de cables Extrusor.PNG|100px|]]|| Kit cabos para extrusora (Cabo motor Nema (com conector) + Cabo termistor extrusora com conector + Cabo para ventilador e blower + Cabo cartucho aquecedor) || 1
+|-
+|}
+
+::'''Montagem:'''
+
+::'''Nota: Para facilitar a tarefa colocar os cabos um a um.'''
+
+::<gallery>
+File:Electrónica-Paso 4 A.png|Passo A
+File:Electrónica-Paso 4 B.png|Passo B
+File:Electrónica-Paso 4 C.png|Passo C
+File:Electrónica-Paso 5 A.png|Passo D
+</gallery>
+
+====Colocar a corrente do Eixo X====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Electrónica-Paso 5 A.png|100px|]]|| Correntea Eixo X com cabos|| 1
+|-
+|}
+
+::'''Montagem:'''
+
+::'''Nota: A corrente de 25 elos une o carro do Eixo X com a extremidade esquerda do Eixo X.'''
+
+::<gallery>
+File:Electrónica-Paso 5 A.png|Passo A
+File:Electrónica-Paso 5B.PNG|Passo B
+File:Electrónica-Paso 5 C.PNG|Passo C
+</gallery>
+
+::<gallery>
+File:Electronica-Paso 5 D.PNG|Passo D
+File:Electrónica-Paso 5 E.PNG|Passo E
+File:Electrónica-Paso 5 F.png|Passo F
+</gallery>
+
+====Colocar os cabos do Eixo Z e colocar a corrente do Eixo Z====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Electrónica-Paso 5 F.png|100px|]]|| Conjunto do passo anterior|| 1
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]]|| Cabo fim de curso 85 cm|| 1
+|-
+|}
+
+::'''Montagem:'''
+
+::'''Nota: Introduzir os cabos do motor e do sensor de fim de curso do Eixo X pela corrente do Eixo Z.'''
+
+::<gallery>
+File:Electronica-Paso 6 A.PNG|Passo A
+File:Electronica-Paso 6 B.PNG|Passo B
+</gallery>
+
+::'''Nota: A corrente de 27 elos une a extremidade esquerda do Eixo X com a peça inferior esquerda do Eixo Z.'''
+
+::<gallery>
+File:Electronica-Paso 6 C.PNG|Passo C
+File:Electronica-Paso 6 D.PNG|Passo D
+File:Electronica-Paso 6 E.PNG|Passo E
+</gallery>
+
+====Preparar o ventilador====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Ventilador 50x50mm.png|100px|]]||Ventilador 50 x 50 mm|| 1
+|-align="center"
+| [[File:Soporte ventilador RAMPS.PNG|100px|]]|| Suporte ventilador|| 1
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]]|| M3 x16 Parafuso - DIN-912 Classe 8.8 Preto|| 2
+|-
+|}
+::'''Montagem:'''
+
+::<gallery>
+File:Electrónica-Paso 8 A.png|Passo A
+File:Electrónica-Paso 8 B.png|Passo B
+</gallery>
+
+====Conexão e caminho dos cabos====
+
+=====Diagrama de conexões de cabos=====
+
+
+[[File:Esquema-de-conexionado-1024x723.jpg|800px]]
+
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Brida Negra.png|100px|]]||Abraçadeira preta 100x2.5mm|| 11
+|-align="center"
+| [[File:Preparación del cable de la fuente G.png|100px|]]|| Cabo transformador preparado|| 1
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]]|| Cabo fim de curso 40 cm|| 2
+|-
+|}
+
+=====Conexões da estrusora=====
+
+::<gallery>
+File:Electronica-Paso 8 A.PNG|Passo A
+File:Electronica-Paso 8 B.PNG|Passo B
+File:Electronica-Paso 9 C.PNG|Passo C
+</gallery>
+
+::'''Nota: Fixar com uma abraçadeira os cabos da extrusora.'''
+
+::<gallery>
+File:Electronica-Paso 9 D.PNG|Passo D
+File:Electronica-Paso 9 E.PNG|Passo E
+</gallery>
+
+=====Caminho dos cabos do motor=====
+
+::'''Nota: Fixar com abraçadeiras os cabos dos motores.'''
+
+::<gallery>
+File:Guiadode cables A.png|Passo A
+File:Guiado de los cables B.PNG|Passo B
+</gallery>
+
+=====Caminho dos cabos de fim de curso=====
+
+::<gallery>
+File:Guiado de los cables AA.PNG|Passo A
+File:Guiado de los cables AB.PNG|Passo B
+File:Guiado de los cables AC.PNG|Passo C
+</gallery>
+
+=====Caminho e conexões dos cabos na placa=====
+
+::'''Nota: Fixe os cabos com abraçadeiras e conecte-os à placa.'''
+
+::<gallery>
+File:Guiado de los cables AAA.PNG|Passo A
+File:Guiado de los cables AAB.PNG|Passo B
+File:Guiado de los cables AAC.PNG|Passo C
+</gallery>
+
+::'''Nota: Encaminhe os cabos através da peça impressa que fixa a RAMPS e fixe-os com abraçadeiras.'''
+::'''Nota: Conecte os cabos dos ventiladores e do transformador à barra de junção.'''
+
+::<gallery>
+File:Guiado de los cables AAD.PNG|Passo D
+File:Guiado de los cables AAE.PNG|Passo E
+File:Guiado de los cables AAF.PNG|Passo F
+</gallery>
+
+====Colocar o ventilador====
+
+::'''Materiais necesários:'''
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Electrónica-Paso 8 B.png|100px|]]||Conjunto do passo 7.3.5.8|| 1
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]]||M3 x12 Parafuso - DIN-912 Classe 8.8 Preto|| 2
+|-
+|}
+
+::'''Montagem:'''
+
+::'''Nota: Desligue o painel de controlo LCD da RAMPS antes de colocar o ventilador e passe-o pelo meio do conjunto referido.'''
+
+::<gallery>
+File:Colocar ventilador-A.png|Passo A
+File:Colocar ventilador-B.png|Passo B
+File:Colocar ventilador-C.png|Passo C
+</gallery>
+
+====Calibrar Stepper Driver====
+
+Este PDF da BQ ajuda a ver como fazer:
+[[:File:Calibração drivers PT-1450429489.pdf]]
+
+Este video ajuda bastante a calcular o valor de Vref.
+[https://www.youtube.com/watch?v=FlR36dtRrDA&list=PLUwZNf-_5wbHSLfgkLDGMY_zYrLZEAUTl&index=21 Calibrar Steppers]
+
+====Colocação do suporte para a bobine====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Soporte rollos.png|100px|]]||Suporte bobine|| 1
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Electrónica-Paso 10 A.png|Passo A
+File:Electrónica-Paso 10 B.png|Passo B
+File:Electronica-Paso 10 C.PNG|Passo C
+</gallery>
+
+{{Prusa i3 mk2b sumario_PT}}
+
+
+== Fonte ==
+
+* Prusa i3 Hephestos VARIANT a partir de [[Prusa i3 Hephestos/pt|Prusa i3 Hephestos]]
+
+[[Category:Prusa i3 Derivate]]

@@ -1,0 +1,33 @@
+== Add a Extruder ==
+<br>
+<br>
+<br>
+
+
+== Kickstater Open Source Universal 3D Printer Extruder  ==
+
+http://www.kickstarter.com/projects/qu-bd/open-source-universal-3d-printer-extruder-dual-ext
+
+http://www.qu-bd.com/tutorials/mbeassemblypics/
+
+[[File:MBE_SINGLE_1.75mm_Extruder.jpg]]
+<br>(image is from www.qu-bd.com)
+
+=== Troubleshooting ===
+ ''*These are my personal experiences, your experience may vary.*''
+
+==== PLA ====
+* Symptom: Extruder stops extruding, motor is still turning
+** The Filament Drive Gear can strip the filament if the force to extrude it to great. This can be cause by a range of factors:
+*** Temperature is too low
+*** Nozzle is on the bed (too much back pressure)
+*** Nozzle is plugged
+*** The feed rate is too fast OR too slow
+* Symptom: Extruder stepper motor makes knocking noise
+** The set screw is too tight and is stalling stepper motor
+
+==== ABS ====
+<br>
+<br>
+
+[[Category:Extruders]]

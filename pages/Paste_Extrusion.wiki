@@ -1,0 +1,56 @@
+Paste {{tag| Extruders}}, also called paste dispensers, are extruders which process anything that can simply be pushed out the nozzle.
+Many interesting and useful [[printing materials]] can be extruded from such a dispenser.
+
+=Materials=
+* [[Ceramic Extrusion]]
+* [[Chocolate Extrusion]]
+* [[Automated Circuitry Making#solder paste dispenser | solder paste dispenser]]
+* [[metal clay]]
+
+=Extruder types=
+[[File:Disp-assembled.jpg|thumbnail|stepper direct drive VDX Paste Dispenser]]
+[[File:20120320-142251 - IMGP2324.jpg|thumbnail|stepper direct drive Davids Paste Extruder]]
+[[File:UniversalPasteExtruder2.jpg|thumbnail|stepper belt drive ParametricSyringeExtruder]]
+[[File:MR Huxley Paste 3430.jpg|thumbnail|stepper belt drive Mattroberts' Huxley Paste Extruder]]
+* Direct Drive Paste Extruders. a sort of [[SyringeBasedExtruder | syringe]] pushed by belt or [https://en.wikipedia.org/wiki/Worm_drive worm drive].
+** See [[:category: direct Drive Paste Extruders]]
+* Pumped extruders. For instance by a 'Moineau' [https://en.wikipedia.org/wiki/Progressive_cavity_pump Progressive_cavity_pump]. 
+[[File:Paste Extruder-IMG 0344.JPG|thumbnail|pneumatic RJ Paste Extruder]]
+* Pneumatic Paste Extruders. For instance air pressure.
+
+=Instances=
+* [[VDX Paste Dispenser]]
+* [[RUG/Pennsylvania/State College/Universal Paste Extruder]]
+* [[RUG/Pennsylvania/State College/Stepper Paste Extruder]]
+* [[RUG/Pennsylvania/State College/Paste extruder]]
+* [[ParametricSyringeExtruder]]
+* [[Mattroberts' Huxley Paste Extruder]]
+* [[Davids Paste Extruder]]
+* [http://printrbot.com/shop/paste-extruder-beta/ Printrbot Paste Extruder]
+* [https://reprappro.com/documentation/paste-extruder/ RepRapPro Paste Extruder]
+* [[RJ Paste Extruder]], by air pressure
+* [[CeramicPrintHead]]
+* (thingiverse:ttsalo) [http://www.thingiverse.com/thing:15538 Moineau stepper extruder]. [[Moineau_Extruder]]
+* (RichRap) [http://www.thingiverse.com/thing:20733 Universal paste extruder] works with timing belt pulling down on syringe.
+* Fabathome.org has [http://www.fabathome.org/wiki2/model_1_2_syringe_tool.html syringe tools], which look like syringes pushed by worm gears.
+* [http://davidhartkop.com/cms/ "Mini Metal Maker"] is designed to extrude metal clay through a syringe, producing small bronze gears, metal jewelry, etc. that become solid metal when fired in a kiln.
+
+* ''Where is the source files for the paste extruder in this photo: http://blog.reprap.org/2006/05/support-material-extruder.html ?''
+
+
+=Working Group=
+[[Paste Extrusion Working Group]]
+
+'''[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/list.php?180 Paste Extrusion Working Group forum]'''
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?180,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+
+''Is there a {{tag|Paste}} category for these kinds of things? Do we have a page on the Frostruder yet?''
+
+[[Category:Consumables]]

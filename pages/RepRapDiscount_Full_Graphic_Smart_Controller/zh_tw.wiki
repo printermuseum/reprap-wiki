@@ -1,0 +1,70 @@
+{{Languages}}
+
+[[Category:RRD Full graphic smart controller| ]]
+
+{{Development
+<!--Header-->
+|name = RepRapDiscount.com Full Graphic Smart Controller
+|status = working
+<!--Image-->
+|image = RRD FULL GRAPHIC SMART CONTROLER INFO.JPG
+<!--General-->
+|description = Run your RAMPS without a computer just with a SD card!
+|license = GPL
+|author = RepRapDiscount.com
+|reprap = [http://www.thingiverse.com/thing:15081 bkubicek idea]
+|categories = {{tag|Electronics interface with display}} {{tag|RepRapDiscount}}
+}}
+
+==全圖形化智慧控制面板==
+基於 '''[http://www.thingiverse.com/thing:15081 bkubicek idea]''' 和 '''[http://reprap.org/wiki/User:STB STB's]''' DOGM128 implementation，我們製作出了這個全圖形化智慧控制面板。
+
+===簡介===
+
+這個全圖形化智慧控制面板包含了一個SD記憶卡插槽，一個旋轉編碼器，與一片128x64點陣式液晶顯示器。 
+你可以簡單的透過一個內附的”轉接板”與您的Ramps控制板連接。
+
+您的Ramps控制板連接這個面板後，您將不需要再透過電腦來進行操作，控制面板供應電力給您的SD記憶卡。 此外很多動作像是校正、移動軸向都可以簡單的透過控制面板上的旋轉編碼器來進行操作。 不需要再透過電腦來列印您的3D設計圖檔，只需要將g-code檔案儲存在SD記憶卡即可拿到機器上進行列印。
+
+===原理圖===
+[[Media:LCD_connect_SCHDOC.pdf|LCD Connect Schematics]]
+
+[[Media:RRD FULL GRAPHIC SMART CONTROLER SCHEMATIC.pdf|RepRapDiscount Full Graphic Smart Controller Schematics]]
+
+[[Media:Smart_Adapter_gerber.rar|Smart Adapter Gerber Files]]
+
+[[Media:RRD FULL GRAPHIC SMART CONTROLER GERBER.rar|RepRapDiscount Full Graphic Smart Controller Gerber Files]]
+
+由於韌體我們是使用[https://github.com/ErikZalm/Marlin Marlins的原始碼]，您只需要一塊Arduino開發板就能上傳韌體來使用，非常方便簡單;)
+
+===圖片中的全圖形化智慧控制面板是由RepRapDiscount.com所生產製造的===
+
+<gallery>
+Image:Smart_Adapter_1.jpg
+Image:RRD FULL GRAPHIC SMART CONTROLER BACKSIDE.JPG
+Image:RRD FULL GRAPHIC SMART CONTROLER STARTUP.JPG
+Image:RRD FULL GRAPHIC SMART CONTROLER MENU.JPG
+Image:RRD FULL GRAPHIC SMART CONTROLER INFO.JPG
+</gallery>
+
+===Marlin V1 (new)===
+''安裝：:'''
+在 "Configuration.h”
+# 修改 “#define REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER” (移除最一開始的//註解符號)
+
+==> 請記得在ARDUINO library資料夾下安裝U8glib：http://code.google.com/p/u8glib/wiki/u8glib
+
+上傳韌體，關閉Arduino的電源，連接面板，重新開啟電源，它應該就能正常運作了。
+
+===開放原始碼的檔案===
+您可以在這裡找到開放原始碼的檔案： http://forum.reprapdiscount.com/forums/oss/
+
+===哪裡可以買到?===
+如果您沒有心情來自己動手做一個，您可以從這裡買到 
+* [http://www.reprapdiscount.com ReprapDiscount Online Shop] 
+
+
+所有零件都在ShareAlike授權下。
+
+===自己修改===
+這裡有[[Full Graphic Smart Controller Hacks/zh_tw|一些文件]]可以參考，將開機畫面修改成自己想要顯示的圖形。

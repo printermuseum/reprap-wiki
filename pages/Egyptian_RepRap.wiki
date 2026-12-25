@@ -1,0 +1,84 @@
+[[File:soon.jpg]]
+
+
+[[File:Cover_page.jpg]]
+
+
+'''Egyptian RepRap Project
+'''
+By ''Osama Kamal
+''
+
+PLAKAT PlyWood Kit 3D Printer will be the 1st to officially publish as the "Egyptian RepRap Project".
+
+PLAKAT is designed by "Osama Kamal" (The Founder of SHISAN for Digital Fabrication).
+
+The Egyptian RepRap Community will take this page as a reference for the PLAKAT Open Source Design.
+
+All the documentation needed to build this 3D Printer will be published on this page.
+
+This project will depend on Osama/SHISAN (Designer & Manufacturer), FABLAB Egypt (Community), and UGE Electronics (component supplier).
+
+No other parties than the listed above has the authority to use the name of "PLAKAT" or "Egyptian RepRap Project" unless they can meet/accept the rules that will be published here.
+
+For the off-line interaction: You can attend the monthly workshop provided by the above partners to learn how to do it by your bare hands.
+
+To build your PLAKAT we will pass through these stages: 
+* The Mechanical Design.
+* The Extruder.
+* The Electronics.
+* The Firm-Ware.
+* Bill of Materials (BOM)
+
+
+
+----
+== The Mechanical Design ==
+
+It can be roughly broken down into 4 parts:
+# Box Frame.
+# Table or Building Plate (Z-Axis).
+# The Gantry (X-Axis).
+# The top moving mechanism (Y-Axis).
+# https://grabcad.com/library/plakat-from-shisan-1
+
+
+----
+== The Extruder ==
+
+There are two types of extruders we can use:
+# Direct Drive Extruders (used in the current Design).
+# External or Bowden Extruders (we can upgrade to this one first).
+
+
+----
+
+== The Electronics ==
+
+We depend on the famous RAMPS and Arduino Mega set to run our PLAKAT, let's talk a little about them:
+# Arduino ??.
+# RAMPS1.4 ??.
+# Stepper Motor Drivers.
+
+
+----
+
+== The Firm-Ware ==
+
+We will use an already made open-source code and modify it to fit to our PLAKAT:
+# Marlin Firm-Ware.
+
+
+== Bill of Materials (BOM) ==
+https://docs.google.com/spreadsheets/d/1Mb1OkYvdBBUS27s4V_2CjShLeci7m19sCz3CqAGXIuQ/edit?usp=sharing
+click this link to go to the bill of materials needed to build your PLAKAT
+----
+
+
+[[File:A_web.jpg|left|700px]]
+[[File:B_web.jpg|left|700px]]
+[[File:C_web.jpg|left|700px]]
+[[File:D_web.jpg|left|700px]]
+[[File:E_web.jpg|left|700px]]
+[[File:H_web.jpg|left|700px]]
+[[File:Kit_web.jpg|left|700px]]

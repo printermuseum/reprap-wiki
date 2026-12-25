@@ -1,0 +1,38 @@
+{{Development
+<!--Header-->
+|name = RepRaptor
+|status = experimental
+<!--Image-->
+|image = RepRaptor_logo2.png
+<!--General-->
+|description = A Qt RepRap gcode sender/host controller, aimed to be fast and minimalistic
+|license = GNU GPL v2
+|author = NeoTheFox
+|reprap = Qt5
+|categories = {{tag|Software}}
+|url = [https://github.com/NeoTheFox/RepRaptor GitHub]
+}}
+= Introduction =
+In contrast to modern RepRap host controllers, RepRaptor aims to be minimalistic, fast and run on any hardware.
+It is written in Qt5, which makes it cross-platform.
+
+The first stable release is 0.2.
+
+=Gallery=
+<gallery>
+Image:RepRaptor screenshot0.png|Early build screenshot
+Image:U4412YJ.jpg|Early build successfully printed objects
+Image:RepRaptor-v0.2.png|v0.2 screenshot
+Image:RepRaptor-EEPROM-editor.png|v0.3 with EEPROM editor
+Image:RepRaptor_0.3.5.png|v0.3.5 with recent files and console history
+Image:RepRaptor-900AX.jpg|RepRaptor running on Eee PC 900AX (1.6 GHz CPU, 1 core)
+</gallery>
+
+==Downloads==
+[https://github.com/NeoTheFox/RepRaptor/releases Releases] - Windows & Linux releases
+
+[https://launchpad.net/~soniczerops/+archive/ubuntu/repraptor-dev Launchpad] - PPA for Ubuntu 14.04 and on
+
+[https://github.com/NeoTheFox/RepRaptor GitHub] - Source code
+
+[https://aur.archlinux.org/packages/repraptor-git/ AUR] - Archlinux PKGBUILD

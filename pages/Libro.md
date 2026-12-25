@@ -1,0 +1,3208 @@
+# Libro
+
+> From the RepRap wiki, <https://reprap.org/wiki/Libro>, revision 173107 of 2016-03-03. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
+
+|  |  |
+|----|----|
+| name | Libro |
+| status | Experimental |
+| image | <img src="../images/L/Libro_LinearDrive.JPG" alt="Libro_LinearDrive.JPG" width="260"> |
+| description | A delta style reprap printer designed to be built at a public library. |
+| license | GPL |
+| author | David Hartkop |
+
+Libro is a RepRap 3D printer designed to be created at public library makerspaces. Design emphasis is placed on 'foolproof' ease of assembly, minimal tool use, and short overall component print time. This development was originally begun as a makerspace program for the Pueblo City-County Library District by David Hartkop, PCCLD Technology Trainer.
+
+The RepRap Libro is constructed partly from 3D printed parts and partly from low-cost commonly available hardware. The table below lists the objects to be 3D printed. All of these objects are available for download through Makerbot Thingiverse here: <http://www.thingiverse.com/thing:1063222>
+
+There is a helpful layout guide image that can be downloaded an printed to help with the final assembly of the machine's legs. Download the Delta Layout Guide at this link: <http://reprap.org/mediawiki/images/b/ba/RepRap_Libro_Delta_Layout_Guide.jpeg>
+
+A second set of the same object files is available on github, along with the modified Marlin firmware for the RepRap Libro: <https://github.com/qbit/RepRapLibro>
+
+<TABLE FRAME=VOID CELLSPACING=0 COLS=7 RULES=NONE BORDER=0>
+
+<TR>
+
+<TD WIDTH=128 HEIGHT=18 ALIGN=RIGHT BGCOLOR="#000000">
+
+<FONT COLOR="#FFFFFF">Part Name</FONT>
+
+</TD>
+
+<TD WIDTH=342 ALIGN=LEFT BGCOLOR="#000000">
+
+<FONT COLOR="#FFFFFF">File Name (download from thingiverse or tinkercad)</FONT>
+
+</TD>
+
+<TD WIDTH=138 ALIGN=CENTER BGCOLOR="#000000">
+
+<FONT COLOR="#FFFFFF">Print Time (min)</FONT>
+
+</TD>
+
+<TD WIDTH=111 ALIGN=CENTER BGCOLOR="#000000">
+
+<FONT COLOR="#FFFFFF">Filament (g)</FONT>
+
+</TD>
+
+<TD WIDTH=92 ALIGN=CENTER BGCOLOR="#000000">
+
+<FONT COLOR="#FFFFFF">\# to Print</FONT>
+
+</TD>
+
+<TD WIDTH=168 ALIGN=CENTER BGCOLOR="#000000">
+
+<FONT COLOR="#FFFFFF">Total Print Time (min)</FONT>
+
+</TD>
+
+<TD WIDTH=133 ALIGN=CENTER BGCOLOR="#000000">
+
+<FONT COLOR="#FFFFFF">Total Filament (g)</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Linear Bearings
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+150901_repraplibro_linearbearings1_4up
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="120" SDNUM="1033;">
+
+120
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="35" SDNUM="1033;">
+
+35
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="3" SDNUM="1033;">
+
+3
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="360" SDNUM="1033;">
+
+360
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="105" SDNUM="1033;">
+
+105
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Carriage
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+151125_repraplibro_carriage
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="80" SDNUM="1033;">
+
+80
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="30" SDNUM="1033;">
+
+30
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="3" SDNUM="1033;">
+
+3
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="240" SDNUM="1033;">
+
+240
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="90" SDNUM="1033;">
+
+90
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Extruder Hub
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+150908_repraplibro_extruderhub
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="85" SDNUM="1033;">
+
+85
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="30" SDNUM="1033;">
+
+30
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="1" SDNUM="1033;">
+
+1
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="85" SDNUM="1033;">
+
+85
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="30" SDNUM="1033;">
+
+30
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Idler End
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+150908_repraplibro_idlerend
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="40" SDNUM="1033;">
+
+40
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="14" SDNUM="1033;">
+
+14
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="3" SDNUM="1033;">
+
+3
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="120" SDNUM="1033;">
+
+120
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="42" SDNUM="1033;">
+
+42
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Motor End
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+150908_repraplibro_motorend_2up
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="81" SDNUM="1033;">
+
+81
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="27" SDNUM="1033;">
+
+27
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="3" SDNUM="1033;">
+
+3
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="243" SDNUM="1033;">
+
+243
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="81" SDNUM="1033;">
+
+81
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Pulley Set
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+151116_repraplibro_pulleysset
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="6" SDNUM="1033;">
+
+6
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="3" SDNUM="1033;">
+
+3
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="3" SDNUM="1033;">
+
+3
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="18" SDNUM="1033;">
+
+18
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="9" SDNUM="1033;">
+
+9
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Magnet Mount
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+150914_repraplibro_magnetmount8_4up
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="44" SDNUM="1033;">
+
+44
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="14" SDNUM="1033;">
+
+14
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="3" SDNUM="1033;">
+
+3
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="132" SDNUM="1033;">
+
+132
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="42" SDNUM="1033;">
+
+42
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Small Spool Holder
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+150922_repraplibro_smspoolholder01
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="35" SDNUM="1033;">
+
+35
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="13" SDNUM="1033;">
+
+13
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="1" SDNUM="1033;">
+
+1
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="35" SDNUM="1033;">
+
+35
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="13" SDNUM="1033;">
+
+13
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Standard Spool Holder
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+150922_repraplibro_spoolholder03
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="31" SDNUM="1033;">
+
+31
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="11" SDNUM="1033;">
+
+11
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="1" SDNUM="1033;">
+
+1
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="31" SDNUM="1033;">
+
+31
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="11" SDNUM="1033;">
+
+11
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Magnet Angle Mounts
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+150926_repraplibro_magangmts_2up
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="20" SDNUM="1033;">
+
+20
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="7" SDNUM="1033;">
+
+7
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="3" SDNUM="1033;">
+
+3
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="60" SDNUM="1033;">
+
+60
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="21" SDNUM="1033;">
+
+21
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Bowden Extruder
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+151105_repraplibro_bowdenextruder
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="128" SDNUM="1033;">
+
+128
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="43" SDNUM="1033;">
+
+43
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="1" SDNUM="1033;">
+
+1
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="128" SDNUM="1033;">
+
+128
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="43" SDNUM="1033;">
+
+43
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=18 ALIGN=RIGHT BGCOLOR="#FFFF99">
+
+Extruder Gears
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FFFF99">
+
+151009_repraplibro_extrudergears
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="41" SDNUM="1033;">
+
+41
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="15" SDNUM="1033;">
+
+15
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="1" SDNUM="1033;">
+
+1
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="41" SDNUM="1033;">
+
+41
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FFFF99" SDVAL="15" SDNUM="1033;">
+
+15
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=RIGHT>
+
+\
+
+</TD>
+
+<TD ALIGN=LEFT>
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER>
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER>
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER>
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER>
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER>
+
+\
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=RIGHT BGCOLOR="#33CC66">
+
+Print Settings:
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#33CC66">
+
+Three shells, 0.3 mm/layer, 15% infill, using raft & supports
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#33CC66">
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#33CC66">
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#33CC66">
+
+\
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#33CC66">
+
+Grand total print time:
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#33CC66">
+
+25 hours
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=RIGHT BGCOLOR="#33CC66">
+
+\
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#33CC66">
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#33CC66">
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#33CC66">
+
+\
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#33CC66">
+
+\
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#33CC66">
+
+Grand total filament:
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#33CC66">
+
+502 g
+
+</TD>
+
+</TR>
+
+</TABLE>
+
+The following table is a comprehensive list of all of the additional supplies to procure in order to construct your RepRap Libro. Many of these items are available through home improvement hardware stores. A few specialty hardware items may need to be purchased online, such as the heated J-Head hotend for reprap printers. The Pueblo City-County Library District was able to construct a RepRap Libro for right around \$300 in parts, and was able to 3-D print all of the parts in house using a Makerbot Replicator 2 and Makerbot Replicator Dual.
+
+<TABLE FRAME=VOID CELLSPACING=0 COLS=7 RULES=NONE BORDER=0>
+
+<TR>
+
+<TD WIDTH=86 HEIGHT=16 ALIGN=CENTER BGCOLOR="#060808">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#FFFFFF">Part No.</FONT>
+
+</TD>
+
+<TD WIDTH=114 ALIGN=RIGHT BGCOLOR="#060808">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#FFFFFF">Part</FONT>
+
+</TD>
+
+<TD WIDTH=323 ALIGN=LEFT BGCOLOR="#060808">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#FFFFFF">Description (enter as web search term!)</FONT>
+
+</TD>
+
+<TD WIDTH=86 ALIGN=CENTER BGCOLOR="#060808">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#FFFFFF">Category</FONT>
+
+</TD>
+
+<TD WIDTH=86 ALIGN=CENTER BGCOLOR="#060808">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#FFFFFF">For What steps:</FONT>
+
+</TD>
+
+<TD WIDTH=86 ALIGN=CENTER BGCOLOR="#060808">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#FFFFFF">Step \#</FONT>
+
+</TD>
+
+<TD WIDTH=86 ALIGN=CENTER BGCOLOR="#060808">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#FFFFFF">Quantity</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#D6DEFF" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Super glue</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">standard fast drying cyanoacrylate super glue</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Adhesives </FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Connector rod</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.4</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#D6DEFF" SDVAL="2" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2-part epoxy glue</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">tubes of J-B Weld type heavy duty hard-setting 2 part epoxy</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Adhesives </FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Connector rod</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.4</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#D6DEFF" SDVAL="3" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">3</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">hot melt glue</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">sticks of hot melt glue for use with a glue gun to glue misc. parts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Adhesives </FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#D6DEFF" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="4" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">4</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Stepper Motor</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nema 17 Stepper Motor Bipolar 2A 84oz.in 48mm length, 4-lead</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linear motion legs & extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Steps 2.2, 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="4" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">4</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="5" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">5</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">microcontroller</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Arduino Mega 2560 board</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="6" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">6</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">driver carrier board</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">RAMPS shield for Arduino</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="7" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">7</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">stepper driver module</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">A4988 Stepper Driver Module</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="4" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">4</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="8" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">8</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">lever microswitch</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">DPST miniature microswitch with lever</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="3" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">3</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="9" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">9</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Thin hook-up wire</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">20 foot spool of 26 gage hook up wire, Yellow</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="10" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">10</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Thicker hook-up wire</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">6 feet of red & black wire pair, 20 gage</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Assembling & wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Steps 2.5, 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="11" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">11</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">DC Power supply</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">12volt DC filtered power supply rated 6 amps</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="12" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">12</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">USB printer wire</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">8 foot long USB printer-connection type USB cable</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Assemble the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.5</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="13" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">13</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">crimp connectors</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Dupont Jumper Wire Cable Female Pin Crimp Connector 2.54mm</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="50" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">50</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="14" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">14</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">crimp sockets, 4 wire</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2.54mm 1x4P Dupont Connector Housing, Female</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="5" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">5</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="15" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">15</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">crimp sockets, 2 wire</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2.54mm 1x2P Dupont Connector Housing, Female</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Electronics</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#FADB91" SDVAL="5" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">5</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="16" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">16</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">electrical box</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Raco 11.5-cu in 1-Gang Metal New Work Wall Electrical Box</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linaer motion leg</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="6" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">6</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="17" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">17</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">electrical conduit</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1/2” EMT, 10 ft section</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linaer motion leg</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="2" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="18" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">18</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">conduit fitting</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1/2” EMT connector, compression type</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linaer motion leg</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="12" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">12</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="19" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">19</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">tension spring</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">3/8” x 1-15/32” x .035” extension spring</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linaer motion leg</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="3" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">3</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="20" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">20</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">rubber feet</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">misc self-adhesive rubber feet for bottom of machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Assembling the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.5</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="6" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">6</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="21" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">21</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">glass build plate</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">8” x 10” rectangular glass, 12” diameter circular mirror</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Assembling the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.5</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="22" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">22</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">ball bearing</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">metric press fit bearing O.D 17mm x I.D. 6mm x 6mm thick</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="23" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">23</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">steel balls</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1/2 inch steel ball bearings</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Connector Rod</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#8FF8D5" SDVAL="12" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">12</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="24" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">24</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">hot end for 3D printer</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Assembled All Metal J-head Hotend with Cooling Fan for Bowden Extruder Reprap and tube for distance</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware, specialty</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Center hub</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="2.1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2.1</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="25" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">25</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">brass extruder gear</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">3D printer Bowden extrusion gear, I.D. 5mm, O.D. 10mm</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware, specialty</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="26" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">26</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">push-in fitting</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">nylon tube male connector push-in fitting for tube O.D. 4mm</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware, specialty</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="2" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="27" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">27</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">miniature ball bearings</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">metric press fit bearing O.D 10mm x I.D 5mm x 4mm thick</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware, specialty</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="2" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="28" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">28</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">spring - extruder tension</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">miniature round wire compression springs, O.D. 6mm, Length 20mm</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Hardware, specialty</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#EFC6C8" SDVAL="4" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">4</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="29" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">29</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">ball chain</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">stainless ball chain laniards for dog tags (30 inches long each)</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Misc</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linaer motion leg</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="6" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">6</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="30" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">30</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">wooden base/top</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">18” diameter pine wooden circle, 1-1/4” thick</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Misc</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Assembling the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.5</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="2" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="31" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">31</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">magnet</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1/2” diameter x 1/4” thick rare earth magnet, countersink hole</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Misc</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Center hub & linear motion legs</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Steps 2.1, 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="12" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">12</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="32" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">32</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">tube for extruder</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">FEP plastic tube, O.D. 4mm, length 95cm</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Misc</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="33" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">33</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">machine grease</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">tube of synthetic machine grease for metal tubing & bearings</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Misc</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Assemble the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.5</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="34" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">34</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">sandpaper</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">sheets of 200 grit sand paper for sanding metal tubing</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Misc</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linear motion leg</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="4" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">4</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="35" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">35</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Zip ties</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">6” zip ties</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Misc</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Wiring the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.6</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#A5C7DD" SDVAL="20" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">20</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="36" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">36</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">screw - motor mount</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">M3 x 8mm long metric machine screw</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linear motion legs & extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Steps 2.2, 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="16" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">16</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=38 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="37" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">37</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">screw - clamps & misc</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">\#4 x 3/8 inch long pan head sheet metal screw</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linear motion legs & machine assembly</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Steps 2.3, 2.5</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="50" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">50</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=38 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="38" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">38</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">screw - magnet mount</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">\#8-32 x 1/2 inch long machine screw</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Center hub & extruder unit & linear motion legs</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Steps 2.1, 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="20" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">20</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=26 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="39" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">39</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">screw - box mounting</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2-1/2 inch deck screw</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Assembling the machine</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.5</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="12" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">12</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="40" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">40</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">screw - hotend mount</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">\#6-32 x 3/4 inch long machine screw</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Center hub</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.1</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="2" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="41" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">41</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">nut - hotend mount</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">\#6-32 zinc nuts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Cente hub </FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.1</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="2" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="42" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">42</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">nail - idler pulley</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">3/4” roofing nail, zinc coated, 1/8” diameter</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Linear motion leg</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="3" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">3</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="43" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">43</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">bolt - extruder shaft</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">M5-0.80 x 45mm long hex cap bolt</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="44" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">44</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">nut - extruder shaft</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">M5-0.80 nylon lock nut</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="45" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">45</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">washer - extruder shaft</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">M5 flat zinc washer</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="4" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">4</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="46" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">46</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">setscrew - extruder</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">M6 x 12mm long setscrew</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="47" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">47</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">screw - extrude tension</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">M3-0.5 x 40mm metric machine screw</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="2" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="48" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">48</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">screw - extruder hinge</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">M3-0.5 x 30mm metric machine screw</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="1" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="49" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">49</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">wingnuts - extruder tension</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">M3 metric wing nuts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="2" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">2</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="50" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">50</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">washer - extruder tension</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">M3 miniature flat zinc washers </FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Extruder unit</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.2</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="4" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">4</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="51" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">51</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">threaded rod</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">12 inch section of 1/4-20 allthread, steel zinc plated</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Connector rod</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.4</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="6" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">6</FONT>
+
+</TD>
+
+</TR>
+
+<TR>
+
+<TD HEIGHT=16 ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="52" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">52</FONT>
+
+</TD>
+
+<TD ALIGN=RIGHT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">nuts - connector rod</FONT>
+
+</TD>
+
+<TD ALIGN=LEFT BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">1/4-20 zinc nuts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Nuts & bolts</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Connector rod</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">Step 2.3</FONT>
+
+</TD>
+
+<TD ALIGN=CENTER BGCOLOR="#F0EBB1" SDVAL="12" SDNUM="1033;">
+
+<FONT FACE="Avenir-Book" SIZE=1 COLOR="#000000">12</FONT>
+
+</TD>
+
+</TR>
+
+</TABLE>
+
+---
+
+First version 2015-09-02, 48 revisions. Written by PCCLD.

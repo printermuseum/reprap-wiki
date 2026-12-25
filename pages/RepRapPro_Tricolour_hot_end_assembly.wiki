@@ -1,0 +1,69 @@
+{{Languages|RepRapPro_Tricolour_hot_end_assembly}}
+{{RepRapPro Tricolour Contents}}
+
+=Goal=
+
+By the end of this stage you will have finished all the mechanical construction!  All that will remain is electrical wiring and commissioning.  
+
+Your hot end will be fitted to your Mendel like this:
+
+[[File:RRPTricolourhotendfitted.JPG|500px]]
+
+{{RepRapPro_hot_end_assembly}}
+
+=Step 5: Installation=
+
+If you haven't already done so for another hot end, you now need to fit the nozzle mounting brackets:
+
+{| border="1"
+|colspan="2"|[[File:RRPTricolourNozzlemountparts.JPG|300px]]
+|-
+|'''Hardware'''	
+|'''Quantity'''
+|-
+|M3x25mm Cap Screw
+|4
+|-
+|M3 Nuts
+|4
+|-
+|Printed Nozzle Mount Front	 
+|1
+|-
+|Printed Nozzle Mount Rear	 
+|1
+|}
+
+You'll notice the front and rear nozzle mounts are slightly different. One has circular holes for housing the head of the cap screw, the other has a hexagonal hole for the M3 nuts.
+
+Insert the cap screws through the holes in the front nozzle mount, through the holes in the x carriage and secure using an M3 nut in the rear nozzle mount.
+
+
+Then use the M3x25mm cap screws in the aluminium cooling block to attach the extruder hot end to the X carriage of your Mendel.  The PTFE tube clips into the printed vertical channel in the X carriage. The springs should fir underneath the lip of the x carriage. Therefore the order is cap screws, x carriage, springs, heat sink block.
+
+[[File:RRPTriXcarr.JPG|300px]]
+
+
+Put the free end of the PTFE tube back in the extruder drive and re-secure it with the tongue that you undid at the end of the previous page.
+
+The tube runs outside the machine.  It does not run between the threaded rods.
+
+Twist the ribbon cable '''loosely''' round the PTFE tube to the top, as shown in the picture at the top of this page.  Wrap it 10 turns. Do not pull it tight.
+
+Attach the glass plate to the bed with the four foldback clips.
+
+Screw the Z adjust screw  so that about 4mm of it projects below the X motor mount.
+
+Slacken the h bracket that holds the Z endstop switch.  Position the Z endstop switch so that when the adjust screw hits it the extruder nozzle is about 1mm above the glass.  Tighten the h bracket.
+
+===Multi-colour/Multi-material Mendel===
+
+<font color=#008000>If you are building the multi-colour/multi-material version of RepRapPro Mendel then you will need three hot ends in all.  Build another two as described above and fit them to the remaining two slots on the X carriage.  Twist their wires up the PTFE tube as you did for the first extruder, but wind them at the top and secure them with a little tape for use later.
+
+Adjust the cap screws on the nozzle mounts that raise each hot end by deforming the spring washers  so that the first live extruder is lowest and the other two are about 1mm higher
+
+=Next step=
+
+[[RepRapPro_Tricolour_wiring|Wiring]]
+
+[[Category:RepRapPro Tricolor]]

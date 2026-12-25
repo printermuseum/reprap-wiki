@@ -1,0 +1,114 @@
+{{Languages|K200_editing}}
+
+
+{{Development
+|name =HE3D-K200
+|status = working
+|image = HE3D-K200.jpg
+|description = Based on Delta printer.
+|license = [[GPL]]
+|author = HE3D
+|reprap = Delta printer
+|categories = {{tag | Delta Printer Derivative}}, {{tag | Cartesian-XZ-head}} 
+|cadModel = none
+}}
+
+== Assembly instructions ==
+* Detail assembly video instruction here: https://www.youtube.com/watch?v=bn-26O3a2Eg&list=PLEX-B4bQrpXtmwvUj7PgNOQxhBPKd2eTx
+* https://www.youtube.com/watch?v=h9bnhPlEink
+== CAD File ==
+*https://drive.google.com/file/d/0B8opGltFUVLQR2dfNHlVajRUWTQ/view?usp=sharing 
+== Circuit diagram ==
+*K200 single extruder 3d printer wiring diagram(with heatbed and without heatbed)
+[[File:K200 single wiring diagram.jpg]] 
+*K200 dual extruder 3d printer wiring diagram(with heatbed and without heatbed)   
+[[File:K200 dual wiring diagram.jpg]]
+
+
+== Firmware ==
+*https://drive.google.com/drive/folders/0B8opGltFUVLQdF81UksydFJ5OFE?usp=sharing
+
+==Product Specifications==
+{| class="wikitable sortable" border="1"
+! scope="col" | Parameters
+! scope="col" | Description
+|-
+| Structure || Aluminum profiles(black)
+|-
+| Frame || Metal
+|-
+| Print Size(X Y Z) || 200*300mm
+|-
+| Layer Resolution || 100 Microns
+|-
+| Print Precision || 0.1-0.4mm
+|-
+| Print Head || Single/Dual
+|-
+| XY Axis Positioning Accuracy || 0.012mm
+|-
+| Z Axis Positioning Accuracy || 0.004mm
+|-
+| LCD Screen ||  YES
+|-
+| Nozzle Temperature || 210℃(MAX 260℃)
+|-
+| Power Supply || input: 110v/220v, output: DC 12v/250W
+|-
+| Connection || SD Card or USB
+|-
+| OS || Windows XP,Windows Vista,Windows 7,MAC OX
+|-
+| Software || Repetier-Host,Cura,Slic3r
+|-
+| Material Type|| PLA,ABS,HIPS,Wood,PVA,Nylon,Flexiable PLA,Copper fill (metal)
+|-
+| Material Specifications || 1.75mm 
+|-
+| Exreuder || Full Metal The Newest Design
+|-
+| Nozzle Size ||  0.2 0.3 0.4 0.5mm 
+|-
+| Machine Size || 350×350×700mm
+|-
+|}
+
+==Main Improvements==
+* Full metal newest design extruder:    
+<gallery>
+Image:K-8.jpg
+</gallery>
+* Four wheels design carriage:
+<gallery>
+Image:K-6.jpg
+</gallery>
+* High quality wheels:
+<gallery>
+Image:K200-04.jpg
+</gallery>
+* E3D  hot end:
+<gallery>
+Image:K-4.jpg
+</gallery>
+
+== Where to Buy==
+* [https://www.3dprintersbay.com/he3d-k200-delta-3d-printer-kit/ Buy HE3D K200 Delta 3D Printer Kit] 
+
+==Help and Support==
+* You can download the instruction files from here：https://www.mediafire.com/#mgvkq42aefrjj
+* More technical support: https://www.facebook.com/groups/1787070361537465/
+
+==Photos==
+<gallery>
+
+Image:K200-R02.jpg 
+Image:K-8.jpg
+Image:K-4.jpg
+Image:K-6.jpg
+Image:K200-04.jpg
+Image:K200-double.jpg
+Image:K200-double01.jpg
+Image:K200-double02.jpg
+Image:K200-double-bed03.jpg 
+	
+</gallery>

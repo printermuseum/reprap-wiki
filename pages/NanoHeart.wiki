@@ -1,0 +1,68 @@
+{{Development
+|image = NanoHeart-v1.0.jpg
+|status = Working
+|name = NanoHeart
+|description = Arduino Nano based modular RepRap electronics.
+|license = Unknown
+|author = rad
+|reprap = RAMPS
+|categories = [[:Category:Electronics|Electronics]]
+}}This is a low cost board to drive one extruder 3D printer from Russia.
+
+I have called it "NanoHeart" because of it is small enough and is driven by Arduino Nano board.
+
+Use it with [[Teacup Firmware]]. I have committed the configuration file to support this board.
+
+Current version of PCB is v1.1.
+
+'''Note''': We put emphasis on Open Source here, so we'd like to see an editable schematics and board layout file. If it was done with a proprietary application, PDFs. "Sources sufficient to make a copy" counts. --[[User:Traumflug|Traumflug]] ([[User talk:Traumflug|talk]]) 10:19, 17 August 2015 (PDT)
+
+Just ask for sources on [email removed]
+
+More info on http://halfakop.ru/doku.php/reprap/electronics/nanoheart_v2
+
+== Parameters ==
+
+It supports:
+
+* 4 step motors like NEMA17 using A4988, DRV8825, or TMC2100 stepstics;
+* 12V 5A channel for hotend;
+* 12V 11A channel for hotbed;
+* Two termistor inputs;
+* Three endstop inputs (be careful on connecting);
+* 5V I2C expandable connector;
+* 5V TX/RX UART connector.
+
+Changes against v1.0 are:
+
+* changed tantalum electrolytic capacitors to aluminum ones, renamed resitors, optimized some wires;
+* added TX/RX connector;
+* added EXTernal power jumper;
+* added optional PWR3v3 connector;
+* added optional N-FET BSS138 & resistor placeholder with connector for cooling fan.
+
+[[File:Nanoheart-ready-to-use.jpg|800px]]
+
+== Connection ==
+
+[[File:Nanoheart-connection.jpg|800px]]
+[[File:nanoconnect-en.jpg]]
+
+Patch for Ciclop 3D scanner Firmware v.1.0
+[[File:[email removed]]]
+
+== Schematic ==
+
+[[File:Nanoheart-schematic.png|800px]]
+
+== Video ==
+
+It was tested on my Mendel90
+
+http://www.youtube.com/watch?v=BVM7hyFFBwY
+
+Any questions on Skype: rpopov
+
+[[Category:Electronics development]]
+[[Category:Electronics]]
+[[File:Example.jpg]]

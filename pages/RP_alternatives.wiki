@@ -1,0 +1,47 @@
+Many alternative parts exist to replace to the standard RP parts published in the wiki for each reprap platform.  Users must be aware that simply because a part may be listed as an 'alternative,' it does not imply that the the part may be a full drop in replacement.  Please use discretion if you are formulating a BOM for a new tool build!
+
+<pre style="color:red">
+Idea for this page (will remove later): 
+If available, list the Pro's and Con's of the alternative piece.  
+</pre>
+== Mendel ==
+
+
+== Prusa ==
+{| class="wikitable sortable" border="1"
+! scope="col" | Description
+! scope="col" class="unsortable" | Links to alternative
+! scope="col" class="unsortable" | Image of original
+|-
+|coupling || Greg's 3 jaw coupling: http://www.thingiverse.com/thing:8675 <br> Nophead's Z Coupling: http://www.thingiverse.com/thing:9622<br>Jay's Z coupling: http://www.thingiverse.com/thing:7059<br>Tinker Z: http://www.thingiverse.com/thing:12190|| [[File:Pm-coupler.jpg|50px]]
+|-
+|endstop-holder || RP || [[File:Pm-endstop-holder.png|50px]]
+|-
+|x-carriage || Greg's x: http://www.thingiverse.com/thing:9869<br>CngReprap's http://www.thingiverse.com/thing:14930 || [[File:Pm-x-cariage.jpg|50px]]
+|-
+|x-end-idler || jonaskuehling's improved idler: http://www.thingiverse.com/thing:18384  || [[File:Pm-x-idler.jpg|50px]]
+|-
+|x-end-motor || jonaskuehling's improved end-motor: http://www.thingiverse.com/thing:18384 || [[File:Pm-x-motor.jpg|50px]]
+|-
+|y-motor-bracket || Clip on prusa Y bracket: http://www.thingiverse.com/thing:10823 <br>  Prusa Y Motor Mount EZ: http://www.thingiverse.com/thing:13393 <br> Y motor mount torsion box http://www.thingiverse.com/thing:11017 || [[File:Pm-y-motor-bracket.jpg|50px]]
+|-
+|z-motor-mount || Integrated Z Motor Mount: http://www.thingiverse.com/thing:11838 || [[File:Pm-z-motor.jpg|50px]]
+|-
+|belt-clamp || Y Axis Belt Tensioner: http://www.thingiverse.com/thing:10274 || [[File:Pm-belt-clamp.jpg|50px]]
+|-
+|bar-clamp || 2-way Prusa Bar Clamp: http://www.thingiverse.com/thing:5786 || [[File:Pm-bar-clamp.jpg|50px]]
+|-
+|rod-clamp || RP || [[File:Pm-rod-clamp.jpg|50px]]
+|-
+|pulley || RP || [[File:Pm-pulley.jpg|50px]]
+|-
+|frame-vertex with foot || MV6: http://www.thingiverse.com/thing:4773 <br>Vik's Vertex: http://www.thingiverse.com/thing:2003 <br>Triffid's Vertex: http://www.thingiverse.com/thing:12313<br>jnfischer's Vertex: http://www.thingiverse.com/thing:5094 || [[File:Pm-frame-vertex-foot.jpg|50px]]
+|-
+|frame-vertex || MV6: http://www.thingiverse.com/thing:4773 <br>Low Warp/Shelled: http://www.thingiverse.com/thing:2413 <br> Elk's economized Vertex: http://www.thingiverse.com/thing:15274 || [[File:Pm-frame-vertex-footless.jpg|50px]]
+|-
+|pla-bushing || RP-PLA;<br>[[PLA bushings]] || [[File:Pm-bushings.jpg|50px]]
+|-
+|crossbraces || Frame triangulation along X axis: <br> Full crossbracing for Prusa  http://www.thingiverse.com/thing:15606 <br> Lateral support for Prusa http://www.thingiverse.com/thing:14606  ||   
+|}
+
+[[Category:Parts]]

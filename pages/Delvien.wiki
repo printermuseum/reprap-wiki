@@ -1,0 +1,23 @@
+{{Development
+|name = DelVien
+|reprap=Rostock
+|status = experimental
+|image= DelVien_simmulation.gif
+|description = Fork from Rostock rewritten form scratch 
+|license = [[GPL]]
+|author = pknoe3lh
+|categories = [[:Category:Delta|Delta]][[Category:Delta]], [[:Category:Tall|Tall]][[Category:Tall]]
+|cadModel = [https://github.com/pknoe3lh/Delvien GitHub]
+|url = [https://drive.google.com/file/d/0BwT_vqurq8C9cTk5RjJLa0ViNk0/edit?usp=sharing Simulation]
+}}
+
+
+A Rostock (delta 3D printer) fork build in Vienna
+
+A lot of changes have been made and all files were rewritten form scratch!
+
+The changes in detail:
+
+* Optimized carriage: Better band holder, better LMXXUU holder
+* Added a System to tighter the band very easy
+* Add a joint system based on ball bearings [http://www.thingiverse.com/thing:184622]

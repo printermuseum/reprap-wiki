@@ -1,0 +1,61 @@
+[[File:Psu_hux_small.png‎‎‎|frameless|left|text-bottom]]
+<br style="clear: both" />
+----
+==Operating Specifications==
+
+{| class="wikitable" style="text-align: center;"
+!colspan=8 |Operating Specifications
+
+|-
+!Name
+!Status
+!Design
+!Electronics
+!Firmware
+!Extruder
+!Temperature
+!Comments
+|-
+<onlyinclude>
+|[[RUG/Pennsylvania/State College/Printers/PSU Unit C|Huxley]] [[File:Psu_hux_small.png|25px|link=RUG/Pennsylvania/State College/Printers/PSU Unit C|alt=Huxley]]
+</onlyinclude>
+|style="background-color: lightgrey;"|Retired
+|TechZone [[Huxley]]
+|???
+|???
+|High-resolution tip
+|200C
+|Retired/Needs skeinforge calibration to remove oozing
+|}
+
+==Status==
+
+
+The Huxley is in printing condition, and includes a high resolution tip.
+
+
+
+
+An incomplete (and possibly out of date) to-do list can be found [[User:Jfo5039 | here]]
+
+==Construction ==
+<gallery>
+File:Huxley5_12.JPG| Spring 2012
+File:PSU_Huxley.JPG| As of 9/15/11
+File:Huxley done.JPG| Completed Assembly
+File:Huxley_wk6.jpg| Week 6
+File:Huxly_wk4.jpg| Week 4
+File:Huxley wk2.jpg| Week 2
+</gallery>
+
+==Build Notes==
+
+====Extruder Hose====
+The huxley extruder uses a hose to feed filament from the extruder to the tip.  The extuder end of the hose requires two nuts to be threaded onto it to ensure that the filament feeds in properly.  These nuts can be very difficult to thread on, as they're slightly too small for the hose.  An easy way to thread them in is to cut the end of the hose to a point, pinch it together, thread the nuts on, and cut the hose flush again.
+
+====Extruder Mounting====
+Because the Huxley has an extruder which is physically separate from the machine, it's necessary to find a way to mount it securely.  The Techzone instructions suggest a folding mount using a metal plate on one side of the machine.  We didn't have the required parts to make that design, and decided to see if we could avoid using any new parts.  By drilling a hole through the hose side of the extruder near the motor, we were able to mount the extruder to the threaded rod frame using an existing nut.  This mounting technique requires no added hardware whatsoever, and causes filament to feed in from the side of the machine, which works well for us.
+
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

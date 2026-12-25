@@ -1,0 +1,17 @@
+The '''3D model manufacturing''' process encompass these phases:
+* design/acquiring models in some software and representation
+* convert the model description/data to another representation (almost always [[STL]] format)
+* 3D print them out on RepRap - workflow:
+**[[Calibration]]
+**Prepress
+**[[Slicing]]
+**Machine control
+**[[List of Firmware|Firmware choice]]
+and
+* Optional: Improvement to the model description
+
+==Links==
+* [http://www.instructables.com/files/orig/F7Q/XII2/HD4VF40M/F7QXII2HD4VF40M.pdf 3D model manufacturing process, Arvid Jense], [https://web.archive.org/web/20141125231756/http://www.instructables.com/files/orig/F7Q/XII2/HD4VF40M/F7QXII2HD4VF40M.pdf backup], [http://www.arvidjense.com www.arvidjense.com]
+
+[[Category:3D model manufacturing| ]]
+[[Category:3D model manufacturing software| ]]

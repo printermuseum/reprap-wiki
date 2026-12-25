@@ -1,0 +1,21 @@
+{{Development
+|image = PICA.PNG
+|status = Working
+|name = PICA
+|description = RepRap Arduino Mega Pololu Shield
+Arduino MEGA based modular RepRap electronics.
+|license = [[CC-BY-SA]]
+|author = mjrice
+|reprap = RAMPS
+}}
+
+PICA (stands for Power, Interface, and Control Adapter) is an updated rendition of the [[RAMPS]] design.  The main goals of the PICA design are improved power connectors, support for dual 24V/12V systems, additional switching capabilities by way of MOSFET switches, and enhanced expansion options such as built-in LCD connections and power connectors.
+
+PICA is open-source hardware and is [http://github.com/mjrice/PICA available on github]
+
+[[Image:PICA-layout.png|500px]]
+
+[[Image:PICA-wiring-guide-common.png|500px]]
+
+[[Category:Electronics development]]
+[[Category:RAMPS]]

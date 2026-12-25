@@ -1,0 +1,267 @@
+{{Languages|Prusa Mendel}}
+
+{{RepRapNavigation|name=Prusa Mendel}}
+
+{{Development
+|name = Prusa Mendel
+|status = working
+|image = assembled-prusa-mendel.jpg
+|description = Prusa Mendel is a simpler remix of normal [[Mendel]].
+|license = [[GPL]]
+|author = Prusajr (design), Kliment (maintenance and documentation), Spacexula (documentation), GregFrost (ideas, refactoring)
+|reprap = Mendel
+|categories = [[Category:Prusa Mendel| ]]
+
+|cadModel = [[file:Prusa_Mendel.EASM]]
+
+[[file:Prusa_Mendel.STEP]]
+
+[[file:Prusa_Mendel_Solidworks_2007_Assembly.zip]]
+}}
+
+''' OBS: essa página esta sendo traduzida aos poucos da versão original em inglês, por isso você irá ver partes escritas em inglês no meio da mesma.'''
+:''Se você for construir essa máquina utilizando o sistema de medidas inglês/americano SAE(imperial),veja também este artigo[[SAE Prusa Mendel]].''
+
+'''Prusa Mendel é o modelo [http://pt.wikipedia.org/wiki/Ford_Model_T Ford T ] das impressoras 3D.'''
+
+Assim como o modelo T, a Prusa Mendel traz melhorias em relação ao formato anterior deixando sua fabricação mais ágil. A Prusa Mendel é uma reedição simplificada do modelo [[Mendel]] original. Por padrão, ela usa mancais impressos, ao invés dos rolamentos normalmente usados, embora existam outras opções de substituição de baixo custo como os rolamentos lineares lm8uu e outros tipos de rolamentos ou mancais de baixo custo disponíveis no mercado. A versão atual utiliza três rolamentos 608 ao todo, um para o eixo X e dois para o eixo Y. Os rolamentos 624 não são mais usados.
+
+
+O principal objetivo da Prusa é a de ser a mais objetiva e simples impressora 3D que possa ser construida.
+*É muito simples de construí-la.
+*É muito simples modifica-la.
+*É muito simples imprimi-la para seus amigos. 
+*É muito simples consertá-la.
+
+Devido  a sua pouca complexidade, a Prusa Mendel pode ser considerada algo feito ao vivo. Ela é atualizada a todo momento. Esta é uma característica rara mas ela deveria ser a norma. Nós estamos vivendo ela, então nós não nos preoucupamos se ela fica um pouco diferente a cada momento; nossa impressora imprimir essas diferenças ao mesmo tempo em que surgem ;-)
+<br/>
+__TOC__
+<div style="clear:both"></div>
+<videoflash>tyVM3-v84I0</videoflash>
+
+== Desenvolvimento ==
+O histórico do desenvolvimento da Prusa Mendel está hospedado no sítio github: http://github.com/prusajr/PrusaMendel.
+
+Você pode acompanhar a sequência de alterações em [https://github.com/prusajr/PrusaMendel/commits/master Changelog].
+
+Você pode inscrever-se no github gratuitamente e ingressar no projeto começando a trabalhar nele.
+
+=== História ===
+* http://blog.reprap.org/2010/10/story-of-simpler-mendel-pla-bushings.html
+
+== Lista de Materiais ==
+
+=== Peças Impressas ===
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantity
+! scope="col" | Description
+! scope="col" | Type
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Diagram
+|-
+| 2 || coupling || RP ||stl[[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa-lm8uu/coupling.stl]] || [[File:Pm-coupler.jpg|50px]]
+|-
+| 3 || endstop-holder || RP ||stl[[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa-lm8uu/endstop-holder.stl]] || [[File:Pm-endstop-holder.png|50px]]
+|-
+| 1 || x-carriage || RP ||stl[[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa-lm8uu/x-carriage.stl]] || [[File:Pm-x-cariage.jpg|50px]]
+|-
+| 1 || x-end-idler || RP ||stl[[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa-lm8uu/x-end-idler.stl]] || [[File:Pm-x-idler.jpg|50px]]
+|-
+| 1 || x-end-motor || RP ||stl[[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa-lm8uu/x-end-motor.stl]] || [[File:Pm-x-motor.jpg|50px]]
+|-
+| 1 || y-motor-bracket || RP || || [[File:Pm-y-motor-bracket.jpg|50px]]
+|-
+| 2 || z-motor-mount || RP ||stl[[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa-lm8uu/z-motor-mount.stl]] || [[File:Pm-z-motor.jpg|50px]]
+|-
+| 4 || belt-clamp || RP ||stl[[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa-lm8uu/belt-clamp.stl]] || [[File:Pm-belt-clamp.jpg|50px]]
+|-
+| 8 || bar-clamp || RP || || [[File:Pm-bar-clamp.jpg|50px]]
+|-
+| 2 || rod-clamp || RP || || [[File:Pm-rod-clamp.jpg|50px]]
+|-
+| 2 || pulley || RP || || [[File:Pm-pulley.jpg|50px]]
+|-
+| 4 || frame-vertex with foot || RP || || [[File:Pm-frame-vertex-foot.jpg|50px]]
+|-
+| 2 || frame-vertex || RP || || [[File:Pm-frame-vertex-footless.jpg|50px]]
+|-
+| 12 || pla-bushing || RP-PLA || check your build file, the file makes either 4 or 12 || [[File:Pm-bushings.jpg|50px]]
+|}
+
+<div style="font-size:80%">NOTE: Many alternatives exist to the standard Prusa RP parts.  Head over to [[RP alternatives]] to check out other options.  If you are just getting started with reprap, it is recommended to use the standard BOM of RP parts to keep life simple.
+</div>
+
+=== Peças Não Impressas ("vitaminas") ===
+
+'''Note que peças adicionais são necessárias para o extrusor, entretanto algumas das peças do extrusor estão incluídas na tabela abaixo.'''
+
+{| class="wikitable sortable" border="1"
+|+Required
+|-
+! scope="col" | Quantia
+! scope="col" | Description
+! scope="col" | Modelo
+! scope="col" class="unsortable" | Descrição
+|-
+| 83 || M8  || Porca || Por segurança compre um pacote de 100 
+|-
+| 93 || M8  || Arruela || Por segurança compre um pacote de 100 
+|-
+| 6 || M8×30 para-lama /  arruela larga || Arruela ||
+|-
+| 2 || M4×20 || Parafuso || Para montar o extrusor
+|-
+| 2 || M4 || Porca || Para montar o extrusor
+|-
+| 2 || M4 || Arruela || Para montar o extrusor
+|-
+| 22 || M3×10  || Parafuso ||
+|-
+| 16 || M3×25 || Parafuso || Ou oito parafusos M3×25 mais oito parafusos M3x20.Os parafusos M3x25 são longos demais para o novo suporte de motor Z. Leia Section 8, passos 4 e 13 para mais detalhes.
+|-
+| 4 || M3×40 || Parafuso ||
+|-
+| 70 || M3 || Arruela ||
+|-
+| 40 || M3 || Porca || pode ter 8 opcionais porcas de aperto
+|-
+| 2 || M3  parafuso de ajuste || Parafuso || M3x8 são ideais mas, qualquer 6mm ou maior servem. Se for difícil conseguir, parafusos M3×10 podem ser usados.
+|-
+| 3 || Rolamento 608 para Skate / Patins || Rolamento || Para compra: Basta solicitar, rolamentos, em lojas de Skate/Patins, também pode se encontrar em grandes lojas de esporte .
+|-
+| 4 || Mola de caneta esferográfica || Mola || Para colocar sobre os parafusos M3. Mlas de caneta são de facil acesso e baratas. Tem altura de 25mm e comprimem até 10mm..
+|-
+| 6 || M8×370mm || Barra roscada || 3 por lado <br> Nota: As Barras roscadas podem ser cortadas a partir de 6 peças de 1m  (veja Corte de Barra roscada abaixo).
+|-
+| 4 || M8×294mm || Barra roscada || Frente / Traz
+|-
+| 3 || M8×440mm || Barra roscada || Teto / Base
+|-
+| 2 || M8×210mm || Barra roscada || Z-parafuso de avanço
+|-
+| 1 || M8×50mm || Barra roscada || Serve um parafuso M8x30 ou maior, para o X intermediário. Cuidado: com o tamanho do parafuso, certifique-se que tenha comprimento suficiente
+|-
+| 2 || 8mm×420mm || Barra lisa || Eixo – X <br> Nota: Aço inoxidável 304 ou  Aço Ferramenta A2 são recomendados para Barra Lisas pois ajudam a evitar a fricção, são contra ferrugem e de fabricação e normas (linearidade) mais elevados. Problemas de ferrugem pode ser evitada nas hastes de aço normais, mantendo uma camada de óleo. As barras lisas também podem ser cortadas a partir de peças maiores (ver 3x1m Corte de barra lisa abaixo).
+|-
+| 2 || 8mm×406mm || Barra lisa || Eixo – Y
+|-
+| 2 || 8mm×350mm || Barra lisa || Eixo – Z
+|-
+| 1 || 225mm×225mm || Chapa Grossa ||Suporte de impressão superior
+|-
+| 1 || 140mm×225mm || Chapa Grossa ||Suporte de impressão superior <br> Nota: O projeto Prusa Iteration 2 não usa uma placa de fundo de impressão.
+|-
+| 1 || 840mm×5mm T5 Correia dentada || Correia || Correia do eixo Y
+|-
+| 1 || 900mm×5mm T5 Correia dentada || Correia || Correia do eixo X
+|-
+| 5 || NEMA 17 || Motor de passo bipolar || Certifique-se de obtê-los com pelo menos 20 milímetros de comprimento do eixo. Eixos mais curtos exigem modificações no conjunto de acopladores X e Z para polia do motor. Um dos cinco motores, para uso com a máquina de extrusão, deve ser capaz de criar um binário de retenção de pelo menos 40Ncm, no mínimo.
+|-
+| 50 || Lacre plastico || Misc ||
+|-
+| 1 || [[Wade's Geared Extruder]] || Extrusor || Para filamentos de 1.75mm utilize o [[RepRap Universal Mini Extruder]]; ou qualquer outro compativel com ambos (Prusa Mendel e Filamento 1.75mm)
+|-
+| 1 || Eletronica + Finais de curso || Eletrônica || Pode ser: [[RAMPS]], [[Sanguinololu]], [[Generation 6 Electronics|Gen6]], [[Generation 7 Electronics|Gen7]], [[Generation 3 Electronics|Gen3]], ou qualquer [[Alternative Electronics | other Mendel compatible electronics]]. Finais de curso são todos interruptores ou (recomenda-se) microinterruptores, você vai precisar de três, um para cada eixo X,Y,Z.
+|}
+
+{| class="wikitable sortable" border="1"
+|+Optional
+|-
+! scope="col" | Quantia
+! scope="col" | Description
+! scope="col" | Modelo
+! scope="col" class="unsortable" | Descrição
+|-
+| 3 || 30mm×10mm Bandeira óptica || Chapa fina || Se for usar finais de curso opticos
+|-
+| 2 || 8mm || Mola || Para eliminar a folga no eixo Z.
+|-
+| 1 || Objeto com precisos 290mm de comprimento || || Para alinhamento do quadro
+|-
+| 1 || Objeto com precisos 234mm de comprimento || || Para alinhamento do quadro <br> Nota: Você pode combinar os dois em um pedaço, com dimensões 290 milímetros × 234 milímetros. Certifique-se de marcar qual lado é qual..
+|}
+
+
+Corte de Barra roscada (corte a partir de barras de 1m):
+  Necessário: 6 Barras roscadas de 8mm com 1m de comprimento (ou 5 peças de 1m + 1 peça de 50cm)
+  
+  Barra 1: 370mm, 370mm, 210mm, ~50mm (A última peça vai ficar um pouco mais curta que 50mm. )
+  Barra 2: 370mm, 370mm, 210mm, ~50mm ( Use-o para o seu reboque, como alternativa, ou M8x30 )
+  Barra 3: 370mm, 294mm, 294mm, ~42mm ( ou maior pode ser usada.                             )
+  Barra 4: 370mm, 294mm, 294mm, ~42mm (Além disso, um pedaço de M8x20 pode ser utilizado para)
+  Barra 5: 440mm, 440mm, ~120mm       ( o extrusor.                                          )
+  Barra 6: 440mm
+
+Corte de Barra lisa (corte a partir de barras de 1m):
+  Necessário: 3 Barras lisas de aço inoxidavel de 8mm com 1m de comprimento  
+  
+  Barra 1: 420mm, 420mm 
+  Barra 2: 406mm, 406mm
+  Barra 3: 350mm, 350mm
+A Prusa Mendel usa originalmente 4 drivers para controlar 5 motores,sendo 2 ligados em paralelo ao mesmo driver [http://blog.reprap.org/2010/10/story-of-simpler-mendel-y-and-z-axes.html].
+
+=== Onde Comprar ===
+
+See the [[Mendel Buyers Guide]] for information on where to purchase all of the parts needed.
+
+See the [http://reprap.org/wiki/PrusaBuyersGuide Prusa Buyers Guide] for information on where to purchase all of the parts needed.
+
+== Imprimindo as Peças ==
+
+[[File:Prusa.jpg|right|thumbnail|300px|A printed set of Prusa Mendel parts]]
+=== Imprimindo uma Prusa em uma Mendel ===
+
+There are now four plates, sized to fit within a 200 x 200 x 140mm build platform.
+
+[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa/mendel-plate-1.stl?raw=true mendle-plate-1.stl]  ~12h04m
+
+[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa/mendel-plate-2.stl?raw=true mendle-plate-2.stl] ~7h50m
+
+[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa/mendel-plate-3.stl?raw=true mendle-plate-3.stl] ~8h16m
+
+[https://github.com/prusajr/PrusaMendel/blob/master/metric-prusa/mendel-plate-4.stl?raw=true mendle-plate-4.stl] ~3h54m
+
+
+(The Printing Time Estimates provided are based on 30mm/sec print speeds, and 25% infill.  Your times will likely differ.)
+
+(Help me out here:  Are Bushings/bearings another print?)
+
+=== Printing a Prusa on something else ===
+Last but not least, if you have a machine won't print the above plates, or if you're in need of spare parts, all the .stl files necessary to print a Prusa Mendel are available on the [http://github.com/prusajr/PrusaMendel PrusaMendel Github] where you can download them and print them individually.
+
+=== Comprando as peças impressas ===
+[[Mendel_Buyers_Guide#RepRapped_Parts_Kits]]
+
+== Assembly ==
+* Assembly instructions >> [[Prusa Mendel Assembly]].
+* [[Required Tools]]
+
+== Media ==
+* [http://www.youtube.com/watch?v=tyVM3-v84I0 Two printers simultaneously] - Prusa and shaper cube working side by side.
+* [http://www.youtube.com/watch?v=kh3S9aOMRhU Prusa homing using endstops]
+* [http://www.youtube.com/watch?v=S8c5fB9Ozek Prusa development overview]
+* [http://www.youtube.com/watch?v=0MvUD-tuOX0 Prusa Y axis stress test]
+* [http://www.youtube.com/watch?v=Y-pDYDnHYaQ Prusa Z axis stress test]
+* [http://www.youtube.com/watch?v=DNRapg2gaPg Early preview of the Prusa Mendel redesign]
+* [http://www.flickr.com/photos/56020395@N06/sets/72157625420636778/show/ Fumon's Prusa build session 1] - D1plo1d building Fumon's Prusa Mendel at Hacklab.to. Should give a hint as to how the Prusa Mendel parts go together.
+
+== Prusa Improvements/Hacks ==
+* [[RP_alternatives]]
+* Rob's [[Auto-centering shaft coupler]] - designed to reduce shaft/motor vibrations (print 2/replaces 2x coupler). May require widening the openings on the z motor mounts to allow the rotation of the zip tie. Use a zip tie gun to get maximum compression on the coupling.
+* [http://mendelmax.com/tikiwiki/tiki-index.php?page=Choosing+Belts+and+Pulleys Machined Pulleys and GT2 Belts]
+
+== Veja também ==
+* [[PLA bushings]]
+
+* [http://prusadjs.cz/ Prusa's Blog]
+* [http://feeds.feedburner.com/Prusabuilders Prusa Builder Blog Feed]
+* [http://picasaweb.google.com/bokowski/PrusaMendel Assembly photo gallery]
+* [http://garyhodgson.com/reprap/prusa-mendel-visual-instructions/ Prusa Mendel Visual Instructions] - A nicely formatted version of the assembly process in PDF.
+* [http://www.youtube.com/watch?v=hFaZ7wO_rGI Prusa Mendel Assembly Video Tutorial] Este video, o primeiro de uma série, da uma visão geral.
+* [http://richrap.blogspot.com/2011/08/pimp-my-mendel-how-to-build-up-lm8uu.html RichRap Blog - Prusa Mendel Bling - Pimp my Mendel - How to build up a LM8UU Linear Bearing Prusa]
+* [http://www.alephobjects.com/hardware/bom/Prusa_Mendel_BOM-20110920.xls Latest Aleph Objects/LulzBot Bill of Materials]
+* [http://www.reprap.org/wiki/LongboatPrusa Longboat Prusa] Prusa feita com tolamentos LM8UU e instruções para contruçaõ.
+
+
+==where to get==

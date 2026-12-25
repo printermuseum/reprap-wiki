@@ -1,0 +1,81 @@
+{{Development
+|status = experimental
+|name = Pandora RepStrap
+|image = Pandora_overall.jpg
+|description = Large format 3D printer
+|license = public domain
+|author = Aegidius
+|reprap = Mondrian
+|categories = {{tag | RepStrap}}
+}}
+Pandora: ancient Gk. Bringer of "all gifts", creation of Maker god Hephaestus.
+
+== What it is, and what it is for ==
+
+Pandora is a large format [[RepStrap]] with a build volume of approximately 450 x 850 x 900mm. It is built of aluminium V-slot extrusion, with [[CoreXY]] gantry geometry at the top face, and a bed that lowers away from the extruder on leadscrews.
+
+Its purpose is to print body parts for velomobiles (streamlined bicycles) and perhaps other light but bulky structures.
+
+== Progressive build pictures ==
+
+
+<gallery widths=200px perrow=3>
+File:Top_frame.jpg | Top frame with gantry in place.
+File:Corner.jpg | Top corner plate showing two idler wheels for the CoreXY belts.
+File:Idler_rollers.jpg | Idler rollers on corner bracket, mounted on top frame.
+
+File:Gantry plate 1.jpg | Plate at end of gantry. Two rollers have eccentric spacers allowing fine adjustment.
+File:Gantry plate 2.jpg | Gantry plate with angle connector.
+File:Gantry plate 3.jpg
+
+File:Motor plate low.jpg | Nema23 motor plate for low belt.
+File:Motor plate high 2.jpg | Nema23 motor plate for high belt, mounted up on spacers.
+File:Overall frame.jpg | Overall view of frame, with tension cables on three sides. The front is left open.
+
+File:Corner plate.jpg | This corner plate is sold to help build square-section steel shelving. It just happens to be a perfect fit for 20mm square V-slot. There is even a little hole for the tension cable end!
+File:Corner plate 2.jpg | Corner plate in place at top of frame. Note swaged stainless-steel cable end.
+File:Bottle screw.jpg | The bottle screw used to tension up the cables and hold the frame square. These parts are stainless-steel cables etc. used in balustrades.
+
+File:Bed frame.jpg | Overall view of bed frame.
+File: Bed 2.jpg | Bed sitting in frame. The leadscrews are not in place yet.
+File:Bed 1.jpg
+
+File:Bed corner wheel.jpg | Wheel at corner of bed, engaged with the V-slot leg.
+File:Bed leadscrew notch.jpg | Another view of the corner of the bed frame. The notch will allow the bed to be easily lifted clear of the leadscrew.
+File:Rambo_board.jpg | Rambo board in enclosure.
+
+File:Carriage parts.jpg | Carriage plate, and brackets with D-shaped holes to terminate the belts.
+File:Carriage with belts.jpg | Carriage with CoreXY belts strung up.
+File:Carriage with belts and motor.jpg | Carriage at corner showing belts and stepper motor.
+
+File: Zaxis_idler.jpg | Parts for the top bearing for the idle (non-driven) leadscrew.
+File: Zaxis_motor.jpg | Parts for the top bearing for the driven leadscrew.
+File: Zaxis_home_pos.jpg | The bed is homed (LED on endstop)
+
+
+</gallery>
+
+== Problems encountered ==
+The bed is a piece of float glass, sitting on a foam core board. It weighs 9kg. Homing such a large bed is problematic. Any missed steps on one motor will cause it to go out of level. Unfortunately the Rambo doesn't support independent leveling (where each side has its own endstop). I'm building a counterweight for both sides, which will ease some of the friction in the nut blocks. From here, the next step is to connect the Z motors in series rather than Rambo's default parallel (to get more current into them) and/or to replace them with Nema23's.
+
+<gallery widths=200px perrow=3>
+File:Counterweight_pulleys.jpg | Pulley block for conterweight.
+
+</gallery>
+
+== Printing ==
+With the bed counterweighted, the Z-axis moves more smoothly. About 75% of the weight is balanced by the counterweights. The glass is cold, and sucks heat away from the print, making adhesion chancy. These prints were done in PLA with diluted PVA wood glue smeared on the glass. Some tweaking is required, as the plastic strings and blobs up a little. The Z-min endstop was replaced with an IR Z-probe on the carriage, which allows for grid levelling (with the G29 command)
+
+<gallery widths=200px perrow=3>
+File:Pandora_first_print.jpg | Printing a snowflake.
+File:Pandora_first_print_2.jpg
+File:Print_overhang_test.jpg | Printing an overhang test. The IR Z-probe can be seen to the right of the hotend.
+</gallery>
+
+== Next steps ==
+A heated bed, of course! The problem is the size: 6 Hictop heat plates would fit really nicely, but at a price. 8 Mk3 Alu heat plates would also do, or some larger plates with multiple heater PCB's bonded to them. Silicone heaters were the solution (Keenovo on eBay) at 240V, controlled by a solid state relay, they save the need for a large 24V power supply, which would have been much more expensive than the 24V heat PCB's. There are four plates, each with two 200W silicone heaters (only two have been bought so far). Each plate will be controlled by a separate switch, so we don't heat up areas not being printed on. The heaters are 200x200mm with a central hole for a thermistor, which is stuck on with a bit of Kapton tape and heatsink compound. 
+
+<gallery widths=200px perrow=3>
+File:Silicone_heaters_1.jpg | Silicone heaters. The thermistor goes in the hole in the middle of one of them.
+File:Silicone_heaters_2.jpg | Resting on balsa strips on the bed frame.
+</gallery>

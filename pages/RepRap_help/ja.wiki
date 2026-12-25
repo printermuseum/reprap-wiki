@@ -1,0 +1,75 @@
+{{Languages|RepRap help}}
+
+{{Portal Header/ja}}
+
+{{RepRapWiki Meta Header/ja}}
+
+このページは、RepRapのヘルプ資料のホームとなるページです。お気づきの通り、まだ本当の "FAQ" ページにはなっていませんが、それを目標として活動しています。
+ここでカバーされていない問題については、[[Community portal|RepRap コミュニティと連絡を取ってみる]] ことで解決できるかもしれません。
+
+== RepRapユーザーマニュアル ==
+=== バージョンごとのヘルプ ===
+* [[Mendel User Manual|Mendel ヘルプ]]
+* [[Darwin User Manual|Darwin ヘルプ]]
+
+=== 部品ごとのヘルプ ===
+* [[User Manual: Extruder|エクストルーダーのヘルプ]]
+* [[User Manual: Cartesian Bot|直交座標系マシンのヘルプ]]
+* [[User Manual: Electronics|電子部品のヘルプ]]
+* [[User Manual: Host Software|ホストソフトウェアのヘルプ]]
+* [[User Manual: Firmware|ファームウェアのヘルプ]]
+
+=== トラブルシューティング ===
+* [[:Category: Troubleshooting]]
+[[Print_Troubleshooting_Pictorial_Guide|写真によるプリントトラブルシューティングガイド]]
+
+[[A list of common problems|よくある問題のリスト]]
+
+=== 一般的なヘルプ ===
+* [[General FAQ|一般的なFAQ]]
+* [[QandA_FAQ|Q&A FAQ]]
+* [[Reference]] - 徐々に増え続けている参考文献セクションです。
+* [[List of techniques]] - RepRapやその他安価な一般製造技術に関するアイデアとテクニック集です。
+* [[:Category:Tutorials|Tutorials]] - 説明書 - RepRapの設計や組み立てに関連する、技やコツのカテゴリです。
+* [[Comparison of RepRap Toolchains]] - RepRapやRepStrapに使うことのできるソフトウェアやファームウェアの比較ページです。
+* [[Useful Software Packages]] - RepRapperに便利なCADなどの外部プログラム集です。
+
+== Wikiのヘルプ ==
+=== 編集 ===
+多くの写真が用いられており、編集に関する丁寧な説明が記載されている [[Wiki tutorial|Wikiチュートリアル]] をご覧ください。 
+
+[[Help:Editing]] や ''[[cheatsheet|チートシートページ]]''へ簡単にアクセスできる、[[Refcard]] もご参照ください。
+
+=== 荒らされたRepRap Wikiページの報告 ===
+# あなたのWebブラウザーのアドレスバーから、荒らされたページへのリンクをコピーします。
+# http://webchat.freenode.net/?channels=reprap から、RepRap IRC チャンネルに接続します。(これには一時的なログインが必要となります。メールアドレスなどの煩わしいものの登録は必要ありません。)
+# "I'd like to report a defaced page at <リンクをここに貼ります>" ''(訳: 荒らされたページがあるので報告させてください。<リンク>)'' のように、チャットを送信します。
+
+== 貢献方法 ==
+: ''メイン: [[Community portal/ja#協力]]''
+
+私たちはたくさんの [[FuturePlans|将来計画]] を持っています。その中には、あなたにも助けとなれる可能性のあるものがあるかもしれません。
+具体例は以下の通りです。
+
+* [[FutureToolIdeas]] -- 全く異なる材料やプロセスを使うツールのアイデア集です
+* [[Development Pathway]] -- 私たちが既に持っているツールのアイデアの中で、徐々に改良が行われているもののリストです
+* [[WhatWouldYouMake]], [[Wanted Objects]] -- これらのツールをつかって、より良いものをつくり出しましょう
+* [[MetalicaRap]] 物理学者の方、冶金学者の方、高電圧電力の知識のある方、金属の3Dプリントを普及させるためのお手伝いをお願いします。私たちのオープンデザインプロジェクトに是非参加してください。
+* 図書館学や、ユーザーインターフェイス、[[:Wikipedia:WikiGnome|WikiGnoming]](英) に詳しい方、是非このWikiをより良い物へと変えていってください。いくつかの具体的な注意点は [[Wiki Administration/ja|Wiki管理]] に記載されています。
+* プログラマーの方は: ホストソフトウェアや、組み込みファームウェアの改良のお手伝いをお願いします。詳細なウィッシュリストは [[Ideas to place|アイデア集]] に掲載されています。
+* [[To_Do|ToDoリスト]]
+* 家具などを作るのに便利なシステムを設計するお手伝いをお願いします。[[RBS|RepRap Building System]]
+* 電子回路デザイナーの方は: [[Alternative electronics|代替電子部品]]
+* [[:Category:Loaner Program|RepRapを手助けする他の方法]]
+* [[Proposals|提案集]]
+
+== 法的情報 ==
+* [[Legal and Licensing|法的情報とライセンス]]
+* [[Website Terms And Conditions|Webサイトの規約と条件]]
+* [[Health and Safety|健康と安全]]
+
+== イデオロギー ==
+* [[RepRap Social Contract|RepRap 社会契約]]
+
+[[category:Community]]
+[[category:Troubleshooting]]

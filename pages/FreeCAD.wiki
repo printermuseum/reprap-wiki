@@ -1,0 +1,56 @@
+{{Development
+|description = Document; general overview and useful resources for [http://free-cad.sourceforge.net FreeCAD]
+|license = [[GPL]]v3
+|image = FreeCADLogo.svg‎
+|author = danielpublic
+|reprap = 
+|categories = [[:Category:Model manufacturing software|Model manufacturing software]]
+|status = WIP
+|url = [http://www.freecadweb.org/ FreeCAD] & [https://github.com/FreeCAD/FreeCAD_sf_master Github]
+}}
+
+'''''FreeCAD''' is a general purpose [[Wikipedia:Parametric_feature_based_modeler|feature-based, parametric 3D modeler]] for [[Wikipedia:CAD|CAD]], MCAD, [[Wikipedia:CAx|CAx]], [[Wikipedia:Computer-aided_engineering|CAE]] and [[Wikipedia:Product_Lifecycle_Management|PLM]], aimed directly at [[Wikipedia:Mechanical_engineering|mechanical engineering]] and [[Wikipedia:Product_design|product design]] but also fits a wider range of uses in engineering, such as architecture or other engineering specialties. It is 100% [[Wikipedia:Open_source |Open Source]] and extremely modular, allowing for very advanced extension and customization. FreeCAD is based on [[Wikipedia:Open_CASCADE|OpenCasCade]], a powerful geometry kernel, features an [[Wikipedia:Open_Inventor|Open Inventor]]-compliant 3D scene representation model provided by the [[Wikipedia:Coin3D|Coin 3D]] library, and a broad [[Wikipedia:Python_(programming_language)|Python]] API. The interface is built with [[Wikipedia:Qt_(framework)|Qt]]. FreeCAD runs exactly the same way on Windows, Mac OSX and Linux platforms. [http://www.freecadweb.org/wiki/index.php?title=About_FreeCAD Learn more here...]''
+<br><br>
+
+'''tl;dr''': <br>Do you wonder how to design & create [[Wanted_Objects|useful]] objects of your own, but think [[OpenSCAD]] has a too steep learning curve and [[Wikipedia:SketchUp|SketchUp]] lacks [[Wikipedia:The_Free_Software_Definition|Freedom]]?<br>
+'''N. B.''': These days [[Wikipedia:FreeCAD|FreeCAD]] can actually dabble with [[OpenSCAD]]. Good on it! Why limit one self, right?
+<br><br>
+FreeCAD can definitely be a good starting point! Although FreeCAD is in development but it is [http://www.thingiverse.com/tag:freecad quite useful] even at this point. That being said, there are a few [http://www.freecadweb.org/tracker/view_all_bug_page.php bugs] and remember '''saving''' your work! ''As always''; learning new things may seem daunting, but remember those [[WhatWouldYouMake|dreams]] of yours and keep RepRap's [[philosophy]] close at heart!
+<br><br>There are several ''helpful resources'' just clicks away:<br>
+'''·''' [http://www.freecadweb.org/wiki/index.php?title=Getting_started Getting started]<br>
+'''·''' FreeCAD's [http://forum.freecadweb.org/ Forum]<br>
+'''·''' IRC: [http://webchat.freenode.net/?channels=freecad #freecad]. (''chat'')<br>
+<br>
+It is also useful for amongst other things:<br>
+'''·''' Export/import of different formats; such as [[Wikipedia:IGES|IGES]] & [[Wikipedia:ISO_10303|STEP]] -> [[Wikipedia:STL_(file_format)|.stl]]. Such as the Free cellphone [[Wikipedia:Neo_Freerunner|Neo Freerunner]] case [http://downloads.openmoko.org/developer/CAD/ files].<br>
+'''·''' Experimental module for Export/import of [[Wikipedia:CSG|CSG]] (''read [[OpenSCAD]]'') since [http://www.freecadweb.org/wiki/index.php?title=Release_notes_013 v.0.13], ([http://forum.freecadweb.org/viewtopic.php?f=9&t=2942 announcement-thread]). (See also old their respective  [http://forum.freecadweb.org/viewtopic.php?f=10&t=2395 export] & [http://forum.freecadweb.org/viewtopic.php?f=10&t=2301 import]-threads.)
+
+<br>
+__TOC__ 
+
+==Designs made with FreeCAD==
+Thingiverse-tag: [http://www.thingiverse.com/tag:FreeCAD FreeCAD]
+
+==Tutorials==
+'''·''' FreeCAD's own [http://www.freecadweb.org/wiki/index.php?title=Tutorials Tutorial pages].
+
+===Youtube===
+====Beginner====
+* [https://www.youtube.com/watch?v=0c9wG01F_nc FreeCAD TurboTute - Pockets & Pads]. <br>Gives you an idea just how easy it can be to build a object in FreeCAD.
+* [http://www.youtube.com/watch?v=xs1mFiJBYIo&feature=share&list=PLVrqzKSVAONHYXc9G9y9wHWus3ManpzUn Series of FreeCAD tutorials by Bram de Vries]
+====Series====
+=====Designing a bicycle=====
+Avid Free software user [https://www.youtube.com/user/5needinput 5needinput] has made this series of [https://www.youtube.com/playlist?list=PL81C9CD4434F719E5 Designing a bicycle].
+==Python Scripting==
+'''·''' FreeCADs [http://www.freecadweb.org/wiki/index.php?title=Python_scripting_tutorial Python scripting tutorial].
+
+==Working with STL files==
+===Exporting===
+This can be by selecting those object(s) you want to export and then "''File -> Export''" or by pressing "''CTRL+e''". Choose "''Mesh formats''" and finally "''filename.stl''".
+
+===Tweaking===
+If your slicer complains about your newly exported .stl's, there is an workbench called "''[https://sourceforge.net/apps/mediawiki/free-cad/index.php?title=Mesh_Workbench Mesh design]''" which can help you solve these hiatus. Activating the workbench in question, one can find a "''Analyze''" submenu, after choosing your .stl object(s) and hopefully by using the "''Evaluate & Repair''" can fixe those issues and get your slicer to happily accept the object.
+
+If all else fails, you can use [[Useful_Software_Packages|another application]] to repair the object. There is also the possibility to use a gratis service (''beside subscription of their newsletter'') such as [http://cloud.netfabb.com Netfabb].
+
+[[Category:3D model manufacturing software]]

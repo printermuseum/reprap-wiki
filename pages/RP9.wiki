@@ -1,0 +1,119 @@
+{{Development
+|name = RP9
+|image =RP9.PNG
+|description = Simple cost effective RepStrap
+|license = ?
+|author = Bob Wood
+|status = production
+|reprap = RepStrap
+|categories = {{tag|RepStrap}}, {{tag|Development}}, {{tag|Wood}}, {{tag|Cartesian-XZ-head}}
+|cadModel = ?
+|url = http://bobscnc.com
+}}
+
+== We are no longer producing these. The g-code file to cut the 6 mm Baltic birch plywood parts can be downloaded at our website at [http://www.bobscnc.com BobsCNC] ==
+
+== Overview ==
+This RepStrap is an attempt to create a simple cost effective design. The objective is to create a kit that has all the hardware needed for xyz motion. Steppers, electronics , and an extruder can be added to complete the printer
+
+== Design Objectives ==
+* 5 ply 6 mm plywood construction
+* 8 mm steel shafts of [[smooth rod]] for linear motion
+* 8 mm LM8UU [[linear bearing]]s
+* 200 mm x 200 mm x 200 mm build area
+* Spectra fishing line drive
+* Fabricate mechanical hardware in less than 2 hours
+* Minimal part count
+
+
+
+== Current Status - We are no longer producing these. The g-code file to cut the 6 mm Baltic birch plywood parts can be downloaded at our website. ==
+
+* 12/1/13 Cut the extruder mount and assembled the extruder. I have not tried this out yet.
+** I bought some of the extruder parts from ohpakron on Ebay. 
+** I bought the SMC KQ2H04-01AS Brass Push-to-Connect on Amazon
+** I made the threaded Peek, threaded aluminum, and nut.
+
+<gallery> mode="nolines">
+File:Emount.JPG|Extruder mount
+File:Emount1.JPG|Extruder cross section
+</gallery>
+* 12/8/13 Cut several of the plywood parts today. Table table and x motion are assembled and move nicely.
+<gallery> mode="nolines">
+File:TABLE1.JPG|Table assembly
+File:TABLE2.JPG|Table assembly
+File:FRAME2.JPG|Frame
+File:FRAME1.JPG|Frame
+</gallery>
+
+* 12/12/13 Cut the remaining plywood parts today. Machined the UHMW, cut the M6 [[threaded rod]]s to length and put the parts together.
+<gallery> mode="nolines">
+File:Z1.JPG|UHMW blocks
+File:KIT2.JPG|Top motor mount
+File:KIT1.JPG|Complete kit
+</gallery>
+
+* 1/26/14 Added stepper motors, controller and power supply. 
+<gallery> mode="nolines">
+File:Buildrp9.JPG|Electronics Added
+File:Build_top.jpg|Extruder mount
+File:Build_bottom.JPG|Underneath
+File:Build_lower.jpg|Bed mount
+File:Build_sideA.JPG|Drive motor
+</gallery>
+
+
+== Current Part List ==
+A lot of the parts can be purchased. The 8 mm shafts and M6 threaded rod will need to be cut to length. The z axis bearing support is a UHMW part which needs to be machined. The rest of the parts can be easily fit on a 20" x 30" piece of plywood and cut with a CNC router\laser.
+
+
+=== Needed Parts For Kit ===
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | #
+! scope="col" | Part Name
+! scope="col" | Description
+! scope="col" | Procurement Type
+! scope="col" | Quantity
+|-
+
+|rowspan="1"|1||Side frame||6 mm 5 ply plywood||Make||align="center"|2
+|-
+|rowspan="1"|2||Top brace||6 mm 5 ply plywood||Make||align="center"|2
+|-
+|rowspan="1"|3||Bottom brace||6 mm 5 ply plywood||Make||align="center"|2
+|-
+|rowspan="1"|4||Table||6 mm 5 ply plywood||Make||align="center"|1
+|-
+|rowspan="1"|5||Top motor mount||6 mm 5 ply plywood||Make||align="center"|2
+|-
+|rowspan="1"|6||Bottom motor mount||6 mm 5 ply plywood||Make||align="center"|1
+|-
+|rowspan="1"|7||Extruder mount||6 mm 5 ply plywood||Make||align="center"|1
+|-
+|rowspan="1"|8||Z bearing support||25.4 mm x 25.4 mm x 66 mm UHMW||Make||align="center"|2
+|-
+|rowspan="1"|9||Linear rail||8 mm drill rod 300 mm long||Make (cut to length)||align="center"|6
+|-
+|rowspan="1"|10||Linear bearing||8 mm LM8UU||Buy||align="center"|8
+|-
+|rowspan="1"|11||Spectra fishing line|| for driving x and y axis||Buy||align="center"|1
+|-
+|rowspan="1"|12||623VV bearing|| bearing for driving y axis||Buy||align="center"|1
+|-
+|rowspan="1"|13||M6 threaded insert|| for driving z axis||Buy||align="center"|2
+|-
+|rowspan="1"|14||M6 threaded rod|| for driving z axis||Make (cut to length)||align="center"|2
+|-
+|rowspan="1"|15|| Coupler|| 5 mm x 6 mm coupler for driving z axis||Buy||align="center"|2
+|-
+|rowspan="1"|16||Hardware|| To be determined||Buy||align="center"|+
+|}
+
+=== Additional Parts Needed ===
+* Electronics ([[power supply]], [[stepper motor driver]]s, control board, etc)
+* [[Stepper motor]]s
+* Build platform [[bed material]] (glass, aluminum, etc)
+* Extruder
+* Extrusion material (ABS, PLA, etc)

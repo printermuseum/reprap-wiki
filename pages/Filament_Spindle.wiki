@@ -1,0 +1,245 @@
+{{Development
+|image = Complete_side.jpg
+|status = Experimental
+|description = Filament Spindle
+|license = GPL
+|author = tbuser
+|reprap = Mendel
+|cadModel = 
+|categories = 
+}}
+
+== Introduction ==
+
+A printable built-in filament management solution.  Hopefully bringing an end to tangled messes and [http://reprap.org/wiki/ManagingYourFilament bizarre hanging contraptions]!
+
+=== Inspiration ===
+
+Building on the work of these other designs.
+
+[[File:makerbot_filament_spindle_mk1.jpg|320px]]
+
+[http://www.thingiverse.com/thing:3116 Filament Spindle MK1] by makerbot
+
+[[File:printable_horizontal_filament_spool.jpg|320px]]
+[[File:printable_horizontal_filament_spool_render.jpg|320px]]
+
+[http://www.thingiverse.com/thing:3542 Printable Horizontal Filament Spool] by Spacexula
+
+[[File:mendel_feed_spool.jpg|320px]]
+
+[http://www.thingiverse.com/thing:3326 Mendel Feed Spool] by nicholasclewis
+
+Perhaps adapt the partly printable spool from the Mendel Feed Spool or the [http://www.thingiverse.com/thing:3640 spool used in Zaggo's filament box].
+
+[[File:MiniMendel.png]]
+
+The end result will look similar to the base of this [[Mini-Mendel]] rendering by M.BrittCrane
+
+== Planned Features ==
+
+* can either be attached to the bottom of the Mendel frame, sit under it, or sit beside it separately
+* stackable for multiple spools and/or multiple extruder configurations
+* can either feed directly into a normal extruder or provide a mounting spot for a bowden fed extruder motor
+* all cad files created using OpenSCAD therefore parametric for easy modification
+
+== Parts ==
+
+=== Printed Parts ===
+
+So far the following parts have been optimized and converted to OpenSCAD...
+
+Requires mendel.inc and mendel.conf from the [[Parameterized Mendel]] project.
+
+{| border="1" cellpadding="20" cellspacing="0"
+|-
+|Printed Image
+|CAD Image
+|OpenSCAD
+|STL
+|Description
+|-
+|
+|
+|[[File:spindle.scad]]
+|
+|Common modules included by other scripts
+|-
+|
+|
+|[[File:spindle-tube-fitting.scad]]
+|
+|Defines shape of the tube fitting used by tube holder
+|-
+|[[File:spindle-hub_1off_print.jpg|200px]]
+|[[File:spindle-hub_1off.png|200px]]
+|[[File:spindle-hub_1off.scad]]
+|[[File:spindle-hub_1off.stl]]
+|Central hub with bearing that spool turns on
+|-
+|[[File:spindle-tube-holder_1off_print.jpg|200px]]
+|[[File:spindle-tube-holder_1off.png|200px]]
+|[[File:spindle-tube-holder_1off.scad]]
+|[[File:spindle-tube-holder_1off.stl]]
+|Uses an embedded tube fitting (same as MakerBot's) along with HDPE tube to feed filament through
+|-
+|
+|[[File:spindle-bearing-bracket_2off.png|200px]]
+|[[File:spindle-bearing-bracket_2off.scad]]
+|[[File:spindle-bearing-bracket_2off.stl]]
+|Holds up half of the bearing rollers that the spool spins on (TODO: figure out why raftless skeinforge plugin seems to print entire first layer slowly instead of just the perimeter?)
+|-
+|
+|[[File:spindle-support-bearing-bracket_4off.png|200px]]
+|[[File:spindle-support-bearing-bracket_4off.scad]]
+|[[File:spindle-support-bearing-bracket_4off.stl]]
+|Holds up half of the bearing rollers that the spool spins on as well as 2 cross bearing rods top and bottom
+|-
+|
+|[[File:spindle-corner-bracket_8off.png|200px]]
+|[[File:spindle-corner-bracket_8off.scad]]
+|[[File:spindle-corner-bracket_8off.stl]]
+|corners, double holes so that the same model can be used on all 4 or 8 corners
+|-
+|[[File:spindle-spool_parts.jpg|200px]]
+|[[File:spindle-spool-spoke_4off.png|200px]]
+|[[File:spindle-spool-spoke_4off.scad]]
+|[[File:spindle-spool-spoke_4off.stl]]
+|attaches to the bottom wooden circle for a partially printed spool
+|-
+|[[File:spindle-spool_assembled.jpg|200px]]
+|[[File:spindle-spool-hub_1off.png|200px]]
+|[[File:spindle-spool-hub_1off.scad]]
+|[[File:spindle-spool-hub_1off.stl]]
+|attaches to the top wooden circle for a partially printed spool for spokes to snap into for easy removal
+|}
+
+=== Vitamins ===
+
+{| border="1" cellpadding="20" cellspacing="0"
+|-
+|McMaster #
+|Price Each
+|Quantity
+|Total Price
+|Description
+|-
+|[http://www.mcmaster.com/#98861a080 98861A080]
+|$2.27
+|5
+|$11.35
+|Metric Class 4.6 Plain Steel Threaded Rod M8 Size, 1 Meter Length, 1.25 mm Pitch (not sure if this is the right number of rods yet)
+|-
+|
+|
+|2
+|
+|280mm x 280mm, 4mm thick plywood to be cut into circles for spool (using [http://www.thingiverse.com/thing:3640 Zaggo's spool design])
+|-
+|
+|
+|4
+|
+|M4x15 cap screws
+|-
+|
+|
+|4
+|
+|M4 nuts
+|-
+|
+|
+|8
+|
+|M4 washers
+|-
+|
+|
+|2
+|
+|M3x15 cap screws
+|-
+|
+|
+|2
+|
+|M3 nuts
+|-
+|
+|
+|4
+|
+|M3 washers
+|-
+|[http://www.mcmaster.com/#50375K41 50375K41]
+|$0.14
+|25
+|$3.50
+|about 900mm HDPE Tubing - 1/4" OD, 1/8" ID (25' is smallest size for sale, maybe PTFE tube would be better? [http://www1.mscdirect.com/CGI/NNSRIT?PMPXNO=1905320&PMT4NO=0 Here]'s the cheapest source of PTFE tube)
+|-
+|[http://www.mcmaster.com/#5225K712 5225K712]
+|$2.85
+|1
+|$2.85
+|Brass Push-to-Connect Tube Fitting Adapter for 1/4" Tube OD X 1/8" NPTF Male Pipe
+|-
+|[http://www.mcmaster.com/#91862A101 91862A101]
+|$1.86
+|1
+|$1.86
+|1/8"-27 NPT Nut (for mounting tube fitting)
+|-
+|[http://www.mcmaster.com/#90592A022 90592A022]
+|$4.29
+|2
+|$8.58
+|M8 nuts (probably need like 128)
+|-
+|[http://www.mcmaster.com/#93475A270 93475A270]
+|$7.00
+|2
+|$14.00
+|M8 washers (probably need like 128)
+|-
+|[http://www.vxb.com/page/bearings/PROD/608ZZ10-1 vxb.com is cheaper]
+|$0.59
+|5
+|$2.95
+|608ZZ Bearing 8x22x7 Shielded
+|-
+|
+|
+|
+|$45.09
+|TOTAL (doesn't include spool construction)
+|}
+
+== Assembly ==
+
+Coming Soon...
+
+[[File:filament_spindle_base_layout.jpg|320px]]
+
+[[File:filament_spindle_base_assembled.jpg|320px]]
+
+[[File:complete_without_spool.jpg|320px]]
+
+[[File:complete_diagonal.jpg|320px]]
+
+[[File:complete_side.jpg|320px]]
+
+[[File:complete_back.jpg|320px]]
+
+[[File:complete_makerbot.jpg|320px]]
+
+<videoflash>3jtXaDFM9KM</videoflash>
+
+<videoflash>UgFp1MQjI_I</videoflash>
+
+== TODO ==
+
+* <strike>order vitamins</strike> vitamins arrived and seem to be correct
+* make some modifications to Printable Horizontal Filament Spool models (might need diagonal reinforcement?)
+* figure out proper dimensions and most efficient way to cut 1m rods
+* figure out a logical way to attach to bottom of Mendel frame

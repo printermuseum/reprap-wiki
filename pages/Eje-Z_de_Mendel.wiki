@@ -1,0 +1,215 @@
+{{Template:Mendel Documentation Header ES|Mechanical Construction}}
+
+Durante esta fase puede resultarte útil las [[especificaciones de montaje de Mendel]].
+
+== Base del tornillo-guía ==
+
+=== Lista de materiales(''BOM'') ===
+
+Piezas para dos montajes. 		
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Nombre'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad total'''
+| align="center" style="background:#f0f0f0;"|'''Tipo'''
+|-
+| z-leadscrew-base-bar-clamp_2off.par||1||2||RP
+|-
+| z-leadscrew-base_2off.par||1||2||RP
+|-
+| 624-bearing.par||2||4||Rodamiento
+|-
+| m4-nylock.par||2||4||Cierre
+|-
+| m4-washer.par||8||16||Cierre
+|-
+| m4x40-cap.par||4||8||Cierre
+|-
+| m5-mudguard-washer.par||2||4||Cierre
+|-
+| 
+|}
+
+=== Piezas RP ===
+
+[[Image:z-leadscrew-base-printed-parts.PNG]]
+
+=== Montaje ===
+
+[[Image:z-leadscrew-base-assembly.PNG|500px]]
+
+== Base del tornillo-guía con optoswitch ==
+
+Una de las bases del tornillo-guía bases necesitan un optoswitch. 
+
+=== Lista de materiales ===
+
+Piezas para solo un montaje. 		
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Nombre'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad total'''
+| align="center" style="background:#f0f0f0;"|'''Tipo'''
+|-
+| Optoswitch PCB||1||1||PCB
+|-
+| z-opto-bracket_1off||1||1||RP
+|-
+| z-axis-opto-spring.aoi||1||1||RP
+|-
+| m4-nut.par||1||1||Cierre
+|-
+| m4-washer.par||1||1||Cierre
+|-
+| m4x40-cap.par||1||1||Cierre
+|-
+| m3-capx20.par||2||2||Cierre
+|-
+| m3-nylock.par||2||2||Cierre
+|-
+| m3-washer.par||4||4||Cierre
+|-
+| 
+|}
+
+=== Piezas reprapeadas ===
+
+[[Image:z-opto-bracket_1off.jpg|200px]] [[Image:z-axis-opto-spring.jpg|200px]]
+
+=== Montaje ===
+
+'''Los tornillos del rodamiento están mal puestos en esta imagen (mis disculpas...)'''.  Las cabezas deberían estar en el lado del rodamiento.
+
+Encaja la tuerca en la cavidad hexagonal entre los dos rodamientos (oculta en la imagen).  Pasa un tornillo 15mm M4 de más con una arandela y atorníllalo en la tuerca para bajarlo por la cavidad - debería ser fácil y sin atascarse.  Destornilla el tornillo y ponlo con los demás.
+
+En esta imagen se muestra el montaje omitiendo el muelle para más claridad (en esta imagen la placa PCB del optoswitch está al revés - lo siento...):
+
+[[Image:z-leadscrew-assembly-with-opto.PNG|500px]]
+
+
+Y aquí se puede ver es su lugar:
+
+[[Image:rp-spring.jpg|500px]]
+
+Pasa un tornillo 40mm M4 sin apretarlo por el agujero central del muelle solo para localizarlo y atroníllalo unas pocas vueltas dentro del hueco para la tuerca.  Luego arma el montaje de los rodamientos con los tornillos.  El tornillo y la tuerca que mantienen el muelle sobre uno de los rodamientos pasan por un agujero demasiado grande.  Ajusta el muelle de forma que quede calibrado a ojo antes de apretar esto.
+
+Coloca la PCB en su soporte y coloca este en el muelle.  No aprietes los tornillos M3 demasiado fuerte, porque puedes doblar la PCB por las soldaduras resaltando la tapa (si te pasa, puedes cortar dos tubos de silicona de 2 mm de largo y 3mm de diámetro interno y usarlos como separadores; no uses arandelas metálicas).
+
+Finalmente desatornilla los tornillos reduciendo el centro del muelle del optoswitch, pon un toque de superglue entre el muelle y el soporte del optoswitch, y vuelve a montar el dispositivo.  Asegúrate de que no entra pegamento en el tornillo, y de que el optoswitch quede alineado.
+
+== Soporte del motor ==
+
+=== Lista de materiales ===
+
+Piezas para solo un montaje. 		
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Nombre'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad total'''
+| align="center" style="background:#f0f0f0;"|'''Tipo'''
+|-
+| drive-pulley_3off.par (alternative [http://www.thingiverse.com/thing:2079 #1] [http://www.thingiverse.com/thing:1625 #2] [http://blog.arcol.hu/?p=312 #3])||1||1||RP
+|-
+| z-motor-bracket_1off.par||1||1||RP
+|-
+| m3-capx20.par||4||4||Cierre
+|-
+| m3-washer.par||4||4||Cierre
+|-
+| stepper-motor-nema17-fl42sth47-1684A-01.par||1||1||Motor
+|-
+| 
+|}
+
+=== Piezas reprapeadas ===
+
+[[Image:z-motor-printed-parts.PNG]]
+
+=== Montaje ===
+
+[[Image:z-motor-assembly.PNG|500px]]
+ 
+
+
+== Tensor ==
+
+=== Lista de materiales ===
+
+Piezas para solo un montaje. 		
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Nombre'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad total'''
+| align="center" style="background:#f0f0f0;"|'''Tipo'''
+|-
+| z-tensioner_1off.par||1||1||RP
+|-
+| 624-bearing.par||1||1||Rodamiento
+|-
+| m4-nylock.par||1||1||Cierre
+|-
+| m4-washer.par||3||3||Cierre
+|-
+| m4x40-cap.par||1||1||Cierre
+|-
+| m5-mudguard-washer.par||1||1||Cierre
+|-
+| 
+|}
+
+=== piezas reprapeadas ===
+ 
+[[Image:z-tensioner-printed-parts.PNG]]
+
+=== Montaje ===
+
+'''El tornillo del rodamiento está mal puesto en la imagen''' (te darás cuenta de que esto se repite...).  La cabeza debería estar en lado del rodamiento.
+
+[[Image:z-tensioner-assembly.PNG|500px]]
+
+== Tornillo-guía ==
+
+
+=== Lista de materiales ===
+Nota: existe un diseño mejorado posterior a este. Tiene incorporados en las poleas dos de los cuatro llantas de polea. Para este diseño necesitas dos poleas y dos llantas. 
+
+Piezas para dos montajes. 		
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Nombre'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad'''
+| align="center" style="background:#f0f0f0;"|'''Cantidad total'''
+| align="center" style="background:#f0f0f0;"|'''Tipo'''
+|-
+| stud-z-leadscrew.par (330mm)||1||2||Varilla rosacada
+|-
+| z-drive-pulley-rim_4off.par||2||4||RP
+|-
+| z-driven-pulley_2off.par||1||2||RP
+|-
+| 608-bearing.par||1||2||rodamiento
+|-
+| m8-nut.par||3||6||Cierre
+|-
+| m8-washer.par||6||12||Cierre
+|-
+| 
+|}
+
+=== Piezas impresas ===
+
+[[Image:z-leadscrew-printed-parts.PNG]] 
+
+=== Montaje ===
+
+Sin apretar monta el tornillo-guía (1) para asegurarte de que la varilla queda nivelada con la tuerca inferior. 
+Aprieta las dos tuercas que rodean al rodamiento.
+Retira las piezas inferiores (2) y guárdalas - las montarás más tarde.
+
+La llantas de la polea tendrán un lado que un poco más suave que el otro - el lado que estaba contra la base del plano cuando la llanta fue reprapeada.  Pon los lados lisos por el interior.
+
+[[Image:z-leadscrew-assembly-out-of-base.PNG|500px]]
+
+----
+Vuelve a la página de origen, [[Construcción mecánica de Mendel]].
+
+[[Category:Mendel/es]]

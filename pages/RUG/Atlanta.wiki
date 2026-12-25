@@ -1,0 +1,57 @@
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?121 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?121,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=Meetings=
+==Location==
+*Freeside Atlanta: http://wiki.freesideatlanta.org/the-space
+
+==Time==
+
+=Nearby Robot Hobby Clubs=
+* Freeside Atlanta, hackerspace: http://wiki.freesideatlanta.org/
+
+=Keyword searches to help you find Geek Groups Meetups=
+(keywords: your town, artist-run center, artbot, barcamp, dorkbot, experimental media, ham radio, linux, arduino, blender, circuit bending, RC aircraft, rocketry, cnc, etc.)
+This will require a few google searches, where you enter your town and one of the keywords above into the following string:
+"Your Town" keyword (meetup OR meeting OR group OR club OR society OR workshop OR hobby)
+[dorkbot.org]
+[www.arduino.cc]
+
+* Local/Nearest FabLab or Techshop, 
+
+* Community College with a Machine Shop that people can use?
+
+* CNC Group Meetups on cnczone.com or otherwise
+[www.google.ca]
+
+=Official RepRap Suppliers=
+*http://dev.forums.reprap.org/index.php?93
+*[[Suppliers]]
+
+=Local Suppliers=
+*McMasterCarr http://www.mcmaster.com/
+*FastenAll http://www.fastenal.com/
+*UltiMachine http://ultimachine.com
+
+=Members=
+*[[User:AnthongRedbeard]]
+*2robotguy
+*TBoneATL
+*RaifordS
+
+=Projects=
+*http://reprap.org/wiki/Extruder_development
+
+[[Category:RUG]]

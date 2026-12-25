@@ -1,0 +1,226 @@
+{{Languages|GLKLN}}
+{{RepRapNavigation|name=GLKLN}}
+
+{{Development
+|name = GLKLN
+|status = working
+|image = GLKLN v1.PNG
+|description = GLKLN designed by Konstantin Gulitski.
+|license = [[CC-BY-SA]]
+|author = KonstG
+|reprap = GLKLN
+|categories = 
+{{tag|3D printers}},
+{{tag|Working developments}},
+{{tag|Cartesian-XZ-head}}
+|url = [https://github.com/Konstg16/GLKLN-V1.0 GitHub]
+}}
+
+==Introduction==
+The main idea of this printer is to create a new design of a 3D printer with a cubic cartesian scheme which includes as many as possible parts from plastic. I.e. it supports the RepRap concept to create some kind of easy reproducible 3d printer to make it more achievable for a wide engineer society.
+One of the main concepts is that all plastic parts designed to be printed by one hotend 3d printer without using supports.
+
+==License==
+This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit [http://creativecommons.org/licenses/by-sa/4.0/] or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+
+==Specifications==
+
+{| class="wikitable"
+! scope="row"|Working volume (max) 
+| 240mm (X) x 290mm (Y) x 310mm (Z)
+|-
+! scope="row"|Working volume (nominal)
+| 220mm (X) x 220mm (Y) x 210mm (Z)
+|-
+! scope="row"|Working materials
+| PLA, ABS, others
+|-
+! scope="row"|Nominal Speed
+|120mm/sec
+|-
+! scope="row"|Max Speed
+|200 mm/s (depending on the object to be printed)
+|-
+! scope="row"|Filament
+|1.75mm
+|-
+! scope="row"|Configuration
+|XYZ Cartesian drive using stepper motors
+|-
+! scope="row"|Computer interface
+|USB
+|-
+! scope="row"|Layer thickness
+|Adjustable 0.1mm, 0.2mm, 0.3mm, 0.4mm
+|-
+! scope="row"|Material handling
+|Two fixed material deposition extruders
+|-
+! scope="row"|Hotend nozzle size
+| 0.1mm, 0.2mm, 0.3mm, 0.4mm
+|-
+! scope="row"|Positioning accuracy
+| XY 0.1 mm
+|-
+! scope="row"|Motherboard
+|Makerbase MKS Gen L V1.0
+|-
+! scope="row"|Power supply 
+|25A/12V DC, 300W
+|-
+! scope="row"|Firmware
+|Marlin
+|-
+! scope="row"|Host SW
+|Repetier-Host
+|-
+! scope="row"|Exterior dimensions
+|528 mm wide x 541 mm deep x 433 mm high
+|-
+! scope="row"|Weight
+|about 18 Kg
+|-
+! scope="row"|Cost
+|< $300 (USD)
+|-
+|}
+
+==Main features/improvements==
+
+# Cubic construction – Strong and Stable
+#* The cubic construction is still to be the most strong construction that provides the best quality at the cheaper cost.
+# Simple construction – The hotbed Z-axes are the part of the construction
+#* Four vertical cornels of cubic construction are the Z-axes of the hotbed. It decreases the number of parts and cost.
+# The Hotbed can be increased – up to 240mm x 290mm
+#* The nominal hotbed is 220mm x 220mm. You can upgrade up to 240mm x 290mm.
+# The Z-axis can be increased – up to 310mm
+#* The nominal Z-axis has a 310 mm length. You can upgrade up to 350mm.
+# The belt connection is simple and confident. <br/>
+# Almost all parts of construction made of plastic.
+
+== Development ==
+This is the first version that represents the nominal configuration. Several parts planned to be developed such as a cable holder, filament roller holders, ventilation system for hotends.
+The development of the GLKLN is hosted on the: [https://github.com/Konstg16/GLKLN-V1.0 GitHub].
+
+== Printed Parts ==
+
+files for the printed parts are available on the: [https://github.com/Konstg16/GLKLN-V1.0 GitHub]. <br/>
+
+Corner LU – Front Left Upper Corner: 1 pcs <br/>
+[[Image:Corner_LU.png|300px]] <br/>
+
+Corner LU B – Back Left Upper Corner: 1 pcs. <br/>
+[[Image:Corner_LU_B.png|300px]] <br/>
+
+Corner RU F – Front Right Upper Corner: 1 pcs. <br/>
+[[Image:Corner_RU_F.png|300px]] <br/>
+
+Corner RU B – Back Right Upper Corner: 1 pcs. <br/>
+[[Image:Corner_RU_B.png|300px]] <br/>
+
+Corner L – Lower Corner: 4 pcs. <br/>
+[[Image:Corner_L.png|300px]] <br/>
+
+Corner B1 – Corners of the hotbed: 4 pcs. <br/>
+[[Image:Corner_B1.png|300px]] <br/>
+
+Cross – Hotbed cross 1 pcs. <br/>
+[[Image:Cross.png|300px]] <br/>
+
+Wheel holder: The holder for X-axis timing wheels, 2pcs. <br/>
+[[Image:Wheel_holder.png|300px]] <br/>
+
+Motor Holder 1: The holder for Z-axis motors, 2pcs. <br/>
+[[Image:Motor_Holder_1.png|300px]] <br/>
+
+Front panel: The panel for Screen 2004, 1pcs. <br/>
+[[Image:Front_panel.png|300px]] <br/>
+
+Front Train: The front carriage, 1pcs. <br/>
+[[Image:Front_Train.png|300px]] <br/>
+
+Extruder Flap: 1pcs. <br/>
+[[Image:Extruder_Flap.png|300px]] <br/>
+
+Cap MkB: The upper panel over MKB, 1pcs. <br/>
+[[Image:Cap_MkB.png|300px]] <br/>
+
+Back Train: The back carriage, 1pcs. <br/>
+[[Image:Back_Train.png|300px]] <br/>
+
+Y Train body: The carriage, 1pcs. <br/>
+[[Image:Y_Train_body.png|300px]] <br/>
+
+End Stop holder: 6pcs if you want to use two end-stop switches for each axis. <br/>
+[[Image:End_Stop_holder.png|300px]] <br/>
+
+Timing belt holder: The holder required for fixing the timing belt end. 6pcs. <br/>
+[[Image:Timing_belt_holder.png|300px]] <br/>
+
+Side panel: The panel for all four sides of the printer, 4pcs. <br/>
+[[Image:Side_panel.png|300px]] <br/>
+
+Side panel lead: The connector between the side panel and the profiles of upper and lower frames. 14pcs. <br/>
+[[Image:Side_panel_lead.png|300px]] <br/>
+
+The side panel assembly <br/>
+[[Image:Side_panel_ass.png|300px]] <br/>
+
+Side panel lead L: The connector between the backside panel and the upper frame profile at left. 1pcs. <br/>
+[[Image:Side_panel_lead_L.png|300px]] <br/>
+
+Side panel lead R: The connector between the backside panel and the upper frame profile at right. 1pcs <br/>
+[[Image:Side_panel_lead_R.png|300px]] <br/>
+
+The back side panel assembly. 1pcs <br/>
+[[Image:Side_panel_back_ass.png|300px]] <br/>
+
+Power Supply Holder: The holder for power supply cable connector with fuse, 1pcs. <br/>
+[[Image:Power_Supply_Holder.png|300px]] <br/>
+
+Power Supply Holder Cap: The cap of the holder for power supply cable connector with fuse, 1pcs. <br/>
+[[Image:Power_Supply_Holder_Cap.png|300px]] <br/>
+
+Extruder Holder: 1pcs. <br/>
+[[Image:Extruder_Holder.png|300px]] <br/>
+
+==Bill of Materials (BOM)==
+
+The updated version of the BOM can be downloaded from the project repository on the: [https://github.com/Konstg16/GLKLN-V1.0 GitHub]
+
+==Electrcal parts==
+
+===Stepper Motors===
+
+The GLKLN printer uses 6 stepper motors: 
+* 42BYGH40 motor - 2pcs, for X and Y axes.
+* 42BYGH48 motor - 2pcs, for two extruders. 
+* 42BYGH34 motor - 2pcs, for Z-axis which is synchronized by connection to one Z-axis driver through Dual Z Stepper Motor Adapter.
+
+A4988 Stepper Motor Driver With Heat sink is used for all motors. Each one configured for 1/16 subdividing step.
+
+===Controller Electronics===
+
+The nominal model of the GLKLN printer is based on the MKS-GEN L V1.0 motherboard. However, it can be used any other motherboard which supports the 6 motors and two extruders.
+The 2004 LCD Display RepRapDiscount Smart Controller is used for autonomy printer control.
+
+===Extruder===
+
+V6 Dual Nozzle 2 In 2 Out Double Head with 3010 Fun.
+
+===Heated Bed===
+
+HotBed is Aluminium 220mm x 220mm x 3mm.
+
+==Filament Holder==
+The Filament holder under development and shall be added in the future. Currently, the filament can be put close to the feeders.
+
+==Full Assembly Instruction==
+The updated version of the Full Assembly Instruction can be downloaded from the project repository on the: [https://github.com/Konstg16/GLKLN-V1.0 GitHub]
+
+==Videos==
+https://www.youtube.com/watch?v=GEYLdS9rxzs
+
+https://www.youtube.com/watch?v=eaGODYXviRs
+
+[[Category:3D printers| ]]

@@ -1,0 +1,98 @@
+[[File:Reprap-gen2.png|right|300px]]
+
+== Introducción ==
+
+Me decidí por hacer una it3 en lugar de una it2 porque me gustan los retos, y quería aprender mucho más por el camino que seguir una guía de montaje.
+
+La impresora será construida desde cero siguiendo la Guía de montaje de la Prusa Iteration 2 elaborada por Juan González Gómez (Obijuan)[1] y otro muchos tutoriales que existen en internet explicando cómo montar una it3.
+Por ejemplo este[http://www.sub-design.co.uk/i3build/] y el de cooking-hack[http://www.cooking-hacks.com/index.php/documentation/tutorials/3d-printer-step-by-step-tutorial-guide-prusa-it3]
+
+== Méritos ==
+
+== Autor ==
+Javacasm[http://blog.elcacharreo.com] ubicado en Granada
+
+== Ficha ==
+{| class="wikitable" style="width:100%"
+|- 
+| <center>[[File:Impresora_RoJA3D.jpg|300px]]</center>
+|
+* '''Nombre''': '''<font color="#FF0000">RoJA3D</font>'''
+* '''Familia''': Prusa it3
+* '''Generación''': ¿3?
+* '''Material''': ¿ABS?
+* '''Color''': Rojo
+* '''Electrónica''': Sanguinololu  
+* '''Firmware''': Sprinter
+* '''Extrusor''': Jonas's extruder
+* '''Hot-End''': ¿j-Head ?
+* '''Nacimiento''': verano del 2013
+* '''Impresora Progenitora''': Sin padre conocido, pero adoptada por Grbot_3D[http://www.reprap.org/wiki/Clone_Wars:_Impresora_GrBot3D]
+* '''Hijos''': ---
+| <center>[[Clone wars:100px|100px]]</center>
+|}
+
+== Historia ==
+
+=== Compras ===
+
+17/04/2013 se compra un kit it3 a prusashop[http://www.prusashop.com]
+
+16/05/2013 llega finalmente el kit, sí desde el 26 de Abril, que se supone que lo enviaban. Retrasos e incumplimientos reiterados de las fechas que iban dando en los correos.
+
+Defectos encontrados en el kit a día de hoy
+* El acabado del marco es malo, con agujeros sin terminar y muy rallado
+* El mosfet del Sanguinololu doblado y a punto de romperse por el mal empaquetado que hace que el pesado marco de aluminio lo aplaste. Respuesta de prusashop cuando les envio una foto: no pasa nada, así funciona bien
+* Una de las varillas lisas del eje Z tiene el tamaño de las del eje X, con lo que tengo que cortarla. La respuesta de prusashop: los paquetes se revisan antes de enviarlos
+* Una de las varilla roscada tiene mal la rosca al principio con lo que no se puede poner tuerca
+* Usan un diseño de la cama con 4 cojinetes lineales pero ponen solo 3 en el kit
+* Calidad de las piezas impresas intermedia, se han partido las del eje X y una de las que fija un motor Z
+* Falta el eje pequeño del extrusor
+* Las 2 piezas del eje X se han roto
+* Una de las piezas que sujeta un motor z se ha roto con solo colgar el motor
+* Faltan tornillos largos de los pequeños y bridas
+* Falta un rodamiento lineal (si le pones 3 a la cama cojea)
+
+Puesto en contacto con Prusashop van a enviar todos los componentes defectuosos, una semana después de hablar con ellos me envían las piezas defectuosas y las faltantes.
+
+En definitiva no tengo buena opinión del servicio prusashop. En su momento parecía que nadie más haría una oferta similar. Mi consejo es informarse y esperar antes de hacer un pedido.
+
+16/05/2013 cables, disipadores y termistores comprados a Lucas de los Ríos[https://groups.google.com/d/msg/asrob-uc3m-impresoras-3d/a32yCHMRGD8/umCDI4jgV0oJ] Excelente calidad y rapidez en el envío
+
+=== Montaje ===
+
+08/06/2013 Montaje de la electrónica y algo parecido a la Marcha Imperial[http://www.youtube.com/watch?v=0fGctsawfQk] (2 horas)
+
+09/06/2013 Cambio de fuente alimentación (1 hora perdida con una fuente defectuosa), actualización de Sprinter y preparación de todo el software (sanguino, pronterFace, Cura) (2 horas)
+
+10/06/2013 Montaje del eje Y (1 hora)
+
+11/06/2013 Montaje del eje X y del eje Z (2 horas)
+
+12/06/2013 Montaje del extrusor (0,5 horas)
+
+27/06/2013 Montaje del hot-end (prestado por neurobot) y primera extrusión [http://www.youtube.com/watch?v=GXE9_dDQ3vY] (2 horas) Falta calibrar bien los ejes, finales de carrera, extrusor y potencias de los pololus
+
+== Fotos ==
+
+[[File:RoJA3d_ejeY.jpg]]
+[[File:RoJA3d_ejeX.jpg]]
+[[File:RoJA3d_ejeZ.jpg]]
+[[File:RoJA3d_extrusor.jpg]]
+
+== Vídeos ==
+
+Marcha imperial (o algo que se parece) [http://www.youtube.com/watch?v=0fGctsawfQk]
+
+Primera extrusión [http://www.youtube.com/watch?v=GXE9_dDQ3vY]
+
+== Enlaces ==
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

@@ -1,0 +1,9 @@
+{{Languages|Slicer}}
+
+'''Slicer''' to program służący do dzielenia obiektu na warstwy i generowania kodu ([[G code]]) zrozumiałego przez drukarkę. Za pomocą tego programu generowany jest plik "gcode" czyli plik sterujący drukarką. 
+
+Slicer dokonuje konwersji modelu 3D przedmiotu realnego (który jest najczęściej w formacie [[STL]]) na GCode.
+
+Popularne slicery to: [[Slic3r]], [[Skeinforge]] i KISSlicer.
+
+[[Category:3D model manufacturing software/pl]]

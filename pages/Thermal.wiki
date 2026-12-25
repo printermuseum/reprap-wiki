@@ -1,0 +1,101 @@
+
+
+{{Development
+|name = Thermal
+|status = Stub
+|description = Laser Etching, Drill and 3dprinter
+|image = Idea.jpg
+|license = Attribution - Non Comercial - ShareAlike
+|author = Joni-Pekka Kurronen
+|categories = [[:Category:Cartesio|Cartesio]] [[Category:Cartesio]] [[:Category:Cartesian-XY-head|XY-head]] [[Category:Cartesian-XY-head]] 
+|reprap = Cartesio Carcass
+|cadModel = 
+|url = https://sites.google.com/site/jpsdatareviewstheboy007/thermal---reprap
+}}
+
+
+<code>
+idea's: <br>
+<br>
+-vaneer sheet's, stanless steel pipe's as rail's, at proto parts MAHONGY tree but part's can be printed from ABS as well<br>
+-increase and stabilize object temperature while printing, this done fully closed system whit INFRARED heating, first test whit single 300W ceramic<br>
+-keep filament material's clean space<br>
+-active circulation of cooling and warm air + filtering inside and out, dust free printing<br>
+-collecting hazardouze gas and filtering it before release outside<br>
+-laser etching process for PCB prototype production<br>
+-drilling small hole's to PCB<br>
+-multi head printing<br>
+-my perosnal note's: [http://mpi1.kurrola.dy.fi/mediawiki/index.php/REPRAP_I3]
+
+First proto:<br>
+-work area 1000 x 500 x 500, effective work area about 980x480 , device 1000 x 2000 x 500<br>
+
+Motion's<br>
+-X linear open linear ball bearing two D=20mm rail's 1000mm<br>
+-Y linear open linear ball bearing two D=20mm rail's 500mm<br>
+-Z non linear "lab Jack style" elevating table, SFU1204 Ball Screw Ballscrew <br>
+-Z2 there will be fast speed Z movment at drill tool<br>
+-step motors: I'am testing suitability os Y NEMA17/extruders , X,Z axis NEMA23 2A-4A and
+difrent drivers<br>
+
+Electronics:<br>
+-four colour touch screen<br>
+-at proto mechanical switches, but real version hal<br>
+-IR temperature sensors sensing object temperature<br>
+-ULTRA SOUND collision prevention<br>
+-small line laser's to fast visual calibration of X,Y,Z trough USB CAMERA<br>
+
+Laser for etching:<br>
+-ideas development: [http://forums.reprap.org/read.php?133,235148,495465,page=3#msg-495465]<br>
+-trying perhaps 500mw blue ?<br>
+-2W optically guided ideal but expensive<br>
+
+Firmware:<br>
+-open question, merlin or teacup or reprappro, i will start whit DUE and reprappro
+
+
+</code>
+
+Lab jack proto:
+
+[[File:ZZ029905e.JPG|400px]]
+
+Building platforme chassis:
+
+[[File:Thermal beta.JPG|400px]]
+
+3 storage housing:
+
+[[File:ZZ029898e.JPG|300px]] [[File:ZZ029899e.JPG|300px]]
+
+2:nd waiting chasis
+
+[[File:ZZ029900e.JPG|300px]]
+
+my tidy electronics lab,.. there is allways project open:
+
+[[File:ZZ029902e.JPG|300px]]
+
+{{Extension|templatemode =
+|name        = Thermal
+|status      = experimental
+|type1       = example
+|type2       =
+|hook1       =
+|hook2       =
+|username    = boy007
+|author      = Joni-Pekka Kurronen
+|description = Thermal project will correct temperature related wrapping problem's as well Human Safety and Enviroment
+|image       =
+|imagesize   =
+|version     = schething idea 0.1
+|update      =
+|mediawiki   = 
+|license     =
+|download    = 
+|readme      =
+|changelog   =
+|parameters  =
+|rights      =
+|example     =
+}}

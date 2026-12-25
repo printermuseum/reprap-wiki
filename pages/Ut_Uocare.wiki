@@ -1,0 +1,65 @@
+{{Development
+|name = Ut Uocare
+|status = Working
+|image = [[File:IMG_4012.JPG]]
+|description = 
+|license = 
+|author = Liamfj17
+|reprap = 
+|categories = RepStrap
+|cadModel =
+|url =
+}}
+
+Ut Uocare is a system of design metrics that can be used to create 3D printer clones at different scales. It was built in 2017 by [[User:Liamfj17|Liam Johnson]] and [[User:nicholas.seward|Nick Seward]] in Hot Springs, Arkansas, USA. Ut Uocare comes from the Latin:to summon. Ut Uocare printers are controlled by a [[Core XY]] operating system, usually operated on a [[Smoothieboard]]. Currently there are two prototypes. The 450mm X 450mm X 610mm original prototype, and the 563mm X 563mm X 763mm Behemoth model prototype.
+
+[[image: Simpson2013.jpg | thumb | right | A [[GUS Simpson]], printing a part of itself]]
+
+== Typical Physical Characteristics ==
+* Octagonal or qauternary bed leveling
+* Vertical elevation system
+* Core XY configuration
+* 3mm filament use
+* Large printing volume
+* Easy to dissasemble
+* Low cost construction
+* Relatively low print time
+* High level of symmetry
+* Sectioned off in sub assemblies.
+
+== Iterations ==
+* MK I
+
+The MK I iteration designs were smooth sided, fixed dimension models that could be milled. They were scaled by editing the individual design dimensions.
+
+* MK II
+
+The MK II iteration designs had fingered sides to streamline the assembly process. Additionally, the design file constraints were simplified, so fewer dimensions needed 
+to be altered in order to scale the design.
+
+* MK III
+
+The MK I iteration designs are still in development, but they implement a dimensional matrix which will allow for one dimension to be changed, and the whole model will scale accordingly. Additionally, an optional second Z screw may be added to the larger sizes to better facilitate bed leveling.
+
+== Videos ==
+<videoflash>xrn3XtTlJhU</videoflash><br />
+Early Prototype<br /><br />
+
+<br />
+
+== Future Developments ==
+
+* Six Arm Simpson: A 6 DOF robot.
+* BOB Simpson: A BOltless and Bearingless Simpson.
+
+== Links ==
+
+* [http://forums.reprap.org/read.php?178,206458 RepRap Development Forum "Grounded Experimental Delta Printer"]
+
+* [[TRap]]
+
+* [http://www.adafruit.com/blog/2013/09/26/3d-world-maker-faire-reprap-wally-simpson-and-morgan-oh-my-video-3dthursday-3dprinting/ Adafruit: "3D @ World Maker Faire: RepRap Wally, Simpson, and Morgan! Oh my! (Video) #3DThursday #3DPrinting"]
+
+* Solidus Labs Dogleg grounded delta robot (GDR) 3D Printer: http://forums.reprap.org/file.php?178,file=20399,filename=ScreenHunter_211_Oct._26_08.10.jpg ; http://www.youtube.com/watch?v=f9sChfAbNeM (this really needs its own RepRap wiki page)
+
+[[Category:RepStrap]]

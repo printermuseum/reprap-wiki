@@ -1,0 +1,25 @@
+#REDIRECT [[FoldaRap_power-supplies]]
+
+>>Back to [[FoldaRap_Build_Manual#Y-motor]]
+
+The 120W power supply is a generic power supply, but with a low profile (34mm).
+
+*Power supply to male plug : 1 green wire 18WG of 15cm, one end with ferule, the other end just stripped
+*Switch to power supply : 1 red and 1 black wire 18AWG of 15cm, one end with ferule, the other end just stripped
+*Switch to male plug : 1 red wire of 6cm, 1 black of 9cm 18AWG, both ends with ferule
+*board to power supply : 8 cm red/black wires
+
+<gallery perrow=3  widths=400px heights=300px>
+File:Foldarap_120W-psu_01.jpg
+File:Foldarap_120W-psu_02.jpg
+File:Foldarap_120W-psu_03.jpg
+File:Foldarap_120W-psu_wiring.jpg|mine wasn't labelled, but the order is usually Live/Neutral/Ground
+</gallery>
+
+*It is maybe a good time to check if the stepper drivers are correctly set (see [[Pololu_stepper_driver_board]] and [http://www.panucatt.com/product_p/sd82b.htm SureStep82 user guide])
+
+<gallery perrow=3  widths=400px heights=300px>
+File:FoldaRap_Y-motor_red-black-plug-switch.jpg
+File:FoldaRap_Y-motor_red-black-switch-psu.jpg
+File:Foldarap_plug-switch-wired.jpg
+</gallery>

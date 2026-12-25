@@ -1,0 +1,274 @@
+{{Languages|iTopie}}
+{{RepRapNavigation FR|name=iTopie}}
+
+[[Category:ITopie]]
+[[Category:ITopie/fr]]
+[[Category:Build_manuals]]
+
+
+= Obtenez les sources =
+
+La première chose dont vous avez besoin est une copie locale des fichiers sources ( OpenSCAD , DXF , STL , etc ... ) .
+
+La façon la plus simple de l'obtenir est de télécharger / cloner le répertoire git https://github.com/lautr3k/RepRap-iTopie .
+
+Pour cela utiliser la commande 
+
+ git clone https://github.com/lautr3k/RepRap-iTopie.git
+
+ou
+
+ wget https://github.com/lautr3k/RepRap-iTopie/archive/dev.zip
+
+= Fabriquer la structure =
+If you do not want a customized version, you can simply use the generated DXF files in the <tt>./build/output</tt> directory for milling/cutting your frame.
+
+Si vous ne voulez pas une version personnalisée , vous pouvez simplement utiliser les fichiers DXF générés dans le <tt>./build/output</tt> répertoire pour réaliser le fraisage/découpe de votre cadre .
+
+=== Version Découpe CNC ===
+ [https://github.com/lautr3k/RepRap-iTopie/blob/dev/build/output/iTopie_plates-CNC-16mm_thickness.dxf ./build/output/iTopie_plates-CNC-16mm_thickness.dxf]
+
+=== Version Découpe Laser (expérimentale) ===
+ [https://github.com/lautr3k/RepRap-iTopie/blob/dev/build/output/iTopie_plates-LaserCut-16mm_thickness.dxf ./build/output/iTopie_plates-LaserCut-16mm_thickness.dxf]
+
+= Fabriquer une structure sur mesure =
+== Configuration ==
+Si vous voulez réaliser une stucture personnalisée, vous avez besoin de [http://www.openscad.org/ OpenSCAD] pour éditer et compiler les fichiers sources scad.
+
+Après avoir installé OpenSCAD, lancer le et selectionnez "Design->Automatic Reload and Compile" et"View->Hide editor".
+
+Maintenant vous pouvez ouvrir le fichier <tt>[https://github.com/lautr3k/RepRap-iTopie/blob/dev/scad/main.scad ./scad/main.scad]</tt> pour une vue en temps réel de toutes les modification faite dans le fichier de configuration.
+
+Ouvrez le fichier de configuration <tt>[https://github.com/lautr3k/RepRap-iTopie/blob/dev/scad/config.scad ./scad/config.scad]</tt> dans votre éditeur favori pour réaliser les changements.
+
+<small>(Chaque fois que le fichier sera enregistré sur le disque ( à partir de l' éditeur externe ) , OpenSCAD va reconnaître les changements dans ce fichier et recompiler automatiquement le projet pour afficher ces changements en temps réel.) </small>
+
+== Générateur de fichier DXF ==
+La méthode recommandée est d'utiliser le script python situé dans le répertoire <tt>[https://github.com/lautr3k/RepRap-iTopie/blob/dev/build ./build]</tt>. Cela générera pour vous un fichier DXF unique et propre avec les différentes couches en prenant en compte les modification dans du fichier de configuration <tt>[https://github.com/lautr3k/RepRap-iTopie/blob/dev/scad/config.scad ./scad/config.scad]</tt>.
+
+=== Utilisation ===
+ Utilisation : build.py [-h] [--target int] [--output_type int] [--output_dir path]
+                 [--output_file filename] [--output_clean] [--tmp_dir path]
+                 [--tmp_clean] [--odmt path] [--scad path] [--openscad path]
+                 [--clean] [--version]
+
+Attention sous windows il faut utiliser la bonne version de python (2.7 ou 3 ) c'est l'une des deux si le script echoue utiliser l'autre.
+
+=== Options ===
+ Arguments facultatif :
+   -h, --help            affiche ce message d'aide et se termine. 
+   --target int
+                         type de découpe (valeur par défaut : 0)
+                         ----------------------------
+                         0 : Découpe CNC (par défaut)
+                         1 : Découpe Laser
+   --output_type int, -t int
+                         type de sortie (valeur par défaut: 0)
+                         -------------------------
+                         0 : tout (feuille 1 et feuille 2 en un seul fichier)
+                         1 : feuille 1 (horizontal_plate, y_carriage, feet)
+                         2 : feuille 2 (vertical_plate, triangles, feet)
+   --output_dir path, -d path
+                         dossier d'enregistrement du fichier de sortie (valeur par défaut: ./output)
+   --output_file filename, -f filename
+                         nom du fichier de sortie sans extension (valeur par défaut: auto)
+   --output_clean        supprime tous les fichiers du répertoire de sortie (défaut: false)
+   --tmp_dir path        chemin du répertoire temporaire (valeur par défaut: ./tmp)
+   --tmp_clean           supprime tous les fichiers du répertoire temporaire (valeur par défaut: true)
+   --odmt path           chemin de l'outil de fusion OpenSCAD DXF (valeur par défaut: ../odmt/odmt.py)
+   --scad path           chemin du fichier principale OpenSCAD (valeur par défaut: ../scad/main.scad)
+   --openscad path       chemin de l'exécutable OpenSCAD binary (valeur par défaut: C:/Program Files/OpenSCAD/openscad.exe)
+   --clean, -c           supprime tous les fichiers du répertoire de sortie et temporaire (valeur par défaut: false)
+   --version, -v         affiche la version du programe et se termine.
+
+=== Examples ===
+ python build.py -f iTopie_plates-CNC-16mm_thickness
+
+Crée le fichier <tt>[https://github.com/lautr3k/RepRap-iTopie/blob/dev/build/output/iTopie_plates-CNC-16mm_thickness.dxf iTopie_plates-CNC-16mm_thickness.dxf]</tt> dans le répertoire [https://github.com/lautr3k/RepRap-iTopie/blob/dev/build/output ./build/output].
+
+[[File:ITopie plates-CNC-16mm thickness.dxf-CamBam.png|600px]]
+
+= Manuel de construction =
+
+== Assemblage de la structure bois ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_frame_1.png|Toutes les pièces nécessaires.
+File:ITopie_frame_2.png|Monter les triangles de renfort arrière sur la pièce en U.
+File:ITopie_frame_3.png|Prenez un foret de 3mm et ajuster sa longueur à 3.5cm du mandrin.
+File:ITopie_frame_4.png|Percer les trous. '''(4x)'''
+File:ITopie_frame_5.png|Monter le tout sur la pièce en forme de "O".
+File:ITopie_frame_6.png|Percer ici aussi les 4 trous... '''(4x)'''
+File:ITopie_frame_7.png|Démonter toutes les pièces et agrandir la profondeur des trous. '''(8x)'''
+File:ITopie_frame_8.png|Ok !, Fixer les pieds sur la pièce en "O". 
+File:ITopie_frame_9.png|Retourner et... OUI ! Plus de trous. '''(4x)'''
+File:ITopie_frame_10.png|Comme précédemment,<br//> désassembler et augmenter la profondeur des trous. '''(4x)'''
+File:ITopie_frame_11.png|Les chanfreins...
+File:ITopie_frame_12.png|sont optionnels ...
+File:ITopie_frame_13.png|mais recommandés.
+File:ITopie_frame_14.png|Pièce en "O" coté chanfreins.
+File:ITopie_frame_15.png|Coller et visser les pièces.
+File:ITopie_frame_16.png|Appliquer de la colle sur les deux pièces en triangle.
+File:ITopie_frame_17.png|Re-assembler les triangles arrière sur la pièce en "U" et presser fort.
+File:ITopie_frame_18.png|Retourner et visser le tout avec 4 vis 3.5x40mm.
+File:ITopie_frame_19.png|Avec un tissu humide, retirer le surplus de colle.
+File:ITopie_frame_20.png|Encoller les pieds.
+File:ITopie_frame_21.png|Emboiter les pieds et presser fort.
+File:ITopie_frame_22.png|Retourner et visser le tout avec 4 vis 3.5x40mm.
+File:ITopie_frame_23.png|Avec un tissu humide, retirer le surplus de colle.
+File:ITopie_frame_24.png|Appliquer de la colle comme sur la photo.
+File:ITopie_frame_25.png|Emboiter et presser fort.
+File:ITopie_frame_26.png|Retourner et visser le tout avec 4 vis 3.5x40mm.
+File:ITopie_frame_27.png|Ne pas oublier de retirer le surplus de colle.
+</gallery>
+
+Le châssis est fini et fonctionnel. La prochaine étape est optionnelle mais recommandée.
+
+== Enduit, ponçage, peinture et vernis du châssis. ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_frame_28.png|Aplique de l’enduit sur les vis et tenons.
+File:ITopie_frame_29.png|Quand l’enduit est sec, poncer le surplus.
+File:ITopie_frame_30.png|Netoyer les poussières..
+File:ITopie_frame_31.png|Trouver un emplacement pour peindre.
+File:ITopie_frame_32.png|Appliquer la couleur (deux couches).
+File:ITopie_frame_33.png|Appliquer le vernis (deux couches).
+File:ITopie_frame_34.png|Coller le logo iTopie à la colle de contact.
+File:ITopie_frame_35.png|Le châssis est fini!
+</gallery>
+
+== X Axis (1/2) ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_x_axis_1.png|Prendre la poulie imprimée et un roulement 605(z).
+File:ITopie_x_axis_2.png|Inserer le roulement 605(z) dans la poulie.
+File:ITopie_x_axis_3.png|Prendre Le guide-X (Côté libre) et deux paliers LM8UU.
+File:ITopie_x_axis_4.png|Pousser les deux paliers LM8UU dans le guide-X.
+File:ITopie_x_axis_5.png|Quand c’est fait.
+File:ITopie_x_axis_6.png|Prendre une vis M5x20mm ,<br//> quatre rondelles de 1mm d’épaisseur et<br//>un écrou M5 avec nylstop.
+File:ITopie_x_axis_7.png|Mettre les deux rondelles de chaque côtés de l’axe du roulement.
+File:ITopie_x_axis_8.png|Glisser le roulement dans le guide-X et verrouiller avec la vis et l’écrou.
+File:ITopie_x_axis_9.png|Incérer un écrou M8 dans chaque guide-X.
+File:ITopie_x_axis_10.png|Si nécessaire utiliser une pince.
+File:ITopie_x_axis_11.png|
+File:ITopie_x_axis_12.png|Prendre quatre  LM8UU, huit panduits et le chariot-X.
+File:ITopie_x_axis_13.png|Pousser les quatre LM8UU dans le chariot-X.
+File:ITopie_x_axis_14.png|Accrocher avec des panduits.
+File:ITopie_x_axis_15.png|Prendre les deux guides-X, et les deux barres lisse de 380mm.
+File:ITopie_x_axis_16.png|Inserer les deux barres dans un guide-X.
+File:ITopie_x_axis_17.png|Glisser le chariot-X et insérer le deuxième guide-X pour terminer.
+</gallery>
+
+== Y Axis ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_y_axis_1.png|11 x Ecrous M3<br//> 12 x Rondelles M3 (ne pas se fier à l’image) <br//>2 x Vis M3 x 30mm <br//>9 x Vis M3 x 25mm
+File:ITopie_y_axis_2.png|Visser la fixation de courroie avec 2 vis M3x30mm(rondelles et écrous) au centre du chariot.
+File:ITopie_y_axis_3.png|Ne pas oublier les rondelles pour chaque vis.
+File:ITopie_y_axis_4.png|Fixer les 4 supports de LM8UU avec 4 x 2 vis M3x25mm(rondelles et écrous)<br//>Ne pas serrer.
+File:ITopie_y_axis_5.png|Fixer la buttée de fin de course avec une rondelle sur chaque faces Vis M3x25mm.
+File:ITopie_y_axis_6.png|Faite attention à l’orientation du fin de course dans le chariot.
+File:ITopie_y_axis_7.png|4 x LM8UU <br//> 8 x Panduits
+File:ITopie_y_axis_8.png|Presser fermement le palier dans son support et verrouiller avec le panduit.
+File:ITopie_y_axis_9.png|Repeter avec les 3 autres supports.
+File:ITopie_y_axis_10.png|1 x M5 x 25mm<br//>1 x Roulement 605(z)<br//>1 x Poulie imprimée <br//>1 x Rondelle M5<br>1 x Ecrou M5 avec nilstop
+File:ITopie_y_axis_11.png|Placer la poulie et incérer la vis.
+File:ITopie_y_axis_12.png|Ajouter la rondelle et l’écrou M5 avec nilstop, serrer fermement.
+File:ITopie_y_axis_13.png|1 x Moteur Nema 17<br//>4 x Rondelles M3<br//>2 x Vis M3 x 22mm <br//>2 x Vis M3 x 16mm<br//>1 x Poulie crantée
+File:ITopie_y_axis_14.png|Réaliser un plat sur l'arbre du moteur pour un bon serrage de la poulie.
+File:ITopie_y_axis_15.png|Adjuster la poulie, la courroie doit être positionnée entre 1 et 2 centimètre de la base du moteur.
+File:ITopie_y_axis_16.png|Fixez le moteur pour le maintenir en place. Ne serez pas trop...
+File:ITopie_y_axis_17.png|2 x Barres lisse 400mm<br//>8 x Panduits.
+File:ITopie_y_axis_18.png|Glisser les deux barres.
+File:ITopie_y_axis_19.png|Inserer l’assemblage dans le châssis.
+File:ITopie_y_axis_20.png|Fixer les barres avec des panduits.
+File:ITopie_y_axis_21.png|Il est temps de serrer les 4 supports de LM8UU du charriot Y. Bien verifier que le charriot bouge sans frottement ni a-coup entre chaque serrage.
+File:ITopie_y_axis_22.png|Attacher la courroie GT2 de 800mm avec les deux panduits sur la pièce plastique centrale dédiée sur le charriot.
+File:ITopie_y_axis_23.png|Passer la courroie autour de la poulie du moteur en vous assurant avant que le moteur est dans la position "détendu" (tourné vers la gauche).
+File:ITopie_y_axis_24.png|Passer la courroie autour de la poulie et attacher la au centre sur le support.
+File:ITopie_y_axis_24.1.png|Pour tendre la courroie tourner le moteur dans le sens des aiguilles d'une montre et serrer les vis.
+File:ITopie_y_axis_25.png|La courroie est tendu et l'axe Y terminé.
+</gallery>
+
+== Z Axis ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_z_axis_1.png|Prendre 2 moteurs Nema 17 et 2 coupleurs.<br//>Fixer les 2 coupleurs sur les axes des moteurs.
+File:ITopie_z_axis_2.png|8 x Vis M3 x 20mm <br//>8 x Rondelles M3
+File:ITopie_z_axis_3.png|Fixer fermentent les deux moteurs sur le châssis.
+File:ITopie_z_axis_4.png|1 x Assemblage X<br//>2 x Barres lisse de 380mm <br//>2 x Tiges filetée de 360mm <br//>4 x Vis M3 x 25mm<br//>4 x M3 Rondelles<br//>4 x Ecrous M3<br//>2 x Supports d’axe Z
+File:ITopie_z_axis_5.png|Enfoncer les deux barres lisse dans le châssis.
+File:ITopie_z_axis_6.png|Verifier qu’elles sont complètement entrée. Utiliser un Marteau si nécessaire.
+File:ITopie_z_axis_7.png|Visser les deux tiges filetée  dans l’assemblage X.
+File:ITopie_z_axis_8.png|Visser les à approximativement 10/15 cm du haut.
+File:ITopie_z_axis_9.png|Glisser l’assemblage sur les barres lisse et guider les tiges filetées dans les coupleurs.
+File:ITopie_z_axis_10.png|Serrer fermement les 2x2 vis des 2 coupleurs.
+File:ITopie_z_axis_11.png|Inserer les deux supports d’axe Z sur les barres lisse.
+File:ITopie_z_axis_12.png|Ajuster les supports et serrer  les sur le châssis avec 2 vis M3 x 20mm.
+File:ITopie_z_axis_13.png|L’axe Z est fait!
+</gallery>
+
+== X axis (2/2) ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_x_axis_belt_1.png|1 x Courroie crantée GT2 900mm <br//>3 x Vis M3 x 20mm <br//>3 x Rondelles M3 <br//>1 x Poulie crantée<br//>1 x Moteur Nema 17 <br//>4 x Panduits
+File:ITopie_x_axis_belt_2.png|Adjuster la poulie, La courroie doit être positionnée entre 0,5 and 1,2 centimètre depuis la base du moteur.
+File:ITopie_x_axis_belt_3.png|Fixer le moteur sur le Guide-X. Ne pas le serer.
+File:ITopie_x_axis_belt_4.png|Attacher la courroie GT2 900mm avec 2 panduits au chariot central.
+File:ITopie_x_axis_belt_4.1.png|Idem avec le chariot V2.
+File:ITopie_x_axis_belt_5.png|Passer la courroie autour de la poulie interne.
+File:ITopie_x_axis_belt_6.png|Passer la courroie autour de la poulie du moteur.
+File:ITopie_x_axis_belt_7.png|Passer vers le chariot central.
+File:ITopie_x_axis_belt_8.png|Attacher la courroie GT2 de 900mm avec 2 panduits au chariot central.
+File:ITopie_x_axis_belt_8.1.png|Idem avec le chariot V2.
+File:ITopie_x_axis_belt_9.png|Pour tendre la courroie, tourner le moteur dans le sens des aiguilles d’une montre et serrer les vis.
+File:ITopie_x_axis_belt_10.png|L’axe X est Presque fini...
+File:ITopie_x_axis_belt_11.png|1 x Vis M3 x 50 mm<br//>2 x Rondelles M3 <br//>2 x Ecrous M3 <br//>1x Molette imprimée<br//>1x Ressort (stylo 4 couleurs)
+File:ITopie_x_axis_belt_12.png|Monter La vis M3 x 50mm et l’écrou sur la molette.<br//> Serrer fermement.
+File:ITopie_x_axis_belt_13.png|Glisser une rondelle, le ressort et la dernière rondelle sur la molette.
+File:ITopie_x_axis_belt_14.png|Monter la molette sur le guide-X avec le dernier écrou.<br//>Ne pas serrer (molette de réglage).<br//>L’axe-X est fini!
+</gallery>
+
+== Câblage fin de course et moteur ==
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_wiring_1.png|6 x Vis M3 x 20mm<br//>6 x Ecrous M3<br//>2 x Rondelles M3<br//>2 x Supports de fin de course<br//>3 x Interrupteur de fin de course
+File:ITopie_wiring_2.png|Si nécessaire élargir les trous à 3mm avec une foreuse <br//>ou utiliser des vis et écrous M2.
+File:ITopie_wiring_3.png|Près à souder ?
+File:ITopie_wiring_4.png|Couper et torsader les fils, en fonction de la localisation de votre carte électronique.
+File:ITopie_wiring_5.png|Etamer les pates de l’interrupteur de fin de course.
+File:ITopie_wiring_6.png|Etamer l’extrémité les fils électriques.<br//>Utiliser de la gaine rétractable pour maintenir dans la pince.
+File:ITopie_wiring_7.png|Souder les fils.
+File:ITopie_wiring_8.png|Proteger par de la gaine thermo-rétractable.
+File:ITopie_wiring_9.png|Ajustert la longueur des fils des moteur X, Y and Z.
+File:ITopie_wiring_10.png|...
+File:ITopie_wiring_11.png|Le fin de course est prêt à être monté !
+</gallery>
+=== X axis ===
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_wiring_12.png|Positioner le support de fin de course à 25mm.
+File:ITopie_wiring_13.png|Fixer le avec 2 vis M3x...
+File:ITopie_wiring_14.png|Serrer les écrous.
+File:ITopie_wiring_15.png|Couper le la gaine tressée pour rejoindre les fils du moteur-X.
+File:ITopie_wiring_16.png|Pour éviter que la gaine se défasse, bruler ses extrémités.
+File:ITopie_wiring_17.png|Glisser les fils gans la gaine.
+File:ITopie_wiring_18.png|Préparer un petit morceau de gaine thermo-rétractable.
+File:ITopie_wiring_19.png|Couver l’extrémité de la gaine tressée avec de la gaine thermo rétractable. <br//> (Vous pouvez rétracter  la gaine avec le fer à souder)
+File:ITopie_wiring_20.png|Posotionner le câble harmonieusement,
+File:ITopie_wiring_21.png|pour rejoindre les fils du moteur-X.
+File:ITopie_wiring_22.png|Utiliser un morceau de scotch pour faciliter le passage.
+File:ITopie_wiring_23.png|Glisser la gaine tressée de plus gros diamètre, jusqu’au moteur-X.
+File:ITopie_wiring_24.png|Finnisser avec de la gaine thermo-rétractable.
+File:ITopie_wiring_25.png|N’oublier pas de marque par des étiquettes les différant fils.
+File:ITopie_wiring_26.png|Voilà pour le moteur-X.
+</gallery>
+
+=== Y axis ===
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_wiring_32.png|Préparer avec une petite gaine tressée le moteur-Y.
+File:ITopie_wiring_33.png|Faire passer le câble entre le moteur et le pied.
+File:ITopie_wiring_35.png|Monter l’interrupteur de fin de course-Y.
+File:ITopie_wiring_36.png|Préparer avec une petite gaine tressée de la même manière.
+</gallery>
+=== Z axis ===
+<gallery perrow=3 widths=400px heights=400px>
+File:ITopie_wiring_27.png|Positionner le HAUT support de fin de course-Z à 30mm du châssis du côté GAUCHE.
+File:ITopie_wiring_28.png|Monter le fin de course face à la vis de réglage.
+File:ITopie_wiring_29.png|Préparer avec une petite gaine tressée pour rejoindre le moteur-Z GAUCHE.
+File:ITopie_wiring_30.png|Rejoindre le moteur-Y et Préparer avec une grosse gaine tressée.
+File:ITopie_wiring_31.png|N’oublier pas de marque par des étiquettes les différents fils.
+File:ITopie_wiring_34.png|Préparer avec une petite gaine tressée de la même manière le moteur-Z DROIT.
+</gallery>

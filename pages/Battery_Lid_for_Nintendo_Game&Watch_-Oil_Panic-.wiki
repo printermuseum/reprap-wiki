@@ -1,0 +1,11 @@
+{{Example Artifacts}}
+[[Image:Battery Lids made on the RepRap.jpg|thumb|left|300px|RepRapped Battery Lid Clone Army surrounding the Original]]
+[[Image:Game an watch battery lid withsupport.zip]]
+
+A replacement battery lid for the Nintendo Game&Watch. This one was modelled after an original battery lid from the "Oil Panic" Game&Watch but it might fit in other models too.
+
+I modeled this in AoI using our [[Builders/Metalab/AoI CSG Evaluator|CSG Evaluator]] plugin. it has holes but they don't get hit by the skeinforge slicer (because it only cuts the models in certain height and the holes ae parallel to the X/Y plane).
+
+I also included an the exported STL version.
+
+more info or future updates (in case i forget to update it here) can be found here: http://reprap.soup.io/?search=battery+lid

@@ -1,0 +1,31 @@
+{{Development
+|name = Little Brass Hotend
+|image = Little_Brass_1.JPG
+|status = working
+|description = Little Brass Nozzle created by DIY Tech Shop
+|license = CC BY-NC-SA
+|author = DIY Tech Shop LLC.
+|categories = [[:Category:Hot End|Hot End]][[Category:Hot End]], [[:Category:Extruders|Extruders]][[Category:Extruders]]
+|version = 1.0
+|url = [http://shop.diytechshop.com ''DIY Tech Shop'']
+}}
+
+=Intro=
+
+After trying and failing to get other hotends to work consistently we decided that we would try to give creating a hotend a shot.
+The result is this, a hotend that can run for days (and weeks) straight with no issues. 
+
+[[File:Head2.jpg|300px]]
+
+Tested at up to 260C this hotend is strong, easy to disassemble if need be, and the best part is that the heat stays in the lower part of the hotend making it easy to handle even when hot.
+
+Note: This hotend is not sold by DIYTechshop anymore. 
+
+
+=Related Forum Posts=
+[http://forums.reprap.org/read.php?1,314104| DIY tech shop defective hotends]
+[http://forums.reprap.org/read.php?262,321506 | DIYTechShop i3xl Hot End Issue]
+
+=Instructions=
+
+To assemble the hotend you simply tighten the set screw on the heater core and tightly tape on the thermistor with Kapton.

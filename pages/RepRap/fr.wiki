@@ -1,0 +1,219 @@
+{{Languages|RepRap}}
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Bienvenue sur <span id="projectName" style="color:#005288;">RepRap.org</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+
+<div style="float: right; margin-left:5px;"><videoflash type="vimeo">5202148</videoflash></div>
+
+'''RepRap''' est la première machine [[wikipedia:fr:Autoréplication|autoréplicable]] de production d'usage général fabriquée par l'homme.
+
+'''RepRap''' se présente sous la forme d'une [[wikipedia:fr:Impression_tridimensionnelle|imprimante 3D]], pilotée par un [[wikipedia:fr:Logiciel_libre|logiciel libre]], capable d'imprimer des objets en plastique. Puisque la '''RepRap''' est composée de plusieurs pièces de plastique et que la '''RepRap''' a la capacité d'imprimer ces pièces, la '''RepRap''' peut être considérée comme [[wikipedia:fr:Autoréplication|autoréplicable]] — tout le monde peut la construire avec du temps et le matériel nécessaire. Cela signifie également que — si vous possédez une '''RepRap''' — vous pouvez imprimer beaucoup d'[http://www.thingiverse.com/tag:reprap objets utiles], voire même imprimer une autre '''RepRap''' pour un ami...
+
+Le concept '''RepRap''' relève de la production de machines autoreplicables, ainsi que de les rendre librement accessibles au bénéfice de tous. Nous utilisons l'impression 3D pour atteindre cet objectif, mais si vous possédez d'autres technologies qui peuvent se copier d'elles-mêmes, qui sont gratuites et à la disposition de tous, alors cet endroit est aussi pour vous.
+
+'''RepRap.org''' est un projet collectif, vous êtes donc cordialement invités à modifier presque toutes les pages de ce site, ou mieux, créer de nouvelles pages personnalisées. Nos pages [[Community portal/fr|Portail Communautaire]] et [[Development/fr|Nouveaux Développements]] comportent plus d'informations sur la façon de s'impliquer dans ce projet. Utilisez les liens ci-dessous et sur la gauche pour explorer le contenu du site, que vous retrouverez traduit dans plusieurs langues.
+
+'''RepRap''' a été la première imprimante 3D à faible coût. Le '''Projet RepRap''' a marqué le début de la révolution d'imprimante 3D à code source ouvert ([[RepRap_Family_Tree|voir schéma regroupant tous les projets descendants]]), tel qu'expliqué dans la vidéo de droite [en anglais].
+
+'''RepRap''' est devenue l'imprimante 3D la plus largement utilisée parmi les membres mondiaux de la '''Maker Community''' :
+
+[[File:3D-printing-user-chart.png|center]]
+
+<small>Source: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, ''Statistical Studies of Peer Production''.  [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion/ Available here].</small>
+
+
+<div style="position:relative; TOP:-10px; LEFT:0px;">[[Image:Reprap-qr-logo-wide.png|150px|link=RepRap-QR]]</div>
+</td>
+</tr>
+</table>
+
+<center style="font-weight:bold;">[[About/fr|A propos]]   |   [[The RepRap Object Library/fr|Objets RepRap]]   |   [[Community portal/fr|Communauté]]   |   [[Help/fr|Aide et Support Technique]]</center>
+
+<center style="font-weight:bold;">Le moyen privilegié d'entrer en contact avec la communauté RepRap francophone et d'obtenir de l'aide est le salon IRC [http://webchat.freenode.net/?channels=reprap-fr #reprap-fr ( lien )] sur le réseau freenode .</center>
+
+<center>Les forums reprap ont également une [http://forums.reprap.org/list.php?110 section francophone].</center>
+
+</div>
+</div>
+<br>
+<center style="font-weight:Bold;">Construire une Machine RepRap</center>
+
+<center>Si vous êtes débutant, nous vous conseillons de commencer par la [[Prusa_Mendel/fr|Prusa Mendel]] (si vous désirez une grande surface d'impression) ou la [[RepRapPro Huxley/fr|Huxley]] (si vous désirez une machine de petite dimension facilement portable).
+</center><br>
+
+<center>
+{| cellpadding="5px"
+
+|{{Notice2 | '''Prusa Mendel'''|height=auto;padding:10px 20px;|
+[[File:assembled-prusa-mendel.jpg|thumb|Prusa Mendel|x110px]]
+La plus facile à construire qui elle-même est une évolution de la Mendel.
+* {{RepRap Links FR|
+* |prefix=* |name=Prusa Mendel}}|align=left|
+}}
+
+|{{Notice2|'''MendelMax'''|height=auto;padding:10px 20px;|
+[[File:Mendelmax.jpg|thumb|MendelMax|x110px]]
+Evolution de la Mendel, conçue pour sa simplicité de montage et son maxi volume.
+* {{RepRap Links FR|
+* |prefix=* |name=MendelMax}}|align=left|
+}}
+
+|-
+
+|{{Notice2|'''Wallace'''|height=auto;padding:10px 20px;|
+[[File:Wallace.jpg|thumb|Wallace|x110px]]
+Plus petite Reprap qui a été conçue pour réduire le <br />
+nombre de composants et simplifier la fabrication.
+* [[Wallace|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Wallace}}|align=left|
+}}
+
+|{{Notice2|'''Original Mendel'''|height=auto;padding:10px 20px;|
+[[File:mendel.jpg|thumb|Original Mendel|x110px]]
+Seconde RepRap, évolution de la Darwin.
+* {{RepRap Links FR|
+* |prefix=* |name=Mendel}}|align=left|
+}}
+
+|-
+
+|{{Notice2|align=left|'''RepRapPro Huxley'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-huxley.jpg|thumb|Huxley|x110px]]
+Evolution de la Huxley conçue pour son faible volume et donc sa grande portabilité.
+* {{RepRap Links FR|
+* |prefix=* |name=RepRapPro Huxley}}|align=left|
+}}
+
+|{{Notice2|align=left|'''RepRapPro Tricolor Mendel'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-Tricolor.jpg|x120px|thumb|Tricolour Mendel]]
+RepRap conçu pour donner des impressions 3D multi-matériaux/multi-color.
+* [[RepRapPro Tricolour|Overview]]
+* [[Mendel_Buyers_Guide|How to get RepRapPro Tricolour]]
+* [[RepRapPro Tricolour|How to build RepRapPro Mendel]]
+* [[RepRapPro_Tricolour_commissioning|How to use RepRapPro Mendel]]
+* [[RepRapPro Tricolour improvements]]
+}}
+
+|-
+
+|{{Notice2|'''Rostock'''|height=auto;padding:10px 20px;|
+[[File:Rostock.jpg|thumb|Rostock|x110px]]
+Première RepRap vraiment opérationnel suivant le principe <br>
+des robots delta. Egalement un plaisir pour les yeux.
+* {{RepRap Links FR|
+* |prefix=* |name=Rostock}}|align=left|
+}}
+
+
+|{{Notice2|'''Prusa i3 Rework'''|height=auto;padding:10px 20px;|
+[[File:PRUSA_i3_Front.jpg|thumb|Prusa i3|x110px]]
+Prusa itération 3 de Josef Prusa basée sur la<br>
+variante EiNSTeiN avec un cadre en aluminium 6mm.
+* {{RepRap Links FR|
+* |prefix=* |name=Prusa i3 Rework}}|align=left|
+}}
+|-
+|{{Notice2|'''µDelta'''|height=auto;padding:10px 20px;|
+[[File:UDelta.jpg|thumb|Micro Delta|x110px]]
+La µDelta (Micro Delta) est une version opérationnelle, intuitive et simplifiée 
+dérivée de la Rostock. 
+* {{RepRap Links FR|
+* |prefix=* |name=Micro Delta}}|align=left|
+}}
+|}
+
+</center>
+
+<center>
+{| cellpadding="5px"
+
+{{Notice2|'''Divers'''|height=auto;padding:10px 20px;|
+* [[:Category:Divers/fr|Divers pour évolution]]|align=left|height=100px;padding-top:10px|width=20%;float: center;
+}}
+{{Notice2|'''Développement en cours'''|height=auto;padding:10px 20px;|
+* [[:Category:Development/fr|Index du développement]] 
+* [[:Category:RepStrap|Développement du RepStrap]]|align=left|height=100px;padding-top:10px|width=20%;float: center;
+}}
+
+</center>
+
+
+
+<table style="width: 100%;">
+<tr>
+<td>
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Recent Wiki Changes</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://blog.reprap.org/rss.xml
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+</td>
+<td>
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px; height: 336px">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">[http://forums.reprap.org/feed.php?110 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?110,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+</td>
+</tr>
+</table>
+
+<br>
+<center style="font-weight:Bold;">Legacy RepRap 3D Printers. Ces projets ont été remplacés par d'autres, plus récent (Aucune aide ne peux vous êtes garantie).</center>
+
+<center>Si vous êtes débutant, nous vous conseillons de commencer par la [[Prusa_Mendel/fr|Prusa Mendel]] (Si vous désirez une grande surface d'impression) ou la [[RepRapPro Huxley|Huxley]] (Si vous désirez une machine de petite dimension facilement portable).
+</center><br>
+
+<center>
+{| cellpadding="1px"
+|{{Notice2|'''Original Huxley'''|height=auto;padding:10px 20px;|
+[[File:Mini-mendel.jpg|thumb|original Huxley|x110px]]
+Evolution de la Mendel. Faible volume mais grande portabilité 
+* {{RepRap Links|
+* |prefix=* |name=Huxley}}|align=left|
+}}
+
+
+|{{Notice2|'''Darwin'''|height=auto;padding:10px 20px;|
+[[File:All_3_axes_fdmd_sml.jpg|thumb|Darwin|x110px]]
+La première RepRap
+* {{RepRap Links|
+* |prefix=* |name=Darwin}}|align=left|
+}}
+
+|}
+
+</center>
+<br>
+
+=Liste des pages du wiki traduites en français=
+
+
+<br/>
+voir la liste de la catégorie [[:Category:Categories/fr|Français]]
+
+[[Category:Community/fr| ]]
+[[Category:Categories/fr| ]]

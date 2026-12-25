@@ -1,0 +1,36 @@
+== '''Closed loop control 3D printer from old inkjet printers''' ==
+
+[[File:Michelelizzit.jpg]]
+
+Based on clone of [[Arduino Nano]] and [[breadboard]]
+
+ 	
+== Arduino Pin ==
+
+Encoder 1 pin 1 	2  <br>
+Encoder 1 pin 2 	3   <br>
+Encoder 2 pin 1 	A3   <br>
+Encoder 2 pin 2 	A2   <br>
+Encoder 3 pin 1 	10   <br>
+Encoder 3 pin 2 	12   <br>
+Motor 1 pin 1 	5   <br>
+Motor 1 pin 2 	4   <br>
+Motor 2 pin 1 	6   <br>
+Motor 2 pin 2 	9   <br>
+Motor 3 pin 1 	7   <br>
+Motor 3 pin 2 	8   <br>
+Motor 4 pin 1 	A0   <br>
+Motor 4 pin 2 	A1   <br>
+Motor 5 pin 1 	A4   <br>
+Motor 5 pin 2 	A5   <br>
+Motor 4 endstop 	A7   <br>
+Thermistor 	A6   <br>
+Heater 	13   <br>
+
+== Source ==
+
+[https://github.com/michelelizzit/printer github.com/michelelizzit/printer]
+
+== Categories ==
+[[Category:Experimental_developments]]
+[[Category:Electronics]]

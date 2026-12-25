@@ -1,0 +1,65 @@
+
+== PWM MOSFET control ==
+All power element which are controlled are connected to [https://en.wikipedia.org/wiki/Pulse-width_modulation PWM] controlled [https://en.wikipedia.org/wiki/MOSFET MOSFETs] which drain current to the ground ('sinking' connections). These sinking lines are indicated by an arrow. PWM frequency varies depending the application and is user adjustable for controlled fans. 
+MosFET may fail and stay permanently conductive, in this case the connected element will go full power with the only possibility to stop being to shutdown the power supply, which is only possible if the Power Supply could be stopped via the PS-on signal. See [[Safety]] page.
+
+==End stops connection==
+[[File:Duet_board_endstop_schematic.jpg|thumb|250px|right|Duet board internal schematics for all end-stops]]
+Signal shall never exceed 3.3V. Safety shall be provided in case of ground wiring fault. A solution is to add a safety diode. An optocoupler shall be the safest solution. 
+
+The signal line is connected to an on board LED (see schematic), so if endstops are electronic circuits, they shall be able to drain sufficient current through the LED to rise signal to high. 
+This shall be taken into account if using a voltage divider (to limit the signal voltage).
+{{clr}}
+
+== Duet 0.8.5 == 
+=== Main wiring === 
+[[File:Duet_0.8.5_wiring.jpg|780px]]
+
+All positive fan pins are connected to Vin.
+
+The pinouts are on the back of the board (V 0.8.5), a KiCAD export shows the back below for reference (this is the view from the bottom of the board, so is mirrored):
+
+[[File:Duet0.85_back_silkscreen.png|640px]]
+
+There is more detail on the pinouts on the [[Duet pinout]] page.
+
+=== BED and chamber heater SSR wiring  ===
+Chamber heater use E1 output and thermistor input.
+[[File:Duet_0.8.5_wiring2.jpg|780px]]
+
+=== 5V controlled fan ===
+[[File:Duet_0.8.5_wiring3.jpg|400px]]
+
+=== Buzzer ===
+[[File:Duet_buzzer.jpg|400px |left]]
+This schematic is also valid for Duet 0.6.
+ 
+See [[RepRap_Firmware_macros#Activate_output.2Fbuzzer |RepRap Firmware macros#Activate output/buzzer]]
+{{clr}}
+== Duet 0.6 == 
+Beware of the Bed, heater and fan connector polarity, which is different from the 0.8.5 board
+=== Main wiring === 
+[[File:Duet_0.6_wiring.jpg|780px]]
+
+The back silkscreen on the Duet 0.6 contains further information on the pinouts, it is reproduced below
+[[File:Duet0.6_back_Silkscreen.png|600px]]
+
+=== 5V controlled fan ===
+[[File:Duet_0.6_wiring3.jpg|780px|left]]
+{{clr}}
+== Multiple steppers wiring ==
+[[File:Two stepper wired in series.jpg |544px|left]] Warning! Steppers 6 pins plugs are not standardized and you shall check (with a multimeter) that for the board connector, each coil wire pair are on each side of the connector. 
+
+Identical steppers shall turn in same direction. To have them running in opposite direction, swap the wires of one coil. By example, you can swap yellow and green wires on the Z2 stepper connector.
+
+To avoid confusion, it is better to use identically wired cables, with same colors.
+
+{{clr}}
+
+== See also == 
+*[http://forums.reprap.org/read.php?340,610884 Thread about Duet 0.8.5 wiring on RepRap forum]
+*[https://miscsolutions.wordpress.com/paneldue/ PanelDue connection on designer site]
+*[http://forums.reprap.org/read.php?13,585345 Duet 0.8.5 NPN or PNP Prox Sensor? on RepRap forum]
+*[http://ww1.microchip.com/downloads/en/DeviceDoc/chapter%208.pdf 3V tips and tricks on Microchip site]
+
+[[Category:RepRap Firmware]]

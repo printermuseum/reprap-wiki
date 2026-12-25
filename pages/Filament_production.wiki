@@ -1,0 +1,68 @@
+Ample work has been done on filament extrusion. Because of the potential of {{tag|recycling}}
+material and/or using pellet source material, and cost saving through that.
+([[Printing_Material_Suppliers]] contains a list of sourcing for filaments.)
+
+This page list methods of making filaments by method.
+There are at least two other pages. [[GranuleExtruder]] and [[Granule Extruder Team]](mostly links). 
+Probably there is a need to separate the abstract from particular incarnations of the 
+idea.
+
+Q: is it true, and to what limit, that larger filament diameters make the filament 
+cheaper by weight?(possibly depending...)
+
+Q: difference between PLA, ABS and other?
+
+== Methods ==
+All methods i have seen feed pellet/ material into some kind of hot end where it 
+melts. One potential problem of course is the heat creeping from the hot end and 
+clogging everything when things cool down. 
+
+=== Auger vertically in the container with material ===
+I suppose the advantage might be that gravity is less likely to deform things, making 
+an slightly oval cross section. Cases are:
+
+* [[GranuleExtruder]], i think (as of 12-2012) those are by nophead.
+
+* [http://reprapdelft.files.wordpress.com/2010/04/reprap-granule-extruder-tudelft1.pdf This paper from TU Delft]. [https://reprapdelft.wordpress.com/ blog]
+
+* [http://www.fablabzuidlimburg.nl/wiki/index.php?title=RDM_%28Recycled_Deposition_Modeling%29 fablabzuidlimburg.nl wiki page talking about their development]
+
+=== Auger horizontally with hopper ===
+AFAICS this idea seems to have been applied to actually make filament more.
+
+* [http://www.thingiverse.com/thing:34653 LYMAN FILAMENT EXTRUDER II ''with designs and BOM'' by hlyman]. (Note variants exist and look for newest/good versions) Looks pretty complete.(check the pdf) From PDF, appears to be able to produce filament with +/-0.05 mm accuracy from fine granules. Pricepoint is >$250
+
+* [http://www.soliforum.com/topic/557/filament-extruder-convert-pellets-to-filament/ greenman100 made one] that already ran some kgs. (about 1kg/day as i understand it)(apparently he is elmoret in http://soliforum.com/ .) It's now [http://www.soliforum.com/post/6154/#p6154 "Ready for Beta Testers!"]
+
+* [[Web4Deb_extruder]]
+
+* "[[Omnom]] is a benchtop recycler that transforms plastic into 3D printer filament."[http://www.omnomproject.com/mission/]
+
+=== Piston based ===
+Basically a piston moves back and forth and pellets fall in.
+
+* [[MakiBox]] has [http://makibox.com/blogpost/items/makibox-update-piston-pellet-drive-and-feed-tube done work on that]
+
+=== Centrifugal ===
+[http://www.leeds.ac.uk/textiles/CTT/CENTRIFUGAL%20SPINNING%20OF%20%20THERMOPLASTIC%20POLYMERS%20.pdf leeds.ac.uk paper(pdf)]
+
+== plastic filament from recycled plastic ==
+
+* {{tag|recycling}}
+* [http://blog.ultimaker.com/2013/03/22/perpetual-plastics-project-and-their-ultimaker/ "Perpetual plastics project and their Ultimaker"]: Perpetual Plastic Project[http://www.perpetualplasticproject.com/] somehow (''details?'') converted recycled plastic cups into filament, then used that filament to print stuff out on a Ultimaker.
+
+== plastics from starch ==
+
+I hear that "Brandon121233" makes plastics from starch.
+"[http://www.instructables.com/id/Make-Potato-Plastic!/ Make Potato Plastic!]" and
+"[http://www.instructables.com/id/Starch-Plastic-20-Pressure-Cooker-Hacking/ Starch Plastic 2.0- Pressure Cooker Hacking]".
+What modifications, if any, are required to use either plastic in a standard Mendel RepRap?
+Is there a page anywhere on the RepRap wiki that discusses how to make plastic out of stuff that can be grown locally?
+--[[User:DavidCary|DavidCary]] 16:42, 14 March 2013 (UTC)
+
+The [[Wealth Without Money]] and [[PhilosophyPage]] and [[Printing materials]] pages briefly mention making plastic PLA out of stuff that can be grown locally.
+Where can I find more details?
+
+== Further reading ==
+
+* [http://www.absplastic.eu 3D Printing and plastic materials blog]

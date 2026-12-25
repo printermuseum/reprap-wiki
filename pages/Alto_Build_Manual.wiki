@@ -1,0 +1,50 @@
+{{RepRapNavigation|name=Alto}}
+
+== Build process ==
+=== Printed part ===
+<gallery perrow=5  widths=200px heights=150px>
+Alto-base-corner.png|'''x12''' coin (base and top)
+Alto-X-slider.png|'''x1''' X-slider
+Alto-Y-left-slider.png|'''x1''' Y left-slider
+Alto-Y-right-slider.png|'''x1''' Y right-slider
+Alto-Z-slider1.png|'''x1''' Z-slider
+Alto-Z-slider2.png|'''x1''' Z-slider
+Alto-Z-slider3.png|'''x1''' Z-slider
+Alto-Z-slider4.png|'''x1''' Z-slider
+</gallery>
+
+=== Laser cut part ===
+for a Alto444
+<gallery perrow=5  widths=200px heights=150px>
+Alto-base-PMMA.png|'''1x''' PMMA base support (525x525mm)
+</gallery>
+
+=== Other part ===
+for a Alto444
+<gallery perrow=5  widths=200px heights=150px>
+20x20 300mm.jpg|'''x14''' 20x20 profile 500mm
+20x20 300mm.jpg|'''x4''' 20x20 profile 700mm
+profile 20x40.png|'''x1''' 20x40 profile 500mm
+Nema14.jpg|'''3x''' NEMA14 stepper motor
+TR8-2.png|'''x4''' NEMA17 stepper TR8.2 500mm
+Alto-base-ALU.png|'''1x''' Aluminium 8mm base support (550x550mm)
+</gallery>
+
+''Pour le moment la différence profilé/volume utile est de 10cm en XY et 30cm en Z.Une 333 utilise donc des profilés de 400 et 600mm.<br/>Dans une 2eme temps, avec la V1 ça sera +15cm et +30cm pour avoir la place de mieux faire passer les chaînes guide-câble.''
+
+== Wiring ==
+External Stepper + Smoothieboard
+
+Some notes
+
+<gallery perrow=3  widths=400px heights=300px>
+Mondrian3_smoothieboard_z-pinout.jpg
+Mondrian3_external-driver_01.jpg
+Mondrian3_external-driver_02.jpg
+Mondrian3_external-driver_03.jpg
+Mondrian3-444_underplate.jpg
+Alto_333_electronic-wired.jpg
+</gallery>
+
+[[Category:Alto]]
+[[Category:Build manuals]]

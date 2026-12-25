@@ -1,0 +1,251 @@
+<big><u> LINGUA / LANGUAGE </u></big>
+
+{{Prusa i3d Language}}
+
+{{Prusa i3d sumario_PT}}
+{{Note|Esta página está em desenvolvimento... Porque o nome mk2b poderia confundir com a MK2 alteramos o nome para [[Prusa i3d]]}}
+
+===Eixo Z===
+
+====Acoplar o suporte do motor ao quadro====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Z soporte inferior derecha.png|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/EjeZ_soporte_inferior_derecha.stl EjeZ_soporte_inferior_derecha.stl] || 1
+|-align="center"
+| [[File:P 20170308 181417.jpg|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/EjeZ_soporte_inferior_izquierda.stl EjeZ_soporte_inferior_izquierda.stl] || 1
+|-align="center"
+| [[File:Mk2b 400w caixa topostl.png|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/400w_caixa_topo.stl 400w_caixa_topo.stl] || 1
+|-align="center"
+| [[File:Passo3 nocoment.jpg|100px|]] || [[Prusa i3d PSU/pt|Montagem Transformador 400w]] || 1
+|-align="center"
+| [[File:Marco negro.png|100px|]] || Quadro de Alumínio|| 1
+|-align="center"
+| [[File:M3paraf.jpg|100px|]] || M3x10mm Parafuso - DIN-912 (para estrutra de 6mm e furos roscados na estrutura) || 3
+|-align="center"
+| [[File:M3paraf.jpg|100px|]] || M3x18mm Parafuso - DIN-912 (para estrutra de 6mm) || 3
+|-align="center"
+| [[File:M3paraf.jpg|100px|]] || M4x10mm Parafuso - DIN-912 ou M4x8mm || 4
+|-align="center"
+| [[File:Atilhos.jpg|100px|]] || Atilhos aprox. 100mm || 2
+|-align="center"
+| [[File:Cabo motor.jpg|100px|]] || Cabo do motor NEMA 17 || 1
+|-
+|}
+
+'''Nota:''' As dimensões dos parafusos estão pensados são para uma estrutura de 6mm espessura, em que os 3 M3x10mm do lado esquerdo vão enroscar na estrutura. Se a estrutura não tiver furos roscados é necessário adicionar 3 porcas do lado esquerdo de dentro e a diferença no comprimento. Porque do lado direito já têm do passo anterior da Fonte de Alimentação.
+
+::'''Montagem:'''
+
+::<gallery>
+File:PassoAZ.jpg|Passo A
+File:PassoBZ.jpg|Passo B: o lado direito pode ter furos roscados, se tiver use uma broca para os remover porque vai aparafusar às porcas da caixa da alimentação.
+File:PassoC eixoZ.jpg|Passo C: Segure as porcas M3 que inseriu no passo da caixa da fonte de alimentação
+File:PassoD eixoZ.jpg|Passo D
+File:PassoE eixoZ.jpg|Passo E: passe o cabo do motor Nema 17 agora porque mais tarde vai ser mais difícil
+File:PassoF eixoZ.jpg|Passo F: Insira 2 parafusos M4x10mm
+File:PassoG eixoZ.jpg|Passo G: Insira a peça [https://github.com/reprappt/mk2b/blob/master/STLbase/400w_caixa_topo.stl 400w_caixa_topo.stl] e 2 parafusos M4x10mm
+File:PassoH eixoZ.jpg|Passo H
+File:PassoI eixoZ.jpg|Passo I: Prenda os 2 atilhos de forma a fixar a fonte à estrutura
+File:PassoJ eixoZ.jpg|Passo J: Corte o ascendente dos atilhos
+</gallery>
+
+====Acoplar os motores do Eixo Z====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] ||Motor Nema 17 || 2
+|-align="center"
+| [[File:Eje Z-Paso 1 B.png|100px|]] || Conjunto do passo anterior || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 Parafuso - DIN-912 Classe 8.8 Preto (pode adicionar anilhas de 3mm)|| 6
+|-
+
+
+|}
+
+::'''Montagem:'''
+
+'''Nota: Orientar o cabo dos motores para o quadro'''
+
+::<gallery>
+File:Eje Z-Paso 2 A.png|Passo A
+File:Eje Z-Paso 2 B.png|Passo B
+</gallery>
+
+====Acoplar o suporte superior das hastes lisas====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Marco negro.png|100px|]] ||Quadro de alumínio || 1
+|-align="center"
+| [[File:SAM 1284.JPG|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/Z-carrier_left_608.stl Z-carrier_left_608.stl] || 1
+|-align="center"
+| [[File:SAM 1283.JPG|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/Z-carrier_right_608.stl Z-carrier_right_608.stl] || 1
+|-align="center"
+| [[File:SAM 1290.JPG|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/prusa_i3_v2.1_lcd_box_v2.stl prusa_i3_v2.1_lcd_box_v2.stl] || 1
+|-align="center"
+| [[File:Rolamento 608Z 3.jpg|100px|]] || Rolamento 608Z ou 608ZZ || 2
+|-align="center"
+| [[File:PorcaM3.jpg|100px|]] || Porcas M3 || 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10mm Parafuso - DIN-912 (para estrutura de 6mm e furos roscados na estrutura) || 2
+|-align="center"
+| [[File:Tornillo M3x18.PNG|100px|]] || M3x18mm Parafuso - DIN-912 (para estrutura de 6mm) || 2
+|-
+|}
+
+'''Nota:''' As dimensões dos parafusos estão pensados para uma estrutura de 6mm espessura, em que os 3 M3x10mm do lado direito vão enroscar na estrutura. Se a estrutura não tiver furos roscados é necessário adicionar 3 porcas do lado direito de dentro e a diferença no comprimento.
+
+::'''Montagem:'''
+
+'''Nota:''' Opcionalmente, pode ser necessário usar uma broca para remover as roscas do interior dos furos do lado esquerdo do quadro.
+
+::<gallery>
+File:PassoA608.JPG|Passo A: Insira os rolamentos 608ZZ pela abertura.
+File:PassoBmarco.JPG|Passo B: Organize os parafusos M3x18mm do lado esquerdo e os M3x10mm do lado direito
+File:PassoCCZ.png|Passo C: Insira as porcas M3 nos buracos do LCD
+File:PassoB1Marco.JPG|Passo D: Monte o LCD Cover juntamente o apoio do Z no canto superior esquerdo e superior direito. Superior esquerdo são os 2 parafusos de M3x18mm e do lado direito os 2 de M3x10mm.
+</gallery>
+
+====Preparar o sensor de fim de curso do Eixo Z====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Fim de curso || 1
+|-align="center"
+| [[File:Eje Z final de carrera.png|100px|]] || Eixo Z fim de curso || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 Parafuso - DIN-912 Classe 8.8 Preto|| 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || M3 Porca - DIN 934 Classe 8 Preta|| 2
+|-
+
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Z-Paso 4 A.png|Passo A
+File:Eje Z-Paso 4 B.png|Passo B
+File:Eje Z-Paso 4 C.png|Passo C
+</gallery>
+
+====União do Eixo X com o Eixo Z: introduzir hastes roscadas====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje X hephestos.png|100px|]] || [[Prusa i3d X axis/pt|Montagem Eixo X]] || 1
+|-align="center"
+| [[File:SAM 1297.JPG|100px|]] || Varão roscado M8 com passo de 2mm e 300mm de comprimento || 2
+|-
+
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:PassoA var.JPG|Único Passo: Enrosque os varões M8 de acordo com a imagem.
+</gallery>
+
+====União do Eixo X com o Eixo Z: Introduzir hastes lisas, veios e uniões====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nomee
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Varilla lisa cromada 8mm x 320mm.png|100px|]] || Haste lisa cromada Ø8mm x 320mm || 2
+|-align="center"
+| [[File:SAM 1303.JPG|100px|]] || União elástica 5x8mm || 2
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:SAM 1300.JPG|Passo A: Insira os varões lisos até ao meio
+File:SAM 1304.JPG|Passo B: Insira a montagem do eixo X com os varões roscados
+File:SAM 1309.JPG|Passo C: Lubrifique a zona que fica entre o rolamento e o varão roscado para que este não enrosque no rolamento 608ZZ.
+File:SAM 1311.JPG|Passo D: Insira as uniões elásticas nos veios dos motores de acordo com a imagem.
+</gallery>
+
+'''Nota:''' Se sentir que o veio roscado não entra bem na união elástica, provavelmente pode-se ter esquecido de desapertar os parafusos M3 que estão nas uniões. Os rolamentos 608z podem dificultar o varão rodar se o veio não estiver bem alinhado. Se tiver muitas dificuldades em alinhar os veios pode, em ultimo caso, remover os rolamentos.
+
+====União do Eixo X com o Eixo Z: Sensor de fim de curso do Eixo Z====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peçaa
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Z-Paso 8 A.png|100px|]]|| Conjunto do passo anterior || 1
+|-align="center"
+| [[File:Eje Z-Paso 4 C.png|100px|]] || Conjunto do passo do fim de curso Z || 1
+|-
+
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Z-Paso 9 A.png|Passo A
+File:Eje Z-Paso 9 B.png|Passo B
+File:P 20170311 165335.jpg|Passo C: Sobreponha as peças de acordo com a imagem
+</gallery>
+
+
+{{Prusa i3d sumario_PT}}
+
+
+== Fonte ==
+
+* Prusa i3 Hephestos VARIANT a partir de [[Prusa i3 Hephestos/pt|Prusa i3 Hephestos]]
+
+[[Category:Prusa i3 Derivate]]

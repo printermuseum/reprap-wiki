@@ -1,0 +1,32 @@
+{{Development
+|name = Informatics
+<!--I chose "informatics" to adhere to the digital side of the project and by the friction this can cause that it aught to be named "informations science" the biological side. ;) !-->
+|status = working
+|description = Information tools.
+|license = GPLv3
+|author = danielpublic
+|categories =}}
+
+==Ergonomics==
+It can be quite straining to read loads of documentation as part of ones research. However, there are applications and web-browser plugins that can help to alleviate these hurdles.
+
+===Applications===
+[[wikipedia:Redshift_software|Redshift]] ([[wikipedia:GNU_General_Public_License|Free]]) & [[wikipedia:F.lux|f.lux]] ([[wikipedia:Gratis_versus_Libre|Gratis]]) are applications that adjusts the computer display's [[wikipedia:Color_temperature|color temperature]] based on where [[wikipedia:Earth|Earth]] the user are located and what time it is.
+
+===Web-browser===
+[https://addons.mozilla.org/en-US/firefox/addon/nosquint/ NoSquint]([[wikipedia:LGPL|Free]]) is a [[wikipedia:firefox|Firefox]]([[wikipedia:Mozilla_Public_Licens|Free]])-addon which allows one to zoom and change colours (''text & background'') on a 'site to site' basis.
+
+[[File:NoSquint_black_%26_green_example_GPLv3%2B.png|thumb|right|200px|alt=Textzoom, black and green for text & background|NoSquint example (''190% text and imagezoom.'')]]
+
+==Search Tools==
+===IRC===
+[http://reprap.org/wiki/IRC IRC]
+===Webbrowser===
+=====Builtin search tool=====
+The [[wikipedia:Mycroft_project|Mycroft Project]] has two [[wikipedia:opensearch|OpenSearch]] additions for RepRap [http://mycroft.mozdev.org/search-engines.html?name=reprap here].<br>These will enable you to easily search both: 
+* ''This wiki.''
+* ''The [http://forums.reprap.org forums].''
+==Documentation/organisation tools==
+====Zim====
+''[[wikipedia:zim|Zim]] is a graphical text editor designed to maintain a collection of locally stored wiki-pages. Each wiki-page can contain text with simple formatting, links to other wiki-pages, attachments, and images. Additional plugins, like equation editor and spell-checker, are also available. The wiki-pages are stored in a folder structure in plain text files with wiki formatting. Zim is written in Python using GTK+ libraries. It is free software licensed under the GNU General Public License (GPL). ''--''Wikipedia.
+''

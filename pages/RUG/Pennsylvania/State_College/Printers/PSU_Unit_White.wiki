@@ -1,0 +1,179 @@
+[[File:PSU_Unit_White.jpg|right|x142px]]
+
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|[[File:White_small.png‎|frameless|x110px]]
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+|[[RUG/Pennsylvania/State_College/Printers/PSU_Unit_White | White]] <includeonly> <!-- PRINTER'S LOGO --> [[File:White_small.png|link=RUG/Pennsylvania/State_College/Printers/PSU_Unit_White|25px|alt=White]] </includeonly> 
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|White
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|.35mm
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+|'''Hot Tip:''' 205C  '''Bed:''' 55C
+<noinclude>
+|-
+|Design: 
+</noinclude>
+<!-- DESIGN -->
+|Open Hybrid Mendel
+<noinclude>
+|-
+|Electronics: 
+</noinclude>
+<!-- ELECTRONICS -->
+|RAMPS 1.4
+<noinclude>
+|-
+|Firmware: 
+</noinclude>
+<!-- FIRMWARE -->
+|Marlin
+<noinclude>
+|-
+|Operation Status:
+</noinclude>
+<!-- Operation Status -->
+| [[File:Thumb down.png|frameless|25px]]
+</onlyinclude>
+|}
+|}
+
+
+
+=Introduction=  
+This is the page for the State College Rep Rap User Group's (SCRUG) White 3D printer. The printer was developed, assembled, and is currently operated by students in Penn State's Engineering Design 497J course and members of the 3D printing club. Our goal is to continuously tweak the printer until it is ready for distribution and sale to other departments in the University and local schools and businesses.
+
+This printer is mainly comprised of white frame pieces with a few black pieces.
+Due to it having a heated bed we use one of our[http://reprap.org/wiki/Atxpsudevboard ATX PSU Dev Boards] on it.
+
+=Log=
+
+{|class="wikitable" border="1" style="border-collapse:collapse;
+!Date
+!Modification / Problem
+|-
+
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+
+|align="center" |12/09/2013
+|Thermistor is fixed temporarly by placing it under the tape
+|-
+|align="center" |12/06/2013
+|Thermistor for the bed is loose and needs to be re-soldered. Currently the thermistor is under a washer on the bed, which gives a fairly accurate bed temperature reading.
+|-
+|align="center" |12/06/2013 
+|Extruder Gear skipping slightly
+|-
+|align="center" |09/03/2013 
+|X-Axis pulleys must be changed
+|}
+
+
+=PSU Unit White - Current Condition =
+<gallery>
+File:Unit_White.JPG|As of 9/15/11
+
+File:PSU_Unit_White.jpg|As of 11/15/11
+
+File:White5_12.JPG| Spring 2012
+</gallery>
+
+=Print Problems And Solutions=
+{|class="wikitable" border="1" style="border-collapse:collapse;
+| style="width: 30%;background-color:white;" |
+; PROBLEM
+| style="width: 70%;background-color:white;" |
+; SOLUTION
+|-
+| style="width: 30%;background-color:white;" |
+; Prints were leaning to one side.
+| style="width: 70%;background-color:white;" |
+; Reattached the Y-axis pulley securely.
+|-
+| style="width: 30%;background-color:white;" |
+; Motors were getting very hot.
+| style="width: 70%;background-color:white;" |
+; Adjusted the potentiometers so the motors had just enough power to drive the axis and run the extruder.
+|-
+| style="width: 30%;background-color:white;" |
+; Tip temp. read '2511' in Repsnapper.
+| style="width: 70%;background-color:white;" |
+; Reconnected thermocouple more securely.
+|-
+
+| style="width: 30%;background-color:white;" |
+; Extruder motor gear slipping.
+| style="width: 70%;background-color:white;" |
+; Super-glued gear to motor shaft.
+|-
+| style="width: 30%;background-color:white;" |
+; The extruder bolt was mis-alinged so the filament was not feeding.
+| style="width: 70%;background-color:white;" |
+; Adjusted the spacing of the extruder bolt with washers.
+|-
+|}
+
+=Assorted Prints=
+<gallery>
+File:Color_Gear1.JPG|Color Gear (front)
+File:Color_Gear2.JPG|Color Gear (back)
+File:Printed_Buttons.JPG|Printed Buttons
+File:Twisted_Cup.JPG|Twisted Cup
+File:Card_Holder.JPG|ID Card Holder
+File:PSI_Symbol.JPG|Ψ (Machine Name)
+File:Impeller.JPG|Impeller
+File:Printed_Tweezer_Holder.JPG|Tweezer Holder
+</gallery>
+
+=Video=
+<videoflash type="youtube">NUG-33G0zaU?hd=1</videoflash>
+
+=Operators=
+==This machine was assembled by:==
+
+* Nicholas Whalen
+
+* Michael Testa 
+
+* Eric Kachel ([[User:Edk5035|Edk5035]])
+
+==This machine was formerly operated by:==
+
+* Zihao Liu ([[User:Zzl5038|Zzl5038]])
+
+* Chris Marcocci ([[User:Cjm5325|Cjm5325]])
+
+* Di Wang
+
+* Yongxi Chen ([[User:Yoc5166|Yoc5166]])
+
+* Kunal Bansal
+
+* Michael Bilyk ([[User:mbilyk|mbilyk]])
+
+==This machine is currently operated by:==
+
+* [http://reprap.org/wiki/User:Conraider Ryan Conrad]
+
+* [http://reprap.org/wiki/User:Tunkelbs Brandon Tunkel]
+
+* [http://reprap.org/wiki/User:Peter210195 Peter Dorsey]
+
+
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

@@ -1,0 +1,159 @@
+{{Languages|Experiments with LCD}}
+
+{{Development
+<!--Header-->
+|name = Experiments with LCD screens
+|status = Just started
+<!--Image-->
+|image = 3_axis_001.jpg
+<!--General-->
+|description = Experiments with LCD and UV.
+|license = GPL
+|author = johnrpm
+|reprap = Sui Generis
+|categories = {{tag|Vat Grown}}
+|cadModel = 
+|url = 
+}}
+
+
+
+
+
+
+
+
+'''Experiments with LCD screens'''
+
+'''These experiments are to look at the possibility of using LCD screens as UV masks for [[Vat Grown RepRap]] 3d printing or [[Automated Circuitry Making]] PCB creation.'''
+
+'''If this is of interest to you, Please join in and add to this page.'''
+
+Two years ago a cheap digital photo frame was purchased to look into the viability of it being used as a UV mask for curing resins layer by layer, the consensus at that time was that the UV light would damage the LCD or that the LCD would not pass UV, therefore the project was put on the back burner, but recent interest in this has prompted revived interest, an old LCD monitor has also been acquired and will be tested.
+
+
+----
+
+'''Measurement'''
+
+An old reflectance meter to measure the amount of light passing through the panel, this has light sensitive material which generates a voltage (millivolts) proportional to
+the amount of light, this can not measure wavelength but should give representative values?, it gives readings for white light as well as UV light.
+[[File:Lcd_008.jpg|200px|thumb|left|Old reflectance meter]]
+[[File:Lcd_009.jpg|200px|thumb|left|Underside showing light sensitive material]]
+
+ 
+Quinine apparently is UV sensitive, Tonic water could be used as an indicator of the amount of UV passing through the LCD.
+[[File:Tonic_water_uv.jpg|200px|thumb|centre|Effect of UV on tonic water, image source Wikipedia]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[[File:3_axis_001.jpg|200px|thumb|left|Photoframe front]]
+[[File:3_axis_002.jpg|200px|thumb|centre|Photoframe rear]]
+[[File:3_axis_003.jpg|200px|thumb|left|Diplaying image]]
+[[File:3_axis_004.jpg|200px|thumb|centre|bezel removed]]
+[[File:3_axis_005.jpg|200px|thumb|left|Display panel folded back to reveal circuit, usb and media slots]]
+[[File:3_axis_006.jpg|200px|thumb|centre|LCD and backlight separated]]
+[[File:3_axis_007.jpg|200px|thumb|left|Backlight held behind LCD, be careful of the HT]]
+[[File:3_axis_008.jpg|200px|thumb|centre|Backlight has convenient plug for removal]]
+[[File:3_axis_009.jpg|200px|thumb|left|Luxeon LED with diffuser used as backlight]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The Photo frame has USB and media card slots, a USB stick with images on the root will be displayed in automatic mode, the delay between images is also settable, the stripdown took a few minutes only, and does not involve destruction of any components.
+The materials used for manufacture in LCD panels may vary, therefore the transmission of UV may vary for different panels?.
+----
+
+Experiment 1...  Using a suitable UV light source, measurements of light output with and without the screen in place to ascertain if UV light will pass and at what ratio.
+
+3 sources of UV are available to the author, UV led, UV cold cathode (bug killer), UV pcb developer.
+(try and find wavelengths and power output of each)
+
+
+
+----
+Experiment 2... Long term test to observe effects of UV on LCD, dependant on experiment 1.
+
+
+----
+Repeat experiment 1 and 2 with monitor LCD
+
+
+
+
+
+
+
+----
+'''LCD Monitor'''
+An old computer monitor has been dismantled to extract the LCD screen, the monitor was built to a high standard, with metal support frame to guard against twist and breakage
+of the LCD panel, 
+[[File:Lcd_001.jpg|200px|thumb|left|An old computer monitor]]
+[[File:Lcd_002.jpg|200px|thumb|centre|Bezel removed]]
+[[File:Lcd_003.jpg|200px|thumb|left|Showing metal support frame and drive electronics]]
+[[File:Lcd_004.jpg|200px|thumb|centre|Backlight and LCD panel removed]]
+[[File:Lcd_005.jpg|200px|thumb|left|LCD panel removed from backlight]]
+[[File:Lcd_006.jpg|200px|thumb|centre|A single LED as illumination]]
+
+
+
+
+
+
+----
+
+'''Very old Astrobeam projector'''
+
+[[File:Astro_001.jpg|200px|thumb|left|An old computer monitor]]
+[[File:Astro_002.jpg|200px|thumb|centre|An old computer monitor]]
+[[File:Astro_003.jpg|200px|thumb|left|An old computer monitor]]
+[[File:Astro_004.jpg|200px|thumb|centre|An old computer monitor]]
+
+
+
+The Astrobeam is built to a very high standard and probably cost a great deal when new, the bulb adjustment is on a ball bearing slide, and the metalwork is mainly
+thick aluminium, it has 2 Fresnel lenses, one before the lcd panel and one behind it. It is possible that LCD screens used for projection were made different from LCD for display ??????.

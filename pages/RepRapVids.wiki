@@ -1,0 +1,294 @@
+= The RepRap Idea =
+
+<table border="1" width="100%" cellpadding="2" cellspacing="2">
+
+<tr><td>
+
+{{#ev:vimeo|5202148|400x320}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+This is the video we made to explain the ideas behind the whole RepRap project.  Start with this one of you want an introduction.
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|cRH3RQ2F4Wk|425x344}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+This is a RepRap commercial made by RepRap team member Erik de Bruijn.
+
+</dd>
+</td></tr>
+
+
+</table>
+<br><br><br>
+
+= <noautolink>RepRap</noautolink> Videos courtesy of [http://www.vimeo.com/ Vimeo] and [http://www.youtube.com/ YouTube] =
+
+<table border="1" width="100%" cellpadding="2" cellspacing="2">
+
+
+
+<tr><td>
+
+{{#ev:youtube|P6EcGg8PV2o|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>Rapman 3.0 (Darwin clone) printing a light, post-tensioned structural module prototype potentially useful in future generation Reprap machines to increase the printed percentage of parts.</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|gKc9cxBrsBY|560x340}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+This is Adrian Bowyer's talk at [http://fosdem.org/2010/ FOSDEM 2010], split in five.  Thanks to Erik de Bruijn for editing and uploading them.
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|FUB1WgiAFHg|560x340}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+Here is Adrian Bowyer explaining RepRap in the Bath University RepRap Lab.
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:vimeo|1142765|400x300}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+RepRap was invited to the Cheltenham Science Festival in June 2008.  While we were all explaining RepRap to the visitors, Vik's RepRap child machine was busy making a vacuum pump that he had designed.  Here it is working.
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+[[image:RepRapVids-ab-poptech-vid.jpg|thumb]]
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+Pop!Tech is a yearly conference on technical issues of world concern and on the technical innovations that may improve the future.  In 2007 Adrian was one of the invited speakers.  Follow [http://www.poptech.com/popcasts/adrian_bowyer__poptech_2007 this link] to watch the talk.
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:vimeo|983268|400x300}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+This is the reprapped door handle in action...
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:vimeo|898927|400x300}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+This is the prototype design for a field's metal extrude head. It uses the same brass tube that we use for the polymer extruder, and the same nozzle. The tube has a smaller silicone tube inside it and a notch filed in it. A solenoid clamps the silicone at the notch. There's a brass cup at the top full of field's metal (melting point 50<sup>o</sup>C). All the brass parts are heated by wrapping them in nichrome wire set in JB Weld in our usual way.
+
+Roll on electric circuits. Roll on electric circuits in full 3D...
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:vimeo|986277|400x300}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+This is a water filter insert made by RepRap under rigorous test...
+
+</dd>
+</td></tr>
+
+
+
+
+
+<tr><td>
+
+{{#ev:vimeo|792515|400x300}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+The best doctor blade is a sharp V notch which you run the extrude head over once to clean it.  This works really well, but the extruded junk builds up in the V.  So this little lever, nudged by the extrude head before it cleans itself, cleans out the last bit of extrude junk.  As you can see, this one is made from bits of scrap plastic.  We'll ad an RP version to the RepRap design soon.
+
+</dd>
+</td></tr>
+
+
+<tr><td>
+
+{{#ev:youtube|QZXq9Gdh2zo|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+Beaded belt (or ball chain ) being used in a temporary setup on the RepRap as proof of principle. The beaded belt is obtainable from most hardware stores and is used to hold plugs to baths with. Being able to print belt gears will mean there is no need to cast them from CAPA.
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:vimeo|784217|400x300}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+Printing the optoswitch bracket on Darwin, in Capa.
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|toZpNpHQI7w|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+Adrian has an MSc student, Arman Ghandizadehdezfuli, who is looking at Mendel for the future. Here's a video of the prototype extruder changer that he's designed being tested in Darwin. (The slight jerkiness is all from the cheapo webcam software; the actual movements were clean and smooth.)
+
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:vimeo|793910|400x300}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>
+
+On the 18 and 19 of April 2007 Adrian assembled our first RepRap Version 1.0 "Darwin" from scratch and shot a time-lapse video of the entire thing at one frame every three seconds. It took him four and a half hours spread over the two days.
+
+</dd>
+</td></tr>
+
+
+<tr><td>
+
+{{#ev:youtube|gsPAZfqvNUw|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>An attempt to print a corner bracket for the Darwin RepRap design fails when the workpiece detaches itself from the stage, and takes on a life of its own. 2.5 sec/frame time-lapse.
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|OSd0BgYuv10|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>A time-lapse video of a hexagonal test object being printed on the Zaphod RepRap prototype. 2.5 sec/frame.
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|mKGrz9QuBWs|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>A new extruder design with the motor and drive offset, to allow a perfectly straight run down the drive thread for brittle or stiff extrude filaments.
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|xu9B3xZU2BU|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>A prototype RepRap paste extruder, made from a fizzy drink bottle and a balloon...
+
+(Slightly surreally, the sound track consists of a musical biography on Radio 3; I was listening, and forgot to turn it off...)
+</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|Jftv9dIC_9U|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>The first gears made, produced on the Zaphod RepRap prototype from 2.5mm polycaprolactone filament. A bit rough, but they mesh.</dd>
+</td></tr>
+
+
+<tr><td>
+
+{{#ev:youtube|x8EVwb53-2A|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>The "Da Witch" prototype extruding a test object onto a glass plate.</dd>
+
+<tr><td>
+
+{{#ev:youtube|GV4uOlAtlTI|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>Attempt by [http://metalab.at/wiki/Hauptseite Metalab] in Vienna to make an X-axis prototype from something looking a lot like Meccano or Tinkertoy.</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|QnlLsKOiGfE|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>Video of the RepRap "Zaphod" prototype in operation at [http://www.paraflows.at/ Paraflows '06] in Vienna, including the RepRap logo printed by the prototype.</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|n62mDx5v908|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>Johannes Grenzfurthner interviewing Vik Olliver about the RepRap on Austrian TV's [http://www.monochrom.at/taugshow/taugshow6.htm Taugshow]</dd>
+</td></tr>
+
+<tr><td>
+
+{{#ev:youtube|TTcvToMReRA|425x350}}
+
+</td><td valign="center" style="line-height:120%;">
+<dd>The first extruded extruder, sans nozzle, slowly moving filament from one place to the other.</dd>
+</td></tr>
+
+
+</table>
+
+-- Main.ForrestHiggs - 03 Mar 2010
+
+    
+
+
+[[Category:Darwin]]
+[[Category:Community]]

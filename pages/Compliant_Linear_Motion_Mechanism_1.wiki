@@ -1,0 +1,121 @@
+{{Development
+|name = Compliant Linear Motion Mechanism 1
+|status = Experimental
+|image = ComLinMech1.jpg
+|description = A prototype linear motion mechanism
+|categories = [[category:printable bearing]] [[:category:printable bearing|printable bearing]]
+[[category:DriveTrains]] [[:category:DriveTrains|DriveTrains]] [[:Category:Compliant-Link|Compliant]] [[Category:Compliant-Link]] 
+|author = MattMoses
+|reprap =Sui Generis
+|url = 
+|cadModel = <br/>
+* [[Media:CompliantMechanismFiles.zip| Plastic/cardboard templates (pdf, dwg, openSCAD)]]
+* [[Media:CompliantMechanismSheetmetal.zip| Sheetmetal templates (pdf, dwg, svg)]]
+}}
+
+=Introduction=
+This project is in the spirit of [[Fdavies]]'s work on printable Sarrus linkages, such as [[Sarrus_L04]] and [[Sarrus_Z02]].  The idea is to build a mechanism that creates precise large-displacement linear motion, without using precision mechanical components like ground metal rods, ball bearings, and so on.  This page presents a design based on compliant mechanisms.
+
+A [http://en.wikipedia.org/wiki/Compliant_mechanism compliant mechanism] does not use traditional joints like pivots and sliding joints.  Instead, motion is allowed by the elastic flexing of thin regions of material.  There are a lot of researchers in this area, particularly in [http://en.wikipedia.org/wiki/MEMS MEMS] applications.  The [[Compliant_Linear_Motion_Mechanism_1#See_Also|See Also]] section has links to some of this work.
+
+This mechanism is well-suited for a fabrication process like [http://en.wikipedia.org/wiki/Laminated_object_manufacturing Laminated Object Manufacturing].  RepRap-style 3D printers will have trouble making the thin compliant sections without support material.  However, it has been suggested elsewhere that these type of linkage mechanisms could be modified to use [[living hinge]]s (see [http://www.thingiverse.com/thing:1379 CalcBot Pen Holder by MBC] for an example of a printed living hinge).  As a far-out RepStrap idea, consider building motion stages from scratch by laminating sliced-up-recycled-soda-containers (plastic or aluminum).
+
+=Device Overview=
+The device is based on a collection of little compliant sub-units analogous to a [http://en.wikipedia.org/wiki/Four-bar_linkage parallel 4-bar linkage].  The sub-units are combined into a planar mechanism with large displacement (see figure).  Three of these planar compliant mechanisms are then stacked up into a triangular prism.  The photo shows mechanisms made from plastic, cardboard, and aluminum.  The aluminum was too stiff to be useful and the cardboard too floppy.  The plastic version worked well enough to test under motorized power, but is still not quite stiff enough to be useful as part of a fabricating machine.  Careful optimization of the design is needed if it is going to be practical.  The simple theory discussed below may serve as a starting point for optimization, and there are a lot of other resources out there (see 'See Also' section).
+
+[[Image:link-cartoon2.PNG|640px| Planar linkage mechanism]]
+
+=Construction=
+The aluminum version was made by [[Metal_Etching_Scriber|etching]] and bending three separate plates that were then glued together with cyanoacrylate.  The cardboard version was made with scissors and glue.  The plastic version was made with laser-cut acrylic scrap (the flexural members are actually cellulose acetate butyrate because that's what we had sitting around, but acrylic should work fine).  The plastic parts were cleaned with Loctite 770 primer, then glued together with clear silicone household caulk.  
+
+Templates in pdf format can be downloaded in the zip file.  The zip also contains an OpenSCAD script of the compliant stack.  The dimensions in the OpenSCAD are made up, so that file is for reference only.  The actual dimensions of the real device (all in inches) are: flexural member thickness t = 0.015", width w = 0.385", length L = 0.6", module length A = 0.85", module deflection B = 0.24".  See Figures for symbol definitions.
+
+The leadscrew is a 10-24 threaded rod driven by a pulley, rubber band, and small DC motor.  The large pulley has a captured 10-24 nut that drives the leadscrew.  The pulleys have a small amount of crown to help keep the [http://en.wikipedia.org/wiki/Belt_%28mechanical%29#Flat_belts flat belt] aligned.
+
+[[Image:ComLinMech2.jpg|300px| Making the cardboard version]]
+[[Image:PaperInstructions.JPG|300px| order of gluing operations]]
+
+=Theory=
+As a very simple first approximation, the [http://en.wikipedia.org/wiki/Euler-Bernoulli_beam_equation Euler-Bernoulli beam equation] can be used to estimate the stiffness of a compliant mechanism.  A single flexural element is treated as a beam fixed at both ends and subject to loads as shown in the figure.  After the spring stiffness for one element is found, the stiffness of an entire mechanism can be found by lumping together using the rules for combining [http://en.wikipedia.org/wiki/Hooke%27s_law multiple springs].  Note: E is [http://en.wikipedia.org/wiki/Young%27s_modulus Young's Modulus] in units of pressure.
+
+This gives an estimate of stiffness in the axis of desired motion, so we want the stiffness to be low.  The stiffness in and about the other axes we want to be high, but it is quite a bit more tricky to model the elasticity in those directions.  Finite element analysis could be used to model the more general elasticity properties.
+
+[[Image:bendingExample.PNG|640px| Estimating stiffness with Euler-Bernoulli]]
+
+The expression outlined in blue above, for the maximum deflection, allows us to calculate how far a given flexure element can deflect before yielding.  In practice we would want to stay below the yield point by a certain [http://en.wikipedia.org/wiki/Safety_factor safety factor].  Notice that one of the terms depends only on intrinsic material properties (ratio of [http://en.wikipedia.org/wiki/Yield_%28engineering%29 yield stress] to [http://en.wikipedia.org/wiki/Young%27s_modulus Young's Modulus]), while the other term depends only on geometry <math>\left(L^2/t\right)</math>.  So we have two avenues for design: we can select a desirable material that has a high ratio of yield stress to Young's modulus <math>\left(\sigma_{yield}/E\right)</math>, and we can design flexure elements with a high aspect ratio <math>\left(L/t\right)</math>.  Of course, as these parameters are increased we have to worry about increased flexibility in undesirable modes as well (torsion, off-axis bending, etc).  But the simple linear beam case is a good starting point for design.
+
+Here is a MATLAB script that calculates stiffness, maximum deflection, maximum load, and plots the elastic curve.  The material and geometric properties match those of the etched aluminum device shown in the pictures.  The plot output showing the form of the elastic curve is shown below the script.
+
+<pre>
+% Yield strength of aluminum 2014-T6 in units of newtons/meter^2
+yieldStress = 414E06;
+% Young's modulus of aluminum 2014-T6 in units of newtons/meter^2
+E = 73.1E09; 
+% beam thickness in meters
+t = 0.254E-03; 
+% beam width in meters
+w = 2.032E-03;
+% beam length in meters
+L = 5.461E-03;
+% second moment of area in meters^4
+I = w * t^3 / 12;
+% maximum load in newtons
+Pmax = w * t^2 * yieldStress / 3 / L
+% maxmimum deflection in meters
+ymax = yieldStress * L^2 / 3 / E / t
+% stiffness in newtons/meter
+stiffness = E * w * t^3 / L^3
+% plot the elastic curve
+x = linspace(0,L);
+y = (1 / E / I) * ( Pmax*x.^3 / 6 - Pmax*L*x.^2 / 4 );
+plot(1000*x,1000*y,'k')
+xlabel('x (mm)')
+ylabel('deflection (mm)')
+</pre>
+
+
+[[Image:elasticCurve.png|300px| elastic curve of a single flexure element]]
+
+=Pictures=
+<gallery>
+Image:ComLinMech1.jpg|Figure 1
+Image:ComLinMech2.jpg|Figure 2
+Image:ComLinMech3.jpg|Figure 3
+Image:ComLinMech4.jpg|Figure 4
+Image:ComLinMech5.jpg|Figure 5
+Image:ComLinMech6.jpg|Figure 6
+Image:ComLinMech7.jpg|Figure 7
+Image:ComLinMech8.jpg|Figure 8
+Image:ComLinMech9.jpg|Figure 9
+Image:ComLinMech10.jpg|Figure 10
+Image:ComLinMech11.jpg|Figure 11
+Image:ComLinMech12.jpg|Figure 12
+</gallery>
+
+=Video=
+Here is a quick video of the plastic device in operation.
+<videoflash type="youtube">y6Y6iKvTpIc|640|480</videoflash>
+
+
+=See Also=
+
+[http://micro.seas.harvard.edu/publications.html Composable Flexible Small Actuators Built from Thin Shape Memory Alloy Sheets] 
+by E. Torres-Jara, K. Gilpin, J. Karges, R.J. Wood and D. Rus.
+
+[http://robotics.eecs.berkeley.edu/~ronf/PAPERS/ahoover-icra06.pdf A Rapidly Prototyped 2-Axis Positioning Stage for Microassembly Using Large Displacement Compliant Mechanisms] by A. M. Hoover, S. Avadhanula, R. E. Groff, and Ronald S. Fearing
+
+[http://www-personal.umich.edu/~btrease/share/trease-design-of-large-disp-compliant-joints.pdf Design of Large-Displacement Compliant Joints] by Brian P. Trease
+
+[http://contentdm.lib.byu.edu/cdm4/item_viewer.php?CISOROOT=/ETD&CISOPTR=1024&CISOBOX=1&REC=5 Large-Displacement Linear-Motion Compliant Mechanisms] by Allen B. Mackay
+
+[http://research.et.byu.edu/llhwww/downloads/wyrd.htm BYU Wyrd Mechanism Files]
+
+[http://research.et.byu.edu/llhwww/powerpack.htm More compliant mechanisms at BYU]
+
+[http://robotics.eecs.berkeley.edu/~ronf/Prototype/ Prototyping Folded Robots at UC Berkeley]
+and
+[http://www.solarbotics.com/products/k_ss/ flex circuit used as SolarSpeeder chassis]
+
+[http://www.seas.gwu.edu/~kjlu/gallery.html Compliant Mechanisms Design and Optimization Lab]
+
+[http://dev.forums.reprap.org/read.php?1,31371 FUNdaMENTALS of Design] by Alexander H. Slocum

@@ -1,0 +1,123 @@
+== Introducción ==
+
+Cauldron es fruto de la primera donación de piezas de Carbonite. Como buen caldero puesto al fuego, algunas de sus piezas son negras, otras rojas. Aunque luego he podido encontrar que el nombre aparece en la [http://starwars.wikia.com/wiki/The_Cauldron saga de Clone Wars] , inicialmente el nombre se refería a esas [http://en.wikipedia.org/wiki/Cauldron calderas] o [http://es.wikipedia.org/wiki/Pote potes] que la tradición atribuye a los druidas, donde preparaban sus mágicas pociones. Se espera de esta maquina RepRap que permita "cocinar" infinidad de "creaciones"... 
+
+
+== Ficha ==
+
+{| class="wikitable" style="width:100%"
+|- 
+| <center>[[File:Cauldron-icon_128.png|200px]]</center>
+|
+* '''Nombre''': '''<font color="#0000FF">Cauldron</font>'''
+* '''Familia''': Prusa iteración 2
+* '''Generación''': 2
+* '''Material''': Plástico ABS (rojo/negro)
+* '''Impresora Progenitora''':  [[Clone wars: Impresora Carbonite|Carbonite]]
+* '''Localización''': [https://maps.google.com/maps?q=Madrid,+Espa%C3%B1a&hl=es&ie=UTF8&ll=40.363288,-2.329102&spn=14.135193,33.815918&sll=37.0625,-95.677068&sspn=57.945758,135.263672&oq=madrid+&t=h&hnear=Madrid,+Comunidad+de+Madrid,+Espa%C3%B1a&z=6 Colmenar Viejo, Madrid, España]
+
+----
+
+* '''Hot-End''': [http://reprap.org/wiki/LulzBot/Budaschnozzle Budaschnozzle] nozzle de 0.5mm, para plástico de 3mm.
+* '''Electrónica''': [http://reprap.org/wiki/RAMPS_1.4 RAMPS 1.4]  + [http://arduino.cc/en/Main/ArduinoBoardMega2560 Arduino Mega 2560] 
+* '''Firmware''': [https://github.com/kliment/Sprinter Sprinter]
+* '''Server''': [http://www.repetier.com Repetier Server] sobre [http://www.raspbian.org/ Raspbian “wheezy”] en una [http://www.raspberrypi.org/ Raspberry Pi] rev.1
+* '''Host''': [http://www.repetier.com Repetier Host] sobre [http://xubuntu.org Xubuntu]
+* '''Slicer''': [http://slic3r.org Slic3r]
+| <center>[[File:20130108_Cauldron_2.jpg|200px]] </center>
+|}
+
+== Autor ==
+
+* José Ramón Macías (JRmaciasCW)
+
+== Tareas ==
+
+* Instalar el sistema Bowden.
+* Imprimir 5º juego de piezas para nueva donación.
+* <del>Imprimir 4º juego de piezas para nueva donación.</del>
+* <del>Imprimir 3º juego de piezas para nueva donación.</del>
+* <del>Imprimir 2º juego de piezas para nueva donación.</del>
+* Lavado de cara
+** Terminar una caja para la electrónica, RAMPS
+*** Instalar ventilador para la electronica.
+** Buscar solución "definitiva" para el interruptor de la fuente de alimentación
+*** Instalar la nueva fuente de alimentación
+** <del>Ordenar el cableado</del>
+* <del>Probar Repetier Host</del>
+* Probar Repetier Firmware
+* Probar Repetier Server
+* <del>Probar Cura</del>
+* <del>Probar Slic3r</del>
+* <del>Imprimir juego de piezas para devolver la donación.</del>
+* <del>Actualizar firmware a Marlin</del>
+* <del>Imprimir las "[http://www.iearobotics.com/wiki/index.php?title=Objeto_3D:_Ruedecilla_con_tuerca  Thumb-wheel-M3]" para ayudar a ajustar la altura de la base caliente.</del>
+* <del>Imprimir el cubo de calibración.</del>
+* <del>Imprimir la primera pieza: [http://www.youtube.com/watch?v=IDmIhMcKKHs ficha de casino].</del>
+
+== Historia ==
+
+
+* '''31/May/2013''': Completado el quinto juego de piezas para Prusa IT2. Venta directa.
+* '''06-07/04/2013''': Cauldron asiste a la [http://asimov.depeca.uah.es/robotica/mod/resource/view.php?id=416 Printer Party] organizada por [http://asimov.depeca.uah.es/robotica/ AlcaBot 2013], y participa imprimiendo piezas para el taller [http://asimov.depeca.uah.es/robotica/mod/resource/view.php?id=420 TuBot].
+* '''19/Mar/2013''': Completado el cuarto juego de piezas para Prusa IT2. <del>Destinatario aún por decidir</del>. Vendido en subasta eBay.
+* '''11/Mar/2013''': Se envía (vía Correos) el tercer juego de piezas Prusa IT2 a Carlos Rodriguez, que lo recibe un par de días después.
+* '''18/Feb/2013''': Se comienza la impresión del tercer juego de piezas Prusa IT2. En este caso para un [[http://www.reprap.org/wiki/Clone_Wars_Bank/es Trueque PxP]] para Carlos Rodriguez.
+* '''16/Feb/2013''': Primera parada para mantenimiento. Se reorganiza todo el cableado usando manguera Helawrap. Se trenza cada par de cables para evitar interferencias. Se eliminan los cables sobrantes en la fuente de alimentación. Se añade un cartón aislante bajo la base caliente para mejorar el rendimiento térmico.
+* '''14/Feb/2013''': Iirizar (Ixona) confirma la recepción de las piezas para su clon Aurkari. Segunda donación completada !
+* '''08/Feb/2013''': ¡Cauldron asciende a la categoria de Master Jedi!
+* '''08/Feb/2013''': Se envía el segundo juego de piezas a Iirizar (Ixona) para su clon Aurkari.
+* '''08/Feb/2013''': Se hace entrega del primer juego de piezas a AoteroCW (Alberto) para su clon [[Clone_Wars:_Zoltan | Zoltan]], como devolución de la donación recibida por Carbonite.
+* '''08/Feb/2013''': ¡Cauldron asciende a la categoria de Master Jedi!
+* '''06/Feb/2013''': Completado el segundo juego de puezas para Prusa IT2. 
+* '''31/Ene/2013''': Ultima pieza impresa del primer juego de Prusa IT2. Cauldron ya está lista para clonarse... y a la busqueda de un repector para su primera donación. 
+* '''28/Ene/2013''': Actualizado firmware a Sprinter 1.3.22 (siguiendo el [http://www.iearobotics.com/wiki/index.php?title=Evolucionando_la_Prusa_2#Actualizando_el_firmware:_Sprinter_1.3.22 tutorial de Obijuan])
+* ''' 8/Ene/2013''': Actualizado firmware a Marlin [https://github.com/ErikZalm/Marlin MARLIN 1.0.0-RC2])
+* '''19/Dic/2012''': Primera pieza impresa: ficha de casino. Cauldron ya es Jedi !!!
+* '''18/Dic/2012''': Base caliente y extrusor montados y calibrados. Primera extrusion manual. Cauldron asciende a la categoria de Aspirante a Jedi. Queda muy poco!!! Seremos un clon 100.xx ???
+* '''10/Dic/2012''': Ejes montados y probados. Cauldron asciende a la categoria de Padawan! Se crea esta página para seguir sus progresos.
+* '''13/Nov/2012''': Chasis básico montado. Falta completar el eje X a la espera de rodamientos lineales, poleas y correas T2.5
+* '''05/Nov/2012''': ¡Cauldron asciende a la categoria de Aspirante a Padawan!
+* '''30/Oct/2012''': Primera donación de Carbonite -> Cauldron recibe sus piezas impresas !
+* '''17/Oct/2012''': ¡Cauldron asciende a la categoria de Cadete!
+* '''27/Sep/2012''': Ingreso en la [http://groups.google.com/group/asrob-uc3m-impresoras-3d Lista de correo del grupo de Impresoras 3D] y registro como solicitante en el banco de piezas.
+
+== Fotos ==
+
+<gallery widths="300px" heights="200px" perrow="3">
+
+File:20130410_DNAmodelAcetonePostProcessing.jpg| '''10/04/2013''': Pruebas de post-procesado con vapores de acetona sobre un modelo de ADN.
+File:20130410_FirstTestsWithAcetone.jpg| '''10/04/2013''': Primeras puebas de post-procesado con vapores de acetona sobre un fragmento de la helicasa MCM ([http://www.ebi.ac.uk/emdb-srv/atlas/1134_visualization.html EMDB:1134])
+.
+File:20130406_CauldronAtPrinterPartyAlcaBot.jpg| '''06-07/04/2013''': Cauldron asiste a la [http://asimov.depeca.uah.es/robotica/mod/resource/view.php?id=416 Printer Party] organizada por [http://asimov.depeca.uah.es/robotica/ AlcaBot 2013], y participa imprimiendo piezas para el taller [http://asimov.depeca.uah.es/robotica/mod/resource/view.php?id=420 TuBot].
+File:20130309_Cauldron_4thPrusaIT2Set.jpg| '''19/Mar/2013''': Completado el cuarto juego de piezas para Prusa IT2.
+File:20130219_Cauldron_3JuegoPiezasPrusaIT2.jpg| '''18/Feb/2013''': Se comienza la impresión del 3er juego de piezas Prusa IT2. En este caso para un Trueque PxP con Carlos Rodriguez.
+File:20130214_20130208_Cauldron_2aDonacion_Entrega.jpg| '''14/Feb/2013''': Se entrega (via Correo) el segundo juego de piezas a Iirizar (Ixona) para su clon Aurkari.
+File:Cauldron Donacion.jpg| '''08/Feb/2013''': Entrega del primer juego de piezas a AoteroCW (Alberto) para su clon [[Clone_Wars:_Zoltan | Zoltan]], como devolución de la donación recibida de [[Clone_wars:_Impresora_Carbonite | Carbonite]].
+File:20130201_SetPiezasPrusaIT2.JPG| '''31/Ene/2013''': Primer juego de piezas para Prusa IT2 completado...
+File:20130201_ExtrusorJonas.JPG| '''31/Ene/2013''': ...con su correspondiente extrusor Jonas*
+File:20130201_Cauldron_UltimaPieza_PrusaIT2.jpg| '''31/Ene/2013''': Primer juego de piezas para Prusa IT2 completado. El carro del eje X es la última pieza. Este juego completo de piezas se donará dentro del Proyecto Clone Wars, para devolver la donación recibida de Carbonite.
+File:20130126_Cauldron_pruebas.jpg | '''26/Ene/2013''': Primeras pruebas con la Smart LCD (http://reprap.org/wiki/RAMPS_1.3/1.4_GADGETS3D_Shield_with_Panel de http://www.ebay.com/sch/fabster3d/m.html).
+File:20130125_Cauldron_first_macromolecule.jpg | '''25/Ene/2013''': Cauldron imprime su primera macromolecula (http://www.thingiverse.com/derivative:54391). No es la mejor de las calidades... y se ha tenido que imprimir en dos mitades... pero es un principio.
+File:20130108_Cauldron_2.jpg | '''08/Ene/2013''': Adornos: placa con el nombre y logo del Open Source Hardware.
+File:20121227_PrusaI2_Poleas.jpg | '''27/Dic/2012''': Comenzando a imprimir el juego de piezas para reponer la donación: Poleas para la Prusa I2.
+File:Cauldron_Primera_pieza_20121218.jpg | '''19/Dic/2012''': Primera pieza impresa: ficha de casino.
+File:Cauldron_PrimeraExtrusion_20121218.jpg | '''18/Dic/2012''': Fumata blanca!! y Primera extrusión manual.
+File:Cauldron_AspiranteJedi.jpg | '''18/Dic/2012''': Base y Extrusor montados y calibrados. Cauldron asciende a la categoria de Aspirante a Jedi.
+File:Cauldron Padawan 20121210.jpg | '''10/Dic/2012''': Ejes montados y probados. Cauldron asciende a la categoria de Padawan
+File:Cauldron 20121104.jpg | '''13/Nov/2012''': Chasis básico montado. Cauldron asciende a la categoria de Aspirante a Padawan!
+File:Carbonite dona.jpg | '''30/Oct/2012''': Primera donación de [[Clone_wars:_Impresora_Carbonite | Carbonite]] -> Cauldron recibe sus piezas impresas !
+</gallery>
+
+== Vídeos ==
+
+== Enlaces ==
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es]]

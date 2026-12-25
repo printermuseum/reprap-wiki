@@ -1,0 +1,115 @@
+== Plataforma Y==
+
+A plataforma Y da ''Metamáquina 3D'' é composta por uma base de acrílico cortada a laser e por seu sistema de movimentação no eixo Y. É nessa plataforma que a peça é efetivamente impressa.
+
+=== Componentes ===
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Quantidade
+! scope="col" | Descrição
+! scope="col" class="unsortable" | Imagem
+|-
+| 3 || Suportes para rolamento linear LM8UU || [[File:MM-LM8UU-holder.png|200px]]
+|-
+| 2 || '''Belt clamps''' || [[File:MM-Belt-clamp.png|200px]]
+|-
+| 3 || Rolamentos lineares LM8UU || [[File:LM8UU_bearings.png|200px]]
+|-
+| 20 || Porcas M3 || [[File:M3-nuts.png|200px]]
+|-
+| 20 || Arroelas M3 || [[File:M3-washers.png|200px]]
+|-
+| 20 || Parafusos M3x16 || [[File:M3x16-bolts.png|200px]]
+|-
+| 2 || Eixos lisos M8 de '''406mm''' em aço inoxidável || [[File:M8-smooth-rods.png|200px]]
+|-
+| 1 || Chapa de acrílico para plataforma Y || [[Image:MM_metamaquina3d_plataformaY_chapa.png‎ |200px]]
+|}
+
+=== Instruções ===
+
+Nessa parte vamos montar o eixo Y da impressora.
+
+Pegue 3 rolamentos lineares LM8UU, 3 braçadeiras e 3 suportes para LM8UU. As braçadeiras são pequenas fitas de plástico com travas, em inglês se chamam ''zip-ties''. Usando as braçadeiras, prenda os rolamentos nos suportes e depois use uma barra lisa M8 pra verificar se os rolamentos estão deslizando bem. Tome cuidado ao inserir a barra nos rolamentos, pois um movimento desajeitado pode danificá-los, expulsando algumas microesferas (o que não compromente totalmente o funcionamento do rolamento).
+
+[[Image:Montando_rolamentos_lineares_y.png|300px|Preparação dos suportes para rolamentos lineares LM8UU.]]
+
+
+Pranda os 3 rolamentos na parte de baixo da placa de acrílico (a parte de cima da placa de acrílico contém o texto "METAMÁQUINA") usando parafusos M3x16 e porcas e arroelas M3. '''Não  atarrache as porcas totalmente'''.
+
+[[Image:mm3d_plataformaY_01.png|200px]]
+[[Image:mm3d_plataformaY_02.jpg|200px]]
+
+
+Do lado de ''baixo'' da placa de acrílico, coloque os '''belt clamps''' nas furações restantes com parafusos M3x20; do outro lado coloque os '''belt clamp nut holders''' e as porcas correspondentes, mas sem atarrachar totalmente. Prenda uma das pontas da correia em um dos '''belt clamps''', observando que os dentes não devem estar voltados para a plataforma. Aperte os parafusos progressivamente, de modo que a correia seja pressionada uniformemente pelo '''belt clamp'''. Tome cuidado também para não trincar a peça plástica por apertar demais.
+
+Insira as duas barras lisas pelos rolamentos, conforme as imagens abaixo, certifique-se que elas estão correndo bem e termine de atarrachar os parafusos dos suportes dos rolamentos.
+
+[[Image:mm3d_plataformaY_03.jpg|150px]]
+[[Image:mm3d_plataformaY_04.jpg|150px]]
+<!--
+[[Image:mm3d_plataformaY_05.jpg|150px]]
+-->
+[[Image:mm3d_plataformaY_06.jpg|150px]]
+
+== Instalação do motor Y ==
+
+
+
+
+=== Componentes ===
+
+* 1 Polia 
+* 1 motor de passo (com cabo de 90cm)
+* 3 parafusos M3x10
+* 1 correia T5 de 840mm
+
+
+
+
+=== Instruções ===
+
+
+Insira uma porca M3 no compartimento da engrenagem que vai no pino do motor.
+
+[[Image:mm3d_plataformaY_07.jpg|150px]]
+[[Image:mm3d_plataformaY_08.jpg|150px]]
+[[Image:mm3d_plataformaY_09.jpg|150px]]
+[[Image:mm3d_plataformaY_10.jpg|150px]]
+
+
+Prenda a engrenagem no pino do motor utilizando um parafuso M3x8 sem cabeça ('''grub screw''').
+
+[[Image:mm3d_plataformaY_12.jpg|200px]]
+
+
+Instale a chapa de sustentação montada anteriomente nas presilhas ('''bar clamps''') que estão ociosas das barras roscadas anteriores e posteriores. Observe que, ao contrário de algumas variantes da Prusa, as barras lisas devem ficar SOBRE as barras roscadas. Após posicioná-las, aperte as porcas de modo que as '''bar clamps''' segurem os eixos. Ao apertar as porcas, certifique-se novamente de que a distância face-a-face entre cada '''bar clamp''' e o pé mais próximo seja de 40mm. Isso é muito importante para que a plataforma Y deslize suavemente sobre os eixos.
+
+[[Image:mm3d_plataformaY_13.png|200px]]
+
+
+Afixe o motor de passo do lado esquerdo do '''Y motor mount''' usando parafusos M3x10. O conector do motor deve estar voltado para a parte interna da máquina. Você terá que soltar a porca que fixa a arroela de funileiro e o rolamento 608zz para ter acesso ao local de um dos parafusos. Após fixar o parafuso e todo o conjunto novamente, certifique-se de que a distância entre o pé direito e a arroela de funileiro é de 112mm.
+
+[[Image:Mm3d_plataforma_Y_17.jpg|200px]]
+
+
+Passe a correia pela polia que fica na frente da impressora e prenda no '''belt clamp''' instalado na chapa que ainda não foi utilizado. Para facilitar o processo, apoie a máquina sobre um dos lados do triângulo (que não seja o de baixo) e use um alicate para esticar a correia. Elimine a sobra de correia, caso seja excessiva, tomando o cuidado de deixar o suficiente para que se possa esticar a correia com a mão ou um alicate. Para que a sobra não fique solta, prenda-a com uma ''zip-tie''.
+
+[[Image:Mm3d_plataformaY_18.jpg|200px]]
+[[Image:mm3d_plataformaY_15.png|200px]]
+
+Certifique-se de que a correia está centralizada com o rolamento e passando pela polia do motor Y.
+
+[[Image:mm3d_plataformaY_16.jpg|200px]]
+
+==Próxima etapa==
+Você concluiu a montagem da plataforma Y da sua [[Metamáquina 3D]]. 
+
+[[Image:mm3d_plataformaY_19.jpg|thumb|400px|Como sua Metamáquina 3D deve estar ao final desta etapa]]
+
+'''Agora, o próximo passo é montar a plataforma do eixo Z.'''
+
+'''''[[Metamaquina 3D/Instruções de montagem/Eixo Z | Clique aqui para avançar para a próxima etapa]].'''''
+
+[[Category:Metamaquina 3D]]

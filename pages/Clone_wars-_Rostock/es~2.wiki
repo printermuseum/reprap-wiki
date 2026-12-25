@@ -1,0 +1,180 @@
+{{Development
+|name = Rostock
+|status = working
+|image = Rostock.jpg
+|description = Rostock es un prototipo de robot delta.
+|license = [[GPL]]
+|author = Johann
+|reprap = Helium Frog Delta Robot
+|categories = [[:Category:Delta |Delta]],[[Category:Delta|Rostock]] [[:Category:Tall|Tall]][[Category:Tall]]
+|cadModel = [https://github.com/jcrocholl/rostock GitHub]
+|url = [http://thingiverse.com/thing:17175 Thingiverse]
+}}
+
+== Introducción ==
+
+La Rostock es una impresora de tipo Delta construida en 2012 por [[User:Johann|Johann]] in Seattle, USA..
+
+Varias variaciones  de este diseño se han popularizado, tales como: [[Kossel]], [[Clone_wars:_Rostock_mini/es|Rostock Mini]], [[Rostock MAX]], [[Rostock-Montpellier]], [http://www.thingiverse.com/thing:34146 Rostock Prisma], [[Delta-Pi]], [[Cerberus]], [[cOssel]], [http://www.thingiverse.com/thing:210028 Cherry Pi] y ProStock.
+
+Un robot delta es un tipo de robot de brazos paralelos. La clave de diseño de este tipo de robot es que la geometría de sus brazos es un paralelogramo. Esto le permite mantener la orientación del efector. Por su velocidad y precisión, los robots delta son muy utilizados en aplicaciones de envasado en fábricas donde se requiere la manipulación de gran cantidad de pequeños productos y están teniendo un amplio desarrollo en las impresoras 3D RepRap.
+
+[[File:mini_rockstocks.gif|500px]]
+
+== Piezas imprimibles ==
+
+=== Estructura completa ===
+
+{| class="wikitable" 
+! Imagen !! Pieza (STL) !! Cantidad !! Tiempo impresión!! Comentarios
+|- align="center"
+| [[File:idler_end_rs.jpg|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Extruder/Jonaskuehling/stl/idler_end_rs.stl idler_end_rs]
+| 3
+| 52 min
+| Pieza de idler_end
+|- align="center"
+| [[File:carriage_rs.jpg|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Extruder/Jonaskuehling/stl/carriage_rs.stl carriage_rs]
+| 1
+| 1h 1min
+| Pieza de idler_end
+|- align="center"
+| [[File:platform_rs.jpg|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Extruder/Jonaskuehling/stl/platform_rs.stl platform_rs]
+| 3
+| 40 min
+| Pieza de la plataforma
+|- align="center"
+| [[File:jaws_rs.jpg|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Extruder/Jonaskuehling/stl/jaws.stl jaws_rs]
+| 12
+| 5 min
+| Pieza de jaws
+Solo necesario si no se utiliza las varillas
+|- align="center"
+| [[File:joint_rs.jpg|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Extruder/Jonaskuehling/stl/jaws.stl joint_rs]
+| 12
+| 3 min
+| Junta
+|- align="center"
+| [[File:rod_rs.jpg|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Extruder/Jonaskuehling/stl/jaws.stl rod_rs]
+| 6
+| 30 min
+| Varillas
+|- align="center"
+| [[File:penholder_rs.jpg|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Extruder/Jonaskuehling/stl/penholder_rs.stl penholder_rs]
+| 1
+| 31 min
+| Pieza de penholder
+|- align="center"
+| [[File:motor_end_rs.jpg|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Extruder/Jonaskuehling/stl/jaws.stl motor_end_rs]
+| 3
+| 1h 34 min
+| Pieza de motor_end
+|- align="center"
+| [[File:endstop_rs.jpg|100px]]
+| [http://asrob.uc3m.es/svn/ASROBrepo/3DP/Clon-wars/Extruder/Jonaskuehling/stl/jaws.stl endstop_rs]
+| 3
+| 14 min
+| Pieza del endstop. No son necesarias si solo se utilizan los 3 endstop superiores.
+|- align="center"
+|}
+
+=== Extrusor===
+
+
+{| class="wikitable" 
+! Imagen !! Pieza (STL) !! Cantidad !! Tiempo impresión!! Comentarios
+|- align="center"
+| [[Clone wars:100px|100px]]
+| []
+| xx
+| xx
+| xxx
+|}
+
+=== Fotos ===
+
+[[File:rockstock.jpg|100px]]
+
+== Actualizaciones ==
+
+== Vitaminas ==
+
+{| class="wikitable" 
+|- align="center"
+! Imagen !!Pieza !! Cantidad !! Precio unidad !! Precio total !! Tiendas !! Comentarios
+|}
+
+=== Varillas roscadas ===
+[En construcción] Solo hacen faltan 3 varillas de 8mm. para sujetar las poleas superiores. El tamaño puede ser de 40 o 50 mm. (suficiente para dos tuercas, la polea que es un rodamiento 608 y algunas arandelas) También se pueden usar pernos de 8 mm. Si vas a usar un extrusor airtripper o un jonas es necesario tambien otro trozo de varillas de 20 mm.
+
+=== Varillas Lisas ===
+[En construcción] 6 barras lisas de 760 mm.
+
+=== Endstops ===
+[En construcción] 3 Endstops normales son suficientes, se colocan en la parte superior (idler) que lleva dos huecos para los tornillos. Es probable que necesitéis tornillos de metrica 2.5 o incluso 2 para entrar en los endstop. Si solo colocas los endstop en l parte superior no es necesario imprimir la pieza para los endstop (endstop).
+
+=== Bases ===
+Dos bases en contrachapado, mdf, metacrilato o el material que queramos
+
+Aqui teneis la plantilla para las bases gracias a Goyo Estevez:
+
+*En formato [[Media:BASES_ROSTOCK.dwg| .DWG]]
+*En formato [https://docs.google.com/file/d/0BzrBtU6WO-4EUkE3bjc4TVZ3MzA/edit?usp=sharing| .DXF]
+*En formato [[Media:BASES_ROSTOCK_Model.pdf| .PDF]]
+
+Estos son los comentarios de Goyo sobre las bases:
+
+'''"Es un solo plano que sirve para la base y la tapa. Lo que recomiendo es hacer base y tapa iguales. Los taladros para tornillos M4 son para las piezas impresas, y los de tornillos M3 para base caliente MK2. Haciendo la tapa igual que la base tenemos posibilidad de colocar rigidizadores adicionales (hay gente que pone arriba otro juego de 3 piezas similares a los soportes de los motores para rigidizar el conjunto). Los taladros M3 en la tapa también nos sirven para organizar los cables de los endstops con bridas, p.e."'''
+
+=== Correas y Poleas ===
+[En construcción] 5 metros de correa abierta son suficiente. La correa tipo GT2 da el mejor resultado aunque con correa T2.5 funciona igualmente. 3 poleas GT2 de 40 dientes o T2.5 de 32 dientes.
+
+== Instrucciones ==
+Todavía No hay instrucciones oficiales, pero entre todos lo iremos sacando.
+Estas son las instrucciones originales del creador Johann: http://reprap.org/wiki/Rostock
+El nuevo Marlin modificado para Rostock este este: https://github.com/ErikZalm/Marlin
+Las impresora tipo delta tienen el origen de coordenadas (x=0, y=0) en el centro de la cama caliente, por esto pueden aparecer problemas extraños como que solo se imprima un cuarto de la pieza. Para solucionarlo hay que modificar en la pestaña configuration.h los campos
+
+#define X_MAX_POS 205
+#define X_MIN_POS 0
+#define Y_MAX_POS 205
+#define Y_MIN_POS 0
+#define Z_MAX_POS 200
+#define Z_MIN_POS 0
+
+Hay que poner en los ejes X e Y como valores máximos y mínimos la mitad del tamaño de la cama caliente (normalmente estas camas suelen medir 200 mm), es decir para el valor máximo pondremos 100 y para el mínimo -100 de forma que quede asi:
+
+#define X_MAX_POS 100
+#define X_MIN_POS -100
+#define Y_MAX_POS 100
+#define Y_MIN_POS -100
+#define Z_MAX_POS 200
+#define Z_MIN_POS 0
+
+== Enlaces ==
+
+* [http://youtube.com/user/jcrocholl/videos?query=rostock Videos en YouTube]
+* [http://flickr.com/photos/jcrocholl/tags/rostock Imágenes en Flickr]
+* [http://i1236.photobucket.com/albums/ff455/gregfrost1/mini-rostock.gif Animación del funcionamiento de la impresora] 
+* [http://reprap.org/wiki/Rostock RepRap Rostock]
+* [http://airtripper.com/367/3d-printer-surgery-4-extruder-upgrade-part-3/ Airtripper's Bowden Extruder] 
+* [http://www.thingiverse.com/thing:17175 RepRap Rostock thingiverse]
+* [http://www.thingiverse.com/thing:22426 Airtripper's Bowden Extruder thingiverse]
+* [http://worldwide.espacenet.com/publicationDetails/originalDocument?CC=US&NR=4976582A&KC=A&FT=D&ND=3&date=19901211&DB=EPODOC&locale=en_EP US4976582]
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+
+[[Category:Clone wars/es]]

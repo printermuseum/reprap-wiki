@@ -1,0 +1,67 @@
+{{Development
+<!--Header-->
+|name = Alubot
+|status = working
+<!--Image-->
+|image = Alubot.png
+<!--General-->
+|description = Alubot is one of the easiest to build Reprap 3D printer, and uses Aluminum t-slot as frame.
+|license = GPL
+|author = Robin Arvidsson
+|reprap = none
+|categories = [[:Category:Cartesian-XZ-head|XZ-head]] [[Category:Cartesian-XZ-head]]
+|cadModel = none
+|url = none
+}}
+<H1 align="center">ALUBOT</H1>
+[[File:Alubot.png|600px|thumb|center|Screenshot of solidworks assembly of the Alubot]]
+
+== Info ==
+Alubot aims at beeing one of the easiest 3D printers to build at a low cost, and uses the concept of Reprap to do so. Alubot consist of 7 equally long t-slot aluminium extrusions, 10 90degrees brackets, 4 smoothrods, 2 threaded rods, 5 motors and more. 
+Alubot is easy to scale, by adjusting the length of the aluminium extrusions, smooth rods and the threaded rods. but i would still advice to build the printer for a printarea of 20x20cm for a first time builder.
+
+
+<H1> Parts </H1>
+Updates shortly
+
+== RP Parts ==
+The following is a list of what needs to be printed:
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | STL file
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Picture
+|-
+| X-AXIS ||  ||  || 
+|-
+| 1  || X-Endstop_Motor.stl || || [[File:x-endstop_motor.png|50px]]
+|-
+| 1  || X-Endstop_bearing.stl || || [[File:x-endstop_bearing.png|50px]]
+|-
+| 1 || jonaskuehling_xcarriage_lm8uu.stl || you can choose which ever X-carriage as you like, but i'll include this since it's a robust and good carriage|| [[File:jonaskuehling_xcarriage_lm8uu.png | 50px]]
+|-
+|  Y-AXIS || || || 
+|-
+| 1  || Y-BearingHolder.stl ||  || [[File:y-bearing_holder.png|50px]]
+|-
+| 1  || Y-Motor_holder.stl ||  ||[[File:y-motor_holder.png|50px]]
+|-
+| 4  || Y-LM8UU_Holder.stl ||  || [[File:y-lm8uu_holder.png|50px]]
+|-
+| 4  || Y-8mm-Smootrod_Holder.stl || || [[File:y-8mm_smoothrod_holder.png|50px]]
+|-
+| Z-AXIS ||  || || 
+|-
+| 2  || Z-motor_holder.stl || || [[File:z-endstop_motor.png|50px]]
+|-
+| OTHER ||  ||  ||
+|-
+| 10 || Bracket_90degree || These can also be bought in metal || [[File:90degree_bracket.png|50px]]
+|-
+|}
+
+== Vitamins ==
+Updates shortly
+
+== Electronics ==
+Updates shortly

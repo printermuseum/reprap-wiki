@@ -1,0 +1,377 @@
+Česká verze pro tiskárnu Rebel II.
+
+
+= Seznam součástek =
+== Součástky ==
+
+{| class="wikitable" width="100%" 
+!colspan="2"| Název
+! Počet
+! Komentář
+! Obrázek
+|-
+|colspan="2"|Linearni loziska LM8UU
+|10
+|
+|
+|-
+|rowspan="3"|hlazená ocelová tyč průměr 8mm H8 
+| 365mm 
+| 2 
+|rowspan="3"|
+|rowspan="3"|
+|- 
+| 315mm 
+| 2 
+|- 
+| 305mm 
+| 2 
+|-
+|colspan="2"|nerezová závitová tyč s metrickým závitem M6
+* 290mm
+|2
+|
+|
+|-
+|colspan="2"|řemenice T2,5 16z
+|2
+|
+|
+|-
+|colspan="2"|řemen T2,5-6mm
+|1
+|
+|
+|-
+|rowspan="3"|Kombi stojka ZH 0874 
+|320mm
+|2
+|rowspan="3"|Typové označení ZH 0874
+|rowspan="3"|
+|-
+|330mm
+|2
+|-
+|340mm
+|2
+|-
+|colspan="2"|Uhelniky pro svazani kolmych stojek, cca 100x100x2mm
+|4
+|
+|
+|-
+|colspan="2"|Laminat/preklizka/Al sendvic..... 220x220x4(3)
+|1
+|
+|
+|-
+|colspan="2"|Sklo, obycejne se zaprousenymi hranami 200x200x3
+|1
+|
+|
+|-
+|rowspan="2"|Konektor napájení XLR
+|samec
+|1
+|rowspan="2"|
+|rowspan="2"|
+|-
+|samice
+|1
+|-
+|colspan="2"|Mikrospínače (koncáky)
+|3
+|
+|
+|-
+|colspan="2"|Loziska 623 2Z
+|5
+|
+|
+|-
+|colspan="2"|RepRap elektronika
+|1
+|
+|
+|-
+|colspan="2"|HotBed MK2
+|1
+|
+|
+|-
+|colspan="2"|Terminstor na HotBed 100K NTC
+|1
+|
+|
+|-
+|colspan="2"|krokové motory Nema 17
+|5
+|
+|
+|-
+|colspan="2"|Zdroj 12V/20A
+|1
+|
+|
+|-
+|colspan="2"|HotEnd s termistorem 100K NTC
+|1
+|
+|
+|-
+|colspan="2"|Zubatice extruderu 
+|1
+|
+|
+|-
+|colspan="2"|Pruziny extruderu 
+|2
+|25x10mm a 30x6,2mm - pri pouziti 1,75mm filamentu staci ta vetsi
+|
+|-
+|colspan="2"|Spojky pro Z osu 
+|2
+|nebo palivova ci PVC silnostenna hadicka s vnitrnim prumerem 5mm
+|
+|-
+|colspan="2"|Šnůra ke zdroji
+|1
+|
+|
+|-
+|colspan="2"|Omotávací spirála 4 (1,5m)
+|1
+|
+|
+|-
+|colspan="2"|Dráty
+|
+|cca 6m 1.5mm a 4m 2,5mm lanko s izolací + ploché vodiče k motorům a termistorům dle zvolené elektroniky
+|
+|-
+|colspan="2"|Šrouby
+|cca 250ks
+|
+|
+|}
+
+== Spojovací materiál ==
+
+=== M6 ===
+
+{| class="wikitable"  
+! Název
+! Počet
+! Komentář
+! Obrázek
+|-
+|M6x8
+|16
+|nízký imbus
+|[[Image:button-head-hex-screw-M6x8.jpg| 50px]]
+|-
+|M6x10
+|2
+|nízký imbus
+|[[Image:button-head-hex-screw-M6x10.jpg| 50px]]
+|-
+|M6x12
+|19
+|nízký imbus
+|[[Image:button-head-hex-screw-M6x12.jpg| 50px]]
+|-
+|M6x14
+|28
+|nízký imbus
+|[[Image:button-head-hex-screw-M6x14.jpg| 50px]]
+|-
+|M6x16
+|2
+|nízký imbus
+|[[Image:button-head-hex-screw-M6x16.jpg| 50px]]
+|-
+|M6 matka s límcem
+|57
+|
+|[[Image:nut-flange-M6.jpg| 50px]]
+|-
+|M6 matka obyč (ideální mosazná)
+|2
+|
+|[[Image:nut-M6.jpg| 50px]]
+|-
+|M6 podložka
+|20
+|cca 15mm
+|[[Image:washer-plain-M6.jpg| 50px]]
+|}
+
+=== M5 ===
+
+{| class="wikitable"  
+! Název
+! Počet
+! Komentář
+! Obrázek
+|-
+|M5x12
+|2
+|imbus
+|[[Image:button-head-hex-screw-M5x12.jpg| 50px]]
+|-
+|M5x25
+|2
+|imbus
+|[[Image:button-head-hex-screw-M5x25.jpg| 50px]]
+|-
+|M5 matka s límcem
+|4
+|
+|[[Image:nut-flange-M5.jpg| 50px]]
+|}
+
+
+=== M3 ===
+
+{| class="wikitable"  
+! Název
+! Počet
+! Komentář
+! Obrázek
+|-
+|M3x4(3)
+|3
+|červ
+|[[Image:grub-screw-with-a-hex-socket-head-M3x4.jpg| 50px]]
+|-
+|M3x6
+|8
+|imbus
+|[[Image:hex-socket-cap-screw-M3x6.jpg| 50px]]
+|-
+|M3x8
+|4
+|imbus
+|[[Image:hex-socket-cap-screw-M3x8.jpg| 50px]]
+|-
+|M3x10
+|22
+|imbus
+|[[Image:hex-socket-cap-screw-M3x10.jpg| 50px]]
+|-
+|M3x14
+|15
+|imbus
+|[[Image:hex-socket-cap-screw-M3x14.jpg| 50px]]
+|-
+|M3x16
+|10
+|imbus
+|[[Image:hex-socket-cap-screw-M3x16.jpg| 50px]]
+|-
+|M3x20
+|3
+|imbus
+|[[Image:hex-socket-cap-screw-M3x20.jpg| 50px]]
+|-
+|M3x25
+|5
+|imbus
+|[[Image:hex-socket-cap-screw-M3x25.jpg| 50px]]
+|-
+|M3 podložka
+|18
+|
+|[[Image:washer-plain-M3.jpg| 50px]]
+|-
+|M3 matka
+|12
+|
+|[[Image:nut-M3.jpg| 50px]]
+|}
+
+= Použití =
+<!--
+
+Pojezd_extruderu_V2_1ks.PDF	M3x20	imbus	3
+	M3x25	imbus	3
+	M3x14	imbus	1
+	M3x4(3)	červ	1
+Vazba_rohu_10ks.PDF	M6x14	nízký imbus	20
+	M6 matka s límcem		20
+	M6 podložka	cca 15mm	20
+Drzak_tyce_Z_levy/pravy.PDF	M6x12	nízký imbus	4
+	M6 matka s límcem		4
+	M3x10	imbus	2
+Uchyceni_motoru_Z_levy/pravy_1ks.PDF	M6x12	nízký imbus	2
+	M3x10	imbus	6
+Drzak_motoru_Y_1ks.PDF	M6x12	nízký imbus	2
+	M6 matka s límcem		2
+	M3x14	imbus	4
+	M3 podložka		4
+Spojky Z motor/tyč	M3x6	imbus	2
+	M3x4(3)	červ	2
+Drzak_remene_Y_zaklad/2.PDF	M3x10	imbus	2
+	M3x14	imbus	4
+	M3 podložka		4
+UchyceniTyce8mm_4ks.PDF	M6x14	nízký imbus	8
+	M6 matka s límcem		8
+Drzak_remenice_Y_1ks.PDF	M6x12	nízký imbus	1
+	M6 matka s límcem		1
+	M3x25	imbus	1
+	M3 matka		1
+Drzak_LM8UU_v3_3ks.PDF	M3x16	imbus	6
+	M3 podložka		6
+	M3 matka		6
+Distanc_stolku_4ks.PDF	M3x8	imbus	4
+	M3x16	imbus	4
+	M3 matka		4
+Pojezd_Z_levy_1ks.PDF	M3x10	imbus	4
+	M3x14	imbus	2
+	M3 podložka		4
+	M6 matka obyč		1
+Pojezd_Z_pravy_1ks.PDF	M3x10	imbus	2
+	M3x25	imbus	1
+	M3 matka		1
+	M6 matka obyč		1
+Spojovací úhelníky	M6x8	nízký imbus	16
+	M6 matka s límcem		16
+Koncák X,Y,Z	M3x10	imbus	2
+Drzak_koncaku_Z_1ks.PDF	M5x12		1
+	M5 matka s límcem		1
+Drzak_koncaku_Y_1ks.PDF	M5x12		1
+	M5 matka s límcem		1
+Držák Minitronics	M3x14	imbus	4
+	M3x6	imbus	4
+	M6x10	nízký imbus	2
+	M6 matka s límcem		2
+Drzak_XLR.PDF	M3x6	imbus	2
+	M5x25		2
+	M5 matka s límcem		2
+Drzak_spulky_Filamentu_*.PDF	M6x16	nízký imbus	2
+	M6 matka s límcem		2
+
+-->
+
+= Stavba =
+== Sestavení rámu ==
+
+Materiál potřebný k sestavení hlavního rámu viz. seznam materiálu. 
+Otvory v úhelnících a vazbách rohů jsou nutné provrtat na průměr 6mm
+
+
+Matky M6 s límcem jsou potřeba ve většině případů zbrousit o cca 0,2mm, aby šli lehce
+vločit do drážek hliníkových profilů. Nasuňte potřebný počet matic do drážek před
+montáží vazeb rohů.
+
+
+Kolmé stojky upevněte k rámu ve vzdálenosti 10cm od zadní hrany rámu
+
+
+Nasuňte držáky motorů Z se šrouby a maticemi do kolmých stojek a připevněte je.
+Držáky pojezdových tyčí zatím nechte volně přichycené, vymezí se při montáži stolku.
+
+
+Připravte si vrchí díl rámu a připevněte jej zadními vazbami rohu a levým držákem
+vodící tyče Z. Pravá držák nechte zatím lehce připevněn, jeho přesné umístění se
+provede až při montáži pojezdové rampy X

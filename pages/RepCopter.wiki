@@ -1,0 +1,98 @@
+{{Development:Stub}}
+
+{{Development
+|name = RepCopter
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Example_User
+|reprap = ?
+|categories = [[:Category:Examples|Examples]]
+}}
+
+
+[[Image:repcopter.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+Please edit this and click the red links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+----
+
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| REPCOPTER SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:repcopter_solid_model.xml.zip|.xml.zip]], [[media:repcopter_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| REPCOPTER CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:repcopter_many_parts.zip|.xml.zip]], [[media:repcopter_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| REPCOPTER EVEN MORE FILES
+| These are are even more files.
+| [[media:repcopter_even_more_files.zip|.xml.zip]], [[media:repcopter_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ Please edit this and click the red links to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+[[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+
+=Description=
+This project is about designing up a printable quad-copter. The idea has been proposed in the [http://dev.forums.reprap.org/read.php?88,34045 RepRap "Let´s design sth." forum] and is currently picking up speed.
+
+
+=== rotor system ===
+
+Each of the 4 rotor systems on a small quadcopter typically uses the simplest possible rotor system -- a single moving part, with all the blades of the rotor cast out of one solid piece of material, without any hinges or swashplate, and rigidly attached to the main rotor.
+
+Tony at Bits From Bytes has flown a small helicopter with a more complicated semirigid rotor hub.
+Tony printed (in ABS on a a RapMan printer) many of the parts attaching and hinging the individual rotor blades to the main shaft.[http://rapmanv3.blogspot.com/2011/02/rc-helicopter.html]
+
+The rotor system -- the parts holding the rotor to the main shaft -- undergo the most stress of any part of a helicopter.
+Since extruded ABS has been demonstrated to be strong enough for the parts on one rotor hub of a small model helicopter, we expect it to be more than strong enough for the remaining less-stressed parts of a small model helicopter.
+
+=Motivation=
+A while back I came across some people building quad-copters. I wanted to build one, but decided that other projects needed to come first. Specifically my cnc mill and RepRap. But since my Mendel is getting close to being complete. Is there any interest in a group of people designing up a printable quad-copter?
+
+Josh, quoted by --[[User:Sebastien Bailard|Sebastien Bailard]] 08:31, 24 February 2010 (UTC)
+
+
+=Design Notes=
+My first stab at the design would be very simple and drawing on the STARMAC project. It is basically a frame made from composite tubes which you can purchase, and connected with printed parts. Similar to the way K'NEX work. A quick look on McMaster turned up this carbon fiber tube.
+
+A few of those and some connection pieces and you have a quad-copter frame. Actually you could use the same connectors to build just about anything.
+
+I'm interested in other peoples thoughts, so don't be shy. 
+
+
+=Via Forum=
+http://dev.forums.reprap.org/read.php?88,34045
+
+= Further reading =
+
+* The [http://opencircuits.com/multi-rotor Open Circuits wiki: "multi-rotor"] article has some general multi-rotor helicopter design information, and links to a bunch of specific quad-copter designs.
+* http://quadheli.com/
+* Does it make any sense to use identical Arduino boards for both the helicopter controller ([http://www.diydrones.com/profiles/blogs/announcing-arducopter-the ArduCopter]) and the RepRap controller (the standard [[Motherboard 1.2]] or an [[alternative electronics]]), so that if either one of them breaks, you can temporarily borrow the board from the other one until you get a replacement?
+* [[RUG/Pennsylvania/State College/Printed Quadcopter]]
+
+=Wiki Scaffolding=
+*Click [[Example]]
+*Click [[Example Gallery]]
+*Click [[Example Text with Photographs]]
+*Click [[Flickr Example]]
+*Click [[Video Example]]

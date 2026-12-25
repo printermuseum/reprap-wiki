@@ -1,0 +1,703 @@
+<big><u> LINGUA / LANGUAGE </u></big>
+
+{{Prusa i3d Language}}
+
+{{Prusa i3d sumario_PT}}
+{{Note|Esta página está em desenvolvimento... Porque o nome mk2b poderia confundir com a MK2 alterei para o nome para [[Prusa i3d]]}}
+
+===Eixo Y===
+
+====Preparação das hastes roscadas M10====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Varillas roscada.png|100px|]]|| Haste roscada M10 380mm|| 2
+|-align="center"
+| [[File:Tuerca M10.png|100px|]] || M10 Porca - DIN 934 || 4
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || M10 Anilha - DIN-125 || 4 (opcional)
+|-align="center"
+| [[File:http://reprap.org/wiki/File:Arandela_Ala_Ancha.png|100px|]] || Anilha M10 (diâmetro exterior 30 mm)  DIN-9021 Preta || 4
+|-align="center"
+| [[File:Tuerca serrado.png|100px|]] || Porca M10  DIN 6923 Classe 8 Preta com freio|| 4
+|-
+
+|}
+
+::'''Montagem:'''
+
+
+::<gallery>
+File:Eje Y-Paso 1 A.png|Passo A
+File:Eje Y-Paso 1 B.png|Passo B
+</gallery>
+
+====Preparação das hastes lisas====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]]|| Haste lisa cromada Ø 8mm x 350mm|| 2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] ou [[File:DrylinRJ4JP-01-08.JPG|100px|]] || Rolamento linear de esferas LM8UU ou RJ4JP-01-08 || 3
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 2 A.png|Passo A
+File:Eje Y-Paso 2 B.png|Passo B
+</gallery>
+
+
+====União das hastes lisas com as hastes roscadas====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Y esquina.png|100px|]]|| Eixo Y canto || 4
+|-align="center"
+| [[File:Eje Y-Paso 1 B.png|100px|]] || Conjunto do penúltimo passo || 1
+|-align="center"
+| [[File:Eje Y-Paso 2 B.png|100px|]] || Conjunto do último passo || 1
+|-
+
+|}
+
+::'''Montagem:'''
+
+
+::<gallery>
+File:Eje Y-Paso 3 A.png|Passo A
+File:Eje Y-Paso 3 B.png|Passo B
+</gallery>
+
+====Fixar com porcas====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Tuerca M10.png|100px|]]|| M10 Porca - DIN 934 || 4
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || M10 Anilha - DIN-125 || 4 (opcional)
+|-
+
+|}
+
+::'''Montagem:'''
+
+
+::<gallery>
+File:Eje Y-Paso 4 A.png|Passo A
+File:Eje Y-Paso 4 B.png|Passo B
+File:Eje Y-Paso 4 C.png|Passo C
+</gallery>
+
+
+====Fixar com abraçadeiras====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Bridas negras 100x2,5mm x4.png|100px|]]|| Abraçadeira 100x2.5mm|| 4
+|-
+
+|}
+
+::'''Montagem:'''
+
+
+::<gallery>
+File:Eje Y-Paso 5A.PNG|Passo A
+File:Eje Y-Paso 5 B.png|Passo B
+File:Eje Y-Paso 5 C.png|Passo C
+</gallery>
+
+
+====Preparação do tensor do Eixo Y====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:DSC00082.JPG|200px|]] || Polia para alinhamento da correia Gt2 dia interno 5mm 20 dentes || 1
+|-align="center"
+| [[File:SAM 1240.JPG|100px|]] || Parte impressa [https://github.com/reprappt/mk2b/blob/master/STLbase/x-axis-idler-end-husilloTR8_v2.stl x-axis-idler-end-husilloTR8_v2.stl]   || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| M5x20 Parafuso - DIN-912 || 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| M3x25 Parafuso - DIN-912 || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 Porca - DIN 934 || 1
+|-align="center"
+| [[File:PorcaM3.jpg|200px|]] || Porca M5 || 1
+|-
+
+|}
+
+::'''Montagem:'''
+
+'''Nota: O parafuso de 25mm de comprimento é usado no eixo da polia e o de 20mm para esticar.'''
+
+::<gallery>
+File:P 20170311 174706.jpg|Passo A: Insira a parafuso e a porca M3
+File:P 20170311 174659.jpg|Passo B: Insira a polia o parafuso M5 a atravessar e a porca M5. 
+</gallery>
+
+'''Nota:''' A última imagem não mostra a cabeça do parafuso mas o ideal é ser um parafuso sextavado interior.
+
+
+====Preparação do motor do Eixo Y====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]]|| Motor Nema 17|| 1
+|-align="center"
+| [[File:Eje Y motor.png|100px|]]|| Eixo Y motor|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3x10 Parafuso - DIN-912 || 3
+|-
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 7 A.png|Passo A
+File:Eje Y-Paso 7 B.png|Passo B
+</gallery>
+
+====Preparação das hastes roscadas M8 – Parte 1====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Varillas roscada.png|100px|]]|| Haste roscada Preta M8 x 205mm|| 4
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| M8 Anilha - DIN-125 || 6 (opcional)
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| M8 Porca - DIN 934 || 6
+|-align="center"
+| [[File:Eje Y-Paso 6 B.png|100px|]]|| Conjunto do passo anterior|| 1
+|-align="center"
+| [[File:Eje Y-Paso 7 B.png|100px|]]|| Conjunto do passo anterior|| 1
+|-
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 8 A.png|Passo A
+File:Eje Y-Paso 8 B.png|Passo B
+</gallery>
+
+
+====Preparação das hastes roscadas M8 – Parte 2====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| M8 Anilha - DIN-125 || 8 (opcional)
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| M8 Porca - DIN 934 || 8
+|-align="center"
+| [[File:Eje Y-Paso 8 B.png|100px|]]|| Conjunto do passo anterior|| 1
+|-
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 9 A.png|Passo A
+File:Eje Y-Paso 9 B.png|Passo B
+</gallery>
+
+====União das hastes====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Y-Paso 4 B.png|100px|]]|| Conjunto do passo anterior|| 1
+|-align="center"
+| [[File:Eje Y-Paso 9 A.png|100px|]]|| Conjunto do passo anterior|| 1
+|-
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 10 A.png|Passo A
+File:Eje Y-Paso 10 B.png|Passo B
+</gallery>
+
+====Fixar com porcas a estrutura====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| M8 Porca - DIN 934 || 8
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| M8 Anilha - DIN-125 || 8 (opcional)
+|-align="center"
+| [[File:Eje Y-Paso 10 B.png|100px|]]|| Conjunto do passo anterior|| 1
+|-
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 11 A.png|Passo A
+File:Eje Y-Paso 11 B.png|Passo B
+File:Eje Y-Paso 11 C.png|Passo B
+</gallery>
+
+
+====Preparação da base de alumínio====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Base de aluminio.png|100px|]]|| Base de alumínio|| 1
+|-align="center"
+| [[File:Eje Y sujeta correa.png|100px|]]|| Eixo Y fixador correia|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3x10 Parafuso - DIN-912 (estrutura com furos roscados de 6mm espessura) || 2
+|-
+|}
+
+Nota: As dimensões dos parafusos estão pensados para uma estrutura de 6mm espessura, em que os 2 M3x10mm vão enroscar na estrutura. Se a estrutura não tiver furos roscados é necessário adicionar 2 porcas e a diferença no comprimento.
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 12 A.PNG|Passo A
+File:Eje Y-Paso 12 B.PNG|Passo B
+</gallery>
+
+====Fixar a base de alumínio com abraçadeiras====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Y-Paso 11 B.png|100px|]]|| Conjunto do passo anterior|| 1
+|-align="center"
+| [[File:Eje Y-Paso 12 B.PNG|100px|]]|| Conjunto do passo anterior|| 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Abraçadeira preta 100x2.5mm|| 3
+|-
+
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 13 A.png|Passo A
+File:Eje Y-Paso 13 B.png|Passo B
+File:Eje Y-Paso 13C.PNG|Passo C
+File:Eje Y-Paso 13 D.PNG|Passo D
+</gallery>
+::<gallery>
+File:Eje Y-Paso 13 E.png|Passo E
+File:Eje Y-Paso 13 F.png|Passo F
+File:Eje Y-Paso 13 G.png|Passo G
+File:Eje Y-Paso 13 H.png|Passo H
+</gallery>
+
+
+====Preparar o sensor de fim de curso da base====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:SAM 1245.JPG|100px|]]|| Eixo Y fim de curso base|| 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| M3x25 Parafuso - DIN-912 || 1 (opcional)
+|-align="center"
+| [[File:PorcaM3.jpg|100px|]]|| Porca M3 || 1 (opcional)
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 14 A.png|Passo A
+File:Eje Y-Paso 14 B.png|Passo B Opcional Se pretender aproveitar o máximo da área de impressão não insira este parafuso.
+</gallery>
+
+'''Nota:''' Inserir este parafuso pode reduzir a área de impressão. Utilize apenas este parafuso se a mesa não tocar no fim de curso.
+
+====Acoplar o sensor de fim de curso à base====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Y-Paso 13 H.png|100px|]]|| Conjunto do penúltimo passo|| 1
+|-align="center"
+| [[File:SAM 1245.JPG|100px|]]|| Conjunto do último passo|| 1
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 15 A.png|Passo A
+File:Eje Y-Paso 15 B.png|Passo B
+File:Eje Y-Paso 15 C.png|Passo C
+File:Paso 15 Eje Y C.PNG|Passo D
+</gallery>
+
+====Colocar a correia do Eixo Y====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]]|| Correia GT2 6mmx1m|| 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]]|| Polia GT2 (20 dentes)|| 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Abraçadeira preta 100x2.5mm|| 4
+|-
+|}
+
+::'''Montagem:'''
+
+::'''Nota: Dar a volta ao conjunto'''
+::'''Nota: Apertar polia com a chave Allen 2mm'''
+
+::<gallery>
+File:Eje Y-Paso 16 A.png|Passo A
+File:Eje Y-Paso 16 B.png|Passo B
+File:Eje Y-Paso 16 C.png|Passo C
+File:Eje Y-Paso 16 D.png|Passo D
+</gallery>
+::'''Nota: Desapertar o parafuso para afrouxar o tensor'''
+::<gallery>
+File:Eje Y-Paso 16E.PNG|Passo E
+File:Eje Y-Paso 16 F.png|Passo F
+File:Eje Y-Paso 16 G.png|Passo G
+File:Eje Y-Paso 16 H.png|Passo H
+</gallery>
+::<gallery>
+File:Eje Y-Paso 16 I.png|Passo I
+File:Eje Y-Paso 16 J.png|Passo J
+File:Eje Y-Paso 16 K.png|Passo K
+File:Eje Y-Paso 16 L.png|Passo L
+</gallery>
+::'''Nota: Alinhar correia'''
+::<gallery>
+File:Eje Y-Paso 16 M.png|Passo M
+File:Eje Y-Paso 16 N.png|Passo N
+File:Eje Y-Paso 16 NN.png|Passo Ñ
+File:Eje Y-Paso 16 O.png|Passo O
+</gallery>
+::'''Nota: Esticar correia apertando o parafuso do tensor'''
+
+====Apertar todas as porcas====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]]|| Chave de bocas impressa 10 (M6) - 13 (M8) - 17 (M10) || 1
+|-
+|}
+
+::'''Montagem:'''
+
+::'''Nota: Faz falta limar um pouco as rebarbas para que entre sem dificuldade.'''
+
+::<gallery>
+File:Eje Y-Paso 17 A.png|Passo A
+</gallery>
+
+====Preparar mesa aquecida====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:P 20170322 113937.jpg|100px|]]|| Mesa MK2b ou MK3 || 1
+|-align="center"
+| [[File:Vidro 4mm 220x220mm.jpg|100px|]]|| Vidro de 220mm ou 215mm sem cantos || 1
+|-align="center"
+| [[File:P 20170322 114736.jpg|100px|]]|| fita poliamida (kapton) || 1
+|-align="center"
+| [[File:P 20170322 120147.jpg|100px|]]|| cabo de 2.0mm ou 2.4mm (na pior das hipóteses pode usar de 1.5mm não menos) || 50cm aprox
+|-align="center
+| [[File:Termistor 100k.jpg|100px|]]|| Termistor 100K NTC || 1 termistor com cabo de 50cm aprox
+|-align="center
+| [[File:Mola 4.jpg|100px|]]|| Molas de orelha || 4
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:P 20170322 114652.jpg|Passo A: prenda o vidro com as molas de orelha ao lado onde vai imprimir da mesa mk2b ou MK3.
+File:P 20170322 115446.jpg|Passo B: do outro lado e usando a fita kapton para colar, insira o termistor no furo do centro da mesa de forma a tocar o vidro.
+File:P 20170322 123334.jpg|Passo C: Solda de acordo com a imagem 
+File:P 20170322 1234450.jpg|Passo D: preencher o resto com a fita
+</gallery>
+
+====Colocar mesa aquecida====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:P 20170322 123516.jpg|100px|]]|| Passo anterior || 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| M3x25 Parafuso - DIN-912 (estrutura com furos roscados de 6mm espessura) || 4
+|-align="center"
+| [[File:Muele base.png|100px|]]|| Molas || 4
+|-
+|}
+'''Nota:''' As dimensões dos parafusos estão pensados para uma estrutura de 6mm espessura, em que os 4 M3x10mm vão enroscar na estrutura. Se a estrutura não tiver furos roscados é necessário adicionar 4 porcas e a diferença no comprimento.
+
+::'''Montagem:'''
+
+::'''Nota: os cabos têm de ficar voltados para o lado do motor Nema 17.'''
+
+::<gallery>
+File:Eje Y-Paso 18 A.png|Passo A
+File:Eje Y-Paso 18 C.png|Passo B
+File:P 20170322 164226.jpg|Passo C: Esta imagem serve para ajudar a identificar a orientação da mesa.
+</gallery>
+
+====Preparar o sensor de fim de curso do Eixo Y no quadro====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Y final de carrera marco.png|100px|]]|| Eixo Y fim de curso quadro || 1
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]]|| Fim de curso || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3x10 Parafuso - DIN-912 || 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 Porca - DIN 934 || 2
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 19 A.png|Passo A
+File:Eje Y-Paso 19 B.png|Passo B
+</gallery>
+
+
+====Acoplar o sensor de fim de curso do Eixo Y no quadro====
+
+::'''Materiaes necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Y-Paso 19 B.png|100px|]]|| Conjunto do passo anterior || 1
+|-align="center"
+| [[File:Marco negro.png|100px|]]|| Quadro de alumínio preto || 1
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]]|| M3 x16 Parafuso - DIN-912 (estrutura de 6mm) || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 Porca - DIN 934 || 1
+|-
+|}
+'''Nota:''' As dimensões dos parafusos estão pensados para uma estrutura de 6mm espessura, em que o M3x10mm vão enroscar na estrutura. Se a estrutura não tiver furos roscados é necessário adicionar 1 porca e a diferença no comprimento.
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 20 A.png|Passo A
+File:Eje Y-Paso 20 B.png|Passo B
+File:Eje Y-Paso 20 C.png|Passo C
+File:Eje Y-Paso 20 D.png|Passo D
+File:IMG 3129.png|Passo E
+</gallery>
+
+====União do Eixo Y com os Eixos X e Z: Encaixar  os Eixos====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Y-Paso 18 C.png|100px|]]|| EixoY || 1
+|-align="center"
+| [[File:EjeXZ.png|100px|]]|| Eixos XZ || 1
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 21 A.png|Passo A
+File:Eje Y-Paso 21 B.png|Passo B
+File:P 20170322 160033.jpg|Passo C - Alinhe com o transformador de 400w de acordo com a imagem. Verifique que a distância fica igual de ambos os lados.
+</gallery>
+
+====União do Eixo Y com os Eixos X e Z: Ajustar e apertar porcas====
+
+::'''Materiais necessários:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Peça
+! scope="col" | Nome
+! scope="col" class="unsortable" | Quantidade
+
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|100px|]]|| Conjunto do passo anterior || 1
+|-
+|}
+
+::'''Montagem:'''
+
+::<gallery>
+File:Eje Y-Paso 22A.PNG|Passo A - Aperte todas as porcas M10 e M8 para que a estrutura fique bem fixa.
+</gallery>
+
+== Notas Finais ==
+
+Verifique os movimentos dos 3 eixos para que não haja folgas ou que fiquem demasiado apertadas sem movimentos livres. 
+
+Lubrique os dois varões roscados T8 verticais e os 6 varões lisos.
+
+{{Prusa i3d sumario_PT}}
+
+== Fonte ==
+
+* Prusa i3 Hephestos VARIANT a partir de [[Prusa i3 Hephestos/pt|Prusa i3 Hephestos]]
+
+[[Category:Prusa i3 Derivate]]

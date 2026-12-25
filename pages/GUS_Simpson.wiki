@@ -1,0 +1,57 @@
+{{RepRapNavigation|name=GUS Simpson|optional_field=electronics and calibration}}
+
+{{Development
+|name = GUS Simpson
+|status = experimental
+|image = Simpson2013.jpg
+|description = Grounded Delta Printer
+|license = [[GPL]]
+|author = Nicholas.seward
+|reprap = [[RepRap Morgan]], [[Rostock]], [[Delta]]
+|categories = 
+|cadModel  = [https://github.com/NicholasSeward/ConceptFORGE/tree/master/GUS%20Simpson Github]
+|url = [https://web.archive.org/web/20190608163441/http://conceptforge.org/ ConceptForge.org]
+}}
+
+GUS Simpson is a experimental grounded [[Wikipedia:Delta_robot|delta robot]] 3D printer prototype, built in 2013 by [[User:nicholas.seward|Nicholas Seward]] in Hot Springs, Arkansas, USA.  Simpson is named after George Gaylord Simpson who came up with the idea of Quantum Evolution, the theory that evolution can happen in abrupt burst. The name signifies that this is a quick divergence (idea to first print in 1 month) from other existing designs. 
+
+GUS Simpson is in the [[Simpson]] family of 3d printers.
+
+== Design Goals ==
+
+== Specifications == 
+
+== Videos ==
+
+<videoflash>IEGTe1G2Gqs</videoflash> http://www.youtube.com/watch?v=IEGTe1G2Gqs
+
+<videoflash>AsebptQyKwg</videoflash> http://www.youtube.com/watch?v=AsebptQyKwg
+
+<videoflash>y-m7OpprDDs</videoflash> http://www.youtube.com/watch?v=y-m7OpprDDs
+
+== Firmware ==
+
+While reportedly in the works, there is currently no firmware which allows the GUS Simpson to appear like a standard cartesian 3D printer. Thus, you cannot just send it gcode directly from your slicer and expect anything other than utter havoc.
+
+Printing is currently achieved using any vanilla firmware which can directly control X, Y, and Z steppers, using a  [https://github.com/NicholasSeward/ConceptFORGE/tree/master/GUS%20Simpson/GCODE%20PREPROCESSOR gcode preprocessor] to transform the cartesian gcode commands into something that makes sense for the delta configuration of the GUS Simpson. With this method, it makes no difference which firmware you use ([http://www.repetier.com/download/ Repetier] is used by the original author). If you do this, make sure you don't forget to always use the gcode preprocessor or bad things will happen!
+
+== Software ==
+
+== Homing ==
+
+== RepRapNess ==
+At this point the GUS Simpson cannot produce the dimensionally accurate parts required for self replication.
+
+== Future Developments ==
+
+== Links ==
+
+1. [http://forums.reprap.org/read.php?178,206458 RepRap Forum Development thread: Grounded Experimental Delta Printer]
+
+2. [http://www.youtube.com/user/nickseward/videos Nicholas Seward's Youtube Channel]
+
+3. [https://github.com/NicholasSeward/ConceptFORGE/tree/master/GUS%20Simpson Github Repository]
+
+4. [http://forum.conceptforge.org ConceptFORGE forums]
+
+[[Category:GUS Simpson| ]]

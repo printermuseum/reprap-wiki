@@ -1,0 +1,75 @@
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?28 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?28,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+
+=Please Log In and Edit=
+
+=Meetings=
+==Location==
+RepRap [[Map]] link.
+
+==Time==
+''Arbitrarily: 7pm Tuesday every other week, starting with the second Tuesday in January. (edit this)''
+
+=Nearby Robot Hobby Clubs=
+* local First Robotics Competition
+* local [[RoboOne]] and [[Robot]] hobby group.
+
+=Keyword searches to help you find Geek Groups Meetups=
+(keywords: your town, artist-run center, artbot, barcamp, dorkbot, experimental media, ham radio, linux, arduino, blender, circuit bending, RC aircraft, rocketry, cnc, etc.)
+This will require a few google searches, where you enter your town and one of the keywords above into the following string:
+"Your Town" keyword (meetup OR meeting OR group OR club OR society OR workshop OR hobby)
+[dorkbot.org]
+[www.arduino.cc]
+
+* Local/Nearest FabLab or Techshop, 
+
+* Community College with a Machine Shop that people can use?
+
+* CNC Group Meetups on cnczone.com or otherwise
+[www.google.ca]
+
+=Official RepRap Suppliers=
+*http://dev.forums.reprap.org/index.php?93
+*[[Suppliers]]
+
+=Local Suppliers=
+Local Shops may be better or worse than buying from online retailers. This depends on your local shops and what you're getting. Stepper motors you'll want to get online, steel rod - perhaps not. Fasteners, it depends. You may want to check your yellow pages to look these up, as opposed to online.
+
+* Local Steel Suppliers (e.g. Construction suppliers)
+
+* Local Bearing Suppliers (Skateboard Shop)
+
+* Local Fastener Suppliers
+
+* Local Electronics Suppliers
+http://www.digikey.com/
+
+* Local Machine Tool/Industrial Supply, (Occasionally unwelcome to hobbyists, but who knows?)
+
+* Local Electronics Surplus Shop
+You may want to check:
+http://www.repairfaq.org
+
+* Local Jeweler's Supply Shop
+(For all those tiny drill bits for the nozzles.)
+
+=Members=
+*[[User:Example User]]
+*[[User:Example User]]
+*
+*
+
+[[Category:US RUG]]

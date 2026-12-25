@@ -1,0 +1,66 @@
+Welcome to '''Reprap.org''', a wiki for the RepRap community.
+
+== Points of Interest ==
+While you're here, be sure to check out:
+* [[Main Page]]
+* [[Special:Recentchanges|Recentchanges]]
+* [[Community portal]]
+* [[Build A RepRap]] -- how to build a RepRap, a 3D printer, when you can get its plastic parts printed on a previous-generation RepRap.
+* [[RepStrap]] -- how to build something that can print the plastic parts of a RepRap, when you can not get those parts any other way.
+* [[Gada Prize]]
+* [[About]]
+* [[:Category:Development]]
+* [[Scaling]]
+* [[RepRap help]]
+* [[Translations]]: [[RepRap/zh|汉语- RepRap in Chinese]]; [[RepRap/fr|RepRap en français - RepRap in French]]; [[RepRap/de|RepRap auf Deutsch - RepRap in German]]; [[RepRap/es|RepRap en español - RepRap in Spanish]]; [[RepRap/it|RepRap in italiano - RepRap in Italian]]; [[RepRap/ru|RepRap по-русски - RepRap in Russian]]; [[RepRap/pt|RepRap en Portuguesa|RepRap en Portuguesa - RepRap in Portuguese]]; etc.
+* ''please edit this section with this wiki's special places''
+
+== WikiNodes of our neighbors ==
+
+* [http://wiki.ultimaker.com/ the Ultimaker wiki]
+* [http://www.soliwiki.com/ the Community Solidoodle Wiki]: "a collection of community knowlege about the Solidoodle 3D printer, and 3D printing in general."
+* [http://wiki.candyfab.org/ The CandyFab Wiki]
+* [http://wiki.makerbot.com/ Makerbot wiki] using compatible electronics in small "Cupcake" 3d-printers sold as [http://store.makerbot.com/ kits]
+* [http://wiki.makerbot.com/forum/start Makerbot wiki forum]
+* [http://www.bitsfrombytes.com/wiki Bits From Bytes wiki] -- supported by the people who sell the [[RapMan]]
+
+* [http://www.shapeoko.com/wiki/ the ShapeOko wiki] -- a completely open-source, low-cost, desktop CNC mill. The electrical parts (Arduino, stepper drivers, etc.) are pretty much identical to the electrical parts of a typical RepRap.
+* [http://makeyourbot.org/ "Make Your Bot!" wiki] -- all of the design files and documentation for the under $100 Mantis 3-axis CNC milling machine. See also [[Mantis 9.1]] and [[Mantis Electron]].
+* [http://edutechwiki.unige.ch/ EduTech Wiki] occasionally discusses RepRap and the things you can make from it. Hosted at TECFA, an educational technology research and teaching unit at University of Geneva. 
+* [http://pminmo.com/PMinMOwiki/index.php5 PMinMOwiki] discusses low-cost CNC -- perhaps some of them could be easily converted to a [[RepStraps]]
+* [http://fabathome.org/wiki/ Fab@Home wiki]: the other open-source, low-cost, personal solid freeform fabrication (SFF) system
+* [http://wiki.linuxcnc.org/ Enhanced Machine Controller (EMC) Project documentation wiki] -- subtractive CNC milling. nice G code simulator. super-useful if you build a [[EMCRepStrap]] or want an open-source [[CNC Mill]].
+* [http://www.appropedia.org/WikiNode Appropedia] -- collaborative solutions in sustainability, appropriate technology and poverty reduction. Many pages mention RepRap, such as [http://www.appropedia.org/RepRap "RepRap"]; [http://www.appropedia.org/Solar_Powered_RepRap_for_OSAT "Solar Powered RepRap for OSAT"]; [http://www.appropedia.org/RepRap_printing_lessons_learned:_MOST "RepRap printing lessons learned"]; [http://www.appropedia.org/Mechanical_testing_of_polymer_components_made_with_the_RepRap_3-D_printer "Mechanical testing of polymer components made with the RepRap 3-D printer"]; [http://www.appropedia.org/Open-source_metal_3-D_printer "Open-source metal 3-D printer"]; etc.
+* [http://sourceforge.net/apps/mediawiki/pcb2gcode pcb2gcode wiki]: open-source software useful for [[Automated Circuitry Making]], especially [[PCB Milling]]. [http://sourceforge.net/apps/mediawiki/pcb2gcode/index.php?title=File:Milling.jpg]
+* [http://openlathe.wikidot.com/ the Open Lathe Project wiki]
+* [http://wiki.inkscape.org/wiki/index.php/WikiNode Inkscape wiki]: Inkscape is a free, open source, 2D vector drawing application. Is there anything better for making and viewing standard vector graphics (SVG) files for lasercut parts, such as the [[LaserCut Mendel]]?
+* [http://code.google.com/p/heekscad/ HeeksCAD wiki]: HeeksCAD is a free, open source, 3D CAD application written by Dan Heeks. Neil Underwood seems to like using it with RepRap.
+* [http://wiki.blender.org/ Blender's Wiki]
+* [http://brlcad.org/wiki/ BRL-CAD Wiki]: a cross-platform Open Source combinatorial constructive solid geometry (CSG) solid modeling system
+* [http://plastics.inwiki.org/ Plastics Wiki]: lots of general theory on many kinds of plastic materials and ways to shape them.
+* [http://kicad.sourceforge.net/wiki/index.php/WikiNode KiCAD wiki] -- apparently KiCAD was used to design some RepRap electronics PCBs
+* [http://www.geda-project.org/ gEDA]: An powerful electronics design package. Some RepRap electronics use it.
+* [http://en.wikibooks.org/wiki/Embedded_Systems Wikibooks: Embedded Systems]
+* [http://en.wikibooks.org/wiki/Robotics#Robotics.C2.B4_Free_Wikis Wikibooks Robotics]
+* [http://opencircuits.com/WikiNode Open Circuits]
+* [http://opensourceecology.org/wiki/WikiNode Open Source Ecology wiki]
+* [http://www.pythononachip.org/ Python-on-a-Chip] (can this run on the RepRap microcontrollers?) ''needs WikiNode''
+* [http://reality.sculptors.com/cgi-bin/wiki the Reality Sculptors Wiki] ''needs WikiNode''
+* [http://open-bldc.org/ Open-BLDC wiki] is developing open-source electronics that give a better power/weight ratio than our [[StepperMotor]] and so might be useful in the [[RepCopter]]
+* [http://openservo.com/ OpenServo wiki] is developing open-source electronics similar to our [[MagServo]] that might possibly give a better power/cost ratio than our current [[StepperMotor]] based designs.
+* [http://www.buildlog.net/wiki/doku.php Buildlog.net Wiki] from [http://www.buildlog.net/ BuildLog.Net] where people document building a variety of DIY CNC machines including RepRaps.
+* [[http://plotter.co.za/w/ Plotter Info wiki]] "dedicated to information about all sorts of plotters... much of it related to DIY ... as well as things that are similar to plotters" such as RepRaps and Vinyl Cutters.
+* [https://labitat.dk/wiki/ Labitat wiki] -- Labitat is a makerspace/hackerspace, FabLab and DIY-BIO space in Copenhagen. Often they [https://labitat.dk/wiki/RepRap discuss RepRap], PCB milling, and [https://labitat.dk/wiki/Category:CNC other CNC tools], etc. ''needs WikiNode''
+* ''please edit this section as neighbors are known''
+
+== WikiNodes ==
+The [http://web.archive.org/web/20070720194530/wikinodes.wiki.taoriver.net/moin.cgi/FrontPage Wiki Nodes Project] aims 
+to create a fabric among wikis which allows users to traverse the universe of all wikis via topically related links. 
+This wiki is also [http://wikiindex.com/RepRap_wiki listed in the WikiIndex], a related project that further groups wikis 
+by language, wiki-engine, edit mode and topical tags.
+
+(remove this: A little about us, we are wiki collaboration enthusiasts who work on many 
+wiki projects and coordinate through [http://wikiindex.org/WikiProject:Wiki-Noding WikiIndex.org], please join us if you would like. 
+Obviously, since this is wiki, please revert this edit if not wanted! :-) Best, --[[User:DavidCary|DavidCary]] 01:50, 6 April 2010 (UTC)
+
+[[Category:Community| ]]

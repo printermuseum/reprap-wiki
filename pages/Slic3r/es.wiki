@@ -1,0 +1,40 @@
+{{Languages|Slic3r}}
+
+{{Development
+|status = working
+|image = Slic3r_screenshot_092.png
+|description = STL-to-GCODE translator
+|license = AGPLv3
+|author = Sound
+|categories = {{tag|Software/es}}
+|url = [http://slic3r.org slic3r.org]
+}}
+
+Slic3r es la herramienta que se necesita para '''convertir un modelo digital 3D en las instrucciones de impresión para su impresora 3D'''. Slic3r corta el modelo en rebanadas horizontales (capas) , genera las trayectorias para rellenarlas y calcula la cantidad de material a extruir . El proyecto se inició en 2011 desde cero : el código y los algoritmos no se basan en ninguna otra obra anterior. La legibilidad y mantenibilidad del código son algunos de los objetivos de diseño.<br>
+
+Slic3r funciona y se incluye con los paquetes de software de host más importantes : [http://reprap.org/wiki/MatterControl MatterControl], [http://reprap.org/wiki/Pronterface Pronterface], [http://reprap.org/wiki/Repetier-Host Repetier-Host], [http://reprap.org/wiki/ReplicatorG ReplicatorG] y ha sido [http://slic3r.org/donations apoyado/financiado] por casi todas las principales empresas de impresión en 3D en el mundo .
+
+
+==Disponibilidad==
+
+Slic3r está disponible en paquetes precompilados para MacOS X , Windows y Linux.<br>
+También es posible utilizar "git clone" y ejecutar Slic3r desde allí para estar al día ,se proporciona una única secuencia de comandos para instalar automáticamente todas las dependencias a través de CPAN.<br>
+Para más información visite su [http://slic3r.org Homepage] ([http://slic3r.org/download Download]).
+
+
+==Apoyo==
+
+Revise su página web [http://slic3r.org/support support section], sección de soporte para más información. 
+[http://www.lulzbot.com Lulzbot] (una de las compañías de apoyo al desarrollo de Slic3r) escribió.[http://devel.lulzbot.com/Slic3r/Slic3r-Manual.pdf un manual en formato .pdf de Slic3r].
+
+
+
+==Detalles técnicos==
+
+El núcleo de Slic3r está escrito en C + + , mientras que Perl se utiliza para "high-level flow abstraction,  interfaz gráfica de usuario y pruebas" . Echa un vistazo al código fuente en [https://github.com/alexrj/Slic3r GitHub].<br>
+
+
+==Manual en castellano==
+
+
+Lemonmaker realizó una traducción no oficial del manual de Slic3r (versión 0.9.10b) incluyendo comentarios sobre experiencias propias y consejos. [https://drive.google.com/file/d/0ByvJymFV9lPgbnBLalo2VmZFNUE/edit?usp=sharing Manual de usuario de Slic3r].

@@ -1,0 +1,76 @@
+{{Languages|File_Formats}}
+----
+
+This page provides a list of the various file types that are used in the reprap software toolchain.  You may also want to take a look at [[Useful Software Packages]].
+
+
+==== AMF ====
+AMF filenames end with <tt>.amf</tt>, from "[https://en.wikipedia.org/wiki/Additive_Manufacturing_File_Format Additive Manufacturing File Format]" - the open format was developed from 2009 and onwards by ''Committee F42 on Additive Manufacturing Technologies''. The syntax used is xml. The specification can be bought here: [http://www.astm.org/Standards/ISOASTM52915.htm Specification for Data Exchange Format for Additive Manufacturing].
+
+==== AOI ====
+AOI filenames end with <tt>.aoi</tt>
+
+AOI files are the native file format for [[AoI|Art of Illusion]].  AoI was never intended to be used as CAD software but you will find a lot of reprap files in this format because AoI is an open source app and is easy to use.  In the long run though this app is probably a dead end for designing parts.  
+
+==== COLLADA ====
+* [[Wikipedia:COLLADA|COLLADA]] is an [[Wikipedia:XML|XML]] based file format for digital media
+
+==== DXF and DWG ====
+
+Files ending with "<tt>.dxf</tt>" (AutoCAD Drawing Interchange Format) or "<tt>.dwg</tt>" (AutoCAD DraWinG)
+are popular 2D CAD file formats.
+Apparently a surprisingly large number of people
+like drawing things in a 2D CAD system such as Inkscape or AutoCad,
+then exporting to DXF,
+then importing to SCAD to extrude the shape into 3D,
+and then printing the shape.
+
+==== GCODE ====
+GCODE filenames normally end with <tt>.gcode</tt>
+
+These are ascii files that have a list of [[G-code|G-codes]].  G-codes are the instructions the [[electronics]] firmware reads for moving the stepper motors and extruder head.
+
+==== IGES ====
+IGES filenames normally end with <tt>.igs</tt>
+
+This is an older open-format CAD file.  It has since been superceded by STEP files as of 1995 or so
+More detail on IGES files can be found in [[Wikipedia:IGES|Wikipedia]]
+
+==== INO ====
+INO files are for the arduino IDE as of ver 1.0.  They used to be PDE files but I guess they changed the file extension because PDE was for the Processing programming language.
+
+==== OBJ ====
+Obj files are simple 3D models. Originally developed by Wavefront, it is now a common input format. Almost every 3D software can import/export in.
+
+==== PDE ====
+PDE filenames end with <tt>.pde</tt>
+
+[[Wikipedia:Processing (programming language)|Processing]] Development Environment files are used by the arduino [[Wikipedia:Integrated development environment|IDE]].  Processing is basically just C++ with some extra libraries thrown on top.
+
+==== PLY ====
+* The [[Wikipedia:PLY_(file_format)|PLY]] format is similar to STL in that it is a wireframe mesh representation of a 3D part
+
+==== SCAD ====
+
+Perhaps the most popular fully parametric file format for 3D printers ends with <tt>.scad</tt>.
+Typically people use [[OpenSCAD]] to generate STL files from the scad file.
+
+==== STL ====
+STL filenames end with <tt>.stl</tt>, from "STereoLitography" - the format was actually developed for feeding 3D printers.
+
+[[Wikipedia:STL_(file_format)|STL files]] are an open file standard and are widely used in Computer Aided Manufacturing (CAM) and rapid prototyping.  The STL file format is good for printing out parts because it describes a part's surface geometry.   Unfortunately, STL files are terrible for doing Computer Aided Design (CAD).  They can be imported into CAD applications but are difficult to change.  See the link to the article 'CAD vs CAM' in the discussion section below.
+
+==== STEP ====
+STEP filenames normally end with <tt>.stp</tt>, from "STandard for the Exchange of Product model data"
+
+STEP files are basically the gold standard for translating between different CAD applications.  People that do CAD for a living use STEP files because it is an [[Wikipedia:ISO 10303-21|ISO Standard]][https://gblegalassociates.com link iso registration]
+
+== Discussions about File Formats ==
+* [[A community specification for an improvement to STL files.]]
+* [[A community specification for an open 3D file wrapper.]]
+* [http://forums.reprap.org/read.php?1,70418,70418 ""CAD" files vs CAM files - a designer's plea"]. ... "STLs are to CAD models as a PDF full of photographs of words is to a text file. You can send them both to a printer just fine, but it's a big hassle to fix a typo." ... "the .scad files contain formulas that document what we in the SolidWorks community call "design intent"." ...
+
+
+
+[[Category:Principles]]
+[[category: reference]]

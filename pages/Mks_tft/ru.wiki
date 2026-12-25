@@ -1,0 +1,15 @@
+{{Languages}}
+{{Development
+|image = Mks_tft28.jpg
+|status = Working
+|name = MKS TFT28
+|description = цветной сенсорный дисплей
+|license = [[GPL]]
+|author = MKS
+|reprap = Arduino-based electronics
+|categories = {{tag|Electronics}}
+}}Сам контроллер по сути представляет собой самостоятельное, отвязанное от прошивки принтера устройство на базе ARM-микроконтроллере STM32F107VCT6, взаимодействующее с платой принтера по протоколу UART при помощи команд GCODE. Соответственно никакой вычислительной нагрузки на плату не возлагается.
+
+==== Где взять ====
+
+[https://cifero.ru/komplektuyushchie/kontroller-mks-tft-2-8 MKS TFT28 с доставкой по РФ]

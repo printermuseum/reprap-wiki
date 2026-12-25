@@ -1,0 +1,190 @@
+On Dec 13-15, 2017, tobben and Tom made a live stream in 4 parts on Youtube, where they built and debugged a Hangprinter v3.
+The videos are very long, so this wiki page is created as a "table of contents".
+Help out and fill in if you watch the videos: [https://youtu.be/G2LTitYojDo Part 1], [https://youtu.be/iOwjbu2UMlQ Part 2], [https://www.youtube.com/watch?v=PwKHZ3visec Part 3], [https://www.youtube.com/watch?v=NlBZtqpCfJM Part 4].
+
+
+=== Part 1 ===
+{|
+|[https://youtu.be/G2LTitYojDo?t=0h01m38s 0h01m38s]||Start
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h02m52s 0h02m52s]||Start of mover build
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h05m24s 0h05m24s]||Snap mover into place
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h14m22s 0h14m22s]||Cracking sounds in printed mover parts. New versions of those parts do not rely on flex anymore.
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h17m18s 0h17m18s]||Orientation of extruder motor.
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h19m10s 0h19m10s]||"I want to use a naked mover to make markings on the ceiling plate."
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h24m44s 0h24m44s]||D-linerollers use bowden tube"
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h25m42s 0h25m42s]||The designer who drew D-linerollers made them too narrow. Called him. Now fixed.
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h48m30s 0h48m30s]||Don't trust spools to be 5 cm radius. Measure them and input into firmware the real radius.
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h51m05s 0h51m05s]||Noted down radius onto spool.
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h51m50s 0h51m50s]||Pro tip about spool/gear mounting.
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h54m35s 0h54m35s]||Starting to place out spools.
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h57m10s 0h57m10s]||Important note regarding D-lineroller placement. Rotate them appropriately.
+|-
+|[https://youtu.be/G2LTitYojDo?t=0h58m50s 0h58m50s]||Close-up of wood screw.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h00m23s 1h00m23s]||Pro tip: Furniture pods on back of ceiling plate.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h09m45s 1h09m45s]||Close-up of mounted D-lineroller.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h17m01s 1h17m01s]||You can tie lines from heat break to corner clamps to support/stiffen up hot end.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h18m01s 1h18m01s]||Pushing 608 bearings into place.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h18m42s 1h18m42s]||Pro tip: route thermistor wire inside heat cartridge wire's heat resistant sleeve.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h19m50s 1h19m50s]||Let's attach some line. 3x5 m on the D-spool.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h25m22s 1h25m22s]||Using one D-line as a reference for the others.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h26m20s 1h26m20s]||The Hangprinter Hitch.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h33m55s 1h33m55s]||Close-up of D-lines tied into D-spool.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h35m45s 1h35m45s]||Tom explains braided/fused line.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h37m35s 1h37m35s]||Keep the three D-lines separate while reeling onto spool.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h39m21s 1h39m21s]||Pro tip: Mark your spools with "A", "B", "C", and "D".
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h45m38s 1h45m38s]||Counter sinking hole for M8 bolt the quick and dirty way.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h47m30s 1h47m30s]||Inserting 608 bearings again.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h49m15s 1h49m15s]||Pro tip: Sandwich spacer tightly between 608 bearings.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h53m15s 1h53m15s]||Starting on the ribbon cable.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h54m40s 1h54m40s]||Pro tip: Thread a loop in from the top of D-linerollers first to catch the single line from below.
+|-
+|[https://youtu.be/G2LTitYojDo?t=1h58m13s 1h58m13s]||D-linerollers, D-spool, and D-lines limit where we can place everything else on the ceiling plate.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h00m16s 2h00m16s]||Trying to plan layout of ceiling unit. Stepper cables are short.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h03m51s 2h03m51s]||More on the ribbon cable.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h07m21s 2h07m21s]||Giving the ceiling plate directions their names.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h08m03s 2h08m03s]||Naming convention: B/C are the symmetric/mirrored sides of the mover. A is the third side.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h08m43s 2h08m43s]||What to keep in mind for ceiling plate layout.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h17m03s 2h17m03s]||Soldering ribbon cable's mover end.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h37m25s 2h37m25s]||Assembling ABC spools of ceiling unit.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h42m07s 2h42m07s]||Secure spool with nyloc nut or by tightening two M8 nuts against each other.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h45m25s 2h45m25s]||Pro tip: Align with bolt while inserting bearing-spacer-bearing in gear sandwiches.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h54m11s 2h54m11s]||Making lines for the A, B, and C spools.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h56m10s 2h56m10s]||Mounting the ribbon cable on the extruder holder.
+|-
+|[https://youtu.be/G2LTitYojDo?t=2h57m40s 2h57m40s]||Note down on the spool how long the lines are, so you can feed that into firmware later.
+|-
+|[https://youtu.be/G2LTitYojDo?t=3h06m15s 3h06m15s]||The ABC spools get two 7.5 m lines each.
+|-
+|[https://youtu.be/G2LTitYojDo?t=3h07m13s 3h07m13s]||Assembling ABC linerollers.
+|-
+|[https://youtu.be/G2LTitYojDo?t=3h12m46s 3h12m46s]||ABC lines entangle into spaghetti monster on the floor.
+|-
+|[https://youtu.be/G2LTitYojDo?t=3h21m12s 3h21m12s]||It's much faster to tie in lines before you attach the spool to the gear and the gear to the plate.
+|-
+|[https://youtu.be/G2LTitYojDo?t=3h25m28s 3h25m28s]||Attaching motor gears.
+|-
+|[https://youtu.be/G2LTitYojDo?t=3h29m16s 3h29m16s]||Mounting ABC linerollers.
+|-
+|[https://youtu.be/G2LTitYojDo?t=3h35m20s 3h35m20s]||Attaching steppers to motor brackets.
+|-
+|[https://youtu.be/G2LTitYojDo?t=3h40m12s 3h40m12s]||Starting to attach motors to ceiling plate.
+|-
+|[https://youtu.be/G2LTitYojDo?t=3h43m16s 3h43m16s]||Gettings started on the ABC anchors.
+|-
+|[https://youtu.be/G2LTitYojDo?t=4h00m04s 4h00m04s]||The mapping {A, B, C, D, E} -> {X, Y, Z, E1, E0}.
+|-
+|[https://youtu.be/G2LTitYojDo?t=4h04m42s 4h04m42s]||Mounting the Arduino Mega onto the ceiling plate.
+|-
+|[https://youtu.be/G2LTitYojDo?t=4h11m24s 4h11m24s]||Suggestion: Screw right through felt pads on backside of ceiling unit.
+|-
+|[https://youtu.be/G2LTitYojDo?t=4h13m03s 4h13m03s]||Wiring in and mounting power supply.
+|-
+|[https://youtu.be/G2LTitYojDo?t=4h27m49s 4h27m49s]||Showing off the backside of the ceiling plate.
+|-
+|[https://youtu.be/G2LTitYojDo?t=4h34m32s 4h34m32s]||Need to add PTFE tube, bearings and one more screw to each ABC anchor lineroller.
+|-
+|[https://youtu.be/G2LTitYojDo?t=4h39m56s 4h39m56s]||Adding Bluetooth module.
+|-
+|[https://youtu.be/G2LTitYojDo?t=4h47m08s 4h47m08s]||Powering the RAMPS for the first time.
+|-
+|[https://youtu.be/G2LTitYojDo?t=4h53m25s 4h53m25s]||Install TMC2130 lib by teemuatlut. Thank you teemuatlut!
+|}
+
+
+
+
+=== Part 2 ===
+[https://youtu.be/iOwjbu2UMlQ?t=3h28m12s 3h28m12s]: "Tell the printer to feed out line"
+
+[https://youtu.be/iOwjbu2UMlQ?t=3h44m 3h44m]: "Start leveling the mover"
+
+[https://youtu.be/iOwjbu2UMlQ?t=3h52m1s 3h52m1s]: "We have six of these Beam Sliders. One on each side gets used for D-line."
+
+[https://youtu.be/iOwjbu2UMlQ?t=3h54m43s 3h54m43s]: "Let's bring the print bed in place"
+
+[https://youtu.be/iOwjbu2UMlQ?t=3h56m20s 3h56m20s]: "Home position will be vertically below our ceiling unit"
+
+[https://youtu.be/iOwjbu2UMlQ?t=3h57m24s 3h57m24s]: Torbjørn uses spirit level on mover
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h2m30s 4h2m30s]: Using mover as aiming plumb
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h4m27s 4h4m27s]: Drawing marks below mover pivot points
+
+==== Now going into an hour of measuring this ====
+[[File:Hangprinter_XY_calibration_from_above.png|500px]]
+
+[http://forums.reprap.org/read.php?1,792937,802921#msg-802921 Explanation on RepRap forums]
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h10m7s 4h10m7s]: First mover levitation.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h12m10s 4h12m10s]: Measure ANCHOR_A_Y and parallelize A anchor.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h13m27s 4h13m27s]: "As long as the lines between mover's pivot points and anchor's pivot points are parallel, then we're good."
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h14m1s 4h14m1s]: "Let's use the number 230" (cm from anchor to mover). Measuring/deciding ANCHOR_A_Y to be 2300.0 mm.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h17m47s 4h17m47s]: Marking out line that is parallel with y-axis.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h20m53s 4h20m53s]: To mark out y-parallel lines, start with going through lineroller.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h25m32s 4h25m32s]: Placing out C anchor.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h30m1s 4h30m1s]: Placing out B anchor.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h37m25s 4h37m25s]: Measuring ANCHOR_C_X.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h39m28s 4h39m28s]: "This thing is cut square." Getting the 90 degree angle between ANCHOR_C_X and ANCHOR_C_Y.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h40m25s 4h40m25s]: Measuring ANCHOR_C_Y.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h41m45s 4h41m45s]: "C anchor will have a negative x-position." ANCHOR_C_X is a negative number.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h42m20s 4h42m20s]: Measuring ANCHOR_B_X.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h43m41s 4h43m41s]: Measuring ANCHOR_B_Y.
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h44m23s 4h44m23s]: "Let's do some sanity checking."
+Sanity checker's formula:
+[[File:Sanity_checkers_formula.png]]
+
+[https://youtu.be/iOwjbu2UMlQ?t=4h47m53s 4h47m53s]: "We are going to make two more measurements." ANCHOR_ABC_Z and ANCHOR_D_Z explanation.

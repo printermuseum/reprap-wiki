@@ -1,0 +1,89 @@
+{{languages}}
+[[image:stepper-motor-nema17.jpg|thumb|right|link=http://store.makerbot.com/featured-products/nema-17-stepper-motor.html|A NEMA 17 stepper motor.]]
+The US-based [http://en.wikipedia.org/wiki/National_Electrical_Manufacturers_Association National Electrical Manufacturers Association] creates standards that are developed by the manufacturers through a voluntary consensus to provide descriptions of how things should be. [http://classxboats.com/htdocs/Engineering_Research/NEMA/ics_16.pdf NEMA ICS 16-2001 (Motion/Position Control Motors, Controls, and Feedback Devices)] describes ''[[stepper motor]]s'' and is the NEMA standard usually referred to when talking about the '''NEMA standard''' in the context of RepRap, stepper motors and 3D printers.
+
+In section 4.3.1.1 of that standard, NEMA chose to label stepper motors (e.g. "NEMA 17") with the size of their [[faceplate]] in tenth of inches. So a "NEMA 17" has a 1.7 inch by 1.7 inch faceplate. By standardizing the stepper motors (the faceplates, [[flange]]s and screw holes), you know ahead of time that one NEMA 17 motor will fit into the mounts of another NEMA 17 without having to redesign anything. This makes swapping components easier.
+
+The first working RepRap used [[NEMA 23 Stepper motor]]s for positioning and [[Motor FAQ | a different kind of motor]] for the extruder.
+As of 2013, most RepRap designs call for [[NEMA 17 Stepper motor]]s or [[NEMA 14 Stepper motor]]s for both positioning and extruding.
+
+== Full NEMA name ==
+The full NEMA name of a stepper motor is written as:
+
+<tt>"NEMA" DDMMLLL-CCCIVVVSSSW</tt>
+
+...where the letters have the following meaning:
+
+{| class="wikitable"
+|- style="background-color:#f0f0f0;"
+! Letters !! Value !! Unit
+|-
+| <tt>DD</tt> || Diameter / Faceplate size || inches&middot;10
+|-
+| <tt>MM</tt> || Mount type || '''C''': Flange with slots;<br />'''D''': Face with tapped holes;<br />'''CD''': Face flange with holes
+|-
+| <tt>LLL</tt> || Length || inches&middot;10
+|-
+| <tt>CCC</tt> || Phase current || amps&middot;10
+|-
+| <tt>I</tt> || Insulation class || Maximum operating temperature:<br />'''A''': 221 °F (105 °C);<br />'''B''': 266 °F (130 °C);<br />'''F''': 311 °F (155 °C);<br />'''H''': 356 °F (180 °C)<br />Class B is the most common type for 60 cycle motors in the US. Internationally
+Class F is the most common type for 50 cycle motors. Generally speaking, going 10 °F above the maximum temperature will reduce the motor life by half.
+|-
+| <tt>VVV</tt> || Phase voltage rating || voltage&middot;10
+|-
+| <tt>SSS</tt> || Steps || steps per revolution
+|-
+| <tt>W</tt> || Winding code || How many internal wires the external wires are connected to:<br />'''A''': 2 wires;<br />'''B''': 3 wires;<br />'''C''': 4 wires;<br />'''D''': 5 wires;<br />'''E''': 6 wires;<br />'''F''': 8 wires
+|}
+
+Some examples:
+* <tt>NEMA 34</tt>: 3.4" diameter stepper motor.
+* <tt>NEMA 34D</tt>: 3.4" diameter stepper motor, with a flange.
+* <tt>NEMA 34CD</tt>: 3.4" diameter stepper motor, with a flange and face tapped holes.
+* <tt>NEMA 34D016</tt> 3.4" diameter stepper motor, that is 1.6" long, with a flange.
+* <tt>NEMA 34D016-016B053200A</tt> 3.4" diameter stepper motor, with a flange, that is 1.6" long, has a phase current of 1.6 A, class B insulation, 5.3 V phase, 200 steps per revolution, and type A winding connection.
+
+Some (all?)
+NEMA 11 motors
+(is this specified in the standard?)
+have blind mounting holes about 4.5 mm deep,
+tapped to accept M2.5x0.45 metric bolts.
+The 4 mounting holes are
+in a square 23 mm (0.905 inch) center-to-center.
+
+Some (all?)
+NEMA 14 motors
+(is this specified in the standard?)
+have blind mounting holes about ???? mm deep,
+tapped to accept M4 metric bolts.
+The 4 mounting holes are
+in a square 26 mm (1.024 inch) center-to-center.
+
+Some (all?)
+NEMA 17 motors
+(is this specified in the standard?)
+have blind mounting holes 4.5 mm deep,
+tapped to accept M3x.50 metric bolts.
+The 4 mounting holes are
+in a square 31.0 mm (1.220 inch, about 7/32) center-to-center.
+The holes in the part that needs to be bolted to the NEMA 17 motor
+typically need to be reamed out with a 1/8" drill bit
+to allow the M3 bolt to pass through.
+The drive shaft is typically 5 mm dia.
+
+Some (all?)
+NEMA 23 motors
+(is this specified in the standard?)
+have through mounting holes,
+a smooth 5 mm (0.2 inch) diameter.
+The 4 mounting holes are
+in a square 47.1 mm (1.856 inch, about 1+7/8 inch) center-to-center.
+The drive shaft is typically 1/4 inch (6.35 mm) dia.
+
+== Further reading ==
+* [http://www.omega.com/Auto/pdf/OMHT_Series.pdf Stepper Motor Frame Sizes]
+* [http://techref.massmind.org/techref/io/stepper/nemasizes.htm MassMind: NEMA sizes]
+* [http://forums.reprap.org/read.php?14,32120 RepRap forums: What is "NEMA"?]
+
+[[Category:Stepper motors]]
+[[Category:Reference]]

@@ -1,0 +1,196 @@
+{{RepRapNavigation|name=HackerBot}}
+
+=Structure=
+
+{| {{table}} border=1
+|+ '''Structure'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 13 || Aluminum profile 30x30 450mm ||
+|-
+| align=center | 4 || Aluminum profile 30x30 600mm ||
+|-
+| align=center | 26 || Internal bracket (Bosch 3842535577) || back plate may support upper backside profile, so four less brackets
+|-
+| align=center | 10 || Plexy support ||
+|-
+|}
+
+=XY System=
+
+{| {{table}} border=1
+|+ '''XY System'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 2 || Stepper motor Nema17 || 1.7A or 2.5A, shaft 5mm
+|-
+| align=center | 1 || Front right support plate || 
+|-
+| align=center | 1 || Front left support plate ||
+|-
+| align=center | 1 || Back right support plate ||
+|-
+| align=center | 1 || Back Left support plate ||
+|-
+| align=center | 20 || Collar nut (Bosch 3842523925) || fixes the support plate with alu profiles
+|-
+| align=center | 20 || T-Bolts (Bosch 3842523920) || fixes the support plate with alu profiles
+|-
+| align=center | 32 || M3x16 screw set || fixes the bearing supports with support plates
+|-
+| align=center | 8 || 608 Bearings ||
+|-
+| align=center | 8 || Bearing housing || 3D printed
+|-
+| align=center | 8 || PTFE shim || or POM / Delrin
+|-
+| align=center | 8 || GT2 20 teeth pulley with 8mm bore ||
+|-
+| align=center | 2 || GT2 20 teeth pulley with 5mm bore ||
+|-
+| align=center | 4 || Cubic slider ||
+|-
+| align=center | 8 || Cubic slider belt clamp || 3D printed
+|-
+| align=center | 8 || M3x15mm || for cubic slider 
+|-
+| align=center | 4 || Cubic slider PTFE bushing ||
+|-
+| align=center | 2 || Shaft 8mm length 465mm ||
+|-
+| align=center | 2 || Shaft 8mm length 438mm ||
+|-
+| align=center | 2 || Shaft 8mm length 370mm || Head shaft support
+|-
+| align=center | 1 || Head v2 || assembled (4x LM8UU, Pneufit) 
+|-
+| align=center | 4 || GT2 open belt length 830mm || XY core belts
+|-
+| align=center | 1 || GT2 closed belt 77 teeth || SDP-SI.COM (6R51M077060)
+|-
+| align=center | 1 || GT2 closed belt 66 teeth || SDP-SI.COM (6R51M066060)
+|-
+| align=center | 1 || Belt Tightener || with screws and 624zz bearing
+|-
+| align=center | 1 || Belt Tightener short || with screws and 624zz bearing
+|-
+| align=center | 1 || X endstop holder  || 3D printed
+|-
+| align=center | 1 || Y endstop holder  || 3D printed
+|-
+| align=center | 2 || microswitch / endstop || 
+|-
+|}
+
+
+=Z System=
+
+{| {{table}} border=1
+|+ '''Z System'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || Z Stepper plate || 
+|-
+| align=center | 1 || Z Stepper motor || nema 17 1.7A
+|-
+| align=center | 1 || Z Stepper motor screw kit || 4x M4x20 screws, 4x washer
+|-
+| align=center | 4 || SK10 Shaft support || 10mm shaft 
+|-
+| align=center | 10 || Collar nut (Bosch 3842523925) || used for stepper plate and SK10
+|-
+| align=center | 10 || T-Bolts (Bosch 3842523920) || used for stepper plate and SK10
+|-
+| align=center | 1 || Motor-Trapezoidal screw coupler || 
+|-
+| align=center | 1 || Trapezoidal screw 12x3 length 410mm || 
+|-
+| align=center | 2 || Z shaft 10mm length 390mm || 
+|-
+| align=center | 2 || LM10LUU || 10mm linear bearing with housing
+|-
+| align=center | 1 || LM10LUU screw kit || 8x M5x20 screw, 8x M5 washer
+|-
+| align=center | 1 || Print area support L-shaped || 
+|-
+| align=center | 1 || Trapezoidal nut || 
+|-
+| align=center | 1 || Aluminium heatbed support || 
+|-
+| align=center | 4 || Springs || 
+|-
+| align=center | 1 || Z endstop holder || 
+|-
+| align=center | 1 || Z endstop tuning || 
+|-
+| align=center | 1 || Z endstop knob || 
+|-
+| align=center | 1 || Z endstop spring || 
+|-
+| align=center | 1 || Collar nut (Bosch 3842523925) || used for Z endstop holder
+|-
+| align=center | 1 || T-Bolts (Bosch 3842523920) || used for Z endstop holder
+|-
+| align=center | 1 || M4 threaded rod length 60mm || 
+|-
+| align=center | 1 || Mechanical Z endstop || 
+|-
+|}
+
+=Door=
+
+{| {{table}} border=1
+|+ '''Door'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || Door Plexy || 
+|-
+| align=center | 2 || Aluminum profile 20x20 length 408mm || 
+|-
+| align=center | 2 || Aluminum profile 20x20 length 384mm || 
+|-
+| align=center | 4 || Cubic joint 20x20 2 way || Bosch 3842524484 
+|-
+| align=center | 2 || Hinge || Bosch 3842544526
+|-
+| align=center | 1 || Handle || ?
+|-
+|}
+
+=Electronics=
+
+{| {{table}} border=1
+|+ '''Other parts'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || LCD screen || XXL screen from RRD
+|-
+| align=center | 1 || Power Supply || 24V Switching power supply 350W 
+|-
+| align=center | 1 || Power Inlet || Bulgin BVA01/Z0000/11 (RS: 352-1825)
+|-
+| align=center | 1 || RUMBA electronics || 
+|-
+| align=center | 1 || RAMPS electronics || 
+|-
+| align=center | 1 || microswitch || 
+|-
+| align=center | 1 || Silicon cable || Black (RS: 265-3022) , Red (RS: 265-3016)
+|-
+| align=center | 1 || LIYY cabling || Unitronic LIYY 4X0,25mmq (RS: 4918983)
+|-
+| align=center | 1 || LIYY cabling || Unitronic LIYY 2X0.14mmq (RS: 4451395)
+|-
+|}
+
+[[Category:HackerBot|BOM]]

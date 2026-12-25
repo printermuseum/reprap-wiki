@@ -1,0 +1,262 @@
+{{Languages|RAMPS 1.7}}
+----
+
+
+{{RAMPS}}
+
+{{Development
+|image = RAMPS1-7A.JPG
+|status = Prototype
+|name = RAMPS 1.7
+|description = RepRap Arduino Mega Pololu Shield
+Arduino MEGA based modular RepRap electronics.
+|license = [[GPL]]
+|author = MrAlvin
+|reprap = Pololu Electronics
+|categories = {{tag|RAMPS}} {{tag|32-bit board}} {{tag|8/16-bit board}}
+}}
+
+<br/>
+
+=Summary=
+I am working on developing a RAMPS version that will allow TMC2130 drivers (using SPI) to be used, simply by moving some jumpers.
+
+This is a [https://reprap.org/forum/read.php?219,824661 link to a forums discussion] about the board
+
+The board is also meant to be usable with 32-bit processors that use 3V logic, like the Arduino DUE
+
+===PCB===
+
+<gallery>
+Image:RAMPS1-7A.JPG|Latest version
+Image:RAMPS17A-testing.jpg|Test using Due
+</gallery>
+Click any image for larger versions
+
+=Sources=
+===Firmware===
+Very preliminary firmware testing
+ 
+* For Arduino Mega, based on Marlin bugfix-1.1.x for [https://github.com/MrAlvin/Marlin/tree/bgfx-11x-R17-dev RAMPS_1.7 at GitHub] (still uses the 1.4 name and settings, but has 1.7 pin numbers in the pins_RAMPS.h file)
+* For Arduino DUE and Mega, based on Marlin bugfix-2.0.x for  [https://github.com/MrAlvin/Marlin/tree/bgfx-20x-R17-dev RAMPS_1.7 at GitHub]
+
+===Design files===
+As soon as I know that the design actually works, all files I have/use will be made available.<br>
+So far about the PCB [https://github.com/MrAlvin/RAMPS_1.7 RAMPS 1.7 GitHub repository]
+
+=Schematics=
+On this wiki the schematics will be made available as images. 
+
+For pdf versions see: [https://github.com/MrAlvin/RAMPS_1.7/tree/master/Schematics/pdf Repository at GitHub]
+
+===Heated Bed circuit===
+
+[[File:RAMPS1.7-heated-bed.jpg|400px]]<br>
+Click picture for larger versions. 
+Link to [https://github.com/MrAlvin/RAMPS_1.7/blob/master/Schematics/pdf/RAMPS_1.7_heated_bed.pdf pdf version on GitHub]
+
+
+==="12V" & 5V rails===
+
+[[File:RAMPS1.7_12V+5V-rails.jpg|400px]]<br>
+Click picture for larger versions. 
+Link to [https://github.com/MrAlvin/RAMPS_1.7/blob/master/Schematics/pdf/RAMPS_1.7_12V%2B5V_rails.pdf pdf version on GitHub]
+
+===5V on-board power===
+It is possible (recommended) to add an on-board DC-DC converter, for additional 5V power on the board. 
+
+The Arduino Mega on-board 5V regulator is known to over heat (causing ramdom resets) if it is used to also power 5V add-on to the RAMPS boards. 
+
+The Arduino DUE has on-board regulators for both 3.3V and 5V power, but the DUE regulators can handel even less power than the Mega regulators. 
+
+So for these reasons it is recommended to use the sockets provided on the RAMPS 1.7 board, to add a DC-DC regulator, so additional 5V power can be available. The sockets are very well suited to be used with the MP1584 adjustable DC-DC switch mode regulators. But any other regulator board may also be used/made-to-fit.
+
+
+[[File:RAMPS1.7_5V_on-board_power.jpg|200px]]<br>
+Click picture for larger versions.  
+Link to [https://github.com/MrAlvin/RAMPS_1.7/blob/master/Schematics/pdf/RAMPS_1.7_extra_5V_on-board_rail_marked.pdf pdf version on GitHub]
+
+
+Note the Jumper J2 in right hand corner<br>
+[[File:RAMPS1.7_5V_on-board_power-2.jpg|400px]]<br>
+Click picture for larger version
+
+
+Note the Jumper J2 in right hand corner<br>
+[[File:RAMPS1.7_5V_on-board_power_PCB_top.jpg|400px]]<br>
+Click picture for larger version
+
+
+[[File:RAMPS1.7_5V_on-board_power_mp1584.jpg|200px]]<br>
+Click picture for larger version
+
+
+Once I have adjusted the MP1584 DC-DC regulator to output 5V, I usually hot-glue the trimmer.
+
+=Jumpers & Aux-connectors=
+
+==Stepper driver jumpers==
+
+[[File:RAMPS17-driver-A4988.jpg | 150px]]
+
+
+[[File:RAMPS17-driver-TMC2130.jpg | 150px]]
+
+==Aux-connectors==
+===Aux-1===
+
+[[File:RAMPS17-aux1-P1.jpg | 150px]]   
+[[File:RAMPS17-aux1-P2.jpg | 150px]]
+
+===Aux-2===
+
+[[File:RAMPS17-aux2-P1.jpg | 50px]]   
+[[File:RAMPS17-aux2-P2.jpg | 50px]]
+
+===Aux-3===
+
+===Aux-4===
+
+===Aux-5===
+
+===Aux - Not numbered===
+====Servo====
+[[File:RAMPS17-Servo-pins.jpg]]
+
+*S0 - Servo 0
+::Arduino pin D4
+::Alternative use: none
+
+*S1 - Servo 1
+::Arduino pin D5
+::Alternative use: none
+
+*S2 - Servo 2
+::Arduino pin D6
+::Alternative use: With TMC2130 as SPI E1_Chip_Select (E1cs)
+
+*S3 - Servo 3
+::Arduino pin D7
+::Alternative use: With TMC2130 as E1_Diagnose_1 (E1cf)
+
+==Jumpers and options==
+
+=Bill Of Materials=
+A (partial) list of components that are used for this board. 
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;"
+! ID !! Description !! Quantity !! Digikey Part Number (Description) !! Other supplier !! Notes
+|-
+| C1 || Low ESR 100uF/35V || 6 || [https://www.digikey.com/product-detail/en/panasonic-electronic-components/EEE-FPV101XAP/PCE4554CT-ND/1701053 PCE4554CT-ND] || ? || 6.60mm x 6.60mm
+|-
+| C2 || 10uF/16V || 3 || [https://www.digikey.com/product-detail/en/kemet/EDH106M016A9BAA/399-17336-1-ND/8602606  399-17336-1-ND] || ? || 4.30mm x 4.30mm
+|-
+| C3 || 1-10uF / 6V / 0805 || 1 || [https://www.digikey.dk/product-detail/en/samsung-electro-mechanics/CL21A106KQCLRNC/1276-2405-1-ND/3890491 CAP CER 10UF 6.3V X5R 0805] || [https://www.ebay.com/sch/i.html?_from=R40&_nkw=0805+10uF&_sacat=0&LH_BIN=1 ebay option] || 0805
+|-
+| C6 || 100nF / 6V / 0805 || 8 || [https://www.digikey.dk/product-detail/en/samsung-electro-mechanics/CL21B104KBCNFNC/1276-2444-1-ND/3890530 CAP CER 0.1UF 50V X7R 0805] || [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=0805+100nf&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=0805+100nt&LH_BIN=1 ebay option] || 0805
+|-
+| C7 || 1-10uF / 35V / 0805 || 1 || [https://www.digikey.dk/product-detail/en/murata-electronics-north-america/GRM21BR6YA106ME43L/490-10515-1-ND/5026446 CAP CER 10UF 35V X5R 0805] || ? || 0805
+|-
+| C8 || 10uF/35V || 1 || [https://www.digikey.com/product-detail/en/wurth-electronics-inc/865080540004/732-8503-1-ND/5728460  732-8503-1-ND] || ? || 4.30mm x 4.30mm
+|-
+| Q3,Q4 || IRLB3034<br>N-channel mosfet,  2 mili Ohm, 40V || 2 || [https://www.digikey.dk/products/en?keywords=irlb3034  IRLB3034PBF-ND] || ? || TO-220
+|-
+| Q3,Q4 Alternative|| IRLB8743<br>N-channel mosfet,  4 mili Ohm, 30V || 2 || [https://www.digikey.dk/products/en?keywords=IRLB8743  IRLB8743PBF-ND] || ? || TO-220
+|-
+| Q1, Q2 || IRLR7843<br>N-channel mosfet, 4 milli Ohm,  30V || 2 || [https://www.digikey.dk/product-detail/en/infineon-technologies/IRLR7843TRPBF/IRLR7843PBFCT-ND/812583  IRLR7843PBFCT-ND] || ? || TO-252
+|-
+| N || AO3400<br>N-channel mosfet, 33-52 milli Ohm, 30V  || 4 || [https://www.digikey.dk/product-detail/en/alpha-omega-semiconductor-inc/AO3400A/785-1000-1-ND/1855942 785-1000-1-ND] || ? || SOT-23
+|-
+| IC || 74LS125  || 1 || [https://www.digikey.dk/product-detail/en/texas-instruments/SN74LS125ADR/296-1637-1-ND/404992 SN74LS125ADR] || [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=74ls125+14SOIC&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=74ls125+&LH_TitleDesc=0 ebay option] || 14-SOIC (0.154", 3.90mm Width)
+|-
+| IC || 24LC256 || 1 || [https://www.digikey.dk/product-detail/en/microchip-technology/24LC256-I-SN/24LC256-I-SN-ND/440169 24LC256] || [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=24lc256+sop-8&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=24lc256 ebay option] || 8-SOIC (0.154", 3.90mm Width)
+|-
+| S1 || 4-pin 7.62mm screw terminal || 1 || ?d || ?o || ?n
+|-
+| S2 || 2-pin 5.08mm screw terminal || 4 || ?d || ?o || ?n
+|-
+| R1 || 100K 0805  || 10 || [https://www.digikey.com/products/en/resistors/chip-resistor-surface-mount/52?FV=80003%2C142c040d%2Cmu100+kOhms%7C2085%2Cffe00034&quantity=100&ColumnSort=1000011&page=1&pageSize=25&pkeyword=resistor+100k+0805 Digi option] || [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=100k+0805&_sacat=0 ebay option] || 0805
+|-
+| R2 || 10K 0805 || 6 || ?d || ?o || 0805
+|-
+| R3 || 4K7 0805 || 13 || ?d || ?o || 0805
+|-
+| R4 || 2K2 0805 || 7 || ?d || ?o || 0805
+|-
+| R5 || 10R 0805 || 6 || ?d || ?o || 0805
+|-
+| R6 || 1K 0805 || 1 || ?d || ?o || 0805
+|-
+| R7 || 680R 0805 || 1 ||  ?d || ?o || 0805
+|-
+| E1-3 || Green LED 0805 || 3 ||  ?d || ?o || 0805
+|-
+| E4 || Red LED 0805 || 3 || ?d || ?o || 0805
+|-
+| E5 || Yellow LED 0805  || 1 || ?d || ?o || 0805
+|-
+| D2 || diode 1N5822 TH|| 1  || [https://www.digikey.dk/product-detail/en/on-semiconductor/1N5822G/1N5822GOS-ND/1474217 1N5822G] || [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=1N5822&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=1n4007+smd ebay options] ||  Any 3-10A diode will do fine
+|-
+| D1, D3-D5 || diode 1N4007 smd || 4 || [https://www.digikey.dk/product-detail/en/vishay-semiconductor-diodes-division/VS-10BQ030-M3-5BT/VS-10BQ030-M3-5BTGI-ND/5134964 DIODE SCHOTTKY 30V 1A DO214AA] || [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=1n4007+smd&_sacat=0 ebay options] || Housing: DO-214AA / SMB
+|-
+| Diode || 1N5819 / S4 - smd || 5 || [https://www.digikey.com/products/en/discrete-semiconductor-products/diodes-rectifiers-single/280?k=1n5819&k=&pkeyword=1n5819&pv96=24&FV=ffe00118%2C1140003&quantity=0&ColumnSort=0&page=1&pageSize=25 Digi Options] || [https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=diode+s4&_sacat=0 ebay options] || SOD-123 or "DO-213AB, MELF (Glass)"
+
+
+|}
+
+===Fuse options===
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;"
+! ID !! Description !! Quantity !! Digikey Part Number (Description) !! Other supplier !! Notes
+|-
+| F1,F2 || Auto blade fuse / 1808   || 2 || ?d || ?o || ?n
+|-
+| F3 || TH fuse / 0603 fuse  || 1 || ?d || ?o || ?n
+|-
+| F4,F5 || Is currently a "PCB-wire fuse",<br>but will not protect the mosfets, only the rest of the PCB wires<br> options are: 1206,24V, 2A poly fuse  || 2 || ?d || [https://www.ebay.com/itm/10pcs-1206-2A-2000MA-24V-PolySwitch-SMT-SMD-Resettable-Fuse/182821175271?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649 ebay example] || ?n
+
+|}
+
+
+===Pin headers===
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;"
+! ID !! Description !! Quantity !! Digikey Part Number (Description) !! Other supplier !! Notes
+|-
+| 2p male || txt   || ? || ?d || ?o || ?n
+|-
+| 3p male || txt  || ? || ?d || ?o || ?n
+|-
+| 1 row x 8p female || txt  || 10 || ?d || ?o || ?n
+|-
+| 1 row x 2p female || txt  || 12 || ?d || ?o || ?n
+|-
+| 2 row x 2p female || txt  || 2 || ?d || ?o || ?n
+|-
+| 1 row x 4p female || txt  || 1 || ?d || ?o || ?n
+
+
+|}
+
+=Board assembly=
+I always find it easiest to solder in the smallest and lowest components first. 
+
+Once all components are soldered to the top, then it is advisable to solder in the pins on the bottom, that connects the shield to the Arduino. Because once the top-pins, jumpers and headers are soldered, it becomes very difficult to reach the solder points for the bottom pins, with the soldering iron, without also melting some of the header plastics.
+
+==Tight fit locations==
+=== 74LS125 chip===
+[[File:RAMPS_17B-74LS125.jpeg | 150px]]
+
+I find that it is easier to solder the chip, before too many components are placed around it.
+
+=== D2 diode===
+[[File:RAMPS 17B-D2-01.jpg | 150px]]
+
+Place the little (round) capacitor as close to the 74LS125 chip as possible, and as far back from the D2 mounting hole as possible. 
+
+Likewise place the larger (round) capacitor as far back from the D2 mounting hole as possible.
+
+=== Temperature===
+[[File:RAMPS_17B-temperature-components.jpeg | 150px]]
+
+It might be easier to first solder the capacitors, and then the three (R3) resistors.

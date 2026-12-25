@@ -1,0 +1,177 @@
+{{Languages|RepRap}}
+
+__NOTOC__
+<div id="mainPage.intro" style="border: solid 1px #aaaaaa;">
+<h1 id="mainPage.title" style="background:#eeeeee; color:#cf7606; padding: 0.4em; font-weight: bold; font-size: 200%;">Welkom op <span id="projectName" style="color:#005288;">RepRap.org</span></h1>
+<div id="mainPage.intro.text" style="padding:0px 10px 10px;">
+<table style="width: 100%;">
+<tr>
+<td style="width: 100%; vertical-align: top;">
+
+<b>RepRap</b> is de eerste [[wikipedia:Self-replicating machine|zichzelf-replicerende machine]] tot algemeen nut voor de mensheid.
+
+<b>RepRap</b> is een [[wikipedia:Free_software|open source]] [[wikipedia:3D printing|desktop 3D printer]] die in staat is plastic artefacten te printen. Veel onderdelen van een RepRap zijn gemaakt van plastic en een RepRap kan deze onderdelen kopieren. RepRap is een [[wikipedia:Self-replicating machine|zelf-replicerende machine]] - een die door iedereen kan worden gebouwd met de juiste materialen en genoeg tijd. Als je een RepRap bezit kun je nuttige dingen maken en je kan natuurlijk een  [[Media:Three_mendels_parent_children.jpg|RepRap printen]] voor [[Loaner Program|vrienden]]...
+
+'''RepRap gaat over het kunnen maken van zelf-replicerende machines''', en deze ontwerpen vrij te geven voor een ieder die er interesse in heeft. We gebruiken de techniek van 3D printen om dit te bereiken, maar andere manieren en technieken die zich kunnen zelf repliceren kunnen ook worden gepubliceerd.
+
+'''Reprap.org is een community project''', dat betekent dat het vrij staat om de meeste pagina's te editten op deze site. Of nog beter: nieuwe bijdragen te doen. Onze [[community portal]] en [[Development|Nieuwe Ontwikkelingen]] pagina's beschrijven hoe je kunt meewerken.  Gebruik de links hieronder en de links in de linkerkolom om de inhoud van deze site te verkennen. Ook  kun je enige content vinden in andere [[Translations|vertalingen]].
+
+'''RepRap''' wordt beschreven in de video rechts (Engelstalig).
+
+'''RepRap''' was de eerste van de goedkope 3D printers, en het RepRap Project stond aan de basis van de open-source 3D printer revolutie.  Het is de meest gebruikte 3D printer geworden onder de wereldwijde leden van de Maker Community:
+
+[[File:3D-printing-user-chart.png|center]]
+
+<small>Bron: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, ''Statistical Studies of Peer Production''.  [http://surveys.peerproduction.net/2012/05/manufacturing-in-motion/ Hier verkrijgbaar].</small>
+
+
+{| width="80%" align="center"
+| Een familie die een RepRap gebruikt om per jaar 20 producten te printen voor in en om het huis (ongeveer 0.02% van de aanwezige producten) kan ongeveer een besparing realiseren tussen de 220 en 1500 euro:<br />
+'''"...the unavoidable conclusion from this study is that the RepRap is an economically attractive investment for the average US household already."'''
+|-
+| <small>Source: B.T. Wittbrodt ''et al''., Life-cycle economic analysis of distributed manufacturing with open-source 3-D printers, [http://dx.doi.org/10.1016/j.mechatronics.2013.06.002 ''Mechatronics''].</small>
+|}
+
+</td>
+<td valign="top">
+<videoflash type="vimeo">5202148</videoflash>
+</td>
+</tr>
+</table>
+
+
+<center style="font-weight:bold;size=+5px">[[About|Over RepRap]]   |   [[The RepRap Object Library|RepRappable Objecten]]   |   [[Community portal|Community]]   |   [[RepRap help|Help en support]]</center>
+</div>
+</div>
+
+<br>
+<center style="font-weight:Bold;">Bouw een RepRap Machine</center>
+
+<center>Als je nog niet bekend bent met RepRap, begin dan met de [[Prusa|Prusa Mendel]] (als je grote volumes wilt bouwen) of de [[RepRapPro Huxley|Huxley]] (als je een kleine machine wilt).
+</center><br>
+
+<center>
+{| cellpadding="5px"
+|{{Notice2 | '''Prusa Mendel'''|height=auto;padding:10px 20px;|
+[[File:assembled-prusa-mendel.jpg|thumb|Prusa Mendel|x120px]]
+
+Full-sized RepRap, gericht op lage kosten en gemakkelijk te krijgen onderdelen
+* [[Prusa|Overzicht]]
+{{RepRap Links/nl|
+* |prefix=* |name=Prusa}}|align=left|
+}}
+
+
+|{{Notice2|'''MendelMax'''|height=auto;padding:10px 20px;|
+[[File:Mendelmax.jpg|x120px|thumb|MendelMax]]
+
+Full-sized RepRap gericht op stevige structuur en gemakkelijk in elkaar te zetten
+* [[MendelMax|Overzicht]]
+{{RepRap Links/nl|
+* |prefix=* |name=MendelMax}}|align=left|
+}}
+
+|-
+
+|{{Notice2|'''Wallace'''|height=auto;padding:10px 20px;|
+[[File:Wallace.jpg|x120px|thumb|Wallace]]
+
+Kleinere RepRap, ontworpen met minder onderdelen en minder complex om te bouwen
+* [[Wallace|Overzicht]]
+{{RepRap Links/nl|
+* |prefix=* |name=Wallace}}|align=left|
+}}
+
+|{{Notice2|'''Originele Mendel'''|height=auto;padding:10px 20px;|
+[[File:mendel.jpg|x120px|thumb|Original Mendel]]
+
+Het eerste Mendel ontwerp: volledig functioneel, maar ingewikkelder dan latere varianten
+* [[Mendel|Overzicht]]
+{{RepRap Links/nl|
+* |prefix=* |name=Mendel}}|align=left|
+}}
+
+|-
+
+|{{Notice2|align=left|'''RepRapPro Huxley'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-huxley.jpg|x120px|thumb|Huxley]]
+
+Kleiner RepRap ontwerp met minder onderdelen en beter verplaatsbaar.
+* [[RepRapPro Huxley|Overzicht]]
+* [[Mendel_Buyers_Guide|Hoe kom ik aan een RepRapPro Huxley]]
+* [[RepRapPro Huxley|Hoe bouw ik een RepRapPro Huxley]]
+* [[RepRapPro_Huxley_commissioning|Hoe gebruik ik een RepRapPro Huxley]]
+* [[RepRapPro Huxley improvements|RepRapPro Huxley verbeteringen]]
+}}
+
+|{{Notice2|align=left|'''RepRapPro Mendel'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-Mendel.jpg|x120px|thumb|Mendel]]
+
+RepRap ontwerp voor gebruik van meerdere materialen en kleuren-3D print.
+* [[RepRapPro Mendel/nl|Overzicht]]
+* [[Mendel_Buyers_Guide|Hoe kom ik aan een RepRapPro Mendel]]
+* [[RepRapPro Mendel|Hoe bouw ik een RepRapPro Mendel]]
+* [[RepRapPro_Mendel_commissioning|Hoe gebruik ik een RepRapPro Mendel]]
+* [[RepRapPro Mendel improvements/nl|RepRapPro Mendel verbeteringen]]
+}}
+
+|}
+
+</center>
+
+<br>
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin: 0px; padding: 5px 1em;">Recent Wiki Changes</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://reprap.org/mediawiki/index.php?title=Special:RecentChanges&feed=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+[[:Category:Community| ]]
+[[:Category:Categories| ]]
+
+
+<br>
+<center style="font-weight:Bold;">Legacy RepRap 3D Printers.  Deze ontwerpen zijn vervangen door meer recente exemplaren (dus bouw ze op eigen risico!).</center>
+
+<center>Als je nog niet bekend bent met RepRap, begin dan met de [[Prusa|Prusa Mendel]] (als je grote volumes wilt bouwen) of de [[RepRapPro Huxley|Huxley]] (als je een kleine machine wilt).
+</center>
+<br>
+
+<center>
+{| cellpadding="1px"
+|{{Notice2|'''De originele Huxley'''|height=auto;padding:10px 20px;|
+[[File:Mini-mendel.jpg|x120px|thumb|original Huxley]]
+
+De Originele Mini RepRap
+* [[Huxley|Overzicht]]
+<br><br><br><br>
+|align=left|
+}}
+
+
+|{{Notice2|'''Darwin'''|height=auto;padding:10px 20px;|
+[[File:All_3_axes_fdmd_sml.jpg|x120px|thumb|Darwin]]
+
+De eerste RepRap
+* [[Darwin|Overzicht]]
+<br><br><br><br>
+|align=left|
+}}
+
+|}
+
+</center>
+
+<br>
+
+[[Category:Community/nl| ]]
+[[Category:Categories/nl| ]]

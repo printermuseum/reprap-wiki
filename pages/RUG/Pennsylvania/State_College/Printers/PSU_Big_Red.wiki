@@ -1,0 +1,102 @@
+[[File:20131205_202322.jpg|right|x142px]]
+
+{| style="border: 1px solid lightgrey;" cellpadding="15" cellspacing="0"
+|[[File:BigRedLogo2.png‎|frameless|x110px]]
+|
+{|<onlyinclude>
+<!-- LINK TO THE PRINTER'S PAGE AND PRINTER'S NAME -->
+|[[RUG/Pennsylvania/State_College/Printers/PSU_Big_Red | Big Red]] <includeonly> <!-- PRINTER'S LOGO --> [[File:BigRedLogo2.png|link=RUG/Pennsylvania/State_College/Printers/PSU_Big_Red|25px|alt=Big_Red]] </includeonly> 
+<noinclude>
+|-
+|Color: 
+</noinclude>
+<!-- PRINTER'S COLOR -->
+|Red
+<noinclude>
+|-
+|Extruder: 
+</noinclude>
+<!-- EXTRUDER SIZE -->
+|.35mm
+<noinclude>
+|-
+|Temperature: 
+</noinclude>
+<!-- TEMPERATURE  -->
+|210C
+<noinclude>
+|-
+|Design: 
+</noinclude>
+<!-- DESIGN -->
+|Open Hybrid Mendel
+<noinclude>
+|-
+|Electronics: 
+</noinclude>
+<!-- ELECTRONICS -->
+|Rambo
+<noinclude>
+|-
+|Firmware: 
+</noinclude>
+<!-- FIRMWARE -->
+|Marlin
+<noinclude>
+|-
+|Operation Status:
+</noinclude>
+<!-- Operation Status -->
+| [[File:Thumb down.png|frameless|25px]]
+</onlyinclude>
+|}
+|}
+
+=Introduction=
+This is the page for the State College Rep Rap User Group's (SCRUG) 'Big Red' 3D printer. The printer was developed, assembled, and is currently operated by students in Penn State's Engineering Design 497J course and members of the 3D printing club. Our goal is to continuously tweak the printer until it is ready for distribution and sale to other departments in the University and local schools and businesses.
+
+This printer is mainly comprised of red frame pieces.  
+
+=Log=
+
+{|class="wikitable" border="1" style="border-collapse:collapse;
+!Date
+!Modification / Problem
+|-
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+|-
+|align="center" |12/05/2013
+|Occasional M999 Error. Recommended use for prints under 1 hour.
+|-
+|align="center" |12/03/2013
+|Plastic Spool being tangled fixed. Working well.
+|-
+|align="center" |09/04/2013
+|Tightened the Z-Axis/Motor holder (electronics side)
+|}
+
+
+=Gallery=
+
+<gallery>
+File:20131205_185811.jpg | Fall 2013
+File:BigRed2.jpg|
+File:BR2.jpg|
+File:BigRed3.jpg| 
+</gallery>
+
+=About this printer=
+
+This printer was printed and built by the following three indiviuals on the build team:
+
+*[[User:Gaz5013 | Graham Zimmerman]]
+*[[User:Bbv5002| Benjamin Buck Visnesky]]
+*[[User:Nmt5072 | Nithin Thomas]]
+*[[User:mbilyk |Michael Bilyk]]
+*[[User:Cjm5325 | Chris Morooci]]
+*[[User:dvw5235 | Di Wang]]
+*[[User:Kib5346 | Kunal Bansal]]
+
+We originally hoped to print all pieces in red, however due to the limited supply of red plastic we were forced to choose a different color.  This particular class has been producing 3D printers from scratch.  Most of the printers assembled are OHM printer models but each semester parts for the printers are being innovated and changed.  For example, a few structural pieces for our printer have been tweaked to better accommodate the use of our printers.  Also for our end stops we are transitioning from light sensors to touch sensors.  Another change is we are changing the electronics system of our printers to the RAMBo electronics.
+
+[[Category:RUG, Pennsylvania, State College]]

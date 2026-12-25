@@ -1,0 +1,331 @@
+{{Languages|CAM Toolchains}}
+__TOC__
+
+=Descripción general=
+Una cadena de herramientas CAM RepRap consiste en todos los elementos de software necesarios para crear modelos 3D imprimibles desde modelos de CAD para firmware. Para ayudar a visualizar esto a los nuevos usuarios, considere el diagrama de flujo a continuación:
+
+[[File:CAM flow.png|650px|center|CAM toolchain]]
+
+Un proceso hipotético software / CAM para un nuevo diseño sería:
+
+# Diseñar un nuevo modelo 3D en un paquete de CAD (por ejemplo: OpenSCAD, FreeCAD, ProEngineer, SolidWorks)
+# Exportar la geometría del diseño a un archivo. Stl
+# Generar rutas de movimiento y comandos de extrusión en formato Gcode por medio de un "slicing" del programa (por ejemplo: [[skeinforge]], [[repsnapper]], [[SFact]])
+# Utilice un paquete de software host para comunicar el Gcode a la impresora (por ejemplo: [[printrun]], [[repsnapper]], [[replicatorG]], [[Repetier-Host]])
+# Determinar cómo reacciona la impresora al Gcode mediante la configuración del firmware para el controlador de la impresora (por ejemplo, FiveD, [[Sprinter]], [[Teacup]], [[Marlin]], o el suyo propio!)
+
+Las siguientes listas contienen varios componentes de la cadena de herramientas disponibles y proporciona una comparación de sus características, componentes compatibles y cómo obtenerlos.
+
+Cabe señalar que la comparación de los programas de modelado CAD está fuera del alcance de este artículo. La cadena de herramientas de CAM suele ser independiente del programa CAD, ya que pueden aceptar los modelos estándar STL, como entrada, que casi todos los programas CAD pueden exportar directamente o por medio de plugins. Véase [[Useful_Software_Packages | Paquetes de útilidades de sotware]] para obtener una lista de los diversos del software CAD relacionados
+
+<br style="clear:both"/>
+
+=Configuraciones de trabajo=
+Hay una serie de [[:Category:Working Configuration|configuraciones de trabajo]] para RepRap.
+Por favor suba el suyo a una página nueva de la wiki, a continuación, agregue el texto
+ <nowiki>[[Category:Working Configuration]]</nowiki>
+a esa página para añadirlo a la lista existente.
+
+==Firmware==
+He aquí una breve lista del firmware activo para repraps:
+
+* [[FiveD]]
+* [[Sprinter]]
+* [[Marlin]]
+* [[Teacup Firmware]]
+* [[sjfw]]
+* [[Makerbot]]
+* [[Grbl]]
+
+Para obtener más detalles, consulte [[List of Firmware|Lista de Firmware]]
+
+== RepRap Drivers ==
+
+{|border="1" cellpadding="5" cellspacing="0" class="wikitable sortable"
+! Driver
+! Autor(s)
+! Firmware compatible(s)
+! Movimiento manual?
+! Control Manual del extrusor ?
+! Desactivar manualmente los motores PaP?
+! Control manual de la temperatura de la base?
+! Terminal de Gcode en vivo?
+! Carga desde tarjeta SD?
+! Entrada de GCode?
+! Entrada de Step-NC?
+! Compilador Gcode integrado?
+!class="unsortable"| Documentación
+!class="unsortable"| Descargar
+
+|-
+| [[EMCRepRap]]
+| [http://linuxcnc.org EMC] and [[Main Page|RepRap.org]]
+| Linux PC
+| {{true}}
+| 
+| 
+| 
+| 
+| {{false}}
+| 
+| 
+|{{false}}
+| [[EMCRepRap|wiki page]]
+| [[EMCRepRap|wiki page]]
+
+|-
+| [[Mendel_User_Manual:_Host_Software|RepRap Host Software]]
+| [[Main Page|RepRap.org]]
+| 5D GCode Interpreter, FiveD on Arduino, more?
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| {{false}}
+| 
+| {{true}}
+| {{false}}
+| {{true}}
+| [[Installing_RepRap_on_your_computer|install guide]], [[User_Manual:_Host_Software|user manual]]
+| [http://sourceforge.net/projects/reprap/ dev]
+
+|-
+| [[RepSnapper_Manual:Introduction|RepSnapper]]
+| Kulitorum et al.
+| 5D GCode Interpreter, 3D GCode Interpreter
+| {{true}}
+| {{true}}
+| {{true}} 
+use a Custom Button
+| {{true}} 
+use a Custom Button
+| {{true}}
+| 
+| {{true}}
+| {{false}}
+| {{true}}
+| [https://github.com/timschmidt/repsnapper/blob/master/doc/manual.asciidoc manual]
+| [https://github.com/timschmidt/repsnapper/downloads windows], [http://github.com/timschmidt/repsnapper src]
+
+|-
+| [[ReplicatorG]]
+| [[RRRF]]
+| Makerbot, [http://github.com/D1plo1d/ReplicatorG/tree/feature-5d-checksums 5D]
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| [http://replicat.org/installation install guide], [http://replicat.org/usage user manual]
+| [http://replicat.org/download stable]
+
+|-
+| send.py (bundled with SkeinForge)
+| Brendan Erwin and John Gilmore
+| 5D GCode Interpreter, 3D GCode Interpreter
+| {{false}}
+| {{false}}
+| {{false}}
+| {{false}}
+| {{false}}
+| {{false}}
+| {{true}}
+| {{false}}
+| {{false}}
+| [[ArduinoSend|user manual]]
+| [http://fabmetheus.crsndoo.com/latest builds]
+
+|-
+| [[Printrun]] AKA Pronterface
+| [[User:Kliment | Kliment]]
+| Sprinter, ...
+| {{True}}
+| {{True}}
+| {{True}}
+| {{True}}
+| {{True}}
+| {{True}}
+| {{True}}
+| 
+| {{false}}
+| [https://github.com/kliment/Printrun Github]
+
+|-
+| GCode-utils
+| Ralith
+| 5D GCode Interpreter?, 3D GCode Interpreter?
+| {{true}}
+| 
+| 
+| 
+| {{true}}
+| 
+| {{true}}
+| {{false}}
+| {{false}}
+| [http://ralith.github.com/reprap-utils/ Website]
+| [http://github.com/Ralith/reprap-utils src], [http://ralith.github.com/reprap-utils/reprap-utils.tar.bz2 linux binaries]
+
+|-
+| [https://github.com/repetier/Repetier-Host/wiki Repetier-Host]
+| repetier
+| [https://github.com/repetier/Repetier-Firmware Repetier-Firmware], Sprinter, Teacup, Marlin, ...
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| [https://github.com/repetier/Repetier-Host/wiki User manual]
+| [https://github.com/repetier/Repetier-Host/raw/master/setupRepetierHost.exe Windows] [https://github.com/repetier/Repetier-Host/raw/master/repetierHostLinux.tgz Linux] [https://github.com/repetier/Repetier-Host/raw/master/RepetierHostMacOSX.dmg Mac OS X]
+
+|-
+| [http://rebrep.blogfree.net RebRep]
+| RebRep
+| Sprinter, ...
+| {{true}}
+| {{true}}
+| {{false}}
+| {{false}}
+| {{true}}
+| {{false}}
+| {{true}}
+| {{false}}
+| {{false}}
+| [http://rebrep.blogfree.net/?pag=2 Docs]
+| [http://www.webalice.it/luce80/RebRep.exe Windows]
+
+|-
+|}
+
+<br/>
+'''Nota:''' algunos drivers como el [[User Manual: Host Software|RepRap Host Software]] figuran en esta lista y en los compiladores Gcode ya que sirven para ambas funciones sin embargo, para efectos de comparación de sus características se han dividido en los cuadros correspondientes.
+
+== Compiladores GCode, Etc. ==
+
+{|border="1" cellpadding="5" cellspacing="0" class="wikitable sortable"
+! Compilador
+! Autor(s)
+! Características compatibles del firmware
+! Entrada de STL?
+! Entrda de STL multiples?
+! Entrada de Step-NC?
+! Entrada de RFO?
+! Salida de GCode?
+! Salida de Step-NC?
+! Salida de RFOt?
+! Velocidad de compilación
+!class="unsortable"| Documentación
+!class="unsortable"| Descargard
+
+|-
+| [[Reprap host software]]
+| [[Main Page|RepRap.org]]
+| 5D
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| average
+| [[Installing_RepRap_on_your_computer|install guide]], [[User_Manual:_Host_Software|user manual]]
+| [http://sourceforge.net/projects/reprap/ dev]
+
+|-
+| [[RepSnapper]]
+| Kulitorum et al.
+| 5D, 3D
+| {{true}}
+| {{true}}
+| {{false}}
+| 
+| {{true}}
+| {{false}}
+| 
+| fast
+| see table above
+| see table above
+
+|-
+| [[SkeinForge]]
+| [http://fabmetheus.crsndoo.com Enrique]
+| 5D, 3D
+| {{true}}
+| {{false}}
+| {{false}}
+| 
+| {{true}}
+| {{false}}
+| {{false}}
+| average
+| [http://www.bitsfrombytes.com/wiki/index.php?title=Skeinforge manual]
+| [http://fabmetheus.crsndoo.com/ latest builds]
+
+|-
+| Netfabb Engine
+| Netfabb
+| 
+| {{true}}
+| 
+| 
+| 
+| 
+| 
+| 
+| very fast
+| 
+| [http://www.netfabb.com/engines.php latest release]
+
+|-
+| [[SuperSkein]]
+| [[User:MaskedRetriever|MaskedRetriever]]
+| 
+| {{true}}
+| 
+| 
+| 
+| {{true}}
+| 
+| 
+| fast
+| 
+| [http://github.com/MaskedRetriever/SuperSkein/ src], [http://github.com/MaskedRetriever/SuperSkein/downloads downloads]
+
+|-
+| [[Slic3r]]
+| alexj
+| 5D, 3D
+| {{true}}
+| {{false}}
+| {{false}}
+| {{false}}
+| {{true}}
+| {{false}}
+| {{false}}
+| fast
+| [https://github.com/alexrj/Slic3r/blob/master/README.markdown manual]
+| [http://slic3r.org/ latest builds]
+
+|-
+|}
+
+=Relacionado=
+*[[Template:My_Toolchain]]
+* [[x2sw]] es un paquete de cadena de herramientas de software host  - incluyendo Slic3r, Skeinforge y Printrun - empaquetados en un instalador de Windows.
+
+[[Category:Software/es| ]]
+[[Category:Firmware/es| ]]
+[[Category:Firmware development| ]]
+[[Category:Working Configuration]]
+[[Category:3D model manufacturing software/es| ]]
+[[Category:How to make Mendel]]
+ cellspacing=

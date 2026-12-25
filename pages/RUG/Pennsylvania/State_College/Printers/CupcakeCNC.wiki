@@ -1,0 +1,85 @@
+[[File:Unit_makerbot_cupcake.png]]
+
+<br style="clear: both" />
+----
+
+
+=Operating Specifications=
+
+{| class="wikitable" style="text-align: center;"
+!colspan=8 |Operating Specifications
+
+|-
+!Name
+!Status
+!Design
+!Electronics
+!Firmware
+!Extruder
+!Temperature
+!Comments
+|-
+
+<onlyinclude>
+|-
+|[[RUG/Pennsylvania/State_College/Printers/CupcakeCNC | Cupcake]] [[File:Unit_makerbot_cupcake.png|25px|link=RUG/Pennsylvania/State College/Printers/CupcakeCNC|alt=Cupcake]]
+</onlyinclude>
+|style="background-color: pink;"|Not Working
+|[http://www.makerbot.com/support/cupcake/troubleshooting/ Makerbot Cupcake]
+|[[Generation_3_Electronics|Generation 3]]
+|v3.1
+|Plastruder MK4
+|220C
+|Extruder clogs easily 
+|}
+
+=Current Status=
+
+{|class="wikitable" border="1" style="border-collapse:collapse;
+!Date
+!Notes
+|-
+
+<!-- ADD NEW COMMENTS TO THE LOG AFTER THIS LINE -->
+|-
+|24 April 2014
+|Cupcake extruder needs a new thermal barrier and some testing to stop clogging.  Suggest a different extruder compatible with the machine such as a paste extruder or a pen plotter.  
+|-
+|22 April 2014
+|Partially rebuilt hotend with new thermistor, removed ceramic tape, and tested again. 
+|-
+|11 April 2014
+|Thermal barrier is clogged.  Insulator retainer ring broke due to clog.  Printed a replacement on the Thing-O-Matic. 
+|-
+|8 April 2014
+|First successful test extrusion 
+|-
+|3 April 2014
+|Unclogged insulator and printed a new insulator retainer ring
+|-
+|20 February 2014
+|No trouble uploading firmware so the former documentation of this as an issue has been removed. 
+|-
+|16 February 2014
+|Thermal insulator is badly clogged.  Will need to be unclogged or replaced. 
+|-
+|}
+
+=Details=
+
+PSU Unit Cupcake CNC
+*Model: Makerbot Cupcake
+*Owner: StudioLab
+*Unit #: 001543
+* Batch XIV
+*Assembled: ???
+
+=Gallery=
+[[file:Maker_Bot5_12.JPG|300px]]
+
+[[User:Jarred|Jarred]] ([[User talk:Jarred|talk]]) 13:33, 3 May 2014 (PDT)
+
+<br><br><br><br>
+{{PSURUG}}
+
+[[Category:RUG, Pennsylvania, State College]]

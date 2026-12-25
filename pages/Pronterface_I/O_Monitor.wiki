@@ -1,0 +1,18 @@
+{{Development
+|status = beta
+|image = pronter_io_monitor.png
+|description = Input Output Monitor for printer control board
+|license = AGPLv3
+|author = cdaringe
+|categories = {{tag|Software}}
+|url = [http://www.cdaringe.net cdaringe.net]
+}}
+
+==Overview==
+The pronterface I/O monitor is small feature in dev by cdaringe.  The objective is to be an enhanced troubleshooting mechanism or printer "vitals" viewer.  SW fork will be posted [https://github.com/cdaringe/Printrun here].
+
+==Usage==
+*M105 SX
+:*Expansion of existing M105 code to increase printer feedback using S1.  Additional S codes shall be considered in the event that more dynamic plotting will be integrated using existing graphing libs.
+
+[[File:pronter_io_monitor.png|thumb|center|700px|PronterI/O Mon]]

@@ -1,0 +1,9 @@
+# Printable parts sources
+
+> From the RepRap wiki, <https://reprap.org/wiki/Printable_parts_sources>, revision 106708 of 2013-09-20. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
+
+1.  REDIRECT <a href="../pages/Printable_part_sources.md">Printable_part_sources</a>
+
+---
+
+First version 2013-09-20, 1 revision. Written by ReprapperMC.

@@ -1,0 +1,379 @@
+{{SinapTec}}
+{{Languages|SinapTec AT328.02}}
+
+'''SinapTec AT328.02''' is a 3D FDM printer controller board of very low cost, its operation is based on an [[Arduino Nano]] running a version of [[Teacup Firmware]]. The board layout is designed so that it can be manufactured by any hobbyist, it is a simple face plate with through-hole components. 
+
+{{Development
+|image = SinapTec AT328.02 - Foto.jpg
+|status = Working
+|name = SinapTec AT328.02
+|description = SinapTec AT328.02 
+3d printer controller board based on Arduino Nano.
+|license = [[GPL]]
+|author = SinapTec
+|reprap = RAMPS_1.4
+|categories = 
+{{tag|Electronics}}
+|cadModel = [http://forums.reprap.org/file.php?276,file=54831,filename=PCB.brd PCB (Eagle)]
+|url = 
+}}
+
+=Summary=
+* 1 Arduino Nano socket. 
+
+* 4 Pololu sockets (X,Y,Z and E) 
+
+* 3 Line in for X_MIN, Y_MIN and Z_MIN endstops. 
+
+* 2 Line in for Hotend and heated bed sensors.
+
+* 3 Mosfets outputs for Heater, Fan and Bed (this last with independent power supply).
+
+=Image Gallery=
+
+<gallery>
+Image:SinapTec AT328.02 - Foto.jpg
+Image:SinapTec - AT328.02 - Circuito.PNG
+Image:SinapTec_-_AT328.02_-_Listado_de_Materiales.PNG
+Image:SinapTec AT328.02_PCB.JPG
+Image:SinapTecAT328.02.png
+Image:SinapTecAT328.02_2.png
+Image:RenderPBC1.PNG
+Image:RenderPBC2.PNG
+Image:RenderPBC3.PNG
+Image:SinapTec_328.2.jpg
+Image:IMG_0345.JPG
+Image:SinapTec_AT328.02_Profesional.jpg
+Image:SinapTec_AT328.02_-_PCB_Profesional.jpg
+Image:Labels SinapTec AT328.02.PNG
+Image:SinapTec_AT328.02_-_STL.PNG
+
+</gallery>
+
+=Extra Files=
+
+[[File:TeaCup_-_CoreXY.zip]] (outdated, use [[Teacup Firmware#Simple Installation]])
+
+[[File:PCB.brd]] PCB.brd (EagleCAD software design)
+
+[[File:PCB_(Transferencia_de_Toner).pdf]] PCB diagram for transfer toner
+
+[[File:SinapTec.gcode.zip]] Gcode for PCB CNC Milling and Drilling
+
+[http://reprap.org/mediawiki/images/f/f7/Board.pdf Board schema in color pdf
+
+=Bill of Materials (BOM), English=
+{| class="wikitable"
+!align="left"|Number
+!align="left"|Item
+!align="left"|Description
+|-
+|3
+|MOSFET 
+|N-Channel MOSFET IRFZ44N-IR 50A 60V TO-220
+|-
+|3
+
+|1/4W Resistor, Carbon
+|CARBON RESISTOR 1/4W 5% 10ohm
+|-
+|3
+|1/4W Resistor, Carbon
+|CARBON RESISTOR 1/4W 5% 100kohm
+|-
+|4
+|1/4W Resistor, Carbon
+|CARBON RESISTOR 1/4W 5% 1.8kohm
+|-
+|2
+|1/4W Resistor, Carbon
+|CARBON RESISTOR 1/4W 5% 4.7kohm
+|-
+|3
+|LED
+|LED 3MM STANDARD RED 8MCD 60° 
+|-
+|1
+|LED
+|LED 3MM STANDARD GREEN 8MCD 60 
+|-
+|1
+|DIODE
+|1N4007 DIODE RECTIFIER 1A 1000V
+|-
+|2
+|CAPACITOR
+|ELECTROLYTIC CAPACITOR 10uF  50V RADIAL (5 X 11 MM)
+|-
+|4
+|CAPACITOR
+|ELECTROLYTIC CAPACITOR  470uF  16V RADIAL (8 X 14MM)
+|-
+|2
+|CAPACITOR
+|CERAMIC CAPACITOR 100nF  50V 
+|-
+|1
+|VOLTAGE REGULATOR
+|LM7805 5V 1.5A T0-220
+|-
+|5
+|SCREW TERMINAL
+|Screw Terminal 2P (2 hole) 5mm 8A 300VAC
+|-
+|12
+|JUMPERS
+|MINI JUMPER 6.5MM 
+|-
+|1
+|HEADER PIN
+|Pin Header 1x40 Male 2.54 mm
+|-
+|3
+|HEADER PIN
+|Pin Header 1x40 Female 2.54 mm
+|}'''
+
+[https://octopart.com/bom-lookup/CsolcTj2 Octopart, TEST ONLY]
+
+=Board Connection Diagram Pin Out=
+
+[[File:SinapTec_vAT328-02_Connection_Diagram.png]]
+
+===Warnings===
+
+<font color="red">Reversing +/- or otherwise incorrectly connecting power can destroy your electronics and cause fire hazard.
+
+Incorrectly inserting stepper drivers will destroy your electronics and cause a fire risk. Always make sure power and USB is disconnected when removing or adjusting stepper drivers. Always make sure to insert drivers in correct orientation and in the socket correctly.
+
+The endstop pins are Signal - GND - VCC, instead of the VCC - Sig - GND like the rest of RepRaps boards. Make sure to wire them correctly. This is done to allow squeezing fatter traces on the printable board.
+
+DON'T secure SinapTec AT328.02 with conductive screws through both mounting holes.  The screw may cut into the positive trace creating a HIGH current short.</font>
+
+
+=Best Practices=
+
+ A best practice is a technique or methodology that, through experience and research, has proven to reliably lead to a desired result.
+
+Use a more [[ruggedisation|rugged]] choice of MOSFET.
+Use a suitable high power fuse to the hot-end and the heated bed.
+A cooling fan is recommended
+
+=Development=
+
+'''Ruggedisation'''
+
+Make the board more resistant to extreme situations:
+Electrics
+Climate
+Salt water
+Misuse/human error/poor handling
+
+Usage environment:
+Offshore, on a ship or a vessel
+
+*Active cooling over the electronics with a 80mm cooler is recommended.
+
+
+{|class="wikitable floatright" style="text-align:center;
+
+!align="Middle"|12v 80mm Cooler  
+|-
+|[[File:80mm_Cooler.jpg|200px|thumb]]
+|}
+
+*To avoid overheating or the use of heatsink is recommended to change the hotbed's mosfet for one of better quality, such as a IRLB3034, IRLB8743, or similar.
+
+
+*It higly recommended to place a fuse on power input of 5A and 10A (or 11A to match [[RAMPS]]) for the bed.
+
+{|class="wikitable floatright" style="text-align:center;
+
+!align="Middle"|ATO / ATC Fuse 
+!align="Middle"|Cartridge Fuse
+|-
+|[[File:fusible1.jpg|200px|thumb]]
+|[[File:fusible2.jpg|200px|thumb]]
+|}
+
+<br clear="all"/>
+
+=Drivers Characteristics and Configuration=
+
+The following table compares the DRV8825 vs A4988 driver that can be used on this board.
+
+[[File:Stepper_drivers_a4988_drv8825_3a.jpg|400px|thumb|A4988 - DRV8825]]
+
+{| class="wikitable" border="1"
+|-
+! scope="col" | 
+! scope="col" | A4988
+! scope="col" | DRV8825
+
+|-
+| Availability || very widely available || widely available  
+|-
+| Approx. price || $6.80 / 5 pieces || $10 / 5 pieces
+|-
+| Max. theoretical current || 2A || 2.5A
+|-
+| Max. microsteps || 16 || 32
+|-
+| PCB color || Green / Red || Purple 
+|-
+| Stepper current adjust. trimpot || Yes, near Dir pin || Yes, near En pin 
+|-
+| Typical Rs value || 0.05 Ohm or<br>0.1 Ohm or<br>0.2 Ohm || 0.1 Ohm 
+|-
+| Vref formula (*) || I_TripMax= Vref/(8*Rs) || I_TripMax= Vref/(5*Rs)
+|-
+| Thermal Overload Protection (**) || Yes || Yes
+|-
+| PCB layers || 2 || 4 
+|-
+| Small heatsink included (***) || Almost always || Sometimes not
+|-
+| Active cooling required? || Recommended || Recommended
+|-
+| IC packaging || 5x5mm 28-lead QFN || 9.7x6.4mm 28HTSSOP
+|-
+ 
+|}
+
+Note that some important technical characteristics from the respective datasheets of the ICs are not directly comparable. For example, the DRV8825 is fully specified in terms of thermal characteristics, the A4988 is not. Another important characteristic that unfortunately is not directly comparable is RDSon, which is specified at different current levels in the respective IC datasheets.
+
+
+'''(*) Adjusting the stepper driver current'''
+
+See these instructions: [[Pololu_stepper_driver_board#Tuning_motor_current]].
+
+'''(**) Temperature Overload Protection'''
+
+It is very important to keep the stepper driver ICs below a certain temperature during printing, since both ICs feature thermal overload protection that when triggered (typically when the die reaches a temperature of around 150~160 C), shuts down the output stages i.e. halts all commands to the affected stepper and in doing so, ruins the part being printed.
+
+'''(***) Heatsinks'''
+
+It is not yet determined how much of a real impact the small aluminum heatsinks  have on cooling the ICs, as both stepper driver ICs depend much more on proper PCB layout and solder pad contact (as well as proper airflow, remember!) for heat dissipation, rather than on dissipation through the top of the IC package. This is because both stepper driver ICs have an exposed metal pad '''under''' the chip that contacts the PCB and this is the "path of least resistance" for heat dissipation. The secondary path for heat dissipation is through the package leads and in this aspect the DRV8825 provides for possibly slightly better power dissipation compared to the leadless A4988. It is my understanding that dissipation through the top of the ICs is almost irrelevant here.
+
+=Build Instructions=
+
+[http://3.bp.blogspot.com/-NhWK5nTSbfQ/VW5fhs5WzOI/AAAAAAAAB9o/lLFjKzmk808/s1600/Labels.PNG  Parts layout]
+[http://2.bp.blogspot.com/-latBEwWQkfQ/VUgT5d1NMxI/AAAAAAAAB14/5uB-NqgZxtk/s1600/ControladoraSinapTec-Materiales.PNG Parts layout v2]
+
+Teacup firmware: [https://github.com/vdirienzo/Teacup_Firmware   config.SinapTec-vAT328-02.h] (outdated, use [[Teacup Firmware#Simple Installation]])
+
+==Jumpers Configuration==
+
+
+{| class="wikitable"
+! colspan="4" style="text-align: center; font-weight: bold;" | A4988
+! 
+! colspan="4" style="text-align: center; font-weight: bold;" | DRV8825
+|-
+| style="font-weight: bold;" | Jumper 1
+| style="font-weight: bold;" | Jumper 2
+| style="font-weight: bold;" | Jumper 3
+| style="font-weight: bold;" | Microstep 
+Resolution
+| style="font-weight: bold;" | 
+| style="font-weight: bold;" | Jumper 1
+| style="font-weight: bold;" | Jumper 2
+| style="font-weight: bold;" | Jumper 3
+| style="font-weight: bold;" | Microstep 
+Resolution
+|-
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Full Step
+| 
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Full Step
+|-
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Half Step
+| 
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Half Step
+|-
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | 1/4 Step
+| 
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | 1/4 Step
+|-
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | 1/8 Step
+| 
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | 1/8 Step
+|-
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/16 Step
+| 
+| style="text-align: center;" | No
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/16 Step
+|-
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| 
+| style="text-align: center;" | Yes
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/32 Step
+|-
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| 
+| style="text-align: center;" | No
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/32 Step
+|-
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| style="text-align: center;" | ---
+| 
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | Yes
+| style="text-align: center;" | 1/32 Step
+|}
+
+ '''Notes:''' 
+ *Jumpers need to be installed under each stepper driver.
+ *1/16 Microstep Resolution is the default thats being used.
+
+== Datasheets ==
+* [http://www.allegromicro.com/en/Products/Motor-Driver-And-Interface-ICs/Bipolar-Stepper-Motor-Drivers/A4988.aspx A4988]
+* [http://www.ti.com/lit/ds/symlink/drv8825.pdf DRV8825]
+
+=External Links=
+[http://forums.reprap.org/read.php?276,499849,page=1 Development forum]
+
+[http://reprap.org/wiki/Teacup_Firmware WIKI Firmware page]
+
+[http://www.sinaptec2.blogspot.com.ar/ SinapTec's Blog]

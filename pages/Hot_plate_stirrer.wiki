@@ -1,0 +1,35 @@
+[[File:Hot_plate_stirrer.jpg|640px]]
+
+[[File:Hot_plate_stirrer_inside.jpg|640px]]
+
+[[File:Hot_plate_stirrer_heater_motor.jpg|640px]]
+
+[[File:Hot_plate_stirrer_stir_bar.jpg|320px]]
+
+=Electronics=
+==main board==
+*Schematic : http://reprap.org/wiki/File:Hot_plate_stirrer_motherboard_schematic.pdf
+*Board : http://reprap.org/wiki/File:Hot_plate_stirrer_motherboard_board.pdf
+*PCB : http://reprap.org/wiki/File:Hot_plate_stirrer_motherboard_pcb.pdf
+*Kicad project files : http://reprap.org/wiki/File:Hot_plate_stirrer_mainboard_kicad_files.zip
+*firmware : http://reprap.org/wiki/File:Agit_v01.zip
+
+==dc-dc converter==
+*Schematic : http://reprap.org/wiki/File:Hot_plate_stirrer_dc-dc_schematic.pdf
+*Board : http://reprap.org/wiki/File:Hot_plate_stirrer_dc-dc_board.pdf
+*PCB : http://reprap.org/wiki/File:Hot_plate_stirrer_dc-dc_pcb.pdf
+*Kicad project files : http://reprap.org/wiki/File:Hot_plate_stirrer_dc-dc_kicad_files.zip
+
+==stepper driver==
+*Schematic : http://reprap.org/wiki/File:Hot_plate_stirrer_stepper_driver_schematic.pdf
+*Board : http://reprap.org/wiki/File:Hot_plate_stirrer_stepper_driver_board.pdf
+*PCB : http://reprap.org/wiki/File:Hot_plate_stirrer_stepper_driver_pcb.pdf
+*Kicad project files : http://reprap.org/wiki/File:Hot_plate_stirrer_stepper_driver_kicad.zip
+
+==heater driver==
+*Schematic : http://reprap.org/wiki/File:Hot_plate_stirrer_pwr_schematic.pdf
+*Board : http://reprap.org/wiki/File:Hot_plate_stirrer_pwr_board.pdf
+*PCB : http://reprap.org/wiki/File:Hot_plate_stirrer_pwr_pcb.pdf
+*Kicad project files : http://reprap.org/wiki/File:Hot_plate_stirrer_pwr_kicad.zip
+
+[[Category:Gadget]]

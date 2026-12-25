@@ -1,0 +1,84 @@
+{{Languages|Community portal}}
+
+{{RepRapWiki Meta Header}}
+
+<div style="border-bottom:1px solid #DDD; border-right:1px solid #DDD; margin-right:-1px;">
+<div style="border:1px solid #AAA; background-color:#FFFFFF; padding-left:6px;">
+<div style="float:right; background-color:#F7F7F7; padding:10px; padding-right:20px; border-left:1px solid #CCC; border-bottom:1px solid #DDD; border-right:1px solid #DDD; border-top:1px solid #FAFAFA; margin-left:50px;">
+<div style="font-size:90%; text-align:center;">'''Contents'''</div>
+<div style="text-align:left;">
+[[#Raak Betrokken!|1 Raak betrokken!]]<br />
+[[#Helping out|2 Hoe je kunt helpen]]<br />
+[[#Blogs and Resources|3 Blogs en Informatiebronnen]]
+</div></div>
+<h1 style="margin-top:.1em; padding-left:5px; text-align:left; margin-bottom:.2em; border-bottom:0; font-weight:bold;">
+Community portal
+</h1>
+<div style="font-size:120%; margin-bottom:10px; text-align:left; padding-right:5%; line-height:150%; color:#222; padding-left:5px;">Dit is de community portal. Dit is 'the place to be' om uit te vinden wat er gaande is binnen het RepRap project. Kom in contact met collega RepRappers, zie wat er nog gedaan moet worden om het project te verbeteren en vertel nieuws of huidige activiteiten die plaatsvinden in het RepRap 'Universum'. 
+</div><div style="clear:both;"></div></div></div>
+__NOTOC__
+
+==Raak Betrokken!==
+===Internet relay chat channel===
+The internet relay chat (IRC) channel [irc://chat.freenode.net/#reprap #RepRap] on freenode is a fairly active community gathering point for many RepRappers. If you need specific help or want to get involved the IRC channel is a good place to do so.
+
+If you are unfamiliar with IRC you can use your web browser.  Just click http://webchat.freenode.net/?channels=reprap to join the channel.
+
+* '''Quick Link:''' [irc://chat.freenode.net/#reprap RepRap IRC]
+*[[IRC|More Details]] ( including country-specific channels )
+
+===Community forum===
+The [http://forums.reprap.org/ RepRap community forum] has a lot of information of current RepRap community events. It is a good place to get in touch and collaborate with RepRappers across the world. There is a certain amount of redundancy in the forum and IRC but it seems to work out.
+
+* '''Quick Link:''' [http://forums.reprap.org/ RepRap Forums]
+
+===Local User Groups and Hackerspaces===
+Of particular interest for new RepRappers is the [http://forums.reprap.org/index.php?19 RepRap User Group (RUG) forums] which provide local hubs for RepRappers. If you are looking to find local help building a RepRap your local [http://forums.reprap.org/index.php?19 RUG forum] or [http://hackerspaces.org/wiki/List_of_Hacker_Spaces hackerspace] may be the best place to start.
+
+There are also [[:Category:RUG|RUG wiki pages]] available for some of the RUGs, although many of these are incomplete.
+
+==Helping out==
+: ''Main: [[RepRap help]]''
+===Development===
+The RepRap project is community driven so helping out can be as simple as making a new extension and blogging about it or posting it in the [[:Category:Development|Development Catalog]].
+
+Official software and hardware sources are stored on the [http://sourceforge.net/projects/reprap/develop/ RepRap Sourceforge SVN]. If you wish to contribute a patch or bug report the RepRap project uses [http://sourceforge.net/tracker/?group_id=159590 Sourceforge's issue tracker] or you can contact [[User:AdrianBowyer|Adrian]] directly if you are interested in gaining commit access although generally the issue tracker is a much faster route to having your patch accessible.
+
+===Documentation===
+Lets face it, the documentation is sloppy and you've probably got some ideas on how to fix that. Go for it! This mediawiki is open to edit, if you run into troubles or aren't sure how to edit the pages you see here check out the [[RepRap help|help page]] (although that page is also a bit of a mess.. seems a bit of a cyclic problem).
+
+You can find more info on the RepRap documentation and the tasks that need be done at the [[Wiki Administration]] portal.
+
+There is also potentially some interest in doing some RepRap [[Collaborative Publications]] however it might be best to ask around on IRC or the forums to see if anyone is currently interested.
+
+In particular, many people think it would be a wonderful thing to simplify the design and document the design in enough detail that a couple of 13-year-olds could build a RepRap: [[education]].
+
+===Donations===
+Your financial contribution will help the RepRap development team in many ways; we always put our donations to good use. Whether it's investing in better tools, new motors, or more finely tuned extruders, we guarantee your donation directly supports our growth as an efficient community of makers. Ultimately, your monetary contribution allows us to continue our progress, making better and better printers with every dollar.
+* [http://sourceforge.net/donate/index.php?group_id=159590 RepRap Donation Page]
+* [http://www.cafepress.ca/reprap RepRap CafePress Shop] for mugs, tee shirts, mouse mats and the like
+
+<span id="Guidelines">
+
+== Blogs and Resources ==
+
+=== RepRapper Blogs ===
+* [http://pipes.yahoo.com/davidbuzz/reprap_aggregation_pipe Reprap Aggregation Pipe ( aka Blog of Blogs )] <- best place to find all the RepRap blog updates
+* [http://blog.reprap.org/ Core Team Blog ] - A official blog of the RepRap Core Team
+* [http://builders.reprap.org/ Builders Blog ] - A second RepRap blog for the RepRap community
+* [[Builders/Links_and_Blogs|Links and Blogs]] -  A collection of links to different blogs and websites which deal directly with RepRap, or are of Interest to RepRappers.
+
+=== Contributors ===
+* While there are [[Admin]]s, we try to not put specific people onto a throne. That means: everybody doing a contribution to this wiki or this project is a contributor. You can look at their [[Special:ActiveUsers|activity]].
+
+=== Other Resources ===
+
+* [[MediaMain| Press coverage of RepRap]]
+* [http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=117099291054388532447.0004409098b1c5b712553  RepRap World Map]
+* [[RelatedSites | Related sites]]
+* [[Builders/Links and Blogs]]
+* [[DeveloperBookshelf | Developer Bookshelf]] - A set of eBooks which capture some of the early development of the project.  Currently consists of collections of various blog posts from core RepRap developers.
+* [http://reprap.development-tracker.info RepRap Development Tracker] - An external web application which aims to be a registry of 3D printing developments across a range of websites, such as github, Thingiverse, and this wiki.
+
+
+[[Category:Community/nl| ]]

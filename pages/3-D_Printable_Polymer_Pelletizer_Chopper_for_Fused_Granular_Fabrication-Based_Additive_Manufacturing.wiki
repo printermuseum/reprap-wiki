@@ -1,0 +1,50 @@
+{{MOST}}
+
+
+==Source==
+*  Aubrey L. Woern and Joshua M. Pearce. 3-D Printable Polymer Pelletizer Chopper for Fused Granular Fabrication-Based Additive Manufacturing. ''Inventions'' 2018, 3(4), 78; https://doi.org/10.3390/inventions3040078 [https://www.academia.edu/37860682/3-D_Printable_Polymer_Pelletizer_Chopper_for_Fused_Granular_Fabrication-Based_Additive_Manufacturing open access]
+** Just the code: https://osf.io/6t4dn/
+** STLs alone: https://www.youmagine.com/designs/3-d-printable-polymer-pelletizer-chopper-for-fused-granular-fabrication-based-additive-manufacturing
+
+==Abstract==
+[[image:OSpellets.JPG|right|600px]]  Although distributed additive manufacturing can provide high returns on investment, the current markup on commercial filament over base polymers limits deployment. These cost barriers can be surmounted by eliminating the entire process of fusing filament by three-dimensional (3-D) printing products directly from polymer granules. Fused granular fabrication (FGF) (or fused particle fabrication (FPF)) is being held back in part by the accessibility of low-cost pelletizers and choppers. An open-source 3-D printable invention disclosed here allows for precisely controlled pelletizing of both single thermopolymers as well as composites for 3-D printing. The system is designed, built, and tested for its ability to provide high-tolerance thermopolymer pellets with a number of sizes capable of being used in an FGF printer. In addition, the chopping pelletizer is tested for its ability to chop multi-materials simultaneously for color mixing and composite fabrication as well as precise fractional measuring back to filament. The US$185 open-source 3-D printable pelletizer chopper system was successfully fabricated and has a 0.5 kg/h throughput with one motor, and 1.0 kg/h throughput with two motors using only 0.24 kWh/kg during the chopping process. Pellets were successfully printed directly via FGF as well as indirectly after being converted into high-tolerance filament in a [[recyclebot]].
+
+==Keywords==
+ additive manufacturing;[[Circular economy]]; Distributed recycling; [[Energy conservation]]; Polymer recycling; [[Sustainable development]]; [[distributed manufacturing]]; [[life cycle analysis]]; [[recycling]]; [[recyclebot]]; [[3-D printing]]; [[Open source hardware]]; [[Open hardware]];  [[RepRap]]; Recycling; Polymers; Plastic; [[Recyclebot]]; Waste plastic; Composites; Polymer composites; Extruder; Upcycle;  Materials science;additive manufacturing; distributed manufacturing; open-source; extruder; upcycle; 3-D printing; waste plastic;
+
+==See Also==
+* [[Fused Particle Fabrication 3-D Printing: Recycled Materials’ Optimization and Mechanical Properties]]
+* [[Recyclebot]]
+** [[RepRapable Recyclebot: Open source 3-D printable extruder for converting plastic to 3-D printing filament]]
+** [[Improving recyclebot concepts]]
+* [[Tightening the loop on the circular economy: Coupled distributed recycling and manufacturing with recyclebot and RepRap 3-D printing]]
+* [[Energy Payback Time of a Solar Photovoltaic Powered Waste Plastic Recyclebot System]]
+* [[Wood Furniture Waste-Based Recycled 3-D Printing Filament]]
+* [[Life cycle analysis of distributed recycling of post-consumer high density polyethylene for 3-D printing filament]]
+* [[Evaluation of Potential Fair Trade Standards for an Ethical 3-D Printing Filament]]
+* [[Mechanical Properties of Components Fabricated with Open-Source 3-D Printers Under Realistic Environmental Conditions]]
+* [[Mechanical testing of polymer components made with the  RepRap 3-D printer]] 
+* [[Development and feasibility of applications for the RepRap 3-D printer]] 
+* [[Life cycle analysis of distributed polymer recycling]]
+* [[Solar powered distributed customized manufacturing]]
+* [[Distributed recycling of post-consumer plastic waste in rural areas]]
+* [[Ethical Filament Foundation]]
+* [http://www.economist.com/news/science-and-technology/21565577-new-manufacturing-technique-could-help-poor-countries-well-rich-ones Economist article on U. of Washington's HDPE boat], [http://open3dp.me.washington.edu/2012/07/woof-rocks-the-boat/ Oprn3dp.me]
+----
+* Cruz, F., Lanza, S., Boudaoud, H., Hoppe, S., & Camargo, M. Polymer Recycling and Additive Manufacturing in an Open Source context: Optimization of processes and methods. http://sffsymposium.engr.utexas.edu/sites/default/files/2015/2015-127-Cruz.pdf
+* https://ultimaker.com/en/resources/52444-ocean-plastic-community-project
+
+==In the News==
+* [http://www.3ders.org/articles/20181128-researchers-at-michigan-technological-university-invent-3d-printable-polymer-pelletizer-chopper.html Michigan Tech researchers invent 3D Printable Polymer Pelletizer Chopper ] 3Ders 105k [https://www.longroom.com/discussion/1270572/michigan-tech-researchers-invent-3d-printable-polymer-pelletizer-chopper Long Room]
+* [https://3dprint.com/230737/cutting-costs-with-an-open-source-material-pelletizer/ Cutting 3D Printing Costs with an Open Source Material Pelletizer ] 3D Print 48k, [http://blog.ichibanelectronic.com/3d-printers/cutting-3d-printing-costs-with-an-open-source-material-pelletizer-3dprint-com/ Ichiban Electronic]
+* [https://3dprintingindustry.com/news/make-your-own-filament-with-this-3d-printable-pelletizer-from-mtu-144747/ Make your own filament with this 3D Printable Pelletizer from MTU] 3D Printing Industry 63.5k
+* [http://www.stamparein3d.it/il-chopper-per-pelletizzatore-il-polimerico-stampabile-in-3d-dalla-michigan-technological-university-27144-2/ Il chopper per pelletizzatore il polimerico stampabile in 3d dalla Michigan Technological University] Stamperein 3D
+* [https://3druck.com/forschung/forscher-aus-michigan-entwickeln-einen-3d-gedruckten-polymer-granulator-zerhacker-1977940/ Forscher aus Michigan entwickeln einen 3D-gedruckten Polymer-Granulator-Zerhacker ] - 3DRuck
+* [https://hackaday.com/2018/12/05/the-filament-pelletizer-for-fused-granular-fabrication/ The Filament Pelletizer For Fused Granular Fabrication] Hackaday 9.2k
+
+[[Category:Polymer recycling]]
+[[Category:3D printing]]
+[[Category:Recycling]]
+[[Category:Polymers]]
+[[Category:Plastic]]
+[[Category:Plastic bottles]]

@@ -1,0 +1,88 @@
+{{NotOpenSource | missing = Does not provide files sufficent to make a copy ( gerber and schematic is not enough )}}
+{{note|'''This page is flagged as Advertising.'''
+This page is found to exist for the sole purpose of Advertising, This page will eventually be removed.
+Reason: Not Open-Source
+Proposed removal date: March 1st 2017
+Please use the discussion page for any questions or comments regarding this notice
+}}
+
+
+{{Development
+|name = Alligator Board
+|description = Alligator Board
+|status = working
+|license = [[CC-BY-NC-SA]]
+|author = 3D Artists
+|cadModel = [https://github.com/3dartists/AlligatorBoard Github]
+|url = [http://www.3dartists.org 3D Artists]
+|image = 3dArtists-AlligatorBoard-RepRap-2.jpg
+|categories = {{tag|Electronics}}
+}}The '''Alligator Board''' is designed to be a complete and reliable solution as RepRap 3D printer electronic control board. The base module features everything you need to build a standard 3D printer, and with the expansion piggy this is the most complete solution for complex 3D printer.
+
+It is based on the 32 bit Cortex M3 ATSAM3X8EA microcontroller (Arduino Due CPU). This represents a big step towards greater computing power, compared to the existing solution based on 8 bit mcu. This product is well suited for any kind of 3D printer, and is the ideal solution for Delta models, requiring more complex computation.
+
+[[File:Alligator-presentation.jpg|right|600px]]
+
+==== Main Features ====
+
+Main Features:
+
+* CPU Cortex M3 Atmel ATSAM3X8EA-AU, Arduino-Due-Compatible
+* High Current connector for power input, bed and hot-end heaters
+* No STOP Printer Filter Power Supply Input 12-24Vdc
+* 4 Stepper Motor driver based on Texas Instrument DRV8825, running at 1/16 or 1/32 microcstep, up to 2.5A '''firmware configurable current and step size''' - no trimmer and no dip-switch
+* 6 End-Stop input compatible with both mechanical and optical/magnetic solution
+* High current Hot-End Heater driver output (High-Current connector)
+* High current Bed Heater driver output (High-Current connector)
+* 2 Precision analog input for temperature measurement with RTD (compatible with external adapter for thermocouple) 4k7,1k pull-up selectable via dip-switch
+* 2 External FAN output with PWM speed control
+* External 32Mbit Flash memory, in addition to the 64Kbit EEPROM
+* USB to Virtual COM port interface (micro USB connector)
+* Native USB port (micro USB connector)
+* '''microSD''' Slot
+* 10/100 '''Ethernet''' Port with unique MAC address pre-programmed chip
+* Expansion connector with 3 UART or 6 GPIO with firmware selectable +3V3/+5V logic levels
+* 26pin '''Raspberry-PI''' direct connection for printing and firmware update.
+* 3 Generic PWM open drain output for general porpouse application (ex. RGB LED)
+* Expansion connectors for user customizable piggy module
+* Marlin Firmware porting available
+* Repetier Firmware porting available
+* Klipper Firmware porting available
+
+== Piggy MultiExtruder Expansion ==
+
+'''With Piggy module you can add other three extruders!'''
+
+[[File:Alligator-piggy-expansion.jpg]]
+
+
+
+== Perfect for Standard machine, suitable for Delta printer ==
+
+[[File:Alligator-on-deòta-printer.jpg|600px]]
+
+
+
+== Direct connection to RaspberryPi world.. ==
+
+[[File:Alligator-Raspberry.jpg|600px]]
+
+
+
+== Wiring Scheme ==
+'''Wiring Scheme Example:'''
+
+[[File:AlligatorBoard_WiringScheme.jpg]]
+
+
+== Links ==
+* [http://www.3Dartists.org 3D Artists Home Page]
+* [https://github.com/3dartists/AlligatorBoard Alligator Board Repository on GitHub (schematic and gerber files)]
+* [https://github.com/MagoKimbra/MarlinKimbra4due MarlinKimbra4Due Marlin Firmware 32bit porting for Alligator Board]
+* [https://github.com/3Dartists/Alligator-Repetier-Firmware Alligator Board Repetier Firmware on GitHub]
+* [https://www.facebook.com/3Dartists.org 3D Artists Facebook Page]
+
+== Further reading ==
+
+* [[List of electronics]]
+* [[Comparison of Electronics]]

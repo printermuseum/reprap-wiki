@@ -1,0 +1,277 @@
+{{RepRapNavigation|name=GUS Simpson|optional_field=electronics and calibration}}
+__NOTOC__
+=== Printed Parts ===
+It is recommended to print these parts in PLA at a 0.3mm layer height, 3 perimeters, 25% infill, and three top and bottom solid layers.  It is also recommended to print HUB BOTTOM.stl, BOWDEN NUT.stl, and LOCK NUT.stl at a 0.2mm layer height due to the threads contained in these parts.  HUB BOTTOM.stl should be printed with at least 50% infill as this part holds the whole assembly together in the center.  Using these settings, it should take roughly 750-800 grams of PLA and depending on your slicing settings anywhere from 40-45 hrs to print.
+
+{| class="wikitable"
+!Quantity
+!Part Name
+!Comment
+!Photo
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> Shoulder </p>
+|<p align="center"> This part is the bottom of GUS's arms, also used as extruder mount and for holding base plates together </p>
+|[[File:SHOULDER.png|100px]]
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> Motor arm </p>
+|<p align="center"> This part is the hardest one to print, and it serves as motor holder as well as the manipulator part </p>
+|[[File:MOTOR_ARM.png|100px]]
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> Slave arm </p>
+|<p align="center"> This part is used as a third part of manipulator, and connects to the Hub. </p>
+|[[File:SLAVE_ARM.png|100px]]
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> Pulley </p>
+|<p align="center"> It is better to make steel pulley if you can</p>
+|[[File:PULLEY.png|100px]]
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Hub bottom </p>
+|<p align="center"> The bottom of the hub with hotend mount, partially compatible with [[Kossel|Kossel]]</p>
+|[[File:HUB_BOTTOM.png|100px]]
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Hub center </p>
+|<p align="center"> The center of the hub</p>
+|[[File:HUB_CENTER.png|100px]]
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Hub top </p>
+|<p align="center"> The top of the hub</p>
+|[[File:HUB_TOP.png|100px]]
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Hub washer </p>
+|<p align="center"> Washer to be inserted between hub center and hub top</p>
+|[[File:HUB_WASHER.png|100px]]
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Hub screw </p>
+|<p align="center"> Structural element for the hub - it holds the hub together. Also it has a nut slot for a bowden tube</p>
+|[[File:HUB_SCREW.png|100px]]
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Lock nut </p>
+|<p align="center"> A nut to hold the hub together</p>
+|[[File:LOCK_NUT.png|100px]]
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Bowden nut </p>
+|<p align="center"> A nut to hold the filament bowden tube's nut on the hub screw</p>
+|[[File:BOWDEN_NUT.png|100px]]
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> Eccentric stop </p>
+|<p align="center"> Plastic endstop pusher </p>
+|[[File:ECCENTRIC STOP.png|100px]]
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> Plastic washer </p>
+|<p align="center"> A washers for the shoulder holding screws on plates - makes the whole thing more pretty</p>
+|[[File:PLASTIC WASHER.png|100px]]
+|}
+
+=== Waterjet parts ===
+
+{| class="wikitable"
+!Quantity
+!Part Name
+!Comment
+!Photo
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Bottom plate </p>
+|<p align="center"> Bottom plate of the GUS</p>
+|[[File:BOTTOM PLATE.png|100px]]
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Top plate </p>
+|<p align="center"> Top plate of the GUS, have a space for the heater</p>
+|[[File:TOP PLATE.png|100px]]
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Basalt bed </p>
+|<p align="center"> Basalt bed to print on. Also can be aluminum or glass</p>
+|[[File:BASALT BED.png|100px]]
+|}
+
+=== Vitamins ===
+
+{| class="wikitable"
+!Quantity
+!Part Name
+!Comment
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Teflon (PTFE) bowden tube </p>
+|<p align="center"> 4mm OD x 2mm ID x 24 inches </p>
+
+|+
+|<p align="center"> 19 </p>
+|<p align="center"> 608 Bearing </p>
+|<p align="center"> Better to be rubber-sealed </p>
+
+|+
+|<p align="center"> 12 </p>
+|<p align="center"> M8 washer </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> M8x100 Hex bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> Tuning Peg </p>
+|<p align="center"> Machine Head Guitar Tuners </p>
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> M3x16 bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 9 </p>
+|<p align="center"> M2x16  bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 12 </p>
+|<p align="center"> M8x60 Hex bolt </p>
+|<p align="center"> MUST be partially-threaded, DIN931 </p>
+
+|+
+|<p align="center"> 6 </p>
+|<p align="center"> M8x55 Hex bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 12 </p>
+|<p align="center"> M3x6  bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 6 </p>
+|<p align="center"> M3x8  bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 6 </p>
+|<p align="center"> M3x20  bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 2 </p>
+|<p align="center"> M3x25  bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 2 </p>
+|<p align="center"> M3x30  bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 2 </p>
+|<p align="center"> M3x35  bolt </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 4 </p>
+|<p align="center"> 6702 bearing </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 2 </p>
+|<p align="center"> M4 full nut </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> MK drive gear </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> Stretch spring </p>
+|<p align="center"> [http://www.mcmaster.com/#9654k108/=pkklz1 Original used this one]</p>
+
+|+
+|<p align="center"> 33 </p>
+|<p align="center"> M8 Nylock stop nut </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 11 </p>
+|<p align="center"> M3 Nylock stop nut </p>
+|<p align="center"> </p>
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> String </p>
+|<p align="center"> 80lb+ tested braided fishing line </p>
+|}
+
+=== Electronics ===
+
+{| class="wikitable"
+!Quantity
+!Part Name
+!Comment
+
+|+
+|<p align="center"> 4 </p>
+|<p align="center"> Nema 17 stepper </p>
+|<p align="center"> 4.5kg*cm </p>
+
+|+
+|<p align="center"> 3 </p>
+|<p align="center"> Micro limit switch </p>
+|<p align="center"> 611-ZMA00A080L04PC or similar </p>
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> 3D printer controller </p>
+|<p align="center"> Could be RAMPS 1.4</p>
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Power supply </p>
+|<p align="center"> 24v recommended if the controller supports it</p>
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Round heated bed </p>
+|<p align="center"> Circular 24V silicone rubber heater bed 200mm diameter (8")</p>
+
+|+
+|<p align="center"> 1 </p>
+|<p align="center"> Hot end </p>
+|<p align="center"> anUBIS recommended</p>
+|}
+
+=== Links ===
+1. [https://github.com/NicholasSeward/ConceptFORGE/blob/master/GUS%20Simpson/BOM.csv Original BOM on github]
+
+[[Category:GUS Simpson|Buyers Guide]]

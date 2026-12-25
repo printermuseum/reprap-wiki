@@ -1,0 +1,61 @@
+ {{MultiDevelopment}}//identifies pages under construction. 
+
+<div style="background: #eeeeee; border: 4px solid #aaaaaa; text-align: center; width: 100%; clear:both;">
+This page is a [[:Category:Development Stubs|development stub]].  
+{{#widget:if|a={{{status|Unknown}}}|b=Unknown|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Abandoned|then=<style>.devBox{background-color:#000000;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Obsolete|then=<style>.devBox{background-color:#CCCCCC;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Concept|then=<style>.devBox{background-color:#FF9933;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Experimental|then=<style>.devBox{background-color:#00B;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Working|then=<style>.devBox{background-color:#009200;}</style>}}
+{{#widget:if|a={{{status|Unknown}}}|b=Prototype|then=<style>.devBox{background-color:#2B60DE;}</style>}}
+<div class="devBox" style="float: right; width: 240px; color: white; padding: 5px; margin-left: 15px; border-radius: 15px; font-weight: bold;">
+[[Image:Crystal Clear action run.png|left|40px]] <span style="font-size: 130%;">{{{name|{{PAGENAME}}}}}</span><br />
+Release status: {{{status|Concept}}}[[Category:{{{status|Unknown status}}} developments]]
+<div style="background-color: white; padding-top: 5px; border-radius: 0 0 8px 8px; color: black; font-weight: normal;">
+[[Image:{{{image|Quad Base 1 190.jpg}}}|center|190px]]
+{|-
+| style="vertical-align: top" | '''Description''' || {{{description|none}}}
+|-
+| style="vertical-align: top" | '''License''' || {{{license|GPL 2.0}}}
+|-
+| style="vertical-align: top" | '''Author''' || [[User:{{{author|DGoncz}}}|{{{author|DGoncz}}}]]
+|-
+| style="vertical-align: top" | '''Contributors''' {{{Contributors|}}}
+|-
+| style="vertical-align: top" | '''Based-on''' || [[{{{reprap|Delta}}}]]
+|-
+| style="vertical-align: top" | '''Categories''' || {{{categories|MultiDevelopment}}}
+|-
+| style="vertical-align: top" | '''CAD Models''' || {{{cadModel|none}}}
+|-
+| style="vertical-align: top" | '''External Link''' || {{{url|none}}}
+|}
+</div>
+</div>
+
+The Quad design intends to address three areas of concern. Instead of three columns, Quad uses four columns allowing effector tilting, which one day might be useful for milling but should certainly address the problem of hotend tip alignment and dragging that is worse when, say *four* hotends are in one effector; allowing a square, not round hotbed, which admits of laminated Peltier chip design, consequently if a range which is cold enough obtains, through differential thermal expansion, allowing part auto release without scraping. Part auto release could allow machine self replication = Quad also incorporates a new spider rod joint design also intended to have no backlash and it may be possible through some optimization of dimensioning and clearances to allowing milling such as of the hot cold bed cold side air channels. 
+
+Quad will probably have dual drives for each filament because some of the flexible filament for shoes and conductive work are quite unmanageable-they would be synchronized 2, 3, or even more points of engagement--and would have four hotends standard because of the effector tilt feature. 
+
+Drop shutters between a plate hanging from the spider arm drive blocks would contain the air near the hotbed and a fan above the base would allow flow or cooling to be gated between them, fighting the tendency of just cast material and aggregate cast material to cool and warp, forming a partial enclosure. Tensile members threaded with a bicycle spoke threader would stiffen the frame. 
+
+So the design is a testbed for more then one idea and you are free to adapt or run with any of them.
+
+The way I'd build it would be hollow rectangular tubing with sliding blocks inside on leadscrews:
+
+[[File:Quad Block Quantity 4.jpg]]
+
+Each block would capture two plates on opposite sides spaced rightly.
+
+[[File:Quad Plate Quantity 16.jpg]]
+
+Each pair of plates would capture one ball strut end.
+
+[[File:Plate Assembly with Errors.jpg]]
+
+The effector would likewise capture ball strut ends. Sophisticated sockets wouldn't be needed.
+
+A wireframe base detail shows the slots.
+
+[[File:QP Base with Hollow Slotted Tubes.jpg]]

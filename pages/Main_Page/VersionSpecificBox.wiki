@@ -1,0 +1,18 @@
+{{box/Top|Rounded|position: relative; background: #009200; color: white; width: 80%;|margin:-10px;|12px}}
+<div style="position: relative; height: 80px; width: 100%;">
+<h3 style="color: white;">{{{3}}}</h3>
+__NOEDITSECTION__
+[[Image:{{{2}}}|x80px|left]]{{{4}}}
+{{ButtonInBox|Rounded|float:right; bottom: 10px; margin-top: 5px;|margin:0px;|5px|[[{{{1}}}|Learn More]]}}
+</div>
+{{box/Bottom|Rounded|12px}}
+
+<noinclude>
+[[Category:Template]]
+__NOTOC__
+==example 1==
+{{:Main Page/VersionSpecificBox|RepRap_Version_II_Mendel|mendel.jpg|Rep Rap II: Mendel|The current release version of the RepRap Project.}}
+==example 2==
+{{:Main Page/VersionSpecificBox|Darwin|All 3 axes fdmd sml.jpg|Rep Rap I: Darwin|The initial release version of the RepRap Project.}}
+
+</noinclude>

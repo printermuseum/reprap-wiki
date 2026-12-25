@@ -1,0 +1,81 @@
+{{Development:Stub}}
+{{Development
+|name = WormBot-Deutsch 
+|description = Ein RepRap!
+|license = [[GPL]]
+|author = HeliumFrog
+|reprap = Sui Generis
+|categories = , [[:Category:Wood|Wood]][[Category:Wood]],
+}}
+
+
+
+[[Image:WormBot_Cartesian.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+
+
+=Status=
+
+Work has now ceased on the cartesian robot designs.  The robot appears to be no better or an improvement on any designs that haven't already been completed. Work has now started on the Delta Robot project. Here is a view of the complete assembly before it was dismantled.
+
+via Unknown but Honored dev at http://www.heliumfrog.net63.net
+
+
+----
+
+
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?35,56278 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?35,56278,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+
+
+----
+
+ These are good resources for creating wiki pages.
+ [[Example]] and [[Columbus]] 
+ --[[User:Sebastien Bailard|Sebastien Bailard]] 07:23, 10 September 2010 (UTC)
+
+ Please edit this to put in your own files! --[[User:Sebastien Bailard|Sebastien Bailard]] 08:34, 10 September 2010 (UTC)
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| SOLID MODEL ASSEMBLY
+| These are CAD files for the Solid Model Assembly
+| [[media:your_bot_solid_model.xml.zip|.xml.zip]], [[media:your_bot_solid_model.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:your_bot_many_parts.zip|.xml.zip]], [[media:your_bot_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+
+[[Category:Categories/de]]
+[[Category:Darwin/de]]

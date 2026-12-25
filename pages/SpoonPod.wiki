@@ -1,0 +1,45 @@
+{{Development
+<!--Header-->
+|name = SpoonPod
+|status = concept
+<!--Image-->
+<!--
+|image =
+-->
+<!--General-->
+|description = A tripod RepRap with ''(what is its special feature?)''
+|license = ???
+|author = RustySpoon1121
+|reprap = 
+|categories = {{tag|DriveTrains}}, [[:Category:Delta|Delta]] [[Category:Delta]] 
+|cadModel = 
+|url = 
+}}
+
+
+So, I've had this idea in my head for a while.
+Its a tripod. But there's like 6 or so distinct pieces for the whole thing.
+I finally had some time to model some pieces out today.
+I still need a couple of cross beams for support probably to stabilize it.
+
+But here are the blender files and a screen shot of the assembly. What does everyone here think?
+
+It could also pretty easily be made out of MDF with a band saw and a drill press.
+
+[http://forums.reprap.org/file.php?178,file=2105,filename=TRIPOD.jpg screen capture (jpeg)]
+
+[[Media:Vertex17.blend]]
+
+[[Media:Center.blend]]
+
+[[Media:RunnerTop.blend]]
+
+[[Media:RunnerBottom.blend]]
+
+[[Media:V-BearingV2-assembly.blend]]
+
+[http://forums.reprap.org/read.php?178,38871 RepRap forums: discussion thread]
+
+== other RepRap-related tripods ==
+
+* This and [[Helium Frog Delta Robot]] and [http://builders.reprap.org/search/label/tripod Viktor's tripod repstrap demonstrator] have more-or-less the same kinematics, so hopefully they can share identical software/firmware.

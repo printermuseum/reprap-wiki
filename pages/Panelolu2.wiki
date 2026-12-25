@@ -1,0 +1,85 @@
+{{Panelolu}}
+
+{{Development
+|name = Panelolu
+|status = working 
+|image = Panelolu2_in_case.jpg
+|description = RepRap electronics LCD sceen with Click Encoder and LED indicators
+|license = GPL
+|author = Think3dPrint3d
+|categories = {{tag|Electronics interface with display}}
+|reprap = Arduino
+|url = http://blog.think3dprint3d.com/2012/06/panelolu-in-depth.html
+}}
+
+== Introduction ==
+
+[[File:Purple_Pink_Panelolu.jpg|600px]]
+
+Panelolu2 is an LCD and rotary encoder, based on the original [[Panelolu]]. It uses an I2C port expander to drive the LCD screen and adds a piezo buzzer and indication LEDs. This version uses less pins, making it compatible with the Melzi electronics and even leaves enough spare pins to drive a couple more outputs (such as an additional extractor fan and stepper driver cooling fan)
+
+
+[[File:Panelolu2_without_case_Sanguinololu.jpg|600px]]
+
+The Panelolu2 design simplifies the assembly by mounting all components on one circuit board that can be soldered directly to an LCD screen. The standard way to connect it to the screen is with a single row of 2.54mm headers as shown below. This row of headers could be replaced by wires (ribbon cable would be best) - enabling a variety of case designs. This simplification also extends to the wiring which is now a 2x6 IDC plug on both ends of a ribbon cable. The circuit uses a combination of through hole and surface mount components; the other side of the prototype circuit board is shown below. The brightness and contrast pots are now on the back of the board and can be adjusted through the rear of the case.
+
+[[File:Panelolu2_circuit_board_bottom.JPG|600px]]
+
+== Where to buy ==
+
+[http://www.think3dprint3d.com/Panelolu2 Think3DPrint3d Webshop]
+
+[http://www.emakershop.com/browse/listing?l=620 eMakershop - Panelolu2 for RAMPS]
+
+[http://www.emakershop.com/browse/listing?l=520 eMakershop - Panelolu2 for Melzi]
+
+[http://www.emakershop.com/browse/listing?l=501 eMakershop - Panelolu2 for Sanguinololu2]
+
+[http://www.emakershop.com/browse/listing?l=619 eMakershop - Panelolu2 for Printrboard]
+
+[http://stores.ebay.co.uk/Think3DPrint3D Think3DPrint3D ebay store]
+
+[http://makemendel.com/mechanical-parts/panelolu2-lcd-for-printrboard Makemendel -Panelolu2 for PrintrBoard]
+
+[http://makemendel.com/mechanical-parts/panelolu2-lcd-controller-for-ramps-1-4 Makemendel -Panelolu2 for RAMPS]
+
+== Files ==
+
+The enclosure is on [http://www.thingiverse.com/thing:50709 thingiverse.com], as an OpenScad file and STL.
+
+
+It is fully Open Hardware, all the files are available on [http://github.com/T3P3/Panelolu2 Github]
+
+
+
+== Instructions & Schematics ==
+
+The instructions are on a number of blog posts by Tony from Think3dPrint3d.
+
+''todo: migrate them to this page''
+
+===Sanguinololu===
+
+[[File:Panelolu2_Sanguinololu_adapter.JPG|400px]]
+
+
+[http://blog.think3dprint3d.com/2013/02/panelolu2.html Think3DPrint3D Panelolu2 Blog Post].
+
+
+
+===Melzi===
+
+
+[[File:Melzi_on_M90.JPG|400px]]
+
+
+[[http://blog.think3dprint3d.com/2013/03/panelolu2-for-melzi.html Panelolu2 For Melzi]]
+
+
+===Printrboard and RAMPS===
+
+[[File:Printrboard_adapter_setup.jpg|400px]]
+
+[[File:Ramps_adapter_fitted.jpg|400px]]
+
+[[http://blog.think3dprint3d.com/2013/04/panelolu2-for-ramps-and-printrboard.html Panelolu2 For RAMPS and Printrboard]]

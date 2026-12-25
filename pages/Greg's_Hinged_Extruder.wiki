@@ -1,0 +1,55 @@
+== History and evolution ==
+
+See [[Genealogy_/_Archeology_of_the_Greg%27s_Wade%27s_Geared_Extruder]]
+
+== Miscellaneous information ==
+[[File:Gregs_accessible_wades_v6.JPG|200px|thumb|left]]
+
+[[File:Gregs_accessible_wades_idler.JPG|200px|thumb|left]]
+
+[[File:I3-Gregs-wade.png|200px|thumb|left|]]
+
+[[File:I3-Compact-extruder.png|200px|thumb|left|]]
+
+[[File:GregsWade_V4.png|200px|thumb|left|]]
+
+[[File:GregsWadebits.png|200px|thumb|left|]]
+
+"[[Planning and preparing for a build]]" says "Greg's Hinged Extruder" is a popular {{tag|Cold End}}.
+
+[http://www.flickr.com/photos/87180506@N08/8022965738/in/set-72157631516564420 (more photos)]
+
+[http://www.thingiverse.com/thing:8252 Thingiverse 8252: Greg's Hinged Accessible Extruder]
+by GregFrost
+2011.
+
+
+''Is this what [[JBFromOZ]] calls "a Greg's Wades extruder" and  [[ZemcikO hot end]] calls "wades/gregs extruder" ?''
+
+''Is this what [[RUG/Pennsylvania/State College/Printers/PSU Unit Green]] calls "Greg's accessible extruder" ?''
+
+Apparently based on [[Wade's Geared Extruder]].
+
+The "x-carriage.scad" and "greg-adapter.scad"; or [[Rusty-Vertical-X]]; are used to attach an extruder like Greg's hinged extruder to the two parallel rails, one above the other, of the [[Prusa i3 Build Manual | Prusa i3]] and other 3D printers that use the [[Vertical X Axis Standard]].
+
+The "x-carriage-lower" and "x-carriage-upper" or the [[Isaac/X Carriage]] are used to attach an extruder like Greg's hinged extruder to the two parallel rails, side by side, of the [[Isaac]] or [[Mendel X-axis]].
+
+
+== Further reading ==
+
+* Terawatt Industries. [http://mendelmax.terawattindustries.com/extruder/index.html "Greg's Accessible Extruder Assembly Guide"].
+* Plastibot. [http://www.plastibot.com/wp-content/uploads/2012/04/Plastibot-Mendel-Instructions-5-Building-the-Extruder.pdf "Greg’s Wade extruder assembly"].
+* GregFrost. [http://www.thingiverse.com/thing:6713 "Accessible Wade's Extruder", thing:6713] is an older version of this extruder.
+
+Many people have used Greg's extruder as a base for further modifications, including:
+
+* [[ZemcikO hot end]]
+
+[[File:Jonas-body.png|200px|thumb|right| jonaskuehling: "Greg's Wade reloaded"]]
+
+[http://www.thingiverse.com/thing:18379 "Greg's Wade reloaded"]
+by jonaskuehling
+2012.
+
+
+Also see {{tag|Groove_Mount}}.

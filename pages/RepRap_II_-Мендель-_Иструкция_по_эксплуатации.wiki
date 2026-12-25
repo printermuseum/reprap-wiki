@@ -1,0 +1,25 @@
+{{RepRapNavigationRu|name=RepRap II "Мендель"}}
+
+== General ==
+* [[Builders/Config/Getting Started|Powering up the RepRap]]
+
+== Mechanical ==
+* [[Mendel User Manual: Extruder|Extruder Help]]
+* [[Mendel User Manual: Cartesian Bot|Cartesian Bot Help]]
+* [[Mendel User Manual: Electronics|Electronics Help]]
+
+==Software and Firmware==
+{{notice|The pages linked here unfortunately contain some duplication of material and topics. Please help us to clean this up.}}
+* [[Builders/Config_Methods|Configuring your RepRap]]
+* [[Mendel User Manual: Firmware Software|Firmware Help]]
+* [[Mendel User Manual: Host Software|How to print parts]]
+* [[User Manual: Host Software|Host Software Help]]
+
+=== Files and Formats ===
+* [[Mendel User Manual: RepRapGCodes|RepRap G Codes]] - This defines all the G Codes used to communicate from the host computer to the RepRap machine.
+* [[Java Software Preferences File]]
+* [http://reprap.org/bin/view/Main/MultipleMaterialsFiles| RFO file format] - Saving and loading multiple objects on RepRap's build base.
+
+This defines all the parameters stored in the Java program that runs of the host computer to generate G Code files or send them to the RepRap machine.
+
+[[Category:Mendel User Manual]]

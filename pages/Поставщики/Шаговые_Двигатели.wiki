@@ -1,0 +1,27 @@
+{{notice|Это не законченный перевод статьи. Пожалуйста, сделайте свой вклад в перевод документации.}}
+If going for the smaller NEMA 14 motors, aim for the high torque option. You need approximately 1400 g.cm of holding torque or more to be safe.  NEMA 14s are neater, lighter and smaller, but can be hard to get hold of.  NEMA 17s are quite easy to get in the specification that Mendel needs, but are bulkier and less neat.  NEMA 14s are running near the edge of their envelope: they will get warm.  NEMA 17s are well inside what they can do, and will run cool.
+
+Below is a list of possible suppliers and motors.  Please add to it.  If you have built a Mendel successfully with a given motor, remember to put '''Yes''' in the tested field.
+{| class="wikitable sortable" border="1"
+|+ ''Stepper Motors''
+|-
+| Vendor (with link) || Shipping location || Manufacturer || Model # || Datasheet || NEMA (Size) || Torque || Shaft || Tested || Additional notes
+|-
+| [http://www.motioncontrolproducts.com/ Motion Control Products] || Unknown || Unknown || FL35ST36-1004B || [http://reprap.org/mediawiki/images/a/af/NEMA14-high-torque.pdf FL35ST36-1004B Datasheet] || 14 || . || . || Yes || Used in mendel prototype
+|-
+| [http://www.active-robots.com/ Active Robots] || UK || Wantai/Phidget (?) || [http://www.phidgets.com/products.php?category=23&product_id=3301 Phidget 3301] || [http://www.phidgets.com/documentation/Phidgets/3301Datasheet.pdf 3301 Datasheet] || 14 || ?? || 4.9mm || Yes || None
+|-
+| [http://www.slidesandballscrews.com/sy42sth471684b-p-255.html?cPath=45_80&osCsid=7ce942c7d5e8e750e51932c54d3f9c8b Zapp Automation] || Unknown || Unknown || SY42STH47-1684B || [http://www.slidesandballscrews.com/pdf/steppermotors/SY42STH47-1684B.pdf SY42STH47-1684B Datasheet] || 17 || . || . || Yes || None
+|-
+| [http://www.interinar.com/step-motors.html Interinar Electronics, LLC] || US || Oriental Motors || [http://www.interinar.com/vexta-px243m-01aa.html Vexta PX243M-01AA] || [http://www.interinar.com/public_docs/PX243M-01AA.pdf PX243M-01AA Datasheet] || 17 || . || . || Unknown || Not strong enough for direct drive extruder, Uses Imperial #4-40 TPI mounting holes instead of M3 metric, Link seems dead 24/Mar/2010
+|-
+| [http://www.alltronics.com/cgi-bin/category.cgi?category=55 Alltronics.com] || US || Lin Engineering || [http://www.alltronics.com/cgi-bin/item/28M035/search/Lin-Engineering-4218L-01-10-bipolar-stepper-motor 4218L-01-10] || [http://www.alltronics.com/mas_assets/acrobat/28M035.pdf 4218L-01-10 Datasheet] || 17 || ~53 Ncm || 3/16 inch = 4.7625 mm (Round) || Unknown || None
+|-
+| [http://www.alltronics.com/cgi-bin/category.cgi?category=55 Alltronics.com] || US || Lin Engineering || [http://www.alltronics.com/cgi-bin/item/24M014/search/Lin-Engineering-Nema-17-1.8deg-24V-2A-bipolar-stepper-motor 4218L-01-11] || [http://www.alltronics.com/mas_assets/acrobat/24M014.pdf 4218L-01-11 Datasheet] || 17 (?) || ~53 Ncm || ~5 mm = 0.1968 inches (D-Shape) || Yes || None
+|-
+| [http://www.phidgets.com/products.php?category=23 Phidgets.com] || Canada || Wantai/Phidgets(?) || [http://www.phidgets.com/products.php?category=23&product_id=3303 Wantai 42BYGHW811] || [http://www.phidgets.com/documentation/Phidgets/3303Datasheet.pdf 3303 Datasheet] || 17 || . || 4.9mm || Unknown || None
+|-
+| [http://www.robotgear.com.au Robot Gear] || AU || Mercury Motor || SM-42BYG011-25 || [http://www.robotgear.com.au/Cache/Files/Files/118_Stepper%20Motor%20Datasheet%20SM-42BYG011-25.pdf SM-42BYG011 Datasheet] || 17 || . || 5mm || No || None
+|}
+
+[[Category:Categories/ru]]

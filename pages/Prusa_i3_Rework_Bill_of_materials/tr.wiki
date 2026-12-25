@@ -1,0 +1,46 @@
+{{Languages}}
+
+{{Prusa_i3_Rework_Sommaire_EN}}
+ __FORCETOC__
+== 3D Yazıcı ile Basılması Gereken Parçalar  ==
+
+[[Image: Prusa-i3-Nomenclature-pieces-plastiques.jpg|thumb|600px|center|Printed parts needed to build the Prusa i3 Rework.]]
+
+== Extruder / Eritme Kafasına Ait Parçalar==
+
+[[Image: Prusa-i3-Nomenclature-extrudeur-EN_updated.jpg|thumb|600px|center|Parts needed to build the Prusa i3 Rework.]]
+
+== Düz(Çubuk Metal) ve Vidalı (Tij) Miller ==
+
+* 2x Düz mil Ø8x320 mm
+* 2x Düz mil Ø8x350 mm
+* 2x Düz mil Ø8x370 mm
+
+* 2x Vidalı mil M5x300 mm
+* 4x Vidalı mil M10x210 mm
+* 2x Vidalı mil M10x380 mm
+
+== Mekanik Parçalar ==
+
+[[Image: Prusa-i3-Nomenclature-pieces-mecaniques-EN.jpg|thumb|600px|center|Mechanical parts needed to build the Prusa i3 Rework.]]
+
+== Isıtmalı Baskı Alanı Parçaları ==
+
+[[Image: Prusa-i3-Nomenclature-Plateau-EN.jpg|thumb|600px|center|Parts needed to build the heated bed of Prusa i3 Rework.]]
+
+== Elektronik Parçalar ==
+
+[[Image: Prusa-i3-Nomenclature-electronique-EN.jpg|thumb|600px|center|Electronics needed to build the Prusa i3 Rework.]]
+
+== Vida, somun ve pullar ==
+
+[[Image: Prusa-i3-Nomenclature-Vis-English.jpg|thumb|600px|center|Screws, nuts and washers needed to build the Prusa i3 Rework.]]
+
+If using the SainSmart endstops then you will need 2 M3 flat head screws per endstop that uses the bottom 2 holes to attach it (example the X-Idler) as the SainSmart endstops has a bad design flaw that gives absolutely zero clearance for the two lower screws as the wiring harness is too close to the pcb and over laps some of the 2 bottom open holes (wiring harness points downward at a 90 degree angle).  With these you can bend up the wiring harness, ever so slightly and be extremely cautious and gentle, to get the flat head M3 screw heads to go under the harness.  Once they are under the harness proceed to attach with the nuts but remember the heads MUST come into the holes from the side with the wiring harness due to the mentioned lack of any clearance.
+
+== Alüminyum Çerçeve ==
+
+* 1x Single frame
+* 1x Heated bed mount
+
+[[Category:Prusa i3 Rework]]

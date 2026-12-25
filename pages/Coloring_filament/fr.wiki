@@ -1,0 +1,37 @@
+{{Languages|Coloring filament}}
+
+= Coloration du filament =
+
+L'idée de ce projet consiste à colorer du filament (gris/blanc) en une couleur choisie. Jusque la, il était nécessaire d'acheter une bobine par couleur diffèrentes avec les problèmes que sa implique (Voir :[[PLA#Color_influence|Les effets spécifiques de chaque couleur sur le plastique]])
+
+== Coloration du filament avant l'extrudeuse ==
+[[File:filament_colorizer_lemio_objects.jpg|200px|thumb|right|Objects printed using Lemio´s filament colorizer]]
+[[File:filament_colorizer_lemio.jpg|200px|thumb|right|Lemio´s filament colorizer]]
+[[File:filament_colorizer_lemio_cu.jpg|200px|thumb|right|Lemio´s filament colorizer]]
+
+La solution la plus simple consiste à colorer le filament avant son entrée dans l'extrudeuse.
+
+=== Cartouche ===
+
+Une solution pour colorer le filament serait d'utiliser un colorisateur de filament multi-couleur sur base du projet de NicholasCLewis qui lança [http://www.kickstarter.com/projects/1908026860/inkshield-an-open-source-inkjet-shield-for-arduino inkshield project] dans le but de contrôler des cartouches d'encres via de l'Arduino
+
+=== Marqueur ===
+
+==== Liste de marqueur fonctionnel (testé sur des objets imprimés avec du PLA de 1.75mm)====
+
+* Staples permanent marker (blue, red)
+* Pentel pen permanent marker (green)
+
+==== Liste des colorisateurs disponibles sur thingiverse ====
+* [http://www.thingiverse.com/thing:5570 Marker Holder, l'original]
+* [http://www.thingiverse.com/derivative:8024 Marker Holder, une copie de celui-ci]
+* [http://www.thingiverse.com/thing:11236 Marker Holder, un autre modèle]
+* [http://www.thingiverse.com/thing:11742 Filament Colorizer - Marker Holder]
+* [http://www.thingiverse.com/thing:12289 Lemio´s filament colorizer]
+
+NB : De super résultat peuvent être aussi obtenu à partir d'indélébile (marqueur permanent)
+
+== Coloration du filament après l'extrudeuse ==
+A travailler
+
+[[Category:3D model manufacturing/fr]]

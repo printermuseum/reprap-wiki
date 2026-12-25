@@ -1,0 +1,49 @@
+{{Development
+<!--Header-->
+|name = RoStrap
+|status = discarded
+<!--Image-->
+|image = RoStrap 320.png
+<!--General-->
+|description = Bootstrapped Delta Printer
+|license = [[Public Domain]]
+|author = burningbecks
+|reprap = Rostock
+|categories = [[:Category:RepStrap|RepStrap]][[Category:RepStrap]],[[:Category:Delta|Delta]][[Category:Delta]]
+|url = https://burningbecks.wordpress.com/tag/rostrap/
+}} 
+
+=Intro=
+
+This RepStrap was an experiment:
+''What is the minimum you need to bootstrap yourself a printer good enough to enhance, improve and update itself?'' I asked myself in 2013.
+At best it would be built with a cordless drill, but in the end I had to use a drill press form time to time.
+First thouhts were only to use (alienated) standard parts, wrought material etc., but mercifully eBay had enough more specific items for me. :-)
+
+=First step=
+
+[[File:RoStrap_1.jpg|300px|bottom]] [[File:RoStrap_2.jpg|300px|bottom]] [[File:RoStrap_3.jpg|227px|bottom]] [[File:RoStrap_4.jpg|227px|bottom]]
+
+My first tentative steps included destroying and re-builiding the nozzle.
+
+<videoflash type="vimeo">140472817</videoflash> <videoflash type="vimeo">139869163</videoflash> <videoflash type="vimeo">140847850</videoflash> <videoflash type="vimeo">141580558</videoflash> 
+
+=Second step=
+
+Once print speeds were reasonable, the heated mirror in place and calibration as good as it got the tinkered parts were replaced with printed ones.
+Many came from the [[Delta-Pi|Delta-Pi]], some were coded in OpenSCAD.
+
+[[File:RoStrap_8.jpg|178px|bottom]] [[File:RoStrap_7.jpg|200px|bottom]]  [[File:RoStrap_5.jpg|200px|bottom]] [[File:RoStrap_6.jpg|200px|bottom]]
+
+<videoflash type="vimeo">143415437</videoflash> <videoflash type="vimeo">143415912</videoflash>
+
+=Outro=
+
+This RepStrap was abandoned in 2015 beacause of problems with the printed joints. Meanwhile a [http://www.metalforum-owl.de/viewtopic.php?f=21&t=2584 Sumpod Aluminium V2] became available to me, which lead me to the conclusion that carthesian printers are just easier to live with every day.
+
+There is a high chance that I will re-use the "RoStrap" parts in another design however.
+Steps will then be postet (in rough) at https://burningbecks.wordpress.com first.
+
+
+Regards
+--[[User:Burningbecks|Burningbecks]] ([[User talk:Burningbecks|talk]]) 06:59, 25 October 2015 (PDT)

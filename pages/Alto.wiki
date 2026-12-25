@@ -1,0 +1,72 @@
+{{RepRapNavigation|name=Alto}}
+
+{{Development
+<!--Header-->
+|name = Alto
+|status = working
+<!--Image-->
+|image = Alto_333_motoco.jpg|200px
+<!--General-->
+|description = a scalable cartesian RepRap
+|license = [[GPL]]
+|author = Emmanuel
+|reprap = Mondrian
+|categories = {{tag|Alto}},
+{{tag|Cartesian-XYZ-head‎}},
+{{tag|T-Slot}}
+|cadModel = [https://github.com/OpenEdge/Alto GitHub]
+|url = [https://www.flickr.com/photos/watsdesign/tags/alto/ Flickr]
+}}
+
+<videoflash>nIDGWXvktuU</videoflash>
+<videoflash>PQrPReLId3k</videoflash>
+
+==Specifications==
+*Printed Parts: +/- 30
+*Non-Printed Parts:
+*Material Cost:
+*Cost:
+*Printing Size: 300x300x300 to 1000x1000x1000 (hence the name 333, 633, 844, etc.)
+*Resolution :
+*Accuracy :
+*Speed:
+
+==Special features==
+*Made with a stationary big 8mm aluminium plate
+*Modular/scalable design (with the same printed part you can build a small cube or a big plotter frame, just choose accordingly your length of extrusions/belt)
+*Made with standard components, easy to reuse/recycle
+*Cost effective, being based on standard 20x20mm aluminium extrusion (with 6mm slot)
+*The frame is the linear guide for X, Y, Z axis
+*Fully enclosed
+*[[Smoothieboard]] inside
+
+==R&D==
+<gallery perrow=3  widths=400px heights=300px>
+Alto_333_motoco.jpg
+Alto_444_StA.jpg
+Alto_34.jpg
+Alto-Y-slider-right.jpg|the sliders integrate as many functions as before, plus they now clip also to the cable drag chain
+</gallery>
+
+And see the flickr link for more :)
+
+==Hall of builds==
+[[Category:Alto_Development]]
+
+'''[[Alto]]''''s "I made one" page.
+
+<gallery perrow=5  widths=200px heights=150px>
+Alto_000.jpg|A-444 (ENSArchi)
+Alto_444_StA.jpg|A-444 (Lycée Charles Jully)
+Alto_34.jpg|A-333 (Sodilor)
+Alto_005.jpg|A-422 (Prothèse)
+Alto_006.jpg|A-422 (ENSGSI)
+
+Alto_333_motoco.jpg|A-333 (#007 Artisan's Asylum)
+Alto008.jpg|A-422 (#008 STR Industrie)
+Alto_009.jpg|A-333 (#009 OpenEdge)
+Alto_010.jpg|A-444 (#010 OpenEdge)
+Alto_011.jpg|A-444 (#011 OpenEdge)
+
+Alto_012.jpg|A2-553 (#012 ATA)
+</gallery>

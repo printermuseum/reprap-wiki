@@ -1,0 +1,28 @@
+{{Development
+|name = Cerberus
+|status = experimental
+|image = Cerberus.jpg
+|description = Delta robot 3D printer with extrusion frame and printed legs.
+|license = [[http://creativecommons.org/licenses/by-sa/3.0/ CC-by-SA-3.0]]
+|author = Steve_Graber
+|reprap = Rostock
+|categories = [[:Category:Delta|Delta]][[Category:Delta]], [[:Category:Tall|Tall]][[Category:Tall]]
+|cadModel = [http://grabercars.github.com/Cerberus GitHubVerse]
+|url = [http://www.github.com/grabercars/Cerberus GitHub Repository]
+}}
+
+Cerberus is a delta robot 3D printer, built in 2012 by [[User:Steve Graber|Grabercars]] in Scottsdale, USA, derived from the [[Rostock]] prototype.
+
+It is named after [http://en.wikipedia.org/wiki/Cerberus Cerberus], who in Greek mythology is the 3-headed hound that guards the gates of the underworld. Each of the 3 heads is said to see the past, present and future. 
+
+== Design Goals ==
+
+* Build volume: cylindrical, 245mm diameter, 560mm height.
+* Footprint: triangle, 310 mm width (1515-series extrusions + printed corners) arranged on a 440mm diameter.
+* Frame height: 1042mm.
+* Print surface: round glass or mirror which never moves.
+* Mass of end effector with hotend: less than 50 grams.
+* Positioning speed: up to 400 mm/s in all 3 directions.
+* Positioning accuracy: at least 50 steps/mm in all 3 directions.
+* Simplicity: fewer than 200 parts.
+* Hardware cost: less than $400 USD.

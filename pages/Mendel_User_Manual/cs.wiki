@@ -1,0 +1,49 @@
+{{Languages|Mendel User Manual}}
+
+{{RepRapNavigation|name=Mendel}}
+
+== Všeobecně ==
+* [[Builders/Config/Getting Started|Zapnutí napájení RepRapu]]
+
+== Používání RepRap ==
+
+* [[Mendel User Manual: Host Software|Jak tisknout objekty]]
+
+== Návrh předmětů k výrobě ==
+
+=== Konverze jednoduchých 2D výkresů na tisknutelné objekty ===
+
+Detailní instrukce najdete zde [[Mendel_User_Manual/Converting_a_simple_2D_image_into_a_printed_object]].
+
+=== Dále ===
+
+* [[File:FFFDesignGuide.pdf]]
+
+Pokud navrhujete objekty, které mají být vyrobeny pomocí RepRapu, může vám přijít vhod průvodce od Ed, jak navrhovat pro [[FFF]]. Je napsán přímo pro Stratasys Dimension RP stroj, ale téměř všechno, co je tam zmíněno je použitelné i pro RepRap. Jediný rozdíl: ignorujte oddíl o nastavení průměrů děr tak, aby vyšly správně. Pokud na RepRapu nadefinujete díru o průměru 3mm, bude mít průměr 3mm ...
+
+Abyste ušetřili trochu času během prvotního seznamování s 3D tiskem, je vhodné nezačínat s návrhem od nuly, ale použít některý z již hotových modelů (zde: [[Available Files]]) a upravit jej dle svých požadavků.
+
+Nahlédněte také sem [[Useful Software Packages]], jsou zde užitečné nástroje pro tvrbu STL modelů.
+
+== Mechanika ==
+* [[Mendel User Manual: Extruder|Extruder Help]]
+* [[Mendel User Manual: Bed|Bed Help]]
+
+==Software a Firmware==
+{{notice|The pages linked here contain some duplication of material and topics. Please help us to clean this up.}}
+* [[Installing_RepRap_on_your_computer|Instalace RepRap obslužného software]]
+* [[Builders/Config_Methods|Konfigurace vašeho RepRapu]]
+* [[Mendel User Manual: Firmware Software|Nápověda k firmware]]
+* [[User Manual: Host Software|Nápověda k obslužnéhu Software]]
+* [[Mendel User Manual: Host Software|Mendel uživatelský manuál: Obslužný software]]
+
+=== Soubory a formáty ===
+* [[Mendel User Manual: RepRapGCodes|RepRap G kódy]] - Zde jsou definovány všechny G kódy, které se používají pro komunikaci mezi řídicím počítačem a RepRap strojem.
+* [[Java Software Preferences File]]
+* [http://reprap.org/bin/view/Main/MultipleMaterialsFiles RFO file format] - Saving and loading multiple objects on RepRap's build base.
+
+
+== Překlady této stránky ==
+Deutsch: [[Mendel_Gebrauchsanleitung]]
+
+[[Category:Mendel User Manual]]

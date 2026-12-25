@@ -1,0 +1,72 @@
+{{Development
+|status = experimental
+|name = Lego Rep Strap
+|description = A lego-based Cartesian Bot
+|license = 
+|author = Greenarrow
+|reprap = Darwin
+|categories = [[Category:Lego]][[:Category:Lego|Lego]], [[Category:RepStrap]][[:Category:RepStrap|RepStrap]]
+}}
+
+__TOC__
+== Two Axis Platform ==
+* This is the most compact sturdy two axis platform I have been able to make. It is still not perfect and suffers from some (fairly minor) lash-back problems, but hopefully I will get round to re-designing it soon.
+
+* As all the gearing is in the centre, any size of platform can be built around this central structure.
+
+[[Image:LegoReprapXYTable.jpg|500px|X-Y Platform]]
+
+The worm gear is completely covered in vaseline, which makes it run much smoother.
+
+== Two Axis Platform Build Instructions ==
+
+These CAD models were created in MLCad running under WINE in Linux.
+
+[[Image:Legorap1c01.jpg|500px|Step 1]]
+
+[[Image:Legorap1c02.jpg|500px|Step 2]]
+
+[[Image:Legorap1c03.jpg|500px|Step 3]]
+
+[[Image:Legorap1c04.jpg|500px|Step 4]]
+
+[[Image:Legorap1c05.jpg|500px|Step 5]]
+
+[[Image:Legorap1c06.jpg|500px|Step 6]]
+
+[[Image:Legorap1c07.jpg|500px|Step 7]]
+
+[[Image:Legorap1c08.jpg|500px|Step 8]]
+
+[[Image:Legorap1c09.jpg|500px|Step 9]]
+
+[[Image:Legorap1c10.jpg|500px|Step 10]]
+
+[[Image:Legorap1c11.jpg|500px|Step 11]]
+
+[[Image:Legorap1c12.jpg|500px|Step 12]]
+
+
+== Electronics & Motors ==
+
+I am using generation one (PIC) electronics and some small stepper motors that have been modified to work with lego.
+
+
+== Further reading ==
+
+* [[MendeLego]]
+* [[LegoStrap]]
+* [http://reprap.org/mediawiki reprap ]
+Some blog posts (with photos) about using LEGO parts as the [[frame material]] in a [[RepStraps]]:
+
+* [http://builders.reprap.org/2006/11/legostrap-repstrapping-with-legos.html LegoStrap - RepStrapping with Legos!]
+* [http://builders.reprap.org/2006/11/lego-axis-update.html Lego Axis Update!]
+* [http://builders.reprap.org/2006/11/blog-post.html ± : a proof of concept for an extremely simple and lightweight RepStrap using a few LEGO parts]
+* Can the LEGO device pictured at the end of [http://forums.trossenrobotics.com/tutorials/introduction-129/delta-robot-kinematics-3276/ "Delta robot kinematics"] by mzavatsky be converted to a [[Delta]] RepStrap by sticking a [[:category:Bowden Extruders|Bowden extruder]] on the end?
+* "the world’s first fully functional autonomous self-replicating robot" was built using LEGO kits.[http://www.molecularassembler.com/KSRM/3.23.4.htm]
+* Instructables: "3D chocolate printer made from LEGO"[http://www.instructables.com/id/3D-chocolate-printer-made-from-LEGO/] (Cartesian axes: xyz)
+* Instructables: "Build a Polar 3-D Printer from Legos"[http://www.instructables.com/id/Build-a-Polar-3-D-Printer-from-Legos/] ([[polar]] axes: rAz). Uses some kind of pneumatic frosting extruder?
+
+Lego with K'nex:
+* [http://reprap.org/wiki/File:Mendel_Leg%27exStrap.jpeg Leg'exStrap]
+* [http://reprap.org/wiki/Development  reference]

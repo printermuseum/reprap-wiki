@@ -1,0 +1,44 @@
+{{Languages|Wiki Administration}}
+{{Portal Header/ja}}
+
+{{RepRapWiki Meta Header/ja}}
+
+
+{{Stub/ja}}
+
+RepRap Wiki の管理ページへようこそ。RepRap wikiの編集者と管理者は、サイトの単純さ、デザイン/ナビゲーションの一貫性、そして整理のためにしばしば競い合うことがあります。このページでは、私たちの努力に整合性が保たれるよう、いくつかのリンクを提供しています。
+
+== Wikiの管理者 ==
+あなた -- はい、あなたです。読者のあなた。-- は、例えば新しいエクストルーダーのデザインに関するページや、新しいマイクロコントローラー、ファームウェアなどに関するページを新たに作成したり、すでにあるページを編集することによって、このWikiを拡張、向上、カテゴライズしたりすることで、このWikiの管理を手伝うことができます。
+
+* [http://reprap.org/mediawiki/index.php?title=Special:ListUsers&group=sysop "Special:ListUsers&group=sysop"] では、現在のWikiの管理者 (sysops) の最新のリストを提供しています。これは [[Admin]] ページよりも、よりリアルタイムな内容となっています。あなたにはできないことでも、彼らであればほとんどのことを行うことができるでしょう。
+
+== 管理カテゴリ ==
+* [[:Category:Template:Notice]] - ページの上部に表示され、ユーザーに対してそのページの 問題/推奨点/変更点 などを知らせる通知ボックス のリストです
+* [[:Category:Template]] - このWikiで使われているすべてのテンプレート
+* [[:Category:Pages to be merged]] - 統合される必要のあるページのリスト
+* [[:Category:Pages to be merged from TWiki]] - TWikiから統合する必要のあるページのリスト
+* [[:Category:Stub pages]] - より多くのコンテンツを必要としているスタブページ
+* [[:Category:Pages containing Example Artifacts]] - サンプルページに使われている Wiki-text がそのまま含まれてしまっているページ。これらはクリーンアップする必要があります。
+
+== サイトのお知らせ ==
+* [[MediaWiki:Sidebar]] - サイドバーのコンテンツを管理します。[[MediaWiki:Sidebar/Sandbox]] も参照。
+
+== よく使われる特別ページ ==
+* [[Special:Lonelypages]] - このWikiにおいて、他のページとリンクされていないページのリストです。これらのページは統合されたり、削除、またはリンクをつけることが望まれています。また、これらのページには適切にタグ付けを行ってください。
+
+RepRap wikiのWiki上でのディスカッションは、以下からご確認いただけます。
+
+* [[RepRap project FAQ#Wiki]] -- Wikiについての概要
+* [[Help:Editing]], [[Wiki tutorial]] -- 編集のコツ
+* [[To Do]]
+* [[House Style]]
+* [[Library/Notes]]
+* [[Library/6x10000s Problem]]
+* [[Talk:Library Staff and Volunteers]]
+* [[Community Humor]]
+* [[new site design]]
+* [[server migration]] このページではこのWiki全体を新しく、そして可能であればより速いハードウェアに移行させることが議論されています。
+* [[User talk:DavidCary#Hi]] -- これらのディスカッションを見つけるのは少し難しいことであり、上記のリストをつくるきっかけとなりました。
+
+[[Category:Wiki editing]]

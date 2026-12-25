@@ -1,0 +1,50 @@
+== Ponoko RepRap - Installing The Y Axis ==
+<table>
+<tr><td></td><td>[PonokoRepRap Main Ponoko Page]</td></tr>
+
+<tr><td>[[PonokoFrameBracing|Prev Step]]</td><td></td><td>[[PonokoBedChainFitting|Next Step]]</td></tr>
+</table>
+<tr><td>[[PonokoBOM#PonokoYInstallation|BOM for this page]]</td></tr>
+
+<BR CLEAR="all">
+
+    [[image:PonokoYInstallation-dsc04533.jpg|thumb]]
+The Y axis needs to be clamped between two uprights.  One of the uprights are the 500mm rods which extend up through the Upper Corners.  You'll add another post to the Upper Corners.
+
+The other upright rods can be anything 8mm diameter and over 70mm long. I'm using a mix of 80mm long, 8mm diameter smooth steel and M8 threaded rod offcuts.
+
+<BR CLEAR="all">
+
+<repeat count="4">
+    [[image:PonokoYInstallation-dsc04534.jpg|thumb]]
+Secure the <part>80mm long 8mm diameter steel</part> Y post with <part>two M5 nut</part>s and <part>two M5 8mm grub screw</part>s.
+
+</repeat>
+
+<BR CLEAR="all">
+
+    [[image:PonokoYInstallation-dsc04535.jpg|thumb]]
+Loosen the M8 nut on the Y Idler enough to place the two Y posts between the plates.  Tighten it finger-tight.
+
+<BR CLEAR="all">
+
+    [[image:PonokoYInstallation-dsc04536.jpg|thumb]]
+Loosen the M3 screws and slide the Y Motor Mount over the two Y posts.  Tighten.
+
+<BR CLEAR="all">
+
+    [[image:PonokoYInstallation-dsc04537.jpg|thumb]]
+After you finish with the Y Motor Mount, go to the other end of this shaft and tighten its  M3 screws.
+
+<BR CLEAR="all">
+
+<table>
+<tr><td></td><td>[PonokoRepRap Main Ponoko Page]</td></tr>
+
+<tr><td>[[PonokoFrameBracing|Prev Step]]</td><td></td><td>[[PonokoBedChainFitting|Next Step]]</td></tr>
+</table>
+
+
+-- Main.VikOlliver - 28 Nov 2008
+
+[[Category:Ponoko]]

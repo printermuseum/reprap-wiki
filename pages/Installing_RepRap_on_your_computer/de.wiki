@@ -1,0 +1,206 @@
+{{Languages|Installing RepRap on your computer}}
+
+==Installation der Software==
+
+{{Template:Mendel Documentation Header (Deutsch)}}
+
+{|-
+[[Image:material-select.png|600px|right]]
+|
+{{Alternative Toolchain Notice (Deutsch)|software|installiert}}
+
+
+__TOC__
+|}
+<br style="clear:both;"/>
+
+==Systemanforderungen==
+
+Die RepRap Software läuft zur Zeit unter 32-Bit-Linux oder Microsoft Windows. Wir arbeiten an Versionen für Mac und 64 Bit.
+
+Es wird Java auf dem Computer benötigt. Wenn man es nicht bereits hat, bekommt man es hier:
+
+* [http://java.com/ http://java.com/]
+
+Die Hostsoftware ist unter Windows mit Java 6 immer noch ein wenig fehlerträchtig, bei Problemen mit Java 6 und der Software sollte man versuchen, Java 6 zu deinstallieren und die neueste Java 5 Laufzeitumgebung zu installieren:
+
+* [http://java.sun.com/products/archive/ http://java.sun.com/products/archive/]
+
+Es ist außerdem notwendig, die Arduino Entwicklungsumgebung herunterzuladen und zu installieren, um die Firmware für die RepRap-Maschine zu erstellen. Diese gibt es hier:
+
+* [http://arduino.cc/ http://arduino.cc/]
+
+Dann benötigt man noch die Sanguino Add-Ons für Arduino:
+
+* [http://sanguino.cc/ http://sanguino.cc/]
+
+Zum Schluss dieses Abschnitts ist es vielleicht sinnvoll einen Blick auf nützliche Software für RepRap zu werfen, die jedoch nicht zwingend benötigt wird. Hier gibt es eine Auflistung:
+
+* [[Useful Software Packages]]
+
+==Download==
+
+Die Reprap-Distribution von Sourceforge herunterladen:
+
+[http://sourceforge.net/projects/reprap/ http://sourceforge.net/projects/reprap/]
+
+Dort gibt es einige Dateien und Archive aus dem Projekt, der Haupt-Download hat jedoch einen Namen in folgender Form: reprap-nnnnnn-yyyymmdd.zip. Dies ist der Haupt-Download für RepRap von Sourceforge; nnnnnn ist der Name der aktuellen RepRap-Maschine und yyyymmdd ist das Veröffentlichungsdatum.
+
+==Installation unter Linux==
+
+Unter Linux kann man Reprap als Einzelnutzer oder für alle Nutzer installieren.
+
+===Als Einzelnutzer===
+
+Die heruntergeladene Datei entpacken:
+
+<pre>
+$ unzip reprap-nnnnnn-yyyymmdd.zip
+</pre>
+
+Es wird ein Verzeichnis mit dem Namen reprap-nnnnnn-yyyymmdd erzeugt (also mit dem Namen der aktuellen RepRap-Maschine und dem Veröffentlichungsdatum). Um RepRap auszuführen einfach in dieses Verzeichnis gehen und die Datei mit dem Namen reprap ausführen:
+
+<pre>
+$ cd reprap-nnnnnn-yyyymmdd
+$ ./reprap
+</pre>
+
+===Installation für alle Nutzer===
+
+Für die systemweite Installation für alle Nutzer muss man sich als root einloggen.
+
+Angenommen, die Datei reprap-nnnnnn-yyyymmdd.zip wurde in das Verzeichnis /xxx/yyy heruntergeladen. Ins Verzeichnis /usr/local gehen und die Datei entpacken:
+
+<pre>
+# cd /usr/local
+# unzip /xxx/yyy/reprap-nnnnnn-yyyymmdd.zip
+</pre>
+
+Danach ins Verzeichnis /usr/local/bin gehen und mit einem beliebigen Editor (in diesem Beispiel gedit) ein kleines Shell-Skript namens reprap erstellen.
+
+<pre>
+# cd /usr/local/bin
+# gedit reprap
+</pre>
+
+Diese drei Zeilen in das Script einfügen und speichern:
+
+<pre>
+#!/bin/sh
+cd /usr/local/reprap-nnnnnn-yyyymmdd
+./reprap
+</pre>
+
+(Nicht vergessen, das nnnnnn und yyyymmdd mit den richtigen Werten zu ersetzen.)
+
+Zum Schluss wird die Datei ausführbar gemacht:
+
+<pre>
+# chmod 755 reprap
+</pre>
+
+Jeder Nutzer kann nun die Software ausführen indem er einfach den Befehl "reprap" eingibt.
+
+Es gibt das RepRap-Tropfenlogo als Symbol in der Datei /usr/local/reprap-nnnnnn-yyyymmdd/reprap-icon.png die verwendet werden kann um das Programm auf dem Desktop oder in die Taskbar anklickbar abzulegen. Das Programm ist /usr/local/bin/reprap .
+
+Wenn man Speicherplatz sparen möchte, kann man nun die .zip-Datei löschen:
+
+<pre>
+# rm /xxx/yyy/reprap-nnnnnn-yyyymmdd.zip
+</pre>
+
+==Linux AMD64==
+
+Die RepRap-Software beinhaltet rxtx- und java3d-Binaries für 32-Bit-Architekturen, das heißt, um die RepRap-Software auf AMD64-Rechnern zum Laufen zu bringen muss man entweder die 32-Bit-Version von Java oder die 64-Bit-Versionen der Bibliotheken installieren. Für letzteres ist hier die Anleitung:
+
+Bei java3d ist es leicht, einfach mit folgendem Befehl installieren:
+ sudo apt-get install libjava3d-jni
+Für rxtx kann man die Binaries der letzten stabilen Versien [http://rxtx.qbang.org/pub/rxtx/rxtx-2.1-7-bins-r2.zip hier] herunterladen. Die .zip-Datei entpacken:
+ unzip Downloads/rxtx-2.1-7-bins-r2.zip
+Die 64-Bit-Binaries nach /usr/lib kopieren:
+ sudo cp rxtx-2.1-7-bins-r2/Linux/x86_64-unknown-linux-gnu/librxtxSerial.so /usr/lib
+Jetzt muss man nur noch symbolische Links setzen, damit die RepRap-Software die Binaries findet:
+ cd  reprap-mendel-20100105
+ rm libj3dcore-ogl.so
+ rm librxtxSerial.so
+ ln -s /usr/lib/jni/libj3dcore-ogl.so
+ ln -s /usr/lib/librxtxSerial.so
+
+[[User:GilesBathgate|GilesBathgate]] 10:50, 16 January 2010 (UTC)
+
+==Installation unter Windows==
+
+Man benötigt hierfür Administratorrechte.
+
+Einen neuen Ordner erstellen:
+
+<pre>
+C:\Programme\Reprap
+</pre>
+
+Die .zip-Datei irgendwohin entpacken. Es wird dabei ein Ordner mit dem Namen reprap-nnnnnn-yyyymmdd erzeugt, wobei nnnnnn der Name der aktuellen RepRap-Maschine ist und yyyymmdd das Veröffentlichungsdatum. Alle Dateien in diesem Ordener nach C:\Programme\Reprap verschieben.
+
+Anschließend kann man den Ordner reprap-nnnnnn-yyyymmddd und die .zip-Datei löschen, wenn man möchte.
+
+Unter C:\Programme\Reprap findet man eine .bat-Datei mit dem Namen reprap.bat. Wenn man diese ausführt, wird die RepRap-Hostsoftware gestartet. Man kann sich diese .bat-Datei auf den Desktop oder wohin auch immer kopieren um einen klickbaren Programmstarter zu haben.
+
+
+Anmerkung: Mit Java 6 unter Windows 7 64 Bit (und eventuell anderen Systemen, bitte bestätigen), [http://java.sun.com/javase/6/webnotes/install/jdk/install-windows.html#Environment muss man die PATH-Umgebungsvariable von Hand setzen.]
+
+Java 6 32bit installieren und dann folgendes ausführen:
+
+Systemsteuerung -> System -> Erweiterte Systemeinstellungen -> Umgebungsvariablen
+
+Bei Systemvariablen auf "Neu..." klicken und hier folgendes eingeben:
+
+Name der Variablen: '''Path'''
+
+Wert der Variablen: ''';c:\Program Files (x86)\Java\jdk1.6.0_21\bin;c:\Program Files (x86)\Java\jdk1.6.0_21\jre\bin'''
+
+Der Pfad ''c:\Program Files (x86)\Java\jdk1.6.0_21'' muss überprüft werden da dieser von System zu System abweichen kann.
+Nun den Rechner neu starten. In der DOS Eingabeaufforderung kann die Eingabe geprüft werden '''echo %PATH%'''.
+
+==Quellcode==
+===Distributionsinhalt===
+
+Informationen über die Dateien in der RepRap-Distribution sind unter [[RepRap Distribution Files]] verfügbar.
+
+===Woher bekommt man die neuesten Quellcodes?===
+
+Alle Dateien für RepRap werden in einem [http://de.wikipedia.org/wiki/Apache_Subversion Subversion]-Projektarchiv auf [http://de.wikipedia.org/wiki/Sourceforge Sourceforge] gehalten.
+
+Man kann sich einzelne Dateien per Web-Browser [http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/ hier] ansehen und herunterladen.
+
+Wenn man die neueste Version der Dateien haben will, kann man sie in dem Projektarchiv finden. Aber Vorsicht - diese Dateien sind Entwicklungsversionen die noch Fehler beinhalten können.
+
+Der einfachste Weg, um die Dateien zu bekommen, ist wahrscheinlich die Verwendung der [http://de.wikipedia.org/wiki/Eclipse_(IDE) Eclipse Entwicklungsumgebung], die von allen RepRap-Entwicklern benutzt wird.
+
+Folgendes ist dafür zu tun:
+
+# [http://www.eclipse.org/ Eclipse von diesem Link] herunterladen und installieren,
+# [http://subclipse.tigris.org/ Subclipse (Subversion für Eclipse) von diesem Link] herunterladen und installieren, und
+# Eclipse ausführen.
+
+In Eclipse zu folgendem Menü navigieren: '''<tt>Window -> Open Perspective -> Other...</tt>''' und man erhält ein Menü, welches (neben anderen Dingen) den Eintrag '''<tt>SVN Repository Exploring</tt>''' enthält. Den Eintrag auswählen und mit OK bestätigen. Es sollte sich ein Fenster namens SVN Repository öffnen. Mit der rechten Maustaste in das Fenster klicken und '''<tt>New -> Repository location</tt>''' auswählen. 
+
+Die URL des RepRap Projektarchivs als Location einfügen: '''<tt>https://reprap.svn.sourceforge.net/svnroot/reprap/</tt>'''
+
+Das Projektarchiv öffnen (Der kleine Pfeil links davon) und nach unten zu '''<tt>trunk</tt>''' gehen. Rechtsklick auf '''<tt>mendel</tt>''', und '''<tt>Checkout...</tt>''' wählen. Dadurch erhält man alle mechanischen und elektronischen Entwurfsdateien und die Microcontroller-Firmware-Quellen.
+
+Als nächstes nach unten zu '''<tt>reprap</tt>''' gehen und '''<tt>host</tt>''' auschecken (das ist die Java-Software für den Hostcomputer).
+
+Man beachte, dass man eine ganze Menge an Daten herunterlädt (ungefähr 60 MB), also kann es bei langsamer Verbindung ein wenig dauern.
+
+Jetzt zurück zur Java-Ansicht in Eclipse (zwei kleine Pfeile oben rechts: '''<tt>>></tt>''') und man sollte alle Projektdateien haben.
+
+Man kann jede beliebige Datei oder einen ganzen Ordner voller Dateien vom Projektarchiv aktualisieren indem man mit der rechten Maustaste darauf klickt und '''<tt>team -> update...</tt>''' auswählt.
+
+Um mit dem Java-Quellcode zu arbeiten benötigt man die systemabhängigen Bibliotheken die RepRap verwendet. Diese findet man in dem Verzeichnis '''<tt>Reprap/lib/system-dependent/</tt>'''. Die .so-Dateien (Linux) oder die .dll-Dateien (Windows) müssen an den entsprechenden Ort im Java-System kopiert oder verlinkt werden.
+
+==Alternativen==
+
+Es sind alternative Softwarepakete verfügbar, um G-Code zu generieren und den RepRap zu steuern. Weitere Informationen darüber findet man unter [[Alternative Software]].
+
+
+[[Category:Software/de]]
+[[Category:How to make Mendel/de]]

@@ -1,0 +1,53 @@
+{{MOST}}
+{{MOST-RepRap}}
+
+==Source==
+* Ismo T. S. Heikkinen, Christoffer Kauppinen, Zhengjun Liu, Sanja M. Asikainen, Steven Spoljaric, Jukka V. Seppälä, Hele Savin, and Joshua M. Pearce. Chemical Compatibility of Fused Filament Fabrication -based 3-D Printed Components with Solutions Commonly Used in Semiconductor Wet Processing.  ''Additive Manufacturing'' 23, pp. 99-107 (2018). DOI: https://doi.org/10.1016/j.addma.2018.07.015 [https://www.academia.edu/37171248/Chemical_Compatibility_of_Fused_Filament_Fabrication-based_3-D_Printed_Components_with_Solutions_Commonly_Used_in_Semiconductor_Wet_Processing open access] 
+[[image:Chemcompat.png|right|600px]]
+*[https://osf.io/2vaps/ Source files]- Included SCAD and STL files for the designs tested are in the attached zip folder.
+The SCAD file for the dippers is in the zip. That dipper is a remix of Toffe’s original, https://3dprint.nih.gov/discover/3dpx-008194.
+The original jig handle by Z. Liu is here https://3dprint.nih.gov/discover/3DPX-008165
+The tweezers were found on Thingiverse, Desktop_Makes: Tweezers. 3-D model, available: https://www.thingiverse.com/thing:1783167. Accessed March 7, 2018.
+
+==Abstract==
+
+
+3-D printing shows great potential in laboratories for making customized labware and reaction vessels. In addition, affordable fused filament fabrication (FFF)-based 3-D printing has successfully produced high-quality and affordable scientific equipment, focusing on tools without strict chemical compatibility limitations. As the additives and colorants used in 3-D printing filaments are proprietary, their compatibility with common chemicals is unknown, which has prevented their widespread use in laboratory chemical processing. In this study, the compatibility of ten widely available FFF plastics with solvents, acids, bases and solutions used in the wet processing of semiconductor materials is explored. The results provide data on materials unavailable in the literature and the chemical properties of 3-D printable plastics that were, are in line with literature. Overall, many 3-D printable plastics are compatible with concentrated solutions. Polypropylene emerged as a promising 3-D printable material for semiconductor processing due to its tolerance of strongly oxidizing acids, such as nitric and sulfuric acids. In addition, 3-D printed custom tools were demonstrated for a range of wet processing applications. The results show that 3-D printed plastics are potential materials for bespoke chemically resistant labware at less than 10% of the cost of such purchased tools. However, further studies are required to ascertain if such materials are fully compatible with clean room processing.
+
+== Keywords==
+ [[3-D printing]],chemical compatibility, semiconductor wet processing, custom labware, clean rooms
+
+== Key Findings==
+[[image:chem3dpfindings.jpg]]
+
+==See Also==
+* [[Compatibility of 3-D printed devices in cleanroom environments for semiconductor processing]]
+* [[Mechanical Properties of Components Fabricated with Open-Source 3-D Printers Under Realistic Environmental Conditions]]
+* [[The Effects of PLA Color on Material Properties of 3-D Printed Components]]
+* [[Open source rapid prototyping of OSAT]]
+* [[RepRap Mechanical Testing Literature Review]]
+* [[Environmental life cycle analysis of distributed 3-D printing and conventional manufacturing of polymer products]] 
+* [[Recyclebot]]
+* [[Life cycle analysis of distributed recycling of post-consumer high density polyethylene for 3-D printing filament]]
+* [[Mechanical testing of polymer components made with the  RepRap 3-D printer]] 
+* [[Development and feasibility of applications for the RepRap 3-D printer]] 
+* [[Life cycle analysis of distributed polymer recycling]]
+* [[Solar powered distributed customized manufacturing]]
+* [[Life cycle analysis of distributed polymer recycling]]
+* [[Applications of RepRap distributed production - literature review]]
+* [[Tensile Strength of Commercial Polymer Materials for Fused Filament Fabrication 3-D Printing]]
+* [[Approaches to Open Source 3-D Printable Probe Positioners and Micromanipulators for Probe Stations]]
+
+==In the News==
+* Experiment Tests the Suitability of 3D Printing Materials for Creating Lab Equipment  [https://3dprint.com/221403/3d-printing-materials-lab/ 3DPrint] 39k
+* Research finds 3D printed chemically resistant labware viable with low-cost printers [https://3dprintingindustry.com/news/research-finds-3d-printed-chemically-resistant-labware-viable-with-low-cost-printers-137805/ 3D Printing Industry] 78.3k, [http://3dprinthome.info/index.php/2018/08/07/research-finds-3d-printed-chemically-resistant-labware-viable-with-low-cost-printers/ 3D Print Home], [http://www.3dprinter.in/research-finds-3d-printed-chemically-resistant-labware-viable-with-low-cost-printers/ 3D Print.In]
+* Analysis finds 3D printed chemically resistant labware viable with low-cost printers [https://junkies.tech/analysis-finds-3d-printed-chemically-resistant-labware-viable-with-low-cost-printers/ Junkies Tech]
+* Experiment Tests the Suitability of 3D Printing Materials for Creating Lab Equipment  [https://3dprint.com/221403/3d-printing-materials-lab/ 3DPrint]
+* 3D-printed tools welcome [https://www.cleanroomtechnology.com/news/article_page/3Dprinted_tools_welcome/148155 Cleanroom Technology]
+
+[[Category:3D printing]]
+[[Category:DIY]]
+[[Category:Distributed manufacturing]]
+[[Category:Polymers]]
+[[Category:Plastic]]
+[[category:materials]]

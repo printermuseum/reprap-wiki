@@ -1,0 +1,63 @@
+[[Image:--[[User:Sheep|Sheep]] 23:38, 26 February 2010 (UTC)Example.jpg]]
+
+{{Development:Stub}}
+{{Development
+|name = Adding Mechanism
+|description = An adding mechanism which performs mechanical computing
+|license = [[GPL]]
+|author = Sheep
+|reprap = ?
+|categories = [[:Category:Mechanical Computing|Mechanical Computing]] [[:Category:RBS/Gears|RBS/Gears]]
+}}
+
+* [http://forums.reprap.org/read.php?1,37016 RepRap forums: "Mechanical Computing Working Group"]
+
+<br/>
+{{notice2|Creating a new development page|
+Create your new page by logging in, editing the URL of any wiki page, and then clicking "edit".  By clicking edit on this page you can see how the examples presented here are written and use them in your new page as needed, and deleting unnecessary parts.}}
+
+This page represents an example [[:Category:Development|development page]] and showcases many features that can be used in creating new development pages.
+__TOC__
+
+=Working Notes.  This is a stub!=
+''Everything below this point is working notes.''
+
+=Forum thread?=
+http://dev.forums.reprap.org/
+
+=Process=
+What is making the part like?
+
+=Text (Motivation)=
+This is a generic [[Example]] project!  I, ([[User:Example User|Example_User]]) made it because it's cool and [[Interesting]], because I made it with a [[RepRap]], because it is an innovative new RepRap, or because it is elegant or effective.  Share and Enjoy!  (This page was made using the wiki page [[Example]] as a model.)  [[Image:example.jpg|frame|right|400px|Really big example images with lots of descriptive text are a fun part of documentation.]]
+
+=More Descriptive Text=
+Unlike [[Other Example]] project, this is different and better.  But we borrowed many elements.  Also, we like creating [[New Example]] projects.
+[[Image:Wiki.png|left|Example caption]]
+==Related Projects==
+Well, there's [[New Example]].  And [[Another Example]].
+
+=Files and Parts=
+==Sub Assemblies and Related==
+[[Example/SubAssembly]] and [[Related Example]].  (As a gentle style recommendation, it's good to try to keep all your parts and files on the RepRap wiki rather than scattered around so that [[Library Staff and Volunteers]] don't have to write scripts and so on to get stuff back onto the wiki.)
+==Downloads==
+*[[Image:uploaded_files_example.zip]]
+*[[Image:even_more_example_files.zip]]
+*[[Image:example_part.stl]]
+*[[Image:other_example_part.stl]]
+
+=Photos and Drawings=
+<gallery>
+Image:Wiki.png
+Image:Example.jpg|Captioned
+Image:Wiki.png
+Image:Example.jpg|[[Help:Contents/Links|Links]] can be put in captions.
+Image:Wiki.png
+Image:Example.jpg|Full [[MediaWiki]]<br />[[syntax]] may now be used…
+</gallery>
+
+=More Examples=
+*[[Flickr Example]]
+*[[Video Example]]
+
+{{Example Artifacts}}

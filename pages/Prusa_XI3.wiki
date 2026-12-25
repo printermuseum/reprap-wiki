@@ -1,0 +1,90 @@
+{{Languages|XI3}}
+
+<center> [[Bill of materials]]   |   [[The main panel frame assembly]]   |   [[Y-axis assembly]]   |   [[X-axis assembly]]  |  [[Z-axis assembly]]
+[[Connecting X-axiz and Z-axiz]]  |  [[Power and LCD assembly]]  |  [[Extruder assembly]]  |  [[Heating bed assembly]]    
+[[power switch and end stops assembly]]  |  [[Control Board assembly and wiring]]  |  [[Circuit Diagram]]</center>
+
+{{Development
+|name =Prusa XI3
+|status = working
+|image = I3.jpg
+|description = Baced on prusa i3.
+|license = [[GPL]]
+|author = qing
+|reprap = Prusa i3
+|categories = {{tag | Prusa i3 Derivate}}, {{tag | Cartesian-XZ-head}} 
+|cadModel = none
+}}
+
+
+== Assembly instructions ==
+# [[I3 Bill of materials|Bill of materials]] 
+# [[I3 The main panel frame assembly|The main panel frame assembly]]  
+# [[I3 Y axis assembly|Y-axis assembly]]
+# [[I3 X axis assembly|X-axis assembly]]
+# [[I3 Z axis assembly|Z-axis assembly]]
+# [[I3 Connecting X-axiz and Z-axiz |Connecting X-axiz and Z-axiz ]]
+# [[I3 Power and LCD assembly|Power and LCD assembly]]
+# [[I3 Extruder assembly|Extruder assembly]]
+# [[I3 Heating bed assembly|Heating bed assembly]]
+# [[I3 power switch and end stops assembly|power switch and end stops assembly]]
+# [[I3 Control Board assembly and wiring|Control Board assembly and wiring]]
+# [[I3 Circuit Diagram|Circuit Diagram]]
+
+==Product Specifications==
+{| class="wikitable sortable" border="1"
+! scope="col" | Parameters
+! scope="col" | Description
+|-
+| Structure || Acrylic Sheet(Transparent)
+|-
+| Frame || Lead Screw
+|-
+| Print Size(X Y Z) || 210×210×210mm
+|-
+| Layer Resolution || 100 Microns
+|-
+| Print Precision || 0.1-0.4mm
+|-
+| XY Axis Positioning Accuracy || 0.012mm
+|-
+| Z Axis Positioning Accuracy || 0.004mm
+|-
+| LCD Screen ||  YES
+|-
+| Nozzle Temperature || 210℃(MAX 260℃)
+|-
+| Power Supply || DC 12v/250W
+|-
+| Connection || SD Card or USB
+|-
+| OS || Windows XP,Windows Vista,Windows 7,MAC OX
+|-
+| Software || Repetier-Host,Cura,Slic3r
+|-
+| Material Type|| PLA,ABS,HIPS,Wood,PVA,Nylon,Flexiable PLA,Copper fill (metal)
+|-
+| Material Specifications || 1.75mm 
+|-
+| Machine Size || 440×370×410mm
+|-
+|}
+
+==Help and Support==
+* You can download the STL file from [http://www.thingiverse.com/thing:1008785  prusa xi3]
+
+* Prusa xi3 firmware  [http://www.mediafire.com/download/p2q6yrlhgb4d23y/HE3D-XI3_Repetier-Firmware.rar xi3 firmware]
+* arduino Software compile tools  [http://www.mediafire.com/download/1x8ci1w1ck62awv/arduino-1.0.2-windows.rar  arduino-1.0.2]
+* The firmware compile tutorial   [http://www.mediafire.com/download/8bj9v1d47joj3nl/xi3firmware_tutorial_.rar firmware_tutorial]
+* Purchase link Reprap Prusa XI3 [http://www.3dprinterkart.com/allbrands/He3D/38]
+
+==Photos==
+
+<gallery>
+Image:Prusa xi3 1.jpg
+Image:Prusa xi3.jpg
+Image:Prusa xi3 2.jpg
+Image:Prusa xi3 3.jpg
+Image:Prusa xi3 4.jpg
+
+</gallery>

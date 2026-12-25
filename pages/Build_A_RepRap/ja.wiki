@@ -1,0 +1,112 @@
+{{Languages}}
+
+<br>
+<center style="font-weight:Bold;">RepRapをつくる</center>
+
+<center>初めてRepRapを造る方は、大型機なら[[Prusa|Prusa Mendel]]、小型機なら[[RepRapPro Huxley|Huxley]]がおすすめです。<br>但し、リンク先はまだ英語です。
+</center><br>
+
+<center>
+{| cellpadding="5px"
+|{{Notice2 | '''Prusa Mendel'''|height=auto;padding:10px 100px;|
+[[File:assembled-prusa-mendel.jpg|thumb|Prusa Mendel|x120px]]
+
+大型機、量産型（低コスト・規格部品使用） 
+* [[Prusa|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Prusa}}|align=left|
+}}
+
+
+|{{Notice2|'''MendelMax'''|height=auto;padding:10px 100px;|
+[[File:Mendelmax.jpg|x120px|thumb|MendelMax]]
+
+大型機（堅牢性・組立の容易さ重視）
+* [[MendelMax|Overview]]
+{{RepRap Links|
+* |prefix=* |name=MendelMax}}|align=left|
+}}
+
+|-
+
+|{{Notice2|'''Wallace'''|height=auto;padding:10px 20px;|
+[[File:Wallace.jpg|x120px|thumb|Wallace]]
+
+小型機（部品点数削減・構成の簡略化）
+* [[Wallace|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Wallace}}|align=left|
+}}
+
+|{{Notice2|'''Original Mendel'''|height=auto;padding:10px 20px;|
+[[File:mendel.jpg|x120px|thumb|Original Mendel]]
+
+初期型（フル構成・後期型より複雑な構成）
+* [[Mendel|Overview]]
+{{RepRap Links|
+* |prefix=* |name=Mendel}}|align=left|
+}}
+
+|-
+
+|{{Notice2|align=left|'''RepRapPro Huxley'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-huxley.jpg|x120px|thumb|Huxley]]
+
+小型機（部品点数削減・携帯性の向上）
+* [[RepRapPro Huxley|Overview]]
+* [[Mendel_Buyers_Guide|How to get RepRapPro Huxley]]
+* [[RepRapPro Huxley|How to build RepRapPro Huxley]]
+* [[RepRapPro_Huxley_commissioning|How to use RepRapPro Huxley]]
+* [[RepRapPro Huxley improvements]]
+}}
+
+|{{Notice2|align=left|'''RepRapPro Tricolour Mendel'''|height=auto;padding:10px 20px;|
+[[File:Reprappro-Tricolor.jpg|x120px|thumb|Tricolour Mendel]]
+
+多色型（複数の素材や色が装填できる）
+* [[RepRapPro Tricolour|Overview]]
+* [[Mendel_Buyers_Guide|How to get RepRapPro Tricolour]]
+* [[RepRapPro Tricolour|How to build RepRapPro Mendel]]
+* [[RepRapPro_Tricolour_commissioning|How to use RepRapPro Mendel]]
+* [[RepRapPro Tricolour improvements]]
+}}
+
+
+
+
+|}
+
+</center>
+
+<br>
+
+<hr>
+<br>
+<center style="font-weight:Bold;">初期型一覧。現行機より前の型であり造るときは自己責任で</center>
+<br>
+<center>
+{| cellpadding="1px"
+|{{Notice2|'''Original Huxley'''|height=auto;padding:10px 20px;|
+[[File:Mini-mendel.jpg|x120px|thumb|original Huxley]]
+
+小型機・初期型
+* [[Huxley|Overview]]
+<br><br><br><br>
+|align=left|
+}}
+
+
+|{{Notice2|'''Darwin'''|height=auto;padding:10px 20px;|
+[[File:All_3_axes_fdmd_sml.jpg|x120px|thumb|Darwin]]
+
+試作機
+* [[Darwin|Overview]]
+<br><br><br><br>
+|align=left|
+}}
+
+|}
+
+</center>
+
+[[Category:RepRap machines/ja| ]]

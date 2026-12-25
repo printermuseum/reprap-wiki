@@ -1,0 +1,80 @@
+{{Languages|Lewis}}
+
+{{RepRapNavigation|name=Lewis}}
+{{Development
+|name = Lewis
+|status = Experimental
+|description = A less linear RepRap
+|license = [[GPL]]
+|author = Insilicoresearch
+|reprap = Polar
+|categories = [[:Category:Gada Prize|Gada Prize]],[[:Category:Polar|Polar]]
+}}
+
+=Introduction=
+The RepRap Lewis is named for [http://en.wikipedia.org/wiki/Edward_B._Lewis Edward B. Lewis], an American Geneticist. The primary design goals are accessible documentation and high replication ability.  All working documentation and recommendations are stored on the RepRap wiki. 
+
+=Design Constrains=
+This is an entry into the Gada Prize. Following, our design goals match the prize requirements. Unique ones for Lewis are as follows.
+*Complete mechanical assembly can fit into a small flat rate USPS box (about 220mm x 135mm x 41mm)
+=Specifications=
+
+The table below outlines the specifications of the current machine.
+
+{| class="wikitable"
+|- style="background-color:#999999;"
+! colspan="2" style="text-align:center;" | Metric
+! colspan="2" style="text-align:center;" | US Imperial
+|-
+| Manufacturer
+| colspan="2" style="text-align:center;" | RepRap (or anyone who wants...)
+|-
+| Model
+| colspan="2" style="text-align:center;" | Lewis
+|-
+| Technology
+| colspan="2" style="text-align:center;"  | FFF (Fused Filament Fabrication)/Thermoplastic extrusion
+|-
+| Estimated cost||[[Mendel materials procurement#Revised Costing|&euro;400]]||[[Mendel materials procurement#Revised Costing|$520]]
+|-
+| Size ||500 mm (W) x 400 mm (D) x 360 mm (H)||20” (W) x 16” (D) x 14” (H)
+|-
+| Weight ||7.0 kg||15.5 pounds
+|-
+| Build Envelope||200 mm (W) x 200 mm (D) x 140 mm (H)||8” (W) x 8” (D) x 5.5” (H)
+|-
+| Speed||15.0 cm<sup>3</sup> per hour solid (test done for [[PLA]], similar for others). [http://www.3dprinting-r2c2.com/?q=content/r2c2-running-reprap-mendel-his-maximum-speed-725mms Maximum X and Y axis speed of 725mm/s].|| 0.92 inch<sup>3</sup> per hour solid (test done for [[PLA]], similar for others)
+|-
+| Accuracy||Diameter of nozzle 0.5 mm, 2 mm min. feature size, 0.1 mm positioning accuracy, layer thickness 0.3 mm||Diameter of nozzle 0.020”, 0.080” min. feature size, 0.004" positioning accuracy, layer thickness 0.012”
+|-
+| Volume of printed parts to replicate||1110 cm<sup>3</sup>||67.7 inches<sup>3</sup>
+|-
+|}
+
+=Links=
+*[https://insilicoresearch.com/category/reprap/lewis/ Blog posts related to Lewis]
+
+=Downloads=
+*[[Image:uploaded_files_example.zip]]
+*[[Image:even_more_example_files.zip]]
+*[[Image:example_part.stl]]
+*[[Image:other_example_part.stl]]
+
+=Photos and Drawings=
+<gallery>
+Image:Wiki.png
+Image:Example.jpg|Captioned
+Image:Wiki.png
+Image:Example.jpg|[[Help:Contents/Links|Links]] can be put in captions.
+Image:Wiki.png
+Image:Example.jpg|Full [[MediaWiki]]<br />[[syntax]] may now be used…
+</gallery>
+
+=Release Info=
+==0.10 (2012/xx/xx)==
+===Release Candidate (2012/xx/xx)===
+===Beta (2012/xx/xx)===
+===Alpha (2012/xx/xx)===
+*Initial positioning system with support for 1 extruder.
+
+[[Category:Lewis| ]]

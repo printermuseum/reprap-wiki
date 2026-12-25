@@ -1,0 +1,19 @@
+= Resistor Information =
+
+[[image:Resistor-resistor-band.jpg|thumb]]
+
+== Calculators ==
+
+* [http://www.electronics2000.co.uk/calc/calcres3.htm Convert Resistor Values to Color Bands]
+* [http://www.ese.upenn.edu/rca/calcjs.html Convert Color Bands to Resistor Values]
+
+
+== Usage ==
+
+Unlike most of the other electronic components, the small resistors RepRap uses are non-directional.  This means that you don't have to worry about which way you stick them onto a [[DarwinPowerAndCommunicationsCard|Darwin Power/Communications Card]] or any other card used by the project; they just work. (Conversely, it is '''very''' important for other components to be placed in the proper direction!)
+
+Modern resistors almost all use a standardised method of indicating their resistance, based on a series of colour bands.  The colours and their values are shown in the chart on the side, and there are applications on the Internet (linked above) that can translate to and from numerical values and the bands.
+
+== More info on [http://en.wikipedia.org/wiki/Resistor Wikipedia] ==
+
+[[Category:Electronic components]]

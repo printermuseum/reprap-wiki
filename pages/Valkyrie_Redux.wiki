@@ -1,0 +1,38 @@
+{{Development
+|name = Valkyrie Development
+|description = Valkyrie stepper board re-design
+|license = [[GPL]]
+|author = Glasshopper
+|reprap = http://letsmakerobots.com/node/9006
+|categories = [[:Category:Has Files|Has Files]][[Category:Has Files]] {{tag|Stepper motor drivers}}
+}} 
+
+[[Image:Tiny2313 stepper 2 SMc glass brd.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+[[Image:Tiny2313 stepper 2 SMc glass sch.jpg|left|900px|This is 900 pixels wide, and on the left.]]
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY Glasshopper
+|-
+| Tiny2313 stepper 2 SMc glass.bom.txt
+| BILL OF MATERIALS
+| This is a text bill of materials
+| [[media:Tiny2313 stepper 2 SMc glass.bom.txt|bom.txt]]
+| [[User:Glasshopper|--Glasshopper]]	03:35, 19 November 2010
+|-
+| Tiny2313 stepper 2 SMc glass.brd
+| .BRD FILE
+| This is a .brd file
+| [[media:Tiny2313 stepper 2 SMc glass.brd|.brd]]
+| [[User:Glasshopper|--Glasshopper]] 03:35, 19 November 2010
+|-
+| Tiny2313 stepper 2 SMc glass.sch
+| .SCH File
+| This is a .sch file/
+| [[media:Tiny2313 stepper 2 SMc glass.sch|sch]]
+| [[User:Glasshopper|--Glasshopper]] 12:00, 12:00, Today's Date 20xx (UTC)
+|}

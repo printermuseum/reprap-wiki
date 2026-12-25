@@ -1,0 +1,40 @@
+{{Development
+|image = FD_L04_pic_03.JPG
+|description = Sarrus linear axis model L04
+|author = fdavies
+|reprap = Post-Mendel
+|categories = [[category:printable bearing]] [[:category:printable bearing]]
+|url = 
+}}
+
+=Build notes=
+none yet
+
+=Features=
+
+Uses an RC servo to drive it.
+
+Uses parallelogram type Sarrus linkage.
+
+
+=Down sides=
+
+=== Needs position feedback ===
+: ''Main page: [[RepRapServo 1 0]]''
+Needs position feedback.  Options:  1. Linear strip and quadrature sensor (scavenged from inkjet printers).  2.  Rotary optical encoder (from photo type inkjet printer) combined with trigonometric calculations.   3.  Rotary magnetic encoder (AS5040 perhaps).
+
+=Downloads=
+*[[Image:FD_L04_STL_GTS_AOI.zip]]
+
+=Photos and Drawings=
+<gallery>
+Image:FD_L04_pic_01.JPG| Model L04 closed
+Image:FD_L04_pic_02.JPG| Model L04 halfway
+Image:FD_L04_pic_03.JPG| Model L04 open
+Image:FD_L04_pic_04.JPG| Model L04 back view
+Image:FD_L04_pic_05.JPG| Model L04 side view
+Image:FD_L04_pic_06.JPG| Model L04 side view
+</gallery>
+
+=Video file=
+*[[Image:FD_L04_video_01.MPG]]

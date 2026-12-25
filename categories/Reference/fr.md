@@ -1,0 +1,11 @@
+# Category:Reference/fr
+
+> From the RepRap wiki, <https://reprap.org/wiki/Category%3AReference/fr>, revision 136415 of 2014-11-26. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
+
+
+
+---
+
+Categories: RepRap machines/fr, RepStrap/fr
+
+First version 2014-11-26, 1 revision. Written by Glenn.

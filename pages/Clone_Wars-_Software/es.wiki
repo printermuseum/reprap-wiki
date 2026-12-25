@@ -1,0 +1,455 @@
+ Bajo ninguna circunstancia este documento puede ser considerado como completo, siendo, inicialmente, una traducción de [[CAM Toolchains|RepRap Toolchains]] 
+ 
+ 
+
+=Visión global=
+Un conjunto de herramientas CAM RepRap (toolchain RepRap CAM) consiste en todos los elementos de software necesarios para crear modelos 3D impresos desde el modelo CAD al firmware. Consideremos el siguiente diagrama de flujo:
+
+
+[[File:CloneWars_Flujo_CAM.png|850px|center|conjunto de herramientas CAM]]
+
+Un hipotético proceso software/CAM para un nuevo diseño sería:
+
+# Diseñar un nuevo modelo 3D con un paquete CAD (p.ej: openscad, FreeCAD, ProEngineer, SolidWorks)
+# Exportar la geometría del diseño a un fichero .stl
+# Generar rutas de movimiento y comandos de extrusión en formato Gcode por medio de un programa de  laminado (p.ej: [[skeinforge]], [[slic3r]], [[Introducción_a_Cura|Cura]], [[repsnapper]], [[SFACT]])
+# Usar un programa host para comunicar el GCODE a la impresora (p.ej: [[printrun]], [[repsnapper]], [[replicatorG]], [[Repetier-Host]])
+# Establecer el comportamiento de tu impresora frente al GCODE configurando el firmware para el controlador de tu impresora (p.ej: [[Sprinter]], [[Marlin]], [[Teacup]], FiveD o el tuyo propio!)
+
+=Configuración inicial=
+A continuación se va a hacer un listado de cada uno de los programas utilizados para la configuración inicial de una Prusa 2 según [http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2 Guía de montaje de la Prusa 2], de Obijuan.
+#Firmware de la impresora: [http://www.iearobotics.com/downloads/2012-08-31-R2-Reloaded/R2-Reloaded-Sprinter-Superestable-0.2.zip  Sprinter Super-estable]
+#Programa host: Pronterface ([http://www.iearobotics.com/downloads/2012-08-31-R2-Reloaded/Printrun-2012-04-02-SF50-R2-Reloaded.zip descargar este archivo con el Printrun])
+#Laminador: Skeinforge 50 (incluido en el archivo anterior)
+
+== Instalación en Windows 7 ==
+
+Un par de vídeo tutoriales paso por paso, donde podemos ver la instalación del software en un sistema operativo con Windows 7. <br/>
+Usamos la versión de 32 bits aunque tengamos nuestro Windows que funcione a 64 bits. Casi no notaremos la diferencia y para la instalación da muchos menos problemas.
+
+Empezamos con un micro tutorial de como instalar los drivers de la controladora arduino para poder usar el programa Arduino 22 con ella. <br/>
+* [[File:Dispositibo_error.JPG | Instalar drivers Arduino]] 
+
+[http://www.youtube.com/watch?v=hOvFtupLdLU Video 1]
+En este vídeotutorial se nos explica de donde descarga todo el software, ojo en vez de descargaros el Arduino 1.0.1, como pone en el vídeo  se recomienda bajar la versión 22 (como recomienda Obijuan), esta en la misma pagina pero más abajo.
+
+Los enlaces a los que hace referencia son:<br/>
+* [http://www.arduino.cc/es/ Arduino]<br/>
+* [https://github.com/ahmetcemturan/SFACT/ Skeinforge]<br/>
+* [https://github.com/kliment/Printrun Pronterface] <br/>
+Para facilitar las cosas aquí tenéis un enlace con todo el software necesario en un solo link: [https://mega.co.nz/#!WJgUwIwB!GsJajiweyx4v9-YzEOdNCnVqPksofKKObxjy33EdSl8 Mirror1], [http://www.mediafire.com/?vcm8m8mg4wgll45 Mirror2].<br/>
+Para tener todo el software que necesitas en un solo paquete, se ha añadido Arduino (versión 22), la marcha imperial, Sprinter Super-estable de Obijuan y el Pronterface de Obijuan. <br/>
+El parche Pywin32-216.win32-py2.7 para los que quieran tener el Pyserial lo mas actualizado posible(no es imprescindible). Se instalaría después del pyserial-2.5.win32.exe. <br/>
+Aquí os pongo orden de instalación.<br/>
+# Python-2.7.2.msi
+# Pyserial-2.5.win32.exe <br/>      2.1 parche Pywin32-216.win32-py2.7 <br/>
+# WxPython2.8-win32-unicode-2.8.12.0-py27.exe
+# Pyreadline-1.7.1.win32.exe
+# Pyglet-1.1.4.zip
+# Printrun-master.zip
+# SFACT-master.zip
+
+
+
+[http://www.youtube.com/watch?v=McBrkoQ_xfk Video 2]
+Empiezamos a instalar el software bajado. <br/>
+
+[http://www.youtube.com/watch?v=2h_iAOmxFKk Video 3]
+Aquí acaba la instalación del software.<br/>
+
+[http://www.youtube.com/watch?v=mKLPfxx3T-M Video 4]
+Comprobaciones y creación del acceso directo.<br/>
+
+Podemos usar este Pronterface ademas del de Obijuan, sin ningún problema. Solo hay que tenerlos en 2 carpetas independientes.<br/>
+Gracias a la colaboración de [http://bogohack.co/ bogoback] por estos vídeos tan buenos.
+
+== Debian / Ubuntu (Linux) ==
+=== Arduino IDE ===
+La forma más sencilla de tener el IDE en Ubuntu es desde la herramienta de software buscar '''arduino''' e instalar o desde la propia consola: 
+ sudo apt-get install arduino
+
+O si quieres puedes en lugar de la empaquetada puedes usar directamente la [http://arduino.cc/en/Main/Software versión 0022 descargada desde la web de arduino], previa instalación de las siguientes dependencias:
+ sudo apt-get install gcc-avr avr-libc avrdude extra-xdg-menus libftdi1 libjna-java
+
+Y como requiere jre, ya queda a tu conveniencia usar '''openjdk-6-jre''' o el jre de oracle.
+
+==== Solución de problemas ====
+===== Fuentes pixeladas =====
+Primero edita el fichero preferences.txt de tu home
+ gedit ~/.arduino/preferences.txt
+Y cambia el valor editor.antialias a true
+ editor.antialias=true
+
+Si aún siguen viéndose mal, edita el ejecutable de arduinoy añade antes de la última llamada a '''java ...'''
+ export _JAVA_OPTIONS="-Dawt.useSystemAAFontSettings=on -Dswing.aatext=true"
+
+===== Tema GTK erróneo =====
+Puede pasar que el render de la ventana sea lento o que los colores estén mal, para arreglarlo.
+Cambia esta línea:
+ java -Dswing.defaultlaf=com.sun.java.swing.plaf.gtk.GTKLookAndFeel processing.app.Base
+A simplemente ejecutar el IDE sin intentos de exportar el tema de GTK que SWING falla bastante:
+ java processing.app.Base
+
+=== Printrun ===
+Por el momento no hay paquete para ubuntu en los repositorios así que lo más recomendable es usar [http://www.iearobotics.com/wiki/index.php?title=Guia_de_montaje_de_la_Prusa_2#Probando_el_software_de_impresi.C3.B3n:_Pronterface la versión estable que compartió obijuan]. Las dependencias que necesitáis cumplir [https://github.com/kliment/Printrun según su autor] son:
+ sudo apt-get install python python-tk idle python-pmw python-imaging python-serial python-wxgtk2.8 python-pyglet
+
+==== Solución de problemas ====
+===== No puedo ejecutar .... =====
+Si al ejecutar alguno de los programas de Printrun os da problemas puede ser principalmente por que no tiene el atributo de ejecución podemos hacerlo desde el navegador de ficheros simplemente pulsando con el botón derecho -> permisos -> '''Permitir ejecutar el archivo como un programa'''. Luego al hacer doble click pulsad en '''Ejecutar'''. O desde consola escribiendo para por ejemplo pronterface:
+ chmod +x pronterface.py
+
+Si aún así no os funciona abrid una consola y váis a la ruta donde hayáis descomprimido Printrun y escribid para pronterface:
+ python pronterface.py
+
+=Herramientas=
+El siguiente listado enuncia varios de los componentes disponibles de este conjunto de herramientas. Además proporciona una comparación de sus característica, compatibilidades y forma de obtención.
+
+<!--
+
+It should be noted that a comparison of CAD modeling programs is outside of the scope of this article. CAM toolchains are generally CAD program agnostic because they can accept standard STL models as input which almost all CAD programs can export directly or through plugins.  See [[Useful_Software_Packages | Useful Sotware Packages]] for a list of various CAD related software
+
+<br style="clear:both"/>
+
+=Working Configurations=
+There are a number of [[:Category:Working Configuration|working configurations]] for RepRap.
+Please do yours up in a new wiki page, and then add the text 
+ <nowiki>[[Category:Working Configuration]]</nowiki>
+to that page to add it to the existing list.
+-->
+==Firmware==
+A continuación se enumera una breve lista de los firmwares activos para repraps:
+
+* [[Sprinter]]
+* [[Marlin]]
+* [[Teacup Firmware]]
+* [[FiveD]]
+* [[sjfw]]
+* [[Makerbot]]
+* [[Grbl]]
+
+Para más detalles ver la [[List of Firmware|lista de Firmware]]
+
+== RepRap Drivers ==
+
+{|border="1" cellpadding="5" cellspacing="0" class="wikitable sortable"
+! Driver
+! Author(s)
+! Compatible firmware(s)
+! Manual movement?
+! Manual extruder control?
+! Manual stepper disable?
+! Manual heated build platform control?
+! Live GCode terminal?
+! SD card upload?
+! GCode input?
+! Step-NC input?
+! Integrated GCode compiler?
+!class="unsortable"| Documentation
+!class="unsortable"| Download
+
+
+|-
+| [[Printrun]] AKA Pronterface
+| [[User:Kliment | Kliment]]
+| Sprinter, ...
+| {{True}}
+| {{True}}
+| {{True}}
+| {{True}}
+| {{True}}
+| {{True}}
+| {{True}}
+| 
+| {{false}}
+| [https://github.com/kliment/Printrun Github]
+
+|-
+| [[Introducción_a_Cura|Cura]]
+| [http://daid.github.com/Cura/ Daid]
+| Marlin, Sprinter
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| [http://www.arduteka.com/2012/12/software-cura-para-impresion-3d-sprinter-vs-marlin/ Manual en castellano]
+| [http://software.ultimaker.com/index_.php/ Windows, Linux y Mac]
+|-
+
+|-
+| [[ReplicatorG]]
+| [[RRRF]]
+| Makerbot, [http://github.com/D1plo1d/ReplicatorG/tree/feature-5d-checksums 5D]
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| [http://replicat.org/installation install guide], [http://replicat.org/usage user manual]
+| [http://replicat.org/download stable]
+
+|-
+| [[EMCRepRap]]
+| [http://linuxcnc.org EMC] and [[Main Page|RepRap.org]]
+| Linux PC
+| {{true}}
+| 
+| 
+| 
+| 
+| {{false}}
+| 
+| 
+|{{false}}
+| [[EMCRepRap|wiki page]]
+| [[EMCRepRap|wiki page]]
+
+|-
+| [[Mendel_User_Manual:_Host_Software|RepRap Host Software]]
+| [[Main Page|RepRap.org]]
+| 5D GCode Interpreter, FiveD on Arduino, more?
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| {{false}}
+| 
+| {{true}}
+| {{false}}
+| {{true}}
+| [[Installing_RepRap_on_your_computer|install guide]], [[User_Manual:_Host_Software|user manual]]
+| [http://sourceforge.net/projects/reprap/ dev]
+
+|-
+| [[RepSnapper_Manual:Introduction|RepSnapper]]
+| Kulitorum et al.
+| 5D GCode Interpreter, 3D GCode Interpreter
+| {{true}}
+| {{true}}
+| {{true}} 
+use a Custom Button
+| {{true}} 
+use a Custom Button
+| {{true}}
+| 
+| {{true}}
+| {{false}}
+| {{true}}
+| [https://github.com/timschmidt/repsnapper/blob/master/doc/manual.asciidoc manual]
+| [https://github.com/timschmidt/repsnapper/downloads windows], [http://github.com/timschmidt/repsnapper src]
+
+|-
+| send.py (bundled with SkeinForge)
+| Brendan Erwin and John Gilmore
+| 5D GCode Interpreter, 3D GCode Interpreter
+| {{false}}
+| {{false}}
+| {{false}}
+| {{false}}
+| {{false}}
+| {{false}}
+| {{true}}
+| {{false}}
+| {{false}}
+| [[ArduinoSend|user manual]]
+| [http://fabmetheus.crsndoo.com/latest builds]
+
+|-
+| GCode-utils
+| Ralith
+| 5D GCode Interpreter?, 3D GCode Interpreter?
+| {{true}}
+| 
+| 
+| 
+| {{true}}
+| 
+| {{true}}
+| {{false}}
+| {{false}}
+| [http://ralith.github.com/reprap-utils/ Website]
+| [http://github.com/Ralith/reprap-utils src], [http://ralith.github.com/reprap-utils/reprap-utils.tar.bz2 linux binaries]
+
+|-
+| [https://github.com/repetier/Repetier-Host/wiki Repetier-Host]
+| repetier
+| [https://github.com/repetier/Repetier-Firmware Repetier-Firmware], Sprinter, Teacup, Marlin, ...
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| [https://github.com/repetier/Repetier-Host/wiki User manual]
+| [https://github.com/repetier/Repetier-Host/raw/master/setupRepetierHost.exe Windows] [https://github.com/repetier/Repetier-Host/raw/master/repetierHostLinux.tgz Linux] [https://github.com/repetier/Repetier-Host/raw/master/RepetierHostMacOSX.dmg Mac OS X]
+
+|-
+| [http://rebrep.blogfree.net RebRep]
+| RebRep
+| Sprinter, ...
+| {{true}}
+| {{true}}
+| {{false}}
+| {{false}}
+| {{true}}
+| {{false}}
+| {{true}}
+| {{false}}
+| {{false}}
+| [http://rebrep.blogfree.net/?pag=2 Docs]
+| [http://www.webalice.it/luce80/RebRep.exe Windows]
+
+|}
+
+<br/>
+'''Note:''' some drivers such as the [[User Manual: Host Software|RepRap Host Software]] are listed here and under GCode compilers as they serve both functions however for comparison purposes their features have been split into the relevant tables.
+
+== GCode, Etc. Compilers ==
+
+{|border="1" cellpadding="5" cellspacing="0" class="wikitable sortable"
+! Compiler
+! Author(s)
+! Compatible firmware features
+! STL input?
+! Multiple STL input?
+! Step-NC input?
+! RFO input?
+! GCode output?
+! Step-NC output?
+! RFO output?
+! Compilation Speed
+!class="unsortable"| Documentation
+!class="unsortable"| Download
+
+|-
+| [[Slic3r]]
+| alexj
+| 5D, 3D
+| {{true}}
+| {{false}}
+| {{false}}
+| {{false}}
+| {{true}}
+| {{false}}
+| {{false}}
+| fast
+| [https://github.com/alexrj/Slic3r/blob/master/README.markdown manual]
+| [http://slic3r.org/ latest builds]
+
+|-
+| [[Introducción_a_Cura|Cura]]
+| [http://daid.github.com/Cura/ Daid]
+| 5D, 3D
+| {{true}}
+| {{true}}
+| {{false}}
+| 
+| {{true}}
+| {{false}}
+| {{false}}
+| very fast
+| [http://www.arduteka.com/2012/12/software-cura-para-impresion-3d-sprinter-vs-marlin/ manual]
+| [http://software.ultimaker.com/index_.php/ latest builds]
+
+|-
+| [[SkeinForge]]
+| [http://fabmetheus.crsndoo.com Enrique]
+| 5D, 3D
+| {{true}}
+| {{false}}
+| {{false}}
+| 
+| {{true}}
+| {{false}}
+| {{false}}
+| average
+| [http://www.bitsfrombytes.com/wiki/index.php?title=Skeinforge manual]
+| [http://fabmetheus.crsndoo.com/ latest builds]
+
+|-
+| [[Reprap host software]]
+| [[Main Page|RepRap.org]]
+| 5D
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| {{true}}
+| {{false}}
+| {{true}}
+| average
+| [[Installing_RepRap_on_your_computer|install guide]], [[User_Manual:_Host_Software|user manual]]
+| [http://sourceforge.net/projects/reprap/ dev]
+
+|-
+| [[RepSnapper]]
+| Kulitorum et al.
+| 5D, 3D
+| {{true}}
+| {{true}}
+| {{false}}
+| 
+| {{true}}
+| {{false}}
+| 
+| fast
+| see table above
+| see table above
+
+|-
+| Netfabb Engine
+| Netfabb
+| 
+| {{true}}
+| 
+| 
+| 
+| 
+| 
+| 
+| very fast
+| 
+| [http://www.netfabb.com/engines.php latest release]
+
+|-
+| [[SuperSkein]]
+| [[User:MaskedRetriever|MaskedRetriever]]
+| 
+| {{true}}
+| 
+| 
+| 
+| {{true}}
+| 
+| 
+| fast
+| 
+| [http://github.com/MaskedRetriever/SuperSkein/ src], [http://github.com/MaskedRetriever/SuperSkein/downloads downloads]
+|}
+
+=Otro software relacionado=
+*[[Template:My_Toolchain]]
+* [[x2sw]] es una colección de herramientas que incluye: Slic3r, Skeinforge y Printrun -- empaquetadas conjuntamente para Windows.
+
+
+
+{| class="wikitable"
+|-
+|
+[[File:Clone-Wars-logo.png|border|100px|link=Proyecto Clone Wars]]
+| [[Proyecto Clone Wars]]
+|}
+
+[[Category:Clone wars/es| ]]

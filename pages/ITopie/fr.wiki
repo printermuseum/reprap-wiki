@@ -1,0 +1,84 @@
+{{Languages|iTopie}}
+{{RepRapNavigation FR|name=iTopie}}
+
+{{Development
+|name = iTopie
+|status = Working
+|image = ITopie_RepRap_2.png
+|description = Prusa i3 evolution.
+|license = [[GPL]]
+|author = Skarab
+|reprap = Prusa i3
+|categories =
+{{tag|iTopie}}
+|cadModel = [https://github.com/lautr3k/RepRap-iTopie GitHub]
+|url = [http://forums.reprap.org/read.php?151,443928 RepRap Forum]
+}}
+
+[[Category:iTopie/fr| ]]
+
+=== Introduction ===
+La Itopie est dérivée de la très populaire [[Prusa i3]], Le but de cette nouvelle machine est de réduire le temps d'assemblage, particulièrement pour les workshops.
+Le second but est d'augmenter la rigiditée.
+Une stucture 100% fait de médium semble être la meilleur solution, rigide, économique, sans vibration et si l'on considère qu'une imprimante 3d est une CNC avec un extruder, alors cette machine deviens plus proche de l'auto-replication. 
+
+'''Note:''' Les pièces plastiques des axes X et Z sont compatible avec [[Prusa i3]].
+
+
+=== Specifications ===
+{| class="wikitable" width="50%"
+ |----
+ ! scope="row" | Envelope (x/y/z)
+ | align="center" | 390 x 440 x 440 mm
+ |----
+ ! scope="row" | Volume d'impression (x/y/z)
+ | align="center" | 200 x 200 x 230 mm
+ |----
+ ! scope="row" | Pièces Imprimées<br/>(min + optionelles)<br/>(ex. extruder)
+ | align="center" | 14 pcs + 6 pcs
+ |----
+ ! scope="row" | Frame
+ | align="center" | Bois(MDF)
+ |}
+
+=== Sources ===
+Toutes les sources sont disponibles et maintenues sur GitHub https://github.com/lautr3k/RepRap-iTopie.
+
+Version OpenSCAD(cnc et découpe laser) :
+[[Image:ITopie_OpenSCAD.png|450px]]
+
+=== Discussions ===
+[http://forums.reprap.org/read.php?151,443928 Forum] (en)
+[http://forums.reprap.org/read.php?110,444349 Forum] (fr)
+[http://webchat.freenode.net/?channels=reprap-fr IRC] (fr)
+
+=== Vues 3D ===
+<gallery widths=200px heights=200px perrow=3>
+Image:ITopie_RepRap_1.png
+Image:ITopie_RepRap_2.png
+Image:ITopie_RepRap_3.png
+Image:ITopie_RepRap_4.png
+Image:ITopie_RepRap_5.png
+Image:ITopie_RepRap_6.png
+</gallery>
+
+
+=== Photos ===
+plus de photos ici https://plus.google.com/photos/110888182764874196538/albums/6092202487244778161
+<gallery widths=200px heights=200px perrow=3>
+Image:ITopie_RepRap_7.png
+Image:ITopie_RepRap_8.png
+Image:ITopie_RepRap_9.png
+Image:ITopie_RepRap_10.png
+Image:ITopie_RepRap_11.png
+Image:ITopie_RepRap_12.png
+Image:ITopie_RepRap_14.jpg
+Image:ITopie_RepRap_15.jpg
+Image:ITopie_RepRap_16.jpg
+Image:ITopie_RepRap_18.jpg
+Image:ITopie_RepRap_19.jpg
+Image:ITopie_RepRap_20.jpg
+Image:ITopie_RepRap_21.jpg
+Image:ITopie_RepRap_22.jpg
+Image:ITopie_RepRap_23.jpg
+</gallery>

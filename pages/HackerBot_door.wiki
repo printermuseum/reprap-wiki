@@ -1,0 +1,43 @@
+{{RepRapNavigation|name=HackerBot}}
+
+
+
+====Door assembly====
+
+{| class="wikitable"
+|+ Door
+! width="50" align="center" style="background:#f0f0f0;"|qty
+! width="350" align="center" style="background:#f0f0f0;"|part name
+! align="center" style="background:#f0f0f0;"|description/notes
+|-
+| align=center | 1 || PMMA 5mm trasparent door panel || 446x428x5mm
+|-
+| align=center | 2 || Hinge || HHPFDLN6-SET (need to be reverted)
+|-
+| align=center | 4 || M5x20 Socket head screw + nut + n.2 washer || 
+|-
+| align=center | 4 || HNTF6-6 || Post T-nut 
+|-
+| align=center | 4 || M6x5 Countersink screw || 
+|-
+| align=center | 1 || Handle || [[File:H-handle.stl]]
+|-
+| align=center | 1 || M3x18 + washer + nut || Handle scew
+|-
+|}
+
+
+[[File:Hackerbot-door.jpg|600px|thumb|center|HackerBot front door]]
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #FFFBCC; border: 1px solid #FFCC01; text-align:center; font-size:x-large;">'''** DOOR COMPLETE **</div>
+
+
+----
+
+
+<!-- Info box -->
+<div style="margin: 0 auto; padding: 0.6em; margin-bottom: 8px; background: #00FF00; border: 1px solid #808080; text-align:center; font-size:x-large;">'''** GO TO >> [[HackerBot print area]] **</div>
+
+[[Category:HackerBot|door]]

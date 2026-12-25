@@ -1,0 +1,29 @@
+Al momento la maggior parte degli sforzi sono concentrati nella realizzazione di una stampante che sia in grado di autoriprodursi, quindi si concentrano sull'utilizzo di un materiale il più possibile:
+* robusto, perchè possa essere usato come parte di una macchina.
+* economico, perchè la stampante sia utilizzabile in ambito non professionale.
+* facile da reperire, per lo stesso motivo di cui sopra.
+* idoneo al sistema di stampa attuale, "per estrusione termica".
+
+In futuro si pianifica l'utilizzo di altri materiali, in particolare metalli (quindi conduttivi) a basso punto di fusione, in modo da poter ad esempio stampare della semplice circuiteria elettrica che, pure se grezza, permetta di realizzare dei semplici circuiti elettrici DENTRO gli oggetti stampati in altri materiali.
+
+Concretamente si possono stampare, al momento, solo oggetti in materiale termoplastico. Plastica, quindi. Quale plastica? Beh, è tutto ancora un po' "sperimentale", e la qualità dei risultati varia molto, però con la RepRap sono già state tentate stampe:
+* in PCL ([http://en.wikipedia.org/wiki/Polycaprolactone Polycaprolactone], Policaprolattone)
+* in PLA ([http://en.wikipedia.org/wiki/Polylactic_acid Polylactic Acid]acido polilattico)
+* in ABS ([http://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene Acrylonitrile Butadiene Styrene], Acrilonitrile Butadiene Stirene)
+* in HDPE ([http://en.wikipedia.org/wiki/HDPE High Density PolyEthylene], Polietilene ad alta densità)
+* in PP ([http://en.wikipedia.org/wiki/Polypropylene Polypropylene], polipropilene)
+
+Sono stati fatti anche esperimenti per stampare:
+* in "cavo adesivo" ([http://www.wireglue.us/ Wire Glue], grafite mescolata con collante)
+
+Altre informazioni (in inglese) qui:
+[http://reprap.org/bin/view/Main/PrintingMaterials RepRap:Printing Materials]
+
+Esistono stampanti simili che consentono l'uso di altri materiali, ad esempio:
+* cera
+* cioccolato
+* zucchero caramellato
+
+(per informazioni: [[Esistono altre stampanti simili]]?)
+
+[[Category:3D model manufacturing/it]]

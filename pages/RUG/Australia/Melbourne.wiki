@@ -1,0 +1,144 @@
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/list.php?129 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?129,replies=1,type=rss
+|chan=n
+|num=5
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=Place/Time=
+
+==Place==
+
+Most of the current members of the RUG meet up at the Connected Communities Hacker Space. There is nothing stating that you need to be a member of CCHS to be a member of the Melbourne RUG. It's just a convenient meeting place, plus CCHS are also interested in 3D printing and the Reprap project.
+
+[http://www.hackmelbourne.org/ Connected Communities Hacker Space (CCHS)] is located in Hawthorn nearby to Glenferrie station. To become a member of CCHS costs [http://www.hackmelbourne.org/about-cchs/fees/ AUD $60/year], however mailing list membership is free.
+
+==Time==
+
+CCHS usually meets every Tuesday night 6pm to 10pm, plus Saturday mornings 9:30am to 12:30pm. - See the [http://www.hackmelbourne.org/ CCHS website] for more details.
+
+CCHS now has a 3D printing group that meets on the first and third Monday's of the month between 6pm and 10pm. More information can be found at [http://www.meetup.com/Connected-Community-HackerSpace-Melbourne/ meetup].
+
+=Local Suppliers=
+
+Supplier information has now been moved to the [[RUG/Australia/Suppliers|Australian Suppliers]] page.
+
+=Members=
+
+*[[User:Moses|Moses]]
+*[[User:Cefiar|Cefiar]]
+*[[User:Scorpia|Scorpia]]
+*[[User:Myndale|Myndale]]
+*[[User:Auzze|Auzze]]
+*[[User:GregFrost|GregFrost (from Adelaide)]]
+*[[User:rbritt|rbritt]]
+*[[User:noonan|noonan]]
+*[[User:OscarF|OscarF]]
+*[[User:jjbarrows|Joseph Barrows, Hobart]]
+*[[User:Chip936|Chip]]
+*[[User:Tharsis|Michael Aboltins]]
+*[[User:shivalwolf|ShivalWolf]]
+*[[User:Magician|Magician]]
+*[[User:Jez_A|Jez_A]]
+*[[User:Niksko|Niksko]]
+*[[User:min|Min]]
+*[[User:Jakjak444|Jakjak444 (from Adelaide)]]
+*[[User:Ruprect|Ruprect]]
+*[[User:DONT_PM_ME|DONT_PM_ME]]
+;Please note:
+:Criteria for membership is as follows:
+:*Live or reside in Victoria, Australia (or nearby)
+:*Add your name to this wiki page
+
+:There are no other criteria!
+:;Note:
+::As there are no Tasmanian or South Australian RUGs yet, Tasmanians and South Australians are welcome in MRUG.
+
+=Projects=
+
+Current projects that people are working on, broken down by owner:
+
+; [[User:Cefiar|Cefiar]]
+* [[Mendel]] : Most construction finished. Constructing a heated bed for it, and modifying the setup for 24V operation. Using [[Arduino Mega]]/[[RAMPS]] electronics.
+
+; [[User:Scorpia|Scorpia]]
+* [[WolfStrap]]/Repstrap : Frame built and tested. Z axis sticks a little so it may require a bit more tweaking. [[Arduino Mega]]/[[RAMPS]] V1.1 Boards built and tested. Extruder has arrived, thanks to [[User:Kliment|Kliment]] 
+* RAMPS Thermocouple : Hooking up a thermocouple to a RAMPS board using a MAX6675. Finished max6675 board, should stack with kliments sdcard board. tested the max6675 by itself, working ok with the sprinter firmware. I need to get a SDcard board now to test the stacking.
+
+* First print test had limited success, basic printing happened but the bed was slipping (fixed by tightening the pulley)  but the big issue was that it resulted in the hotend leaking and breaking the ptfe, so I have ordered a new nozzle/hotend and am awaiting delivery. 10/6/11, new nozzle has arrived. 
+First prints out at 11/06/11. OK quality, better than I expected.
+Over the queens birthday I have managed to get some pretty satisfactory prints. I am having heat issues with the wades stepper motor but other than that the wolfstrap seems to be working ok. Now it's software tweaking. so very [https://www.wishlol.com link title] happy
+18/6/11, I started playing with skeinforge, I have had some good prints with the initial settings. much better than repsnapper. Simply getting a working print eliminated the stringing. But it has also introduced some new issues. the main problem being I seem to get inconsistent prints from the printer. seemingly missing parts of the gcode. but the missing bits seem to be consistent. so i dont think its a hardware issue .
+
+Drilled a hole in the extruder mounting platform and mounted a pen and I have been able to use it to plot the first few layers of the prints correctly. Also investigating plotting PCB's but I am having issues with scaling when using cad.py method. it is printing about 1/8 of the correct size. 
+
+* Currently printing parts for 3 Prusa's, rbritt, CCHS and myself. 15/8/11 3 sets of parts printed for the 3 prusa's. with the LM8uu parts instead of the standard parts in some locations.
+
+; [http://HackMelbourne.org/ CCHS]
+* [[Prusa]] : Assembling of printed and electronic parts for construction. CCHS has access to a Makerbot [[Cupcake]], and has been steadily producing parts. A number of CCHS members have donated other parts (circuit boards, electronic components, rods/fasteners, etc). Plan is currently to use an [[Arduino Mega]]/[[RAMPS]] electronics due to the components that have been donated (now partially constructed). [[User:Cefiar|Cefiar] is currently the team leader for this project at CCHS, however [[User:Scorpia|Scorpia]] and [[User:Rbritt|Rbritt]] are currently doing a lot of the work. Details of the project also maintained on the [http://www.hackmelbourne.org/wiki/index.php/3DPrinting CCHS 3DPrinting] page.
+We currently have the frame for a [[Prusa]] built and have steaming though the assembly as fast as we can print the parts. 
+
+; [[User:Myndale|Myndale]]
+* [[Mendel]] : RepRap built and working. Have been maintaining a [http://www.ppl-pilot.com/reprap.aspx build blog] as I go along. Using [[Repic]] electronics.
+*[[Mini prusa]] : In the process of printing the parts and acquiring the vitamins.
+
+; [[User:Auzze|Auzze]]
+*[[Huxley]] : Total refit to mini Prusa design. 
+*[[Prusa]] : Project completed.
+*[[OzBot]] : This is my entry for the Gada Prize - Design staged completed, Will start to print main parts now my Prusa is finished.
+*[[One peice hotend]] : Stalled due to CNC project for my mini-lathe.
+*[[DIY CNC Mill]] : Starting to collect parts to build a small CNC drill mill/Router. Main object is to have a CNC platform that can drill PCb and mill timber using a routor. 
+*[[DIY CNC Lathe]] : Collecting parts, making conversion parts.
+*[[Mini Prusa]] : To design a smaller version of the Prusa. 80% parts designed, just need to print and test the parts.
+ 
+; [[User:GregFrost|GregFrost]]
+*[[LaserCut Mendel]] : Purchased, built, set to work and improved with self-printed parts.
+*[http://www.thingiverse.com/thing:4683 Broken Heart Gear Cluster] : Printed the first version. Making improvements for a better one. Looking for someone to improve the model of the heart shape.
+*[http://www.youtube.com/watch?v=8wV2EulINAo Kinetic Horse] : This looks awesome and I want to print one. Just looking into mechanical linkage design at this stage.
+*[[Heater Block For Glass Nozzle]] : Now that I have made a heater block that looks like it will work I'm designing a Wades that this will mount to.
+
+; [[User:Capo|Capo]]
+*[[Mendel]] : Parts on order. Using the [[Arduino Mega]]/[[RAMPS]] electronics and most likely polyurethane cast plastic parts.
+*[[GranuleExtruder]] : Have attempted to construct a [[HDPE]] granular extruder using an auger drill bit. More info on this [http://capolight.wordpress.com/category/a-reprap-project/diy-granular-extruding/ build blog]
+*Is currently designing and building a new repstrap named the [[Gunstrap]]
+
+; [[User:Rbritt|Rbritt]]
+* [[Big Mendel]] : Think of a [[Mendel]] that is over 3ft per triangle side and using M12 rod. That's what he's building. Frame is assembled.
+*[[Old Tile Hot End]] : Trying old tiles in place of PEEK on the new thermal barrier.
+*[[Prusa]] : currently assembling a Prusa printer to learn the technology to help with the [[Big Mendel]]
+
+; [[User:noonan|Noonan]]
+*[[LaserCut Mendel]] : Started construction of X axis and Extruder.
+;[[User:jjbarrows|jjbarrows]]
+* RepMan 3.1 [http://www.bitsfrombytes.com/] completed, [http://bootstrappingmypersonalsingularity.posterous.com] documented]
+
+;[[User:Chip936|Chip]]
+* [[LaserCut Mendel]] : Built and able to print 3 layers before oak block threaded hole turned to charcoal and spit the hot end out.
+* [[ConductiveMaterials | Conductive and Semiconductor Materials research]] : Researching syringe extrudable materials compounds based upon powdered compounds and resins, glues and sealants.
+
+;[[User:Magician|Magician]]
+* [[Prusa]] : Decided to build after looking on for over a year.
+* Build is 100% Complete - I decided to go with the Linear meteric version with wades extruder.
+* Electronics I went with the Ramps 1.4 and Opto end stops as well as an SDRAMPS.
+* Aluminium print bed mount plate and Mk1 heater.
+* The hot end I decided on was the Budaschnozzle 1.1
+* LCD & Click Encoder installed and working in stand alone.
+* Upgrading to Wade's open extruder and Duel Fan's
+
+;[[User:Jez_A|Jez_A]]
+* [[LongboatPrusa]] : kit from The RepRap Kit Store with LM8UU Linear Bearings
+* [[Sanguinololu]] electronics.
+* Completed build, but due to catastrophic hotend failure (PLA leak into brass heat block and sheared PTFE barrel), awaiting new J-Head Mk IV-B.
+
+; [[User:Ruprect|Ruprect]]
+*[[Wilson]] : This is my first build. Currently working on the WilsonTS  
+
+[[Category:Australia RUGs]]

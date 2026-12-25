@@ -1,0 +1,105 @@
+{{Languages|RepRapPro_Huxley_heatbed_assembly}}
+{{RepRapPro_Huxley_Contents}}
+
+=Goal=
+
+By the end of this stage, your machine will look like this:
+
+[[File:reprappro-huxley-heatbed-finished.jpg|500px]]
+
+See also [[Huxley_PCB_Heatbed|this wiki page]].
+
+=Tools=
+
+*Wire cutters
+
+*Soldering iron
+
+*Allen key
+
+=Heated bed assembly=
+
+{| border="1"
+|'''Hardware'''	
+|'''Quantity'''
+|rowspan="15"|[[File:reprappro-huxley-heatbed-components.jpg|300px]]<br>There should be 6 more washers in this picture<br>[The white splodges are heatsink grease (see below);
+we took an assembled bed apart for the picture.]
+|-
+|Heated bed PCB
+|1
+|-
+|Aluminium plate	
+|1
+|-
+|MDF insulator	
+|1
+|-
+|Bed springs	
+|3
+|-
+|3-way screw connector	
+|1
+|-
+|4-way pin header	
+|1
+|-
+|Short wire (e.g. clipped resistor lead)	
+|20mm
+|-
+|M3x35mm screw	
+|3
+|-
+|M3x8mm screw	
+|4
+|-
+|M3 nylock nut	
+|3
+|-
+|M3 nut	
+|6
+|-
+|M3 washer	
+|10
+|}
+
+<gallery perrow=2  widths=336px heights=252px>
+File:reprappro-huxley-heatbed-soldering.jpg|Start by soldering the connectors in place. The wire holes on the screw connector face outwards. Also use a length of wire to make a jumper between the left two holes beside the 3-way screw connector. Be particularly careful when soldering the large connector. You need to ensure that there is no dry joint and that there is a reasonable, although no excessive, amount of solder. This connector has to take quite a high current.
+File:huxley-pcb-heatbed_jumper-under.jpg|
+
+File:reprappro-huxley-heatbed-nut-pulling.jpg|Use one of the short screws with a washer under its head to pull the M3 nuts into the three hexagonal recesses in the printed parts of the Y sled.
+File:reprappro-huxley-heatbed-stack.jpg|Sandwich the flat components together. This shows them upside down to the way they will be when fitted to the machine.
+
+File:huxley-pcb-heatbed_stack-exploded.jpg|From the top down in the picture they go: Balsa ply insulator (lasercut lettering downwards, towards PCB), PCB (circuit side down, towards aluminum bed-plate), aluminium plate.
+File:huxley-pcb-heatbed_alu-recess-assembly.jpg|Take care when sandwiching the parts together that the edge of the recess does not hit the thermistor - you don't want to knock it off... '''NOTE : The thermistor should be electrically insulated from the aluminium plate'''. This can be achieved using a small piece of Kapton tape, or even a short length of PTFE plumber's tape over the thermistor.
+
+File:Huxley-pcb-heatbed_alu-recess.jpg|The aluminium plate has a recess in the centre to accommodate the tiny surface mount thermistor in the middle of the PCB. Apply heatsink grease into the recess to improve the thermal contact between the thermistor and the aluminium plate.
+File:huxley-pcb-heatbed_heatsink-grease.jpg|Then put plenty of heatsink grease on the rest of the aluminium plate and the printed side of the pcb (the side with the thermistor mounted on it).
+
+File:Huxley-pcb-heatbed_alu-hole-tapered.jpg
+</gallery>
+
+Now may be a good time to consider [[RepRapPro Huxley printing#Huxley_Kapton_tape_on_the_bed|applying Kapton tape to the surface of the printer bed]]. 
+
+Put washers under the heads of the four short M3 screws and screw them through the stack to hold it together.  '''Don't do the screws up so tight that they project through the aluminium plate.'''  The ends of the screws need to be just below the plane of the top of the plate.  If they project, put extra washers under their heads.
+
+Put the long screws through the holes in the PCB, put on washers, drop the springs onto them, put on three more washers (one per screw), and put the M3 nuts on by about 10mm to hold the springs.
+
+Use the screws to attach the heated bed to the machine.  Screw the screws into the nylock nuts until the bed is secure and roughly level.  Then loosely run the nuts down the screws (relaxing the springs) until they meet the printed parts of the Y sled.  Tighten them gently against the sled.
+
+[[File:reprappro-huxley-heatbed-attached.jpg|500px]]
+
+(To level the bed accurately later, you will slacken those nuts, adjust the screws in the nylocks, then tighten the nuts again.)
+
+If you find that the springs are a bit weak (and so do not hold the PCB firmly up against the heads of the screws), simply add three extra nuts under the washers on the ends of the springs.  Use the top nuts to set the spring compression, and the bottom ones independently to secure the bed.
+
+You should be able to push the bed down easily with a finger, and it should spring smartly back up again to rest under the screw heads.
+
+
+Carefully run the Y-axis back and forth by turning the toothed pulley on the Y motor by hand.  Make sure that nothing hits anything.
+
+=Next step=
+
+[[RepRapPro Huxley extruder drive assembly|Extruder drive assembly]]
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]

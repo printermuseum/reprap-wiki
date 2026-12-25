@@ -1,0 +1,2930 @@
+{{Languages}}
+ 
+{{Development
+<!--Header-->
+|name = Prusa i3 Hephestos
+|status = working
+<!--Image-->
+|image = HEPHESTOS.png
+<!--General-->
+|description =
+|reprap = Prusa i3
+|license = [[GPL]]
+|author = bq
+|categories = {{tag | bq Prusa i3 Derivate}}
+|url = [https://github.com/bq/prusa-i3-hephestos/ github: bq: Code]
+}}
+ 
+ 
+ 
+= Введение =
+Упростите сборку и настройку принтера.
+ 
+:: Prusa i3 Hephestos - это 3D принтер на свободной платформе, разработанный и воплощенный в жизнь отделом инноваций и робототехники компании bq. За основу Hephestos взят 3D принтер Prusa i3 с добавлением ряда улучшений. Элементы конструкции были разработаны сообществом RepRap с обновлениями и добавлением новых элементов, разработанных компанией bq. Основное новшество Hephestos — это цепочки-кронштейны для проводов. Собранные с их помощью провода в верхней и задней частях шасси, не мешают работе принтера. Кроме того, теперь принтер более безопасен и позволяет избежать ожогов. Нагревательный стол (heated bed) заменен стеклом и установлена защитная деталь на экструдер. Не используя нагревательный стол, потребление энергии принтера составляет всего 60 ватт.
+ 
+:: Целью этого проекта является создание надежной конструкции принтера, в которой решены многие проблемы предыдущих модификаций. Мы уделили особое внимание разработке качественной документации для облегчения процесса сборки.
+ 
+::Где купить
+ 
+- [http://www.bqreaders.com/productos/prusa-hephestos.html bq] Испания - (Автор) - Бесплатная доставка
+  - [http://www.iberobotics.com/shop/product_info.php?cPath=94&products_id=397&language=en IBEROBOTICS Shop] - Опционально предлагается услуга по сборке
+  - [http://ledsandchips.com/3D-Printer/Printers/427 Leds & Chips] Собранный - Португалия
+  - [http://ledsandchips.com/3D-Printer/Printers/304 Leds & Chips] Португалия
+  - [http://www.iniciativas3d.com/Iniciativas3D/prusa-i3-hephestos Iniciativas 3D] Испания
+  - [http://www.wi3dprint.com/Prusa-i3-Hephestos wi3d Print] Испания
+  - [http://3dproditive.com/market_place/78/impresoras-3d/prusa-i3-hephestos 3D Proditive Shop] Испания
+  - [http://www.simac.es/index.php/tienda/impresion-3d/impresoras-3d/kit-prusa-i3-hephestos-detail Simac] Испания
+  - [http://www.crea3dstore.com/index.php?route=product/category&path=83 Crea3D] Италия
+  - [http://www.3d-printerstore.ch/3D-Printer/bq-witbox/PRUSA-i3-Hephestos-red::509.html?language=en 3DPrinter Store] Чехия
+  - [http://www.witbox.ru/prusa Witbox Russia] Россия
+ 
+ 
+[[File:Hephestos 3 Colores 1024x683.jpg]]
+ 
+ 
+Видео инструкция сборки принтера (Youtube): 
+<videoflash type="youtube">nvTeJvRi8Bo</videoflash>
+ 
+ 
+Распаковка комплекта (Youtube):
+<videoflash type="youtube">c_TUTrBQ2XU</videoflash>
+
+= Фотографии =
+ 
+::<gallery>
+File:IMG 0053.jpg
+File:IMG 0056.jpg
+File:IMG 0067.jpg
+File:IMG 0073.jpg
+File:IMG 0076.jpg
+File:IMG 0080.jpg
+</gallery>
+ 
+::<gallery>
+File:IMG 0091.jpg
+File:IMG 0098.jpg
+File:IMG 0099.jpg
+File:IMG 0107.jpg
+File:IMG 0109.jpg
+</gallery>
+ 
+= Технические характеристики =
+ 
+== Размеры ==
+ 
+::-Принтер без катушки PLA: 460 x 370 x 510 мм
+::-Принтер с катушкой PLA: 460 x 370 x 583 мм
+::-Область печати: 215 x 210 x 180 мм
+::-Размеры коробки: 408 x 425 x 233 мм
+ 
+== Механика ==
+ 
+::-Рама и основа из алюминия с порошковым покрытиемe
+::-Штанги из закаленного хрома для кареток X, Y и Z
+::-Линейный шарикоподшипник LM8UU для осей X, Y и Z
+::-Осевые шарикоподшипники B623ZZ для блоков X и Y
+::-Цепочки-кронштейны для проводов Igus
+::-Гибкие соединительные муфты для резьбовых штанг оси Z
+::-Система выравнивания основы печати с 4 точками и амортизацией
+::-Быстрая система замены основы печати с зажимами
+::-Бесщеточные осевые вентиляторы с шарикоподшипниками.
+ 
+== Разрешение печати ==
+ 
+::-Очень высокое: 60 микрон
+::-Высокое: 100 микрон
+::-Среднее: 200 микрон
+::-Низкое: 300 микрон
+ 
+== Механика экструдера ==
+ 
+::-Экструдер собственной конструкции (от принтера Witbox)
+::-Трубка 0.4 мм для нити 1.75 мм
+::-Ребристый радиатор с осевым вентилятором
+::-Сопло для охлаждения распечатанных деталей
+
+== Скорость печати ==
+ 
+::-Рекомендуемая скорость: 40-60 мм/с
+::-Максимальная рекомендуемая скорость: 80-100 мм/с
+ 
+== Электронные компоненты ==
+ 
+:: Все RepRap электронные компоненты, соответствующие [[RepRap Interface Standard]] RIS 1.
+::-ЖК-экран с датчиком угла поворота (энкодер) с кнопкой для навигации
+::-Холодная стеклянная основа: 220 x 220 x 3 мм
+::-Источник питания: 220 AC 12 DC 100W
+::-Терморезисторы на 100 кОм в экструдере
+::-Нагреватель каретки: 40 W, 12 V
+
+== Софт ==
+ 
+::-Прошивки от Marlin
+::-Рекомендуемая программная среда: Cura Software
+::-Допущенные файлы: .gcode
+::-Совместимость с операционными системами:
+:::: Windows XP и более поздние версии
+:::: Mac OS X и более поздние версии
+:::: Linux
+ 
+== Соединения ==
+ 
+::-Устройство чтения карт SD
+::-USB порт типа B
+ 
+== Материал для печати ==
+ 
+:: PLA пластик 1.75 мм
+ 
+= Изменения по отношению к другим моделям Prusa i3 =
+ 
+ 
+:: '''Держатель концевого выключателя:'''
+:::: Разработан специально для этой модели
+ 
+:: '''Натяжитель ремня'''
+ 
+:::: Натяжной оси Х идентичен http://www.thingiverse.com/thing:68185
+ 
+::'''Держатель для RAMPS'''
+ 
+:::: Разработан специально для этой модели. Включает в себя три крючка, которые удерживают провода с одной стороны за счет использования кабельных стяжек. Удержание проводов обеспечивает изоляцию от алюминиевой рамы и предотвращает перегрев.
+ 
+ 
+::'''Держатель LCD дисплея'''
+ 
+:::: Разработанный специально для этой модели. За основу взят держатель http://www.thingiverse.com/thing:121640
+ 
+::'''Держатель вентилятора''' 
+ 
+:::: Разработанный специально для этой модели.
+ 
+::'''Удержание кабелей'''
+ 
+:::: В конструкцию добавлены элементы, удерживающие кабели на каждой из осей, что позволяет избежать порывов и повреждений кабелей во время движения оси.
+ 
+::'''Источник питания'''
+ 
+:::: Питание от ноутбука.
+ 
+:: '''Экструдер'''
+ 
+:::: Экструдер от принтера Witbox.
+ 
+:: '''Рама'''
+ 
+:::: Изменен официальный дизайн Prusa.  К области оси Y добавлена выемка, чтобы предотвратить трение, которое возникает при выравнивании опорной плиты. [[File:Frame&base Hephestos.dxf.zip]]
+ 
+:: '''Область печати'''
+ 
+:::: 215x210x180 мм
+ 
+= Напечатанные части =
+ 
+Представлены на странице Thingiverse: http://www.thingiverse.com/thing:371842
+ 
+ 
+== Собственная разработка ==
+ 
+=== Крепление для кабелей с левой стороны оси Х ===
+ 
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Загрузка
+ 
+|-align="center"
+| [[File:Acople cadeneta Eje X.png|100px|]]|| [[File:Acople cadeneta Eje X.zip]]
+|-
+|}
+ 
+=== Механический концевой выключатель оси X ===
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Загрузка
+ 
+ 
+|-align="center"
+| [[File:Sujecion para final X.PNG|100px|]]|| [[File:EjeX final de carrera.zip]]
+|-
+|}
+ 
+=== Механический концевой выключатель оси Y ===
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Загрузка
+ 
+|-align="center"
+| [[File:Sujecion para ele final Y marco.PNG|100px|]]|| [[File:EjeY final carrera marco.zip]]
+|-align="center"
+| [[File:Sujecion para ele final Y base.PNG|100px|]]|| [[File:EjeY final carrera base.zip]]
+|-
+|}
+ 
+===Механический концевой выключатель оси Z===
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Загрузка
+ 
+|-align="center"
+| [[File:Sujecion para final Z.PNG|100px|]]|| [[File:Eje Z final carrera.zip]]
+|-
+|}
+ 
+=== Защита хотэнда ===
+ 
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Загрузка
+ 
+|-align="center"
+| [[File:Seguridad Hot End.PNG|100px|]]|| [[File:Seguridad Hot end.zip]]
+|-
+|}
+ 
+=== Инструменты ===
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Загрузка 
+ 
+|-align="center"
+| [[File:Llave fija impresa render.PNG|100px|]]|| [[File:Llave fija impresa archivos.zip]]
+|-
+|}
+ 
+=== Держатель LCD дисплея ===
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Загрузка
+ 
+|-align="center"
+| [[File:Soporte LCD.PNG|100px|]]|| [[File:Soporte lcd.stl]]
+|-align="center"
+| [[File:Bisagra soporte LCD.PNG|100px|]]|| [[File:Bisagra lcd.stl]]
+|-
+|}
+ 
+=== Держатель вентилятора ===
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Загрузка
+ 
+|-align="center"
+| [[File:Soporte para el ventilador.PNG|100px|]]|| [[File:Soporte ventilador archivos.zip]]
+|-
+|}
+ 
+=== Держатель катушки пластика ===
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Загрузка
+ 
+|-align="center"
+| [[File:Soporte filamento derecha.PNG|100px|]]|| [[File:Soporte filamento derecha archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento izquierda.PNG|100px|]]|| [[File:Soporte filamento izquierda archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento union.PNG|100px|]]|| [[File:Soporte filamento union archivos.zip]]
+|-
+|}
+ 
+== Модификации ==
+ 
+=== Каретка на оси Х ===
+ 
+::Следующие изменения были внесены в конструкцию каретки:
+ 
+::::-Добавлена возможность движения цепочки кронштейнов в верхней части (над подшипниками).
+::::-Добавление небольшого колпачка, чтобы обеспечить контакт с пределом оси X.
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Оригинал
+! scope="col" | Модификация
+ 
+|-align="center"
+| Каретка на оси Х ([[PowerCode]])|| Каретка на оси Х (Hephestos)
+|-align="center"
+| [[File:Eje X Carro A Power CODE.PNG|100px|]]|| [[File:Eje X Carro A Hephestos.PNG|100px|]]
+|-align="center"
+| || [[File:Eje X carro A archcivos.zip]]
+|-
+|}
+ 
+=== Нижняя левая опора двигателя оси Z ===
+ 
+::::- Добавлен держатель кабель канала.
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Оригинал
+! scope="col" | Модификация
+ 
+|-align="center"
+| Нижняя левая опора двигателя оси Z ([[PowerCode]])|| Нижняя левая опора двигателя оси Z (Hephestos)
+|-align="center"
+| [[File:Eje Z soporte inferior izquierdo Prusa i3.PNG|100px|]]|| [[File:Eje Z soporte inferior izquierdo Hephestos.PNG|100px|]]
+|-align="center"
+| [[File:I3-zbottom_izq.stl]] || [[File:Eje Z soporte inferior izquierda archivos.zip]]
+|-
+|}
+ 
+=== Конец левой оси Х ===
+ 
+::Добавлен держатель для винта, который регулирует высоту оси Z.
+ 
+::::- Резьбовое отверстие смещено наружу, чтобы улучшить точность в механической активации концевых выключателей.
+ 
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Оригинал
+! scope="col" | Модификация
+ 
+|-align="center"
+| Левый элемент оси X ([[PowerCode]])|| Левый элемент оси X (Hephestos)
+|-align="center"
+| [[File:Eje X izquierda (Power CODE).PNG|100px|]]|| [[File:CaEje X izquierda(Hephestos).PNG|100px|]]
+|-align="center"
+| || [[File:EjeX izquierda.zip]]
+|-
+|}
+ 
+=== Держатель шилда RAMPS ===
+ 
+::Добавлены три крючка. Каждый крючок оснащен кабельными стяжками для удержания всех кабелей, подключенных к RAMPS. Крючки направляют кабель через стороны к плате, обеспечивая изоляцию от алюминиевой рамы.
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" | Оригинал
+! scope="col" | Модификация
+ 
+|-align="center"
+| Держатель шилда RAMPS (Witbox)|| Держатель шилда RAMPS (Hephestos)
+|-align="center"
+| [[File:Soporte RAMPS witbox.PNG|100px|]]|| [[File:Soporte RAMPS hephestos.PNG|100px|]]
+|-align="center"
+| [[File:Suplemento RAMPS(original).stl]] || [[File:Soporte RAMPS archivos.zip]]
+|-
+|}
+ 
+== Полный комплект ==
+ 
+ 
+Полный комплект деталей для Hephestos:
+ 
+::::::::::::::::'''[[File:Piezas Hephestos.zip]]'''
+ 
+= Перечень комплектующих =
+ 
+== Инструменты ==
+ 
+::{| style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" | Количество
+! scope="col" class="unsortable" | Описание
+ 
+ 
+|-align="center"
+| [[File:Llave Allen 2mm.png|100px|]] || Ключ шестигранный UNIOR Ø 2 мм || 1 || -
+|-align="center"
+| [[File:Llave Allen 2,5mm.png|100px|]] || Ключ шестигранный Ø 2.5 mm || 1 || -
+|-align="center"
+| [[File:Destornillador trimmer.PNG|100px|]] || Керамическая отвертка для электроники || 1 || Отвертка для регулировки тока в шаговых двигателях Nema 17
+|-align="center"
+| [[File:Aguja acupuntura.png|100px|]] || Игла для диаметром 0.4 мм || 2 || Требуется для прочистки экструдера и удаления засоров.
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]] || Напечатанный ключ 10 (M6) - 13 (M8) - 17 (M10) || 1 || Напечатанный ключ для гаек M6, M8 & M10 (Соответствует ширине ключей 10, 13 и 17)
+|-
+|}
+
+== Электронные компоненты ==
+ 
+::{| style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" | Количество
+! scope="col" class="unsortable" | Описание
+ 
+ 
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]] ||  Ramps 1.4 || 1 || Плата Freaduino Mega 2560 v1.2, созданная на основе платы Arduino Mega 2560 + шилд Ramps 1.4, с радиатором в MOSFET печатной «кровати».
+|-align="center"
+| [[File:Stepsitck Drivers A4988.png|100px|]] || Stepstick Drivers A4988 || 4 || Stepstick Drivers A4988 с улучшенным рассеиванием тепла для избежания перегрева, благодаря радиаторам.
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Концевой выключатель || 3 || Концевой выключатель монтируется на печатную плату с LED индикатором.
+|-align="center"
+| [[File:Panel de Control LCD.PNG|100px|]] || LCD панель || 1 || LCD панель с устройством для считывания SD карт для автономной печати (SD карта не входит в комплект поставки) и кабель длиной 30 см.
+|-align="center"
+| [[File:Cable USB tipo B 1,8 metros.png|100px|]] || USB кабель (тип B), 1.8 м. || 1 || Стандартный USB кабель длинной 1.8 м.
+|-align="center"
+| [[File:Cable motor Nema 17.png|100px|]] || Кабель двигателя Nema 17 || 4 || 4-жильный кабель для двухполюсного шагового двигателя Nema 17 (2,5 A, 1,8 градусов/шаг) с коннектором JST XHP-6 и 4-контактным разъемом
+ 
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]] || Кабель концевого выключателя 40 см || 2 || 3-жильный кабель для концевого выключателя с 3 контактным разъемом длинной 40 см.
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]] || Кабель концевого выключателя 85 см || 1 || 3-жильный кабель для концевого выключателя с 3 контактным разъемом длинной 85 см.
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Двигатель Nema 17 || 4 || Двухполюсный шаговый двигатель (2.5A 1.8 градусов/шаг).
+ 
+|-align="center"
+| [[File:Kit de cables Extrusor.PNG|100px|]] || Набор кабелей для экструдера || 1 || Набор кабелей для экструдера: 4-жильный кабель для двухполюсного
+шагового двигателя Nema 17 (2,5 A, 1,8 градусов/шаг) с коннектором
+JST XHP-6 и 4-контактным разъемом + 2-жильный кабель для термистора
+экструдера с 2-контактным разъемом + кабель для вентилятора с выводом
++ кабель для нагревательного патрона с выводом.
+ 
+|-align="center"
+| [[File:150mm de cable flexible de dos hilos bicolor sección 1mm^2.png|100px|]] || Кабель для подачи питания || 1 || Гибкий двужильный двухцветный кабель с сечением 1,5 мм² длиной 150 мм + разъем/коннектор
+ 
+|-align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|100px|]] || Источник питания 220 В переменного тока / 12 В постоянного тока мощностью 100 Вт
+  || 1 || Питание подается через кабель длиной 1,1 м с разъемом 2,1 мм
+(ВВОД: 100-240 В переменного тока, 1,8A 50-60 Гц, ВЫВОД: 12 В постоянного тока, 8 А).
+|-align="center"
+| [[File:Cable fuente de alimentación.PNG|100px|]] || Источник питания/сетевой кабель (Европейский) || 1 || Кабель длинной 1,10 м для 220 В переменного тока с разъемом Schuko и розеткой IEC-60320-C13.
+|-align="center"
+| [[File:Soporte LCD bq.png|100px|]] || Держатель LCD панели || 1 || Держатель LCD панели используется в качестве опоры для удержания LCD панели в верхней части алюминиевой рамы. Собственная разработка.
+|-align="center"
+| [[File:Bisagra LCD bq.png|100px|]] || Крючок LCD панели || 1 || Крючок используется в качестве опоры для удержания LCD панели в верхней части алюминиевой рамы. Собственная разработка.
+|-align="center"
+| [[File:Soporte para RAMPS.PNG|100px|]] || Держатель шилда RAMPS || 1 ||  Держатель используется для изоляции электроники от алюминиевой рамы, а три крючка применяются для объединения проводов в связки.
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|100px|]] || Держатель вентилятора || 1 || Опора для вентилятора 50x50мм, расположенного над электронными компонентами для их охлаждения. Собственная разработка.
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт M3x10 - DIN-912 класс 8.8, цвет черный || 4 || -
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]] || Винт M3x12 - DIN-912 класс 8.8, цвет черный|| 2  || -
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || Винт M3x16 - DIN-912 класс 8.8, цвет черный || 2  || -
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || Винт M3x20 - DIN-912 класс 8.8, цвет черный || 4  || -
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Гайка M3 - DIN 934 класс 8, цвет черный || 12  || -
+|-align="center"
+| [[File:Tubo termoretráctil.png|100px|]] || Термоусадочная трубка Ø2.5 x 500 мм || 1  || -
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Черный хомут 100 х 2,5 мм || 10  || -
+|-align="center"
+| [[File:Ventilador 50x50mm.png|100px|]] || Охлаждающий вентилятор Brushless DC - RD5010B12H с 20 см проводом без разъема || 1 || -
+|-align="center"
+| [[File:C05I070078.png|100px|]] || Адаптер/Коннектор Jack-Ramps || 1 || Адаптер/Коннектор Jack, 2.1 мм.
+|-align="center"
+| [[File:Eslabón cadeneta recogecables Igus.png|100px|]] || Удерживающая кабель цепь Igus || 52 || Цепь Igus 045.10.018 (внешние размеры 15 x 10 мм). Две цепи в 25 и 27 звеньев.
+|-
+|}
+ 
+== Экструдер ==
+ 
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" | Количество
+! scope="col" class="unsortable" | Описание
+ 
+ 
+|-align="center"
+| [[File:Extrusor Witbox.png|100px|]] || Witbox экструдер || 1 || Экструдер с соплом 0.4 мм для пластика 1.75 мм.
+|-align="center"
+| [[File:Soporte Extrusor Witbox.png|100px|]] || Держатель экструдера || 1 || -
+|-align="center"
+| [[File:Seguridad hot End.png|100px|]] || Защита нагревательного элемента (Hephestos)|| 1 || Защита пользователя от прямого контакта с горячим экструдером, чтобы предотвратить ожоги.
+|-align="center"
+| [[File:Tornillo M4x6.png|100px|]] || Винт М4 на 6 мм - DIN-912, класс 8.8 (с головкой под торцовочный ключ на 2,5 мм) || 2 || -
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 2 || -
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]] || Винт М3 на 16 мм - DIN-912, класс 8.8, цвет черный || 1 || -
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Гайка M3 - DIN 934 класс 8 черная || 1
+|| -
+|}
+ 
+== Ось X ==
+ 
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" | Количество
+! scope="col" class="unsortable" | Описание
+ 
+ 
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Гладкая хромированная направляющая Ø 8 мм x 370 мм  || 2 || -
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 4 || -
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || Винт М3 на 16 мм - DIN-912, класс 8.8, цвет черный || 2 || -
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || Винт М3 на 20 мм - DIN-912, класс 8.8, цвет черный || 2 || -
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || Винт М3 на 25 мм - DIN-912, класс 8.8, цвет черный || 1 || -
+|-align="center"
+| [[File:Tornillo M6x40.png|100px|]] || Винт М6 на 40 мм - DIN912, класс 8.8 (с резьбой на половину длины винта)|| 1 || -
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Гайка M3 - DIN 934 класс 8 черная || 7 || -
+|-align="center"
+| [[File:Tuerca M5.png|100px|]] || Гайка M5 - DIN 934 класс 8 черная || 2 || -
+|-align="center"
+| [[File:Tuerca M6.png|100px|]] || Гайка M6 - DIN 934 класс 8 черная || 3 || -
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]] || Каретка А на оси Х || 1 || Каретка оси Х, на которую устанавливается экструдер, адаптированный для использования кабельных цепей. Модификация [[PowerCode]].
+|-align="center"
+| [[File:Eje x Carro B.png|100px|]] || Каретка Б на оси Х || 1 || Деталь, используемая для крепления ремня оси Х к каретке. [[Powercode]]
+|-align="center"
+| [[File:Polea rodamiento.png|100px|]] || Осевой шариковый подшипник B623ZZ || 2 || X axis pulley where the radial ball bearing B623ZZ is attached. [[PowerCode]]
+|-align="center"
+| [[File:Eje X derecha.png|100px|]] || Правый элемент оси X || 1 || Деталь, устанавливаемая на конец правой оси Х, которая служит опорой для натяжного устройства. [[PowerCode]]
+|-align="center"
+| [[File:Tensor_rodamiento_B623ZZ.png|100px|]] || Несущий элемент натяжного устройства B623ZZ || 1 || Натяжитель цепи для оси X, который соединяется вместе с роликом и осевым шарикоподшипником B623ZZ. [[PowerCode]]
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Левый элемент оси Х || 1 || Конец левой оси Х, служащий опорой двигателя Nema 17. Модификация [[PowerCode]].
+|-align="center"
+| [[File:Eje X acople cadenenta izquierda.png|100px|]] || Левое крепление оси X || 1 || Крепление, используемое для удержания направляющей кабелей с левой стороны оси Х. [[PowerCode]]
+|-align="center"
+| [[File:Eje X final de carrera.png|100px|]] || Печатная часть концевого выключателя  (Hephestos)|| 1 || Данный элемент устанавливается на гладкую направляющую оси Х. Собственная разработка.
+|-align="center"
+| [[File:Rodamiento_axial_de_bolas_B623ZZ.png|100px|]] || Осевой шариковый подшипник B623ZZ || 1 || -
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Зубчатый шкив GT2 (20 зубьев) || 1 || -
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Подшипник качения LM8UU || 1 || -
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Черный хомут 100 х 2,5 мм || 1 || -
+|-
+|}
+ 
+==Ось Y==
+ 
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" | Количество
+! scope="col" class="unsortable" | Описание
+ 
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] ||  Гладкая хромированная направляющая Ø 8 мм x 340 мм || 2 || -
+|-align="center"
+| [[File:Varillas roscada.png|100px|]] || Шпилька резьбовая М10 длиной 370 мм || 2 || -
+|-align="center"
+| [[File:Varillas roscada.png|100px|]] || Черная резьбовая шпилька M8 длиной 205 мм || 4 || -
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 7 || -
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || Винт М3 на 16 мм - DIN-912, класс 8.8, цвет черный || 1 || -
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || Винт М3 на 20 мм - DIN-912, класс 8.8, цвет черный || 1 || -
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || Винт М3 на 25 мм - DIN-912, класс 8.8, цвет черный || 6 || -
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Гайка M3 - DIN 934 класс, 8 черная || 7 || -
+|-align="center"
+| [[File:Tuerca M8.png|100px|]] || Гайка M8 - DIN 934 класс, 8 черная || 22 || -
+|-align="center"
+| [[File:Tuerca M10.png|100px|]] || Гайка M10 - DIN 934 класс, 8 черная || 8 || -
+|-align="center"
+| [[File:Arandela M8.png|100px|]] || Шайба M8 - DIN -125 класс 6, черная || 22 || -
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || Шайба M10 - DIN -125 класс 6, черная || 8 || -
+|-align="center"
+| [[File:Tuerca serrado.png|100px|]] || Шайба M10 (внешний диаметр 30 мм), DIN-9021, цвет черный || 4 || -
+|-align="center"
+| [[File:Arandela Ala Ancha.png|100px|]] || Шайба M10 - DIN -125 класс 6, черная || 4 || -
+|-align="center"
+| [[File:Polea rodamiento.png|100px|]] || Ролик для оси Y || 2 || Ролик, в который вставляется осевой шариковый подшипник B623ZZ. PowerCode
+|-align="center"
+| [[File:Eje Y sujeta correa.png|100px|]] || Удерживающая ремень деталь || 1 || Деталь, удерживающая ремень GT2 для оси Y. Prusa 
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|100px|]] || Несущий элемент натяжного устройства B623ZZ http://www.thingiverse.com/thing:68185 || 1 || Натяжитель цепи для оси Y, в который вставляется ролик и осевой шарикоподшипник B623ZZ. [[PowerCode]]
+|-align="center"
+| [[File:Eje Y motor.png|100px|]] || Крепление двигателя [[PowerCode]]|| 1 || Напечатанная деталь, используемая для крепления двигателя Nema 17 на оси Y для резьбовой шпильки. [[PowerCode]]
+|-align="center"
+| [[File:Eje Y esquina.png|100px|]] || Угловой элемент || 1 || Углы, которые формируют основание принтера и структуру оси Y. [[PowerCode]]
+|-align="center"
+| [[File:Eje Y final carrera base.png|100px|]] || Концевой стопор (Hephestos)|| 1 || Деталь, которая располагается на основе оси Y и включает винт с гайкой М3,
+используемый для регулировки длины хода по оси. Данная деталь дополняет
+другой элемент, с помощью которого концевой ограничитель крепится к раме. Собственная разработка.
+|-align="center"
+| [[File:Eje Y final de carrera marco.png|100px|]] || Элемент для крепления к раме выключателя (Hephestos)|| 1 || Данная деталь используется для крепления к раме оси Y
+концевого выключателя. Данную деталь дополняет деталь на основе, положение которой регулируется с помощью винта и гайки М3. Собственная разработка.
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Зубчатый шкив GT2 (20 зубьев) || 1 || -
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Линейный подшипник LM8UU || 3 || -
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Черный хомут 100 х 2,5 мм || 11 || -
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]] || Ремень GT2 шириной 6 мм длиной 1 метр|| 1 || -
+|-align="center"
+| [[File:Base y marco i3.png|100px|]] || Алюминиевая рама || 1 || Покрытая черной краской алюминиевая рама с логотипом Prusa i3, выгравированным в верхней части.
+Рама имеет вырез в нижней части вблизи оси Y, который помогает избежать трения элементов после выполнения выравнивания основания принтера.
+ 
+|-align="center"
+| [[File:Base de metacrilato.png|100px|]] || Основа из акрила || 1 || Черная акриловая платформа 220x220x8 мм с 4 отверстиями 3.5 мм.
+|-align="center"
+| [[File:Rodamiento axial de bolas B623ZZ.png|100px|]] ||  Осевой шариковый подшипник B623ZZ || 1 || -
+|-align="center"
+| [[File:Muele base.png|100px|]] || Пружина  || 4  || Пружина (длина: 30.5 mm, внешний Ø: 4.5 мм и толщина: 0.45 мм)
+|-align="center"
+| [[File:C05I070083.png|100px|]] || Стекло 220 x 220 x 3 мм || 1 || -
+|-align="center"
+| [[File:Binder Clip Negro (35x10mm).png|100px|]] || Черный зажим для бумаги (35 x 10 мм) || 4 || -
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Черный хомут, 100 х 2,5 мм || 11 || -
+|-
+|}
+
+== Ось Z==
+ 
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" | Количество
+! scope="col" class="unsortable" | Описание
+ 
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] ||  Гладкая хромированная направляющая Ø8 мм x 320 мм || 2 || -
+|-align="center"
+| [[File:Varillas roscada.png|100px|]] || Шпилька резьбовая М5 длиной 300 мм || 2 || -
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 16 || -
+|-align="center"
+| [[File:Tornillo M3x18.PNG|100px|]] || Винт М3 на 18 мм - DIN-912, класс 8.8, цвет черный || 2 || -
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Гайка M3 - DIN 934 класс 8 черная || 2 || -
+|-align="center"
+| [[File:Eje Z soporte superior.png|100px|]] ||Верхний крепеж оси Z. [[PowerCode]] || 1 || Напечатанная деталь, используемая в качестве крепежа гладкой направляющей диаметром 8 мм и длиной 320 мм, соответствующей оси Z. Крепеж устанавливается в верхней части рамы.
+ 
+|-align="center"
+| [[File:Eje Z soporte inferior derecha.png|100px|]] || Нижняя правая опора оси Z || 1 || Печатный элемент, предназначенный для крепления двигателя Nema 17 к раме с правой стороны, имеющий отверстие для крепления гладкой хромированной
+направляющей диаметром 8 мм и длиной 320 мм. [[PowerCode]]
+|-align="center"
+| [[File:Eje Z final de carrera.png|100px|]] || Деталь концевого выключателя (Hephestos) || 1 || Данная деталь используется для крепления концевого выключателя к гладкой направляющей оси Z.
+ 
+|-align="center"
+| [[File:Eje Z soporte inferior izquierda.png|100px|]] || Нижняя левая опора оси Z [[PowerCode]] modified|| 1 || Печатный элемент, предназначенный для крепления
+двигателя Nema 17 к раме с левой стороны, имеющий отверстие для крепления гладкой хромированной направляющей диаметром 8 мм и длиной 320 мм, а также держатель для кабелей. Модификация [[PowerCode]]
+|-align="center"
+| [[File:Acoplamiento flexible de aluminio de 5 a 5 mm.png|100px|]] || Алюминиевая муфта 5 на 5 мм || 2 || Гибкая соединительная муфта 5 на 5 мм с 4 винтами для регулировки направляющих с помощью торцовочного ключа на 2 мм.
+ 
+|-align="center"
+| [[File:Base y marco i3.png|100px|]] || Черная алюминиевая рама || 1 || Покрытая черной краской алюминиевая рама с логотипом Prusa i3, выгравированным в верхней части.
+Рама имеет вырез в нижней части вблизи оси Y, который помогает избежать трения элементов после выполнения выравнивания основания принтера.
+ 
+|-
+|}
+ 
+=Инструкция по сборке=
+ 
+== Используемые при сборке принтера инструменты, не входящие в комплект поставки ==
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Наименование
+ 
+|-
+| [[File:Soldador y estaño.png|100px|]] || Паяльник и припой
+|-
+| [[File:Mordaza.png|100px|]] || Тиски
+|-
+| [[File:Lima metal.png|100px|]] || Металлический напильник
+|-
+| [[File:Tijeras.png|100px|]] || Ножницы
+|-
+|}
+ 
+==Перед началом сборки==
+ 
+===Подготовка роликов===
+ 
+::'''Необходимые материалы:'''
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align='center'
+| [[File:Rodamiento_axial_de_bolas_B623ZZ.png|100px|]]||Осевой шариковый подшипник B623ZZ|| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1
+|-align='center'
+| [[File:Polea rodamiento.png|100px|]] || Ролик для оси X и Y  || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2
+|-
+|}
+ 
+::'''Сборка:'''
+::<gallery>
+File:Preprarar poleas A.png| Шаг A
+File:Preprarar poleas B.png| Шаг B
+File:Preprarar poleas C.png| Шаг C
+File:Preprarar poleas D.png| Шаг D
+</gallery>
+ 
+===Подгтовка двигателей===
+ 
+::'''Необходимые материалы'''
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-
+| [[File:Motor Nema 17.png|100px|]]|| Двигатель Nema 17 || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4
+|-
+| [[File:Lima metal.png|100px|]] || Металлический напильник || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1
+|-
+| [[File:Mordaza.png|100px|]] || Тиски || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1
+|-
+|}
+ 
+::'''Сборка:'''
+::<gallery>
+File:Motores A.png| Шаг A
+File:Motores B.png| Шаг B
+File:Motores C.png| Шаг C
+</gallery>
+ 
+===Подгонка гаек===
+ 
+ 
+::'''Необходимые материалы:'''
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+ 
+|-
+| [[File:Soldador.png|100px|]]||Паяльник
+|-
+| [[File:Tensor rodamiento B623ZZ.png|100px|]] || Несущий элемент натяжного
+устройства B623ZZ
+ 
+|-
+| - || Гайка
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Embutir tuercas A.png|Шаг A
+File:Embutir tuercas B.png|Шаг B
+File:Embutir tuercas C.png|Шаг C
+File:Embutir tuercas D.png|Шаг D
+File:Embutir tuercas E.png|Шаг E
+File:Embutir tuercas F.png|Шаг F
+</gallery>
+ 
+::'''Пригонка гаек:'''
+ 
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" class="unsortable" | Детальное изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Описание
+! scope="col" class="unsortable" | Гайка
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje X derecha.png|100px|]]||[[File:Code Xend Idler A M6 TUERCA M5.png|100px|]] || Правая ось X || Деталь на конце правой оси X, удерживающая натяжной ремень. || Гайка M5 - DIN 934, класс 8, цвет черный ||1
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]]||[[File:Code Xend Motor Tornillo modificadoV2 TUERCA M3.png|100px|]] || Левая ось X  || Деталь на конце левой оси X, удерживающая шаговый двигатель Nema 17 || Гайка M3 - DIN 934, класс 8, цвет черный ||1
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]]||[[File:Code Xend Motor Tornillo modificadoV2 TUERCA M5.png|100px|]] || Левая ось X || Деталь на конце левой оси X, удерживающая натяжной ремень.||  Гайка M5 - DIN 934, класс 8, цвет черный ||1
+|-align="center"
+| [[File:Tensor rodamiento B623ZZ.png|100px|]]||[[File:Code Xend Idler B 623 M6 TUERCA M3.png|100px|]] || Подшипник натяжного устройства оси X || Натяжное устройство ремня на оси Х, в которое устанавливается шариковый подшипник B623ZZ с роликом. [[PowerCode]]|| Гайка M3 - DIN 934, класс 8, цвет черный ||1
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|100px|]]||[[File:Y-idler-tensioner3-3mm TUERCA M3.png|100px|]] || Подшипник натяжного устройства оси Y B623ZZ
+ || Натяжное устройство ремня на оси Y, в которое устанавливается шариковый подшипник B623ZZ с роликом. [[PowerCode]] || Гайка M3  - DIN 934 класс 8 цвет черный ||1
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]]||[[File:CarroX con cadeneta girado TUERCA M3.png|100px|]] || Каретка А на оси Х  || Каретка оси Х, на которую устанавливается экструдер, адаптированный для использования цепей. Модификация [[PowerCode]] || Гайка M3  - DIN 934 класс 8 цвет черный ||2
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|100px|]]||[[File:Soporte ventilador Tuerca M3.PNG|100px|]] || Держатель вентилятора  || Держатель для вентилятора размером 50 х 50 мм, которые устанавливается над электронными компонентами для их надлежащего охлаждения. || Гайка M3  - DIN 934 класс 8 цвет черный ||2
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|100px|]]||[[File:Soporte ventilador girado 2 TUERCA M3.png|100px|]] || Держатель вентилятора  || Держатель для вентилятора размером 50 х 50 мм, которые устанавливается над электронными компонентами для их надлежащего охлаждения. || Гайка M3 - DIN 934 класс 8 цвет черный ||2
+|-align="center"
+| [[File:Y EndStop base.png|100px|]]||[[File:Y EndStop base TUERCA M3.png|100px|]] || Стопор на конце оси Y || Деталь, располагающаяся в основании оси Y и включающая винт с гайкой М3 для регулировки амплитуды хода каретки по оси Y. Данная деталь дополняет другой элемент, с помощью которого концевой ограничитель крепится к раме.||  Гайка M3 - DIN 934 класс 8 цвет черный ||1
+|-align="center"
+| [[File:Seguridad hot End.png|100px|]]||[[File:Seguridad Hot End embutir.PNG|100px|]] || Защитная крышка хот-энда  ||  Данный элемент закрывает хот-энд и предотвращает получение ожогов из-за контакт с горячими компонентами принтера || Гайка M3 - DIN 934 класс 8 цвет черный ||1
+|-
+|}
+ 
+===Подготовка кабелей двигателя===
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|- align="center"
+| [[File:Motor Nema 17.png|100px|]]|| Двигатель Nema 17 || 4
+|- align="center"
+| [[File:Cable motor Nema 17.png|100px|]] || 4-жильный кабель для двухполюсных двигателей с разъемом  || 4
+|- align="center"
+| [[File:Soldador y estaño.png|100px|]] || Паяльник и припой || 1
+|- align="center"
+| [[File:Tubo termoretráctil.png|100px|]] || Термоусадочная трубка Ø2.5 x 500 мм || 1
+|-
+|}
+ 
+::Длинна кабеля (от основания двигателя до конца разъема)
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Двигатель
+! scope="col" class="unsortable" | Общая длинна (см)
+! scope="col" class="unsortable" | Длина кабеля двигателя (см)
+! scope="col" class="unsortable" | Разница длинны (см)
+ 
+|- align="center"
+| X|| 85 || 30 || 55
+|- align="center"
+| Y|| 50 || 20 || 30
+|- align="center"
+| Z правый || 45 || 15 || 30
+|- align="center"
+| Z левый || 65 || 30 || 35
+|-
+|}
+ 
+::'''Примечание: Вырезать четыре части термоусадочной трубки для проводов двигателя по 2 см в длину.'''
+ 
+::'''Примечание: Подготовьте двигатели оси Х и Y перед установкой и для оси Z после установки.'''
+ 
+::'''Сборка:'''
+::<gallery>
+File:Cable motores A.png|Шаг A
+File:Cable motores B.png|Шаг B
+File:Cable motores C.png|Шаг C
+File:Cable motores E.png|Шаг D
+</gallery>
+::<gallery>
+File:Cable motores F.png|Шаг E
+File:Cable motores G.png|Шаг F
+File:Cable motores H.png|Шаг G
+File:Cable motores I.png|Шаг H
+</gallery>
+::<gallery>
+File:Cable motores J.png|Шаг I
+File:Cable motores K.png|Шаг J
+</gallery>
+ 
+::'''Примечание: Перед пайкой кабелей двигателя на оси Z, необходимо сначала пропустить провод через алюминиевою основу.'''
+ 
+::'''Сборка:'''
+::<gallery>
+File:Cable motores Z1.png|Шаг A
+File:Cable motores Z2.png|Шаг B
+</gallery>
+
+===Подготовка кабеля питания===
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|- align="center"
+| [[File:Tijeras.png|100px|]]|| Ножницы || 1
+|- align="center"
+| [[File:C05I070078.png|100px|]] || Адаптер/коннектор Jack-Ramps || 1
+|- align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|100px|]] || Источник питания 220 В переменного тока, 12 В постоянного тока и мощностью 100 Вт || 1
+|- align="center"
+| [[File:150mm de cable flexible de dos hilos bicolor sección 1mm^2.png|100px|]] || Гибкий двухжильный двухцветный кабель длиной 150 мм и сечением 1 кв. мм  || 1
+|-
+|}
+ 
+::'''Сборка:'''
+::<gallery>
+File:Preparación del cable de la fuente A.png|Шаг A
+File:Preparación del cable de la fuente B.png|Шаг B
+File:Preparación del cable de la fuente C.png|Шаг C
+File:Preparación del cable de la fuente E.png|Шаг D
+</gallery>
+::<gallery>
+File:Preparación del cable de la fuente F.png|Шаг E
+File:Preparación del cable de la fuente F.png|Шаг F
+File:Preparación del cable de la fuente G.png|Шаг G
+</gallery>
+ 
+==Сборка осей==
+ 
+===Ось Х===
+ 
+====Установка подшипников в пластиковые элементы====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Описание
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Линейный подшипник LM8UU || - || 4
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Левый элемент оси Х || Конец левой оси Х, служащий опорой двигателя Nema 17. Модификация [[PowerCode]]. || 1
+|-align="center"
+| [[File:Eje X derecha.png|100px|]] || Правый элемент оси Х|| Деталь, устанавливаемая на конец правой оси Х, которая служит опорой для натяжного устройства. [[PowerCode]] || 1
+|-
+|}
+ 
+::'''Сборка:'''
+::<gallery>
+File:Eje X-Paso 1 A.png|Шаг A
+File:Eje X-Paso 1 B.png|Шаг B
+File:Eje X-Paso 1 C.png|Шаг C
+</gallery>
+ 
+====Подготовка натяжного устройства для оси Х====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Описание
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Tensor rodamiento B623ZZ.png|100px|]] || Несущий элемент натяжного устройства B623ZZ || Натяжное устройство ремня на оси Y, в которое устанавливается шариковый подшипник B623ZZ с роликом. PowerCode || 1
+|-align="center"
+| [[File:Preprarar poleas D.png|100px|]] || Ролик || Ранее подготовлен с подшипником внутри || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || Винт М3 на 20 мм - DIN-912, класс 8.8, цвет черный|| - || 1
+|-align="center"
+| [[File:Tornillo M6x40.png|100px|]] ||  Винт М6 на 40 мм - DIN912, класс 8.8
+(с резьбой на половину длины винта)
+ || - || 1
+|-align="center"
+|}
+ 
+ 
+::'''Сборка:'''
+::<gallery>
+File:Eje X-Paso 2 A.png|Шаг A
+File:Eje X-Paso 2 B.png|Шаг B
+File:Eje X-Paso 2 C.png|Шаг C
+File:Eje X-Paso 2 D.png|Шаг D
+</gallery>
+ 
+====Установка натяжного устройства для оси Х====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje X-Paso 1 C.png|100px|]] || Детали для шага 1 ||1
+|-align="center"
+| [[File:Eje X-Paso 2 D.png|100px|]] || Детали для шага 2 || 1
+|-align="center"
+| [[File:Tuerca M6.png|100px|]] || Винт М6 на 40 мм - DIN912, класс 8.8 || 3
+|-
+|}
+ 
+::Функция натяжного устройства состоит в ослаблении/натяжении ремня после его установки на принтер.
+ 
+ 
+::'''Примечание: Натяжное устройство должно легко входить в элемент'''
+ 
+::'''Сборка:'''
+::<gallery>
+File:Eje X-Paso 3 A.png|Шаг A
+File:Eje X-Paso 3 B.png|Шаг B
+File:Eje X-Paso 3 C.png|Шаг C
+</gallery>
+ 
+::'''Примечание: Натяжное устройство должно легко входить в элемент. Вставьте элемент 1 в элемент 2, после чего затяните гайки на конце винта, затянув их напротив друг друга, так чтобы гарантировать их надежное закрепление на винте.
+.'''
+ 
+::<gallery>
+File:Eje X-Paso 3 D.PNG|Шаг D
+File:Eje X-Paso 3 E.png|Шаг E
+File:Eje X-Paso 3 F.png|Шаг F
+</gallery>
+ 
+::'''Примечание: Используйте гаечный ключ в качестве рычага для перемещения натяжного устройство по прямой линии.
+.'''
+ 
+====Установка подшипников качения на гладкие направляющие====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Гладкая хромированная направляющая Ø 8 x 370 мм  ||2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Подшипник качения LM8UU || 3
+|-
+|}
+ 
+ 
+::'''Сборка:'''
+::<gallery>
+File:Eje X-Paso 4 A.png|Шаг A
+File:Eje X-Paso 4 B.png|Шаг B
+</gallery>
+ 
+====Подготовка концевого выключателя====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje X final de carrera.png|100px|]] || Печатная часть концевого выключателя ||1
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Концевой выключатель || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || Гайка M3 - DIN 934 класс 8 черная || 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 2
+|-
+|}
+ 
+ 
+::'''Сборка:'''
+::<gallery>
+File:Eje X-Paso 5 A.png|Шаг A
+File:Eje X-Paso 5 B.png|Шаг B
+</gallery>
+ 
+====Установка концевого выключателя на гладкую направляющую ====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|100px|]] || Набор деталей для шага 4 ||1
+|-align="center"
+| [[File:Eje X-Paso 5 B.png|100px|]] || Набор деталей для шага 5 || 1
+|-
+|}
+ 
+::'''Сборка:'''
+::<gallery>
+File:Eje X-Paso 6 A.png|Шаг A
+File:Eje X-Paso 6 B.png|Шаг B
+</gallery>
+ 
+==== Соединение боковых элементов с направляющими для оси Х ====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Детали для шага 1 || 1
+|-align="center"
+| [[File:Eje X-Paso 3 D.PNG|100px|]] || Детали для шага 3 || 1
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|100px|]] || Детали для шага 6 || 2
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::Длина шпильки после установки двух боковых элементов должна составить 31 см.
+ 
+::<gallery>
+File:Eje X-Paso 7 B.png|Шаг A
+File:Eje X-Paso 7 C.png|Шаг B
+</gallery>
+ 
+====Установка двигателя====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Шаговый двигатель Nema 17 ||1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 2
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || Винт М3 на 16 мм - DIN-912, класс 8.8, цвет черный|| 2
+|-align="center"
+| [[File:Eje X-Paso 7 C.png|100px|]] || Детали для шага 7 || 1
+|-align="center"
+| [[File:Eje X acople cadenenta izquierda.png|100px|]] || Левое крепление оси Х || 1
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Положение кабелей определяется верхней деталью.
+.'''
+ 
+::<gallery>
+File:Eje X-Paso 8 A.png|Шаг A
+File:Eje X-Paso 8 B.png|Шаг B
+File:Eje X-Paso 8 C.png|Шаг C
+</gallery>
+
+====Установка регулирующего винта для концевого выключателя ====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje X-Paso 8 C.png|100px|]] || Набор деталей для шага 8 || 8
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || Винт М3 на 25 мм - DIN-912, класс 8.8, цвет черный || 1
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje X-Paso 9 A.png|Шаг A
+File:Eje X-Paso 9 B.png|Шаг B
+</gallery>
+ 
+==== Установка зубчатого шкива на двигатель ====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Двигатель Nema 17 || 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Зубчатый шкив GT2 (20 зубьев) || 1
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Для выполнения описанных действий вам понадобится торцовочный ключ на 2 мм.
+'''
+ 
+::<gallery>
+File:Eje X-Paso 10 A.png|Шаг A
+File:Eje X-Paso 10 B.png|Шаг B
+File:Eje X-Paso 10 C.png|Шаг C
+</gallery>
+ 
+===Ось Z===
+ 
+====Установка держателя двигателя на раму====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Z soporte inferior derecha.png|100px|]] || Нижняя правая опора оси Z || 1
+|-align="center"
+| [[File:Eje Z soporte inferior izquierda.png|100px|]] || Нижняя левая опора оси Z || 1
+|-align="center"
+| [[File:Marco negro.png|100px|]] || Черная алюминиевая рама || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 6
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Z-Paso 1 A.png|Шаг A
+File:Eje Z-Paso 1 B.png|Шаг B
+</gallery>
+ 
+==== Установка двигателей ====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Двигатель Nema 17 || 2
+|-align="center"
+| [[File:Eje Z-Paso 1 B.png|100px|]] || Набор деталей для шага 1 || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 6
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+'''Примечание: Проведите кабель двигателя через алюминиевую раму'''
+ 
+::<gallery>
+File:Eje Z-Paso 2 A.png|Шаг A
+File:Eje Z-Paso 2 B.png|Шаг B
+</gallery>
+ 
+====Установка верхнего крепежа для гладких направляющих ====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Marco negro.png|100px|]] || Набор деталей для шага 2 || 1
+|-align="center"
+| [[File:Eje Z soporte superior.png|100px|]] || Верхний крепеж оси Z || 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 2
+|-align="center"
+| [[File:Tornillo M3x18.PNG|100px|]] || Винт М3 на 18 мм - DIN-912, класс 8.8, цвет черный || 2
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+'''Примечание: Винт М3 на 18 мм используется для крепления опоры для LCD панели к раме.
+'''
+ 
+::<gallery>
+File:Eje Z-Paso 3 B.png|Шаг A
+File:Eje Z-Paso 3 C.png|Шаг B
+</gallery>
+ 
+====Подготовка концевого выключателя====
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Концевой выключатель || 1
+|-align="center"
+| [[File:Eje Z final de carrera.png|100px|]] || Деталь концевого выключателя || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || Винт М3 на 10 мм - DIN-912, класс 8.8, цвет черный || 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] ||  Гайка M3 - DIN 934 класс 8 черная || 2
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Z-Paso 4 A.png|Шаг A
+File:Eje Z-Paso 4 B.png|Шаг B
+File:Eje Z-Paso 4 C.png|Шаг C
+</gallery>
+ 
+====Соединение осей Х и Z: установка резьбовых шпилек====
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje X hephestos.png|100px|]] || Ось Х || 1
+|-align="center"
+| [[File:Varilla roscada M5x300mm.png|100px|]] || Резьбовая шпилька М5 длиной 300 мм || 2
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Z-Paso 5 A.png|Шаг A
+File:Eje Z paso 5.PNG|Шаг B
+</gallery>
+ 
+====Соединение осей Х и Z: установка гладких направляющих====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Z-Paso 3 C.png|100px|]] [[File:Eje Z-Paso 2 B.png|100px|]]|| Набор деталей для шагов 2 и 3 || 1
+|-align="center"
+| [[File:Varilla lisa cromada 8mm x 320mm.png|100px|]] || Гладкая
+хромированная направляющая Ø8 мм x 320 мм
+ || 2
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Z-Paso 6 A.png|Шаг A
+File:Eje Z-Paso 6 B.png|Шаг B
+</gallery>
+ 
+====Соединение осей Х и Z: соединение оси Х ====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Z-Paso 6 B.png|100px|]]|| Набор деталей для шага 6 || 1
+|-align="center"
+| [[File:Eje Z paso 5.PNG|100px|]] || Набор деталей для шага 5 || 1
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:IMG 3149.png|Шаг A
+File:IMG 3152.png|Шаг B
+File:Eje Z-Paso 8 A.png|Шаг C
+</gallery>
+ 
+====Соединение осей Х и Z: гибкие крепления====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Z-Paso 8 A.png|100px|]]|| Набор деталей для шага 7|| 1
+|-align="center"
+| [[File:Acoplamiento flexible de aluminio de 5 a 5 mm.png|100px|]] || Алюминиевая муфта 5 на 5 мм || 2
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Z-Paso 7 A.png|Шаг A
+File:Eje Z-Paso 7 B.png|Шаг B
+File:Eje Z-Paso 8 B.png|Шаг C
+File:Eje Z-Paso 8 C.png|Шаг D
+</gallery>
+ 
+====Соединение осей Х и Z: концевой выключатель на оси Z ====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Z-Paso 8 A.png|100px|]]|| Набор деталей для шага 8 || 1
+|-align="center"
+| [[File:Eje Z-Paso 4 C.png|100px|]] || Набор деталей для шага 4  || 1
+|-
+ 
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Рекомендуется соединить элементы, собранные в шагах 4 и 8, с помощью клея. Не забывайте о необходимости закручивания установочных винтов
+с плоской стороны оси двигателя.
+'''
+ 
+::<gallery>
+File:Eje Z-Paso 9 A.png|Шаг A
+File:Eje Z-Paso 9 B.png|Шаг B
+</gallery>
+ 
+===Ось Y===
+ 
+====Подготовка резьбовых шпилек M10====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Varillas roscada.png|100px|]]|| Черная резьбовая шпилька M10x370мм|| 2
+|-align="center"
+| [[File:Tuerca M10.png|100px|]] ||Гайка M10 - DIN 934, класс 8, цвет черный || 4
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || Шайба M10 - DIN-125, класс 6, цвет черный || 4
+|-align="center"
+| [[File:Arandela Ala Ancha.png|100px|]] || Шайба M10 - (Ø 30 мм)  DIN-9021, цвет черный|| 4
+|-align="center"
+| [[File:Tuerca serrado.png|100px|]] || Гайка M10 - DIN 934, класс 8, цвет черный|| 4
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+ 
+::<gallery>
+File:Eje Y-Paso 1 A.png|Шаг A
+File:Eje Y-Paso 1 B.png|Шаг B
+</gallery>
+ 
+====Подготовка гладких направляющих====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]]|| Гладкая хромированная направляющая Ø 8мм x 340мм|| 2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Подшипник качения LM8UU|| 3
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 2 A.png|Шаг A
+File:Eje Y-Paso 2 B.png|Шаг B
+</gallery>
+ 
+====Соединение шпилек и направляющих====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Y esquina.png|100px|]]|| Угловой элемент оси Y|| 4
+|-align="center"
+| [[File:Eje Y-Paso 1 B.png|100px|]] || Набор деталей для шага 1 || 1
+|-align="center"
+| [[File:Eje Y-Paso 2 B.png|100px|]] || Набор деталей для шага 2 || 1
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+ 
+::<gallery>
+File:Eje Y-Paso 3 A.png|Шаг A
+File:Eje Y-Paso 3 B.png|Шаг B
+</gallery>
+ 
+====Закрепление с помощью гаек====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Tuerca M10.png|100px|]]|| Гайка M10 - DIN 934, класс 8, цвет черный|| 4
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || Шайба M10 - DIN-125, класс 6, цвет черный || 4
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+ 
+::<gallery>
+File:Eje Y-Paso 4 A.png|Шаг A
+File:Eje Y-Paso 4 B.png|Шаг B
+File:Eje Y-Paso 4 C.png|Шаг C
+</gallery>
+ 
+====Фиксация направляющих с помощью хомутов====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Bridas negras 100x2,5mm x4.png|100px|]]|| Черный хомут 100x2.5мм|| 4
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+ 
+::<gallery>
+File:Eje Y-Paso 5A.PNG|Шаг A
+File:Eje Y-Paso 5 B.png|Шаг B
+File:Eje Y-Paso 5 C.png|Шаг C
+</gallery>
+ 
+====Подготовка натяжного устройства оси Y====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Preprarar poleas D.png|100px|]]|| Ролик || 1
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|100px|]]|| Несущий элемент натяжного устройства B623ZZ|| 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| Винт M3 x20 - DIN-912, класс 8.8, цвет черный || 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| Винт M3 x25 - DIN-912, класс 8.8, цвет черный|| 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Гайка M3 - DIN 934, класс 8, цвет черный|| 2
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+'''Примечание: 25 mm винт используется для фиксации ролика, 20 мм для фиксации натяжного устройства.'''
+ 
+::<gallery>
+File:Eje Y-Paso 6A.PNG|Шаг A
+File:Eje Y-Paso 6 B.png|Шаг B
+</gallery>
+ 
+====Подготовка двигателя оси Y====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]]|| Двигатель Nema 17|| 1
+|-align="center"
+| [[File:Eje Y motor.png|100px|]]|| Крепление двигателя оси Y|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Винт M3 x10 - DIN-912, класс 8.8, цвет черный|| 3
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 7 A.png|Шаг A
+File:Eje Y-Paso 7 B.png|Шаг B
+</gallery>
+ 
+==== Подготовка резьбовых шпилек M8 - Часть 1 ====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Varillas roscada.png|100px|]]|| Чёрная резьбовая шпилька M8 длиной 205мм|| 4
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| Шайба M8 - DIN-125, класс 6, цвет черный|| 6
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]||Гайка M8 - DIN 934, класс 8, цвет черный|| 6
+|-align="center"
+| [[File:Eje Y-Paso 6 B.png|100px|]]|| Набор деталей для шага 6|| 1
+|-align="center"
+| [[File:Eje Y-Paso 7 B.png|100px|]]|| Набор деталей для шага 7|| 1
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 8 A.png|Шаг A
+File:Eje Y-Paso 8 B.png|Шаг B
+</gallery>
+ 
+==== Подготовка резьбовых шпилек M8 - Часть 2 ====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| Шайба M8 - DIN-125, класс 6, цвет черный|| 8
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| Гайка M8 - DIN 934, класс 8, цвет черный|| 8
+|-align="center"
+| [[File:Eje Y-Paso 8 B.png|100px|]]|| Набор деталей для шага 8|| 1
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 9 A.png|Шаг A
+File:Eje Y-Paso 9 B.png|Шаг B
+</gallery>
+ 
+====Сборка направляющих====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Y-Paso 4 B.png|100px|]]|| Набор деталей для шага 5|| 1
+|-align="center"
+| [[File:Eje Y-Paso 9 A.png|100px|]]|| Набор деталей для шага 9|| 1
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+::<gallery>
+File:Eje Y-Paso 10 A.png|Шаг A
+File:Eje Y-Paso 10 B.png|Шаг B
+</gallery>
+ 
+ 
+====Фиксация собранной конструкции====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| Гайка M8 - DIN 934, класс 8, цвет черный|| 8
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| Шайба M8 - DIN-125, класс 6, цвет черный|| 8
+|-align="center"
+| [[File:Eje Y-Paso 10 B.png|100px|]]|| Набор деталей для шага 10|| 1
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 11 A.png|Шаг A
+File:Eje Y-Paso 11 B.png|Шаг B
+File:Eje Y-Paso 11 C.png|Шаг B
+</gallery>
+ 
+====Подготовка алюминиевой основы====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Base de aluminio.png|100px|]]|| Алюминиевая основа|| 1
+|-align="center"
+| [[File:Eje Y sujeta correa.png|100px|]]|| Удерживающая ремень деталь для оси Y|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Винт M3 x10 - DIN-912, класс 8.8, цвет черный|| 2
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 12 A.PNG|Шаг A
+File:Eje Y-Paso 12 B.PNG|Шаг B
+</gallery>
+ 
+====Закрепление алюминиевой основы с помощью хомутов====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Y-Paso 11 B.png|100px|]]|| Набор деталей для шага 11|| 1
+|-align="center"
+| [[File:Eje Y-Paso 12 B.PNG|100px|]]|| Набор деталей для шага 12|| 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Черный хомут 100x2.5мм|| 3
+|-
+ 
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 13 A.png|Шаг A
+File:Eje Y-Paso 13 B.png|Шаг B
+File:Eje Y-Paso 13C.PNG|Шаг C
+File:Eje Y-Paso 13 D.PNG|Шаг D
+</gallery>
+::<gallery>
+File:Eje Y-Paso 13 E.png|Шаг E
+File:Eje Y-Paso 13 F.png|Шаг F
+File:Eje Y-Paso 13 G.png|Шаг G
+File:Eje Y-Paso 13 H.png|Шаг H
+</gallery>
+ 
+====Подготовка концевого выключателя для закрепления на основе====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Y final carrera base.png|100px|]]|| Концевой стопор для оси Y (основа)|| 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| Винт M3 x25 - DIN-912, класс 8.8, цвет черный|| 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 14 A.png|Шаг A
+File:Eje Y-Paso 14 B.png|Шаг B
+</gallery>
+ 
+====Крепление концевого выключателя на основе====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Y-Paso 13 H.png|100px|]]|| Набор деталей для шага 13|| 1
+|-align="center"
+| [[File:Eje Y-Paso 14 B.png|100px|]]|| Набор деталей для шага 14|| 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 15 A.png|Шаг A
+File:Eje Y-Paso 15 B.png|Шаг B
+File:Eje Y-Paso 15 C.png|Шаг C
+File:Paso 15 Eje Y C.PNG|Шаг D
+</gallery>
+ 
+====Установка ремня для оси Y====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]]|| Ремень GT2 шириной 6 мм и длиной 1м|| 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]]|| Зубчатый шкив GT2 (20 зубьев)|| 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Черный хомут 100 x 2.5 мм|| 4
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Переверните собранную конструкцию.'''
+::'''Примечание: Поместите зубчатый шкиф на ось двигателя, затянув его с помощью торцовочного ключа на 2мм.'''
+ 
+::<gallery>
+File:Eje Y-Paso 16 A.png|Шаг A
+File:Eje Y-Paso 16 B.png|Шаг B
+File:Eje Y-Paso 16 C.png|Шаг C
+File:Eje Y-Paso 16 D.png|Шаг D
+</gallery>
+::'''Примечание: Поверните винт против часовой стрелки, чтобы отодвинуть натяжное устройство и установить ремень.'''
+::<gallery>
+File:Eje Y-Paso 16E.PNG|Шаг E
+File:Eje Y-Paso 16 F.png|Шаг F
+File:Eje Y-Paso 16 G.png|Шаг G
+File:Eje Y-Paso 16 H.png|Шаг H
+</gallery>
+::<gallery>
+File:Eje Y-Paso 16 I.png|Шаг I
+File:Eje Y-Paso 16 J.png|Шаг J
+File:Eje Y-Paso 16 K.png|Шаг K
+File:Eje Y-Paso 16 L.png|Шаг L
+</gallery>
+::'''Примечание: Выровняйте ремень'''
+::<gallery>
+File:Eje Y-Paso 16 M.png|Шаг M
+File:Eje Y-Paso 16 N.png|Шаг N
+File:Eje Y-Paso 16 NN.png|Шаг Ñ
+File:Eje Y-Paso 16 O.png|Шаг O
+</gallery>
+::'''Примечание: Затяните ремень, повернут винты по часовой стрелке.'''
+ 
+====Затяжка всех гаек====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]]|| Напечатанный гаечный ключ на 10 (M6) - 13 (M8) - 17 (M10) || 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Возможно, вам придется поработать напильником для удаления изъянов гаечного ключа.'''
+ 
+::<gallery>
+File:Eje Y-Paso 17 A.png|Шаг A
+</gallery>
+ 
+====Установка основы из метакрилата====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Base de metacrilato.png|100px|]]|| Основа из метакрилата 220x220x8мм, отверстия 3.5мм || 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| Винт M3 x25 - DIN-912, класс 8.8, цвет черный || 4
+|-align="center"
+| [[File:Muele base.png|100px|]]|| Пружина (длина: 30,5мм ; внешний диаметр: 4,5мм; толщина проволоки: 0.45мм) || 4
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Возможно, придется немного поработать напильником, чтобы убрать неровности.'''
+ 
+::<gallery>
+File:Eje Y-Paso 18 A.png|Шаг A
+File:Eje Y-Paso 18 C.png|Шаг B
+</gallery>
+ 
+====Подготовка концевого выключателя оси Y====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Y final de carrera marco.png|100px|]]|| Элемент для крепления к раме || 1
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]]|| Концевой выключатель || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Винт M3x10 - DIN-912, класс 8.8, цвет черный || 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Гайка M3 - DIN 934, класс 8, цвет черный || 2
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 19 A.png|Шаг A
+File:Eje Y-Paso 19 B.png|Шаг B
+</gallery>
+ 
+====Крепление концевого выключателя на раме====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Y-Paso 19 B.png|100px|]]|| Набор деталей для шага 19 || 1
+|-align="center"
+| [[File:Marco negro.png|100px|]]|| Черная алюминиевая рама || 1
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]]|| Винт M3x16 - DIN-912, класс 8.8 Black, цвет черный || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Гайка M3 - DIN 934, класс 8, цвет черный || 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 20 A.png|Шаг A
+File:Eje Y-Paso 20 B.png|Шаг B
+File:Eje Y-Paso 20 C.png|Шаг C
+File:Eje Y-Paso 20 D.png|Шаг D
+File:IMG 3129.png|Шаг E
+</gallery>
+ 
+====Соединение оси Y с осями X и Z: порядок крепления====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Y-Paso 18 C.png|100px|]]|| Ось Y|| 1
+|-align="center"
+| [[File:EjeXZ.png|100px|]]|| Оси XZ|| 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 21 A.png|Шаг A
+File:Eje Y-Paso 21 B.png|Шаг B
+File:Eje Y-Paso 21 C.PNG|Шаг C
+</gallery>
+ 
+====Соединение оси Y с осями X и Z: установка и затяжка гаек====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|100px|]]|| Набор деталей для шага 21 || 1
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]]|| Напечатанный гаечный ключ 10 (M6) - 13 (M8) - 17 (M10)  || 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Eje Y-Paso 22A.PNG|Шаг A
+</gallery>
+ 
+===Экструдер===
+ 
+====Подготовка каретки====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]]|| Каретка А для оси X || 1
+|-align="center"
+| [[File:Eje x Carro B.png|100px|]]|| Каретка В для оси X || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| Винт M3x20 - DIN-912, класс 8.8, цвет черный || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Гайка M3 - DIN 934, класс 8, цвет черный || 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Extrusor-Paso 1 A.png|Шаг A
+File:Extrusor-Paso 1 B.png|Шаг B
+</gallery>
+ 
+====Установка каретки на ось Х====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Extrusor-Paso 1 B.png|100px|]]|| Набор деталей для шага 1 || 1
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|100px|]]|| Принтер Prusa со всеми собранными осями || 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Extrusor-Paso 2 A.png|Шаг A
+File:Paso 2 B extrusor.png|Шаг B
+File:Extrusor-Paso 2 B.png|Шаг C
+File:Extrusor-Paso 2 C.png|Шаг D
+</gallery>
+ 
+====Закрепление каретки с помощью хомута====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Extrusor-Paso 2 B.png|100px|]]|| Набор деталей для шага 2 || 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Черный хомут 100 x 2.5 мм || 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Extrusor-Paso 3 A.png|Шаг A
+File:Extrusor-Paso 3 B.png|Шаг B
+File:Extrusor-Paso 3 C.png|Шаг C
+File:Extrusor-Paso 3 D.png|Шаг D
+</gallery>
+ 
+::<gallery>
+File:Extrusor-Paso 3 E.png|Шаг E
+</gallery>
+ 
+====Установка ремня на оси Х====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]]|| Ремень GT2 шириной 6мм длиной 1м || 1
+|-align="center"
+| [[File:Extrusor-Paso 3 E.png|100px|]]|| Набор деталей для шага 3 || 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Черный хомут 100 x 2.5 мм || 4
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Extrusor-Paso 4 A.PNG|Шаг A
+File:Extrusor-Paso 4 B.png|Шаг B
+File:Extrusor-Paso 4 C.png|Шаг C
+</gallery>
+ 
+::<gallery>
+File:Extrusor-Paso 4 D.png|Шаг D
+File:Extrusor-Paso 4 E.png|Шаг E
+File:Extrusor-Paso 4 F.PNG|Шаг F
+</gallery>
+ 
+====Установка держателя экструдера====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Soporte Extrusor Witbox.png|100px|]]|| Держатель экструдера|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Винт M3x10 - DIN-912, класс 8.8, цвет черный || 2
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Extrusor-Paso 5 A.png|Шаг A
+File:Extrusor-Paso 5 B.png|Шаг B
+</gallery>
+ 
+====Установка экструдера====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Extrusor Witbox.png|100px|]]|| Экструдер Witbox || 1
+|-align="center"
+| [[File:Tornillo M4x6.png|100px|]]|| Винт M4 x 6мм DIN-912 8.8 Class (с головкой под торцовочный ключ 2.5мм) || 2
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+ 
+::'''Примечание: Для выполнения этого шага необходимо снять сопла'''
+::'''Примечание: Зафиксируйте экструдер с помощью винтов.'''
+ 
+::<gallery>
+File:Extrusor-Paso 6 A.png|Шаг A
+File:Extrusor-Paso 6 B.png|Шаг B
+File:Extrusor-Paso 6 C.png|Шаг C
+</gallery>
+ 
+==== Установка сопла и защитного устройства ====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| Винт M3x20 - DIN-912, класс 8.8, цвет черный || 1
+|-align="center"
+| [[File:Tobera.png|100px|]]|| Сопло экструдера Witbox || 1
+|-align="center"
+| [[File:Seguridad hot End.png|100px|]]|| Защитное устройство для хотэнда || 1
+ 
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Защитное устройство для хотэнда используется в качестве дополнительной опции, которая не имеет критического влияния на функционирования принтера. Однако установка защиты настоятельно рекомендуется для защиты от ожогов.'''
+ 
+::<gallery>
+File:Extrusor-Paso 7AA.PNG|Шаг A
+File:Extrusor-Paso 7BB.PNG|Шаг B
+File:Extrusor-Paso 7CC.png|Шаг C
+</gallery>
+ 
+====Установка стекла на основу====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:C05I070083.png|100px|]]|| Стеклянная платформа 220x220x3мм || 1
+|-align="center"
+| [[File:Binder Clip Negro (35x10mm).png|100px|]]||Черный зажим для бумаги (35x10мм) || 4
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+ 
+::<gallery>
+File:Extrusor-Paso 7 A.png|Шаг A
+File:Extrusor-Paso 7 B.png|Шаг B
+File:Extrusor-Paso 7 C.png|Шаг C
+</gallery>
+ 
+===Электронные компоненты===
+ 
+====Установка шилда RAMPS 1.4====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+ 
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]]|| [[RAMPS 1.4]] || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| Винт M3x20 - DIN-912, класс 8.8, цвет черный || 2
+|-align="center"
+| [[File:Soporte para RAMPS.PNG|100px|]]|| Напечатанный держатель шилда || 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Electrónica-Paso 1 A.png|Шаг A
+File:Electrónica-Paso 1 B.png|Шаг B
+File:Electrónica-Paso 1 D.png|Шаг C
+</gallery>
+ 
+====Подготовка LCD панели====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+ 
+|-align="center"
+| [[File:Panel de Control LCD.PNG|100px|]]|| LCD панель || 1
+|-align="center"
+| [[File:Soporte LCD bq.png|100px|]]|| Напечатанный держатель LCD панели || 2
+|-align="center"
+| [[File:Bisagra LCD bq.png|100px|]]|| Напечатанный крючок LCD панели || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| Винт M3x10 - DIN-912, класс 8.8, цвет черный || 4
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]||Винт M3x20 - DIN-912, класс 8.8, цвет черный || 2
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Electrónica-Paso 2 A.png|Шаг A
+File:Electrónica-Paso 2 B.png|Шаг B
+File:Electrónica-Paso 2 C.png|Шаг C
+File:Electrónica-Paso 2 D.png|Шаг D
+</gallery>
+ 
+====Крепление LCD панели на раме====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+ 
+|-align="center"
+| [[File:Electrónica-Paso 2 D.png|100px|]]|| Набор деталей для шага 2 || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| Гайка M3 - DIN 934, класс 8, цвет черный || 2
+ 
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Electronica-Paso 3 A.PNG|Шаг A
+File:Electrónica-Paso 3 B.png|Шаг B
+File:Electrónica-Paso 3 C.png|Шаг C
+</gallery>
+ 
+===Помещение кабелей в кабельные цепи на оси X===
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+ 
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Цепь кабельная из 25 звеньев || 1
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Цепь кабельная из 27 звеньев  || 1
+|-align="center"
+| [[File:Kit de cables Extrusor.PNG|100px|]]|| Набор кабелей для экструдера (Кабель для двигателя Nema (с коннектором) + Кабель термистора экструдера + Кабель для вентилятора + Кабель для нагревателя патрона)|| 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Чтобы облегчить задачу, вставляйте кабели по одному. Сначала нужно вставлять кабель экструдера.'''
+ 
+::<gallery>
+File:Electrónica-Paso 4 A.png|Шаг A
+File:Electrónica-Paso 4 B.png|Шаг B
+File:Electrónica-Paso 4 C.png|Шаг C
+File:Electrónica-Paso 5 A.png|Шаг D
+</gallery>
+ 
+====Установка кабельной цепи для оси Х====
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+ 
+|-align="center"
+| [[File:Electrónica-Paso 5 A.png|100px|]]|| Цепь для оси Х с кабелями || 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Цепь из 25 звеньев соединяет каретку на оси Х с левым концом оси Х.'''
+ 
+::<gallery>
+File:Electrónica-Paso 5 A.png|Шаг A
+File:Electrónica-Paso 5B.PNG|Шаг B
+File:Electrónica-Paso 5 C.PNG|Шаг C
+</gallery>
+ 
+::<gallery>
+File:Electronica-Paso 5 D.PNG|Шаг D
+File:Electrónica-Paso 5 E.PNG|Шаг E
+File:Electrónica-Paso 5 F.png|Шаг F
+</gallery>
+ 
+====Установка кабелей оси Z и помещение каретки на ось Z.====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Electrónica-Paso 5 F.png|100px|]]|| Набор деталей для шага 5|| 1
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]]|| Кабель концевого выключателя длиной 85 cm|| 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание: Вставьте в цепь для оси Х кабели двигателя и концевого выключателя оси Х.'''
+ 
+::<gallery>
+File:Electronica-Paso 6 A.PNG|Шаг A
+File:Electronica-Paso 6 B.PNG|Шаг B
+</gallery>
+ 
+::'''Примечание: Цепь из 27 звеньев соединяет левый конец оси Х с нижним концом оси Z.'''
+ 
+::<gallery>
+File:Electronica-Paso 6 C.PNG|Шаг C
+File:Electronica-Paso 6 D.PNG|Шаг D
+File:Electronica-Paso 6 E.PNG|Шаг E
+</gallery>
+ 
+====Подготовка вентилятора====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+ 
+|-align="center"
+| [[File:Ventilador 50x50mm.png|100px|]]||Вентилятор 50 x 50 мм|| 1
+|-align="center"
+| [[File:Soporte ventilador RAMPS.PNG|100px|]]|| Напечатанный держатель вентилятора|| 1
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]]||Винт M3 x16 - DIN-912, класс 8.8, цвет черный|| 2
+|-
+|}
+::'''Сборка:'''
+ 
+::<gallery>
+File:Electrónica-Paso 8 A.png|Шаг A
+File:Electrónica-Paso 8 B.png|Шаг B
+</gallery>
+ 
+====Подключение и прокладка кабелей====
+ 
+=====Схемы подключения кабелей=====
+ 
+ 
+[[File:Diagrama conexionado Prusa i3 v03.jpg|800px|]]
+ 
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+ 
+|-align="center"
+| [[File:Brida Negra.png|100px|]]||Черный хомут 100 x 2.5 мм|| 11
+|-align="center"
+| [[File:Preparación del cable de la fuente G.png|100px|]]|| Кабель питания|| 1
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]]|| Кабель концевого выключателя длиной 40 см|| 2
+|-
+|}
+ 
+=====Подключение экструдера=====
+ 
+::<gallery>
+File:Electronica-Paso 8 A.PNG|Шаг A
+File:Electronica-Paso 8 B.PNG|Шаг B
+File:Electronica-Paso 9 C.PNG|Шаг C
+</gallery>
+ 
+::'''Примечание: С помощью хомута зафиксируйте кабели экструдера.'''
+ 
+::<gallery>
+File:Electronica-Paso 9 D.PNG|Шаг D
+File:Electronica-Paso 9 E.PNG|Шаг E
+</gallery>
+ 
+=====Подключение кабелей двигателя=====
+ 
+::'''Примечание: С помощью хомута зафиксируйте кабели двигателя.'''
+ 
+::<gallery>
+File:Guiadode cables A.png|Шаг A
+File:Guiado de los cables B.PNG|Шаг B
+</gallery>
+ 
+=====Подключение кабелей концевого выключателя=====
+ 
+::<gallery>
+File:Guiado de los cables AA.PNG|Шаг A
+File:Guiado de los cables AB.PNG|Шаг B
+File:Guiado de los cables AC.PNG|Шаг C
+</gallery>
+ 
+=====Прокладка и подключение кабелей RAMP=====
+ 
+::'''Примечание: Use the cable ties with the wires.'''
+ 
+::<gallery>
+File:Guiado de los cables AAA.PNG|Шаг A
+File:Guiado de los cables AAB.PNG|Шаг B
+File:Guiado de los cables AAC.PNG|Шаг C
+</gallery>
+ 
+::'''Примечание: Прокладывайте кабели через напечатанные элементы, которые удерживают шилд RAMPS и фиксируйте их положение с помощью хомутов.'''
+::'''Примечание: Подключите кабель вентилятора и кабель питания к зажиму на плате.'''
+ 
+::<gallery>
+File:Guiado de los cables AAD.PNG|Шаг D
+File:Guiado de los cables AAE.PNG|Шаг E
+File:Guiado de los cables AAF.PNG|Шаг F
+</gallery>
+ 
+====Установка вентилятора====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+ 
+|-align="center"
+| [[File:Electrónica-Paso 8 B.png|100px|]]|| Набор деталей для шага 8|| 1
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]]||Винт M3x12 - DIN-912, класс 8.8, цвет черный|| 2
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::'''Примечание:  Перед установкой вентилятора охлаждения отключите LCD панель от шилда Ramps и пропустите кабель через отверстие в детали.'''
+ 
+::<gallery>
+File:Colocar ventilador-A.png|Шаг A
+File:Colocar ventilador-B.png|Шаг B
+File:Colocar ventilador-C.png|Шаг C
+</gallery>
+ 
+====Установка опоры для катушки филамента====
+ 
+::'''Необходимые компоненты:'''
+ 
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+ 
+|-align="center"
+| [[File:Soporte rollos.png|100px|]]||Опора катушки филамента|| 1
+|-
+|}
+ 
+::'''Сборка:'''
+ 
+::<gallery>
+File:Electrónica-Paso 10 A.png|Шаг A
+File:Electrónica-Paso 10 B.png|Шаг B
+File:Electronica-Paso 10 C.PNG|Шаг C
+</gallery>
+ 
+==Настройка принтера==
+ 
+===Настройка оси Z===
+ 
+ 
+::До начала печати вам необходимо откалибровать винт, регулирующий высоту оси Z таким образом, чтобы экструдер находился на нужной высоте относительно платформы. Для этого следуйте указанным шагам:
+ 
+::::- Выровняйте концы оси X по высоте. Вручную производите корректировку высоты осей, пока обе оси не будут находиться на одном уровне.
+ 
+::::<gallery>
+File:Ajuste eje Z-Paso A.PNG|Шаг A
+</gallery>
+ 
+::::-Затяните установочный винт насколько это возможно без чрезмерной нагрузки на печатные части.
+ 
+::::<gallery>
+File:Ajuste eje Z-Paso B.PNG|Шаг B
+</gallery>
+ 
+::::-Используя LCD панель установите экструдер в начальное положение.
+ 
+::::::::'''Control > Move Axis  > Auto home'''
+ 
+::::<gallery>
+File:Ajuste eje Z-Paso C.PNG|Шаг C
+File:Ajuste eje Z-Paso D.PNG|Шаг D
+</gallery>
+ 
+::::'''Примечание: Убедитесь, что концевые выключатели были корректно установлены в соответствии с осями.'''
+::::-Отрегулируйте положение установочных винтов концевого выключателя и повторите предыдущий шаг (приведите ось Z в начальное положение).
+ 
+::::<gallery>
+File:Ajuste eje Z-Paso E.PNG|Шаг E
+</gallery>
+ 
+::::-Если регулировка не привела к нужному результату, повторите предыдущий шаг.
+ 
+::::<gallery>
+File:Ajuste eje Z-Paso F.PNG|Шаг F
+</gallery>
+ 
+===Выравнивание платформы===
+ 
+ 
+::Когда ось Z отрегулирована, необходимо выровнять платформу.
+ 
+::::Используя LCD панель, запустите программу выравнивания.
+ 
+::::::'''Control > Level plate'''
+ 
+::Программа перемещает экструдер по четырем точкам, в каждой из которых вам необходимо отрегулировать крепежные винты для каждого угла таким образом, чтобы без усилий можно было бы поместить лист бумаги между соплом экструдера и стеклянной платформой. Должно возникать легкое ощущение давления экструдера, который прижимает бумагу к стеклянной платформе.
+ 
+::<gallery>
+File:Nivelado de la base A.PNG|Шаг A
+File:Nivelado de la base B.PNG|Шаг B
+File:Nivelado de la base C.PNG|Шаг C
+File:Ajuste eje Z-Paso E.PNG|Шаг D
+</gallery>
+ 
+=== Очистка экструдера ===
+ 
+::Если экструдер забился, необходимо:
+::::Нагреть экструдер до 220 °C и вставить 0,4 мм иглу в сопло так, чтобы  её конец вышел с другой стороны сопла. После этого необходимо очистить иглу от любого пластика, который мог к ней прилипнуть.
+ 
+ 
+::<gallery>
+File:Atasco extrusor.PNG|Шаг A
+</gallery>
+----
+ 
+==Привет, мир:  ваша первая печать==
+ 
+::Если вы следовали всем инструкциям этого руководства, то ваш Prusa i3 Hephestos готов осуществить свою первую печать!
+ 
+::Для начала вам необходимо найти 3D модель для печати в формате .stl. Далее необходимо нарезать 3D модель на слои, используя специальные программы-слайсеры.  Для этого вы можете воспользоваться инструкциями по самым популярным слайсерам.
+ 
+::::'''Инструкция по Slic3r (eng):'''                         https://www-cdn.bq.com/file/Witbox/Manual_Slic3r_EN.pdf
+::::'''Инструкция по Repetier-Host (eng):'''    https://www-cdn.bq.com/file/Witbox/Manual_Repetier_EN.pdf
+::::'''Инструкция по Cura 3D (eng):'''	                https://www-cdn.bq.com/file/Witbox/Manual_Cura_EN.pdf
+ 
+::'''Примечание: Обратите внимание, что размер области печати Prusa i3 Hephestos составляет 215x210x180 мм.'''
+ 
+ 
+::Если у вас есть файл в формате g-code, сохраните его на SD карту. Вставьте SD карту в слот в LCD панели. В главном меню выберите "Print from SD". Теперь выберите ваш файл в формате g-code. Принтер начнет печать автоматически. Вы можете наблюдать за прогрессом и температурой печати на LCD панели принтера. Когда печать будет завершена, снимите стеклянную платформу удаления зажимов.
+ 
+::::'''Вам необходимо нанести на стеклянную платформу 3D лак для обеспечения максимальной адгезии!'''
+ 
+==Приложение==
+ 
+=== Прошивка ===
+ 
+Следуйте следующим шагам для обновления прошивки:
+ 
+1. Загрузите нужную версию прошивки. В RepRap wiki вы можете найти полный список доступных прошивок:
+ 
+    Link: http://reprap.org/wiki/List_of_Firmware
+ 
+2. Здесь представлены самые популярные версии прошивки и наша версия прошивки Marlin:
+     
+        Marlin: http://reprap.org/wiki/Marlin
+        Sprinter: http://reprap.org/wiki/Sprinter
+        Marlin Hephestos: [[File:Marlin Hephestos.zip]]
+ 
+3. Скачайте и установите программное обеспечение Arduino:
+ 
+         Link: http://www.arduino.cc/en/Main/Software
+ 
+4. В папке с прошивкой вам необходимо открыть файл Arduino IDE с разрешением .ino.
+ 
+5. После открытия появится вкладка "configuration.h". В этом файле вы можете настроить параметры вашего принтера.
+ 
+6. Когда вы закончите настройку, загрузите программу. Для этого выберите "Arduino Mega" и нажмите кнопку загрузки.
+ 
+===Калибровка драйверов===
+ 
+::'''Необходимые компоненты:'''
+ 
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Изображение
+! scope="col" | Наименование
+! scope="col" class="unsortable" | Количество
+ 
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]]||Двигатель Nema 17 || 2
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Концевой выключатель || 1
+|-align="center"
+| [[File:Extrusor Witbox.png|100px|]] || Экструдер Witbox || 1
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]] || Ramps 1.4 || 1
+|-align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|100px|]] || Источник питания 220 AC 12 DC 100W || 1
+|-align="center"
+| [[File:Polimetro.png|100px|]] || Мультиметр || 1
+|-align="center"
+| [[File:Destornillador trimmer.PNG|100px|]] || Керамическая отвертка || 1
+|-align="center"
+| [[File:Clemas.png|100px|]] || Клемма || 1
+|-align="center"
+| [[File:Cable USB tipo B 1,8 metros.png|100px|]] || USB кабель, тип B, 1.8 meters || 1
+|-align="center"
+| - || Computer with Pronterface || 1
+|-
+|}
+ 
+Этот шаг должен быть повторен для всех драйверов. Для калибровки драйверов оси Z вам понадобятся два двигателя.
+ 
+ 
+::'''Сила тока для драйверов:'''
+ 
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Драйвер
+! scope="col" class="unsortable" | Сила тока (mA)
+ 
+|-align="center"
+| Ось X||250
+|-align="center"
+| Ось Y||250
+|-align="center"
+| Ось Z||450
+|-align="center"
+| Экструдер ||680
+|-
+| Arduino с RAMPS|| около 74 (не регулируется)
+|-
+|}
+ 
+<gallery>
+File:Drivers correspondencia.png
+</gallery>
+ 
+====Электропроводка====
+ 
+Необходимо соединить концевой выключатель и терморезистором, в связи с требованиями прошивки по безопасности.
+ 
+<gallery>
+File:Calibracion Drivers-Paso 1 A.png|Шаг A
+File:Calibracion Drivers-Paso 1 B.png|Шаг B
+</gallery>
+ 
+====Подготовка мультиметра====
+ 
+Подключите мультиметр в последовательное соединение между Arduino и источником питания. Установите мультиметр в режим измерения интенсивности тока.
+ 
+<gallery>
+File:Calibracion Drivers-Paso 2 A.png|Шаг A
+File:Calibracion Drivers-Paso 2 B.png|Шаг B
+</gallery>
+ 
+====Калибровка драйверов с помощью мультиметра====
+ 
+Подключите Arduino Mega к компьютеру. Сила тока должна составлять около 74 mA (может отличаться в зависимости от платы). Откройте Pronterface, выберите нужный порт и подключитесь к Arduino.
+ 
+Вы должны передвигать двигатель, используя интерфейсPronterface. Измеряйте и регулируйте текущую силу тока с помощью мультиметра и керамической отвертки. Так необходимо отрегулировать суммарную силу тока в PCBA и двигателе. Например, для оси X суммарное напряжение должно равняться 74 mA + 250 mA = 324 mA.
+ 
+Необходимо сбросить Arduino перед калибровкой следующих драйверов.
+ 
+<gallery>
+File:Polimetro 1.png|Шаг A
+File:Pronterface.PNG|Шаг B
+File:Calibracion Drivers-Paso 1 B.png|Шаг C
+File:Polimetro 2.png|Шаг D
+</gallery>
+ 
+Скачать Pronterface: http://reprap.org/wiki/Printrun

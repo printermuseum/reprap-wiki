@@ -1,0 +1,59 @@
+<center>[[P3Steel Electronics and wiring|English]]</center>
+----
+<center>[[P3Steel|Introduction]] | [[P3Steel Bill of materials|Bill of materials]] | [[P3Steel Proteins|Proteins]] | [[P3Steel Vitamins|Vitamins]] | [[P3Steel Steel Frame Parts Painting|Painting the steel frame parts]] | [[P3Steel main steel frame assembly|Main steel frame assembly]] | [[P3Steel Y axis assembly|Y-axis assembly]] | [[P3Steel X axis assembly|X-axis assembly]] | [[P3Steel Connecting X axis and Z axis|Connecting X-axis and Z-axis]] | [[P3Steel Motor assembly|Motor assembly]] | [[P3Steel X and Y axis motions|X and Y-axis motions]] | [[P3Steel Heated bed assembly|Heated bed assembly]] | [[P3Steel Extruder assembly|Extruder assembly]] | [[P3Steel Electronics and wiring|Electronics and wiring]] | [[P3Steel Extras|Extras]]</center>
+----
+
+===Choosing the electronics for your P3Steel===
+
+The recommended electronics for the P3Steel is the ubiquitous Arduino Mega 2560 + RAMPS 1.4 combination, used in exactly the same way as in many other Prusa i3 variants, but any controller complying to [[RepRap Interface Standard#RIS 1a | RIS 1a]] (since we want heated bed support) will work. 
+
+
+[[Image:P3Steel-1a.jpg|600px|P3Steel and electronics, wiring.]]
+
+
+The Arduino Mega 2560 + RAMPS 1.4 + A4988 drivers + 80mm fan as used in this P3Steel make for a neat stack and this combination is very well documented in this wiki:
+
+
+[[Image:P3Steel-electronics1b.jpg|600px|Arduino + RAMPS + 80mm fan.]]
+
+
+Another popular combination is an Arduino Mega 2560 + Ramps 1.4 + A4998 drivers + 80mm fan + 12864 graphics LCD controller. Note that the 80mm fan not only provides ample cooling for the stepper drivers and heatbed/extruder MOSFETs, but is also in general less annoying than the buzzing, puny 40mm fans.
+
+
+[[Image:P3Steel_electronics_1a.JPG|600px|Arduino Mega 2560 + Ramps 1.4 + A4998 drivers + 80mm fan + 12864 graphics LCD controller.]]
+
+
+The LCD 2004 Smart controller is also an effective option, here shown mounted on top of a P3Steel:
+
+
+[[Image:P3Steel_LCD2004_Controller_2a.jpg|900px|An LCD 2004 Smart Controller installed on a P3Steel.]]
+
+
+The Arduino Mega 2560 + RAMPS 1.4 stack can be used just sitting next to the P3Steel frame:
+
+
+[[Image:Ramps_fan_bracket2a.jpg|600px|Arduino Mega 2560 + Ramps 1.4 + A4998 drivers + 80mm fan stack powered on.]]
+
+
+But a neater solution is to attach it to the P3Steel frame:
+
+===Wiring and Power Supply===
+
+
+To avoid duplicating the excellent information available in this wiki, check:
+
+[[Prusa_i3_Rework_Electronics and wiring|Prusa i3 Rework electronics and wiring page]].
+
+The wiring for the P3Steel is exactly the same as that for the Prusa i3 Rework (or any other Prusa i3 variant for that matter).
+
+For the power supply, check this wiki page:
+
+[[Choosing a Power Supply for your RepRap]]
+
+=== Complete wiring diagram ===
+
+You can use the following wiring diagram to wire a P3Steel with a power switch and relay for the web.
+
+<center>[[File:Diagrama cableado Moebyus Steel.png|800px]]</center>
+
+[[Category:P3Steel]]

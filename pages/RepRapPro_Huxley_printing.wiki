@@ -1,0 +1,31 @@
+{{Languages|RepRapPro_Huxley_printing}}
+{{RepRapPro_Huxley_Contents}}
+
+=Huxley Kapton tape on the bed=
+
+You will probably find that your prints stick to Huxley's aluminium plate. If you cover it carefully in the Kapton tape supplied, your prints will be easier to remove from the bed. Get the lines of tape parallel with gaps as small as possible and absolutely no kinks or bubbles.  Gaps are better than overlaps.
+
+If your aluminium plate has a white surface, you can (should?) remove this plastic surface before applying the tape. I printed on this white surface and it worked fine. But, it was very hard to remove the print. Eventually the white surface began to peel on one corner, so I removed it.
+
+
+{{RepRapPro_printing}}
+
+=Your first print=
+
+A good first thing to print is one of the vertices of your own machine:
+
+[[File:reprappro-huxley-first-vertex-print.jpg|400px]]
+
+The file for this is on the RepRapPro Github repository here (right mouse click and select "Save link as"): [https://github.com/reprappro/Huxley/raw/master/Print-Huxley/Individual-STLs/frame-vertex.stl https://github.com/reprappro/Huxley/raw/master/Print-Huxley/Individual-STLs/frame-vertex.stl].
+
+(The source [http://openscad.org OpenSCAD] models are here if you want them: [https://github.com/reprappro/Huxley/tree/master/Openscad https://github.com/reprappro/Huxley/tree/master/Openscad].)
+
+Save the .stl file, load it up and print it!
+
+
+{{RepRapPro_printing_next_steps}}
+
+[[Category:Build_Instructions]]
+[[Category:RepRapPro]]
+[[Category:Huxley]]
+[[Category:Huxley_Development]]

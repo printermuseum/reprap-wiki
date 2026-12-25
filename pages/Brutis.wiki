@@ -1,0 +1,109 @@
+== This is an abandoned project and is no longer maintained.  Please see any of the Prusa Mendel variations and versions instead. ==
+
+{{Development
+||image = 5078182603_35cdcd8282.jpg‎
+|name = Example Development
+|description = documenting a generic tool/artpiece
+|license = [[GPL]]
+|author = Prober
+|reprap = Mini-Mendel
+|categories = [[Category:Mini-Mendel Variation]]
+}}
+
+<br/>
+
+[[Image:brutis_nice_big_render.jpg|left|600px|This is 600 pixels wide, and on the left.]]
+
+Brutis Mini-Mendel based on the Prusa Mendel
+
+=Brutis the Alpha months=
+Long before there was a [[Huxley]], a re-design of [[Mini-Mendel]] was started by [[User:Spacexula|Spacexula]]. A great deal of time and effort went into Brutis with assembly videos on utube, Cad design in HeeksCad etc.  These files are available below.  They have not been tested, or even printed.  They became Orphaned when the very simple Prusa Mendel was previewed.
+Have picked up the project with a new focus. - [[User:Prober|Prober]]
+
+=Brutis New focus=
+Prusa Mendel shrink and enhancement
+
+{|class="wikitable" style="margin: 1em auto 1em auto;"
+|- style="background-color:#999999;" 
+! FILE ID#
+! TYPE
+! DESCRIPTION
+! AVAILABLE FORMATS
+! CREATED/RESERVED BY
+|-
+| Your-File-Name
+| SOLID MODEL ASSEMBLY
+| Still very early in development.
+| [[media:Brutis_.heeks.zip|.heeks.zip]]
+| [[User:Example User|--Example User]] Aug.14-2010
+|-
+| Your-File-Name
+| CAD FILES FOR PARTS
+| These are CAD files for each part.
+| [[media:brutis_many_parts.zip|.xml.zip]], [[media:brutis_many_parts.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)
+|-
+| Your-File-Name
+| EVEN MORE FILES
+| These are are even more files.
+| [[media:brutis_even_more_files.zip|.xml.zip]], [[media:brutis_even_more_files.stl.zip|.stl.zip]]
+| [[User:Example User|--Example User]] 12:00, Today's Date 20xx (UTC)|-
+|-
+|- style="background-color:#FFFF00"
+| Your-File-Name 
+|SOLID MODEL ASSEMBLY
+|This is the final finished machine
+|N/A
+|[[User:Example User|--Example User]] 12:00, Tomorrow's Date, 20xx  (UTC)
+|}
+ [[Category:Files Missing]] <!--delete this line ([[Category:Files Missing]])once files are up. --->
+
+=Working Notes=
+[http://repraplogphase.blogspot.com/2010/08/brutis-is-dead-long-live-brutis.html Blog entries]
+
+<div id="mainPage.news" style="border: solid 1px #aaaaaa; padding: 0px;">
+<h2 id="mainPage.news.title" style="background:#eeeeee; font-size: 105%; line-height: 120%; font-weight: bold; padding: 0px; margin:0px;padding: 0.4em;">
+[[Image:20px-Exquisite-khelpcenter.png|frameless|right]][http://forums.reprap.org/feed.php?152,52823 Forum/Mailing List]</h2>
+<div id="mainPage.news.text" style="padding:0px 10px 10px;">
+
+= Neueste Forum-Beiträge: =
+{{#widget:Feed
+|feedurl=http://forums.reprap.org/feed.php?152,52823,replies=1,type=rss
+|chan=n
+|num=10
+|desc=0
+|date=y
+|targ=n
+}}
+</div>
+</div>
+
+=New Extruder for Brutis aka "[[Brutstruder]]"=
+It's the Kysan/Makerbot gearmotor using the MK5 wormgear and a 608 bearing idler like a [[Wade's Extruder]]. 
+
+[[Brutstruder]]’s first extrusion
+[http://1.bp.blogspot.com/_AocYBhgwOeI/TGbWGeRTlSI/AAAAAAAABEM/hIbmT812WXc/s1600/getting+there.JPG]
+
+[http://www.flickr.com/photos/46125284@N03/4966642346/in/photostream/]
+Sept 5th. 2010
+[[Brutstruder]] Released for first tests.
+[http://reprap.org/wiki/Brutstruder]
+
+Sept 9th. 2010 
+'''Brutstruder Released''' on [[Thingiverse]] for first tests.
+[http://www.thingiverse.com/thing:4042]
+
+Sept 9th. 2010 "Brutstruder" to standard IGES format
+[http://reprap.org/wiki/File:Brustruder4Brutis.igs]
+
+Sept 11th. 2010 [[Brutstruder Mount]] released.
+[http://www.thingiverse.com/thing:4065]
+
+----
+The design files: Alpha they have been uploaded to [http://sourceforge.net/projects/brutis/]Sourceforge here.
+
+The design files: Brutis Mini-Mendel based on the Prusa Mendel
+[git://github.com/Prober/Brutis.git]
+
+"Brutis" mini-Mendel test print 
+[http://www.thingiverse.com/thing:4976]

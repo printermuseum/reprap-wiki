@@ -1,0 +1,91 @@
+{{Languages|PortaPrusa}}
+[[Category:PortaPrusa]]
+[[Category:Build manuals]]
+{{RepRapNavigation|name=PortaPrusa}}
+
+==About Build Manual==
+This is my personal build log, I will be posting regular updates as I make progress. Update: I just redesigned the printer, let's start over!
+
+==Still To Be Printed Parts==
+There are a few parts that I am considering making, such as pla bushings and a bar to lock the box open, but all existing files have been printed :)
+
+==Printed Parts==
+
+These are Completed Prints
+
+{| class="wikitable sortable" border="1"
+! scope="col" | Quantity
+! scope="col" | STL file
+! scope="col" class="unsortable" | Comments
+! scope="col" class="unsortable" | Picture
+|-
+| 1||X-Big.stl||Holds Motor|| [[File:X-Big.PNG|100px]]
+|-
+| 1||X-Small.stl|||| [[File:X-Small.PNG|100px]]
+|-
+| 1||Extruder.stl|||| [[File:Extruder.PNG|100px]]
+|-
+| 1||Extruder-Arm.stl|||| [[File:Extruder-Arm.PNG|100px]]
+|-
+| 1||Extruder-Plug.stl||Retaining plug for bearing|| [[File:Extruder-Plug.PNG|100px]]
+|-
+| 1||Extruder-Clamp.stl||!!!Update File!!!|| [[File:Extruder-Clamp.PNG|100px]]
+|-
+| 1||Bed-Slide_Double.stl|||| [[File:Bed-Slide_Double.PNG|100px]]
+|-
+| 1||Bed-Slide_Single.stl|||| [[File:Bed-Slide_Single.PNG|100px]]
+|-
+| 1||Bed-BeltMount.stl||Top piece of belt clamp|| [[File:Bed-BeltMount.PNG|100px]]
+|-
+| 1||Bed-Clamp.stl|||| [[File:Bed-Clamp.PNG|100px]]
+|-
+| 2||BasePivot.stl|||| [[File:BasePivot.PNG|100px]]
+|-
+| 1||BaseSlide_In.stl|||| [[File:BaseSlide_In.PNG|100px]]
+|-
+| 1||BaseSlide_Out.stl|||| [[File:BaseSlide_Out.PNG|100px]]
+|-
+| 2||Drive-Gear.stl|||| [[File:Drive-Gear.PNG|100px]]
+|-
+| 2||Idle-Gear.stl|||| [[File:Idle-Gear.PNG|100px]]
+
+|}
+
+==Laser Cut Parts==
+These Parts need to be laser cut.
+*The Printer is made from '1/4 in' (.2 in) or 5mm sanded ply.
+*You will need a 2ft x 3ft board to do it all. (usually sold in 4 ft sections)
+
+The parts are contained in PortaPrusa_V3_Pack.dxf on the repo
+
+==Hardware==
+*Linear Bearings - [[File:20140522_171741.jpg|150px]]
+*Smooth Rod - [[File:20140522_194147.jpg|150px]]
+
+==Electronics==
+Here are some of the electronics I'm using.
+*Extruder - [[File:20140516_172310.jpg|150px]] I'm not sure what this extruder is called, will try to update when I figure that out.
+*Controller - [[File:20140516_172422.jpg|150px]] This printrboard was made by geeetech, I got it on sale for a great price! :)
+*Motors - [[File:20140521_173426.jpg|300px]] I'm using 5 compact Nema 17 stepper motors. Most Nema17s are pretty similar, but there are some differences, mainly in the wires.
+
+==Building Guide==  Ignore - out of date
+===Step One===
+The first thing you need to do is insert the linear bearings into their respective 3d parts. <br />
+[[File:20140522_180005.jpg|200px]]
+
+===Step Two===
+We will now mount the Z-motors to their mounts, and attach those to the frame.<br />
+'''Vitamins''' - 3x M3 bolts, nuts<br />
+''Note'' - my motors came with bolts, yours may not.<br />
+[[File:20140525_211147.jpg|200px]]<br />
+[[File:20140525_212035.jpg|200px]]
+
+===Step Three===
+It's time to assemble the X carriage.<br />
+''Note'' - I had to drill out some holes for the smooth rods to fit.<br />
+[[File:20140525 204354.jpg|200px]]
+
+===Step Four===
+Now we will put together the sliding mechanism.<br />
+'''Vitamins''' - 8x M3 bolts, nuts; a couple bolts and washers for pivots.<br />
+[[File:20140526_183540.jpg|200px]]

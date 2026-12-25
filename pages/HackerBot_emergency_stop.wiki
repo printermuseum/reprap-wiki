@@ -1,0 +1,30 @@
+==Introduction==
+Emergency stop is mandatory for industrial machine (EN ISO 13850)
+
+An Emergency Stop is defined as a fail-safe control switch or circuit that, when de-energized, will stop the operation of associated equipment and will shut off all potential hazards outside the main power enclosure. 
+ 
+Emergency Stops, or “E-Stops”, are a special type of pilot device that perform the emergency shutdown operation on a machine or electrical system. E-stops are different from a typical “OFF” button in that they must pass a rigorous line of testing and meet a long list of specifications.
+
+==Bill of materials==
+
+{| {{table}} border=1
+|+ '''Structure'''
+| width="50" align="center" style="background:#f0f0f0;"|'''qty'''
+| width="350" align="center" style="background:#f0f0f0;"|'''part name'''
+| align="center" style="background:#f0f0f0;"|'''description/notes'''
+|-
+| align=center | 1 || Emergency stop with key || (RS 342-2576)
+|-
+| align=center | 1 || PCB Relay DPST-NO 30A 24Vdc,flange mount || (RS 680-2571)
+|-
+| align=center | 1 || Power Supply,24V 4W || Tracopower TMPM04124 (RS 754-1384)
+|-
+| align=center | 1 || TracoPower TMPM04124 BOX with flange || [[File:TracoPower TMPM04124 BOX with flange.stl]]
+|-
+| align=center | 1 || Double Push Button Switch type: AS-22LED || aliexpress.com/snapshot/239363338.html
+|-
+| align=center | 10 || M3x10 screw kit  || 
+|-
+| align=center | * || power cables  || 
+|-
+|}

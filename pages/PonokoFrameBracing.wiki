@@ -1,0 +1,53 @@
+== Ponoko RepRap - Bracing The Frame ==
+<table>
+<tr><td></td><td>[PonokoRepRap Main Ponoko Page]</td></tr>
+
+<tr><td>[[PonokoZFrameAssembly|Prev Step]]</td><td></td><td>[[PonokoYInstallation|Next Step]]</td></tr>
+<tr><td>[[PonokoBOM#PonokoFrameBracing|BOM for this page]]</td></tr>
+</table>
+
+[[image:PonokoFrameBracing-dsc04518.jpg|thumb]]
+The framework needs to be braced to stop it shaking, and also to keep the drive chains in tension. This is done with pieces of studding (that's threaded rod) that have clamps on the ends. We brace the framework on 5 sides, starting with the bottom. The Deposition Bed itself provides some rigidity to the structure.  The bottom uses <part p="2">M8 650mm studding</part>, while the sides use <part p="8">M8 600mm studding</part>.
+
+'''Note from another user:''' the 650mm studding were about 15mm too short for me. I recommend measuring your assembly to ensure it's long enough...
+
+<BR CLEAR="all">
+<repeat count="20">
+[[image:PonokoFrameBracing-dsc04519.jpg|thumb]]
+Wind an <part>M8 nut</part> onto the studding about 25mm. Slip on a <part p="M8">washer</part>, two of the Clamps, another <part p="M8">washer</part> and finally a <part p="M8">nut</part>. Leave an oversized 8mm gap between the Clamps.
+
+<BR CLEAR="all">
+
+[[image:PonokoFrameBracing-dsc04520.jpg|thumb]]
+Put the <part p="M3">washer</part> on an <part>M3 25mm screw</part> and join the two holes in the clamps. Secure with <part p="M3">washer</part> and <part p="M3">nut</part>, leaving the generous 8mm gap. Note the gap on this one is a couple of mm or so too small.
+</repeat>
+
+<BR CLEAR="all">
+
+[[image:PonokoFrameBracing-dsc04524.jpg|thumb]]
+Fit the Diagonal Brace across the bottom of the RepRap frame, as high up the stubs of the legs as you can. Do not tighten the nuts with pliers or a spanner. Use your fingers or you run the risk of breaking the little Clamps.
+
+If you do break one and run out of spares, drill 3mm and 8mm holes in an acrylic offcut using a Clamp as a template.
+
+<BR CLEAR="all">
+
+[[image:PonokoFrameBracing-dsc04526.jpg|thumb]]
+Fit the other Diagonal Brace.  If they touch, then secure them with a wire tie, otherwise they'll rattle as the machine is running.
+
+Remove cats from workshop to limit splillage of nuts.
+
+<BR CLEAR="all">
+
+[[image:PonokoFrameBracing-dsc04527.jpg|thumb]]
+Make 4 more pairs of Diagonal Braces from 600mm M8 studding and fit them to the sides in the same way.
+
+<BR CLEAR="all">
+<table>
+<tr><td></td><td>[PonokoRepRap Main Ponoko Page]</td></tr>
+
+<tr><td>[[PonokoZFrameAssembly|Prev Step]]</td><td></td><td>[[PonokoYInstallation|Next Step]]</td></tr>
+</table>
+
+-- Main.VikOlliver - 28 Nov 2008
+
+[[Category:Ponoko]]

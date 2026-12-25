@@ -1,0 +1,170 @@
+{{Generation7Electronics}}
+
+See how others built their Generation 7 Electronics board and where they used it. Gen7 is pretty universal, you can control anything from a printer to a milling machine.
+
+== Build Reports ==
+
+====Mateusz Pozar Drilling his Board====
+
+{| width="90%" align="center"
+| align="center" | <videoflash type="vimeo">26525475</videoflash>
+|}
+
+====Markus "Traumflug" Hitter showing Gen7 replication====
+
+One of the main development goals of Generation 7 Electronics is to make RepRap electronics replicatable, just like mechanics. This doesn't include printing resistors or integrated circuits, yet, but I think a first step is done already.
+
+{| width="90%" align="center"
+| align="center" | <videoflash type="vimeo">28673339</videoflash>
+|}
+
+Thanks a lot to Mateusz for editing this video.
+
+== Hall of Fame ==
+
+If you got your Generation 7 Electronics board working, you can be proud of that. Hit the edit link and insert your picture here.
+
+==== zayoo ====
+
+January 2015
+
+See also [http://forums.reprap.org/read.php?181,442937,451160#msg-451160 this forum post].
+
+{| width="90%" align="center"
+| align="center" | [[File:Gen7_zayoo_1.jpeg | 300px]]
+| align="center" | [[File:Gen7_zayoo_2.jpeg | 300px]]
+|-
+| align="center" | [[File:Gen7_zayoo_3.jpeg | 300px]]
+| align="center" | [[File:Gen7_zayoo_4.jpeg | 300px]]
+|}
+
+====peter6960's (www.openhardware.co.za) use of Gen7 Boards (March 2012 - May 2013)====
+I have always loved the Gen 7 - bulletproof, simple, reliable. Easy to make, Easy to fix. Why you would want to use any other advanced controller baffels me
+
+{| width="90%" align="center"
+| align="center" | [[File:gen7_peter6960001.jpg|200px| thumb | March 2012 - My first Gen 7 1.4.1  on a DIY Printrbot]]
+| align="center" | [[File:gen7_peter6960002.jpg|200px| thumb | August 2012 - built my second Printrbot - Still using Gen 7 1.4.1 on both]]
+| align="center" | [[File:gen7_peter69600.jpg|200px | thumb | August 2012 - Gen 7 1.4.1 ]]
+|}
+
+{| width="90%" align="center"
+| align="center" | [[File:gen7_peter696012.jpg|200px| thumb | Reliably running a bowden setup for a while on a Gen 7 1.4.1 on PB no 3]]
+| align="center" | [[File:gen7_peter696013.jpg|200px| thumb | Another Gen 7 1.4.1 I helped a buddy in Mpumalanga assemble ]]
+| align="center" | [[File:gen7_peter696014.jpg|200px| thumb | Got Repetier Firmware with I2C LCD running after a long battle ]]
+|}
+
+
+{| width="90%" align="center"
+| align="center" | [[File:gen7_peter69601.jpg|200px| thumb | Built a 1.5 for my EcksbotZA in Dec 2012]]
+| align="center" | [[File:gen7_peter6960.jpg|200px| thumb | Etched one of Xoan's reworked Gen 7 1.5S boards ]]
+| align="center" | [[File:gen7_peter69603.jpg|200px| thumb | Loved it so much I made up one panel to use for my botfarm - March 2013]]
+|}
+
+{| width="90%" align="center"
+| align="center" | [[File:gen7_peter6960105.jpg|200px| thumb | Neatly mounted on one of my EcksbotZAs - May 2013]]
+| align="center" | [[File:gen7_peter6960103.jpg|200px| thumb | Rack of Ecksbots all running Gen 7 1.5s]]
+| align="center" | [[File:gen7_peter6960104.jpg|200px| thumb | another Ecksbot with Gen 7 1.5 at the office]]
+|}
+
+All-in-all I think I've personally had about 12 Gen 7's over the years, with probably another 20 made for friends, collegues and at the local hackerspace
+
+====Holger====
+
+June 2013
+
+This is Holger J.'s Prusa i2 driven by a Gen7 v1.5. Nice work, Holger!
+
+{| width="90%" align="center"
+| align="center" | [[File:Gen7 Prusa i2 Holger.jpeg | 300px]]
+|}
+
+====sonex128====
+
+January 2013
+
+Brian made a Gen7 on white PCB, see also in the [http://forums.reprap.org/read.php?181,63487,183242#msg-183242 RepRap forum]:
+
+{| width="90%" align="center"
+| align="center" | [[File:Gen7 sonex128.jpeg | 300px]]
+|}
+
+====mymixed====
+
+December 2012
+
+mymixed made a Gen7 on prototyping board:
+
+{| width="90%" align="center"
+| align="center" | [[File:Gen7 mymixes 1.jpeg | 300px]]
+| align="center" | [[File:Gen7 mymixes 2.jpeg | 300px]]
+|}
+
+====David Collins====
+
+April 2012
+
+I have soldered a Gen7 v1.3 board. It's working with the Teacup firmware. The PCB and components were supplied by Traumflug.
+
+{| width="90%" align="center"
+| align="center" | [[File:Gen7-small.jpg | 300px]]
+| align="center" | [[File:Gen7-opto-endstop.jpg | 220px]]
+|}
+
+====Printrbot====
+
+February 2012
+
+[http://www.youtube.com/watch?feature=player_embedded&v=W23qKhT6PJc#t=64s This video], also shown on the [http://printrbot.com printrbot.com] page, clearly shows a Printrbot driven by a Gen7 v1.2. Nice!
+
+====Simon Day====
+
+January 2012
+
+{| width="90%" align="center"
+| align="center" | [[File:P1020122.JPG | 300px]]
+| align="center" | [[File:P1020125.JPG | 300px]]
+|}
+
+Mountings used - http://www.thingiverse.com/thing:16264
+
+====Julian Gebhardt====
+
+August 2011
+
+{| width="90%" align="center"
+| align="center" | [[File:Gen7 Julian Gebhardt 01.jpeg | 300px]]
+| align="center" | [[File:Gen7 Julian Gebhardt 02.jpeg | 300px]]
+|}
+
+====David Ullrich====
+
+08/12/2011
+
+{| width="90%" align="center"
+| align="center" | [[File:Gen7_David_Ullrich.jpg | 300px]]
+|}
+
+====James Moon====
+
+07/31/2011
+
+{| width="90%" align="center"
+| align="center" | [[File:Gen7_james_moon_01.jpeg | 300px]]
+| align="center" | [[File:Gen7_james_moon_02.jpeg | 300px]]
+|-
+| align="center" | [[File:Gen7_james_moon_04.jpeg | 150px]]
+| align="center" | [[File:Gen7_james_moon_03.jpeg | 300px]]
+|}
+
+It was my first attempt on milling a PCB on my [http://solsylva.com/cnc/10x9x4.shtml Solsylva 10x9] using Eagle and pcb-gcode. Not the prettiest, but it's been working great.
+
+====BryanandAimee====
+
+Etched a couple V1.1 boards a while ago. I have one on my [[prusa]] and one for my test_tube_mendel when I get it that far. The prusa is jogging around but no prints yet as I haven't got the extruder going. Now I have a few more in process for the [[Vertical_X_Axis_Standard_Contest]]. They are V1.3 boards. 
+
+{| width="90%" align="center"
+| align="center" | [[File:VXC_GEN7.jpg | 300px | thumb | BryanandAimee's Gen7 V1.1 electronics]]
+| align="center" | [[File:Gen7x4.JPG | 300px | thumb | BryanandAimee's Gen7 V1.3 electronics]]
+|}
+
+[[Category:Generation 7 electronics]]

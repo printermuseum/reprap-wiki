@@ -1,0 +1,2877 @@
+
+{{Languages}}
+
+{{Development
+<!--Header-->
+|name = Prusa i3 Hephestos
+|status = working
+<!--Image-->
+|image = HEPHESTOS.png
+<!--General-->
+|description = 
+|reprap = Prusa i3
+|license = [[GPL]]
+|author = bq
+|categories = {{tag | bq Prusa i3 Derivate}}
+|url = [https://github.com/bq/prusa-i3-hephestos/ github: bq: Code]
+}}
+
+
+
+= Présentation = 
+Ce guide a pour but de faciliter le montage et la configuration de l'imprimante 3D Hephestos. 
+:: Prusa i3 Hephestos est une imprimante 3D open source '' 'conçue et développée par le Département d'innovation et de Robotique de bq '''. Hephestos est basé sur l'architecture Prusa i3 en apportant plusieurs améliorations dont certaines issues d'autres imprimantes comme PowerCode. Les pièces ont été développées par la communauté RepRap avec des modifications et de nouvelles pièces ajoutées par bq. 
+
+:: Ce projet a cherché à rendre plus robuste la conception de l'imprimante 3D, en corrigeant un grand nombre des défauts des modèles antérieurs comme le positionnement des butées et le câblage. Nous avons mis un accent particulier sur la fourniture d'une bonne documentation pour faciliter son montage. 
+
+:: Où acheter 
+  - [http://www.3despana.com/kit-de-impresora-3d/435-kit-completo-prusa-i3-sunhokey-hephestos-.html 3DEspana.com] From Spain Worldwide Shipping kit 299€
+  - [http://orballoprinting.com/en/home/35-kit-prusa-i3-steel.html Orballo Printing] (Prusa Steel)
+  - [http://www.bqreaders.com/productos/prusa-hephestos.html bq] Espagne - (auteur) - envoi gratuit
+  - [http://www.iberobotics.com/shop/product_info.php?cPath=94&products_id=397&language=fr IBEROBOTICS Shop] - Service de montage optionnel.
+  - [http://ledsandchips.com/3D-Printer/Printers/427 Leds & Chips] assemblée - Portugal
+  - [http://ledsandchips.com/3D-Printer/Printers/304 Leds & Chips] Portugal
+  - [http://www.iniciativas3d.com/Iniciativas3D/prusa-i3-hephestos Iniciativas 3D] Espagne
+  - [http://www.wi3dprint.com/Prusa-i3-Hephestos wi3d Print] Espagne
+  - [http://3dproditive.com/market_place/78/impresoras-3d/prusa-i3-hephestos 3D Proditive Shop] Espagne
+  - [http://www.simac.es/index.php/tienda/impresion-3d/impresoras-3d/kit-prusa-i3-hephestos-detail Simac] Espagne
+  - [http://www.crea3dstore.com/index.php?route=product/category&path=83 Crea3D] Italie
+  - [http://www.3d-printerstore.ch/3D-Printer/bq-witbox/PRUSA-i3-Hephestos-red::509.html?language=en 3DPrinter Store] Ch
+  - [http://3dtek.fr/impression-3d/98-prusa-i3-hephestos.html ADTEK Store] France
+  - [http://www.premium-computer.fr/index.php?page=imprimante3d-tarifs Premium Computer Servives] RP France
+  - [http://www.mpc-technologies.fr/prusa-i3 MPC Technologies] RP France
+  - [http://3dtek.fr/20-imprimantes-bq 3DTEK] RP France
+
+
+  
+[[File:Hephestos 3 Colores 1024x683.jpg]]
+
+
+Instructions de montage vidéo (Youtube): 
+
+
+<videoflash type="youtube">nvTeJvRi8Bo</videoflash><br><br>
+
+
+Prusa i3: déballage du kit vidéo (Youtube): <br>
+
+<videoflash type="youtube">c_TUTrBQ2XU</videoflash>
+
+= Galerie = 
+
+::<gallery>
+File:IMG 0053.jpg
+File:IMG 0056.jpg
+File:IMG 0067.jpg
+File:IMG 0073.jpg
+File:IMG 0076.jpg
+File:IMG 0080.jpg
+</gallery>
+
+::<gallery>
+File:IMG 0091.jpg
+File:IMG 0098.jpg
+File:IMG 0099.jpg
+File:IMG 0107.jpg
+File:IMG 0109.jpg
+</gallery> 
+
+= Spécifications techniques = 
+
+== Dimensions == 
+
+::-Dimensions hors tout: 460 (X) x 370 (Y) x 510 mm (Z sans bobine) 583 mm (Z avec bobine) 
+::-Volume d'impression: 215(X) x 210(Y) x 180 mm(Z) 
+::-Dimensions de l'emballage: 400(X) x 400(Y) x 250 mm(Z)
+
+== Mécanique ==  
+
+::-Châssis et base en aluminium peint 
+::-Barres chromées lisses pour les paliers des chariots X, Y, Z 
+::-Palier linéaire à billes LM8UU pour X, Y, Z 
+::-Poulies à roulement a bille B623ZZ pour X, Y 
+::-Chaîne porte-câbles Igus
+::-Accouplement flexible en aluminium pour les tiges filetées de l'axe Z
+::-Système de mise à niveau du plateau d'impression avec 4 points de réglage amortis 
+::-Système de changement rapide de la plateforme d'impression avec des pinces 
+::-Ventillateurs Brushless avec roulements à billes.
+ 
+== Résolution d'impression == 
+
+::-très haute 60 microns 
+::-Haute  100 microns 
+::-Moyenne  200 microns 
+::-basse  300 microns 
+
+== Extrudeur == 
+
+::-Extrudeur de conception exclusive (Witbox)
+::-Diamètre de sortie de buse 0.4mm
+::-Radiateurs à ailettes avec ventilateur axial 
+::-Buse de refroidissement de la pièce imprimée
+
+== Vitesse d'impression == 
+
+::-Vitesse recommandée: 50 mm / s 
+::-Vitesse maximale recommandée: 80 mm / s 
+
+== Electronique == 
+
+:: Toute l'électronique RepRap conforme à [[RepRap Interface Standard]] RIS 1.
+::-Affichage LCD avec encodeur rotatif et navigation par bouton-poussoir  
+::-Plateforme en verre (dimensions: 220 x 220 x 3 mm) 
+::-Alimentation: 220 V AC -> 12 DC - 100W 
+::-Thermistance extrudeur 100k 
+::-Élément Chauffant: 12V 40W 
+
+== Logiciel == 
+
+::-Firmware dérivé de Marlin 
+::-Environnement recommandé : logiciel Cura  
+::-Fichiers pris en charge:. gcode  
+::-OS supportés: 
+:::: Windows XP et au-dessus
+:::: Mac OS X et au-dessus 
+:::: Linux
+
+== Communications == 
+
+::-Lecteur de carte SD Standard
+::-Port USB type B 
+
+== Matériaux == 
+
+:: PLA filament de 1,75 mm 
+
+= Modifications par rapport à d'autres modèles Prusa i3 = 
+
+
+::'' 'Fixation des butées de fin de course:''' 
+:::: Conçu par le département spécialement pour ce modèle. 
+
+::'' 'Tendeurs de courroie''' 
+
+:::: Tendeur axe X identique au PowerCode. Tendeur Axe Y téléchargeable depuis Thingiverse. http://www.thingiverse.com/thing:68185
+
+::'' 'Fixation pour la carte électronique RAMPS''' 
+
+:::: Conçu par le département spécialement pour ce modèle. Comprend trois ancres pour maintenir les fils d'un côté à l'aide d'un serre-câble. Guider les câbles assure que les radiateurs du Pololu ne soient pas recouverts. 
+
+::'' 'Support pour l'afficheur LCD''' 
+
+:::: Conçu par le département spécialement pour ce modèle. La conception a été inspirée du modèle disponible ici: http://www.thingiverse.com/thing:121640 
+
+::'' 'Support de Ventilateur''' 
+
+:::: Conçu par le département spécialement pour ce modèle. 
+
+::'' 'Support de câbles''' 
+
+:::: Pièces modifiées pour inclure le support de câble sur tous les axes, évitant de les pincer, couper ou arracher les câbles pendant le mouvement de l'axe. 
+
+::'' 'Bloc d'alimentation''' 
+
+:::: Alimentation pour ordinateur portable 
+
+::'' 'Extrudeur''' 
+
+:::: Witbox extrudeur. 
+
+::'' ''' Châssis' 
+
+:::: Modification de la conception Prusa officielle. Un évidement a été ajouté à la zone de l'axe Y afin d'éviter le frottement qui existait auparavant lors de la mise à niveau de la plateforme provoquée par la vis en saillie. [[File:Frame&base Hephestos.dxf.zip]] 
+
+::'' 'Volume d'impression''' 
+
+:::: 215x210x180 mm
+
+= Pièces Imprimé = 
+
+Thingiverse page: http://www.thingiverse.com/thing:371842 
+
+
+== Conceptions propriétaire == 
+
+=== Couplage chaîne porte câbles Axe X === 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Acople cadeneta Eje X.png|100px|]]|| [[File:Acople cadeneta Eje X.zip]]
+|-
+|}
+
+=== Fixation de la butée de fin de course Axe X === 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" class="unsortable" | Downloads
+
+
+|-align="center"
+| [[File:Sujecion para final X.PNG|100px|]]|| [[File:EjeX final de carrera.zip]]
+|-
+|}
+
+=== Fixation de la butée de fin de course Axe Y === 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" |Parts
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Sujecion para ele final Y marco.PNG|100px|]]|| [[File:EjeY final carrera marco.zip]] 
+|-align="center"
+| [[File:Sujecion para ele final Y base.PNG|100px|]]|| [[File:EjeY final carrera base.zip]] 
+|-
+|} 
+
+=== Fixation de la butée de fin de course Axe Z === 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" class="unsortable" | Downloads
+
+|-align="center"
+| [[File:Sujecion para final Z.PNG|100px|]]|| [[File:Eje Z final carrera.zip]]
+|-
+|} 
+
+=== Protétion de la buse d'extrusion === 
+
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Seguridad Hot End.PNG|100px|]]|| [[File:Seguridad Hot end.zip]]
+|-
+|}
+
+=== Outils === 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Llave fija impresa render.PNG|100px|]]|| [[File:Llave fija impresa archivos.zip]]
+|-
+|}
+
+=== Support afficheur LCD === 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte LCD.PNG|100px|]]|| [[File:Soporte lcd.stl]]
+|-align="center"
+| [[File:Bisagra soporte LCD.PNG|100px|]]|| [[File:Bisagra lcd.stl]]
+|-
+|}
+
+=== Support Ventilateur === 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte para el ventilador.PNG|100px|]]|| [[File:Soporte ventilador archivos.zip]]
+|-
+|}
+
+=== Support de Bobine de filament === 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" class="unsortable" | Downloads 
+
+|-align="center"
+| [[File:Soporte filamento derecha.PNG|100px|]]|| [[File:Soporte filamento derecha archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento izquierda.PNG|100px|]]|| [[File:Soporte filamento izquierda archivos.zip]]
+|-align="center"
+| [[File:Soporte filamento union.PNG|100px|]]|| [[File:Soporte filamento union archivos.zip]]
+|-
+|}
+
+== Modifications ==  
+
+=== Chariot axe X === 
+
+:: Les modifications suivantes ont été apportées au chariot original: 
+
+::::-Fiwation de la chaîne porte câble Igus sur le haut (au-dessus des paliers). 
+::::-Ajout d'un petit capuchon pour assurer le contact avec le fin de course de l'axe X (sur le côté, au dessous des paliers linéaire du chariot) 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modified
+
+|-align="center"
+| X Axis carriage ([[PowerCode]])|| X Axis carriage (Hephestos)
+|-align="center"
+| [[File:Eje X Carro A Power CODE.PNG|100px|]]|| [[File:Eje X Carro A Hephestos.PNG|100px|]]
+|-align="center"
+| || [[File:Eje X carro A archcivos.zip]]
+|-
+|}
+
+=== Serrage du moteur gauche de l'axe Z  === 
+
+::::-Ajout d'une fixation pour la chaîne porte câble. 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modified
+
+|-align="center"
+| Clamping the left Z Axis motor ([[PowerCode]])|| Clamping the left Z Axis motor (Hephestos)
+|-align="center"
+| [[File:Eje Z soporte inferior izquierdo Prusa i3.PNG|100px|]]|| [[File:Eje Z soporte inferior izquierdo Hephestos.PNG|100px|]]
+|-align="center"
+| [[File:I3-zbottom_izq.stl]] || [[File:Eje Z soporte inferior izquierda archivos.zip]]
+|-
+|}
+
+=== Fin du moteur de l'axe X === 
+
+:: Ajout de robustesse pour la vis de réglage de la hauteur en Z. 
+
+::::-La base a été allongée pour réduire le jeu de l'écrou et empêcher la vis de se déplacer. 
+::::-Le trou de vis a été déplacé vers l'extérieur pour améliorer la précision dans l'activation de butée mécanique. 
+
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modified
+
+|-align="center"
+| X Axis left ([[PowerCode]])||X Axis left (Hephestos)
+|-align="center"
+| [[File:Eje X izquierda (Power CODE).PNG|100px|]]|| [[File:CaEje X izquierda(Hephestos).PNG|100px|]]
+|-align="center"
+| || [[File:EjeX izquierda.zip]]
+|-
+|} 
+
+=== support de la carte électronique RAMPS  === 
+
+:: Ajout de trois crochets. Chaque de crochet fonctionne à l'aide de collier de serrage pour maintenir et recueillir tous les câbles connectés à la RAMPS. En guidant les câbles par le côté et dans la plaque au coin supérieur gauche, il facilite le refroidissement des pololu en évitant d'avoir les câbles directement au-dessus des dissipateurs de chaleur. 
+
+::{| class="wikitable sortable" border="1" 
+|-
+! scope="col" | Original
+! scope="col" | Modified
+
+|-align="center"
+| RAMPS support (Witbox)||RAMPS support (Hephestos)
+|-align="center"
+| [[File:Soporte RAMPS witbox.PNG|100px|]]|| [[File:Soporte RAMPS hephestos.PNG|100px|]]
+|-align="center"
+| [[File:Suplemento RAMPS(original).stl]] || [[File:Soporte RAMPS archivos.zip]]
+|-
+|} 
+
+== Kit complet == 
+
+
+Ensemble des pièces qui composent le Kit Hephestos: 
+
+::::::::::::::::'''[[File:Piezas Hephestos.zip]]'''
+
+= Nomenclature = 
+
+== Outils == 
+
+::{| style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" | Quantité
+! scope="col" class="unsortable" | Description
+
+
+|-align="center"
+| [[File:Llave Allen 2mm.png|100px|]] || clé Allen s/long Ø 2 UNIOR Ø 2 mm || 1 || -
+|-align="center"
+| [[File:Llave Allen 2,5mm.png|100px|]] || clé Allen s/long Ø 2.5 mm || 1 
+|-align="center"
+| [[File:Destornillador trimmer.PNG|100px|]] || Tournevis céramique pour électronique. || 1 || Tournevis pour le réglage du courant de l'étape de réglage des moteur pas à pas bipolaire Nema17 et de l'extrudeur.
+|-align="center"
+| [[File:Aguja acupuntura.png|100px|]] || Aiguille dePrecision diamètre 0.4mm || 2 || Nécessaire pour nettoyer la buse d'extrusion en cas de blocage.
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]] || clés plates imprimées 10 (M6) - 13 (M8) - 17 (M10) || 1 || clés plates imprimées pur écrous M6, M8 & M10 (correspond aux clés plates 10, 13, & 17)
+|-
+|}
+
+== Électronique ==  
+
+::{| style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" | Quantité
+
+
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]] ||  Ramps 1.4 || 1 
+|-align="center"
+| [[File:Stepsitck Drivers A4988.png|100px|]] || carte contrôleur A4988 || 4 
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || fin de course || 3 
+|-align="center"
+| [[File:Panel de Control LCD.PNG|100px|]] || écran de contrôle LCD || 1 
+|-align="center"
+| [[File:Cable USB tipo B 1,8 metros.png|100px|]] || câble USB (type B), 1.8 m. || 1 
+|-align="center"
+| [[File:Cable motor Nema 17.png|100px|]] || fils Moteur Nema 17 || 4 
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]] || filerie de fin de course avec connecteur M/F 40 cm|| 2
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]] || filerie de fin de course avec connecteur M/F 85 cm || 1 
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Moteur Nema 17 || 4
+|-align="center"
+| [[File:Kit de cables Extrusor.PNG|100px|]] || Kit fils extrudeur (fils du moteur Nema (avec connecteur) + fil de thermistance avec connecteur + ventilateur et fil du ventilateur + cartouche de chauffe) || 1 
+|-align="center"
+| [[File:150mm de cable flexible de dos hilos bicolor sección 1mm^2.png|100px|]] || 150 mm de câble souple bi coleur de section 1 mm² || 1 
+|-align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|100px|]] || Alimentaion 220 AC 12 DC 100W  || 1 
+|-align="center"
+| [[File:Cable fuente de alimentación.PNG|100px|]] || Câble 220AC (Européen) || 1 
+|-align="center"
+| [[File:Soporte LCD bq.png|100px|]] || Support imprimé pour afficheur LCD|| 1 
+|-align="center"
+| [[File:Bisagra LCD bq.png|100px|]] || Charnière imprimée pour afficheur LCD|| 1 
+|-align="center"
+| [[File:Soporte para RAMPS.PNG|100px|]] || Support imprimé pour RAMPS || 1 
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|100px|]] || Support imprimé pour ventilateur || 1 
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 vis - DIN-912 Classe 8.8 Noire || 4 
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]] || M3x12 vis - DIN-912 Classe 8.8 Noire|| 2 
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || M3x16 vis - DIN-912 Classe 8.8 Noire || 2 
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || M3x20 vis - DIN-912 Classe 8.8 Noire || 4 
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || M3 écrou - DIN 934 Classe 8 Noir || 12 
+|-align="center"
+| [[File:Tubo termoretráctil.png|100px|]] || Gaine thermoformable diamètre 2.5 x 500 mm || 1 
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Collier de serrage noir 100 x 2.5 mm || 10 
+|-align="center"
+| [[File:Ventilador 50x50mm.png|100px|]] || Ventilateur brushless courant continu - RD5010B12H avec 20cm de câble sans connecteur || 1 
+|-align="center"
+| [[File:C05I070078.png|100px|]] || Adaptateur/connecteur de puissance Jack-Ramps || 1 
+|-align="center"
+| [[File:Eslabón cadeneta recogecables Igus.png|100px|]] || Maillon de chaine porte câble Igus 15x35 mm || 52 
+|-
+|}
+
+== Extrudeur == 
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" | Quantité
+
+
+|-align="center"
+| [[File:Extrusor Witbox.png|100px|]] || Extrudeur Witbox  ( extrudeur direct pour filament diamètre 1.75 mm , avec buse de 0.4mm de diamètre) || 1
+|-align="center"
+| [[File:Soporte Extrusor Witbox.png|100px|]] || support Extrudeur  || 1
+|-align="center"
+| [[File:Seguridad hot End.png|100px|]] || Protéction de buse (Hephestos)|| 1 
+|-align="center"
+| [[File:Tornillo M4x6.png|100px|]] || M4 x 6mm vis DIN-912 Classe 8.8 (avec tête pour clé Allen 2.5mm) || 2 
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 vis - DIN-912 Classe 8.8 Noire || 2 
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]] || M3 x16 vis - DIN-912 Classe 8.8 Noire || 1 
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] ||M3 écrou  - DIN 934 Classe 8 Noir || 1 
+|-
+|}
+
+== Axe X == 
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" | Quantité
+
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Barre lisse chromée 8mm x 370mm || 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 vis - DIN-912 Classe 8.8 Noire|| 4 
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || M3x16 vis - DIN-912 Classe 8.8 Noire || 2 
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || M3x20 vis - DIN-912 Classe 8.8 Noire || 2 
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || M3x25 vis - DIN-912 Classe 8.8 Noire || 1 
+|-align="center"
+| [[File:Tornillo M6x40.png|100px|]] || M6x40 vis - DIN-912 Classe 8.8 Noire|| 1 
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || M3 écrou - DIN 934 Classe 8 Noir || 7 
+|-align="center"
+| [[File:Tuerca M5.png|100px|]] || M5 écrou - DIN 934 Classe 8 Noir || 2 
+|-align="center"
+| [[File:Tuerca M6.png|100px|]] || M6 écrou - DIN 934 Classe 8 Noir || 3 
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]] || Chariot A axe X Axis [[PowerCode]] modifié|| 1 
+|-align="center"
+| [[File:Eje x Carro B.png|100px|]] || Chariot B axe X Axis [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Polea rodamiento.png|100px|]] || Poulie X Axe roulement B623ZZ [[PowerCode]]|| 2 
+|-align="center"
+| [[File:Eje X derecha.png|100px|]] || Axe X droit [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Tensor_rodamiento_B623ZZ.png|100px|]] || Tendeur Axe X roulement B623ZZ [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Axe X Gauche [[PowerCode]] modifié || 1 
+|-align="center"
+| [[File:Eje X acople cadenenta izquierda.png|100px|]] || Fixation chaine porte câble Axe X [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Eje X final de carrera.png|100px|]] || Fixation fin de course Axe X (Hephestos)|| 1 
+|-align="center"
+| [[File:Rodamiento_axial_de_bolas_B623ZZ.png|100px|]] || Roulement axial B623ZZ || 1 
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Poulie GT2 (20 dents) || 1 
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Palier linéaire LM8UU || 1 
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Collier de serrage noir 100x2.5mm|| 1 
+|-
+|} 
+
+== Axe Y == 
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" | Quantité
+
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Barre lisse chromée 8mm x 340mm || 2 
+|-align="center"
+| [[File:Varillas roscada.png|100px|]] || Tige filetée noire M10x370mm || 2 
+|-align="center"
+| [[File:Varillas roscada.png|100px|]] || Tige filetée noire M8 x 205mm || 4 
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3 x10 vis - DIN-912 Classe 8.8 Noire|| 7 
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || M3 x16 vis - DIN-912 Classe 8.8 Noire|| 1 
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || M3 x20 vis - DIN-912 Classe 8.8 Noire|| 1 
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || M3 x25 vis - DIN-912 Classe 8.8 Noire|| 6 
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || M3 écrou - DIN 934 Classe 8 Noir|| 7 
+|-align="center"
+| [[File:Tuerca M8.png|100px|]] || M8 écrou - DIN 934 Classe 8 Noir|| 22 
+|-align="center"
+| [[File:Tuerca M10.png|100px|]] || M10 écrou - DIN 934 Classe 8 Noir|| 8 
+|-align="center"
+| [[File:Arandela M8.png|100px|]] || M8 rondelle - DIN-125 Classe 6 Noire|| 22 
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || M10 rondelle - DIN-125 Classe 6 Noire|| 8 
+|-align="center"
+| [[File:Tuerca serrado.png|100px|]] || M10 serrated Nut - DIN 6923 Class 8 Black|| 4 
+|-align="center"
+| [[File:Arandela Ala Ancha.png|100px|]] || M10 Washer - DIN-125 Class 6 Black || 4 
+|-align="center"
+| [[File:Polea rodamiento.png|100px|]] || Poulie axe Y roulement B623ZZ|| 2 
+|-align="center"
+| [[File:Eje Y sujeta correa.png|100px|]] || Support de courroie Axe Y. Prusa|| 1 
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|100px|]] || Tendeur Axe Y roulement B623ZZ http://www.thingiverse.com/thing:68185|| 1 
+|-align="center"
+| [[File:Eje Y motor.png|100px|]] || Support moteur Axe Y [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Eje Y esquina.png|100px|]] || Coin Axe Y [[PowerCode]]|| 1 
+|-align="center"
+| [[File:Eje Y final carrera base.png|100px|]] || Butée fin de course Axe Y (Hephestos)|| 1 
+|-align="center"
+| [[File:Eje Y final de carrera marco.png|100px|]] || Support fin de course axe Y (Hephestos)|| 1 
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Poulie GT2 (20 dents) || 1 
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Palier linéaire LM8UU|| 3 
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Collier de serrage noir 100x2.5mm || 11 
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]] || Courroie GT2  6mmx1m|| 1 
+|-align="center"
+| [[File:Base y marco i3.png|100px|]] || Base Aluminium || 1 
+|-align="center"
+| [[File:Base de metacrilato.png|100px|]] || Base Acryliquee 220x220x8mm holes 3.5mm || 1 
+|-align="center"
+| [[File:Rodamiento axial de bolas B623ZZ.png|100px|]] ||  Roulement B623ZZ  || 1 
+|-align="center"
+| [[File:Muele base.png|100px|]] || Ressort (long: 30,5mm ; Diamètre extérieur: 4,5mm; Diamètre fil: 0.45mm) || 4 
+|-align="center"
+| [[File:C05I070083.png|100px|]] || Plateau de verre 220x220x3mm || 1 
+|-align="center"
+| [[File:Binder Clip Negro (35x10mm).png|100px|]] || Clip noir (35x10mm) || 4 
+|-align="center"
+| [[File:Brida Negra.png|100px|]] || Collier de serrage noir 100x2.5mm || 11 
+|-
+|}
+
+== Axe Z == 
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" | Quantité
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Barre lisse chromée 8mm x 320mm || 2 
+|-align="center"
+| [[File:Varillas roscada.png|100px|]] || Tige filetée noire M5x300mm || 2 
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 vis - DIN-912 Classe 8.8 Noire|| 16 
+|-align="center"
+| [[File:Tornillo M3x18.PNG|100px|]] || M3 x18 vis - DIN-912 Classe 8.8 Noire|| 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || M3 écrou - DIN 934 Classe 8 Noir|| 2 
+|-align="center"
+| [[File:Eje Z soporte superior.png|100px|]] || Support supérieur Axe Z [[PowerCode]] || 1 
+|-align="center"
+| [[File:Eje Z soporte inferior derecha.png|100px|]] || Support inférieur droit Axe Z [[PowerCode]] || 1 
+|-align="center"
+| [[File:Eje Z final de carrera.png|100px|]] || Butée fin de course Axe Z (Hephestos) || 1 
+|-align="center"
+| [[File:Eje Z soporte inferior izquierda.png|100px|]] || Support inférieur gauche Axe Z [[PowerCode]] modifié|| 1 
+|-align="center"
+| [[File:Acoplamiento flexible de aluminio de 5 a 5 mm.png|100px|]] || Accouplement flexible auminium de 5 à 5 mm || 2 
+|-align="center"
+| [[File:Base y marco i3.png|100px|]] || Chassis Aluminium noir|| 1 
+|-
+|}
+
+= Guide d'assemblage =
+
+== Outils nécessaires qui ne figurent pas dans la nomenclature == 
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" class="unsortable" | Image
+
+|-
+| [[File:Soldador y estaño.png|100px|]] || Fer à souder et étain
+|-
+| [[File:Mordaza.png|100px|]] || Etau
+|-
+| [[File:Lima metal.png|100px|]] || Lime à métau
+|-
+| [[File:Tijeras.png|100px|]] || Ciseaux
+|-
+|} 
+
+== Préparation avant l'assemblage == 
+
+=== Préparation des poulies === 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce 
+! scope="col" | Nom 
+
+! scope="col" class="unsortable" | Quantité 
+
+|-align='center'
+| [[File:Rodamiento_axial_de_bolas_B623ZZ.png|100px|]]||Palier linéaire LM8UU|| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1
+|-align='center'
+| [[File:Polea rodamiento.png|100px|]] || Roulement B623ZZ de poulie Axes X et Y Axis|| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2
+|-
+|}
+
+::'''Assemblage:''' 
+::<gallery>
+File:Preprarar poleas A.png|étape A
+File:Preprarar poleas B.png|étape B
+File:Preprarar poleas C.png|étape C
+File:Preprarar poleas D.png|étape D
+</gallery>
+
+=== Préparation des moteurs === 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-
+| [[File:Motor Nema 17.png|100px|]]||Moteur Nema 17 || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4
+|-
+| [[File:Lima metal.png|100px|]] || Lime à métaux || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1
+|-
+| [[File:Mordaza.png|100px|]] || Etau || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1
+|-
+|}
+
+::'''Assemblage:''' 
+:: <gallery> 
+File:Motores A.png|Étape A
+File:Motores B.png|Étape B
+File:Motores C.png|Étape C
+</gallery>
+
+=== Ecrou noyé === 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+
+|-
+| [[File:Soldador.png|100px|]]||Fer à souder
+|-
+| [[File:Tensor rodamiento B623ZZ.png|100px|]] || Pièce
+|-
+| - || Ecrou
+|-
+|} 
+
+::'''Assemblage:''' 
+
+:: <gallery> 
+File:Embutir tuercas A.png|Étape A
+File:Embutir tuercas B.png|Étape B
+File:Embutir tuercas C.png|Étape C
+File:Embutir tuercas D.png|Étape D
+File:Embutir tuercas E.png|Étape E
+File:Embutir tuercas F.png|Étape F
+</gallery>
+
+::'''Pièces à incorporer avec écrou:''' 
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Image
+! scope="col" class="unsortable" | Détail
+! scope="col" | Nom
+! scope="col" class="unsortable" | Ecrou
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje X derecha.png|100px|]]||[[File:Code Xend Idler A M6 TUERCA M5.png|100px|]] || Axe X droit || M5 écrou - DIN 934 Classe 8 noir||1
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]]||[[File:Code Xend Motor Tornillo modificadoV2 TUERCA M3.png|100px|]] || Axe X gauche || M3 écrou - DIN 934 Classe 8 noir||1
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]]||[[File:Code Xend Motor Tornillo modificadoV2 TUERCA M5.png|100px|]] || Axe X gauche ||  M5 écrou - DIN 934 Classe 8 noir||1
+|-align="center"
+| [[File:Tensor rodamiento B623ZZ.png|100px|]]||[[File:Code Xend Idler B 623 M6 TUERCA M3.png|100px|]] || Tendeur Axe X roulement B623ZZ|| M3 écrou - DIN 934 Classe 8 noir||1
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|100px|]]||[[File:Y-idler-tensioner3-3mm TUERCA M3.png|100px|]] || Tendeur Axe Y roulement B623ZZ|| M3 écrou - DIN 934 Classe 8 noir||1
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]]||[[File:CarroX con cadeneta girado TUERCA M3.png|100px|]] || Axe X chariot A||M3 écrou - DIN 934 Classe 8 noir||2
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|100px|]]||[[File:Soporte ventilador Tuerca M3.PNG|100px|]] || Support de ventilateur|| M3 écrou - DIN 934 Classe 8 noir||2
+|-align="center"
+| [[File:soporte ventilador RAMPS.PNG|100px|]]||[[File:Soporte ventilador girado 2 TUERCA M3.png|100px|]] || Support de ventilateur|| M3 écrou - DIN 934 Classe 8 noir||2
+|-align="center"
+| [[File:Y EndStop base.png|100px|]]||[[File:Y EndStop base TUERCA M3.png|100px|]] || Butée de fin de course axe Y|| M3 Nut - DIN 934 Class 8 Black||1
+|-align="center"
+| [[File:Seguridad hot End.png|100px|]]||[[File:Seguridad Hot End embutir.PNG|100px|]] || Protéction de buse|| M3 écrou - DIN 934 Classe 8 noir||1
+|-
+|}
+
+=== Préparation des câbles moteur === 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Image
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantity
+
+|- align="center"
+| [[File:Motor Nema 17.png|100px|]]|| Moteur Nema 17|| 4
+|- align="center"
+| [[File:Cable motor Nema 17.png|100px|]] || Filerie Moteur Nema 17 || 4
+|- align="center"
+| [[File:Soldador y estaño.png|100px|]] || Fer à souder et étain || 1
+|- align="center"
+| [[File:Tubo termoretráctil.png|100px|]] || Gaine thermorétractable 2.5 x 500 mm || 1
+|-
+|}
+ 
+
+:: Longueur de câble (de la base du moteur à la fin du connecteur) 
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Moteur
+! scope="col" class="unsortable" | Longueur totale (cm)
+! scope="col" class="unsortable" | longueur du moteur (cm)
+! scope="col" class="unsortable" | longueur d'extension(cm)
+
+|- align="center"
+| X || 85 || 30 || 55
+|- align="center"
+| Y || 50 || 20 || 30
+|- align="center"
+| Z Right || 45 || 15 || 30
+|- align="center"
+| Z Left || 65 || 30 || 35
+|-
+|}
+
+::'' 'Note: Couper quatre morceaux de  gaine thermorétractable pour le fil du moteur de 2 cm de long''' 
+::'' 'Note: Préparer les moteurs X et Y avant le montage des moteurs, et ceux de l'axe Z après le montage.''' 
+
+::'''Assemblage:''' 
+::<gallery>
+File:Cable motores A.png|Étape A
+File:Cable motores B.png|Étape B
+File:Cable motores C.png|Étape C
+File:Cable motores E.png|Étape D
+</gallery>
+::<gallery>
+File:Cable motores F.png|Étape E
+File:Cable motores G.png|Étape F
+File:Cable motores H.png|Étape G
+File:Cable motores I.png|Étape H
+</gallery>
+::<gallery>
+File:Cable motores J.png|Étape I
+File:Cable motores K.png|Étape J
+</gallery>
+
+::'' 'Note: Avant de souder les câbles de moteurs d'axe de Z, passer le fil dénudé dans le trou du moteur.''' 
+
+::'''Assemblage:''' 
+::<gallery>
+File:Cable motores Z1.png|Étape A
+File:Cable motores Z2.png|Étape B
+</gallery>
+
+=== Préparation du câble d'alimentation === 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Photo
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|- align="center"
+| [[File:Tijeras.png|100px|]]|| Ciseaux || 1
+|- align="center"
+| [[File:C05I070078.png|100px|]] || Adaptateur/connecteur Jack-Ramps|| 1
+|- align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|100px|]] || Alimentation 220 AC 12 DC 100W || 1
+|- align="center"
+| [[File:150mm de cable flexible de dos hilos bicolor sección 1mm^2.png|100px|]] || 150 mm de fil souple bi coleur de section 1 mm² || 1
+|-
+|}
+
+
+::'''Assemblage:''' 
+::<gallery>
+File:Preparación del cable de la fuente A.png|Étape A
+File:Preparación del cable de la fuente B.png|Étape B
+File:Preparación del cable de la fuente C.png|Étape C
+File:Preparación del cable de la fuente E.png|Étape D
+</gallery>
+::<gallery>
+File:Preparación del cable de la fuente F.png|Étape E
+File:Preparación del cable de la fuente F.png|Étape F
+File:Preparación del cable de la fuente G.png|Étape G
+</gallery> 
+
+== Assemblage des Axes == 
+
+=== Axe X === 
+
+==== Assemblage des roulements ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Palier linéaire LM8UU|| 4
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Axe X gauche || 1
+|-align="center"
+| [[File:Eje X derecha.png|100px|]] || Axe X droit||  1
+|-
+|}
+
+::'''Assemblage:'''
+::<gallery>
+File:Eje X-Paso 1 A.png|Étape A
+File:Eje X-Paso 1 B.png|Étape B
+File:Eje X-Paso 1 C.png|Étape C
+</gallery>
+
+==== Préparer le tendeur de l'axe X ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{|style="width:800px; height:200px" class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Tensor rodamiento B623ZZ.png|100px|]] || Tendeur axe X roulement B623ZZ||1
+|-align="center"
+| [[File:Preprarar poleas D.png|100px|]] || Poulie || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]] || M3x20 vis - DIN-912 Classe 8.8 Noire|| 1
+|-align="center"
+| [[File:Tornillo M6x40.png|100px|]] || M6x40 vis - DIN-912 Classe 8.8 Noire|| 1
+|-align="center"
+|}
+
+::'''Assemblage:''' 
+::<gallery>
+File:Eje X-Paso 2 A.png|Étape A
+File:Eje X-Paso 2 B.png|Étape B
+File:Eje X-Paso 2 C.png|Étape C
+File:Eje X-Paso 2 D.png|Étape D
+</gallery>
+
+==== Monter le tendeur l'axe X ==== 
+
+::'''Matériel nécessaire:''' 
+
+::'''Materials Needed:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje X-Paso 1 C.png|100px|]] || Assemblage étape 1 ||1
+|-align="center"
+| [[File:Eje X-Paso 2 D.png|100px|]] || Assemblage étape 2|| 1
+|-align="center"
+| [[File:Tuerca M6.png|100px|]] || M6 écrou - DIN 934 Classe 8 Noir|| 3
+|-
+|} 
+
+:: Le tendeur permet de monter et démonter facilement la courroie.
+
+:: ''' Note: Il est nécessaire de poncer ou limer les pièces. Le tendeur doit glisser parfaitement dans la pièce qui le reçoit.'' '
+
+::'''Assemblage:''' 
+::<gallery>
+File:Eje X-Paso 3 A.png|Étape A
+File:Eje X-Paso 3 B.png|Étape B
+File:Eje X-Paso 3 C.png|Étape C
+</gallery>
+
+::'' 'Remarque: Les deux écrous à la fin doivent être serrés ensemble. Utiliser une clé plate sur l'écrou adjacent. De cette façon vous pouvez vous assurer que les écrous sont solidement serrés sur la vis. Ensuite utiliser la clé comme indiqué sur l'image, tourner le tendeur sur le côté pour atteindre la tension de courroie requise.''' 
+
+::<gallery>
+File:Eje X-Paso 3 D.PNG|Étape D
+File:Eje X-Paso 3 E.png|Étape E
+File:Eje X-Paso 3 F.png|Étape F
+</gallery>
+
+::'''Utilisez la clé plate lors du montage et du serrage des écrous sur la vis.'''
+
+==== Assemblage des barres lisses ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]] || Barre lisse chromée Ø 8mm x 370mm ||2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Palier linéraire LM8UU|| 3
+|-
+|}
+
+
+::'''Assemblage:''' 
+:: <gallery> 
+File:Eje X-Paso 4 A.png|Étape A
+File:Eje X-Paso 4 B.png|Étape B
+</gallery>
+
+==== Préparer le fin de course de l'axe X ==== 
+
+::'''Materials Needed:'''
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje X final de carrera.png|100px|]] || Finde crouse axe X||1
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Fin de course|| 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || M3 écrou - DIN 934 Classe 8 noire|| 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 vis - DIN-912 Classe 8.8 Noire|| 2
+|-
+|}
+
+
+::'''Assemblage:''' 
+::<gallery>
+File:Eje X-Paso 5 A.png|Étape A
+File:Eje X-Paso 5 B.png|Étape B
+</gallery>
+
+==== Montage du fin de course de l'axe X sur la barre lisse ==== 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|100px|]] || Assemblage étape 4 ||1
+|-align="center"
+| [[File:Eje X-Paso 5 B.png|100px|]] || Assemblage étape 5|| 1
+|-
+|}
+
+::'''Assemblage:''' 
+::<gallery>
+File:Eje X-Paso 6 A.png|Étape A
+File:Eje X-Paso 6 B.png|Étape B
+</gallery>
+
+==== Assembler la barre lisse dans les pièces latérales ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje X Izquierda.png|100px|]] || Assemblage étape 1 || 1
+|-align="center"
+| [[File:Eje X-Paso 3 D.PNG|100px|]] || Assemblage étape 3|| 1
+|-align="center"
+| [[File:Eje X-Paso 4 B.png|100px|]] || Assemblage étape 6|| 2
+|-
+|}
+
+::'''Assemblage:''' 
+
+:: La longueur de la tige entre les pièces latérales (une fois assemblées) devrait être d'environ 31 cm. 
+
+::<gallery>
+File:Eje X-Paso 7 B.png|Étape A
+File:Eje X-Paso 7 C.png|Étape B
+</gallery>
+
+==== Monter le moteur de l'axe X ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Moteur Nema 17 ||1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 vis - DIN-912 Classe 8.8 Noire|| 2
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]] || M3x16 vis - DIN-912 Classe 8.8 Noire|| 2
+|-align="center"
+| [[File:Eje X-Paso 7 C.png|100px|]] || Assemblage étape 7|| 1
+|-align="center"
+| [[File:Eje X acople cadenenta izquierda.png|100px|]] || Fixation chaine porte câble Axe X|| 1
+|-
+
+
+|} 
+
+::'''Assemblage:''' 
+
+::'' 'Note: Orienter le câble moteur vers le haut.''' 
+
+::<gallery>
+File:Eje X-Paso 8 A.png|Étape A
+File:Eje X-Paso 8 B.png|Étape B
+File:Eje X-Paso 8 C.png|Étape C
+</gallery>
+ 
+
+==== Monter la vis de réglage pour le fin de course de l'axe X ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje X-Paso 8 C.png|100px|]] || Assemblage étape 8 || 8
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]] || M3x25 vis - DIN-912 Classe 8.8 Noire|| 1
+|-
+
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje X-Paso 9 A.png|Étape A
+File:Eje X-Paso 9 B.png|Étape B
+</gallery>
+
+==== Monter la poulie sur le moteur de l'axe X ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] || Moteur Nema 17 || 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]] || Poulie GT2 (20 dents)|| 1
+|- 
+
+
+|} 
+
+::'''Assemblage:''' 
+
+::'' 'Note: Utiliser la clé Allen de 2 mm pour serrer la poulie de l'axe du moteur sur la zone biseautée.''' 
+
+::<gallery>
+File:Eje X-Paso 10 A.png|Étape A
+File:Eje X-Paso 10 B.png|Étape B
+File:Eje X-Paso 10 C.png|Étape C
+</gallery>
+
+=== Axe Z === 
+
+==== Assembler le support moteur le châssis ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1"
+ 
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Z soporte inferior derecha.png|100px|]] || Support inférieur droit Axe Z|| 1
+|-align="center"
+| [[File:Eje Z soporte inferior izquierda.png|100px|]] || Support inférieur gauche Axe Z|| 1
+|-align="center"
+| [[File:Marco negro.png|100px|]] || Châssis Aluminium Noir|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 vis - DIN-912 Classe 8.8 Noire|| 6
+|-
+
+
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Z-Paso 1 A.png|Étape A
+File:Eje Z-Paso 1 B.png|Étape B
+</gallery> 
+
+==== Monter les moteurs Z ==== 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]] ||Moteur Nema 17 || 2
+|-align="center"
+| [[File:Eje Z-Paso 1 B.png|100px|]] || Assemblage étape 1 || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 vis - DIN-912 Classe 8.8 Noire|| 6
+|-
+
+
+|} 
+
+::'''Assemblage:''' 
+
+'' 'Note: Orienter le câble du moteur vers le châssis''' 
+
+::<gallery>
+File:Eje Z-Paso 2 A.png|Étape A
+File:Eje Z-Paso 2 B.png|Étape B
+</gallery>
+
+==== Monter la butée supérieur des barres lisses ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Marco negro.png|100px|]] ||Châssis Aluminium Noir|| 1
+|-align="center"
+| [[File:Eje Z soporte superior.png|100px|]] || Support supérieur Z Axe|| 2
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] || M3x10 vis - DIN-912 Classe 8.8 Noire|| 2
+|-align="center"
+| [[File:Tornillo M3x18.PNG|100px|]] || M3x18 vis - DIN-912 Classe 8.8 Noire|| 2
+|-
+
+
+|} 
+
+::'''Assemblage:''' 
+
+'' 'Note: Il est nécessaire de poncer les pièces.''' 
+
+::<gallery>
+File:Eje Z-Paso 3 B.png|Étape A
+File:Eje Z-Paso 3 C.png|Étape B
+</gallery> 
+
+==== Préparer le fin de course de l'axe Z ==== 
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Fin de course || 1
+|-align="center"
+| [[File:Eje Z final de carrera.png|100px|]] || Fin de course axe Z || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]] ||M3x10 vis - DIN-912 Classe 8.8 Noire|| 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]] || M3 écrou - DIN 934 Classe 8 Noir|| 2
+|-
+
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Z-Paso 4 A.png|Étape A
+File:Eje Z-Paso 4 B.png|Étape B
+File:Eje Z-Paso 4 C.png|Étape C
+</gallery>
+
+==== Assembler l'axe X avec l'axe Z: Insérer les tiges filetées ==== 
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje X hephestos.png|100px|]] || Axe X || 1
+|-align="center"
+| [[File:Varilla roscada M5x300mm.png|100px|]] || Fin de course Axe Z|| 1
+|-
+
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Z-Paso 5 A.png|Étape A
+File:Eje Z paso 5.PNG|Étape B
+</gallery>
+
+==== Assemblage de l'axe X et l'axe Z: Présenter les barres lisses ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Z-Paso 3 C.png|100px|]] [[File:Eje Z-Paso 2 B.png|100px|]]|| Assemblage étape 2 et 3 || 1
+|-align="center"
+| [[File:Varilla lisa cromada 8mm x 320mm.png|100px|]] || Barre lisse chromée 8mm x 320mm || 2
+|-
+
+
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Z-Paso 6 A.png|Étape A
+File:Eje Z-Paso 6 B.png|Étape B
+</gallery> 
+
+==== Assemblage de l'axe X et l'axe Z: Union avec l'axe X: ==== 
+
+::'''Matériel nécessaire:''' 
+
+:::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Z-Paso 6 B.png|100px|]]|| Assemblage étape 6|| 1
+|-align="center"
+| [[File:Eje Z paso 5.PNG|100px|]] || Assemblage étape 5 || 1
+|-
+
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:IMG 3149.png|Étape A
+File:IMG 3152.png|Étape B
+File:Eje Z-Paso 8 A.png|Étape C
+</gallery>
+
+==== Assemblage de l'axe X et de l'axe Z: accouplement flexible ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Z-Paso 8 A.png|100px|]]|| Assemblage étape 7|| 1
+|-align="center"
+| [[File:Acoplamiento flexible de aluminio de 5 a 5 mm.png|100px|]] || Accouplement flexible aluminium 5 à 5 mm || 2
+|- 
+
+
+|} 
+
+::'''Assemblage:''' 
+
+:: <gallery> 
+::<gallery>
+File:Eje Z-Paso 7 A.png|Étape A
+File:Eje Z-Paso 7 B.png|Étape B
+File:Eje Z-Paso 8 B.png|Étape C
+File:Eje Z-Paso 8 C.png|Étape D
+</gallery>
+
+==== Union de l'axe X et del'axe Z: Fin de course Axe Z ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Z-Paso 8 A.png|100px|]]|| Assemblage étape 8|| 1
+|-align="center"
+| [[File:Eje Z-Paso 4 C.png|100px|]] || Assemblage étape 4 || 1
+|-
+
+
+|} 
+
+::'''Assemblage:''' 
+
+::'' 'Note: Coller avec de la colle pour plastique, l'assemblage de l'étape 4 sur le support moteur.''' 
+
+::<gallery>
+File:Eje Z-Paso 9 A.png|Étape A
+File:Eje Z-Paso 9 B.png|Étape B
+</gallery> 
+
+=== Axe Y === 
+
+==== Préparation des tiges filetées M10 ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Varillas roscada.png|100px|]]|| Tige filetée noire M10x370mm|| 2
+|-align="center"
+| [[File:Tuerca M10.png|100px|]] ||M10 écrou - DIN 934 Classe 8 Noir || 4
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || M10 Rondelle - DIN-125 Classe 6 Noire || 4
+|-align="center"
+| [[File:Arandela Ala Ancha.png|100px|]] || M10 Rondelle -(Ø 30 mm)  DIN-9021 Negra || 4
+|-align="center"
+| [[File:Tuerca serrado.png|100px|]] || M10 écrou - DIN 934 Classe 8 Noir|| 4
+|-
+
+|} 
+
+::'''Assemblage:''' 
+
+
+::<gallery>
+File:Eje Y-Paso 1 A.png|Étape A
+File:Eje Y-Paso 1 B.png|Étape B
+</gallery>
+
+==== Préparation des barres lisses ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Varilla lisa cromada 8x370.png|100px|]]|| Barre lisse chromée Ø 8mm x 340mm|| 2
+|-align="center"
+| [[File:Rodamiento lineal de bolas LM8UU.png|100px|]] || Palier linéaire LM8UU || 3
+|-
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 2 A.png|Étape A
+File:Eje Y-Paso 2 B.png|Étape B
+</gallery> 
+
+==== Assemblage des barres lisses avec des tiges filetées ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Y esquina.png|100px|]]|| Coin axe Y|| 4
+|-align="center"
+| [[File:Eje Y-Paso 1 B.png|100px|]] || Assemblage étape 1 || 1
+|-align="center"
+| [[File:Eje Y-Paso 2 B.png|100px|]] || Assemblage étape 2 || 1
+|-
+
+|} 
+
+::'''Assemblage:''' 
+
+
+::<gallery>
+File:Eje Y-Paso 3 A.png|Étape A
+File:Eje Y-Paso 3 B.png|Étape B
+</gallery>
+
+==== Fixer avec les écrous ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Tuerca M10.png|100px|]]|| M10 écrou - DIN 934 Classe 8 Noir|| 4
+|-align="center"
+| [[File:Arandela M10.png|100px|]] || M10 Rondelle - DIN-125 Classe 6 Noire || 4
+|-
+
+|} 
+
+::'''Assemblage:''' 
+
+
+::<gallery>
+File:Eje Y-Paso 4 A.png|Étape A
+File:Eje Y-Paso 4 B.png|Étape B
+File:Eje Y-Paso 4 C.png|Étape C
+</gallery>
+
+==== Fixer avec les coliers de serrages ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Bridas negras 100x2,5mm x4.png|100px|]]|| Collier de serrage 100x2.5mm|| 4
+|-
+
+|} 
+
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 5A.PNG|Étape A
+File:Eje Y-Paso 5 B.png|Étape B
+File:Eje Y-Paso 5 C.png|Étape C
+</gallery>
+
+==== Préparation le tendeur de l'axe Y ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Preprarar poleas D.png|100px|]]|| Poulie || 1
+|-align="center"
+| [[File:Eje Y tensor rodamiento B623ZZ.png|100px|]]|| Tendeur axe Y roulement B623ZZ|| 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| M3 x20 vis - DIN-912 Classe 8.8 Noire|| 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| M3 x25 vis - DIN-912 Classe 8.8 Noire|| 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 écrou - DIN 934 Classe 8 Noir|| 2
+|-
+
+|} 
+
+::'''Assemblage:''' 
+
+'' 'Note: La vis de 25 mm est utilisée comme axe de la poulie et de la vis de 20 mm pour le tendeur.''' 
+
+::<gallery>
+File:Eje Y-Paso 6A.PNG|Étape A
+File:Eje Y-Paso 6 B.png|Étape B
+</gallery>
+
+==== Préparation du moteur de l'axe Y ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Motor Nema 17.png|100px|]]|| Moteur Nema 17|| 1
+|-align="center"
+| [[File:Eje Y motor.png|100px|]]|| Moteur axe Y|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3 x10 vis - DIN-912 Classe 8.8 Noire|| 3
+|- 
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 7 A.png|Étape A
+File:Eje Y-Paso 7 B.png|Étape B
+</gallery>
+
+==== Préparation des tiges filetées M8 - Partie 1 ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Varillas roscada.png|100px|]]|| Tige filetée noire M8 x 205mm|| 4
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| M8 Rondelle - DIN-125 Classe 6 Noire|| 6
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]||M8 écrou - DIN 934 Classe 8 Noir|| 6
+|-align="center"
+| [[File:Eje Y-Paso 6 B.png|100px|]]|| Assemblage étape 6|| 1
+|-align="center"
+| [[File:Eje Y-Paso 7 B.png|100px|]]|| Assemblage étape 7|| 1
+|-
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 8 A.png|Étape A
+File:Eje Y-Paso 8 B.png|Étape B
+</gallery>
+
+==== Préparation de la tige filetée M8 - Partie 2 ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| M8 Rondelle - DIN-125 Classe 6 Noire|| 8
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| M8 écrou - DIN 934 Classe 8 Noir|| 8
+|-align="center"
+| [[File:Eje Y-Paso 8 B.png|100px|]]|| Assemblage étape 8|| 1
+|-
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 9 A.png|Étape A
+File:Eje Y-Paso 9 B.png|Étape B
+</gallery>
+
+==== Montage des barres ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Y-Paso 4 B.png|100px|]]|| Assemblage étape 5|| 1
+|-align="center"
+| [[File:Eje Y-Paso 9 A.png|100px|]]|| Assemblage étape 9|| 1
+|-
+
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 10 A.png|Étape A
+File:Eje Y-Paso 10 B.png|Étape B
+</gallery> 
+
+==== Consolider la structure avec les écrous ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Tuerca M8.png|100px|]]|| M8 écrou - DIN 934 Classe 8 Noir|| 8
+|-align="center"
+| [[File:Arandela M8.png|100px|]]|| M8 Rondelle - DIN-125 Classe 6 Noire|| 8
+|-align="center"
+| [[File:Eje Y-Paso 10 B.png|100px|]]|| Assemblage étape 10|| 1
+|- 
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 11 A.png|Étape A
+File:Eje Y-Paso 11 B.png|Étape B
+File:Eje Y-Paso 11 C.png|Étape B
+</gallery> 
+
+==== Préparation de la base en aluminium ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Base de aluminio.png|100px|]]|| base Aluminum|| 1
+|-align="center"
+| [[File:Eje Y sujeta correa.png|100px|]]|| Support de courroie axe Y|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3 x10 vis - DIN-912 Classe 8.8 Noire|| 2
+|-
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 12 A.PNG|Étape A
+File:Eje Y-Paso 12 B.PNG|Étape B
+</gallery>
+
+==== Consolider la basealuminium les colliers de serrage ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Y-Paso 11 B.png|100px|]]|| Assemblage étape 11|| 1
+|-align="center"
+| [[File:Eje Y-Paso 12 B.PNG|100px|]]|| Assemblage étape 12|| 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Collier de serrage 100x2.5mm|| 3
+|-
+
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 13 A.png|Étape A
+File:Eje Y-Paso 13 B.png|Étape B
+File:Eje Y-Paso 13C.PNG|Étape C
+File:Eje Y-Paso 13 D.PNG|Étape D
+</gallery>
+::<gallery>
+File:Eje Y-Paso 13 E.png|Étape E
+File:Eje Y-Paso 13 F.png|Étape F
+File:Eje Y-Paso 13 G.png|Étape G
+File:Eje Y-Paso 13 H.png|Étape H
+</gallery>
+
+==== Préparer le fin de course de la base ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Y final carrera base.png|100px|]]|| Fin de course axe Y|| 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| M3 x25 vis - DIN-912 Classe 8.8 Noire|| 1
+|-
+|}
+
+::'''Assemblage:''' 
+
+:: <gallery> 
+File:Eje Y-Paso 14 A.png | Étape A 
+File:Eje Y-Paso 14 B.png | Étape B 
+File:Eje Y-Paso 15 A.png|Étape A
+File:Eje Y-Paso 15 B.png|Étape B
+File:Eje Y-Paso 15 C.png|Étape C
+File:Paso 15 Eje Y C.PNG|Étape D
+</gallery>
+
+==== Placez la courroie de l'Axe Y ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]]|| Courroie GT2 6mm x 1m|| 1
+|-align="center"
+| [[File:Polea de 20 dientes para correa GT2.png|100px|]]|| Poulie GT2 (20 dents)|| 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Collier de serrage 100 x 2.5 mm|| 4
+|-
+|}
+
+::'''Assemblage:''' 
+
+::'' 'Note: Tourner l'ensemble''' 
+::'' 'Note: Serrer la poulie avec une clé Allen de 2mm''' 
+
+::<gallery>
+File:Eje Y-Paso 16 A.png|Étape A
+File:Eje Y-Paso 16 B.png|Étape B
+File:Eje Y-Paso 16 C.png|Étape C
+File:Eje Y-Paso 16 D.png|Étape D
+</gallery>
+::'' 'Note: Vissez la vis pour libérer le tendeur''' 
+::<gallery>
+File:Eje Y-Paso 16E.PNG|Étape E
+File:Eje Y-Paso 16 F.png|Étape F
+File:Eje Y-Paso 16 G.png|Étape G
+File:Eje Y-Paso 16 H.png|Étape H
+</gallery>
+::<gallery>
+File:Eje Y-Paso 16 I.png|Étape I
+File:Eje Y-Paso 16 J.png|Étape J
+File:Eje Y-Paso 16 K.png|Étape K
+File:Eje Y-Paso 16 L.png|Étape L
+</gallery> 
+::'' 'Note: Aligner la courroie''' 
+::<gallery>
+File:Eje Y-Paso 16 M.png|Étape M
+File:Eje Y-Paso 16 N.png|Étape N
+File:Eje Y-Paso 16 NN.png|Étape Ñ
+File:Eje Y-Paso 16 O.png|Étape O
+</gallery>
+::'' 'Note: Serrer le tendeur de courroie et serret le boulon'''
+
+==== Serrer tous les écrous ==== 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]]|| Clé plate imprimée 10 (M6) - 13 (M8) - 17 (M10) || 1
+|-
+|} 
+
+::'''Assemblage:''' 
+
+::'' 'Note: Il est nécessaire de déposer les bavures.''' 
+
+::<gallery>
+File:Eje Y-Paso 17 A.png|Étape A
+</gallery>
+
+==== Placer la base acrylique ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Base de metacrilato.png|100px|]]|| base Acrylic 220x220x8mm trous 3.5mm || 1
+|-align="center"
+| [[File:Tornillo M3x25.png|100px|]]|| M3 x25 vis - DIN-912 Classe 8.8 Noire || 4
+|-align="center"
+| [[File:Muele base.png|100px|]]|| Ressort (long: 30,5mm ; diameter externe: 4,5mm; Epaisseur de fil: 0.45mm) || 4
+|-
+|} 
+
+::'''Assemblage:''' 
+
+::'' 'Note: Il est nécessaire de limer les bavures.''' 
+
+::<gallery>
+File:Eje Y-Paso 18 A.png|Étape A
+File:Eje Y-Paso 18 C.png|Étape B
+</gallery> 
+
+==== Préparer le fin de course de l'axe Y sur le cadre ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Y final de carrera marco.png|100px|]]|| Fin de course Axe Y|| 1
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]]|| Fin de course || 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3x10 vis - DIN-912 Classe 8.8 Noire || 2
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 écrou - DIN 934 Classe 8 Noir || 2
+|-
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 19 A.png|Étape A
+File:Eje Y-Paso 19 B.png|Étape B
+</gallery> 
+
+==== Fixez le fin de course de l'axe Y sur le cadre ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Y-Paso 19 B.png|100px|]]|| Assemblage étape 19 || 1
+|-align="center"
+| [[File:Marco negro.png|100px|]]|| Châssis Aluminium Noir || 1
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]]|| M3x16 vis - DIN-912 Classe 8.8 Noire || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 écrou - DIN 934 Classe 8 Noir || 1
+|-
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 20 A.png|Étape A
+File:Eje Y-Paso 20 B.png|Étape B
+File:Eje Y-Paso 20 C.png|Étape C
+File:Eje Y-Paso 20 D.png|Étape D
+File:IMG 3129.png|Étape E
+</gallery> 
+
+==== Assembler l'axe Y avec les axes X et Z: Engager les axes ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Y-Paso 18 C.png|100px|]]|| Axe Y|| 1
+|-align="center"
+| [[File:EjeXZ.png|100px|]]|| Axes X et Z|| 1
+|-
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 21 A.png|Étape A
+File:Eje Y-Paso 21 B.png|Étape B
+File:Eje Y-Paso 21 C.PNG|Étape C
+</gallery>
+
+==== Assembler l'axe Y avec les axes X et Z: Monter et serrer les écrous ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|100px|]]|| Assemblage étape21 || 1
+|-align="center"
+| [[File:Llave fija impresa.png|100px|]]|| Clé plate imprimée 10 (M6) - 13 (M8) - 17 (M10)  || 1
+|-
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Eje Y-Paso 22A.PNG|Étape A
+</gallery>
+
+=== Extrudeur === 
+
+==== Préparer le chariot ==== 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Eje x Carro A.PNG|100px|]]|| Chariot A axe X|| 1
+|-align="center"
+| [[File:Eje x Carro B.png|100px|]]|| Chariot B axe X|| 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| M3x20 vis - DIN-912 Classe 8.8 Noire || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 écrou - DIN 934 Classe 8 Noir  || 1
+|-
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Extrusor-Paso 1 A.png|Étape A
+File:Extrusor-Paso 1 B.png|Étape B
+</gallery> 
+
+==== Placez le chariot sur l'axe X ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Extrusor-Paso 1 B.png|100px|]]|| Assemblage étape 1 || 1
+|-align="center"
+| [[File:Eje Y-Paso 21 B.png|100px|]]|| Prusa || 1
+|-
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Extrusor-Paso 2 A.png|Étape A
+File:Paso 2 B extrusor.png|Étape B
+File:Extrusor-Paso 2 B.png|Étape C
+File:Extrusor-Paso 2 C.png|Étape D
+</gallery> 
+
+==== Fixez le chariot avec un collier de serrage ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Extrusor-Paso 2 B.png|100px|]]|| Assemblage étape 2 || 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Collier de serrage 100 x 2.5 mm || 1
+|-
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Extrusor-Paso 3 A.png|Étape A
+File:Extrusor-Paso 3 B.png|Étape B
+File:Extrusor-Paso 3 C.png|Étape C
+File:Extrusor-Paso 3 D.png|Étape D
+</gallery>
+
+::<gallery>
+File:Extrusor-Paso 3 E.png|Étape E
+</gallery> 
+
+==== Placez la courroie sur l'axe x ==== 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Correa GT2 6mmx1m.png|100px|]]|| Courroie GT2 6mm x 1m || 1
+|-align="center"
+| [[File:Extrusor-Paso 3 E.png|100px|]]|| Assemblage étape 3 || 1
+|-align="center"
+| [[File:Brida Negra.png|100px|]]|| Collier de serrage 100 x 2.5 mm || 4
+|-
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Extrusor-Paso 4 A.PNG|Étape A
+File:Extrusor-Paso 4 B.png|Étape B
+File:Extrusor-Paso 4 C.png|Étape C
+</gallery>
+
+::<gallery>
+File:Extrusor-Paso 4 D.png|Étape D
+File:Extrusor-Paso 4 E.png|Étape E
+File:Extrusor-Paso 4 F.PNG|Étape F
+</gallery>
+
+==== Visser le support d'extrudeur ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Soporte Extrusor Witbox.png|100px|]]|| Support d'extrudeur|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3x10 vis - DIN-912 Classe 8.8 Noire || 2
+|-
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Extrusor-Paso 5 A.png|Étape A
+File:Extrusor-Paso 5 B.png|Étape B
+</gallery>
+
+==== Placez l'extrudeur ==== 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Extrusor Witbox.png|100px|]]|| Extrudeur Witbox || 1
+|-align="center"
+| [[File:Tornillo M4x6.png|100px|]]|| M4 x 6mm vis DIN-912 8.8 Classe (tête pour Allen 2.5mm) || 2
+|-
+|} 
+
+::'''Assemblage:''' 
+
+
+::'' 'Note: Cette étape est nécessaire pour enlever la buse de l'extrudeur.''' 
+::'' 'Nota: Fixer l'extrudeur avec les vis.''' 
+
+::<gallery>
+File:Extrusor-Paso 6 A.png|Étape A
+File:Extrusor-Paso 6 B.png|Étape B
+File:Extrusor-Paso 6 C.png|Étape C
+</gallery>
+
+==== Placer la buse de soufflage et la protéction de buse ==== 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| M3 x20 vis - DIN-912 Classe 8.8 Noire || 1
+|-align="center"
+| [[File:Tobera.png|100px|]]|| Buse de soufflage de l'extrudeur Witbox|| 1
+|-align="center"
+| [[File:Seguridad hot End.png|100px|]]|| Protection de la buse|| 1
+
+|-
+|} 
+
+::'''Assemblage:''' 
+
+::'' 'Nota: La protéction de la buse est une option qui n'est pas nécessaire pour le bon fonctionnement de l'imprimante, mais son utilisation est fortement recommandé pour éviter les brûlures.''' 
+
+::<gallery>
+File:Extrusor-Paso 7AA.PNG|Étape A
+File:Extrusor-Paso 7BB.PNG|Étape B
+File:Extrusor-Paso 7CC.png|Étape C
+</gallery>
+
+==== Placez le plaque de verre sur la plateforme ==== 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:C05I070083.png|100px|]]|| plaque de verre 220x220x3mm || 1
+|-align="center"
+| [[File:Binder Clip Negro (35x10mm).png|100px|]]||Pince noire (35x10mm) || 4
+|-
+|}
+
+::'''Assemblage:''' 
+
+
+::<gallery>
+File:Extrusor-Paso 7 A.png|Étape A
+File:Extrusor-Paso 7 B.png|Étape B
+File:Extrusor-Paso 7 C.png|Étape C
+</gallery> 
+
+=== Électronique ===  
+
+==== Monter la carte électronique RAMPS 1.4 ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]]|| Ramps 1.4 || 1
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]|| M3x20 vis - DIN-912 Classe 8.8 Noire || 2
+|-align="center"
+| [[File:Soporte para RAMPS.PNG|100px|]]|| Support de RAMPS imprimé|| 1
+|-
+|} 
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Electrónica-Paso 1 A.png|Étape A
+File:Electrónica-Paso 1 B.png|Étape B
+File:Electrónica-Paso 1 D.png|Étape C
+</gallery>
+
+==== Préparer le panneau de contrôle LCD ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+
+|-align="center"
+| [[File:Panel de Control LCD.PNG|100px|]]|| Panneau de contrôle LCD|| 1
+|-align="center"
+| [[File:Soporte LCD bq.png|100px|]]|| Support de LCD imprimé|| 2
+|-align="center"
+| [[File:Bisagra LCD bq.png|100px|]]|| Charnière LCD imprimé|| 1
+|-align="center"
+| [[File:Tornillo M3x10.png|100px|]]|| M3x10 vis - DIN-912 Classe 8.8 Noire || 4
+|-align="center"
+| [[File:Tornillo M3x20.png|100px|]]||M3x20 vis - DIN-912 Classe 8.8 Noire|| 2
+|-
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Electrónica-Paso 2 A.png|Étape A
+File:Electrónica-Paso 2 B.png|Étape B
+File:Electrónica-Paso 2 C.png|Étape C
+File:Electrónica-Paso 2 D.png|Étape D
+</gallery>
+
+==== Montez le panneau de contôle LCD sur le châssis ==== 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+
+|-align="center"
+| [[File:Electrónica-Paso 2 D.png|100px|]]|| Assemblage étape 2 || 1
+|-align="center"
+| [[File:Tuerca M3.png|100px|]]|| M3 écrou - DIN 934 Classe 8 Noir || 2
+
+|-
+|}
+
+::'''Assemblage:''' 
+
+::<gallery>
+File:Electronica-Paso 3 A.PNG|Étape A
+File:Electrónica-Paso 3 B.png|Étape B
+File:Electrónica-Paso 3 C.png|Étape C
+</gallery>
+
+=== Insérer les fils dans la chaînette porte câble de l'axe X === 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Chaînette porte câble 25 éléments| | 1 
+|-align="center"
+| [[File:Cadeneta.png|100px|]]|| Chaînette porte câble 27 éléments| | 1 
+|-align="center"
+| [[File:Kit de cables Extrusor.PNG|100px|]]|| Kit de câbles Extrudeur (câble moteur (avec conecteur) + câble thermistance avec conector + câble ventilateur et ventilateur + câble cartouhe chauffante) | | 1 
+| - 
+|} 
+
+::'''Assemblage:''' 
+
+::'' 'Note: Introduire les fils un à un''' 
+
+::<gallery>
+File:Electrónica-Paso 4 A.png|Étape A
+File:Electrónica-Paso 4 B.png|Étape B
+File:Electrónica-Paso 4 C.png|Étape C
+File:Electrónica-Paso 5 A.png|Étape D
+</gallery>
+
+==== Monter la chaîne porte câble sur l'axe X ==== 
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+
+|-align="center"
+| [[File:Electrónica-Paso 5 A.png|100px|]]|| Chaîne porte câble Axe X|| 1
+|-
+|}
+
+::'''Assemblage:''' 
+
+::'' 'Note: Relier la chaînette de 25 éléments entre le chariot de l'axe X et l'axe X de gauche''. 
+
+::<gallery>
+File:Electrónica-Paso 5 A.png|Étape A
+File:Electrónica-Paso 5B.PNG|Étape B
+File:Electrónica-Paso 5 C.PNG|Étape C
+</gallery>
+
+::<gallery>
+File:Electronica-Paso 5 D.PNG|Étape D
+File:Electrónica-Paso 5 E.PNG|Étape E
+File:Electrónica-Paso 5 F.png|Étape F
+</gallery>
+
+==== Introduire les fils de l'axe Z dans la chaîne porte câble de l'axe Z. ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Electrónica-Paso 5 F.png|100px|]]|| Assemblage étape 5|| 1
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]]||Fin de course avec connecteur femelle sur fil de 85 cm|| 1
+|-
+|} 
+
+::'''Assemblage:''' 
+
+::'' 'Note:. Introduire dans la chaîne de l'axe Z, les fils moteur de l'axe X et les fils de fin de course''' 
+
+::<gallery>
+File:Electronica-Paso 6 A.PNG|Étape A
+File:Electronica-Paso 6 B.PNG|Étape B
+</gallery>
+
+::'' 'Note: Relier la chaîne porte câble 27 éléments de l'axe X de gauche avec support de fond de l'axe Z de gauche.''' 
+
+::<gallery>
+File:Electronica-Paso 6 C.PNG|Étape C
+File:Electronica-Paso 6 D.PNG|Étape D
+File:Electronica-Paso 6 E.PNG|Étape E
+</gallery>
+
+==== Préparer le ventilateur ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+
+|-align="center"
+| [[File:Ventilador 50x50mm.png|100px|]]|| Ventilateur 50 x 50 mm|| 1
+|-align="center"
+| [[File:Soporte ventilador RAMPS.PNG|100px|]]|| Support de ventilateur imprimé|| 1
+|-align="center"
+| [[File:Tornillo M3x16.png|100px|]]||M3 x16 vis - DIN-912 Classe 8.8 Noire|| 2
+|-
+|}
+::'''Assemblage:''' 
+
+::<gallery>
+File:Electrónica-Paso 8 A.png|Étape A
+File:Electrónica-Paso 8 B.png|Étape B
+</gallery>
+
+==== Câblage et la pose des câbles ==== 
+
+===== Schéma de connexion des câbles ===== 
+
+
+[[File:Diagrama conexionado Prusa i3 v03.jpg|800px|]]
+
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+
+|-align="center"
+| [[File:Brida Negra.png|100px|]]||Collier de serrage 100 x 2.5 mm|| 11
+|-align="center"
+| [[File:Preparación del cable de la fuente G.png|100px|]]|| Câble d'alimentation|| 1
+|-align="center"
+| [[File:Cable para final de carrera.png|100px|]]|| Fin de course avec connecteur femelle sur fil de 40 cm|| 2
+|-
+|}
+
+===== Câblage de l'extrudeur ===== 
+
+::<gallery>
+File:Electronica-Paso 8 A.PNG|Étape A
+File:Electronica-Paso 8 B.PNG|Étape B
+File:Electronica-Paso 9 C.PNG|Étape C
+</gallery>
+
+::'' 'Note: Utiliser un collier de serrage pour les fils de l'extrudeur.''' 
+
+::<gallery>
+File:Electronica-Paso 9 D.PNG|Étape D
+File:Electronica-Paso 9 E.PNG|Étape E
+</gallery>
+
+===== Câble des Moteurs ===== 
+
+::'' 'Note: Utiliser un collier de serrage avec les fils moteurs.''' 
+
+::<gallery>
+File:Guiadode cables A.png|Étape A
+File:Guiado de los cables B.PNG|Étape B
+</gallery>
+
+===== Câblage des fins de course ===== 
+
+::<gallery>
+File:Guiado de los cables AA.PNG|Étape A
+File:Guiado de los cables AB.PNG|Étape B
+File:Guiado de los cables AC.PNG|Étape C
+</gallery>
+
+===== Câblage de la carte électronique RAMPS ===== 
+
+::'' 'Note: Utiliser les colliers de serrage avec les fils.''' 
+
+::<gallery>
+File:Guiado de los cables AAA.PNG|Étape A
+File:Guiado de los cables AAB.PNG|Étape B
+File:Guiado de los cables AAC.PNG|Étape C
+</gallery> 
+
+::'' 'Note:. Guider les câbles à travers le support imprimée de la RAMPS et les fixer avec des colliers de serrage''' 
+::'' 'Note: Brancher la plaque de fixation des câbles de ventilateurs et d'alimentation.''' 
+
+::<gallery>
+File:Guiado de los cables AAD.PNG|Étape D
+File:Guiado de los cables AAE.PNG|Étape E
+File:Guiado de los cables AAF.PNG|Étape F
+</gallery>
+
+==== Placez le ventilateur ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+
+|-align="center"
+| [[File:Electrónica-Paso 8 B.png|100px|]]|| Assemblage étape 8|| 1
+|-align="center"
+| [[File:Tornillo M3x12.png|100px|]]||M3x12 vis - DIN-912 Classe 8.8 Noire|| 2
+|-
+|} 
+
+::'''Assemblage:''' 
+
+::'' 'Note: Débrancher de la RAMPS la carte e contrôle de l'afficheur LCD avant de placer le ventilateur et passer à travers le trou dans la pièce. Bien verifier le sens du montage (voir les images), le ventilateur doit souffler sur la carte''' 
+
+::<gallery>
+File:Colocar ventilador-A.png|Étape A
+File:Colocar ventilador-B.png|Étape B
+File:Colocar ventilador-C.png|Étape C
+</gallery>
+
+==== Mise en place du support de bobine de filament ==== 
+
+::'''Matériel nécessaire:''' 
+
+::{| class="wikitable sortable" border="1" 
+
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+
+|-align="center"
+| [[File:Soporte rollos.png|100px|]]||Support de bobine|| 1
+|-
+|}
+
+::'''Assemblage:''' 
+
+::'' 'Notes: Débrancher de la RAMPS la carte e contrôle de l'afficheur LCD avant de placer le ventilateur et passer à travers le trou dans la pièce.''' 
+
+::<gallery>
+File:Electrónica-Paso 10 A.png|Étape A
+File:Electrónica-Paso 10 B.png|Étape B
+File:Electronica-Paso 10 C.PNG|Étape C
+</gallery>
+
+== Paramètres de l'imprimante == 
+
+=== Ajustement de l'axe Z === 
+
+
+:: Avant d'imprimer avec votre imprimante, vous devez étalonner la vis qui ajuste la hauteur de l'axe Z de sorte que l'extrudeur soit à la bonne hauteur de la plateforme. Pour ce faire, procédez comme suit: 
+
+::::-Places les extrémités des axes X à la même hauteur. Tourner chaque axe manuellement jusqu'à ce que les deux soient à la même hauteur. 
+
+::::<gallery>
+File:Ajuste eje Z-Paso A.PNG|Étape A
+</gallery>
+
+::::-Serrer la vis Z=0 au maximum sans forcer les pièces de l'imprimante. 
+
+::::<gallery>
+File:Ajuste eje Z-Paso B.PNG|Étape B
+</gallery>
+
+
+::::-Utilisez le panneau de contrôle LCD pour mettre l'extrudeur en position "HOME" soit X=0, Y=0 et Z=0. 
+
+::::::::'''Control > Move Axis  > Auto home'''
+
+::::<gallery>
+File:Ajuste eje Z-Paso C.PNG|Étape C
+File:Ajuste eje Z-Paso D.PNG|Étape D
+</gallery>
+
+::::'' 'Note: Assurez-vous que les fins de course touchent correctement leurs axes respectifs.''' 
+:::: Ajuster la position de la vis de réglage du fin de course Z et répéter l'étape précédente (ce qui porte l'axe Z à la position z=0, la buse au niveau du plateau en verre). 
+
+::::<gallery>
+File:Ajuste eje Z-Paso E.PNG|Étape E
+</gallery>
+
+::::-Si le réglage n'est pas correct, répéter l'étape précédente. 
+
+::::<gallery>
+File:Ajuste eje Z-Paso F.PNG|Étape F
+</gallery>
+
+=== Mise à niveau de la plateforme : Nivellement du plateau "Level Plate" === 
+
+
+:: Une fois l'axe Z est réglée, le nivellement de la plaque en verre est nécessaire . 
+
+:::: Utilisation du panneau de contrôle LCD, lancer le programme "Level plate". 
+
+::::::'''Control > Level plate'''
+
+:: Le programme passe l'extrudeur au dessus de quatre points de la plateforme, où vous devez ajuster les vis de chaque coin, de sorte que vous pouvez passer une feuille de papier (80gr) entre la buse d'extrusion et de le plateau en verre. Vous devez sentir le léger frottement produit par l'extrudeuse au passage du papier. 
+::''Pour faciliter ce réglage, après le positionnement du premier point de réglage, vous pouvez éteindre l'imprimante et régler les trois autres points en déplacent la tête et le plateau à la main pour prendre les mesures et régler les quatres coins du plateau.''
+::''Controler ces réglages une nouvelle fois en mode automatique.''
+::<gallery>
+File:Nivelado de la base A.PNG|Étape A
+File:Nivelado de la base B.PNG|Étape B
+File:Nivelado de la base C.PNG|Étape C
+File:Ajuste eje Z-Paso E.PNG|Étape D
+</gallery>
+
+=== Obstruction de l'Extrudeur === 
+
+:: Si un blocage se produit dans l'extrudeur, suivez l'étape suivante: 
+:::: Vous devez chauffer l'extrudeur à 220 ° C et insérer l'aiguille de 0,4 mm dans la buse jusqu'à ce que vous la voyez sortir de l'autre extrémité. Après vous devez nettoyer l'aiguille du plastique collé, en le brûlant au briquet. Répéter l'opération ci nécessaire.
+
+
+::<gallery>
+File:Atasco extrusor.PNG|Étape A
+</gallery>
+----
+
+== Hello world: Votre première impression == 
+
+:: Si vous avez suivi toutes les étapes de ce manuel, vous devriez avoir votre Prusa i3 Hephestos prête à faire sa première impression! 
+
+:: Vous devez d'abord trancher/Slicer votre conception 3D. Les modèles 3D doivent être au format ".Stl", pour cela, vous pouvez suivre nos guides :  
+
+::::'''Slic3r guide:'''                         https://www-cdn.bq.com/file/Witbox/Manual_Slic3r_FR.pdf
+::::'''Repetier-Host guide:'''    https://www-cdn.bq.com/file/Witbox/Manual_Repetier_FR.pdf
+::::'''Cura 3D guide:'''                    https://www-cdn.bq.com/file/Witbox/Manual_Cura_FR.pdf
+
+::'' 'Note: Rappelez-vous que la zone d'impression de votre Prusa i3 Hephestos est de 215x210x180 mm.''' 
+
+
+:: Une fois que vous avez le fichier ".gcode", enregistrez le sur une carte mémoire SD. Insérer la carte SD dans la fente du panneau de contrôle LCD. Dans le menu principal, sélectionner "Print from SD". Maintenant, sélectionnez votre fichier ".gcode", l'imprimante démarre automatiquement. Vous pouvez afficher la progression de la pièce et la température d'extrusion via l'écran LCD de l'imprimante. Lorsque l'impression est terminée retirer la plaque de verre en enlevant les pinces. Retiré votre pièce imprimé en la détachant fortement de la plaque de verre au moyen d'une spatule, au besoin donner de petit coups que la base de la pièce imprimée. 
+
+::::'' 'Vous devez appliquer de la laque sur la plaque de verre pour augmenter l'adhérence des pièces!'''
+
+== Annexe == 
+
+=== Chargement du firmware === 
+
+Pour charger un nouveau firmware suivre les étapes suivantes: 
+
+1. Téléchargez la firmware. Dans wiki RepRap vous pouvez trouver une liste complète des firmwares disponibles: 
+
+     Lien: http://reprap.org/wiki/List_of_Firmware 
+
+2. Voici quelques-unes des firmwares les plus populaires et notre modification de Marlin: 
+      
+        Marlin: http://reprap.org/wiki/Marlin
+        Sprinter: http://reprap.org/wiki/Sprinter
+        Marlin Hephestos: [[File:Marlin Hephestos.zip]]
+
+. 3 Télécharger et installer le logiciel Arduino à partir du site principal: 
+
+          Lien: http://www.arduino.cc/en/Main/Software 
+
+4. A l'intérieur du dossier du firmware, vous devez ouvrir le fichier ".ino" avec le programme Arduino IDE. 
+ 
+5. Une fois ouvert, apparaît un onglet appelé "configuration.h". Dans ce fichier, vous pouvez configurer les paramètres de votre imprimante. 
+
+6. Lorsque la configuration terminée, le programme de charge le firmware sur la arte électronique Arduino Mega 2560. 
+
+=== calibration des Pilotes === 
+
+::'''Matériel requis:''' 
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Pièce
+! scope="col" | Nom
+! scope="col" class="unsortable" | Quantité
+
+|-align="center"
+| [[File:Moteur Nema 17.png|100px|]]||Moteur Nema 17 || 2
+|-align="center"
+| [[File:Final de carrera PCB.png|100px|]] || Fin de course || 1
+|-align="center"
+| [[File:Extrusor Witbox.png|100px|]] || Extrudeur Witbox  || 1
+|-align="center"
+| [[File:RAMPS 1.4 bq.png|100px|]] || Ramps 1.4 || 1
+|-align="center"
+| [[File:Fuente 220 AC 12 DC 100W.png|100px|]] || Alimentation 220 AC 12 DC 100W || 1
+|-align="center"
+| [[File:Polimetro.png|100px|]] || Multimètre || 1
+|-align="center"
+| [[File:Destornillador trimmer.PNG|100px|]] || Tournevis céramique fin|| 1
+|-align="center"
+| [[File:Clemas.png|100px|]] || Pince || 1
+|-align="center"
+| [[File:Cable USB tipo B 1,8 metros.png|100px|]] || Cable USB type B de 1.8 m || 1
+|-align="center"
+| - || Ordinateur avec Pronterface installé || 1
+|-
+|} 
+
+Cette étape doit être répéter avec tous les drivers moteurs (Pololu), vous aurez besoin de deux moteurs pour l'étalonnage du driver de l'axe Z. 
+
+
+L'intensité du courant de chaque Driver 
+
+{| class="wikitable sortable" border="1"
+|-
+! scope="col" class="unsortable" | Driver
+! scope="col" class="unsortable" | Intensity (mA)
+
+|-align="center"
+| Axe X||250
+|-align="center"
+| Axe Y||250
+|-align="center"
+| Axe Z||450
+|-align="center"
+| Extrudeur ||680
+|-
+| Arduino avec RAMPS|| aprox. 74 (non réglable)
+|-
+|}
+
+<gallery>
+File:Drivers correspondencia.png
+</gallery> 
+
+==== Câblage ==== 
+
+Il est nécessaire de connecter un fin de course et la thermistance de l'extrudeur, en raison des protéction incluse dans le firmware. 
+
+<gallery>
+File:Calibracion Drivers-Paso 1 A.png|Étape A
+File:Calibracion Drivers-Paso 1 B.png|Étape B
+</gallery>
+
+==== Préparation multimètre ==== 
+
+Branchez le multimètre en connexion série entre Arduino et l'alimentation. Mettre le multimètre en mode de mesure d'intensité. 
+
+<gallery>
+File:Calibracion Drivers-Paso 2 A.png|Étape A
+File:Calibracion Drivers-Paso 2 B.png|Étape B
+</gallery> 
+
+==== Ajustement au multimètre ==== 
+
+Connectez Arduino Mega à l'ordinateur. Le courant est de 74 mA env. (cela peut varier suivant les cartes). Ouvrir Pronterface, sélectionner le bon port COM et se connecter à Arduino. 
+
+Vous devez déplacer le moteur en utilisant l'interface Pronterface. Mesurer le courant du driver dont le moteur bouge et régler le potentiomètre du Driver à l'aide du tournevis céramique et en lisant le mulitmètre. Le courant doit être réglé sur la somme du courant circulant dans la carte Arduino et le courant dans le moteur. Par exemple, pour l'axe X ce doit être 74 mA + 250 mA = 324 mA. 
+
+Préchauffer l'extrudeur ou envoyer la commande M302 pour terminer l'étalonnage de l'extrudeur. 
+
+Arduino doit être réinitialisé (reset) avant de calibrer le pilote suivant. 
+
+<gallery>
+File:Polimetro 1.png|Étape A
+File:Pronterface.PNG|Étape B
+File:Calibracion Drivers-Paso 1 B.png|Étape C
+File:Polimetro 2.png|Étape D
+</gallery>
+
+Pronterface lien de téléchargement: http://reprap.org/wiki/Printrun

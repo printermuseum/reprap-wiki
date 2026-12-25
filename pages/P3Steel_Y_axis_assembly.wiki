@@ -1,0 +1,175 @@
+<center>[[P3Steel Y axis assembly|English]]</center>
+----
+<center>[[P3Steel|Introduction]] | [[P3Steel Bill of materials|Bill of materials]] | [[P3Steel Proteins|Proteins]] | [[P3Steel Vitamins|Vitamins]] | [[P3Steel Steel Frame Parts Painting|Painting the steel frame parts]] | [[P3Steel main steel frame assembly|Main steel frame assembly]] | [[P3Steel Y axis assembly|Y-axis assembly]] | [[P3Steel X axis assembly|X-axis assembly]] | [[P3Steel Connecting X axis and Z axis|Connecting X-axis and Z-axis]] | [[P3Steel Motor assembly|Motor assembly]] | [[P3Steel X and Y axis motions|X and Y-axis motions]] | [[P3Steel Heated bed assembly|Heated bed assembly]] | [[P3Steel Extruder assembly|Extruder assembly]] | [[P3Steel Electronics and wiring|Electronics and wiring]] | [[P3Steel Extras|Extras]]</center>
+----
+
+== Materials ==
+
+=== Bearings/bushings and housings types ===
+
+[[File:P3steel 2.01 y axis bearing dimensions.png|350px|thumb|right|Dimensions of LMU Berings]]
+
+Y-axis uses bearings with 8mm inner diameter.
+
+For version 2.01 bearing clump you'll need bearings of outer diameter between 13.7 and 15mm. And length of 24mm.
+
+For igus [[Bushing|bushings]], which have the length of 25mm, you'd need to either modify the bed or use a special housing.
+
+== Steps ==
+
+
+
+We'll do this in four easy steps:
+
+# Y idler end assembly.
+# Y motor end assembly.
+# Y smooth rods and carriage installation.
+# Y belt installation.
+
+Each step requires 15-20 minutes, so set aside one evening for the Y axis assembly.
+
+
+=== Y idler end assembly ===
+
+For this step we require these tools (besides the M3 hex key we used to assemble the frame):
+
+[[Image:Tools_2a.JPG|400px|M8 hex key and 14mm wrench.]]
+
+Attach the two idler supports using 2 x M3 12mm hex screws and nyloc nuts, then insert the parts in the order shown:
+
+[[Image:Y-axis_idler_end_1a.JPG|600px|The P3Steel Y-axis idler assembly.]]
+
+- M8 30mm hex screw, washer, idler support, washer, 608ZZ bearing, washer, idler support, washer, M8 nyloc nut.
+
+Note that the M8 washers should not be thicker than around 1.2mm each (measure with a caliper if not sure).
+
+Tighten the M8 nyloc nut just enough so there is no play in the assembly, but leaving the 608ZZ bearing free to spin. And that's it!
+
+== Y motor end assembly ==
+
+For this step we require a small metal file besides the M3 hex key:
+
+[[Image:Tools_1a.JPG|400px|A small metal file and M3 hex key.]]
+
+And we also require two small 10mm tall spacers for M3 screws, either printed (i.e. Proteins) or purchased at the nearest electronics shop:
+
+[[Image:P3Steel_Y_Motor_End_Spacer_3a.jpg|406px|Spacers for M3 screws, 10mm tall, bought at an electronics shop nearby. Shown here with a 20mm hex screw.]]  [[Image:P3Steel_Y_Motor_End_Spacer_1a.jpg|400px|These spacers have been printed in PLA.]]
+
+We begin by installing the left Y motor end support, this requires 1 x 12mm M3 bolt and 1 x M3 nyloc nut. Note the orientation of the part.
+
+[[Image:Y-axis_motor_end_1a.JPG|400px|The left Y motor end support installed.]]
+
+We can now (try to) install the stepper motor. You'll notice at this point that the M3 nyloc nut interferes with the stepper. That is the single (relatively easy to fix) issue I have found with Irobri's awesome CAD design of the P3Steel frame! '''Note that this issue is solved in version 2.01 of the frame.'''
+
+[[Image:Y-axis_motor_end_2a.JPG|400px|This nut interferes with the stepper.]]
+
+OK, to fix this we need the small metal file, since we are going to file a small notch in the stepper body '''(and again: if you have version 2.01 of the frame, this step is not necessary)''':
+
+[[Image:Y-axis_motor_end_3a.JPG|400px|The wrong way to do it (by trial and error, where each try means filing away some more of the stepper).]]
+
+This is definitely NOT the way to do it! I was filing notches one at a time until I could find the right distance from the edge of the stepper: it's 14mm, by the way. File a single notch approximately 1.5mm deep, 14mm from the edge of the stepper. Also before you start filing, wrap the stepper in plastic or paper and seal it with tape, to keep the metal dust away from the stepper innards.
+
+Now we can install our stepper: use 2 x 8mm M3 screws to attach the stepper to the support part. Slide the GT2 pulley onto the stepper shaft oriented as shown but do not screw it yet.
+
+[[Image:Y-axis_motor_end_4a.JPG|400px|Use 2 x 8mm M3 screws to attach the stepper to the support part.]]
+
+Adjust the position of the GT2 pulley on the stepper shaft so that the belt channel clears the mount piece by 1 to 2mm and tighten the grub screw on the flat of the stepper shaft.
+
+[[Image:Y-axis_motor_end_7a.JPG|600px|The Y-axis stepper and GT2 pulley installed. The remaining parts for this step are shown on the right]]
+
+Finish assembling the remaining parts; the two 20mm screws go all the way through the second stepper mount piece and the 10mm spacers.The Y-axis motor assembly should look like this now:
+
+[[Image:P3Steel_Y-axis_motor_end_10a.JPG|600px|The Y-axis motor and GT2 pulley installed.]]
+
+And we are done with this step!
+
+=== Y smooth rods and carriage installation ===
+
+We need a small hammer (not kidding!) to gently (again, not kidding!) push the Y-axis smooth rods into their corresponding slots in the steel frame.
+
+
+[[Image:Tools_3a.JPG|400px|A small hammer.]]
+
+
+However before we begin hammering away at things we are going to assemble our Y-carriage. Clean, oil and only then carefully work the Y-axis 8mm smooth rods (341mm for version 2.0 of the frame, 350mm for version 2.01) into the linear bearings; if you feel any resistance check the alignment of the bearings:
+
+
+[[Image:Y-axis_carriage_1a.jpg|600px|The Y-carriage with the 8mm smooth rods and the GT2 belt holder installed.]]
+
+
+Use a ruler to check that the smooth rods are parallel, and now we can tighten the eight linear bearing holders M3 12mm screws. There is no need to tighten them too much, we don't want to crush the LM8UU bearings! Also install the Y belt holder printed parts. Once done assembling these parts, turn the Y-carriage around and check that everything looks OK:
+
+
+[[Image:Y-axis_carriage_3a.jpg|600px|Y-axis carriage assembled, top view.]]
+
+
+Now, while holding the Y-carriage horizontal, manually engage the two smooth rods in the back supports:
+
+
+[[Image:Y-axis_carriage_4a.jpg|600px|The smooth rods are manually engaged - a few millimeters is enough - in the back supports.]]
+
+
+Tapping the opposite rod ends gently with the hammer, push the smooth rods through their supports on the P3Steel frame. As soon as they are a few millimeters through, we can slide out the Y-carriage.
+
+
+[[Image:Y-axis_carriage_8a.jpg|600px|Once the smooth rods are through the frame supports by a couple of millimeters, we can slide out the Y-carriage.]]
+
+
+Continue tapping the rods with the hammer. Be patient though, we don't want the supports to loosen up. After a couple of minutes tapping carefully, the rods should be in about one third of the way.
+
+
+[[Image:Y-axis_carriage_9a.jpg|400px|Continuing with the tapping, the rods will progressively move into the frame.]]  [[Image:Y-axis_carriage_10a.jpg|440px|Patience. And go on tapping...]]
+
+
+Once the rods are sufficiently far in, we can slide our Y-carriage in place:
+
+
+[[Image:Y-axis_carriage_11a.jpg|600px|Once the smooth rods are far enough in through the frame supports, we can slide the Y-carriage back in place.]]
+
+
+As we tap them in for the last few millimeters, we are going to manually guide the smooth rods into their corresponding slots in the front of the frame.
+
+
+[[Image:Y-axis_carriage_12a.jpg|600px|As we continue tapping, the smooth rods reach the front of the frame. For the last few millimeters, we are going to manually guide the smooth rods into their corresponding slots.]]
+
+
+Only 3mm to go for this rod!
+
+
+[[Image:Y-axis_carriage_13a.jpg|600px|Only 3mm left for this rod. M-u-s-t--t-a-p--m-o-r-e...]]
+
+
+And we are done here (front left). Notice we went perhaps 0.2mm further than the frame?
+
+
+[[Image:Y-axis_carriage_14a.jpg|600px|Done here!]]
+
+
+Let's check the back:
+
+
+[[Image:Y-axis_carriage_15a.jpg|600px|Back seems OK!]]
+
+
+Let's check the other smooth rod (front right):
+
+
+[[Image:Y-axis_carriage_16a.jpg|600px|Front right seems OK too.]]
+
+
+Seems OK too. Hurray, we are done tapping! And we are actually done with this step!
+
+=== Y belt installation ===
+
+
+
+[[Image:Y-axis_done_1a.JPG|400px|Y-axis assembly minus the GT2 belt.]]
+
+
+Once the GT2 belt and holder have been properly installed under the heatbed and Y-carriage, this is what things should look like:
+
+
+[[Image:Y-axis_belt_holder_5a.JPG|600px|The GT2 belt and holder properly installed under the heatbed and Y-carriage.]]
+
+
+[[Category:P3Steel]]
