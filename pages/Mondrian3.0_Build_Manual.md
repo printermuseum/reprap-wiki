@@ -140,11 +140,11 @@
 
 - <img src="../images/M/Mondrian3-0_022.JPG" alt="Mondrian3-0_022.JPG" width="240"> vérifiez que les chariots z coulissent bien sur les profilés aluminium en les déplaçant manuellement sur toute la longueur d'un profilé
 - <img src="../images/M/Mondrian3-0_023.JPG" alt="Mondrian3-0_023.JPG" width="240"> limez au besoin en prenant garde à ne pas créer de jeu entre les pièces imprimées et les profilés
-- <a href="../images/_/%3C/gallery">&lt;/gallery</a>
-- <img src="../images/_/%5B%5BFile%3AM5-nylon-nut.png" alt="[[File:M5-nylon-nut.png" width="240"> 80px\]\] **x8** écrou nylon M5
-- <img src="../images/_/%5B%5BFile%3AM3_washer.jpg" alt="[[File:M3_washer.jpg" width="240"> 100px\]\] **x8** rondelle M5
-- <img src="../images/_/%5B%5BFile%3ABed_springs_RS751455.jpg" alt="[[File:Bed_springs_RS751455.jpg" width="240"> 150px\]\]**x4** ressort
-- <a href="../images/_/%3Cgallery_perrow%3D3_widths%3D_400px_heights%3D_300px%3E">&lt;gallery perrow=3 widths= 400px heights= 300px&gt;</a>
+- &lt;/gallery (file not saved)
+- (picture not saved: [[File:M5-nylon-nut.png) 80px\]\] **x8** écrou nylon M5
+- (picture not saved: [[File:M3 washer.jpg) 100px\]\] **x8** rondelle M5
+- (picture not saved: [[File:Bed springs RS751455.jpg) 150px\]\]**x4** ressort
+- &lt;gallery perrow=3 widths= 400px heights= 300px&gt; (file not saved)
 - <img src="../images/M/Mondrian3-0_024.JPG" alt="Mondrian3-0_024.JPG" width="240"> sur chacune des tige filetée, placez un écrou nylon M5...
 - <img src="../images/M/Mondrian3-0_025.JPG" alt="Mondrian3-0_025.JPG" width="240"> ... une rondelle M5...
 - <img src="../images/M/Mondrian3-0_026.JPG" alt="Mondrian3-0_026.JPG" width="240"> ... un ressort...
@@ -403,7 +403,7 @@
 
 ### Câble 1 (noir)
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** fiche de 4,8 mm (+ isolant) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** fiche de 6,35 mm (+ isolant)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** fiche de 4,8 mm (+ isolant) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** fiche de 6,35 mm (+ isolant)
 
 - <img src="../images/M/Mondrian3-0_128.JPG" alt="Mondrian3-0_128.JPG" width="240"> dénudez les extrémités du câble noir de 10 cm
 - <img src="../images/M/Mondrian3-0_129.JPG" alt="Mondrian3-0_129.JPG" width="240"> sertissez les fiches (1 petite et 1 grande) sans oublier de glisser au préalable les isolants sur le câble
@@ -412,7 +412,7 @@
 
 ### Câble 2 (rouge)
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** fiche de 4,8 mm (+ isolant) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** fiche de 6,35 mm (+ isolant)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** fiche de 4,8 mm (+ isolant) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** fiche de 6,35 mm (+ isolant)
 
 - <img src="../images/M/Mondrian3-0_131.JPG" alt="Mondrian3-0_131.JPG" width="240"> dénudez les extrémités du câble rouge de 10 cm
 - <img src="../images/M/Mondrian3-0_132.JPG" alt="Mondrian3-0_132.JPG" width="240"> sertissez les fiches (1 petite et 1 grande) sans oublier de glisser au préalable les isolants sur le câble
@@ -421,7 +421,7 @@
 
 ### Câble 3 (vert)
 
-<img src="../images/F/FRM-end-piece.png" alt="FRM-end-piece.png" width="150"> **x1** embout câble (1,5 mm) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** fiche de 6,35 mm (+ isolant)
+<img src="../images/F/FRM-end-piece.png" alt="FRM-end-piece.png" width="150"> **x1** embout câble (1,5 mm) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** fiche de 6,35 mm (+ isolant)
 
 - <img src="../images/M/Mondrian3-0_125.JPG" alt="Mondrian3-0_125.JPG" width="240"> dénudez les extrémités du câble vert de 20 cm
 - <img src="../images/M/Mondrian3-0_126.JPG" alt="Mondrian3-0_126.JPG" width="240"> sertissez 1 embout câble et 1 grande fiche sans oublier de glisser au préalable l'isolant de la grande fiche sur le câble
@@ -431,7 +431,7 @@
 
 ### Câble 4 (noir)
 
-<img src="../images/F/FRM-end-piece.png" alt="FRM-end-piece.png" width="150"> **x1** embout câble (1,5 mm) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** fiche de 4,8 mm (+ isolant)
+<img src="../images/F/FRM-end-piece.png" alt="FRM-end-piece.png" width="150"> **x1** embout câble (1,5 mm) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** fiche de 4,8 mm (+ isolant)
 
 - <img src="../images/M/Mondrian3-0_140.JPG" alt="Mondrian3-0_140.JPG" width="240"> dénudez les extrémités du câble noir de 20 cm
 - <img src="../images/M/Mondrian3-0_141.JPG" alt="Mondrian3-0_141.JPG" width="240"> sertissez 1 embout câble et 1 petite fiche sans oublier de glisser au préalable l'isolant de la petite fiche sur le câble
@@ -439,7 +439,7 @@
 
 ### Câble 5 (rouge)
 
-<img src="../images/F/FRM-end-piece.png" alt="FRM-end-piece.png" width="150"> **x1** embout câble (1,5 mm) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** fiche de 4,8 mm (+ isolant)
+<img src="../images/F/FRM-end-piece.png" alt="FRM-end-piece.png" width="150"> **x1** embout câble (1,5 mm) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** fiche de 4,8 mm (+ isolant)
 
 - <img src="../images/M/Mondrian3-0_138.JPG" alt="Mondrian3-0_138.JPG" width="240"> dénudez les extrémités du câble rouge de 20 cm
 - <img src="../images/M/Mondrian3-0_139.JPG" alt="Mondrian3-0_139.JPG" width="240"> sertissez 1 embout câble et 1 petite fiche sans oublier de glisser au préalable l'isolant de la petite fiche sur le câble
@@ -692,7 +692,7 @@
 
 <img src="../images/M/M22-hotend-holder.png" alt="M22-hotend-holder.png" width="200"> **x1** support de tête <img src="../images/M/M3x8.jpg" alt="M3x8.jpg" width="150"> **x4** M3x8
 
-- <img src="../images/M/Mondrian3-0-support-x.JPG" alt="Mondrian3-0-support-x.JPG" width="240"> en vous aidant d'une pince retirez le support d'impression qui obstrue la sortie du bec imprimé
+- (picture not saved: Mondrian3-0-support-x.JPG) en vous aidant d'une pince retirez le support d'impression qui obstrue la sortie du bec imprimé
 - <img src="../images/M/Mondrian3-0_232.JPG" alt="Mondrian3-0_232.JPG" width="240">
 - <img src="../images/M/Mondrian3-0_233.JPG" alt="Mondrian3-0_233.JPG" width="240">
 - <img src="../images/M/Mondrian3-0_234.JPG" alt="Mondrian3-0_234.JPG" width="240">

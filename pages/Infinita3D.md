@@ -10,7 +10,7 @@
 |----|----|
 | name | Infinita3D |
 | status | working |
-| image | <img src="../images/I/Infinita3D.jpg" alt="Infinita3D.jpg" width="260"> |
+| image | (picture not saved: Infinita3D.jpg) |
 | description | Modelo inspirado en otros tantos modelos similares. Busca facilidad de montaje en el menor tiempo posible y con el menor número de herramientas necesarias, que permita extraer las piezas impresas automáticamente, que permita imprimir piezas muy largas... |
 | license | Creative commons, atribution, share alike. [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
 | author | Comunidad del Proyecto Clone Wars |

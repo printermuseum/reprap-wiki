@@ -63,7 +63,7 @@ An alternative tutorial is here [1](https://printthat.wordpress.com/2011/06/07/e
 
 in order to open what is called a root shell, which is equivalent to the root terminal.
 
-<a href="../images/U/Ubuntu_sc.png%E2%80%8E">Ubuntu_sc.png‎</a>
+<a href="../images/U/Ubuntu_sc.png">Ubuntu_sc.png‎</a>
 
 **2.** Apply and install, now it should be under the *applications \> system tools* menu.
 
@@ -97,7 +97,7 @@ Look at [2](http://reprap.org/wiki/Portable_USB_Ubuntu_RepRap_Host#Troubleshooti
 
 **2.** \*Important\* before generating GCode just double check the *‘preferences’*. As once the GCode is written, the preferences can only be changed by manually editing the lines of GCode in a text editor.
 
-<a href="../images/P/Pref.png%E2%80%8E">Pref.png‎</a>
+<a href="../images/P/Pref.png">Pref.png‎</a>
 
 A more detailed explanation of what each parameter means in the *‘extruder0/1/2’* and “is found here: <http://reprap.org/wiki/Java_Software_Preferences_File>
 
@@ -115,7 +115,7 @@ A more detailed explanation of what each parameter means in the *‘extruder0/1/
 
 If you can’t see it, follow the steps below. If you can but the RepRap still does not appear to communicate with the computer try changing the ‘Baudrate’ to *57600* or *19200* if it still does not work.
 
-<a href="../images/B/Baud.png%E2%80%8E">Baud.png‎</a>
+<a href="../images/B/Baud.png">Baud.png‎</a>
 
 **3.** Again in the *‘root terminal’* type *‘lsusb’* it should output something like this:
 

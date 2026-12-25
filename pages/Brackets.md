@@ -13,9 +13,9 @@
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| corner_bracket.scad | PARAMETRIC CORNER BRACKET | OpenSCAD file for a parametric corner bracket. | <a href="../images/C/Corner_bracket.scad">.scad</a> | <a href="User:Timschmidt">--Timschmidt</a> 12:00, Today's Date 20xx (UTC) |
-| t_bracket.scad | PARAMETRIC T-BRACKET | OpenSCAD file for a parametric T-bracket. | <a href="../images/T/T_bracket.scad">t_bracket.scad</a> | <a href="User:Timschmidt">--Timschmidt</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | EVEN MORE FILES | These are are even more files. | <a href="../images/Y/Your_bot_even_more_files.zip">.xml.zip</a>, <a href="../images/Y/Your_bot_even_more_files.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
+| corner_bracket.scad | PARAMETRIC CORNER BRACKET | OpenSCAD file for a parametric corner bracket. | .scad (file not saved) | <a href="User:Timschmidt">--Timschmidt</a> 12:00, Today's Date 20xx (UTC) |
+| t_bracket.scad | PARAMETRIC T-BRACKET | OpenSCAD file for a parametric T-bracket. | t_bracket.scad (file not saved) | <a href="User:Timschmidt">--Timschmidt</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | EVEN MORE FILES | These are are even more files. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
 |  |  |  |  |  |
 
 ---

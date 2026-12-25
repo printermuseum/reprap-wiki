@@ -21,7 +21,7 @@ PartDaddy revised his original design in early Aug/Sept, 2012, to include plasti
 
 The design was revised again in 2013 for injection molded parts. The molded parts are being tested in March, 2014. The molded cheapskate features a new belt clamp design, integrated spring tension rollers, easy two piece assembly, and R4ZZ size bearings.
 
-<a href="../images/C/Cheapskate.jpeg%E2%80%8E">Cheapskate.jpeg‎</a>
+<a href="../images/C/Cheapskate.jpeg">Cheapskate.jpeg‎</a>
 
 # Photos
 

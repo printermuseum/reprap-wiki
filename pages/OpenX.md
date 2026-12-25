@@ -96,11 +96,11 @@ here are some pictures of the individual parts along with the files: (Modeled in
 
 The Arm was redesigned by PSU RUG [1](http://reprap.org/wiki/RUG/Pennsylvania/State_College). The angle the bearings contact the horizontal rod was changed from 30 degrees below horizontal to 45 degrees below horizontal. This helps prevent the carriage from "walking" up the rod. The arm was also re-dimensioned so the carriage fits 5/16 inch rods.
 
-<a href="../images/O/OpenX-arm45.bmp%E2%80%8E">OpenX-arm45.bmp‎</a>
+<a href="../images/O/OpenX-arm45.bmp.png">OpenX-arm45.bmp‎</a>
 
 The undercarriage bracket was also redesigned by PSU RUG. The bearing on the bracket is now aligned with the vertical bearing on the carriage. This bracket will also fit on the Open-Y carriage.
 
-<a href="../images/O/OpenXY_bracket.bmp%E2%80%8E">OpenXY_bracket.bmp‎</a>
+<a href="../images/O/OpenXY_bracket.bmp.png">OpenXY_bracket.bmp‎</a>
 
 It was requested I make up an Arm bracket with only one bearing. However, I didn't design into this a way to attach the belt, so nobody should print it. it needs an outrigger or two that you can bind the belt behind.
 

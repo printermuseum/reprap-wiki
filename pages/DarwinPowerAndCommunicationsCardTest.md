@@ -18,7 +18,7 @@ The Power Distribution and Communications Board
 
 <td valign="top">
 
-<img src="../images/D/DarwinPowerAndCommunicationsCardTest-finished-board-labeled.jpg" alt="DarwinPowerAndCommunicationsCardTest-finished-board-labeled.jpg" width="250">
+(picture not saved: DarwinPowerAndCommunicationsCardTest-finished-board-labeled.jpg)
 
 </td>
 
@@ -38,7 +38,7 @@ All the files are in <a href="../pages/Subversion.md">Subversion</a> at [svn/rep
 
 <center>
 
-<img src="../images/D/DarwinPowerAndCommunicationsCardTest-board-drilled-trimmed-and-cleaned-with-alcohol-for-soldering-small.jpg" alt="DarwinPowerAndCommunicationsCardTest-board-drilled-trimmed-and-cleaned-with-alcohol-for-soldering-small.jpg" width="250">
+(picture not saved: DarwinPowerAndCommunicationsCardTest-board-drilled-trimmed-and-cleaned-with-alcohol-for-soldering-small.jpg)
 
 </center>
 
@@ -69,7 +69,7 @@ Use those and follow the instructions on <a href="../pages/MakePCBInstructions.m
 
 <center>
 
-<img src="../images/D/DarwinPowerAndCommunicationsCardTest-board-step-1.jpg" alt="DarwinPowerAndCommunicationsCardTest-board-step-1.jpg" width="250">
+(picture not saved: DarwinPowerAndCommunicationsCardTest-board-step-1.jpg)
 
 </center>
 
@@ -81,7 +81,7 @@ Solder in all the components except U2 and its four associated capacitors (C2...
 
 <center>
 
-<img src="../images/D/DarwinPowerAndCommunicationsCardTest-pmtr.jpg" alt="DarwinPowerAndCommunicationsCardTest-pmtr.jpg" width="250">
+(picture not saved: DarwinPowerAndCommunicationsCardTest-pmtr.jpg)
 
 </center>
 
@@ -194,7 +194,7 @@ Now you are ready to build and connect your <a href="../pages/DarwinStepperContr
 
 <center>
 
-<img src="../images/D/DarwinPowerAndCommunicationsCardTest-comms-circuit.png" alt="DarwinPowerAndCommunicationsCardTest-comms-circuit.png" width="250">
+(picture not saved: DarwinPowerAndCommunicationsCardTest-comms-circuit.png)
 
 </center>
 
@@ -202,7 +202,7 @@ Now you are ready to build and connect your <a href="../pages/DarwinStepperContr
 
 <center>
 
-<img src="../images/D/DarwinPowerAndCommunicationsCardTest-pcb-design.jpg" alt="DarwinPowerAndCommunicationsCardTest-pcb-design.jpg" width="250">
+(picture not saved: DarwinPowerAndCommunicationsCardTest-pcb-design.jpg)
 
 </center>
 

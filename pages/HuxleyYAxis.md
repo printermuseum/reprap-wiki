@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/HuxleyYAxis>, revision 46527 of 2011-11-25. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<img src="../images/T/TZHuxleyYAxis.jpg" alt="TZHuxleyYAxis.jpg" width="400"> Image of a Huxley X Axis, assembled from a TechZoneCommunications Huxley Kit
+(picture not saved: TZHuxleyYAxis.jpg) Image of a Huxley X Axis, assembled from a TechZoneCommunications Huxley Kit
 
 # General
 
@@ -30,7 +30,7 @@ Whene assembling the Y Axis, it is OK to actually tighten the bolts/nuts since i
 <img src="../images/H/HuxleyYAxisInstallNut.jpg" alt="HuxleyYAxisInstallNut.jpg" width="250"> Insert the Nut(s) into the pockets of each piece
 
 \
-<img src="../images/H/HuxleyY180Bearing.jpg" alt="HuxleyY180Bearing.jpg" width="250"> Put the bearing(s) between two of the Y180 printed parts
+(picture not saved: HuxleyY180Bearing.jpg) Put the bearing(s) between two of the Y180 printed parts
 
 \
 
@@ -42,10 +42,10 @@ Whene assembling the Y Axis, it is OK to actually tighten the bolts/nuts since i
 <img src="../images/H/HuxleyYAxisInstallNut360.jpg" alt="HuxleyYAxisInstallNut360.jpg" width="250"> Insert the Nut(s) into the pockets of each piece
 
 \
-<img src="../images/H/HuxleyY360AngleBearing.jpg" alt="HuxleyY360AngleBearing.jpg" width="250"> Install a bearing on the angled portion of each Y360 printed part
+(picture not saved: HuxleyY360AngleBearing.jpg) Install a bearing on the angled portion of each Y360 printed part
 
 \
-<img src="../images/H/HuxleyY360Bearing.jpg" alt="HuxleyY360Bearing.jpg" width="250"> Install bearings between the Y360 printed parts
+(picture not saved: HuxleyY360Bearing.jpg) Install bearings between the Y360 printed parts
 
 \
 

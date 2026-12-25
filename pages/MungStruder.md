@@ -4,7 +4,7 @@
 
 |  |  |
 |----|----|
-| image | <img src="../images/N/None.jpg" alt="None.jpg" width="260"> |
+| image | (picture not saved: None.jpg) |
 | status | working |
 | description | extruder improved |
 | name | Mungstruder |

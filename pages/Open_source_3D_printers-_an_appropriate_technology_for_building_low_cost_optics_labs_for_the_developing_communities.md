@@ -26,7 +26,7 @@ The recent introduction of RepRap (self-replicating rapid prototyper) 3-D printe
 - Open Source Appropriate Technology Literature Review
 - Barriers to Appropriate Technology Growth in Sustainable Development
 - <a href="../pages/Open_source_3-D_printing_of_OSAT.md">Open source 3-D printing of OSAT</a>
-- <a href="../images/2/2012_case_for_OSAT.pdf">The Case for Open Source Appropriate Technology</a>
+- The Case for Open Source Appropriate Technology (file not saved)
 - A new model for enabling innovation in appropriate technology for sustainable development
 - Innovation through collaboration: scaling up solutions for sustainable development
 

@@ -19,9 +19,9 @@
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| Your-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | <a href="../images/K/Kiwi_m5_mendel_battle_tank_solid_model.xml.zip">.xml.zip</a>, <a href="../images/K/Kiwi_m5_mendel_battle_tank_solid_model.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | <a href="../images/K/Kiwi_m5_mendel_battle_tank_many_parts.zip">.xml.zip</a>, <a href="../images/K/Kiwi_m5_mendel_battle_tank_many_parts.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Mendal M5 Battle Tank.zip | DWG FILES FOR PARTS | These are DWG files for some of the parts (Work in progress). | <a href="../images/K/Kiwi_m5_mendel_battle_tank_even_more_files.zip">.dwg.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
+| Your-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | <a href="../images/K/Kiwi_m5_mendel_battle_tank_many_parts.zip">.xml.zip</a>, .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Mendal M5 Battle Tank.zip | DWG FILES FOR PARTS | These are DWG files for some of the parts (Work in progress). | .dwg.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
 |  |  |  |  |  |
 | Your-File-Name | SOLID MODEL ASSEMBLY | This is the final finished machine | N/A | <a href="User:Example_User">--Example User</a> 12:00, Tomorrow's Date, 20xx (UTC) |
 
@@ -33,7 +33,7 @@
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">[Forum/Mailing List](http://forums.reprap.org/feed.php?151,69770)
+(picture not saved: 20px-Exquisite-khelpcenter.png)[Forum/Mailing List](http://forums.reprap.org/feed.php?151,69770)
 
 </h2>
 

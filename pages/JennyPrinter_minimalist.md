@@ -30,7 +30,7 @@
 
 ### Bill of Materials
 
-<img src="../images/_/%E6%9E%81%E7%AE%80%E7%89%88%E6%B8%85%E5%8D%95_en.jpg" alt="极简版清单_en.jpg" width="600">
+(picture not saved: 极简版清单 en.jpg)
 
 ## . Assembly of X&Y Stage
 
@@ -63,11 +63,11 @@
 
 `Assembly the real plate and top plate and fastened with screws.                             Assembly the front and top plate and fastened with screws.      `
 
-`  <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.11_3.jpg" alt="安装教程1.11_3.jpg" width="400">      <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.13.jpg" alt="安装教程1.13.jpg" width="400">  `
+`  (picture not saved: 安装教程1.11 3.jpg)      (picture not saved: 安装教程1.13.jpg)  `
 
 `Assembly the left plate and fastened with screws                                      Assembly the right plate and fastened with screws, then the top frame is completed.`
 
-` <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.123.jpg" alt="安装教程1.123.jpg" width="400">     <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.183.jpg" alt="安装教程1.183.jpg" width="400">`
+` (picture not saved: 安装教程1.123.jpg)     (picture not saved: 安装教程1.183.jpg)`
 
 #### Assembly of Limit Switches for XY-Axle
 
@@ -81,7 +81,7 @@ As shown in figure limit a installation, pay attention to write down the color, 
 
 "Attention" limits of the x axis needs to bend, as shown below:
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_3.jpg" alt="安装教程1.1_3.jpg" width="400">     <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.3.1.jpg" alt="安装教程1.3.1.jpg" width="400">`
+`(picture not saved: 安装教程1.1 3.jpg)     (picture not saved: 安装教程1.3.1.jpg)`
 
 #### Assembly of XY Axles
 
@@ -89,7 +89,7 @@ As shown in figure limit a installation, pay attention to write down the color, 
 
 Position placed in the following figure, there are three holes behind the Panel, placed in your direction. Location described in this section will be used in accordance with the directions, is not the location of the machine.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_4.jpg" alt="安装教程1.1_4.jpg" width="400">
+(picture not saved: 安装教程1.1 4.jpg)
 
 ##### Assembly of Left Axle
 
@@ -106,21 +106,21 @@ Prepare materials：
 
 ` Insert a long 8mm the optical axis in the left rear bearing bore, and in a plastic mat in the figure order column, wheel and slider in the 8mm.`
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_5.jpg" alt="安装教程1.1_5.jpg" width="600"> `
+`(picture not saved: 安装教程1.1 5.jpg) `
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_5%EF%BC%882%EF%BC%89.jpg" alt="安装教程1.1_5（2）.jpg" width="600">`
+`(picture not saved: 安装教程1.1 5（2）.jpg)`
 
 Once again check the figure below for synchronous wheel direction pad column position.
 
 Then the wheel tighten the screws on both ends, attention: before tighten the screws, as shown in figure, hands are used at both ends of the wheel moves two to resist bearing guarantee will not become loose or shift of the optical axis.
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_6.jpg" alt="安装教程1.1_6.jpg" width="600"> `
+`(picture not saved: 安装教程1.1 6.jpg) `
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_7.jpg" alt="安装教程1.1_7.jpg" width="600">`
+`(picture not saved: 安装教程1.1 7.jpg)`
 
 `Tighten the screws need to be turned with his hand after the optical axis, check whether the rotation axis resistance, if bad need to adjust again to install the optical axis.`
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_8.jpg" alt="安装教程1.1_8.jpg" width="700">`\
+`(picture not saved: 安装教程1.1 8.jpg)`\
 \
 `This completes Assembly of a shaft, we recommend doing beneath each shaft is rotated manually after the installation is complete the optical axis. Determine the resistance, try to find`
 
@@ -142,13 +142,13 @@ Then the wheel tighten the screws on both ends, attention: before tighten the sc
 
 to install the timing belt on the left side mount together, also needs to be confirmed on both ends of the belt are located in the synchronization gear. As shown in the figure
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_9.jpg" alt="安装教程1.1_9.jpg" width="450">     <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_10.jpg" alt="安装教程1.1_10.jpg" width="450"> `
+`(picture not saved: 安装教程1.1 9.jpg)     (picture not saved: 安装教程1.1 10.jpg) `
 
 `As with left installation, hands are used at both ends of the wheel moves two to resist bearing guarantee will not become loose or shift of the optical axis, tighten the screws, rotation`
 
 axis by hand and observe whether the axis resistance, rotate correctly, if not then adjust again to install the optical axis.
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_11.jpg" alt="安装教程1.1_11.jpg" width="450">    <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_12.jpg" alt="安装教程1.1_12.jpg" width="450">`
+`(picture not saved: 安装教程1.1 11.jpg)    (picture not saved: 安装教程1.1 12.jpg)`
 
 ##### Assembly of "Top" Axle
 
@@ -161,13 +161,13 @@ axis by hand and observe whether the axis resistance, rotate correctly, if not t
 
 axis slider in the upper timing belt mounted on the optical axis of the wheel, shaft through the hole positions on the slider in Figure
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_13.jpg" alt="安装教程1.1_13.jpg" width="400">    <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_14.jpg" alt="安装教程1.1_14.jpg" width="400">  <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_15.jpg" alt="安装教程1.1_15.jpg" width="400">`
+`(picture not saved: 安装教程1.1 13.jpg)    (picture not saved: 安装教程1.1 14.jpg)  (picture not saved: 安装教程1.1 15.jpg)`
 
 `Hands are used at both ends of the wheel moves two to resist bearing guarantee will not become loose or shift of the optical axis, tighten the screws, rotation axis by`
 
 hand and observe whether the axis resistance, rotate correctly, if not then adjust again to install the optical axis.
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_16.jpg" alt="安装教程1.1_16.jpg" width="400">    <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_17.jpg" alt="安装教程1.1_17.jpg" width="400">`
+`(picture not saved: 安装教程1.1 16.jpg)    (picture not saved: 安装教程1.1 17.jpg)`
 
 ##### Assembly of "Bottom" Axle
 
@@ -183,29 +183,29 @@ hand and observe whether the axis resistance, rotate correctly, if not then adju
 
 left-right axis slider in the upper timing belt mounted on the optical axis of the wheel, shaft through holes in the sliding block
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_18.jpg" alt="安装教程1.1_18.jpg" width="400">  <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_19.jpg" alt="安装教程1.1_19.jpg" width="400">`
+`(picture not saved: 安装教程1.1 18.jpg)  (picture not saved: 安装教程1.1 19.jpg)`
 
 `Hands are used at both ends of the wheel moves two to resist bearing guarantee will not become loose or shift of the optical axis, tighten the screws, move the left slider`
 
 by hand and observe whether the axis resistance, rotate correctly, if not then adjust again to install the optical axis.
 
-`<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_20.jpg" alt="安装教程1.1_20.jpg" width="400"> <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_21.jpg" alt="安装教程1.1_21.jpg" width="400">`
+`(picture not saved: 安装教程1.1 20.jpg) (picture not saved: 安装教程1.1 21.jpg)`
 
 #### Adjustment & Calibration of X/Y Axle
 
 ` Adjust the left and right side of the slider, the edge, two sliders and a side of a uniform space, ensure that on the same line.`
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_22.jpg" alt="安装教程1.1_22.jpg" width="400"><img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_25.jpg" alt="安装教程1.1_25.jpg" width="400">
+(picture not saved: 安装教程1.1 22.jpg)(picture not saved: 安装教程1.1 25.jpg)
 
 If the slider is not on the same line, need to adjust the position, method: release one end fixed on two wheel screws on the optical axis, and then move the left slider, enables the slider located on the same line.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_23.jpg" alt="安装教程1.1_23.jpg" width="400"><img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_24.jpg" alt="安装教程1.1_24.jpg" width="400"><img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_25.jpg" alt="安装教程1.1_25.jpg" width="400">
+(picture not saved: 安装教程1.1 23.jpg)(picture not saved: 安装教程1.1 24.jpg)(picture not saved: 安装教程1.1 25.jpg)
 
 Confirm when finished, tighten the wheel screws again.
 
 ` Adjust the slide block on, such as left and right sliders to adjust the same, loosen the wheel screws on the end around the optical axis. Then move the falling blocks on repositioning, as shown in the following figure`
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_26.jpg" alt="安装教程1.1_26.jpg" width="400"><img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_27.jpg" alt="安装教程1.1_27.jpg" width="400"><img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_28.jpg" alt="安装教程1.1_28.jpg" width="400"><img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B1.1_25.jpg" alt="安装教程1.1_25.jpg" width="400">
+(picture not saved: 安装教程1.1 26.jpg)(picture not saved: 安装教程1.1 27.jpg)(picture not saved: 安装教程1.1 28.jpg)(picture not saved: 安装教程1.1 25.jpg)
 
 Confirm when finished, tighten the wheel screws again.
 
@@ -224,7 +224,7 @@ Confirm when finished, tighten the wheel screws again.
 
 Use tools to remove the bottom of the extruder screw, use the screw extruder installation location on the diagram, note extruder installation directions.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.6_1.jpg" alt="安装教程2.6_1.jpg" width="400">
+(picture not saved: 安装教程2.6 1.jpg)
 
 ### Assembly of Base Plate
 
@@ -239,7 +239,7 @@ Use tools to remove the bottom of the extruder screw, use the screw extruder ins
 
 Use 16mm screws to 5 floor mosaic, when you press the map display, sorted first and then left,
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.1_1.jpg" alt="安装教程2.1_1.jpg" width="400"> <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.1_2.jpg" alt="安装教程2.1_2.jpg" width="400">
+(picture not saved: 安装教程2.1 1.jpg) (picture not saved: 安装教程2.1 2.jpg)
 
 ### Assembly of Limit Switch of Z Stage
 
@@ -254,7 +254,7 @@ Materials
 
 The limit switches are installed in the location
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.2_1.jpg" alt="安装教程2.2_1.jpg" width="400"> <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.2_2.jpg" alt="安装教程2.2_2.jpg" width="400">
+(picture not saved: 安装教程2.2 1.jpg) (picture not saved: 安装教程2.2 2.jpg)
 
 ### Assembly of Aluminium Profile
 
@@ -268,7 +268,7 @@ Material: aluminum corner \*4 screw M3x15
 
 According to the following diagram to install aluminum angle on the base and tighten the screws, pay attention to the placement of angle aluminum, aluminum angle at both ends of the location. Angle aluminum corners and there may be a slight deviation, needed a little squeeze.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.3_1.jpg" alt="安装教程2.3_1.jpg" width="400"> <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.3_2.jpg" alt="安装教程2.3_2.jpg" width="400">
+(picture not saved: 安装教程2.3 1.jpg) (picture not saved: 安装教程2.3 2.jpg)
 
 ### Assembly "Base Plate" Module and Top Module Together:
 
@@ -283,7 +283,7 @@ Materials：
 
 Four aluminum corner into the top frame, you may need to slightly adjust the extrusion and then tighten the screws. After the completion of transfer modes and opacity
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.4_1.jpg" alt="安装教程2.4_1.jpg" width="400">
+(picture not saved: 安装教程2.4 1.jpg)
 
 ### Assembly of Stepper Motors for XY-Axle
 
@@ -299,9 +299,9 @@ Four aluminum corner into the top frame, you may need to slightly adjust the ext
 
 Use screws, and stainless steel pad column stepper motors are installed in the following location, note this loading step machines need to be small timing belt mounted on the optical axis stepper motor in the synchronization gear, when you screw on, do not tighten, stepping motor position needed to be adjusted to exactly synchronous with clamp in position and tighten the screws again.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.5_1.jpg" alt="安装教程2.5_1.jpg" width="400">
+(picture not saved: 安装教程2.5 1.jpg)
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.4_1.jpg" alt="安装教程2.4_1.jpg" width="400">
+(picture not saved: 安装教程2.4 1.jpg)
 
 ### Assembly of Nozzle
 
@@ -315,13 +315,13 @@ Use screws, and stainless steel pad column stepper motors are installed in the f
 
 graph location, placement of optical axis cannot be reversed. B. the nozzle cannot be reversed.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.7_1.jpg" alt="安装教程2.7_1.jpg" width="400">
+(picture not saved: 安装教程2.7 1.jpg)
 
 ` Slide the optical axis figure pressed into blocks, pay attention to do not too much force so as not to bend the ends of the optical axis, note the horizontal axis in `
 
 the left part of the length you want, touch the limit switch.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.7_2.jpg" alt="安装教程2.7_2.jpg" width="400"> <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.10_1.jpg" alt="安装教程2.10_1.jpg" width="400">
+(picture not saved: 安装教程2.7 2.jpg) (picture not saved: 安装教程2.10 1.jpg)
 
 ` Use the same method to install vertical to the optical axis, note, note when installing the vertical to the optical axis, due to the transverse axis has been fixed,`
 
@@ -329,11 +329,11 @@ the left part of the length you want, touch the limit switch.
 
 users need the patience to install, please ensure that the optical axis fixed.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.7_3.jpg" alt="安装教程2.7_3.jpg" width="400">
+(picture not saved: 安装教程2.7 3.jpg)
 
 ` White feed the other end into the top of the extruder hole`
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B2.7_4.jpg" alt="安装教程2.7_4.jpg" width="400">
+(picture not saved: 安装教程2.7 4.jpg)
 
 ## . Assembly of Z Stage
 
@@ -352,7 +352,7 @@ Flange linear bearing flange screw \*1 nut \*8 25mm \*2 test \*1 10MM motor nut 
 
 Below: a. Use screws on the flange linear bearings on z axis platform (in this case not just screws tightened), b. 25mm screws to mount the platform left empty, c. try pole motor nuts are fixed to the platform,
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.1_1.jpg" alt="安装教程3.1_1.jpg" width="400"> Note the platform opposite direction
+(picture not saved: 安装教程3.1 1.jpg) Note the platform opposite direction
 
 4.2 Platform baffle installation
 
@@ -366,11 +366,11 @@ Using platform\*1 bezel nut\*2
 
 ` 4.2-1 Remove the bezel, folded pattern:`
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.2_1.jpg" alt="安装教程3.2_1.jpg" width="400">
+(picture not saved: 安装教程3.2 1.jpg)
 
 ` 4.2-2  The nuts into the holes in the bezel,and screws using the tape, so as not to fall off.`
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.2_2.jpg" alt="安装教程3.2_2.jpg" width="400">
+(picture not saved: 安装教程3.2 2.jpg)
 
 4.3 Axis column
 
@@ -384,7 +384,7 @@ Use 12mm axis \*2 motor \*1
 
 Axis screw machine, bezel as figure into the platform shell, then mounted the platform by holes, pay attention to rod motor is test thread, manually rotate the mount.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.3_1.jpg" alt="安装教程3.3_1.jpg" width="400">
+(picture not saved: 安装教程3.3 1.jpg)
 
 4.4 Z-axis limit switch installation
 
@@ -399,7 +399,7 @@ Axis screw machine, bezel as figure into the platform shell, then mounted the pl
 
 Position mounting limit switches at the bottom, as shown in Figure
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.4_1.jpg" alt="安装教程3.4_1.jpg" width="400">
+(picture not saved: 安装教程3.4 1.jpg)
 
 4.5 Motor wire connection
 
@@ -410,7 +410,7 @@ Position mounting limit switches at the bottom, as shown in Figure
 
 Use stepping motor line connected to the extruder, XY and z axis motor shaft on the motor and limit switch at the bottom line and x-axis stepper motor wire into the Groove of the bottom step test will be pushed into the bottom of the motor, using the screws from the bottom plate fixed on the other side try pole step motor.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.5_1.jpg" alt="安装教程3.5_1.jpg" width="400"> <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.5_2.jpg" alt="安装教程3.5_2.jpg" width="400"> <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.5_3.jpg" alt="安装教程3.5_3.jpg" width="400">
+(picture not saved: 安装教程3.5 1.jpg) (picture not saved: 安装教程3.5 2.jpg) (picture not saved: 安装教程3.5 3.jpg)
 
 4.6 平台安装
 
@@ -425,11 +425,11 @@ Using white plastic mats \*2 screw \*6 locking-nuts 12mm \*4
 
 `4.6-1 Put the gasket in position on the map, and use the self-locking nuts and screws at both ends to the optical axis,`
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.6_1.1.jpg" alt="安装教程3.6_1.1.jpg" width="400">
+(picture not saved: 安装教程3.6 1.1.jpg)
 
 `4.6-2 Put the machine, and then tightening up the screws on the flange linear bearings and screws from the holes at the bottom of mount will hold the bezel.`
 
-` <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.6_2.11.jpg" alt="安装教程3.6_2.11.jpg" width="400">  <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.6_2.1.jpg" alt="安装教程3.6_2.1.jpg" width="400"> `
+` (picture not saved: 安装教程3.6 2.11.jpg)  (picture not saved: 安装教程3.6 2.1.jpg) `
 
 `4.7 Hot bed installation`
 
@@ -444,7 +444,7 @@ Using a hot bed\*1 spring\*3 platform nut\*3
 
 Hot-bed placed in the platform, and springs in hot screw at the bottom of the bed, three screws have to be placed on the hot bed springs.
 
-<img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.7_1.jpg" alt="安装教程3.7_1.jpg" width="400"> <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.7_2.jpg" alt="安装教程3.7_2.jpg" width="400"> <img src="../images/_/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B3.7_3.jpg" alt="安装教程3.7_3.jpg" width="400">
+(picture not saved: 安装教程3.7 1.jpg) (picture not saved: 安装教程3.7 2.jpg) (picture not saved: 安装教程3.7 3.jpg)
 
 ## . Iinstallation of Circuit
 
@@ -462,81 +462,81 @@ Use Switching \*1 power supply interface \*1
 
 Put switch on and the power connector into the base as in the figure, check power connector wiring, power has a digit, 12 negative and 34 positive, cannot make a mistake.
 
-`<img src="../images/4/49211.jpg" alt="49211.jpg" width="400"> <img src="../images/6/6914112.jpg" alt="6914112.jpg" width="400">`
+`(picture not saved: 49211.jpg) (picture not saved: 6914112.jpg)`
 
-`<img src="../images/4/4112.jpg" alt="4112.jpg" width="400"> <img src="../images/4/411.jpg" alt="411.jpg" width="400">`
+`(picture not saved: 4112.jpg) (picture not saved: 411.jpg)`
 
 Power interface switch red cable (one side is positive is negative), as shown below
 
-<img src="../images/4/412.jpg" alt="412.jpg" width="400">
+(picture not saved: 412.jpg)
 
 5.2 Put wear out the screws from the bottom holes, put on white plastic pad column and switch and power interface yellow cable connected to the circuit board in the below order, notice cannot be wrong here, otherwise it will burn out element. Board polarity, plus or minus plus or minus respectively from right to left, using the self-locking nuts to the circuit board fixed the following figure
 
-<img src="../images/4/423.jpg" alt="423.jpg" width="400"> <img src="../images/4/424.jpg" alt="424.jpg" width="400">
+(picture not saved: 423.jpg) (picture not saved: 424.jpg)
 
-<img src="../images/4/4134312.jpg" alt="4134312.jpg" width="400">
+(picture not saved: 4134312.jpg)
 
 5.3 Circuit wiring
 
 Hot bed of chart position into two red lines in circuit boards, no distinction between positive and negative.
 
-<img src="../images/4/435.jpg" alt="435.jpg" width="400">
+(picture not saved: 435.jpg)
 
 And then head of the two red lines on the Access Board, there is no distinction between positive and negative, as shown below:
 
-<img src="../images/4/435.jpg" alt="435.jpg" width="400"> <img src="../images/4/45.jpg" alt="45.jpg" width="400">
+(picture not saved: 435.jpg) <img src="../images/4/45.jpg" alt="45.jpg" width="400">
 
 And then head of the two red lines on the Access Board, there is no distinction between positive and negative, as shown below:
 
 Blue and white circuit board on the spray nozzle, pay attention to two white lines here the nozzle cannot be mistaken, the blue line is positive, the white line for cathode do not wrong.
 
-<img src="../images/4/436.jpg" alt="436.jpg" width="400">
+(picture not saved: 436.jpg)
 
 Will head red and white lines connected to the circuit board, the red line is positive, the white line is negative, as shown in figure.
 
-<img src="../images/4/437.jpg" alt="437.jpg" width="400">
+(picture not saved: 437.jpg)
 
 The x axis limit switch connected to the circuit board, note that here to require users to identify the x axis, y axis and z axis limit switch wires. When a printer is to place, move up and down the z axis of the platform, sprinklers, vertical y axis, sprinklers lateral movement for the x axis. Installation on the roof at the top limit switch the limit switch for the x-axis, side plate for the y axis on the limit switch.
 
-<img src="../images/4/4399.jpg" alt="4399.jpg" width="400"><img src="../images/4/438.jpg" alt="438.jpg" width="400"> <img src="../images/4/439.jpg" alt="439.jpg" width="400"> <img src="../images/4/4310.jpg" alt="4310.jpg" width="400">
+(picture not saved: 4399.jpg)(picture not saved: 438.jpg) (picture not saved: 439.jpg) (picture not saved: 4310.jpg)
 
 Put the nozzle in hot temperature-sensing line access circuit, as shown in Figure
 
-<img src="../images/_/%E6%B8%A9%E5%BA%A6%E6%84%9F%E5%BA%94.jpg" alt="温度感应.jpg" width="400"> <img src="../images/5/5648.jpg" alt="5648.jpg" width="400">
+(picture not saved: 温度感应.jpg) (picture not saved: 5648.jpg)
 
 X y z circuit of stepper motor and extruder, pictured below, note below in order from right to left in order for the x axis, y axis and z axis extruder. Here required the user to judge for themselves the x axis, y axis and z axis and wire extruder. When a printer is to place, move up and down the z axis of the platform, sprinklers, vertical y axis, sprinklers lateral movement for the x axis. Installed at the top back of the extruder.
 
-<img src="../images/_/%E7%94%B5%E6%9C%BA%E7%BA%BF%E5%BA%8F.jpg" alt="电机线序.jpg" width="400">
+(picture not saved: 电机线序.jpg)
 
-<img src="../images/4/4311.jpg" alt="4311.jpg" width="400">
+(picture not saved: 4311.jpg)
 
 Screen to access the circuit board
 
-<img src="../images/4/4315.jpg" alt="4315.jpg" width="400">
+(picture not saved: 4315.jpg)
 
 5.4 The installation screen
 
 Take out the screens using the self-locking nuts installed in the lower chart position, and will wear out in the line up from the bottom of the screen holes, attention please carefully screen line through the hole to avoid screen cable is damaged.
 
-`<img src="../images/4/41a12.jpg" alt="41a12.jpg" width="400"> <img src="../images/4/41aas12.jpg" alt="41aas12.jpg" width="400">   <img src="../images/4/4316.jpg" alt="4316.jpg" width="400">`
+`(picture not saved: 41a12.jpg) (picture not saved: 41aas12.jpg)   (picture not saved: 4316.jpg)`
 
 Last access lamp with as figure will lamp with posted into figure in the angle aluminum inside, will lamp with line from base hole bit in the through, note here needed note lamp with power line of location, user posted lamp with Qian please first judge lamp with power line placed location, if location placed improper may led to power line length insufficient, cannot access circuit board, lamp with plus or minus very also cannot received wrong, user needed view lamp with interface at plus or minus mark, circuit board wiring following, note circuit board power out plus or minus very, by Shang to Xia respectively for negative plus or minus are.
 
-<img src="../images/4/4317.jpg" alt="4317.jpg" width="400"> <img src="../images/4/4318.jpg" alt="4318.jpg" width="400">
+(picture not saved: 4317.jpg) (picture not saved: 4318.jpg)
 
 ## . Safety Confirmation before Power On
 
 6.1 Check whether the power supply polarity.
 
-<img src="../images/5/511.jpg" alt="511.jpg" width="400"> <img src="../images/5/5111.jpg" alt="5111.jpg" width="400">
+(picture not saved: 511.jpg) (picture not saved: 5111.jpg)
 
 6.2 Fan polarity is reversed.
 
-<img src="../images/5/521.jpg" alt="521.jpg" width="400">
+(picture not saved: 521.jpg)
 
 6.3 Check motor drive module installed.
 
-<img src="../images/5/531.jpg" alt="531.jpg" width="400">
+(picture not saved: 531.jpg)
 
 6.4 There is no short circuit where the touch line, there are no exposed wires and connectors.
 
@@ -544,47 +544,47 @@ After you confirm the above 4 points no problem, you can plug in the machine, an
 
 ## . Function Test
 
-7.1 Boot to normal, the screen displays correctly. <img src="../images/6/611.jpg" alt="611.jpg" width="400">
+7.1 Boot to normal, the screen displays correctly. (picture not saved: 611.jpg)
 
 7.2 LED lighting OK
 
-<img src="../images/6/612.jpg" alt="612.jpg" width="400">
+(picture not saved: 612.jpg)
 
 7.3 Temperature OK
 
-<img src="../images/6/613.jpg" alt="613.jpg" width="400">
+(picture not saved: 613.jpg)
 
 7.4 Nozzle cooling fan (behind the head) operation OK
 
-<img src="../images/6/614.jpg" alt="614.jpg" width="400">
+(picture not saved: 614.jpg)
 
 7.5 Nozzle heating OK
 
-<img src="../images/6/615.jpg" alt="615.jpg" width="400"><img src="../images/6/611%C2%B75.jpg" alt="611·5.jpg" width="400"><img src="../images/6/6215.jpg" alt="6215.jpg" width="400">
+(picture not saved: 615.jpg)(picture not saved: 611·5.jpg)(picture not saved: 6215.jpg)
 
 7.6 Hot bed OK
 
-<img src="../images/6/616.jpg" alt="616.jpg" width="400"><img src="../images/6/6178.jpg" alt="6178.jpg" width="400"><img src="../images/6/61546.jpg" alt="61546.jpg" width="400">
+(picture not saved: 616.jpg)(picture not saved: 6178.jpg)(picture not saved: 61546.jpg)
 
 7.7 Models cooling fan (left side) OK
 
-<img src="../images/6/617.jpg" alt="617.jpg" width="400"> <img src="../images/6/6157.jpg" alt="6157.jpg" width="400">
+(picture not saved: 617.jpg) (picture not saved: 6157.jpg)
 
 7.8 Back to the original point OK
 
-<img src="../images/6/618.jpg" alt="618.jpg" width="400">
+(picture not saved: 618.jpg)
 
 7.9 E-axis extruder movement OK
 
-<img src="../images/6/61219.jpg" alt="61219.jpg" width="400"><img src="../images/6/61319.jpg" alt="61319.jpg" width="400"><img src="../images/6/64519.jpg" alt="64519.jpg" width="400"><img src="../images/6/61229.jpg" alt="61229.jpg" width="400"><img src="../images/6/61139.jpg" alt="61139.jpg" width="400">
+(picture not saved: 61219.jpg)(picture not saved: 61319.jpg)(picture not saved: 64519.jpg)(picture not saved: 61229.jpg)(picture not saved: 61139.jpg)
 
 7.10 USB online OK
 
-<img src="../images/6/6110.jpg" alt="6110.jpg" width="400"> <img src="../images/6/611120.jpg" alt="611120.jpg" width="400">
+(picture not saved: 6110.jpg) (picture not saved: 611120.jpg)
 
 7.11 SD card reader OK
 
-<img src="../images/6/6111.jpg" alt="6111.jpg" width="400"> <img src="../images/6/6123411.jpg" alt="6123411.jpg" width="400">
+(picture not saved: 6111.jpg) (picture not saved: 6123411.jpg)
 
 ---
 

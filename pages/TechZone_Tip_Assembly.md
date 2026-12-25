@@ -149,7 +149,7 @@ I use a small screw driver to press them into the connections. I STRONGLY recomm
 
 ## Firmware Files
 
-You will need to install firware from <a href="../images/T/TechZone_gen_3_firmware.zip%E2%80%8E">this zip</a> file for this A-D to work.
+You will need to install firware from <a href="../images/T/TechZone_gen_3_firmware.zip">this zip</a> file for this A-D to work.
 
 This firmware is for the RepRap Host software and probably won't work with Makerbot's Replicatorg software (you are welcome to try and let me know). Kurt (the programmer for TechZoneCommunications) has created <a href="../pages/TechZone_A-D_With_OneWire.md"> this great page</a>, which explains all the software changes we have made to the firmware. There is also a schematic for the adapter on that page.
 

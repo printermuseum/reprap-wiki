@@ -5,7 +5,7 @@
 |  |  |
 |----|----|
 | description | Collection of software helpful for milling PCBs and their application to RepRap |
-| image | <img src="../images/3/30_deg_0%2C2_deep.jpeg" alt="30_deg_0,2_deep.jpeg" width="260"> |
+| image | <img src="../images/3/30_deg_0,2_deep.jpeg" alt="30_deg_0,2_deep.jpeg" width="260"> |
 | author | Traumflug |
 | categories | Electronics, PCB/Circuitry Making |
 | status | Concept |
@@ -656,7 +656,7 @@ Whatever you can mill, will work, of course.
 
 ## Examples made on a WolfStrap
 
-<img src="../images/3/30_deg_0%2C2_deep.jpeg" alt="30_deg_0,2_deep.jpeg" width="400">
+<img src="../images/3/30_deg_0,2_deep.jpeg" alt="30_deg_0,2_deep.jpeg" width="400">
 
 This shows a PCB for an <a href="../pages/OptoEndstop_2_1.md"> Opto Endstop 2.1</a>, modified to be single-sided: path widths 0.5 mm, Restring 40% (about 0.32 mm). GCode generator was pcbgcode on Eagle, milling depth set to 0.2 mm, mill path width set to 0.36 mm. Milling tool for the paths was a 30 deg engraving tip, a 0.7 mm drill for all small holes and an 1.0 mm end mill for the bigger holes and for the outer cut.
 

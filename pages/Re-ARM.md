@@ -40,9 +40,9 @@ The logical pin numbers in the gallery are Marlin.
 - <img src="../images/R/Re-ARM_left_Rev_2.jpg" alt="Re-ARM left Rev 2.jpg" width="240">
 - <img src="../images/R/Re-ARM_bottom_Rev_3.jpg" alt="Re-ARM bottom Rev 3.jpg" width="240">
 - <img src="../images/R/Re-ARM_right_Rev_2.jpg" alt="Re-ARM right Rev 2.jpg" width="240">
-- <img src="../images/R/Re-ARM_J7%2C_J9_%26_J10_none_selected.jpg" alt="Re-ARM J7, J9 &amp; J10 none selected.jpg" width="240">
-- <img src="../images/R/Re-ARM_J7%2C_J9_%26_J10_Left_with_text.jpg" alt="Re-ARM J7, J9 &amp; J10 Left with text.jpg" width="240">
-- <img src="../images/R/Re-ARM_J7%2C_J9_%26_J10_right_with_text.jpg" alt="Re-ARM J7, J9 &amp; J10 right with text.jpg" width="240">
+- <img src="../images/R/Re-ARM_J7,_J9_&_J10_none_selected.jpg" alt="Re-ARM J7, J9 &amp; J10 none selected.jpg" width="240">
+- <img src="../images/R/Re-ARM_J7,_J9_&_J10_Left_with_text.jpg" alt="Re-ARM J7, J9 &amp; J10 Left with text.jpg" width="240">
+- <img src="../images/R/Re-ARM_J7,_J9_&_J10_right_with_text.jpg" alt="Re-ARM J7, J9 &amp; J10 right with text.jpg" width="240">
 - <img src="../images/R/Re-ARM_LCD_adapter.jpg" alt="Re-ARM LCD adapter.jpg" width="240">
 - <img src="../images/R/Re-ARM_LCD_adapter_MKS_Rev_4.jpg" alt="Re-ARM LCD adapter MKS Rev 4.jpg" width="240">
 
@@ -123,7 +123,7 @@ NOTE - The mega2560 pinout used two SPI channels but the Re-ARM only routes one 
 
 # Schematic
 
-- <a href="../images/R/Re_ARM_Schematic.pdf_%E2%80%8E">Re_ARM_Schematic.pdf ‎</a>
+- <a href="../images/R/Re_ARM_Schematic.pdf_">Re_ARM_Schematic.pdf ‎</a>
 
 # CROSS REFERENCE: Arduino logical pin & port_pin
 

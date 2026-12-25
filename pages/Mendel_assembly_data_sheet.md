@@ -16,7 +16,7 @@ Current tabs on the data sheet include:
 
 The following download is in [Open Office format](http://www.openoffice.org/):
 
-- <a href="../images/M/Mendel-m4-assembly-data-sheet.ods%E2%80%8E">Mendel-m4-assembly-data-sheet.ods‎</a>
+- <a href="../images/M/Mendel-m4-assembly-data-sheet.ods">Mendel-m4-assembly-data-sheet.ods‎</a>
 
 If you are prepared to share any improvements you find along the way please check out the following section.
 

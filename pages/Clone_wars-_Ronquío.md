@@ -402,7 +402,7 @@ Cura is a software that will allow us to convert STL files containing 3D design 
 |----|----|----|----|
 | \| <img src="../images/E/Escudo_Bit_UJAxp.gif" alt="Escudo Bit UJAxp.gif" width="150"> (*Click to zoom*) | \| <img src="../images/E/Escudo_UJA.PNG" alt="Escudo UJA.PNG" width="150"> (*Click to zoom*) | \| <img src="../images/R/R_acople_bowden.JPG" alt="R acople bowden.JPG" width="150"> (*Click to zoom*) | \| <img src="../images/R/R_29_abril.JPG" alt="R 29 abril.JPG" width="150"> (*Click to zoom*) |
 
-- <img src="../images/P/Piezas_Tron%26Co.JPG" alt="Piezas Tron&amp;Co.JPG" width="240">
+- <img src="../images/P/Piezas_Tron&Co.JPG" alt="Piezas Tron&amp;Co.JPG" width="240">
 - <img src="../images/R/R-triangulos.JPG" alt="R-triangulos.JPG" width="240">
 - <img src="../images/R/R-frontal.JPG" alt="R-frontal.JPG" width="240">
 - <img src="../images/D/DSC01923.JPG" alt="DSC01923.JPG" width="240">

@@ -24,7 +24,7 @@ Gustavo "Crispy" Blanco
 
 ## The Crispy HotEnd
 
-<a href="../images/P/P6170151_-1024x768-.JPG%E2%80%8E">P6170151 -1024x768-.JPG‎</a>
+<a href="../images/P/P6170151_-1024x768-.JPG">P6170151 -1024x768-.JPG‎</a>
 
 ## Watch it in action
 
@@ -32,7 +32,7 @@ Gustavo "Crispy" Blanco
 
 ## The HotEnd Disassembled
 
-<a href="../images/A/Allparts.jpg_%E2%80%8E">Allparts.jpg ‎</a>
+<a href="../images/A/Allparts.jpg_.jpg">Allparts.jpg ‎</a>
 
 ## BOM (Build of Materials)
 

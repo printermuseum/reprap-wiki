@@ -57,7 +57,7 @@ Procedure for generating corrected .stl files from Solidworks:
 - Save the file with a slightly different name and with the extension of .stl
 - Open RepRap.jar (or run the program from Eclipse) and load the part file to verify
 
-<img src="../images/C/CartesianBOM-RPpartsglossary.JPG" alt="CartesianBOM-RPpartsglossary.JPG" width="250">
+(picture not saved: CartesianBOM-RPpartsglossary.JPG)
 
 ---
 

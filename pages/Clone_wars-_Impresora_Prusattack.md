@@ -10,7 +10,7 @@ Impresora 3D Prusa i3 Hephestos (BQ).
 
 - <center>
 
-  <img src="../images/C/CW470-Prusattack.jpg" alt="CW470-Prusattack.jpg" width="350">
+  (picture not saved: CW470-Prusattack.jpg)
 
   </center>
 
@@ -58,7 +58,7 @@ Impresora 3D Prusa i3 Hephestos (BQ).
 
 - <center>
 
-  <img src="../images/C/CW470-Prusattack.jpg" alt="CW470-Prusattack.jpg" width="150">
+  (picture not saved: CW470-Prusattack.jpg)
 
   </center>
 

@@ -6,7 +6,7 @@
 |----|----|
 | name | MTM Snap |
 | status | experimental |
-| image | <img src="../images/H/Http%3A//mtm.cba.mit.edu/machines/mtm_snap-lock/002/mtm_snap-lock.jpg" alt="http://mtm.cba.mit.edu/machines/mtm_snap-lock/002/mtm_snap-lock.jpg" width="260"> |
+| image | (picture not saved: mtm snap-lock.jpg) |
 | description | a Snap-Together Desktop CNC Milling Machine |
 | license | ??? |
 | author | ??? |

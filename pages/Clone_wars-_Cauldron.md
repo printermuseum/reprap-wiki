@@ -96,7 +96,7 @@ Cauldron es fruto de la primera donación de piezas de Carbonite. Como buen cald
 
 - <img src="../images/2/20130410_DNAmodelAcetonePostProcessing.jpg" alt="20130410_DNAmodelAcetonePostProcessing.jpg" width="240"> **10/04/2013**: Pruebas de post-procesado con vapores de acetona sobre un modelo de ADN.
 - <img src="../images/2/20130410_FirstTestsWithAcetone.jpg" alt="20130410_FirstTestsWithAcetone.jpg" width="240"> **10/04/2013**: Primeras puebas de post-procesado con vapores de acetona sobre un fragmento de la helicasa MCM ([EMDB:1134](http://www.ebi.ac.uk/emdb-srv/atlas/1134_visualization.html))
-- <a href="../images/_/.">.</a>
+- . (file not saved)
 - <img src="../images/2/20130406_CauldronAtPrinterPartyAlcaBot.jpg" alt="20130406_CauldronAtPrinterPartyAlcaBot.jpg" width="240"> **06-07/04/2013**: Cauldron asiste a la [Printer Party](http://asimov.depeca.uah.es/robotica/mod/resource/view.php?id=416) organizada por [AlcaBot 2013](http://asimov.depeca.uah.es/robotica/), y participa imprimiendo piezas para el taller [TuBot](http://asimov.depeca.uah.es/robotica/mod/resource/view.php?id=420).
 - <img src="../images/2/20130309_Cauldron_4thPrusaIT2Set.jpg" alt="20130309_Cauldron_4thPrusaIT2Set.jpg" width="240"> **19/Mar/2013**: Completado el cuarto juego de piezas para Prusa IT2.
 - <img src="../images/2/20130219_Cauldron_3JuegoPiezasPrusaIT2.jpg" alt="20130219_Cauldron_3JuegoPiezasPrusaIT2.jpg" width="240"> **18/Feb/2013**: Se comienza la impresión del 3er juego de piezas Prusa IT2. En este caso para un Trueque PxP con Carlos Rodriguez.

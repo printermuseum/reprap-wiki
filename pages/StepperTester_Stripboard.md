@@ -20,7 +20,7 @@ For those of you needing more precise instructions, here are close-up photos tak
 
 <center>
 
-[<img src="../images/C/Cache-dsc03128.jpg" alt="cache-dsc03128.jpg" width="250">](http://picasaweb.google.co.uk/VikOlliver/RepRap02/photo#5075447394259412786)
+[(picture not saved: Cache-dsc03128.jpg)](http://picasaweb.google.co.uk/VikOlliver/RepRap02/photo#5075447394259412786)
 
 </center>
 

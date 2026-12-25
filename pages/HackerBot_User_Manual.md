@@ -123,7 +123,7 @@ PLA:
 
 Firmware is [ErikZalm Marlin](https://github.com/ErikZalm/Marlin)
 
-example firmware for v1.3 can be downloaded here: <a href="../images/M/Marlin.rar">Marlin.rar</a>
+example firmware for v1.3 can be downloaded here: Marlin.rar (file not saved)
 
 ## Maintenance
 

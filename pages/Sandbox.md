@@ -17,11 +17,11 @@ End of math stuff
 
 (please don't actually upload these files)
 
-<img src="../images/S/SomePicture.jpeg" alt="SomePicture.jpeg">
+(picture not saved: SomePicture.jpeg)
 
-<img src="../images/S/SomePicture.jpg" alt="SomePicture.jpg">
+(picture not saved: SomePicture.jpg)
 
-<img src="../images/S/SomePicture.png" alt="SomePicture.png">
+(picture not saved: SomePicture.png)
 
 ## Testing non-picture files
 

@@ -48,11 +48,11 @@ RAMPSXB is an expansion board for the RAMPS that adds 4 more stepper drivers, 4 
 
 Begin by attaching A4988 or DRV8825 drivers into their carriages. After that, socket the RAMPSXB to the RAMPS
 
-<img src="../images/A/AMS_RAMPSXB_2.jpeg" alt="AMS_RAMPSXB_2.jpeg" width="400">
+(picture not saved: AMS RAMPSXB 2.jpeg)
 
 And that's it, the RAMPS is now ready for 4 more extruders!
 
-<img src="../images/A/AMS_RAMPSXB_3.jpeg" alt="AMS_RAMPSXB_3.jpeg" width="400">
+(picture not saved: AMS RAMPSXB 3.jpeg)
 
 ### Firmware Changes
 

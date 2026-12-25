@@ -6,7 +6,7 @@
 
 - J. Gwamuri, B. T. Wittbrodt, N. C. Anzalone, J.M. Pearce. “[Reversing the Trend of Large Scale and Centralization in Manufacturing: The Case of Distributed Manufacturing of Customizable 3-D-Printable Self-Adjustable Glasses](http://www.librelloph.com/challengesinsustainability/article/view/cis-2-1-30)”, *Challenges in Sustainability* **2**(1), pp. 30-40 (2014). DOI: <http://dx.doi.org/10.12924/cis2014.02010030> [open access](https://www.academia.edu/9747930/Reversing_the_Trend_of_Large_Scale_and_Centralization_in_Manufacturing_The_Case_of_Distributed_Manufacturing_of_Customizable_3-D-Printable_Self-Adjustable_Glasses)
 
-<img src="../images/C/Custom-glass.png" alt="Custom-glass.png" width="500">
+(picture not saved: Custom-glass.png)
 
 ## Abstract
 

@@ -175,7 +175,7 @@ Une utilisation hors de ces conditions risque de causer des dommages à la machi
 
 ### Câble 1
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** cosse 4,8mm (+ isolant) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** cosse 6,35mm (+ isolant)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** cosse 4,8mm (+ isolant) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** cosse 6,35mm (+ isolant)
 
 - <img src="../images/P/Plug-1.jpg" alt="Plug-1.jpg" width="240"> coupez 10cm de câble rouge et dénudez les extrémités
 - <img src="../images/P/Plug-2.jpg" alt="Plug-2.jpg" width="240"> n'oubliez pas de placer les isolants sur le câble avant de positionner les cosses (attention à ce que la taille de l'isolant corresponde à la taille des cosses)
@@ -185,7 +185,7 @@ Une utilisation hors de ces conditions risque de causer des dommages à la machi
 
 ### Câble 2
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** cosse 4,8mm (+ isolant) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** cosse 6,35mm (+ isolant)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** cosse 4,8mm (+ isolant) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** cosse 6,35mm (+ isolant)
 
 - <img src="../images/P/Plug-6.jpg" alt="Plug-6.jpg" width="240"> coupez 10cm de câble rouge et dénudez les extrémités
 - <img src="../images/P/Plug-7.jpg" alt="Plug-7.jpg" width="240"> sertissez fermement une cosse de 4,8mm d'un côté et une cosse de 6,35mm de l'autre
@@ -193,21 +193,21 @@ Une utilisation hors de ces conditions risque de causer des dommages à la machi
 
 ### Câble 3
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** cosse 4,8mm (+ isolant)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** cosse 4,8mm (+ isolant)
 
 - <img src="../images/P/Plug-9.jpg" alt="Plug-9.jpg" width="240"> prenez les 25cm restants de câble noir et dénudez les extrémités
 - <img src="../images/P/Plug-10.jpg" alt="Plug-10.jpg" width="240"> sertissez fermement la cosse de 4,8mm d'un côté du câble et rabattez l'isolant
 
 ### Câble 4
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** cosse 4,8mm (+ isolant)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** cosse 4,8mm (+ isolant)
 
 - <img src="../images/P/Plug-11.jpg" alt="Plug-11.jpg" width="240"> prenez les 24cm restants de câble rouge et dénudez les extrémités
 - <img src="../images/P/Plug-12.jpg" alt="Plug-12.jpg" width="240"> sertissez fermement la cosse de 4,8mm d'un côté du câble et rabattez l'isolant
 
 ### Câble 5
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** cosse 6,35mm (+ isolant)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** cosse 6,35mm (+ isolant)
 
 - <img src="../images/P/Plug-13.jpg" alt="Plug-13.jpg" width="240"> prenez le câble vert de 25cm et dénudez les extrémités
 - <img src="../images/P/Plug-14.jpg" alt="Plug-14.jpg" width="240"> sertissez fermement la cosse de 6,35mm d'un côté du câble et rabattez l'isolant

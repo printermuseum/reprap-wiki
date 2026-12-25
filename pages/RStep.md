@@ -26,7 +26,7 @@ There is no reason it can't be used with the reprap arudino software. It still n
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| Your-File-Name | RSTEP ELECTRONICS BOARDS | These are the unknown-CAD files you need to make the boards. | <a href="../images/R/Rstep_boards.xml.zip">.xml.zip</a>, <a href="../images/R/Rstep_boards.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | RSTEP ELECTRONICS BOARDS | These are the unknown-CAD files you need to make the boards. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
 |  |  |  |  |  |
 
 `Please edit this and click the links to put in your own files! --`<a href="User:Sebastien_Bailard"><code>Sebastien Bailard</code></a>` 08:34, 10 September 2010 (UTC)`

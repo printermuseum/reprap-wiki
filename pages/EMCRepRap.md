@@ -40,7 +40,7 @@ Riding on the G-Code based tool-chains being developed this project provides som
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">[RepRap EMC2 Forum/Mailing List](http://forums.reprap.org/feed.php?155)
+(picture not saved: 20px-Exquisite-khelpcenter.png)[RepRap EMC2 Forum/Mailing List](http://forums.reprap.org/feed.php?155)
 
 </h2>
 

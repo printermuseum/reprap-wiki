@@ -34,7 +34,7 @@ Esta sección describe lo que necesitas para construir un extrusor para ser inst
 
 Los archivos de diseño (AoI, STLs, y el conjunto completo de RFO para impresión inmediata) están en: [En el repositorio de archivos aquí](http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/mendel/mechanics/solid-models/extruders/geared-pinch-wheel/).
 
-Esta foto muestra todas las partes (algunas parcialmente ensambladas) Excepto para los dos tornillos M4x20 que sujetan el extrusor al soporte móvil del eje X del RepRap Mendel. <a href="../images/8/800px-Bom-index.jpg%E2%80%8E">800px-Bom-index.jpg‎</a>
+Esta foto muestra todas las partes (algunas parcialmente ensambladas) Excepto para los dos tornillos M4x20 que sujetan el extrusor al soporte móvil del eje X del RepRap Mendel. <a href="../images/8/800px-Bom-index.jpg">800px-Bom-index.jpg‎</a>
 
 |          |                       |              |
 |----------|-----------------------|--------------|

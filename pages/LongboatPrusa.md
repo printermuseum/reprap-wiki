@@ -27,23 +27,23 @@ This is not the version shipped by thereprapstore in 2012! If you are looking fo
 
 | Quantity | Description            | Type | Comments | Diagram  |
 |----------|------------------------|------|----------|----------|
-| 4        | coupling               | RP   |          | <img src="../images/M/Motor-coupling.bmp" alt="Motor-coupling.bmp" width="200">  |
-| 8        | LM8UU holder           | RP   |          | <img src="../images/L/LM8UU-holder.bmp" alt="LM8UU-holder.bmp" width="200">  |
-| 3        | endstop-holder         | RP   |          | <img src="../images/E/Endstop-holder.bmp" alt="endstop-holder.bmp" width="200">  |
-| 1        | LM8UU x-end-idler      | RP   |          | <img src="../images/X/X-end-idler.bmp" alt="X-end-idler.bmp" width="200">  |
-| 1        | LM8UU x-end-motor      | RP   |          | <img src="../images/X/X-end-motor.bmp" alt="X-end-motor.bmp" width="200">  |
-| 1        | y motor bracket        | RP   |          | <img src="../images/Y/Y-motor-mount.bmp" alt="Y-motor-mount.bmp" width="200">  |
-| 2        | z motor-mount          | RP   |          | <img src="../images/Z/Z-motor-mount.bmp" alt="Z-motor-mount.bmp" width="200">  |
-| 4        | belt clamp             | RP   |          | <img src="../images/B/Belt-clamp.bmp" alt="belt-clamp.bmp" width="200">  |
-| 8        | bar clamp              | RP   |          | <img src="../images/B/Bar-clamp.bmp" alt="bar-clamp.bmp" width="200">  |
-| 2        | rod clamp              | RP   |          | <img src="../images/R/Rod-clamp.bmp" alt="rod-clamp.bmp" width="200"> |
-| 2        | pulley                 | RP   |          | <img src="../images/P/Pulley.bmp" alt="pulley.bmp" width="200"> |
-| 4        | frame-vertex with foot | RP   |          | <img src="../images/F/Frame-verte-with-foot.bmp" alt="frame-verte-with-foot.bmp" width="200"> |
-| 2        | frame-vertex           | RP   |          | <img src="../images/F/Frame-vertex.bmp" alt="frame-vertex.bmp" width="200"> |
-| 1        | extruder block         | RP   |          | <img src="../images/E/Extruder-block.bmp" alt="extruder-block.bmp" width="200"> |
-| 1        | extruder idler block   | RP   |          | <img src="../images/E/Extruder-idler-block.bmp" alt="extruder-idler-block.bmp" width="200"> |
-| 1        | drive gear             | RP   |          | <img src="../images/D/Drive-gear.bmp" alt="drive-gear.bmp" width="200"> |
-| 1        | hub gear               | RP   |          | <img src="../images/H/Hub-gear.bmp" alt="hub-gear.bmp" width="200"> |
+| 4        | coupling               | RP   |          | <img src="../images/M/Motor-coupling.bmp.png" alt="Motor-coupling.bmp" width="200">  |
+| 8        | LM8UU holder           | RP   |          | <img src="../images/L/LM8UU-holder.bmp.png" alt="LM8UU-holder.bmp" width="200">  |
+| 3        | endstop-holder         | RP   |          | <img src="../images/E/Endstop-holder.bmp.png" alt="endstop-holder.bmp" width="200">  |
+| 1        | LM8UU x-end-idler      | RP   |          | <img src="../images/X/X-end-idler.bmp.png" alt="X-end-idler.bmp" width="200">  |
+| 1        | LM8UU x-end-motor      | RP   |          | <img src="../images/X/X-end-motor.bmp.png" alt="X-end-motor.bmp" width="200">  |
+| 1        | y motor bracket        | RP   |          | <img src="../images/Y/Y-motor-mount.bmp.png" alt="Y-motor-mount.bmp" width="200">  |
+| 2        | z motor-mount          | RP   |          | <img src="../images/Z/Z-motor-mount.bmp.png" alt="Z-motor-mount.bmp" width="200">  |
+| 4        | belt clamp             | RP   |          | <img src="../images/B/Belt-clamp.bmp.png" alt="belt-clamp.bmp" width="200">  |
+| 8        | bar clamp              | RP   |          | <img src="../images/B/Bar-clamp.bmp.png" alt="bar-clamp.bmp" width="200">  |
+| 2        | rod clamp              | RP   |          | <img src="../images/R/Rod-clamp.bmp.png" alt="rod-clamp.bmp" width="200"> |
+| 2        | pulley                 | RP   |          | <img src="../images/P/Pulley.bmp.png" alt="pulley.bmp" width="200"> |
+| 4        | frame-vertex with foot | RP   |          | <img src="../images/F/Frame-verte-with-foot.bmp.png" alt="frame-verte-with-foot.bmp" width="200"> |
+| 2        | frame-vertex           | RP   |          | <img src="../images/F/Frame-vertex.bmp.png" alt="frame-vertex.bmp" width="200"> |
+| 1        | extruder block         | RP   |          | <img src="../images/E/Extruder-block.bmp.png" alt="extruder-block.bmp" width="200"> |
+| 1        | extruder idler block   | RP   |          | <img src="../images/E/Extruder-idler-block.bmp.png" alt="extruder-idler-block.bmp" width="200"> |
+| 1        | drive gear             | RP   |          | <img src="../images/D/Drive-gear.bmp.png" alt="drive-gear.bmp" width="200"> |
+| 1        | hub gear               | RP   |          | <img src="../images/H/Hub-gear.bmp.png" alt="hub-gear.bmp" width="200"> |
 
 ### Smooth Rod
 
@@ -104,15 +104,15 @@ This is not the version shipped by thereprapstore in 2012! If you are looking fo
 
 - 1x 4mm aluminium heated print bed
 
-<img src="../images/P/Print-bed.jpg" alt="print-bed.jpg" width="100"> <a href="../images/L/Longboat-Prusa-heated-print-bed.dxf">Longboat-Prusa-heated-print-bed.dxf</a>
+(picture not saved: Print-bed.jpg) Longboat-Prusa-heated-print-bed.dxf (file not saved)
 
 - 1x 4mm aluminium X-plate
 
-<img src="../images/X/X-plate.jpg" alt="x-plate.jpg" width="200"> <a href="../images/L/Longboat-Prusa-X-Plate.dxf">Longboat-Prusa-X-Plate.dxf</a>
+(picture not saved: X-plate.jpg) Longboat-Prusa-X-Plate.dxf (file not saved)
 
 - 1x 4mm aluminium Y-plate
 
-<img src="../images/Y/Y-plate.jpg" alt="y-plate.jpg" width="200"> <a href="../images/L/Longboat-Prusa-Y-Plate.dxf">Longboat-Prusa-Y-Plate.dxf</a>
+(picture not saved: Y-plate.jpg) Longboat-Prusa-Y-Plate.dxf (file not saved)
 
 ### Heated bed parts
 
@@ -161,9 +161,9 @@ NOTE: Even if you have assembled a RepRap Prusa before please read these instruc
 
 ##### Components
 
-- 4x Frame Vertex with foot<img src="../images/F/Frame-verte-with-foot.bmp" alt="frame-verte-with-foot.bmp"> borderless
-- 2x Frame Vertex <img src="../images/F/Frame-vertex.bmp" alt="frame-vertex.bmp"> borderless
-- 2x Bar clamps <img src="../images/B/Bar-clamp.bmp" alt="bar-clamp.bmp"> borderless
+- 4x Frame Vertex with foot<img src="../images/F/Frame-verte-with-foot.bmp.png" alt="frame-verte-with-foot.bmp"> borderless
+- 2x Frame Vertex <img src="../images/F/Frame-vertex.bmp.png" alt="frame-vertex.bmp"> borderless
+- 2x Bar clamps <img src="../images/B/Bar-clamp.bmp.png" alt="bar-clamp.bmp"> borderless
 
 <!-- -->
 
@@ -201,8 +201,8 @@ Place each frame flat on you desk, using your ruler tighten the nuts until each 
 
 ##### Components
 
-- 4x Bar clamps <img src="../images/B/Bar-clamp.bmp" alt="bar-clamp.bmp"> borderless
-- 1x Y Motor bracket <img src="../images/Y/Y-motor-mount.bmp" alt="Y-motor-mount.bmp" width="200">
+- 4x Bar clamps <img src="../images/B/Bar-clamp.bmp.png" alt="bar-clamp.bmp"> borderless
+- 1x Y Motor bracket <img src="../images/Y/Y-motor-mount.bmp.png" alt="Y-motor-mount.bmp" width="200">
 
 <!-- -->
 
@@ -288,9 +288,9 @@ Keeping the frame so that the Y motor mount facing you, add a further three M8 n
 
 ##### Components
 
-- 2x Z motor mounts <img src="../images/Z/Z-motor-mount.bmp" alt="Z-motor-mount.bmp" width="200">
-- 2x Rod clamps <img src="../images/R/Rod-clamp.bmp" alt="rod-clamp.bmp" width="200">
-- 2x Bar clamps <img src="../images/B/Bar-clamp.bmp" alt="bar-clamp.bmp"> borderless
+- 2x Z motor mounts <img src="../images/Z/Z-motor-mount.bmp.png" alt="Z-motor-mount.bmp" width="200">
+- 2x Rod clamps <img src="../images/R/Rod-clamp.bmp.png" alt="rod-clamp.bmp" width="200">
+- 2x Bar clamps <img src="../images/B/Bar-clamp.bmp.png" alt="bar-clamp.bmp"> borderless
 - 4x M3 20mm screw
 - 4x M3 nut
 - 4x M3 washer
@@ -327,8 +327,8 @@ The inside edge of the bar clamp on the left side needs to be 61mm from the out 
 
 ##### Components
 
-- 4x LM8UU holder <img src="../images/L/LM8UU-holder.bmp" alt="LM8UU-holder.bmp" width="200">
-- 2x Belt clamps <img src="../images/B/Belt-clamp.bmp" alt="belt-clamp.bmp" width="200">
+- 4x LM8UU holder <img src="../images/L/LM8UU-holder.bmp.png" alt="LM8UU-holder.bmp" width="200">
+- 2x Belt clamps <img src="../images/B/Belt-clamp.bmp.png" alt="belt-clamp.bmp" width="200">
 - 4x LM8UU linear bearing
 - 20x M3 nut
 - 20x M3 washer
@@ -446,12 +446,12 @@ Use two bootlace ferrules to attach the remaining two 75cm wire to each leg of t
 
 #### Components
 
-- 1x Extruder block <img src="../images/E/Extruder-block.bmp" alt="extruder-block.bmp" width="200">
-- 1x Extruder idler block <img src="../images/E/Extruder-idler-block.bmp" alt="extruder-idler-block.bmp" width="200">
-- 1x Drive gear <img src="../images/D/Drive-gear.bmp" alt="drive-gear.bmp" width="200">
-- 1x Hub gear <img src="../images/H/Hub-gear.bmp" alt="hub-gear.bmp" width="200">
-- 4x LM8UU holder <img src="../images/L/LM8UU-holder.bmp" alt="LM8UU-holder.bmp" width="200">
-- 2x Belt clamp <img src="../images/B/Belt-clamp.bmp" alt="belt-clamp.bmp" width="200">
+- 1x Extruder block <img src="../images/E/Extruder-block.bmp.png" alt="extruder-block.bmp" width="200">
+- 1x Extruder idler block <img src="../images/E/Extruder-idler-block.bmp.png" alt="extruder-idler-block.bmp" width="200">
+- 1x Drive gear <img src="../images/D/Drive-gear.bmp.png" alt="drive-gear.bmp" width="200">
+- 1x Hub gear <img src="../images/H/Hub-gear.bmp.png" alt="hub-gear.bmp" width="200">
+- 4x LM8UU holder <img src="../images/L/LM8UU-holder.bmp.png" alt="LM8UU-holder.bmp" width="200">
+- 2x Belt clamp <img src="../images/B/Belt-clamp.bmp.png" alt="belt-clamp.bmp" width="200">
 - 4x LM8UU bearing
 - 3x 608zz bearing
 - 1x Hobbed bolt
@@ -548,7 +548,7 @@ Note that the nozzle should be put into the narrow end of the hole in the PEEK b
 
 ##### Components
 
-- 2x coupling set <img src="../images/M/Motor-coupling.bmp" alt="Motor-coupling.bmp" width="200">
+- 2x coupling set <img src="../images/M/Motor-coupling.bmp.png" alt="Motor-coupling.bmp" width="200">
 - 2x Z axis steppers
 - 2x clear plastic tube
 - 8x M3 10mm screw
@@ -579,8 +579,8 @@ Take the two different sides of the couplers and assemble with M3 20mm screws, M
 
 ##### Components
 
-- 1x LM8UU X-end idler <img src="../images/X/X-end-idler.bmp" alt="X-end-idler.bmp" width="200">
-- 1x LM8UU X-end motor <img src="../images/X/X-end-motor.bmp" alt="X-end-motor.bmp" width="200">
+- 1x LM8UU X-end idler <img src="../images/X/X-end-idler.bmp.png" alt="X-end-idler.bmp" width="200">
+- 1x LM8UU X-end motor <img src="../images/X/X-end-motor.bmp.png" alt="X-end-motor.bmp" width="200">
 - 4x LM8UU linear bearings
 - 4x cable ties
 - 1x 624zz bearing
@@ -639,7 +639,7 @@ I then found that the two bearings were too close together for the thickness of 
 - 2x 410mm stainless steel round bar
 - 2x 350mm stainless steel round bar
 - 3x M3 10mm screws
-- 1x Pulley <img src="../images/P/Pulley.bmp" alt="pulley.bmp" width="200">
+- 1x Pulley <img src="../images/P/Pulley.bmp.png" alt="pulley.bmp" width="200">
 - 1x 900mm T5 timing belt
 - 2x M8 nut
 

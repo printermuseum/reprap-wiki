@@ -118,7 +118,7 @@ Sometimes this value can be set by experiment, that [Stepper motor](http://repra
 Not Open Source? While the following files give an idea how the schematics looks, it isn't editable. Also, the Layout has both sides laid on top of each other, so it's impossible to etch/make a copy. Both are reasons to consider this stepper driver to be not Open Source. To resolve this, please add original design files of both. Thank you.
 
 - Related Files
-  - <a href="../images/P/PiBot_TB6600_Stepper_Driver_sch.pdf%E2%80%8E">PiBot_TB6600_Stepper_Driver_sch.pdf‎</a>
+  - <a href="../images/P/PiBot_TB6600_Stepper_Driver_sch.pdf">PiBot_TB6600_Stepper_Driver_sch.pdf‎</a>
   - <a href="../images/P/PiBotTB6600StepperDriver3dPCB.png">PCB file</a>
   - <a href="../images/P/PiBotTB6600StepperDriverPCB.pdf">PiBotTB6600StepperDriverPCB.pdf</a>
 

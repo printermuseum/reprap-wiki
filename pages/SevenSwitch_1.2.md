@@ -6,7 +6,7 @@
 |----|----|
 | name | SevenSwitch |
 | status | working |
-| image | <img src="../images/S/SevenSwitch_1.2_Assembled_KK156%2BDP.jpeg" alt="SevenSwitch 1.2 Assembled KK156+DP.jpeg" width="260"> |
+| image | <img src="../images/S/SevenSwitch_1.2_Assembled_KK156+DP.jpeg" alt="SevenSwitch 1.2 Assembled KK156+DP.jpeg" width="260"> |
 | description | General purpose DC switch |
 | license | [Creative Commons BY-NC-SA 3.0](http://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | author | Traumflug |
@@ -24,8 +24,8 @@ Depending on your requirements you can equip the SevenSwitch with a Molex KK156 
 
 |          |          |
 |----------|----------|
-| <img src="../images/S/SevenSwitch_1.2_Assembled_KK156%2BDP.jpeg" alt="SevenSwitch 1.2 Assembled KK156+DP.jpeg" width="300"> | <img src="../images/S/SevenSwitch_1.2_Assembled_ST%2BDP.jpeg" alt="SevenSwitch 1.2 Assembled ST+DP.jpeg" width="300"> |
-| <img src="../images/S/SevenSwitch_1.2_Assembled_KK156%2BST.jpeg" alt="SevenSwitch 1.2 Assembled KK156+ST.jpeg" width="300"> | <img src="../images/S/SevenSwitch_1.2_Assembled_ST%2BST.jpeg" alt="SevenSwitch 1.2 Assembled ST+ST.jpeg" width="300"> |
+| <img src="../images/S/SevenSwitch_1.2_Assembled_KK156+DP.jpeg" alt="SevenSwitch 1.2 Assembled KK156+DP.jpeg" width="300"> | <img src="../images/S/SevenSwitch_1.2_Assembled_ST+DP.jpeg" alt="SevenSwitch 1.2 Assembled ST+DP.jpeg" width="300"> |
+| <img src="../images/S/SevenSwitch_1.2_Assembled_KK156+ST.jpeg" alt="SevenSwitch 1.2 Assembled KK156+ST.jpeg" width="300"> | <img src="../images/S/SevenSwitch_1.2_Assembled_ST+ST.jpeg" alt="SevenSwitch 1.2 Assembled ST+ST.jpeg" width="300"> |
 
 ## How to get it
 

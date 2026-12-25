@@ -37,7 +37,7 @@ This pie chart illustrates **RepRap** influence just a few years after its first
 
 |  |
 |----|
-| <img src="../images/3/3D-printing-user-chart.png" alt="3D-printing-user-chart.png"> |
+| (picture not saved: 3D-printing-user-chart.png) |
 | <small>Source: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, [*Statistical Studies of Peer Production*](https://www.este.it/images/file-pdf/3D-Printing_Survey2013.pdf) (2013).</small> |
 
 <table>

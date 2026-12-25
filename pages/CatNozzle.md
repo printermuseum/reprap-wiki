@@ -4,7 +4,7 @@
 
 |  |  |
 |----|----|
-| image | <img src="../images/C/Catnozzle-1.jpg" alt="Catnozzle-1.jpg" width="260"> |
+| image | (picture not saved: Catnozzle-1.jpg) |
 | status | Working |
 | name | Catnozzle-1 |
 | description | Low-cost all-metal hot end |

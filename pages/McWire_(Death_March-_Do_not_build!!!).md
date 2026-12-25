@@ -189,7 +189,7 @@ An alternative to water pipe is steel boxed tubing. The advantage of using the b
 
 Another alternative is to build the frame from MDF. Make a bottom plate with an extension in the back for the vertical plate (Z Axis support) and the triangle gussets that keep it vertical
 
-<img src="../images/H/Http%3A//objects.reprap.org/mediawiki/images/thumb/9/9c/McWire_MDF_1.png/471px-McWire_MDF_1.png" alt="http://objects.reprap.org/mediawiki/images/thumb/9/9c/McWire_MDF_1.png/471px-McWire_MDF_1.png">
+(picture not saved: 471px-McWire MDF 1.png)
 
 ## Assembling the Base
 

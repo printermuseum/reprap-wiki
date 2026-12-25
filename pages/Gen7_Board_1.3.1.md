@@ -542,7 +542,7 @@ Pin 6 is usually connected to the serial line's DTR. This triggers a reset each
 
 This converter is cheap, uses the [Silicon Labs CP2102 chip](http://www.silabs.com/products/interface/usbtouart/Pages/default.aspx) and basically works:
 
-<img src="../images/E/E%27go_USB-TTL_Converter_on_Gen7.jpeg" alt="E&#x27;go USB-TTL Converter on Gen7.jpeg" width="400">  
+<img src="../images/E/E'go_USB-TTL_Converter_on_Gen7.jpeg" alt="E&#x27;go USB-TTL Converter on Gen7.jpeg" width="400">  
 
 |                     |             |                  |             |             |
 |---------------------|-------------|------------------|-------------|-------------|

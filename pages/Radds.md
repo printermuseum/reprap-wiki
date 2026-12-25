@@ -11,7 +11,7 @@ Release status: unknown}
 
 <div>
 
-<a href="../images/N/No_image_available.png%7D">No image available.png}</a>
+No image available.png} (file not saved)
 
 - **Description** · none}
 

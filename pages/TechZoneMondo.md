@@ -19,7 +19,7 @@ Before you get started, I recommend browsing through all the different assembly 
 
 # Unpacking the Mondo Kit
 
-<img src="../images/M/MondoKitParts.jpg" alt="MondoKitParts.jpg" width="250"> Photo of the Contents of the Mondo KitOn the left is a picture of the parts which come in the Mondo Kit:
+(picture not saved: MondoKitParts.jpg) Photo of the Contents of the Mondo KitOn the left is a picture of the parts which come in the Mondo Kit:
 
 - - 
 
@@ -27,38 +27,38 @@ Before you get started, I recommend browsing through all the different assembly 
 
 ## Nut and Bolt Set
 
-<img src="../images/M/MondoNutNBoltSet.jpg" alt="MondoNutNBoltSet.jpg" width="250"> Photo of the Mondo Nut and Bolt set
+(picture not saved: MondoNutNBoltSet.jpg) Photo of the Mondo Nut and Bolt set
 
 \
-==LaserCut Parts Set== <img src="../images/M/MondoPrintedParts.jpg" alt="MondoPrintedParts.jpg" width="250"> Photo of the lasercut parts used in the Mondo
+==LaserCut Parts Set== (picture not saved: MondoPrintedParts.jpg) Photo of the lasercut parts used in the Mondo
 
 \
 ==Extruder==
 
 ### Extruder Hardware
 
-<img src="../images/M/MondoExtruderHardware.jpg" alt="MondoExtruderHardware.jpg" width="250"> Photo of the hardware for the Extruder
+(picture not saved: MondoExtruderHardware.jpg) Photo of the hardware for the Extruder
 
 \
-===Extruder Printed and LaserCut parts=== <img src="../images/M/MondoExtruderParts.jpg" alt="MondoExtruderParts.jpg" width="250"> Photo of the Parts for the Extruder
+===Extruder Printed and LaserCut parts=== (picture not saved: MondoExtruderParts.jpg) Photo of the Parts for the Extruder
 
 \
-==Thick Sheet Set== <img src="../images/M/MondoThickSheetSet.jpg" alt="MondoThickSheetSet.jpg" width="250"> Photo of the Mondo thick sheet set
+==Thick Sheet Set== (picture not saved: MondoThickSheetSet.jpg) Photo of the Mondo thick sheet set
 
 \
-==Belts== <img src="../images/M/MondoBelts.jpg" alt="MondoBelts.jpg" width="250"> The three belts used on the Mondo
+==Belts== (picture not saved: MondoBelts.jpg) The three belts used on the Mondo
 
 \
-==Bar Set== <img src="../images/M/MondoBars.jpg" alt="MondoBars.jpg" width="250"> The steel bars used to build Mondo
+==Bar Set== (picture not saved: MondoBars.jpg) The steel bars used to build Mondo
 
 \
-==Motors== <img src="../images/M/MondoMotors.jpg" alt="MondoMotors.jpg" width="250"> Photo of the Mondo Motors
+==Motors== (picture not saved: MondoMotors.jpg) Photo of the Mondo Motors
 
 \
 ==Monotronics Electronics set== <img src="../images/H/HuxleyElectronics.jpg" alt="HuxleyElectronics.jpg" width="250"> Photo of the Huxley Electronics
 
 \
-==Miscellaneous Items== <img src="../images/M/MondoMisc.jpg" alt="MondoMisc.jpg" width="250"> Other parts used to build MondoIncluded in this is:
+==Miscellaneous Items== (picture not saved: MondoMisc.jpg) Other parts used to build MondoIncluded in this is:
 
 - - \(1\) Thin sheet material
   - \(15\) small zip ties

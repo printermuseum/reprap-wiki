@@ -461,7 +461,7 @@ These early tests were done with 'hand printing' an object (manual layer deposit
 
 The resulting object was stiff, but easily crumbled. Water dispersion through the granulated sugar had an approx 5mm radius, and substantially filled in the interior of the part (wireframe cube).
 
-- <img src="../images/B/BrundleFab_Media_Test_Result_-_Granulated_Sugar_%2B_Water.jpg" alt="BrundleFab Media Test Result - Granulated Sugar + Water.jpg" width="240"> Test object, depowdered
+- <img src="../images/B/BrundleFab_Media_Test_Result_-_Granulated_Sugar_+_Water.jpg" alt="BrundleFab Media Test Result - Granulated Sugar + Water.jpg" width="240"> Test object, depowdered
 
 ### Analysis
 

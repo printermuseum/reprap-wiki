@@ -52,7 +52,7 @@ Impresora Prusa i3 - Thor, en construcción.
 <td><p>05/06/2013</p></td>
 <td><p>Compra de materiales</p></td>
 <td><center>
-<p><a href="../images/K/Kit_prusai3_RepParts3D.jpg%E2%80%8E">Componentes kit Prusa i3 RepParts3D</a></p>
+<p><a href="../images/K/Kit_prusai3_RepParts3D.jpg">Componentes kit Prusa i3 RepParts3D</a></p>
 </center></td>
 <td><p>A la espera de recepción.</p></td>
 </tr>
@@ -60,7 +60,7 @@ Impresora Prusa i3 - Thor, en construcción.
 <td><p>10/09/2013</p></td>
 <td><p>Llegada de materiales del kit de montaje</p></td>
 <td><center>
-<p><a href="../images/L/Llegada_kit.jpg%E2%80%8E">Kit Prusa i3 RepParts3D</a></p>
+<p><a href="../images/L/Llegada_kit.jpg">Kit Prusa i3 RepParts3D</a></p>
 </center></td>
 <td><p>A la espera de recepción.</p></td>
 </tr>
@@ -68,7 +68,7 @@ Impresora Prusa i3 - Thor, en construcción.
 <td><p>12/09/2013</p></td>
 <td><p>Montaje de la estructura de la Prusa i3</p></td>
 <td><center>
-<p><a href="../images/M/Montaje_kit.jpg%E2%80%8E">Prusa i3 RepParts3D</a></p>
+<p><a href="../images/M/Montaje_kit.jpg">Prusa i3 RepParts3D</a></p>
 </center></td>
 <td><p>Prusa i3.</p></td>
 </tr>

@@ -53,7 +53,7 @@ Changes against v1.0 are:
 
 <img src="../images/N/Nanoheart-connection.jpg" alt="Nanoheart-connection.jpg" width="800"> <img src="../images/N/Nanoconnect-en.jpg" alt="nanoconnect-en.jpg">
 
-Patch for Ciclop 3D scanner Firmware v.1.0 <a href="../images/_/%5Bemail_removed">[email removed</a>\]
+Patch for Ciclop 3D scanner Firmware v.1.0 [email removed (file not saved)\]
 
 ## Schematic
 
@@ -67,7 +67,7 @@ It was tested on my Mendel90
 
 Any questions on Skype: rpopov
 
-<img src="../images/E/Example.jpg" alt="Example.jpg">
+(picture not saved: Example.jpg)
 
 ---
 

@@ -18,7 +18,7 @@ This is only for the X-carriage and geared extruder parts to spare weight (= mas
 
 As in every project it begins with an idea!!
 
-<img src="../images/G/Gen_RepRap8.BMP" alt="Gen_RepRap8.BMP" width="800">
+<img src="../images/G/Gen_RepRap8.BMP.png" alt="Gen_RepRap8.BMP" width="800">
 
 ## Real Time
 

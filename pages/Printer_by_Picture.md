@@ -32,7 +32,7 @@ Below is a table showing printers by pictures, sortable by style and type. All t
 | <img src="../images/E/Eventorbot_reprap_1.jpg" alt="Eventorbot_reprap_1.jpg" width="200"> | <a href="../pages/Eventorbot.md">Eventorbot</a> | ??x?? | ?? | ?? | ?? |
 | <img src="../images/3/3D_Printer1.jpg" alt="3D_Printer1.jpg" width="200"> | <a href="../pages/3drag.md">3drag</a> | ??x?? | ?? | ?? | ?? |
 | <img src="../images/V/Visuel_Prusa_i3_Rework.png" alt="Visuel Prusa i3 Rework.png" width="200"> | <a href="../pages/Prusa_i3_Rework.md">Prusa i3 Rework</a> | 200x200 | 200 | ?? | ?? |
-| <img src="../images/F/File%3A0Z3M2ab.jpg" alt="File:0Z3M2ab.jpg" width="200"> | E1X | 200x200 | 200 | ?? | 30 |
+| (picture not saved: File:0Z3M2ab.jpg) | E1X | 200x200 | 200 | ?? | 30 |
 | <img src="../images/M/MendelMaxPlaceholder.jpg" alt="MendelMaxPlaceholder.jpg" width="200"> | <a href="../pages/MendelMax.md">MendelMax</a> | ??x?? | ?? | ?? | ?? |
 | <img src="../images/M/MendelMax2_front.jpg" alt="MendelMax2 front.jpg" width="200"> | <a href="../pages/MendelMax_2.0.md">MendelMax 2.0</a> | ??x?? | ?? | ?? | ?? |
 | <img src="../images/M/Mendel90_Dibond.jpg" alt="Mendel90_Dibond.jpg" width="200"> | <a href="../pages/Mendel90.md">Mendel90</a> | ??x?? | ?? | ?? | ?? |

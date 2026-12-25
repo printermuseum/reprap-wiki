@@ -2,11 +2,11 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/Ficha_II_Taller_ControlMAD>, revision 95862 of 2013-06-14. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<img src="../images/L/Logo-ctrlmad.png" alt="Logo-ctrlmad.png" width="300"> [Controlmad](http://www.controlmad.com/)
+(picture not saved: Logo-ctrlmad.png) [Controlmad](http://www.controlmad.com/)
 
 ## Ficha del curso
 
-<img src="../images/D/DSC_0806.JPG" alt="DSC 0806.JPG" width="300"> Instructores: Vuelven los hombres de Prusalson... (*Click para ampliar*)
+(picture not saved: DSC 0806.JPG) Instructores: Vuelven los hombres de Prusalson... (*Click para ampliar*)
 
 - **Título**: Curso de impresión 3D. Monta tu propia impresora 3D
 - **Duración**: 20 horas
@@ -44,7 +44,7 @@ En el montaje de las impresoras durante el curso vamos a seguir el temario de es
 <tbody>
 <tr>
 <td><center>
-<p><img src="../images/P/Prusa2-tut-logo.png" alt="Prusa2-tut-logo.png" width="100"></p>
+<p>(picture not saved: Prusa2-tut-logo.png)</p>
 </center></td>
 <td><p>Guia de montaje de la Prusa 2<br />
 Aprende a construir tu impresora 3D opensource i3</p></td>
@@ -145,7 +145,7 @@ El primer día (la tarde del viernes), se finalizaron los siguientes puntos:
 </tr>
 <tr>
 <td><center>
-<p><img src="../images/L/Logo-obijuan-academy-white-back.png" alt="Logo-obijuan-academy-white-back.png" width="100"> Obijuan Academy</p>
+<p>(picture not saved: Logo-obijuan-academy-white-back.png) Obijuan Academy</p>
 </center></td>
 <td><p>Obijuan Academy, Tu academia rebelde! ;-)</p></td>
 </tr>

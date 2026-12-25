@@ -39,10 +39,10 @@ Good-quality natural granite is becoming more and more difficult to find, but ha
 
 Precision granite castings are produced by mixing granite aggregates (which are crushed, washed, and dried) with an epoxy resin system at ambient temperature (i.e., cold curing process). Quartz aggregate filler can also be used in the composition. Vibratory compaction during the molding process tightly packs the aggregate together.
 
-- <img src="../images/A/Aggregate.jpg" alt="Aggregate.jpg" width="240"> Aggregate
-- <img src="../images/M/Mixing_1.jpg" alt="Mixing 1.jpg" width="240"> Mixing 1
-- <img src="../images/M/Mixing_2.jpg" alt="Mixing 2.jpg" width="240"> Mixing 2
-- <img src="../images/M/Mixing_4.jpg" alt="Mixing 4.jpg" width="240"> Mixing 3
+- (picture not saved: Aggregate.jpg) Aggregate
+- (picture not saved: Mixing 1.jpg) Mixing 1
+- (picture not saved: Mixing 2.jpg) Mixing 2
+- (picture not saved: Mixing 4.jpg) Mixing 3
 
 Threaded inserts, steel plates, and coolant pipes can be cast-in during the casting process. To achieve an even higher degree of versatility, linear rails, ground slide-ways and motor mounts can be replicated or grouted-in to the ultimate accuracy, therefore eliminating the need for any post-cast machining. The surface finish of a precision granite casting is as good as the mould surface, and in many instances painting is not necessary.
 

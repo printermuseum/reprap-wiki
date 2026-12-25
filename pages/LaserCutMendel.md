@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/LaserCutMendel>, revision 106196 of 2013-09-13. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<img src="../images/T/TZLasercutMendel.jpg" alt="TZLasercutMendel.jpg" width="400"> Image of a Huxley Frame, assembled from a TechZoneCommunications Huxley Kit
+(picture not saved: TZLasercutMendel.jpg) Image of a Huxley Frame, assembled from a TechZoneCommunications Huxley Kit
 
 # General
 
@@ -20,7 +20,7 @@ Before you get started, I recommend browsing through all the different assembly 
 
 # Unpacking the LaserCut Mendel Kit
 
-<img src="../images/L/LazercutKitParts.jpg" alt="LazercutKitParts.jpg" width="250"> Photo of the Contents of the LaserCut Mendel KitOn the left is a picture of the parts which come in the TechZone LaserCut Mendel Kit:
+(picture not saved: LazercutKitParts.jpg) Photo of the Contents of the LaserCut Mendel KitOn the left is a picture of the parts which come in the TechZone LaserCut Mendel Kit:
 
 - - 
 
@@ -28,29 +28,29 @@ Before you get started, I recommend browsing through all the different assembly 
 
 ## Nut and Bolt Set
 
-<img src="../images/L/LasercutNutNBoltSet.jpg" alt="LasercutNutNBoltSet.jpg" width="250"> Photo of the LaserCut Mendel Nut and Bolt set
+(picture not saved: LasercutNutNBoltSet.jpg) Photo of the LaserCut Mendel Nut and Bolt set
 
 \
-==Printed Parts Set== <img src="../images/L/LasercutPrintedParts.jpg" alt="LasercutPrintedParts.jpg" width="250"> Photo of the LaserCut replacement parts (they replace the RepRap Printed parts) used in the LaserCut Mendel Kit
+==Printed Parts Set== (picture not saved: LasercutPrintedParts.jpg) Photo of the LaserCut replacement parts (they replace the RepRap Printed parts) used in the LaserCut Mendel Kit
 
 \
 ==Extruder==
 
 ### Extruder Hardware
 
-<img src="../images/L/LasercutExtruderHardware.jpg" alt="LasercutExtruderHardware.jpg" width="250"> Photo of the hardware for the included Wades Extruder
+(picture not saved: LasercutExtruderHardware.jpg) Photo of the hardware for the included Wades Extruder
 
 \
-===Extruder Printed and LaserCut parts=== <img src="../images/L/LasercutExtruderPrintedParts.jpg" alt="LasercutExtruderPrintedParts.jpg" width="250"> Photo of the Printed Parts for the Wades Extruder
+===Extruder Printed and LaserCut parts=== (picture not saved: LasercutExtruderPrintedParts.jpg) Photo of the Printed Parts for the Wades Extruder
 
 \
-==Thick Sheet Set== <img src="../images/L/LasercutThickSheetSet.jpg" alt="LasercutThickSheetSet.jpg" width="250"> Photo of the TechZone LaserCut Mendel thick sheet set The TechZone LaserCut Mendel thick sheet set is different from the Thick Sheet set used by the standard RepRap mendel. You could use all of the parts shown in this set to build a standard RepRap Mendel, except for the frog plate, you would need a different frog plate. We have recently changed the electronics mounting board from two large boards to one large board. This single board is designed to mount on the side of the Mendel. You can mount either the TechZone Generation 3 electronics to it, or the TechZone Monotronics to it.
+==Thick Sheet Set== (picture not saved: LasercutThickSheetSet.jpg) Photo of the TechZone LaserCut Mendel thick sheet set The TechZone LaserCut Mendel thick sheet set is different from the Thick Sheet set used by the standard RepRap mendel. You could use all of the parts shown in this set to build a standard RepRap Mendel, except for the frog plate, you would need a different frog plate. We have recently changed the electronics mounting board from two large boards to one large board. This single board is designed to mount on the side of the Mendel. You can mount either the TechZone Generation 3 electronics to it, or the TechZone Monotronics to it.
 
 \
-==Belts== <img src="../images/L/LasercutBelts.jpg" alt="LasercutBelts.jpg" width="250"> The three belts used in the LaserCut Mendel
+==Belts== (picture not saved: LasercutBelts.jpg) The three belts used in the LaserCut Mendel
 
 \
-==Bar Set== <img src="../images/L/LasercutBars.jpg" alt="LasercutBars.jpg" width="250"> The steel bars used to build LaserCut MendelThese bars are no longer exactly the same as the original Printed RepRap Mendel printer, however, they are compatible with the TechZone variation of the RepRap printed parts. If you want to use these bars with an original RepRap Mendel made from printed parts, you will need three more bars and you need to replace the X axis smooth bars with a pair of bars which are a little bit longer. TechZoneCommunications sells a "differences" bar kit if you are trying to source these parts.
+==Bar Set== (picture not saved: LasercutBars.jpg) The steel bars used to build LaserCut MendelThese bars are no longer exactly the same as the original Printed RepRap Mendel printer, however, they are compatible with the TechZone variation of the RepRap printed parts. If you want to use these bars with an original RepRap Mendel made from printed parts, you will need three more bars and you need to replace the X axis smooth bars with a pair of bars which are a little bit longer. TechZoneCommunications sells a "differences" bar kit if you are trying to source these parts.
 
 \
 ==Motors== <img src="../images/H/HuxleyMotors.jpg" alt="HuxleyMotors.jpg" width="250"> Photo of the Stepper MotorsFour stepper motors are included in your kit. TechZone provides motors with an excess of torque compared to the original RepRap Mendel spec. The motors in your kit have at least 3.2kg/cm torque and are 1.8 degree stepper motors.
@@ -69,7 +69,7 @@ Before you get started, I recommend browsing through all the different assembly 
 
 ## Miscellaneous Items
 
-<img src="../images/L/LasercutMisc.jpg" alt="LasercutMisc.jpg" width="250"> Other parts used to build HuxleyIncluded in this is:
+(picture not saved: LasercutMisc.jpg) Other parts used to build HuxleyIncluded in this is:
 
 - - \(1\) Thin sheet material
   - \(15\) small zip ties

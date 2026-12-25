@@ -164,7 +164,7 @@ STL files and quantity's of prints:
 
 After you have finished the frame and have welded the corners together, you will also have to cut a 2.5" x 2.5" square on top of the frame (the corner caps will cover this corner).
 
-<a href="../images/L/Last_frame_cut_display_medium.jpg%E2%80%8E">Last_frame_cut_display_medium.jpg‎</a>
+<a href="../images/L/Last_frame_cut_display_medium.jpg">Last_frame_cut_display_medium.jpg‎</a>
 
 ------------------------------------------------------------------------
 

@@ -16,7 +16,7 @@ The <a href="../pages/RJ_Paste_Extruder.md">RJ Paste Extruder</a> is one stable 
 
 Paste extruders seem to be all the rage these days. They would allow RepRap to utilise a load of new materials to increase the replication count, and also enable us to use a soluble support material. Zach came up with the Frostruder MK2 , and it seems to be the best way of tackling the problem. Zach's idea was to use high air pressure directly to force the paste out of a syringe rather than to use a piston driven by a motor. The real beauty of Zach's design is a relief valve that is able to exhaust the high pressure air from the syringe. This prevents any paste oozing from the nozzle when extrusion needs to stop, a difficulty thats plagues a lot of motor driven systems.
 
-- <a href="../images/_/%3E">&gt;</a>
+- &gt; (file not saved)
 - <img src="../images/P/Paste_Extruder-IMG_0344.JPG" alt="Paste_Extruder-IMG_0344.JPG" width="240">
 - <img src="../images/P/Paste_Extruder-IMG_0345.JPG" alt="Paste_Extruder-IMG_0345.JPG" width="240">
 

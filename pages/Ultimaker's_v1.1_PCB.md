@@ -81,7 +81,7 @@ Take care to remove it vertically by alternating between lifting the left and ri
 <img src="../images/R/RemovingUltimakerShield.png" alt="RemovingUltimakerShield.png">
 
 When you're done, it should look like this:\
-<a href="../images/M/Malepinheadconectionsbottom.jpg%E2%80%8E">thumb left</a>
+<a href="../images/M/Malepinheadconectionsbottom.jpg">thumb left</a>
 
 Now we are going to place the components on printed side (with the white silk-screened texts on it). It is good practice to start with the smallest or lowest components.
 
@@ -91,7 +91,7 @@ Now we are going to place the components on printed side (with the white silk-sc
 
 \- 3 diodes D1, D2, D3 - The side with the little stripe points outward from the PCB, not inward.
 
-<a href="../images/D/Diode1.jpg%E2%80%8E">thumb left</a> This is diode 1.
+<a href="../images/D/Diode1.jpg">thumb left</a> This is diode 1.
 
 ### Step 3 Resistors
 
@@ -130,7 +130,7 @@ This means:
 \- The RESET button in the lower left corner.\
 - 1 Resistor R25 1K (Brown Black Red) mounted VERTICAL next to the button.
 
-<a href="../images/U/UM_PCB_v1.1-Resetbutton.jpg%E2%80%8E">thumb left</a>
+<a href="../images/U/UM_PCB_v1.1-Resetbutton.jpg">thumb left</a>
 
 ### Step 6 Capacitors (electrolytic Capacitors, mostly called elco's)
 
@@ -346,7 +346,7 @@ Through an IDC cable these should go into a ribbon cable. You can attach the rib
 
 To make the daughterboard, you can use the following Eagle files ([by JJShortcut](http://jjshortcut.wordpress.com/2011/03/28/ultimaker-mirco-sd-card-extension/)):
 
-- <a href="../images/L/LCD-UI-panel-for-PCBv1.1.brd%E2%80%8E">LCD-UI-panel-for-PCBv1.1.brd‎</a>
+- <a href="../images/L/LCD-UI-panel-for-PCBv1.1.brd">LCD-UI-panel-for-PCBv1.1.brd‎</a>
 - <a href="../images/L/LCD-UI-panel-for-PCBv1.1.sch">LCD-UI-panel-for-PCBv1.1.sch</a>
 
 The HITACHI display has a pinout header of 14 pins. These are:

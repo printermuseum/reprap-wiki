@@ -312,7 +312,7 @@ For the Gen7 style circuit use the 1k and 2.2k resistors..'''
 
 **Z sensor 130 mm**
 
-<img src="../images/H/Huxleyseedlingwires.jpg" alt="Huxleyseedlingwires.jpg">
+(picture not saved: Huxleyseedlingwires.jpg)
 
 <h2>
 
@@ -336,7 +336,7 @@ It is, but on this page you try hard to make it complicated. Simply accept defau
 
 **You can now snap the PCBs apart.**
 
-<img src="../images/B/BIQOptoendstopWireSnaped.jpg" alt="BIQOptoendstopWireSnaped.jpg">
+(picture not saved: BIQOptoendstopWireSnaped.jpg)
 
 # Fitting
 
@@ -348,11 +348,11 @@ On the Huxley seedlings frame X,Y and special Z fine position adjuster there are
 
 On other RepRap builds its a good idea to tywrap the wires to the frame to stop the wires getting pulled.
 
-<img src="../images/B/BIQOptoendstopWirefit1.jpg" alt="BIQOptoendstopWirefit1.jpg">
+(picture not saved: BIQOptoendstopWirefit1.jpg)
 
-<img src="../images/B/BIQOptoendstopWirefit2.jpg" alt="BIQOptoendstopWirefit2.jpg">
+(picture not saved: BIQOptoendstopWirefit2.jpg)
 
-<img src="../images/B/BIQOptoendstopWirefit3.jpg" alt="BIQOptoendstopWirefit3.jpg">
+(picture not saved: BIQOptoendstopWirefit3.jpg)
 
 To be updated with BOMs, more files and more build pictures.
 

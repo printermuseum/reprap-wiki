@@ -283,7 +283,7 @@ aakar3dp.in[1](http://aakar3dp.in/catalogue/aakar-motherboard-v2-with-a4988-step
 
 Aakar Brainboard v2 official manual:
 
-<a href="../images/A/Aakar_motherboard.pdf">Aakar_motherboard.pdf</a>
+Aakar_motherboard.pdf (file not saved)
 
 ---
 

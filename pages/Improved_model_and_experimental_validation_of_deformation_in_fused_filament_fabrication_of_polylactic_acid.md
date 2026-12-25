@@ -7,7 +7,7 @@
 - Wijnen, B., Sanders, P. & Pearce, J.M. Improved model and experimental validation of deformation in fused filament fabrication of polylactic acid. *Progress in Additive Manufacturing* 3(4), pp. 193–203 (2018). <https://doi.org/10.1007/s40964-018-0052-4> [open access](https://www.academia.edu/37894633/Improved_Model_and_Experimental_Validation_of_Deformation_in_Fused_Filament_Fabrication_of_Poly_Lactic_Acid)
   - Open source code : <https://osf.io/4kvwm/>
 
-<a href="../images/H/Hotdeform.jpg_%E2%80%8E">Hotdeform.jpg ‎</a>
+<a href="../images/H/Hotdeform.jpg_.jpg">Hotdeform.jpg ‎</a>
 
 ## Abstract
 

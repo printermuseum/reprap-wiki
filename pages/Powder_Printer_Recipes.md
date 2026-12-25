@@ -223,7 +223,7 @@ Maltodextrin ————- 250 units
 
 They are looking at testing better porcelains.
 
-<font color="#0000ff">\[<http://open3dp.me.washington.edu/>../wp-content/uploads/2009/09/img_4675.jpg <img src="../images/R/Recipes%2520for%2520Powder%2520Printers%2520March%25202011_html_m7664acb4.jpg" alt="Recipes%20for%20Powder%20Printers%20March%202011_html_m7664acb4.jpg">\]</font>©M.A. Ganter
+<font color="#0000ff">\[<http://open3dp.me.washington.edu/>../wp-content/uploads/2009/09/img_4675.jpg (picture not saved: Recipes%20for%20Powder%20Printers%20March%202011 html m7664acb4.jpg)\]</font>©M.A. Ganter
 
 Clear glazed porcelain test piece.
 
@@ -241,7 +241,7 @@ Maltodextrin ————- 250 units
 
 We like the nature of Terra Cotta as it changes color and strength depending on how high you fire it.
 
-<font color="#0000ff">\[<http://open3dp.me.washington.edu/>../wp-content/uploads/2009/09/p1000935-026.jpg <img src="../images/R/Recipes%2520for%2520Powder%2520Printers%2520March%25202011_html_47edf2b1.jpg" alt="Recipes%20for%20Powder%20Printers%20March%202011_html_47edf2b1.jpg">\]</font>©M.A.Ganter
+<font color="#0000ff">\[<http://open3dp.me.washington.edu/>../wp-content/uploads/2009/09/p1000935-026.jpg (picture not saved: Recipes%20for%20Powder%20Printers%20March%202011 html 47edf2b1.jpg)\]</font>©M.A.Ganter
 
 Terra Cotta test firings. Notice that there is more shrinkage and the color gets darker as temperature goes up.
 
@@ -269,7 +269,7 @@ If you can’t find Maltodextrin, then use Benefiber (it is no longer maltodextr
 
 Use either binder. Let the part dry (in the bed) overnight and bake at 175 F for one hour. Then kiln fire to the desired crispyness.
 
-<font color="#0000ff">[<img src="../images/R/Recipes%2520for%2520Powder%2520Printers%2520March%25202011_html_m3520b544.jpg" alt="Recipes%20for%20Powder%20Printers%20March%202011_html_m3520b544.jpg">](http://open3dp.me.washington.edu/wp-content/uploads/2009/09/p1000044.jpg)</font>©M.A.Ganter
+<font color="#0000ff">[(picture not saved: Recipes%20for%20Powder%20Printers%20March%202011 html m3520b544.jpg)](http://open3dp.me.washington.edu/wp-content/uploads/2009/09/p1000044.jpg)</font>©M.A.Ganter
 
 *3DP glass test bars*
 
@@ -295,7 +295,7 @@ Use either binder. You need to run as low of binder settings as you can for this
 
 The resulting parts are opaque white.
 
-<font color="#0000ff">[<img src="../images/R/Recipes%2520for%2520Powder%2520Printers%2520March%25202011_html_m555ea00d.jpg" alt="Recipes%20for%20Powder%20Printers%20March%202011_html_m555ea00d.jpg">](http://open3dp.me.washington.edu/wp-content/uploads/2009/10/3whitesw.jpg)</font>
+<font color="#0000ff">[(picture not saved: Recipes%20for%20Powder%20Printers%20March%202011 html m555ea00d.jpg)](http://open3dp.me.washington.edu/wp-content/uploads/2009/10/3whitesw.jpg)</font>
 
 ©M.A.Ganter - Three white 3DP glass SW pots
 
@@ -399,7 +399,7 @@ UF plastic resin glue 1 part by weight.
 
 \
 \
-<font color="#0000ff">[<img src="../images/R/Recipes%2520for%2520Powder%2520Printers%2520March%25202011_html_m2c360a58.jpg" alt="Recipes%20for%20Powder%20Printers%20March%202011_html_m2c360a58.jpg">](http://open3dp.me.washington.edu/wp-content/uploads/2011/03/Juliana-Meira-Do-Valle_LR-Bones.jpg)</font>
+<font color="#0000ff">[(picture not saved: Recipes%20for%20Powder%20Printers%20March%202011 html m2c360a58.jpg)](http://open3dp.me.washington.edu/wp-content/uploads/2011/03/Juliana-Meira-Do-Valle_LR-Bones.jpg)</font>
 
 2010 J. Meira Do Valle - Bones in Bone (photo Laura West @ 2010)
 

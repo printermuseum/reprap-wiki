@@ -6,7 +6,7 @@
 |-------------|----------------------------------------------------------|
 | name        | Prusa Mini                                               |
 | status      | working                                                  |
-| image       | <img src="../images/P/PrusaMini.jpg" alt="PrusaMini.jpg" width="260">                                                  |
+| image       | (picture not saved: PrusaMini.jpg)                                                  |
 | description | Prusa Mini is a design by Josef Prusa.                   |
 | license     | <a href="../pages/GPL.md">GPL</a>       |
 | author      | Prusajr                                                  |

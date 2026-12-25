@@ -119,7 +119,7 @@ Use a couple of jumpers to short the left-hand pairs of pins of K1 and K2, as in
 
 #### First test - power
 
-<img src="../images/U/UniversalControllerBoard-test-wiring.jpg" alt="UniversalControllerBoard-test-wiring.jpg" width="250">
+(picture not saved: UniversalControllerBoard-test-wiring.jpg)
 
 This picture shows the finished board with more components on, but it is testable at the stage shown in the previous picture above.
 

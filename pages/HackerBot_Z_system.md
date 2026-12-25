@@ -49,7 +49,7 @@ On the other side of the stepper plate, add the flexible coupling to the motor s
 
 | qty |         part name         | description/notes |
 |:---:|:-------------------------:|:-----------------:|
-|  1  |   Aluminium BED support   |      <a href="../images/A/Aluminium_heatbed_support.dwg">Aluminium heatbed support.dwg</a>      |
+|  1  |   Aluminium BED support   |      Aluminium heatbed support.dwg (file not saved)      |
 |  5  |   M5x20 + washer + nut    |                   |
 |  2  | Bed support reinforcement |                   |
 |  4  |      M3x14 + washer       |                   |

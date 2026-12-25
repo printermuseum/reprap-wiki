@@ -94,7 +94,7 @@ And apart from the frame, rods and fastenings, all parts are made using its host
 
 <center>
 
-<img src="../images/V/VikOlliver-all_3_axes_fdmd_sml.jpg" alt="VikOlliver-all_3_axes_fdmd_sml.jpg" width="250">
+(picture not saved: VikOlliver-all 3 axes fdmd sml.jpg)
 
 </center>
 
@@ -128,7 +128,7 @@ Tommelise is a test platform for low cost, very energy efficient pseudostepper m
 
 <center>
 
-<img src="../images/S/ShowCase-Viewofxandy-Doing_the_sides_09.JPG" alt="ShowCase-Viewofxandy-Doing the sides 09.JPG" width="250">
+(picture not saved: ShowCase-Viewofxandy-Doing the sides 09.JPG)
 
 </center>
 

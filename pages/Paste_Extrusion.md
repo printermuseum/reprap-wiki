@@ -49,7 +49,7 @@ Paste Extruders, also called paste dispensers, are extruders which process anyth
 
 Paste Extrusion Working Group
 
-**<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">[Paste Extrusion Working Group forum](http://forums.reprap.org/list.php?180)**
+**(picture not saved: 20px-Exquisite-khelpcenter.png)[Paste Extrusion Working Group forum](http://forums.reprap.org/list.php?180)**
 
 *Is there a Paste category for these kinds of things? Do we have a page on the Frostruder yet?*
 

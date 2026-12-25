@@ -27,9 +27,9 @@
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| Your-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | <a href="../images/F/Faden_alu_box_solid_model.xml.zip">.xml.zip</a>, <a href="../images/F/Faden_alu_box_solid_model.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | <a href="../images/F/Faden_alu_box_many_parts.zip">.xml.zip</a>, <a href="../images/F/Faden_alu_box_many_parts.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | EVEN MORE FILES | These are are even more files. | <a href="../images/F/Faden_alu_box_even_more_files.zip">.xml.zip</a>, <a href="../images/F/Faden_alu_box_even_more_files.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
+| Your-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | EVEN MORE FILES | These are are even more files. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
 |  |  |  |  |  |
 | Your-File-Name | SOLID MODEL ASSEMBLY | This is the final finished machine | N/A | <a href="User:Example_User">--Example User</a> 12:00, Tomorrow's Date, 20xx (UTC) |
 
@@ -37,7 +37,7 @@
 
 # Another photo
 
-<img src="../images/F/Faden_alu_box_002.jpg" alt="faden_alu_box_002.jpg" width="600"> This is 600 pixels wide, and on the left.
+(picture not saved: Faden alu box 002.jpg) This is 600 pixels wide, and on the left.
 
 `Click the red link to upload a file. :D  --`<a href="User:Sebastien_Bailard"><code>Sebastien Bailard</code></a>` 20:09, 12 January 2011 (UTC)`
 

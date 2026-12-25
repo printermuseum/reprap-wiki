@@ -26,7 +26,7 @@ This should be made from M6 brass or steel studding. If you want to work with ha
 
 The screw drive consists of a 70mm length of this with two 3mm diameter bearing lands turned on it. At the top end is a 3mm hole in which is soldered a length of 3mm braided steel wire. At the other end of the wire is a 10mm length of the studding with two nuts soldered to it. This engages with the geared drive.
 
-<img src="../images/E/ExtruderMechanicalParts-../RepRapOneDarwinThermoplastExtruder/cutting-wire.jpg" alt="ExtruderMechanicalParts-../RepRapOneDarwinThermoplastExtruder/cutting-wire.jpg" width="250">
+(picture not saved: cutting-wire.jpg)
 
 Start by cutting the 53 mm length of 3mm braided steel wire. The steel in this is hard, and is also easy to damage if you use a shearing cutting device. By far the best way to cut it is with a cutting disc in a mini-drill as in the picture.
 
@@ -99,7 +99,7 @@ The choice is up to you and what you can obtain.
 
 ### The PTFE holder
 
-<img src="../images/E/ExtruderMechanicalParts-../RepRapOneDarwinThermoplastExtruder/ptfe-insulating-block.png" alt="ExtruderMechanicalParts-../RepRapOneDarwinThermoplastExtruder/ptfe-insulating-block.png" width="250">
+(picture not saved: ptfe-insulating-block.png)
 
 Make this from 16mm diameter PTFE rod. Cut a length of this slightly too long, and face it off in the lathe to get it the right length.
 
@@ -154,7 +154,7 @@ It is a good idea to glue both the coil and the thermistor at the same time. Thi
 
 \
 \
-<img src="../images/E/ExtruderMechanicalParts-../RepRapOneDarwinThermoplastExtruder/wound-glued-barrel.jpg" alt="ExtruderMechanicalParts-../RepRapOneDarwinThermoplastExtruder/wound-glued-barrel.jpg" width="250">
+(picture not saved: wound-glued-barrel.jpg)
 
 Mix up some JB Weld high-temperature epoxy glue and apply it carefully to the coil:
 

@@ -36,7 +36,7 @@ Once you are logged in, the next thing to do to create a page is simply to type 
 - Once the file is uploaded you should see a preview of it. In your MediaWiki code, provide the exact (case sensitive) name of your file in this syntax
 
 ``\
-`<a href="../images/N/Name_Of_My_Image_File.xxx">Name_Of_My_Image_File.xxx</a>`
+`Name_Of_My_Image_File.xxx (file not saved)`
 
 where the "800px" can be adjusted to adjust the width of your image. There are lots of other options for displaying images - this is only the bare basics. NOTE: you can right-click on the image and "Copy Image Location" and then use this URL to embed the image in forum posts:
 

@@ -139,8 +139,8 @@ The second generation will put forward later, it can include 6 PiBot TB6600 step
 
 \
 
-- <a href="../images/P/PiBotForRepetier_IDC20_connector.jpg%E2%80%8E">PiBotForRepetier_IDC20_connector.jpg‎</a> IDC-20pin <a href="#Ports_and_Connectors"> expand connector</a>,[IDC cold compression pincers](http://www.pibot.com)
-- <a href="../images/P/PiBotForRepetier_IDC24_connector.jpg%E2%80%8E%E2%80%8E">PiBotForRepetier_IDC24_connector.jpg‎‎</a> <a href="#Ports_and_Connectors">IDC-24pin Driver connector</a>,[IDC cold compression pincers](http://www.pibot.com)
+- <a href="../images/P/PiBotForRepetier_IDC20_connector.jpg">PiBotForRepetier_IDC20_connector.jpg‎</a> IDC-20pin <a href="#Ports_and_Connectors"> expand connector</a>,[IDC cold compression pincers](http://www.pibot.com)
+- <a href="../images/P/PiBotForRepetier_IDC24_connector.jpg">PiBotForRepetier_IDC24_connector.jpg‎‎</a> <a href="#Ports_and_Connectors">IDC-24pin Driver connector</a>,[IDC cold compression pincers](http://www.pibot.com)
 - <img src="../images/P/PiBotForRepetier_HT396_connector.jpg" alt="PiBotForRepetier_HT396_connector.jpg" width="240"> HT-396 cold-pressed terminal,[HT cold compression pincers](http://www.pibot.com)
 
 <img src="../images/P/PiBotForRepetierDebug.jpg" alt="PiBotForRepetierDebug.jpg" width="550"> Hardware Test & Debug

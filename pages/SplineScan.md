@@ -19,7 +19,7 @@ Pylatscan - the new code can be downloaded from GitHub here; <https://github.com
 
 ##### Entrepreneurship (Kits)
 
-Andrew Lewis may have a cottage industry making and selling kits. He's also the developer. If you want to buy a kit, he's the best person to buy one from. <img src="../images/E/Example-of-scanner-in-background-with-scanned-mesh-on-computer-screen.jpg" alt="Example-of-scanner-in-background-with-scanned-mesh-on-computer-screen.jpg">
+Andrew Lewis may have a cottage industry making and selling kits. He's also the developer. If you want to buy a kit, he's the best person to buy one from. (picture not saved: Example-of-scanner-in-background-with-scanned-mesh-on-computer-screen.jpg)
 
 # Description
 

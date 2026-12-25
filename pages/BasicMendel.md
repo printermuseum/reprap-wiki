@@ -105,11 +105,11 @@ See <a href="../pages/FlatPack.md#water_jet_cutting_vs_laser_cutting">FlatPack#w
 
 ### Belt Splitter drawings
 
-<a href="../images/A/A4_beltSplitterorg.pdf%E2%80%8E">A4_beltSplitterorg.pdf‎</a>
+<a href="../images/A/A4_beltSplitterorg.pdf">A4_beltSplitterorg.pdf‎</a>
 
-<a href="../images/A/A5_beltSplitterorg.pdf%E2%80%8E">A5_beltSplitterorg.pdf‎</a>
+<a href="../images/A/A5_beltSplitterorg.pdf">A5_beltSplitterorg.pdf‎</a>
 
-<a href="../images/S/Small_140mmx70mm_beltSplitterorg.pdf%E2%80%8E">Small_140mmx70mm_beltSplitterorg.pdf‎</a>
+<a href="../images/S/Small_140mmx70mm_beltSplitterorg.pdf">Small_140mmx70mm_beltSplitterorg.pdf‎</a>
 
 Use 3mm Perspex,MDF,PLy,hardboard
 
@@ -200,7 +200,7 @@ Please note this list is not final yet!!
 
 I will post a parts spreadsheet to match that of the Mendel-m4-assembly-data-sheet.ods
 
-<a href="../images/B/BasicMendel-m4-assembly-data-sheet.ods">BasicMendel-m4-assembly-data-sheet.ods</a>
+BasicMendel-m4-assembly-data-sheet.ods (file not saved)
 
 3mm Screws 20
 

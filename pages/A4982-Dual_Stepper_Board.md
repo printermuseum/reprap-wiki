@@ -58,7 +58,7 @@ Update: a decision has been taken, because of the opportunity to run this board 
 
 # STM8 Header
 
-<img src="../images/S/STM8_HDR.jpg" alt="STM8_HDR.jpg" width="200">
+(picture not saved: STM8 HDR.jpg)
 
 - Pin 6: GND
 - Pin 5: UART TX
@@ -71,7 +71,7 @@ Update: a decision has been taken, because of the opportunity to run this board 
 
 # AUX2 Header
 
-<img src="../images/A/A4982_DSB_AUX2.jpg" alt="A4982_DSB_AUX2.jpg" width="200">
+(picture not saved: A4982 DSB AUX2.jpg)
 
 AUX2 is a 14-pin (2x7) header at the left of the board. Pin 1 is marked (bottom right, row 9). This header has two sets of STEP / DIR / ENABLE# lines (one per stepper), I2C (for communication with the STM8) and an ADC sensor which is connected to a 100k NTC thermistor in the middle of the PCB. The NTC thermistor may be used to check the temperature, to detect if the PCB is overheating. The SPI pins of this header are unused and should not be connected.
 

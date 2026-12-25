@@ -50,11 +50,11 @@ A parte del rediseño general del marco, hemos realizado las siguientes mejoras 
 
 | Nombre | Descripción | Imagen |
 |----|----|----|
-| X-top | Hemos rediseñado el equivalente a las piezas "z-axis-top", rebajandolas para evitar que el motor del eje x choque contra las mismas en su posición más alta. | <img src="../images/_/%3F%C2%BF.png" alt="?¿.png" width="100"> |
-| Interruptor | Inclusión en la pieza equivalente del marco a la "z-axis-top-right" de un hueco para poder instalar un interruptor. | <img src="../images/_/%3F%C2%BF.png" alt="?¿.png" width="100"> |
-| Ajuste de tolerancias | Revisión general del las piezas para el corte laser para optimizar su encaje y garantizar dimensiones y geometrías. | <img src="../images/_/%3F%C2%BF.png" alt="?¿.png" width="100"> |
-| Tornillería M4 en lugar de M3 | Modificación de agujeros de tornillos para montaje a M4. Aportan mayor robustez y facilidad de montaje. | <img src="../images/_/%3F%C2%BF.png" alt="?¿.png" width="100"> |
-| Anclajes varios | Inclusión de orificios para la instalación de electrónicas (varias), fuente de alimentación y relé. | <img src="../images/_/%3F%C2%BF.png" alt="?¿.png" width="100"> |
+| X-top | Hemos rediseñado el equivalente a las piezas "z-axis-top", rebajandolas para evitar que el motor del eje x choque contra las mismas en su posición más alta. | (picture not saved: ?¿.png) |
+| Interruptor | Inclusión en la pieza equivalente del marco a la "z-axis-top-right" de un hueco para poder instalar un interruptor. | (picture not saved: ?¿.png) |
+| Ajuste de tolerancias | Revisión general del las piezas para el corte laser para optimizar su encaje y garantizar dimensiones y geometrías. | (picture not saved: ?¿.png) |
+| Tornillería M4 en lugar de M3 | Modificación de agujeros de tornillos para montaje a M4. Aportan mayor robustez y facilidad de montaje. | (picture not saved: ?¿.png) |
+| Anclajes varios | Inclusión de orificios para la instalación de electrónicas (varias), fuente de alimentación y relé. | (picture not saved: ?¿.png) |
 
 ## Firmware
 

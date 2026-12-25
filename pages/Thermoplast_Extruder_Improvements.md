@@ -30,7 +30,7 @@ High quality can be achieved by:
 
 ### By Erik de Brujin
 
-- To prevent a chicken and egg situation where you can't print an encoder wheel with an adequate quality and can't gain quality because you don't have one, I designed a wheel that could be printed on transparencies:<a href="../images/E/Encoders.png%E2%80%8E">Two encoder wheels with different resolution. To be used for quadrature encoding.</a><a href="http://reprap.org/mediawiki/images/0/04/Optical_Rotary_Encoder_Discs_v0.8.svg_svg_source_code">http://reprap.org/mediawiki/images/0/04/Optical_Rotary_Encoder_Discs_v0.8.svg svg source code</a>
+- To prevent a chicken and egg situation where you can't print an encoder wheel with an adequate quality and can't gain quality because you don't have one, I designed a wheel that could be printed on transparencies:<a href="../images/E/Encoders.png">Two encoder wheels with different resolution. To be used for quadrature encoding.</a><a href="http://reprap.org/mediawiki/images/0/04/Optical_Rotary_Encoder_Discs_v0.8.svg_svg_source_code">http://reprap.org/mediawiki/images/0/04/Optical_Rotary_Encoder_Discs_v0.8.svg svg source code</a>
   - The SVG was made in inkscape and is best used with this (free & open source) program. Of course it is usable for other parts of a RepRap and other robotics projects than the RepRap... so go ahead. If you make one in a different resolution, please send it back (reprap at erikdebruijn .nl) and I'll update my pages as well.
   - I found that I didn't get enough ink sticking to the transparency to work well, but my encoder could see through white paper, so I printed the wheels on ordinary paper.
 

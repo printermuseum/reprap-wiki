@@ -113,7 +113,7 @@ Current BOM (subject to change):
 
 ### Reports
 
-- <a href="../images/S/SpoolHead_Proposal.pdf">Initial Proposal of the SpoolHead APSC 459 Project</a>
+- Initial Proposal of the SpoolHead APSC 459 Project (file not saved)
 - <a href="../images/S/SpoolHead_Powerpoint_Presentation.pptx">Powerpoint presentation about the RepRap and SpoolHead, presented Feb 03 2010</a>
 - <a href="../images/S/SpoolHead_FinalReport.pdf">Final Report of the SpoolHead APSC 459 Project</a>
 
@@ -124,7 +124,7 @@ Current BOM (subject to change):
 - <a href="../images/S/SpoolHead_SolidWorks_18-04-2010.zip">SpoolHead assembly in SolidWorks 2007 format</a>
 - <a href="../images/S/SpoolHead_Step-18-04-2010.zip">SpoolHead assembly in STEP format</a>
 - <a href="../images/S/SpoolHead_Parasolid-18-04-2010.zip">SpoolHead assembly in Parasolid (X_T) format</a>
-- <a href="../images/S/SpoolHead_DXF-18-04-2010.zip">SpoolHead sheet DXF drawings for waterjet/lasercutting</a>
+- SpoolHead sheet DXF drawings for waterjet/lasercutting (file not saved)
 
 # Tooling
 

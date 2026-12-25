@@ -160,7 +160,7 @@ FE Analysys done in ansys.
 - <img src="../images/T/Table1.jpg" alt="Table1.jpg" width="240">
 - <img src="../images/P/Prusadeska-110na22-po510s.jpg" alt="Prusadeska-110na22-po510s.jpg" width="240">
 - <img src="../images/A/Aldeska-110na22-po17s.jpg" alt="Aldeska-110na22-po17s.jpg" width="240">
-- <a href="../images/T/The_tests_clearly_showed_a_better_distribution_of_heat_throu_the_heated_table.">The tests clearly showed a better distribution of heat throu the heated table.</a>
+- The tests clearly showed a better distribution of heat throu the heated table. (file not saved)
 
 ## *TODO*
 

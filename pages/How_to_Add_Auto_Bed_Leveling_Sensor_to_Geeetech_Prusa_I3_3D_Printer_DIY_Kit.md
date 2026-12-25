@@ -92,11 +92,11 @@ Thingiverse also has mounts for many other printer types.[here](http://www.thing
 
 Example 1
 
-<img src="../images/3/3D_touch_mount.jpg" alt="3D touch mount.jpg">
+(picture not saved: 3D touch mount.jpg)
 
 Example 2
 
-<img src="../images/3/3D_Touch_mount-2.jpg" alt="3D Touch mount-2.jpg">
+(picture not saved: 3D Touch mount-2.jpg)
 
 The mount needs to be adjustable so that the distance between the bottom of the sensor (not the pin) needs to be 8.3mm above the tip of the nozzle. The sensor should also be at least 15mm away from the hot bits.
 

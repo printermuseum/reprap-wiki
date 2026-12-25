@@ -10,7 +10,7 @@
 | license | GPL v2 (probably..) |
 | author | Camiel |
 | categories | <a href="../categories/Mendel_Development.md">Mendel Development</a> |
-| image | <img src="../images/N/None.jpg" alt="none.jpg" width="260"> |
+| image | (picture not saved: None.jpg) |
 
 Orca Electronics is the codename (not sure if final yet..) for the new electronics being developed by Mendel-Parts.com over the coming months.
 

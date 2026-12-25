@@ -15,7 +15,7 @@
 | reprap | Sui Generis |
 | categories | <a href="../categories/Hot_End.md">Hot End</a>, <a href="../categories/Non-Metric.md">SAE</a> , <a href="../categories/Files_Missing.md">Files Missing</a> |
 
-<img src="../images/S/SAE_All-Metal_Hot_End.jpg" alt="SAE_All-Metal_Hot_End.jpg" width="600"> This is 600 pixels wide, and on the left.
+(picture not saved: SAE All-Metal Hot End.jpg) This is 600 pixels wide, and on the left.
 
 I'm planning on making a Stainless Steel <a href="../pages/Hot_End.md">Hot End</a> and of course I'm just going to go to the local <a href="../pages/Suppliers.md">hardware store</a> which doesn't really have much in the way of metric stuff. --<a href="User:Jgilmore">User:Jgilmore</a> Novemberish, 2010.
 

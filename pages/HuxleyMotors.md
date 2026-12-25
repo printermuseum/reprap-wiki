@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/HuxleyMotors>, revision 46525 of 2011-11-25. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<img src="../images/H/HuxleyMotorsNEndstops.jpg" alt="HuxleyMotorsNEndstops.jpg" width="400"> Image of a Huxley with the motors, belts, and endstops installed.
+(picture not saved: HuxleyMotorsNEndstops.jpg) Image of a Huxley with the motors, belts, and endstops installed.
 
 # General
 
@@ -36,13 +36,13 @@ Before installing the motors, I recommend that you hook them up to the electroni
 
 ## Standard X Axis belt configuration
 
-<img src="../images/H/HuxleyXAxisDriveParts.jpg" alt="HuxleyXAxisDriveParts.jpg" width="250"> Parts used for the X Axis Motor, Belt and endstop<img src="../images/H/HuxleyXAxis.jpg" alt="HuxleyXAxis.jpg" width="250"> the X Axis Motor, Belt and endstop
+(picture not saved: HuxleyXAxisDriveParts.jpg) Parts used for the X Axis Motor, Belt and endstop(picture not saved: HuxleyXAxis.jpg) the X Axis Motor, Belt and endstop
 
 \
-<img src="../images/H/HuxleyXMotorCog.jpg" alt="HuxleyXMotorCog.jpg" width="250"> Install the X Axis motor cog
+(picture not saved: HuxleyXMotorCog.jpg) Install the X Axis motor cog
 
 \
-<img src="../images/H/HuxleyXBelt.jpg" alt="HuxleyXBelt.jpg" width="250"> Install the Belt on the X Axis
+(picture not saved: HuxleyXBelt.jpg) Install the Belt on the X Axis
 
 \
 <img src="../images/H/HuxleyXEndstop.jpg" alt="HuxleyXEndstop.jpg" width="250"> Install the X Axis endstop and flags I put this endstop under an existing bolt, so that it would be close to the carriage when the carriage was in the "home" position. Alex describes which end is the home position very nicely below (better than I would have). The flag is also quite simple, it is a small piece of metal cut and bent in such a way that it goes in between the two posts of the endstop as the carriage nears the home position.
@@ -108,13 +108,13 @@ Here is where I put the Y opto (in one of the holes presumably intended for the 
 
 ------------------------------------------------------------------------
 
-<img src="../images/H/HuxleyYAxisParts.jpg" alt="HuxleyYAxisParts.jpg" width="250"> Parts used for the Y Axis Motor, Belt, and endstop<img src="../images/H/HuxleyYAxis.jpg" alt="HuxleyYAxis.jpg" width="250"> The Y Axis Motor, Belt and endstop
+(picture not saved: HuxleyYAxisParts.jpg) Parts used for the Y Axis Motor, Belt, and endstop(picture not saved: HuxleyYAxis.jpg) The Y Axis Motor, Belt and endstop
 
 \
-<img src="../images/H/HuxleyYMotorCog.jpg" alt="HuxleyYMotorCog.jpg" width="250"> Put a cog on the motor for the Y Axis
+(picture not saved: HuxleyYMotorCog.jpg) Put a cog on the motor for the Y Axis
 
 \
-<img src="../images/H/HuxleyYBelt.jpg" alt="HuxleyYBelt.jpg" width="250"> Install the Y Axis belt
+(picture not saved: HuxleyYBelt.jpg) Install the Y Axis belt
 
 \
 <img src="../images/H/HuxleyYEndstop.jpg" alt="HuxleyYEndstop.jpg" width="250"> The Y Axis Endstop and flag I like to position this endstop in a location where the frog plate can be the flag. Unfortunately that position does not have a mounging hole so I recommend that you use a bit of hot glue to put it there, in this photo I show one where I drilled a new hole to mount it (I don't recommend that, it wasn't as stable as I wanted, so I ended up glueing it too)
@@ -139,7 +139,7 @@ Note that the idler is very close to the nearby pulley, so one washer must eithe
 
 \
 (Missing images from TechZone (to be uploaded soon?)):\
-<img src="../images/H/HuxleyZAxisParts.jpg" alt="HuxleyZAxisParts.jpg" width="250"> Parts used for the Z Axis Motor, Belt and endstop<img src="../images/H/HuxleyZAxis.jpg" alt="HuxleyZAxis.jpg" width="250"> The Z Axis Motor, Belt and endstop <img src="../images/H/HuxleyZMotorCog.jpg" alt="HuxleyZMotorCog.jpg" width="250"> Put a cog on the Z Axis <img src="../images/H/HuxleyZBeltGuide.jpg" alt="HuxleyZBeltGuide.jpg" width="250"> Put in the bearing guide for the Z Axis Belt <img src="../images/H/HuxleyZAxisBelt.jpg" alt="HuxleyZAxisBelt.jpg" width="250"> Install the Z Axis Belt\
+(picture not saved: HuxleyZAxisParts.jpg) Parts used for the Z Axis Motor, Belt and endstop(picture not saved: HuxleyZAxis.jpg) The Z Axis Motor, Belt and endstop (picture not saved: HuxleyZMotorCog.jpg) Put a cog on the Z Axis (picture not saved: HuxleyZBeltGuide.jpg) Put in the bearing guide for the Z Axis Belt (picture not saved: HuxleyZAxisBelt.jpg) Install the Z Axis Belt\
 
 # Z Axis Endstop
 
@@ -156,7 +156,7 @@ Note that the idler is very close to the nearby pulley, so one washer must eithe
 
 The following 1-page PDF contains the drawing of the plywood opto holder (4 parts). It is in the correct scale, so print out, cut, glue to some plywood and use your jigsaw and drill:
 
-<a href="../images/Z/Z-Opto-Holder.pdf">Z-Opto-Holder.pdf</a>
+Z-Opto-Holder.pdf (file not saved)
 
 Here is what you'll find in the PDF above (but this image is NOT correctly scaled!):
 

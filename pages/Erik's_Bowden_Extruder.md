@@ -4,7 +4,7 @@
 
 |  |  |
 |----|----|
-| image | <img src="../images/E/Erik%27s_bwoden_extruder_-_img_1495_display_medium.jpg" alt="Erik&#x27;s_bwoden_extruder_-_img_1495_display_medium.jpg" width="260"> |
+| image | <img src="../images/E/Erik's_bwoden_extruder_-_img_1495_display_medium.jpg" alt="Erik&#x27;s_bwoden_extruder_-_img_1495_display_medium.jpg" width="260"> |
 | description | A fast Bowden extruder design |
 | author | ErikDeBruijn |
 | reprap | Darwin |
@@ -48,7 +48,7 @@ Several couplings have been suggested to affix the slippery PTFE at either end:
 - Removing a 'ring' of PTFE and using a Circlip - <http://www.thingiverse.com/image:18270> (by Siert Wijnia)
 - The <a href="../pages/Ultimaker.md">Ultimaker</a> uses push fit couplings at both ends, facilitating rapid switches and easy access. [See also ultimaker.com](http://ultimaker.com).
 
-<img src="../images/S/Snap_fit_Bowden.jpg" alt="Snap_fit_Bowden.jpg"> <a href="../images/C/Captive-nut-Bowden.jpg%E2%80%8E">Captive-nut-Bowden.jpg‎</a>
+<img src="../images/S/Snap_fit_Bowden.jpg" alt="Snap_fit_Bowden.jpg"> <a href="../images/C/Captive-nut-Bowden.jpg">Captive-nut-Bowden.jpg‎</a>
 
 From left to right: Snap fit Bowden coupling, Captive nut coupling
 

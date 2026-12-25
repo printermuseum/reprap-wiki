@@ -156,13 +156,13 @@ Technical progress in the open-source self replicating rapid prototyper (<a href
 
 <img src="../images/M/Metalp.png" alt="Metalp.png"> Print these STL files on any flavor of <a href="../pages/RepRap.md">RepRap</a>. The red parts in the image on the right are the printed parts. The [SCAD](https://github.com/mtu-most/MOST-delta-stage/blob/master/scad) if you need it.
 
-- 3X <a href="../images/E/End_motor.stl">End motor.stl</a>
-- 3X <a href="../images/E/End_idler.stl">End idler.stl</a>
-- 3X <a href="../images/B/Belt_terminators.stl">Belt terminators.stl</a>
-- 3X <a href="../images/M/MOST_12_tooth_pulley.stl">MOST_12_tooth_pulley.stl</a>
-- <a href="../images/E/Effector.stl">Effector.stl</a>
-- <a href="../images/C/Carriage.stl">Carriage.stl</a>
-- <a href="../images/B/Bed_adapter.stl">Bed adapter.stl</a>
+- 3X End motor.stl (file not saved)
+- 3X End idler.stl (file not saved)
+- 3X Belt terminators.stl (file not saved)
+- 3X MOST_12_tooth_pulley.stl (file not saved)
+- Effector.stl (file not saved)
+- Carriage.stl (file not saved)
+- Bed adapter.stl (file not saved)
 
 ## Construction
 

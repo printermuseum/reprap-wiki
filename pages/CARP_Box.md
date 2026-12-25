@@ -44,8 +44,8 @@ List of parts:
 
 | Quantity | DXF file        | Comments | Picture |
 |----------|-----------------|----------|---------|
-| 1        | Front plate.DXF |          | <img src="../images/F/Front_plate.png" alt="Front_plate.png" width="100"> |
-| 3        | Back Plate.DXF  |          | <img src="../images/B/Back_plate.png" alt="Back_plate.png" width="100"> |
+| 1        | Front plate.DXF |          | (picture not saved: Front plate.png) |
+| 3        | Back Plate.DXF  |          | (picture not saved: Back plate.png) |
 
 This chapter is not finished yet.
 

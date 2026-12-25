@@ -23,7 +23,7 @@ Released on Thingiverse ([version 1](http://www.thingiverse.com/thing:4036), [sm
 
 # Mechanical Construction
 
-Extruder block & Idler for Brutstruder, <a href="../images/B/BrutstruderRepRapblock.stl">BrutstruderRepRapblock.stl</a> <a href="../images/C/Conservitiveidler.stl%E2%80%8E">Conservitiveidler.stl‎</a>
+Extruder block & Idler for Brutstruder, <a href="../images/B/BrutstruderRepRapblock.stl">BrutstruderRepRapblock.stl</a> <a href="../images/C/Conservitiveidler.stl">Conservitiveidler.stl‎</a>
 
 Non printed parts:
 

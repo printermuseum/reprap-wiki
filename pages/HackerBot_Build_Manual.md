@@ -19,7 +19,7 @@ HackerBot project design files are on GitHub:
 - Stable release v 2.2 [GitHub](https://github.com/OSHW/HackerBot)
 - Developer edge branch [edge branch](https://github.com/OSHW/HackerBot/tree/edge)
 
-OUTDATED, CHECK WIKI STEPS.**Complete bill of materials for HackerBot v 2.0 \>\>\> <a href="../images/H/HackerBot_V2_BOM.zip">HackerBot_V2_BOM.zip</a>**
+OUTDATED, CHECK WIKI STEPS.**Complete bill of materials for HackerBot v 2.0 \>\>\> HackerBot_V2_BOM.zip (file not saved)**
 
 For any questions just drop a mail at \[email removed\]
 

@@ -26,11 +26,11 @@ In this case, you can use the machine as a traditional RepRap, as a <a href="../
 
 # Extruder
 
-<img src="../images/A/Assembly3.jpg" alt="Assembly3.jpg" width="250"> QU-BD Extruder Modified for 5/16 collet Note that once you have a working CNC mill, you can make many parts of the RepRap <a href="../pages/Extruder.md">Extruder</a> by cutting them out of plastic with the milling spindle.
+(picture not saved: Assembly3.jpg) QU-BD Extruder Modified for 5/16 collet Note that once you have a working CNC mill, you can make many parts of the RepRap <a href="../pages/Extruder.md">Extruder</a> by cutting them out of plastic with the milling spindle.
 
 A simple modification to a QU-BD extruder will allow it to be held by a CNC mill.
 
-This solidworks model can be held by a drill chuck or 5/16 collet. The 5/16inch tube is directly overtop of the hot tip so rotation in the vertical axis of the extruder wont cause the hot tip to move. <a href="../images/S/SolidWorks_QU-BD_Extruder_Modification.zip">SolidWorks_QU-BD_Extruder_Modification.zip</a>
+This solidworks model can be held by a drill chuck or 5/16 collet. The 5/16inch tube is directly overtop of the hot tip so rotation in the vertical axis of the extruder wont cause the hot tip to move. SolidWorks_QU-BD_Extruder_Modification.zip (file not saved)
 
 |  |  |
 |----|----|
@@ -129,7 +129,7 @@ Smithy Industries <http://www.smithy.com/>
 
 ## micRo & M3
 
-<a href="../images/M/M2_closer-S.jpg%E2%80%8E">Lumen Lab SyncRo M3</a> No longer produced, Lumenlab is in bankruptcy, but they are everywhere and they're still working fine.
+Lumen Lab SyncRo M3 (file not saved) No longer produced, Lumenlab is in bankruptcy, but they are everywhere and they're still working fine.
 
 "micRo ... can be used for both additive (printing) and subtractive (milling, cutting) fabrication."
 

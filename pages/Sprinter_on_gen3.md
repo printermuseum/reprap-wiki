@@ -46,7 +46,7 @@ The TechZone Monotronics (monolithics electronics) have been around for a while 
 
 2: To power the hot end heater you now have to use the fan connector on the motherboard shown on the image below.
 
-<a href="../images/H/Hotendheater.jpg%E2%80%8E">Hotendheater.jpg‎</a> Polarity is no issue here either.
+<a href="../images/H/Hotendheater.jpg">Hotendheater.jpg‎</a> Polarity is no issue here either.
 
 3: Now for the FirmWare upload... You can use the [Arduino IDE](http://arduino.cc/en/Main/Software) to upload the [Sprinter FirmWare](https://github.com/kliment/Sprinter) to the board. If you need help to upload you can take a look at how it is done in the video below. **Important!** There are a few errors you'll probably get while installing, but the following advice should make life easier for you:
 
@@ -70,7 +70,7 @@ To be able to print with this setup you can use use [Pronterface](https://github
 
 ## Gen3 +
 
-<img src="../images/G/Gen3%2Bschematics.jpg" alt="gen3+schematics.jpg">
+<img src="../images/G/Gen3+schematics.jpg" alt="gen3+schematics.jpg">
 
 </DIV>
 

@@ -16,7 +16,7 @@ Augenblicklich enthält das Datenblatt folgende Tabellen:
 
 Der folgende Download ist im [OpenOffice-Format](http://www.openoffice.org/):
 
-- <a href="../images/M/Mendel-m4-assembly-data-sheet.ods%E2%80%8E">Mendel-m4-assembly-data-sheet.ods‎</a>
+- <a href="../images/M/Mendel-m4-assembly-data-sheet.ods">Mendel-m4-assembly-data-sheet.ods‎</a>
 
 Wer Verbesserungen beizutragen hat, schaut bitte im folgenden Abschnitt.
 

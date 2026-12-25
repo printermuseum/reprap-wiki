@@ -55,7 +55,7 @@ Welcome to <span>RepRap.org</span>
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">News Feed
+(picture not saved: 20px-Exquisite-khelpcenter.png)News Feed
 
 </h2>
 

@@ -6,7 +6,7 @@
 |----|----|
 | name | BAM&DICE |
 | status | working |
-| image | <img src="../images/B/Bam%2Bdice_web.jpg" alt="bam+dice_web.jpg" width="260"> |
+| image | <img src="../images/B/Bam+dice_web.jpg" alt="bam+dice_web.jpg" width="260"> |
 | description | Arduino Mega shield for multiple applications |
 | license | Cern OHL v.1.2 / GPLv3 |
 | author | BonsaiBrain |
@@ -19,9 +19,9 @@
 
 BAM&DICE is the short form of **B**eta **A**rduino **M**ega & **D**iverse **i**nterchangeable **c**ontroller **e**xtension. It is a combination of the BAM-Shield, an enhanced version of RAMPS V1.41, mounted with the common used PCI-E connectors for the suitable DICE modules.
 
-- <img src="../images/B/BAM-V1.2-BAM%26DICE.jpg" alt="BAM-V1.2-BAM&amp;DICE.jpg" width="240">
+- <img src="../images/B/BAM-V1.2-BAM&DICE.jpg" alt="BAM-V1.2-BAM&amp;DICE.jpg" width="240">
 - <img src="../images/B/BAM-Shield-V1.2-Pinassignment.jpg" alt="BAM-Shield-V1.2-Pinassignment.jpg" width="240">
-- <img src="../images/B/BAM%26DICE-modules-V1.0.jpg" alt="BAM&amp;DICE-modules-V1.0.jpg" width="240">
+- <img src="../images/B/BAM&DICE-modules-V1.0.jpg" alt="BAM&amp;DICE-modules-V1.0.jpg" width="240">
 - <img src="../images/B/BAM-Shield-wiring3Dprinters.jpg" alt="BAM-Shield-wiring3Dprinters.jpg" width="240">
 
 ## What is the difference between BAM&DICE and Ramps1.4?

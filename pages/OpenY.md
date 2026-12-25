@@ -73,7 +73,7 @@ with all the bearings attached, sandwich the three components together, with M4-
 
 attach the two 90 degree bearings just as you did on the X- arm. This side has only 2 parts to sandwich, so you'll need to add some extra washers to the M4-40 screws because the M4 nut will reach the unthreaded part of the screw before tightening down.
 
-<img src="../images/O/OpenY_X%2B.png" alt="OpenY X+.png" width="800">
+<img src="../images/O/OpenY_X+.png" alt="OpenY X+.png" width="800">
 
 ### Carriage assembly
 

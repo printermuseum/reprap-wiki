@@ -12,7 +12,7 @@ The following are our hot sale wood lathe machines. [Hot Sale Wood Lathe Machine
 
 Also fully automatic wood lathe machine is avaliable now. [CNC Automatic wood lathe machine](https://www.eagletec-cnc.com/cnc-wood-lathe/automatic-wood-lathe.html)
 
-<img src="../images/H/Https%3A//www.eagletec-cnc.com/data/upload/ueditor/20190711/5d270e71d99c2.jpg" alt="https://www.eagletec-cnc.com/data/upload/ueditor/20190711/5d270e71d99c2.jpg">
+(picture not saved: 5d270e71d99c2.jpg)
 
 ---
 

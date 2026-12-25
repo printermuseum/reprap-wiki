@@ -18,7 +18,7 @@ However, by melting the chocolate very carefully and avoiding exceeding the 33.8
 
 After the built object has cooled, it's possible to (roughly) check whether the tempering was lost or not by breaking it and seeing whether it breaks with a snap or just crumbles.
 
-<a href="../images/6/6809158023_ed92f3d343_m.jpg%E2%80%8E">40x40x5 test block from white chocolate</a>
+<a href="../images/6/6809158023_ed92f3d343_m.jpg">40x40x5 test block from white chocolate</a>
 
 # Extruder
 

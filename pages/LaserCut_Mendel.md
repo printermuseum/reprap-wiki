@@ -31,7 +31,7 @@ The creation of the files represents over a hundred hours of work, so if you are
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">[Forum/Mailing List](http://forums.reprap.org/feed.php?31)
+(picture not saved: 20px-Exquisite-khelpcenter.png)[Forum/Mailing List](http://forums.reprap.org/feed.php?31)
 
 </h2>
 

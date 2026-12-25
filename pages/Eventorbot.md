@@ -71,13 +71,13 @@ Unlike other 3D printers the Eventorbots frame needs welding. All of the metal c
 
 The plans for the one piece metal frame
 
-<img src="../images/F/Frame_v1%2C2_Large.jpg" alt="Frame v1,2 Large.jpg" width="900">
+<img src="../images/F/Frame_v1,2_Large.jpg" alt="Frame v1,2 Large.jpg" width="900">
 
 ### **Access Hole**
 
 After you have finished the frame and have welded the corners together, you will also have to cut a 2.5" x 2.5" square on top of the frame. This will allow for the insertion of components into the frame. The optional corner caps will cover this hole if used.
 
-<a href="../images/L/Last_frame_cut_display_medium.jpg%E2%80%8E">Last_frame_cut_display_medium.jpg‎</a>
+<a href="../images/L/Last_frame_cut_display_medium.jpg">Last_frame_cut_display_medium.jpg‎</a>
 
 ## **Parts list**
 

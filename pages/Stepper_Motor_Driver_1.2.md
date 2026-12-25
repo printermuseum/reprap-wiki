@@ -389,7 +389,7 @@ You probably want to optimise for minimum power consumption, which stops the hea
 
 ### Run off a single 12v supply
 
-<img src="../images/S/Stepper_Motor_Driver_1_2-arduino-stepper-hack.jpg" alt="Stepper_Motor_Driver_1_2-arduino-stepper-hack.jpg" width="250">
+(picture not saved: Stepper Motor Driver 1 2-arduino-stepper-hack.jpg)
 
 It is easy to adapt the stepper board so that it will run from a single 12v supply. The picture on the right shows a screw connector bringing in 12v (black stripe) and ground (white) wires. Under the screw connector, and inserted in the holes on the board before the connector was soldered in, is a 78L05 5v regulator. Its ground pin goes to one of the two central grounds. Under the board (and so invisible here) that pin is bent over and soldered to short the two central ground connectors together. The input to the 78L05 goes to the 12v input under the screw connector. The 5v output from the chip goes to the 5v input hole on the board.
 

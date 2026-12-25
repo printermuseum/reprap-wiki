@@ -6,7 +6,7 @@
 |-------------|-------------------------------------------------------------|
 | name        | FuseBox                                                     |
 | status      | working                                                     |
-| image       | <img src="../images/F/Fuseboxphoto1%2C2.jpg" alt="Fuseboxphoto1,2.jpg" width="260">                                                     |
+| image       | <img src="../images/F/Fuseboxphoto1,2.jpg" alt="Fuseboxphoto1,2.jpg" width="260">                                                     |
 | description | An affordable aluminum-framed CoreXY printer.               |
 | license     | <a href="../pages/GPL.md">GPL</a>          |
 | author      | AlexY                                                       |

@@ -120,9 +120,9 @@ Por orden cronológico inverso, la primera que ves, es la más reciente:
 - <img src="../images/C/Carbonite_piezas_impresas_036.JPG" alt="Carbonite_piezas_impresas_036.JPG" width="240"> **02/05/2012** - Fernando nos imprime las piezas que aún no están disponibles en moldes. De esta forma podremos terminar la impresora mucho antes. ¡No hay como tener amigos!
 - <img src="../images/C/Carbonite_piezas_moldeadas_lijadas_035.JPG" alt="Carbonite_piezas_moldeadas_lijadas_035.JPG" width="240"> **30/04/2012** - Solo hay que lijarlas un poco por la base para que tengan un acabado perfecto.
 - <img src="../images/C/Carbonite_nuevas_piezas_moldeadas_034.JPG" alt="Carbonite_nuevas_piezas_moldeadas_034.JPG" width="240"> **30/04/2012** - César nos repite las piezas moldeadas que dieron problemas usando resina nueva. El resultado es bueno.
-- <img src="../images/C/Carbonite_piezas_rotas_033.JPG" alt="Carbonite_piezas_rotas_033.JPG" width="240"> **27/04/2012** - Algunas piezas moldeadas presentaron problemas de fragilidad, al parecer debidos a que la resina estaba envejecida.
-- <img src="../images/C/Carbonite_piezas_moldeadas_032.JPG" alt="Carbonite_piezas_moldeadas_032.JPG" width="240"> **25/04/2012** - Ya está lista la segunda y última entrega de piezas moldeadas que nos prepara César (Skymaker)
-- <img src="../images/C/Carbonite_estructura_031.JPG" alt="Carbonite_estructura_031.JPG" width="240"> **13/04/2012** - Estructura
+- (picture not saved: Carbonite piezas rotas 033.JPG) **27/04/2012** - Algunas piezas moldeadas presentaron problemas de fragilidad, al parecer debidos a que la resina estaba envejecida.
+- (picture not saved: Carbonite piezas moldeadas 032.JPG) **25/04/2012** - Ya está lista la segunda y última entrega de piezas moldeadas que nos prepara César (Skymaker)
+- (picture not saved: Carbonite estructura 031.JPG) **13/04/2012** - Estructura
 - <img src="../images/C/Carbonite_estructura_030.JPG" alt="Carbonite_estructura_030.JPG" width="240"> **13/04/2012** - Estructura
 - <img src="../images/C/Carbonite_estructura_029.JPG" alt="Carbonite_estructura_029.JPG" width="240"> **13/04/2012** - Estructura
 - <img src="../images/C/Carbonite_estructura_028.JPG" alt="Carbonite_estructura_028.JPG" width="240"> **13/04/2012** - Estructura

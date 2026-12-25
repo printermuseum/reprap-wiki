@@ -37,7 +37,7 @@ Project Lead(s): swighton Wiki-maintainers and helpers:
 
 # Files
 
-<a href="../images/U/Uploaded_files.zip">uploaded_files.zip</a>
+uploaded_files.zip (file not saved)
 
 # Tooling
 

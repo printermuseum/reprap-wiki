@@ -139,11 +139,11 @@ aluminium = 250\
 brass = 110\
 (steel = 45, iron = 80, glass = 1, air = 0.024)\
 <img src="../images/I/IMGP3046.JPG" alt="IMGP3046.JPG" width="640">\
-<img src="../images/D/David%27s_Hotend_-_IMGP3003.JPG" alt="David&#x27;s Hotend - IMGP3003.JPG" width="320"> <img src="../images/D/David%27s_Hotend_-_IMGP3002.JPG" alt="David&#x27;s Hotend - IMGP3002.JPG" width="320">\
-<img src="../images/D/David%27s_Hotend_-_IMGP3009.JPG" alt="David&#x27;s Hotend - IMGP3009.JPG" width="320"> <img src="../images/D/David%27s_Hotend_-_IMGP3031.JPG" alt="David&#x27;s Hotend - IMGP3031.JPG" width="320">\
-<img src="../images/D/David%27s_Hotend_-_IMGP3010.JPG" alt="David&#x27;s Hotend - IMGP3010.JPG" width="320">\
-<img src="../images/D/David%27s_Hotend_-_IMGP3036.JPG" alt="David&#x27;s Hotend - IMGP3036.JPG" width="320"> <img src="../images/D/David%27s_Hotend_-_IMGP3013.JPG" alt="David&#x27;s Hotend - IMGP3013.JPG" width="320">\
-<img src="../images/D/David%27s_Hotend_-_IMGP3051.JPG" alt="David&#x27;s Hotend - IMGP3051.JPG" width="320"> <img src="../images/D/David%27s_Hotend_-_IMGP3047.JPG" alt="David&#x27;s Hotend - IMGP3047.JPG" width="320">
+<img src="../images/D/David's_Hotend_-_IMGP3003.JPG" alt="David&#x27;s Hotend - IMGP3003.JPG" width="320"> <img src="../images/D/David's_Hotend_-_IMGP3002.JPG" alt="David&#x27;s Hotend - IMGP3002.JPG" width="320">\
+<img src="../images/D/David's_Hotend_-_IMGP3009.JPG" alt="David&#x27;s Hotend - IMGP3009.JPG" width="320"> <img src="../images/D/David's_Hotend_-_IMGP3031.JPG" alt="David&#x27;s Hotend - IMGP3031.JPG" width="320">\
+<img src="../images/D/David's_Hotend_-_IMGP3010.JPG" alt="David&#x27;s Hotend - IMGP3010.JPG" width="320">\
+<img src="../images/D/David's_Hotend_-_IMGP3036.JPG" alt="David&#x27;s Hotend - IMGP3036.JPG" width="320"> <img src="../images/D/David's_Hotend_-_IMGP3013.JPG" alt="David&#x27;s Hotend - IMGP3013.JPG" width="320">\
+<img src="../images/D/David's_Hotend_-_IMGP3051.JPG" alt="David&#x27;s Hotend - IMGP3051.JPG" width="320"> <img src="../images/D/David's_Hotend_-_IMGP3047.JPG" alt="David&#x27;s Hotend - IMGP3047.JPG" width="320">
 
 ---
 

@@ -112,7 +112,7 @@ A Servo System without positional feedback quite clearly isn't a Servo System so
 
 Positional feedback that can directly read the absolute position of the tool head can do so without worrying (a sensible amount) about the mechanical tolerances in the drive train. This is because the drive train becomes part of the feedback loop. It follows then that positioning of the tool head using the servo control method continues until the directly read position tool head position exactly matches that required.
 
-<img src="../images/R/RepRapServo_1_0-thfeedback.jpg" alt="RepRapServo_1_0-thfeedback.jpg" width="250">
+(picture not saved: RepRapServo 1 0-thfeedback.jpg)
 
 Printers that use a linear positioning strip along the carriage's length are a good example of this. The print head is in effect the tool head of a printer.
 

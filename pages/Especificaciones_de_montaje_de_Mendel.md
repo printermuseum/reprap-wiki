@@ -16,7 +16,7 @@ Actualmente, en la hoja de datos existen las siguientes pestañas:
 
 La siguiente descarga está en [formato Open Office](http://www.openoffice.org/):
 
-- <a href="../images/M/Mendel-m4-assembly-data-sheet.ods%E2%80%8E">Mendel-m4-assembly-data-sheet.ods‎</a>
+- <a href="../images/M/Mendel-m4-assembly-data-sheet.ods">Mendel-m4-assembly-data-sheet.ods‎</a>
 
 OJO: Toda la información de la hoja de calculo está en inglés. Si estás listo para compartir alguna mejora que hayas descubierto revisa la siguiente sección.
 

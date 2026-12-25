@@ -46,7 +46,7 @@ Welcome to <span>RepRap.org</span>
 
 |  |
 |----|
-| <img src="../images/3/3D-printing-user-chart.png" alt="3D-printing-user-chart.png"> |
+| (picture not saved: 3D-printing-user-chart.png) |
 | <small>Source: Moilanen, J. & Vadén, T.: Manufacturing in motion: first survey on the 3D printing community, [*Statistical Studies of Peer Production*](http://surveys.peerproduction.net/2012/05/manufacturing-in-motion).</small> |
 
 <table>

@@ -150,7 +150,7 @@ I generally just leave the decay mode jumpers off as I don't have a good underst
 
 ## Older Beta files
 
-<a href="../images/S/Sanguish_Beta_Cheat_Sheet.pdf%E2%80%8E">Sanguish_Beta_Cheat_Sheet.pdf‎</a>
+<a href="../images/S/Sanguish_Beta_Cheat_Sheet.pdf">Sanguish_Beta_Cheat_Sheet.pdf‎</a>
 
 - <img src="../images/S/SanguishCheat.jpg" alt="SanguishCheat.jpg" width="240"> Cheat sheet for Sanguish Beta board
 - <img src="../images/S/SanguishBeta.jpg" alt="SanguishBeta.jpg" width="240"> Sanguish Beta Layout

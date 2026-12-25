@@ -15,15 +15,15 @@
 | reprap | Sui Generis |
 | categories | <a href="../categories/Laser_Cutter.md">Laser Cutter</a>, <a href="../categories/Files_Missing.md">Files Missing</a>, <a href="../categories/Needs_Parts_List.md">Needs Parts List</a>, <a href="../categories/Needs_Build_Instructions.md">Needs Build Instructions</a>, <a href="../categories/Needs_Render.md">Needs Render</a> |
 
-<img src="../images/L/Laser_cutter_circuit.jpg" alt="laser_cutter_circuit.jpg" width="600"> This is 600 pixels wide, and on the left.
+(picture not saved: Laser cutter circuit.jpg) This is 600 pixels wide, and on the left.
 
 ------------------------------------------------------------------------
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| Your-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | <a href="../images/L/Lc_circuit_solid_model.xml.zip">.xml.zip</a>, <a href="../images/L/Lc_circuit_solid_model.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | <a href="../images/L/Lc_circuit_many_parts.zip">.xml.zip</a>, <a href="../images/L/Lc_circuit_many_parts.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | EVEN MORE FILES | These are are even more files. | <a href="../images/L/Lc_circuit_even_more_files.zip">.xml.zip</a>, <a href="../images/L/Lc_circuit_even_more_files.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
+| Your-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | EVEN MORE FILES | These are are even more files. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
 |  |  |  |  |  |
 | Your-File-Name | SOLID MODEL ASSEMBLY | This is the final finished machine | N/A | <a href="User:Example_User">--Example User</a> 12:00, Tomorrow's Date, 20xx (UTC) |
 

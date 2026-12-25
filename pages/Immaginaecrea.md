@@ -6,7 +6,7 @@
 |----|----|
 | name | IeC |
 | status | Experimental |
-| image | <img src="../images/_/.jpg" alt=".jpg" width="260"> |
+| image | (picture not saved: .jpg) |
 | description | IeC HotEnd |
 | license | GPL |
 | author | Dalfiume Davide |

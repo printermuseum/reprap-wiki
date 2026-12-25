@@ -6,7 +6,7 @@
 |------------|-----------|
 | name       | Ut Uocare |
 | status     | Working   |
-| image      | <img src="../images/I/IMG_4012.JPG" alt="IMG_4012.JPG">   |
+| image      | (picture not saved: IMG 4012.JPG)   |
 | author     | Liamfj17  |
 | categories | RepStrap  |
 

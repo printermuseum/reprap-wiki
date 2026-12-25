@@ -131,7 +131,7 @@ If a serial connection is successfully made you should see something like: <code
 
 SWA 1.0 has the option for a 4 pole DIP switch when selecting between different modes on the RN-41. Omitting the dip switch will keep the RN-41 in it's default state, which is usually sufficient for operation. In the picture below, the switches labeled 1-4 correspond to pins PIO7, PIO6, PIO3 and PIO4 respectively on the RN-41. The 'up' position is high (3.3V) and the 'down' position is low (GND).
 
-<a href="../images/S/Sanguinololu_Wireless_Adapter_switches.jpg%E2%80%8E">Sanguinololu_Wireless_Adapter_switches.jpg‎</a>
+<a href="../images/S/Sanguinololu_Wireless_Adapter_switches.jpg">Sanguinololu_Wireless_Adapter_switches.jpg‎</a>
 
 Switch 1 (PIO7) controls the baudrate. High corresponds to 9600 baud and low to 115200 baud. For details on the other modes consult the RN-41 [datasheet](http://www.rovingnetworks.com/resources/download/18/RN_41).
 

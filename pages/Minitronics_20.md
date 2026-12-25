@@ -27,7 +27,7 @@ Version 2.0 of the Minitronics gives you more features, while maintaining the sa
 
 The boards comes with a 40mm fan, to cool the back of the board, allowing the stepper drivers better performance. Also a power connector is provided, but you may wish to add wiring yourself
 
-<img src="../images/M/Minitronicsv2_connectors.jpg" alt="minitronicsv2_connectors.jpg">
+(picture not saved: Minitronicsv2 connectors.jpg)
 
 ## Configuring Arduino
 

@@ -104,7 +104,7 @@ The I trip calculation above and the products being shipped use 0.1 ohm sense re
 This is a change from the common Pololu design, which uses 0.05 ohm for sense resistors.\
 <img src="../images/A/A4988_G3D_Driver_schematic.jpg" alt="A4988_G3D_Driver_schematic.jpg"> Schematic
 
-<a href="../images/A/A4988_G3D_driver_rev0.rar%E2%80%8E">Gerber files</a>
+<a href="../images/A/A4988_G3D_driver_rev0.rar">Gerber files</a>
 
 ---
 

@@ -6,7 +6,7 @@
 |----|----|
 | name | Dualwire-Gantry |
 | status | experimental |
-| image | <img src="../images/F/File%3ADW-G_X-axis.jpg" alt="File:DW-G_X-axis.jpg" width="260"> |
+| image | (picture not saved: File:DW-G X-axis.jpg) |
 | description | a mechanical arrangement that moves in 2 axis, while both motors are rigidly mounted to the frame. |
 | license | ??? |
 | author | Kulitorum |

@@ -49,10 +49,10 @@ P2F is a 3D printer designed by YesRap in China. The main frame is constructed u
 | Quantity | Part              | Picture    |
 |----------|-------------------|------------|
 | 1        | FrameY            | <img src="../images/F/Frame_Y.jpg" alt="frame_Y.jpg" width="200"> \| |
-| 1        | FrameZ            | <a href="../images/F/Frame_Z">frame_Z</a> \| |
-| 2        | Frame_Back side   | <a href="../images/F/Frame_side">frame_side</a> \| |
-| 2        | Frame_Bottom side | <a href="../images/F/Frame_bottom">frame_bottom</a> \| |
-| 1        | Frame_Top         | <a href="../images/F/Frame_top">frame_top</a> \| |
+| 1        | FrameZ            | frame_Z (file not saved) \| |
+| 2        | Frame_Back side   | frame_side (file not saved) \| |
+| 2        | Frame_Bottom side | frame_bottom (file not saved) \| |
+| 1        | Frame_Top         | frame_top (file not saved) \| |
 
 ### Steel Parts List
 
@@ -87,7 +87,7 @@ Frame setup Z-motor z rods z_belt extruder Bowden bed electronics wires
 | Order | todo                      | Picture    |
 |-------|---------------------------|------------|
 | 1     | cross frame_Z and frame_Y | <img src="../images/F/Frame_zy_cross.jpg" alt="Frame_zy_cross.jpg" width="100"> \| |
-| 2     | insert two back side      | <img src="../images/A/Add_back_side.jpg" alt="add_back_side.jpg">\|  |
+| 2     | insert two back side      | (picture not saved: Add back side.jpg)\|  |
 
 ### Bottom Frame
 

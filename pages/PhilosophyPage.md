@@ -74,7 +74,7 @@ This leaves the write-head, the robot, and the software. Figure 1 shows the curr
 
 <center>
 
-<img src="../images/P/PhilosophyPage-../ThermoplastExtruder/whole-extruder-small.jpg" alt="PhilosophyPage-../ThermoplastExtruder/whole-extruder-small.jpg" width="250">
+(picture not saved: whole-extruder-small.jpg)
 
 Figure 1. The RepRap write head. The large graph-paper squares are 10mm.
 
@@ -84,7 +84,7 @@ A 60 RPM geared electric motor (A) drives a screw chamber (B) in which a threade
 
 <center>
 
-<img src="../images/P/PhilosophyPage-../ThermoplastExtruder/vik-idea.png" alt="PhilosophyPage-../ThermoplastExtruder/vik-idea.png" width="250">
+(picture not saved: vik-idea.png)
 
 Figure 2. The working principle of the write-head drive.
 

@@ -14,8 +14,8 @@
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
 | Shaft_collar.scad | ONE PIECE CLAMPING PARAMETRIC SHAFT COLLAR | OpenSCAD file for a one piece clamping parametric shaft collar. | <a href="../images/S/Shaft_collar.scad">.scad</a> | <a href="User:Timschmidt">--Timschmidt</a> 12:00, Today's Date 20xx (UTC) |
-| shaft_collar_2p.scad | TWO PIECE CLAMPING PARAMETRIC SHAFT COLLAR | OpenSCAD file for a two piece clamping parametric shaft collar. | <a href="../images/S/Shaft_collar_2p.scad">Shaft_collar_2p.scad</a> | <a href="User:Timschmidt">--Timschmidt</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | EVEN MORE FILES | These are are even more files. | <a href="../images/Y/Your_bot_even_more_files.zip">.xml.zip</a>, <a href="../images/Y/Your_bot_even_more_files.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
+| shaft_collar_2p.scad | TWO PIECE CLAMPING PARAMETRIC SHAFT COLLAR | OpenSCAD file for a two piece clamping parametric shaft collar. | Shaft_collar_2p.scad (file not saved) | <a href="User:Timschmidt">--Timschmidt</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | EVEN MORE FILES | These are are even more files. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
 |  |  |  |  |  |
 
 # Reference

@@ -6,7 +6,7 @@
 |----|----|
 | name | BAM&DICE DUE |
 | status | working |
-| image | <img src="../images/B/BAM%26DICE-DUE-Kit_web.jpg" alt="BAM&amp;DICE-DUE-Kit_web.jpg" width="260"> |
+| image | <img src="../images/B/BAM&DICE-DUE-Kit_web.jpg" alt="BAM&amp;DICE-DUE-Kit_web.jpg" width="260"> |
 | description | Arduino Due shield for multiple applications |
 | license | Cern OHL v.1.2 / GPLv3 |
 | author | Domonoky |
@@ -19,8 +19,8 @@
 
 BAM&DICE DUE is the second board in the BAM&DICE family. This board is intended for the Arduino Due with 84Mhz for more processing power. It also contains the PCI-E slots like the normal BAM&DICE board for powerful stepper drivers and other extensions. It also has the ability to talk to a ESP8266 module for wifi connection.
 
-- <img src="../images/B/Bd%2Barduino%2Beeprom-dices%2Bkk-web.jpg" alt="Bd+arduino+eeprom-dices+kk-web.jpg" width="240">
-- <img src="../images/B/BAM%26DICE-DUE-Verpackung-klein.jpg" alt="BAM&amp;DICE-DUE-Verpackung-klein.jpg" width="240">
+- <img src="../images/B/Bd+arduino+eeprom-dices+kk-web.jpg" alt="Bd+arduino+eeprom-dices+kk-web.jpg" width="240">
+- <img src="../images/B/BAM&DICE-DUE-Verpackung-klein.jpg" alt="BAM&amp;DICE-DUE-Verpackung-klein.jpg" width="240">
 - <img src="../images/D/DUE-Shield-Anschluesse-komplett.jpg" alt="DUE-Shield-Anschluesse-komplett.jpg" width="240">
 - <img src="../images/D/DUE-Shield-wires-comb-notincluded-klein.jpg" alt="DUE-Shield-wires-comb-notincluded-klein.jpg" width="240">
 

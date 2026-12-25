@@ -4,7 +4,7 @@
 
 ------------------------------------------------------------------------
 
-<img src="../images/E/Example.jpg" alt="Example.jpg" width="525"> An Extruder Design on a Reprap Darwin
+(picture not saved: Example.jpg) An Extruder Design on a Reprap Darwin
 
 This page aims to contain links to all RepRap **related** development. This is the leading-edge and experimental part of the RepRap experience!
 

@@ -178,7 +178,7 @@ Now you can run the RepRap software. As you, not the superuser, open Eclipse, op
 
 <center>
 
-`   <img src="../images/R/RepRapLinuxSoftware2-reprap-startup.png" alt="RepRapLinuxSoftware2-reprap-startup.png" width="250">`
+`   (picture not saved: RepRapLinuxSoftware2-reprap-startup.png)`
 
 </center>
 

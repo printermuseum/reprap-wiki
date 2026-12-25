@@ -11,7 +11,7 @@ Release status: unknown}
 
 <div>
 
-<a href="../images/N/No_image_available.png%7D">No image available.png}</a>
+No image available.png} (file not saved)
 
 - **Description** · none}
 
@@ -149,7 +149,7 @@ Assembly was similar to V0.1 except I added some glass fabric insulation around 
 
 <!-- -->
 
-- <a href="../images/N/Nozzle_v02.pdf">nozzle_v02.pdf</a> · <a href="../images/H/Heater_v02.pdf">heater_v02.pdf</a> · <a href="../images/I/Insulator_v02.pdf">insulator_v02.pdf</a> · <a href="../images/M/Mount_v02.pdf">mount_v02.pdf</a>
+- <a href="../images/N/Nozzle_v02.pdf">nozzle_v02.pdf</a> · <a href="../images/H/Heater_v02.pdf">heater_v02.pdf</a> · <a href="../images/I/Insulator_v02.pdf">insulator_v02.pdf</a> · mount_v02.pdf (file not saved)
 
 ### Specs
 

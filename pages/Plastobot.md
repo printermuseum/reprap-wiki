@@ -38,7 +38,7 @@ The rods will be made of plastic with some sort of inner support.
 
 That is how i imagine the rod to look like.
 
-<a href="../images/P/PLAsticrod_v1_top.png%E2%80%8E">PLAsticrod_v1_top.png‎</a>
+<a href="../images/P/PLAsticrod_v1_top.png">PLAsticrod_v1_top.png‎</a>
 
 This is the top of the rod with the little pins of the click system on either side.
 

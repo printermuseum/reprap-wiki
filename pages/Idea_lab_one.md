@@ -28,7 +28,7 @@ Below are the links to the assembly instructions in PDF format, STL and DXF file
 |---------|------------|--------|------------|-----------------|
 | <img src="../images/Y/Y_motor_bracketILO.jpg" alt="Y_motor_bracketILO.jpg" width="100"> | <a href="../images/U/Uchwyt_sil_y.stl">Uchwyt_sil_y.stl</a>    | 1x     | 35 min     | Y Motor Bracket |
 | <img src="../images/X/X-end-ILO.jpg" alt="X-end-ILO.jpg" width="100"> | <a href="../images/X/X-end.stl">X-end.stl</a>    | 1x     | 1h 40 min  | X End           |
-| <a href="../images/X/X-end-motor-ILO.jpg_%E2%80%8E">X-end-motor-ILO.jpg ‎</a> | <a href="../images/X/X-end-motor.stl">X-end-motor.stl</a>    | 1x     | 1h 30 min  | X End Motor     |
+| <a href="../images/X/X-end-motor-ILO.jpg_.jpg">X-end-motor-ILO.jpg ‎</a> | <a href="../images/X/X-end-motor.stl">X-end-motor.stl</a>    | 1x     | 1h 30 min  | X End Motor     |
 
 ---
 

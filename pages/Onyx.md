@@ -6,7 +6,7 @@
 |----|----|
 | name | Onyx PCB Heated Bed |
 | status | Working |
-| image | <img src="../images/N/None.jpg" alt="none.jpg" width="260"> |
+| image | (picture not saved: None.jpg) |
 | description | Round PCB Bed |
 | license | GPL |
 | author | Partdaddy |

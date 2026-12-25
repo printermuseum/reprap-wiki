@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/Design_Optimization_of_Polymer_Heat_Exchanger_for_Automated_Household-Scale_Solar_Water_Pasteurizer>, revision 184846 of 2019-01-31. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<img src="../images/S/SWP-hx-con.png" alt="SWP-hx-con.png" width="700">
+(picture not saved: SWP-hx-con.png)
 
 ## Source
 

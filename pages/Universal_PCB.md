@@ -6,7 +6,7 @@ Deletion Candidate unclear and no unique contents
 
 <center>
 
-`   <img src="../images/U/UniversalPCB-../BuildingTheCommonElectronicsForAllTheControlBoards/universal.png" alt="UniversalPCB-../BuildingTheCommonElectronicsForAllTheControlBoards/universal.png" width="250">`
+`   (picture not saved: universal.png)`
 
 </center>
 

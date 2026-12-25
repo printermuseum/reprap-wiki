@@ -70,7 +70,7 @@ Then use a 2mm drill to drill through the blind hole that the original shaft fit
 
 <center>
 
-`   <img src="../images/M/MagServo-through-hole-small.jpg" alt="MagServo-through-hole-small.jpg" width="250">`
+`   (picture not saved: MagServo-through-hole-small.jpg)`
 
 </center>
 

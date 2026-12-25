@@ -8,7 +8,7 @@ Now that the design rationale has been explained, it is a downhill battle from h
 
 From: <a href="../pages/Cyberdyne_T-1.md">Cyberdyne T-1</a>
 
-New Development: Inspired by this picture: <img src="../images/H/Http%3A//burningsmell.org/images/stewart/syringe-drive-layout.jpg" alt="http://burningsmell.org/images/stewart/syringe-drive-layout.jpg"> <http://dev.forums.reprap.org/read.php?180,18770>
+New Development: Inspired by this picture: (picture not saved: syringe-drive-layout.jpg) <http://dev.forums.reprap.org/read.php?180,18770>
 
 The simplicity appeals to me. The concept of a long nut used as a direct drive has appealed to me in the past however has been neglected up until now for two reasons:
 

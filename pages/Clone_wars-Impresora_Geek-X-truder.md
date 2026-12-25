@@ -40,7 +40,7 @@ Construir una Printrbot para documentarla con video tutoriales lo máximo posibl
 &#10;</dd>
 </dl></td>
 <td><center>
-<p><a href="../images/B/Banner_Arduteka.png%E2%80%8E">Banner_Arduteka.png‎</a></p>
+<p><a href="../images/B/Banner_Arduteka.png">Banner_Arduteka.png‎</a></p>
 </center></td>
 </tr>
 </tbody>

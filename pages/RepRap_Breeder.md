@@ -46,8 +46,8 @@ I will be using this page as a log to keep myself honest until I am ready to rel
 
 # Files on the RepRap Wiki
 
-- <a href="../images/A/All_the_brutis_parts.zip">all_the_brutis_parts.zip</a>
-- <a href="../images/A/All_the_brutis_parts.tar.gz">all_the_brutis_parts.tar.gz</a>
+- all_the_brutis_parts.zip (file not saved)
+- all_the_brutis_parts.tar.gz (file not saved)
 
 # Context
 

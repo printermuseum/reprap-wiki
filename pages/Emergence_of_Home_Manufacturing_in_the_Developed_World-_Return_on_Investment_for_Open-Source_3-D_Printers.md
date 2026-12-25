@@ -46,7 +46,7 @@
 
 ## In the News
 
-<img src="../images/C/Covermdpi.jpg" alt="covermdpi.jpg">
+(picture not saved: Covermdpi.jpg)
 
 - [Just Press Print: 3-D Printing At Home Saves Cash](http://www.mtu.edu/news/stories/2017/february/just-press-print-3-d-printing-home-saves-cash.html) - MTU News , [Eureka Alert](https://www.eurekalert.org/pub_releases/2017-02/mtu-jpp021417.php), [Science Daily](https://www.sciencedaily.com/releases/2017/02/170214130509.htm), [Sofx](https://www.sofx.com/2017/02/16/just-press-print-3-d-printing-home-saves-big-bucks-sciencedaily/), [Xania News](https://www.xanianews.com/news/just-press-print-how-3-d-printing-at-home-saves-big-bucks?uid=651706), [Science Magazine](https://scienmag.com/just-press-print-new-study-shows-how-3-d-printing-at-home-saves-big-bucks/), [Mighigan Ag Connection](http://www.michiganagconnection.com/story-state.php?Id=160&yr=2017), [Vector News](http://en.vnews.agency/news/technologies/40220-just-press-print-how-3-d-printing-at-home-saves-big-bucks.html)
 - [Could You Save Money by 3D Printing Household Items?](https://all3dp.com/household-items-save-money/) - All3DP

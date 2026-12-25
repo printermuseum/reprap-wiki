@@ -109,7 +109,7 @@
 
 <img src="../images/P/Pibotendstop.jpg" alt="Pibotendstop.jpg">
 
-<a href="../images/P/PibotEndstopSCH.png%E2%80%8E">PibotEndstopSCH.png‎</a>
+<a href="../images/P/PibotEndstopSCH.png">PibotEndstopSCH.png‎</a>
 
 # Parts List
 

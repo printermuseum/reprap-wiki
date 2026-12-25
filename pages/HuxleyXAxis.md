@@ -180,8 +180,8 @@ I needed two washers on one side and three washers on the other side of the bear
   - \(2\) X Axis Smooth bars - these are the longest smooth bars in the set, aprx 295mm (11-5/8") long
 
 \
-<img src="../images/_/%3F%3F.jpg" alt="??.jpg" width="250"> ??\
-<img src="../images/_/%3F%3F%3F.jpg" alt="???.jpg" width="250"> ???
+(picture not saved: ??.jpg) ??\
+(picture not saved: ???.jpg) ???
 
 \
 

@@ -14,7 +14,7 @@ Currently, the following pages exists in dedication to either Franklin and/or th
 - <a href="Franklin:MOST">Franklin:MOST</a>
 - GigabotHX
 
-<a href="../images/G/Gigahx.jpg_%E2%80%8E">Gigahx.jpg ‎</a>
+<a href="../images/G/Gigahx.jpg_.jpg">Gigahx.jpg ‎</a>
 
 Application and material development pages are available in the following:
 

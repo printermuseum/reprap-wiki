@@ -6,7 +6,7 @@
 |----|----|
 | name | Makerfarm Prusa i3(v) |
 | status | working |
-| image | <img src="../images/M/Makerfarm.jpg" alt="Makerfarm.jpg" width="260"> |
+| image | (picture not saved: Makerfarm.jpg) |
 | description | ??? |
 | license | ??? |
 | author | ??? |

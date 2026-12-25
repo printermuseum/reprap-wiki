@@ -23,7 +23,7 @@ Lock the two M6 nuts on the end against each other very tight. Get some long spa
 
 ## No-support gear bush holder
 
-<img src="../images/E/ExtruderImprovementsAndAlternatives-two-part-gear-bush-holder.jpg" alt="ExtruderImprovementsAndAlternatives-two-part-gear-bush-holder.jpg" width="250">
+(picture not saved: ExtruderImprovementsAndAlternatives-two-part-gear-bush-holder.jpg)
 
 The standard gear bush holder needs support material to allow you to build it. But there is an alternative in the [gear-bush-holder.aoi file](http://reprap.svn.sourceforge.net/viewvc/reprap/trunk/reprap/mechanics/polymer-extruder/AoIs/gear-bush-holder.aoi) that is in two parts called holder-no-support-1 and holder-no-support-2. As their names imply, they need no support material to build in a RepRap machine, and so should make things much simpler.
 
@@ -91,7 +91,7 @@ Clean the thread by running an M6 nut down the brass.
 
 \
 \
-<img src="../images/E/ExtruderImprovementsAndAlternatives-test-and-cure-small.jpg" alt="ExtruderImprovementsAndAlternatives-test-and-cure-small.jpg" width="250">
+(picture not saved: ExtruderImprovementsAndAlternatives-test-and-cure-small.jpg)
 
 Attach the thermocouple to the <a href="../pages/Thermocouple_Sensor_1_0.md">RepRap thermocouple circuit</a> and attach that to an Arduino as described on that page. Load the thermocouple program at the foot of that page into the Arduino and run it. The temperature should read room-temperature.
 
@@ -105,7 +105,7 @@ Over the space of a few hours come back and increase the voltage by about 0.5 v 
 
 ## Very simple nozzle...
 
-<img src="../images/E/ExtruderImprovementsAndAlternatives-tabbed-heater-parts-small.jpg" alt="ExtruderImprovementsAndAlternatives-tabbed-heater-parts-small.jpg" width="250">
+(picture not saved: ExtruderImprovementsAndAlternatives-tabbed-heater-parts-small.jpg)
 
 ...but nonetheless very effective, particularly at extruding ABS. This is because it has a very uniform temperature and can easily run hot; the lack of a separate nozzle reduces cooling at the tip.
 
@@ -132,7 +132,7 @@ Use fire cement as above. The instructions from here on are identical.
 Make sure you leave enough room just behind the tip to fit a temperature sensor (either a high-temperature thermistor or a thermocouple). I used a <a href="../pages/Thermocouple_Sensor_1_0.md">K-type thermocouple</a>.
 
 \
-<img src="../images/E/ExtruderImprovementsAndAlternatives-tabbed-heater-assembled-small.jpg" alt="ExtruderImprovementsAndAlternatives-tabbed-heater-assembled-small.jpg" width="250">
+(picture not saved: ExtruderImprovementsAndAlternatives-tabbed-heater-assembled-small.jpg)
 
 The finished nozzle.
 
@@ -176,7 +176,7 @@ On the top half, mark the side of the 8mm section to line up with where the 45<s
 Now screw the halves back together again good and tight. (With a bit of luck, they'll never come apart again...) You should be able to see the top of the 45<sup>o</sup> hole in the 3mm hole you just drilled, and you should be able to get the 0.5mm drill down it from the outside. Very gently drill this hole about another 1mm deeper to make the blind hole where the piano wire will locate when the valve is closed. Then, using the vertical 0.5mm hole in the top half to get the alignment right, continue the vertical nozzle hole right down through the valve. Clean the holes up as best you can **without widening them further**. A length of the piano wire is good for this, as is a compressed air line.
 
 \
-<img src="../images/E/ExtruderImprovementsAndAlternatives-two-nozzle-parts-small.jpg" alt="ExtruderImprovementsAndAlternatives-two-nozzle-parts-small.jpg" width="250">
+(picture not saved: ExtruderImprovementsAndAlternatives-two-nozzle-parts-small.jpg)
 
 I took the one I made apart after I finished it - not a good idea, as this can misalign the holes. However, it allowed me to take this picture, and *mirabile dictu* the thing did go back into alignment when I re-assembled it.
 

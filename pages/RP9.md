@@ -40,7 +40,7 @@ This RepStrap is an attempt to create a simple cost effective design. The object
 
 <!-- -->
 
-- <a href="../images/M/Mode%3D%22nolines%22%3E">mode=&quot;nolines&quot;&gt;</a>
+- mode=&quot;nolines&quot;&gt; (file not saved)
 - <img src="../images/E/Emount.JPG" alt="Emount.JPG" width="240"> Extruder mount
 - <img src="../images/E/Emount1.JPG" alt="Emount1.JPG" width="240"> Extruder cross section
 
@@ -50,7 +50,7 @@ This RepStrap is an attempt to create a simple cost effective design. The object
 
 <!-- -->
 
-- <a href="../images/M/Mode%3D%22nolines%22%3E">mode=&quot;nolines&quot;&gt;</a>
+- mode=&quot;nolines&quot;&gt; (file not saved)
 - <img src="../images/T/TABLE1.JPG" alt="TABLE1.JPG" width="240"> Table assembly
 - <img src="../images/T/TABLE2.JPG" alt="TABLE2.JPG" width="240"> Table assembly
 - <img src="../images/F/FRAME2.JPG" alt="FRAME2.JPG" width="240"> Frame
@@ -62,7 +62,7 @@ This RepStrap is an attempt to create a simple cost effective design. The object
 
 <!-- -->
 
-- <a href="../images/M/Mode%3D%22nolines%22%3E">mode=&quot;nolines&quot;&gt;</a>
+- mode=&quot;nolines&quot;&gt; (file not saved)
 - <img src="../images/Z/Z1.JPG" alt="Z1.JPG" width="240"> UHMW blocks
 - <img src="../images/K/KIT2.JPG" alt="KIT2.JPG" width="240"> Top motor mount
 - <img src="../images/K/KIT1.JPG" alt="KIT1.JPG" width="240"> Complete kit
@@ -73,7 +73,7 @@ This RepStrap is an attempt to create a simple cost effective design. The object
 
 <!-- -->
 
-- <a href="../images/M/Mode%3D%22nolines%22%3E">mode=&quot;nolines&quot;&gt;</a>
+- mode=&quot;nolines&quot;&gt; (file not saved)
 - <img src="../images/B/Buildrp9.JPG" alt="Buildrp9.JPG" width="240"> Electronics Added
 - <img src="../images/B/Build_top.jpg" alt="Build_top.jpg" width="240"> Extruder mount
 - <img src="../images/B/Build_bottom.JPG" alt="Build_bottom.JPG" width="240"> Underneath

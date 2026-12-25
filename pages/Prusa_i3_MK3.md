@@ -6,7 +6,7 @@
 |----|----|
 | name | Prusa i3 MK3 |
 | status | working |
-| image | <img src="../images/P/Prusai3-MK3.jpg" alt="Prusai3-MK3.jpg" width="260"> |
+| image | (picture not saved: Prusai3-MK3.jpg) |
 | description | Prusa i3 MK3 is a design by Josef Prusa. |
 | license | <a href="../pages/GPL.md">GPL</a> |
 | author | Prusajr |

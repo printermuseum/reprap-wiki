@@ -13,7 +13,7 @@ Total \# of assemblies: 1
 |  |  |  |  |
 |:--:|:--:|:--:|:--:|
 | **Name** | **Qty/assembly** | **Total Qty** | **Type** |
-| motherboard-plate.par | 1 | 1 | Sheet <img src="../images/M/Mendel_motherboard-plate.par.png" alt="Mendel motherboard-plate.par.png"> image <a href="../images/M/Motherboard-plate.par.dxf%E2%80%8E">DXF</a> |
+| motherboard-plate.par | 1 | 1 | Sheet <img src="../images/M/Mendel_motherboard-plate.par.png" alt="Mendel motherboard-plate.par.png"> image <a href="../images/M/Motherboard-plate.par.dxf">DXF</a> |
 | extruder-controller-v2-2.par | 1 | 1 | PCB |
 | reprap-mother-board-v1.1.par | 1 | 1 | PCB |
 | m3-capx20.par | 6 | 6 | Fastener |
@@ -37,7 +37,7 @@ Total \# of assemblies: 1
 |  |  |  |  |
 |:--:|:--:|:--:|:--:|
 | **Name** | **Qty/assembly** | **Total Qty** | **Type** |
-| stepper-plate.par | 1 | 1 | Sheet <img src="../images/S/Stepper-plate.par.png" alt="Stepper-plate.par.png"> Image <a href="../images/S/Stepper-plate.par.dxf%E2%80%8E">DXF</a> |
+| stepper-plate.par | 1 | 1 | Sheet <img src="../images/S/Stepper-plate.par.png" alt="Stepper-plate.par.png"> Image <a href="../images/S/Stepper-plate.par.dxf">DXF</a> |
 | xlr-bracket_1off.par | 1 | 1 | RP |
 | stepper-motor-driver-v2-3.par | 3 | 3 | PCB |
 | usb-female-pcb.par | 1 | 1 | PCB |

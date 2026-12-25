@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/Tux>, revision 140436 of 2015-01-02. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<img src="../images/T/Tux.jpg" alt="Tux.jpg" width="250">
+(picture not saved: Tux.jpg)
 
 Description  
 Tux is the mascot for the GNU/Linux operating system.
@@ -19,7 +19,7 @@ None - Tux is all in one piece.
 
 ## Files
 
-<img src="../images/O/Original_Tux.png" alt="Original Tux.png" width="250">
+(picture not saved: Original Tux.png)
 
 | File format | Extension | File name | Approx File Size | How created | Comments |
 |----|----|----|----|----|----|

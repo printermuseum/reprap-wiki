@@ -26,7 +26,7 @@ El 27 de octubre. En el programa de Enriquecimienot Educativo de la Comunidad de
 
 El que ha donado Juan Gonzales será para la impresora PEE1 mientraq PEE2, PEE3 y PEE4 son las que he impreso con 3DPRISA, aquí esta la foto de los grupos de trabajo, cada uno con sus piezas.
 
-<img src="../images/I/IMG_0474.bmp" alt="IMG_0474.bmp"> <img src="../images/I/IMG_0476.bmp" alt="IMG_0476.bmp"> <img src="../images/I/IMG_0478.bmp" alt="IMG_0478.bmp"> <img src="../images/I/IMG_0481.bmp" alt="IMG_0481.bmp">
+<img src="../images/I/IMG_0474.bmp.png" alt="IMG_0474.bmp"> <img src="../images/I/IMG_0476.bmp.png" alt="IMG_0476.bmp"> <img src="../images/I/IMG_0478.bmp.png" alt="IMG_0478.bmp"> <img src="../images/I/IMG_0481.bmp.png" alt="IMG_0481.bmp">
 
 Algunos de mis alumnos del ciclo formativo de grado superior de Desarrollo de Productos Electrónicos, han mostrado mucho interés por las impresoras 3D y un total de 9 han decidido montarse una, por lo que entre Plumabot-M y 3DPRISA estamos imprimiento nuestras piezas.De moemtno estas son los 7 juegos que he entregado para estos estudiantes:
 
@@ -44,11 +44,11 @@ Tercer juego de piezas:El día 13 de noviembre hago entrega a Carlos Median, alu
 
 Cuarto juego de piezas:El 19 de Noviembre hago entrega a Iker Echarte, ex-alumno del IES Juan de la Cieva de su juego de piezas para que pueda construirse su Prusa Interation2.
 
-<img src="../images/I/IMG_0491.bmp" alt="IMG_0491.bmp">
+<img src="../images/I/IMG_0491.bmp.png" alt="IMG_0491.bmp">
 
 Quinto juego de piezas:El 20 de Noviembre hago entrega a Javier Diez ex-alumno del IES Juan de la Cieva de su juego de piezas para que pueda construirse su Prusa Interation2.
 
-<img src="../images/I/IMG_0502.bmp" alt="IMG_0502.bmp">
+<img src="../images/I/IMG_0502.bmp.png" alt="IMG_0502.bmp">
 
 \[El día 7 de Febrero hago entrega de un nuevo juego de piezas a mi amigo Fernando Bueno, para que pueda construirse su Prusa Interation 2.\]
 

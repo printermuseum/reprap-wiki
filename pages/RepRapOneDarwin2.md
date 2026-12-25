@@ -56,7 +56,7 @@ The five circuit boards are connected in a token ring, with the communications c
 
 <center>
 
-`   <img src="../images/R/RepRapOneDarwin2-diagram.jpg" alt="RepRapOneDarwin2-diagram.jpg" width="250">`
+`   (picture not saved: RepRapOneDarwin2-diagram.jpg)`
 
 </center>
 

@@ -30,7 +30,7 @@ The design files can be found on Thingiverse: [Vertical x by North90ty](http://w
 
 Design is working but likely to change
 
-<a href="../images/V/Vx_v0p6.jpg%E2%80%8E">Vx_v0p6.jpg‎</a>
+<a href="../images/V/Vx_v0p6.jpg">Vx_v0p6.jpg‎</a>
 
 ## Vx-motor
 

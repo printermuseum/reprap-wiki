@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/Category%3APiBot>, revision 110528 of 2013-11-15. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-**PiBot** **=\>** <a href="../images/P/PiBotPI256.jpg%E2%80%8E">PiBotPI256.jpg‎</a> **=\>** **PI** **=\>** <a href="../images/P/PiBot.png%E2%80%8E">PiBot.png‎</a>
+**PiBot** **=\>** PiBotPI256.jpg‎ (file not saved) **=\>** **PI** **=\>** PiBot.png‎ (file not saved)
 
 This category contains **PiBot electronics under development**.
 

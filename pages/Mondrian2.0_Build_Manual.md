@@ -209,7 +209,7 @@ The instruction show the left side, it will be the same (in mirror) for the righ
 - <img src="../images/P/Plug-on-back-panel-2.JPG" alt="Plug-on-back-panel-2.JPG" width="240"> fix the plug with M3x8...
 - <img src="../images/P/Plug-on-back-panel-3.JPG" alt="Plug-on-back-panel-3.JPG" width="240"> ... and M3 nuts
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="200"> **x3** 6,35 ferule (+ insulation) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x4** 4,8 ferule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="200"> **x3** 6,35 ferule (+ insulation) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x4** 4,8 ferule (+ insulation)
 
 - <img src="../images/2/2-ferules-red-wire-60mm-1.JPG" alt="2-ferules-red-wire-60mm-1.JPG" width="240"> cut a red wire to 60mm
 - <img src="../images/2/2-ferules-red-wire-60mm-2.JPG" alt="2-ferules-red-wire-60mm-2.JPG" width="240"> crimp a 6,35mm ferule on one side of the wire and a 4.8mm ferule on the other side (don't forget to add the insulations BEFORE you crimp the ferules!)

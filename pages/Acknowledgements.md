@@ -32,7 +32,7 @@ We would like to thank the following companies, individuals and organisations fo
 - [the Bath Innovative Design and Manufacturing Research Centre](http://www.bath.ac.uk/idmrc) <img src="../images/A/AcknowledgementsMain-IMRC-logo.jpg" alt="AcknowledgementsMain-IMRC-logo.jpg" width="250">
 - Ben Wade
 - Carl Witty
-- [Catalyst IT Ltd.](http://catalyst.net.nz) <img src="../images/C/Cache-logo.gif" alt="cache-logo.gif" width="250">
+- [Catalyst IT Ltd.](http://catalyst.net.nz) (picture not saved: Cache-logo.gif)
 - Chris Radek
 - [The Fluorocarbon Co. Ltd.](http://www.fluorocarbon.co.uk/) <img src="../images/A/AcknowledgementsMain-fluorocarbon.jpg" alt="AcknowledgementsMain-fluorocarbon.jpg" width="250">
 - Lukasz Kaiser

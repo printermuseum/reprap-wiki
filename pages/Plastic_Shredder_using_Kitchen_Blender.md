@@ -16,7 +16,7 @@ Here we show a process to turn scrap plastics into granules usable with a Granul
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">[Forum/Mailing List](http://forums.reprap.org/read.php?1,352813,377892)
+(picture not saved: 20px-Exquisite-khelpcenter.png)[Forum/Mailing List](http://forums.reprap.org/read.php?1,352813,377892)
 
 </h2>
 

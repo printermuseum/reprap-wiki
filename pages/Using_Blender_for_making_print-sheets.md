@@ -10,7 +10,7 @@ There are many good tutorials on blender basics though. <a href="User:ErikDeBrui
 
 This [video](http://www.youtube.com/watch?v=C0vaBweyPtY) by Josef Prusa also shows many of the operations that are mentioned below. If you're unfamiliar with all of them and have 7 minutes to spare, you should watch that. One thing that's not needed (anymore) is joining the objects before export. Just make sure you've selected the objects you want to include in one STL.
 
-<a href="../images/M/Multipart.png%E2%80%8E">Getting multiple parts in one build (picture: Allan Ecker)</a>
+<a href="../images/M/Multipart.png">Getting multiple parts in one build (picture: Allan Ecker)</a>
 
 # Getting objects into the scene
 

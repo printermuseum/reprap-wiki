@@ -12,11 +12,11 @@ Ed Sells is the pioneer of usable RepRap printers, he designed the <a href="../p
 
 ## Josef Prusa
 
-<img src="../images/J/Josef_Prusa.jpeg" alt="Josef Prusa.jpeg" width="150"> tumb This is the man who put countless hours into refining the <a href="../pages/Mendel.md"> Original Mendel</a> into what's now well known as <a href="../pages/Prusa_Mendel.md">Prusa Mendel</a>.
+(picture not saved: Josef Prusa.jpeg) tumb This is the man who put countless hours into refining the <a href="../pages/Mendel.md"> Original Mendel</a> into what's now well known as <a href="../pages/Prusa_Mendel.md">Prusa Mendel</a>.
 
 ## Alessandro Ranellucci
 
-<img src="../images/A/Alessandro_Ranellucci.jpeg" alt="Alessandro Ranellucci.jpeg" width="150"> tumb Alessandro is inventor and maintainer of <a href="../pages/Slic3r.md">slic3r</a>, a really feature rich slicer for 3D printers, especially the RepRap models.
+(picture not saved: Alessandro Ranellucci.jpeg) tumb Alessandro is inventor and maintainer of <a href="../pages/Slic3r.md">slic3r</a>, a really feature rich slicer for 3D printers, especially the RepRap models.
 
 ---
 

@@ -16,7 +16,7 @@
 | categories | <a href="../categories/T-Slot.md">T-Slot</a>,<a href="../categories/Has_Files.md">Has Files</a>,<a href="../categories/Files_Missing.md">Files Missing</a>, <a href="../categories/Needs_Render.md">Needs Render</a> |
 | url | <http://haveblue.org/> |
 
-<img src="../images/R/Rather_blue_bot.jpg" alt="rather_blue_bot.jpg" width="600"> This is 600 pixels wide, and on the left.
+(picture not saved: Rather blue bot.jpg) This is 600 pixels wide, and on the left.
 
 ` Click the red link to upload an image file!    :D`
 
@@ -24,9 +24,9 @@
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| Rather_Blue-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | <a href="../images/R/Rather_blue_bot_solid_model.xml.zip">.xml.zip</a>, <a href="../images/R/Rather_blue_bot_solid_model.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Rather_Blue-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | <a href="../images/R/Rather_blue_bot_many_parts.zip">.xml.zip</a>, <a href="../images/R/Rather_blue_bot_many_parts.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Rather_Blue-File-Name | EVEN MORE FILES | These are are even more files. | <a href="../images/R/Rather_blue_bot_even_more_files.zip">.xml.zip</a>, <a href="../images/R/Rather_blue_bot_even_more_files.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
+| Rather_Blue-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Rather_Blue-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Rather_Blue-File-Name | EVEN MORE FILES | These are are even more files. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
 |  |  |  |  |  |
 | Rather_Blue-File-Name | SOLID MODEL ASSEMBLY | This is the final finished machine | N/A | <a href="User:Example_User">--Example User</a> 12:00, Tomorrow's Date, 20xx (UTC) |
 

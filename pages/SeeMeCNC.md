@@ -18,7 +18,7 @@ PartDaddy on the left, Oly on the right
 
 <a href="../pages/Rostock_MAX.md">Rostock_MAX</a> based on Johann's original parallel delta <a href="../pages/Rostock.md">Rostock</a>
 
-<img src="../images/R/ROSTOCK_MAX_by_SeeMeCNC.JPG" alt="ROSTOCK_MAX_by_SeeMeCNC.JPG" width="500">
+(picture not saved: ROSTOCK MAX by SeeMeCNC.JPG)
 
 ## Other related wiki pages
 

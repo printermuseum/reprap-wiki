@@ -170,7 +170,7 @@ For a relatively up to date list of examples see this [collection of OSAT](http:
 - <img src="../images/P/Prosthetic_leg_cover_preview_featured.jpg" alt="Prosthetic_leg_cover_preview_featured.jpg" width="240"> [Prosthetic leg cover 110mm x 70mm](http://www.thingiverse.com/thing:145729)
 - <img src="../images/C/Clamp_preview_featured.jpg" alt="Clamp_preview_featured.jpg" width="240"> [3D Printed Vascular Clamp](http://www.thingiverse.com/thing:104619)
 - <img src="../images/O/OphthalmicDocs.jpg" alt="OphthalmicDocs.jpg" width="240"> OphthalmicDocs Fundus - a 3D printed universal smartphone retinal imaging adapter.
-- <a href="../images/_/%7D%7D">}}</a>
+- }} (file not saved)
 
 ### Water
 
@@ -195,7 +195,7 @@ For a relatively up to date list of examples see this [collection of OSAT](http:
 ### Agriculture
 
 - <img src="../images/C/Cornsheller.png" alt="Cornsheller.png" width="240"> <a href="../pages/Corn_sheller.md">Corn sheller</a>
-- <img src="../images/F/Fruit_Holder.jpg" alt="Fruit Holder.jpg" width="240"> [Fruit Holder](http://www.thingiverse.com/thing:8430)
+- (picture not saved: Fruit Holder.jpg) [Fruit Holder](http://www.thingiverse.com/thing:8430)
 - <img src="../images/2/20140427_141556_preview_featured.jpg" alt="20140427_141556_preview_featured.jpg" width="240"> [Seed Starting Pot and Base](http://www.thingiverse.com/thing:312958)
 - <img src="../images/1/100_1302_preview_featured.jpg" alt="100_1302_preview_featured.jpg" width="240"> [Bee Feeder](http://www.thingiverse.com/thing:269229)
 - <img src="../images/H/Hose_splitter_dbach_-_4_middlehi_preview_featured.jpg" alt="Hose_splitter_dbach_-_4_middlehi_preview_featured.jpg" width="240"> [Hose splitter 1/2" (garden hose) to 4mm hose](http://www.thingiverse.com/thing:249258)

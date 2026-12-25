@@ -70,7 +70,7 @@ This brings a number of fabrication technologies under the RepRap Umbrella:
 
 # Photos and Drawings
 
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> <a href="Help:Contents/Links">Links</a> can be put in captions.
+- (picture not saved: Example.jpg) <a href="Help:Contents/Links">Links</a> can be put in captions.
 
 # Flicker Example
 

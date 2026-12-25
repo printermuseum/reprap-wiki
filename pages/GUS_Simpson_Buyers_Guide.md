@@ -11,7 +11,7 @@ It is recommended to print these parts in PLA at a 0.3mm layer height, 3 perimet
 
 ### Waterjet parts
 
-| Quantity | Part Name | Comment | Photo | \+ | 1 | Bottom plate | Bottom plate of the GUS | <img src="../images/B/BOTTOM_PLATE.png" alt="BOTTOM PLATE.png" width="100"> | \+ | 1 | Top plate | Top plate of the GUS, have a space for the heater | <img src="../images/T/TOP_PLATE.png" alt="TOP PLATE.png" width="100"> | \+ | 1 | Basalt bed | Basalt bed to print on. Also can be aluminum or glass | <img src="../images/B/BASALT_BED.png" alt="BASALT BED.png" width="100"> |
+| Quantity | Part Name | Comment | Photo | \+ | 1 | Bottom plate | Bottom plate of the GUS | (picture not saved: BOTTOM PLATE.png) | \+ | 1 | Top plate | Top plate of the GUS, have a space for the heater | (picture not saved: TOP PLATE.png) | \+ | 1 | Basalt bed | Basalt bed to print on. Also can be aluminum or glass | (picture not saved: BASALT BED.png) |
 |----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
 
 ### Vitamins

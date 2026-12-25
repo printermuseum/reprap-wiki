@@ -45,7 +45,7 @@ See <a href="../pages/Laser_Cutter/Background.md">Laser_Cutter/Background</a>
 
 Here a 10 Watt "sealed" RF-CO2-lasermodule - PS = 30V@6A, controlling per TTL-PWM-signal:
 
-<img src="../images/F/File.php%3F0%2Cfile%3D1984%2Cfilename%3D10W-RF-CO2-laser.jpg" alt="File.php?0,file=1984,filename=10W-RF-CO2-laser.jpg" width="300"> 10Watt "sealed" RF-CO2-Lasermodule
+<img src="../images/F/File.php0,file=1984,filename=10W-RF-CO2-laser.jpg" alt="File.php?0,file=1984,filename=10W-RF-CO2-laser.jpg" width="300"> 10Watt "sealed" RF-CO2-Lasermodule
 
 \- diode-laser ... best with atached glass fibre (=pigtailed)
 
@@ -53,7 +53,7 @@ Here a 10 Watt "sealed" RF-CO2-lasermodule - PS = 30V@6A, controlling per TTL-PW
 
 1 Watt pigtail diode laser with optical head, different diodes with up to 25 Watts, different diodes with up to 500 Watts:
 
-<img src="../images/F/File.php%3F0%2Cfile%3D1984%2Cfilename%3DLasediode1-1Watt.jpg" alt="File.php?0,file=1984,filename=Lasediode1-1Watt.jpg" width="300"> 1Watt Diode-laser with focussing head <img src="../images/L/Laserdioden_Alle.jpg" alt="Laserdioden Alle.jpg" width="300"> all laserdiodes <img src="../images/H/High-Power-Laserdiodes.jpg" alt="High-Power-Laserdiodes.jpg" width="600"> High-Power-Laserdiodes
+<img src="../images/F/File.php0,file=1984,filename=Lasediode1-1Watt.jpg" alt="File.php?0,file=1984,filename=Lasediode1-1Watt.jpg" width="300"> 1Watt Diode-laser with focussing head <img src="../images/L/Laserdioden_Alle.jpg" alt="Laserdioden Alle.jpg" width="300"> all laserdiodes <img src="../images/H/High-Power-Laserdiodes.jpg" alt="High-Power-Laserdiodes.jpg" width="600"> High-Power-Laserdiodes
 
 You can harvest RED LaserDiodes from old DVD burners. The quicker the burner the better. The types you can expect to find are more or less the following:
 
@@ -75,7 +75,7 @@ opened 5Watt-, 9Watt- + 25Watt-diodelasers, 20Watt808nm-diodelaser, 200Watt@976n
 
 <img src="../images/5/5Watt-9Watt.jpg" alt="5Watt-9Watt.jpg" width="300"> Internal Assembly 5Watt- and 9Watt-Diodelasers <img src="../images/2/25Watt.jpg" alt="25Watt.jpg" width="300"> Internal Assembly 25Watt-Diodelaser
 
-\[[removed](../images/_/%5Bemail)\|300px\|Internal Assembly 20Watt@808nm-Laserdiode\]\] <img src="../images/R/Rofin-200W-Dioden_-_3A.jpg" alt="Rofin-200W-Dioden - 3A.jpg" width="300"> Internal Assembly 200Watt@976nm-Laserdiode
+\[removed (file not saved)\|300px\|Internal Assembly 20Watt@808nm-Laserdiode\]\] <img src="../images/R/Rofin-200W-Dioden_-_3A.jpg" alt="Rofin-200W-Dioden - 3A.jpg" width="300"> Internal Assembly 200Watt@976nm-Laserdiode
 
 \- Complete modules:
 

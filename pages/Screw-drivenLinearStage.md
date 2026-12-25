@@ -91,7 +91,7 @@ TBA
 
 - Axis controller prototype board on Vero (Vik's version):\
 
-`   <img src="../images/S/Screw-drivenLinearStage-xaxis_on_vero.jpg" alt="Screw-drivenLinearStage-xaxis_on_vero.jpg" width="250">`
+`   (picture not saved: Screw-drivenLinearStage-xaxis on vero.jpg)`
 
 - thumb
 

@@ -15,7 +15,7 @@ Release status: Concept}
 
 <div>
 
-<a href="../images/Q/Quad_Base_1_190.jpg%7D">Quad Base 1 190.jpg}</a>
+Quad Base 1 190.jpg} (file not saved)
 
 - **Description** · none}
 

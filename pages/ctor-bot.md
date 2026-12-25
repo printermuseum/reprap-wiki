@@ -108,7 +108,7 @@ Z axis has bearing stabilizers to reduce z-wobbling.
 
 <!-- -->
 
-- <img src="../images/C/Ctor-bot_z-axis_%2B_hotend_carret.png" alt="ctor-bot z-axis + hotend carret.png" width="250"> · [ctor-bot z-axis + hotend carret.zip](http://ctor-dev.ru/ctor-bot/stl/ctor-bot%20z-axis%20%2B%20hotend%20carret.zip) · All-in-One Z-axis brackets and
+- <img src="../images/C/Ctor-bot_z-axis_+_hotend_carret.png" alt="ctor-bot z-axis + hotend carret.png" width="250"> · [ctor-bot z-axis + hotend carret.zip](http://ctor-dev.ru/ctor-bot/stl/ctor-bot%20z-axis%20%2B%20hotend%20carret.zip) · All-in-One Z-axis brackets and
 
 e3d V6 single extruder hotend base STL files.
 

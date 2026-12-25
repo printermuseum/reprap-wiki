@@ -43,7 +43,7 @@ For the first version see <a href="../pages/Open-source_metal_3-D_printer.md">op
 
 ## Notes for Users
 
-<a href="../images/M/Metal3dp-burner.jpg_%E2%80%8E">Metal3dp-burner.jpg ‎</a>
+<a href="../images/M/Metal3dp-burner.jpg_.jpg">Metal3dp-burner.jpg ‎</a>
 
 ### Background on the system
 

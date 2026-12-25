@@ -42,13 +42,13 @@ En el ámbito de las impresoras auto-replicantes (repraps) se denominan vitamina
 
 | Imagen | Pieza | Cantidad | Donante |
 |----|----|----|----|
-| <img src="../images/H/Hot-end.png" alt="Hot-end.png" width="100"> | Hot-end | 1 | \<introduce aquí tu nick\> |
+| (picture not saved: Hot-end.png) | Hot-end | 1 | \<introduce aquí tu nick\> |
 | <img src="../images/H/Hotbed.jpg" alt="Hotbed.jpg" width="100"> | Heatbed o cama caliente MK2 | 1 | Moz-Marcos Castillo |
 | <img src="../images/A/ArduinoMEGA2560.jpg" alt="ArduinoMEGA2560.jpg" width="100"> | Arduino MEGA 2560 | 1 | Moz-Marcos Castillo |
 | <img src="../images/R/RAMPS.png" alt="RAMPS.png" width="100"> | RAMPS 1.4 | 1 | \<introduce aquí tu nick\> |
-| <img src="../images/P/Pololus.png" alt="Pololus.png" width="100"> | Controladores de motor paso a paso. Pololus o stepstick. | 4 | jmartinz-Jose M. Martín |
-| <img src="../images/P/Powersupply.png" alt="powersupply.png" width="100"> | Fuente de alimentación ATX 450W o superior | 1 | Moz-Marcos Castillo |
-| <img src="../images/E/Endstops.png" alt="endstops.png" width="100"> | End-stops o interruptores mecánicos finales de carrera | 3 | Aisflou |
+| (picture not saved: Pololus.png) | Controladores de motor paso a paso. Pololus o stepstick. | 4 | jmartinz-Jose M. Martín |
+| (picture not saved: Powersupply.png) | Fuente de alimentación ATX 450W o superior | 1 | Moz-Marcos Castillo |
+| (picture not saved: Endstops.png) | End-stops o interruptores mecánicos finales de carrera | 3 | Aisflou |
 | <img src="../images/M/Motor-pap.png" alt="Motor-pap.png" width="100"> | Motores paso a paso Nema 17 | 5 | (ºLe |
 | <img src="../images/C/Correas-T2_5.png" alt="Correas-T2 5.png" width="100"> | Correas T2.5 abiertas, 50mm de ancho. Longitudes: 840mm (eje Y), 920mm (eje x) | 2 | Alex Martín |
 | <img src="../images/P/Polea_T2_5.png" alt="Polea T2 5.png" width="100"> | Poleas T2.5 metálicas o de SLS | 2 | Alex Martín |

@@ -34,10 +34,10 @@ Make Pic's and STL's of version 2
 
 # Downloads
 
-- <a href="../images/U/Uploaded_files_example.zip">uploaded_files_example.zip</a>
-- <a href="../images/E/Even_more_example_files.zip">even_more_example_files.zip</a>
-- <a href="../images/E/Example_part.stl">example_part.stl</a>
-- <a href="../images/O/Other_example_part.stl">other_example_part.stl</a>
+- uploaded_files_example.zip (file not saved)
+- even_more_example_files.zip (file not saved)
+- example_part.stl (file not saved)
+- other_example_part.stl (file not saved)
 
 # Versions
 

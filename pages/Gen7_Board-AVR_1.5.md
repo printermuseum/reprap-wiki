@@ -506,29 +506,29 @@ Page creation in progress. For now, see <a href="../pages/Gen7_ExtensionBoard_US
 - <img src="../images/G/Gen7_Board_1.5_Assembly_20.jpeg" alt="Gen7 Board 1.5 Assembly 20.jpeg" width="240">
 - <img src="../images/G/Gen7_Board_1.5_Assembly_21.jpeg" alt="Gen7 Board 1.5 Assembly 21.jpeg" width="240">
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_22.jpeg" alt="Gen7 Board 1.5 Assembly 22.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 22.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_23.jpeg" alt="Gen7 Board 1.5 Assembly 23.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 23.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_24.jpeg" alt="Gen7 Board 1.5 Assembly 24.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 24.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_25.jpeg" alt="Gen7 Board 1.5 Assembly 25.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 25.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_26.jpeg" alt="Gen7 Board 1.5 Assembly 26.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 26.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_27.jpeg" alt="Gen7 Board 1.5 Assembly 27.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 27.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_28.jpeg" alt="Gen7 Board 1.5 Assembly 28.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 28.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_29.jpeg" alt="Gen7 Board 1.5 Assembly 29.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 29.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_30.jpeg" alt="Gen7 Board 1.5 Assembly 30.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 30.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_31.jpeg" alt="Gen7 Board 1.5 Assembly 31.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 31.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_32.jpeg" alt="Gen7 Board 1.5 Assembly 32.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 32.jpeg)
 
-<img src="../images/G/Gen7_Board_1.5_Assembly_33.jpeg" alt="Gen7 Board 1.5 Assembly 33.jpeg">
+(picture not saved: Gen7 Board 1.5 Assembly 33.jpeg)
 
 ---
 

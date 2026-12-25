@@ -285,7 +285,7 @@ Son las primeras pruebas y hay que perfeccionar el método, cambiando tiempos y 
 
 <center>
 
-<img src="../images/T/Telchar_D4a.JPG" alt="Telchar_D4a.JPG" width="250">
+(picture not saved: Telchar D4a.JPG)
 
 </center>
 

@@ -32,8 +32,8 @@
 - <img src="../images/A/Assembly301_z.JPG" alt="Assembly301_z.JPG" width="240"> MetalicaRap V. 3
 - <img src="../images/A/Assembly301_v.JPG" alt="Assembly301_v.JPG" width="240"> MetalicaRap V. 3
 - <img src="../images/A/Assembly301_w.JPG" alt="Assembly301_w.JPG" width="240"> MetalicaRap V. 3
-- <a href="../images/_/..........................................">..........................................</a>
-- <a href="../images/O/Old_illustrations">old illustrations</a>
+- .......................................... (file not saved)
+- old illustrations (file not saved)
 - <img src="../images/A/Assembly301_m.jpg" alt="Assembly301_m.jpg" width="240"> MetalicaRap V. 3
 - <img src="../images/A/Assembly301_n.jpg" alt="Assembly301_n.jpg" width="240"> MetalicaRap V. 3
 

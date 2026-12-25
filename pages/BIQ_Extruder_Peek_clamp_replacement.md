@@ -45,7 +45,7 @@ I have been using this clamping system since March 2011 on Huxley Seedling.
 
 # Drawings
 
-<a href="../images/A/A4_BIQ_Extruder_Peek_clamp_replacement.pdf%E2%80%8E">A4_BIQ Extruder Peek clamp replacement.pdf‎</a>
+<a href="../images/A/A4_BIQ_Extruder_Peek_clamp_replacement.pdf">A4_BIQ Extruder Peek clamp replacement.pdf‎</a>
 
 ---
 

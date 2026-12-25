@@ -30,7 +30,7 @@ To provide stability, 3 x M5 lengths of studding will be used, each one being ro
 
 Belt drive has been suggested, but currently there is no method of belt manufacture and suitable drive belts are hard to come by. As great precision is not needed, rather chunky FDM'd gears will suffice - and will be able to be replicated in the future. With a central 16-tooth gear of a size chosen to provide clearance for 3 outer gears (22.6mm diameter), this gives outer gears with 79 teeth and an outer diameter of 104mm. This configuration should provide clearance over the existing guide rails. Use of a hexagonal recess allows M5 nuts to be used to secure the gears to the studding, keeping the configuration shown below:
 
-`   <img src="../images/P/PrototypePrinter-turntable_raising_gears.jpg" alt="PrototypePrinter-turntable_raising_gears.jpg" width="250">`
+`   (picture not saved: PrototypePrinter-turntable raising gears.jpg)`
 
 The central gear will be held on the shaft of the stepper motor using a 4mm external diameter PVC plastic sleeve by friction fit. This has shown to be effective with the 3:1 gearing using finer Meccano teeth, and so should have no problems with the stresses or alignment on the larger gears.
 

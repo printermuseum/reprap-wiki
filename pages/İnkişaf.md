@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/%C4%B0nki%C5%9Faf>, revision 179640 of 2017-05-19. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<img src="../images/E/Example.jpg" alt="Example.jpg" width="525"> Reprap *Darwin* modelində extruder
+(picture not saved: Example.jpg) Reprap *Darwin* modelində extruder
 
 Bu səhifədə RepRap-ın yıgılması ilə bağlı məlumatlar yığılmışdır. Bu RepRap təcrübəsinin qabaqcıl və eksperimental hissəsidir!
 

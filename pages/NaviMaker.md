@@ -6,7 +6,7 @@
 |-------------|----------------------------------|
 | name        | NaviMaker                        |
 | status      | experimental                     |
-| image       | <img src="../images/N/Navimaker.jpg" alt="navimaker.jpg" width="260">                          |
+| image       | (picture not saved: Navimaker.jpg)                          |
 | description | A low cost but reliable printer. |
 | author      | Naviland.                        |
 

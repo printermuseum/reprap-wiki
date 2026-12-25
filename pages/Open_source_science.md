@@ -26,7 +26,7 @@ Organized by discipline, gallery with screen shot and link. Use Open source engi
 - <img src="../images/O/OpenMD.jpg" alt="OpenMD.jpg" width="240"> 100x \| [OpenMD- Open source molecular dynamics engine for simulating liquids, proteins, nanoparticles, interfaces, and other complex systems](http://openmd.net/)
 - <img src="../images/J/Jmol.jpg" alt="Jmol.jpg" width="240"> 100x \| [Jmol- An open source Java viewer for chemical structures in 3D](http://jmol.sourceforge.net/)
 - <img src="../images/J/JChemPaint.jpg" alt="JChemPaint.jpg" width="240"> 100x \| [JChemPaint - Chemical 2D structure editor application/applet based on the Chemistry Development Kit](http://jchempaint.github.com/)
-- <img src="../images/R/RNMR.jpg" alt="RNMR.jpg" width="240"> 100x \| [rNMR - Open source software for NMR data analysis](http://rnmr.nmrfam.wisc.edu/)
+- (picture not saved: RNMR.jpg) 100x \| [rNMR - Open source software for NMR data analysis](http://rnmr.nmrfam.wisc.edu/)
 
 ## Open source scientific hardware
 

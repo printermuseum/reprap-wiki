@@ -10,19 +10,19 @@
 | author | Waiasaur |
 | categories | <a href="../categories/RepStrap.md">RepStrap</a>, <a href="../categories/Wood.md">Wood</a> |
 
-<img src="../images/D/Direwolfstrap001.jpg" alt="direwolfstrap001.jpg" width="600"> This is 600 pixels wide, and on the left.
+(picture not saved: Direwolfstrap001.jpg) This is 600 pixels wide, and on the left.
 
 `click red link to upload.`
 
-<img src="../images/D/Direwolfstrap002.jpg" alt="direwolfstrap002.jpg" width="600"> This is 600 pixels wide, and on the left.
+(picture not saved: Direwolfstrap002.jpg) This is 600 pixels wide, and on the left.
 
 `click red link to upload.`
 
-<img src="../images/D/Direwolfstrap003.jpg" alt="direwolfstrap003.jpg" width="600"> This is 600 pixels wide, and on the left.
+(picture not saved: Direwolfstrap003.jpg) This is 600 pixels wide, and on the left.
 
 `click red link to upload.`
 
-<img src="../images/D/Direwolfstrap004.jpg" alt="direwolfstrap004.jpg" width="600"> This is 600 pixels wide, and on the left.
+(picture not saved: Direwolfstrap004.jpg) This is 600 pixels wide, and on the left.
 
 `click red link to upload.`
 

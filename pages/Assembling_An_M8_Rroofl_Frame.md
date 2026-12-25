@@ -14,7 +14,7 @@ Viewed from the front the Rroofl has all electronics on the left hand side to av
 
 ## Y Carriage
 
-<img src="../images/R/Rroofl_y_carriage_parts.jpg" alt="rroofl_y_carriage_parts.jpg" width="200"><a href="../images/Y/Y_bed_runners.scad%E2%80%8E">OpenSCAD file for Y runners.</a> Easy bit first. This is composed of two Y Runners held together with a couple of 130mm lengths of M8 rod. As with this entire assembly process, put a washer (usually M8 x 17mm) between the flat, plastic surface and every nut so the nut does not chew into the plastic. Bolt the two Runners together finger tight so they are spaced equally apart at the ends of the rods and the whole contraption will sit flat on the table. Then fully tighten.\
+<img src="../images/R/Rroofl_y_carriage_parts.jpg" alt="rroofl_y_carriage_parts.jpg" width="200"><a href="../images/Y/Y_bed_runners.scad">OpenSCAD file for Y runners.</a> Easy bit first. This is composed of two Y Runners held together with a couple of 130mm lengths of M8 rod. As with this entire assembly process, put a washer (usually M8 x 17mm) between the flat, plastic surface and every nut so the nut does not chew into the plastic. Bolt the two Runners together finger tight so they are spaced equally apart at the ends of the rods and the whole contraption will sit flat on the table. Then fully tighten.\
 <img src="../images/R/Rroofl_y_carriage_complete.jpg" alt="rroofl_y_carriage_complete.jpg" width="200">Clean the 4 flat pad areas and to these stick on one side of 4 small pads of double-sided adhesive foam as shown. Do peel off the second adhesive side yet. We need to make the rest of the frame to ensure alignment before fitting the deposition bed.\
 
 ## Frame Side

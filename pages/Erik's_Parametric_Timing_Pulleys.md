@@ -4,7 +4,7 @@
 
 |             |                                                     |
 |-------------|-----------------------------------------------------|
-| image       | <img src="../images/E/Erik%27s_Parametric_Timing_Belt_Pulley_-_IMG_1945_display_medium.jpg" alt="Erik&#x27;s Parametric Timing Belt Pulley - IMG 1945 display medium.jpg" width="260">                                             |
+| image       | <img src="../images/E/Erik's_Parametric_Timing_Belt_Pulley_-_IMG_1945_display_medium.jpg" alt="Erik&#x27;s Parametric Timing Belt Pulley - IMG 1945 display medium.jpg" width="260">                                             |
 | description | generic OpenSCAD parametric drive train pulleys.    |
 | author      | ErikDeBruijn                                        |
 | categories  |                                                     |

@@ -4,7 +4,7 @@
 
 |  |  |
 |----|----|
-| image | <img src="../images/M/MKS_BT5.JPG.JPG" alt="MKS BT5.JPG.JPG" width="260"> |
+| image | (picture not saved: MKS BT5.JPG.JPG) |
 | status | Working |
 | name | MKS BT.JPG |
 | description | BlueTooth |

@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/Category%3AIndices>, revision 45655 of 2011-11-24. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<img src="../images/C/Confounding.jpg" alt="confounding.jpg" width="300"> Doré's *The Confusion of Tongues*
+(picture not saved: Confounding.jpg) Doré's *The Confusion of Tongues*
 
 ## Introduction
 

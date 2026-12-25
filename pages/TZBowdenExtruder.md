@@ -24,7 +24,7 @@ The metal plate and the two fixtures are not part of TechZone's kit, but the res
 
 Note that in TechZone's extruder, the big gear is placed very close to the plastic, so you have to be extra-careful with the screw heads. I used the flattest-head M4 screws I could find, and still had to Dremel out around the holes (which certainly isn't not good for the part's integrity):
 
-<a href="../images/B/Bowden_pump_drilled.JPG%E2%80%8E">Bowden_pump_drilled.JPG‎</a>
+<a href="../images/B/Bowden_pump_drilled.JPG">Bowden_pump_drilled.JPG‎</a>
 
 ## Attaching the Bowden cable to the "pump"
 
@@ -32,7 +32,7 @@ The plastic holder is supposed to hold the Bowden cable very tightly and resist 
 
 This took some tinkering, but the loose holder turned out to be a good thing. Several ways to fix the Bowden are described elsewhere on this wiki; I found that screwing two M6 nuts on the end of the pipe fixes it very reliably, while it can easily turn inside the holder (as the X caret moves back and forth):
 
-<a href="../images/B/Bowden_with_nuts.JPG%E2%80%8E">Bowden_with_nuts.JPG‎</a>
+<a href="../images/B/Bowden_with_nuts.JPG">Bowden_with_nuts.JPG‎</a>
 
 To screw on the nut(s), cut about 1mm with a knife at the end of the tube, then just screw on the nut. No threading with a die is needed. The inner hole will be compressed under the nuts, so drill it out back to 3mm.
 

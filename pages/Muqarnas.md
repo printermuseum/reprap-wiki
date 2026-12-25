@@ -22,7 +22,7 @@ Muqarnas are a 3D tiling system.
 
 hello world. ping.
 
-<img src="../images/D/Ding_sketch_4.bmp" alt="Ding sketch 4.bmp">
+<img src="../images/D/Ding_sketch_4.bmp.png" alt="Ding sketch 4.bmp">
 
 # Description
 

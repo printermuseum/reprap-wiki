@@ -15,15 +15,15 @@
 | reprap | Sui Generis |
 | categories | Wire EDM,<a href="../categories/Has_Files.md">Has Files</a>, <a href="../categories/Files_Missing.md">Files Missing</a>, <a href="../categories/Needs_Parts_List.md">Needs Parts List</a>, <a href="../categories/Needs_Build_Instructions.md">Needs Build Instructions</a>, <a href="../categories/Needs_Render.md">Needs Render</a> |
 
-<img src="../images/W/Webot.jpg" alt="webot.jpg" width="600"> This is 600 pixels wide, and on the left. Please edit this and click the links to put in your own files! --Sebastien Bailard 08:34, 10 September 2010 (UTC)
+(picture not saved: Webot.jpg) This is 600 pixels wide, and on the left. Please edit this and click the links to put in your own files! --Sebastien Bailard 08:34, 10 September 2010 (UTC)
 
 ------------------------------------------------------------------------
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| Your-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | <a href="../images/W/We_bot_solid_model.xml.zip">.xml.zip</a>, <a href="../images/W/We_bot_solid_model.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | <a href="../images/W/We_bot_many_parts.zip">.xml.zip</a>, <a href="../images/W/We_bot_many_parts.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | EVEN MORE FILES | These are are even more files. | <a href="../images/W/We_bot_even_more_files.zip">.xml.zip</a>, <a href="../images/W/We_bot_even_more_files.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
+| Your-File-Name | SOLID MODEL ASSEMBLY | These are CAD files for the Solid Model Assembly | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | EVEN MORE FILES | These are are even more files. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
 |  |  |  |  |  |
 | Your-File-Name | SOLID MODEL ASSEMBLY | This is the final finished machine | N/A | <a href="User:Example_User">--Example User</a> 12:00, Tomorrow's Date, 20xx (UTC) |
 

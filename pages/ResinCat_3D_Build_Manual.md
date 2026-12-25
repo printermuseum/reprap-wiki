@@ -61,7 +61,7 @@ Material necesario para la carga del firmware:
 |----|----|----|----|----|----|
 | **Imagen** | **Material** | **Cantidad** | **Tienda** | **Precio** | **Descripción** |
 | <img src="../images/A/Arduino_mega.jpg" alt="Arduino mega.jpg" width="100"> | Arduino Mega 2560 R3 | 1x | [Arduino](http://www.arduino.cc/) |  | Arduino o compatibles. |
-| <img src="../images/C/Cable_USB_tipo_B_1%2C8_metros.png" alt="Cable USB tipo B 1,8 metros.png" width="100"> | Cable USB tipo B | 1x |  |  | Incluido. |
+| <img src="../images/C/Cable_USB_tipo_B_1,8_metros.png" alt="Cable USB tipo B 1,8 metros.png" width="100"> | Cable USB tipo B | 1x |  |  | Incluido. |
 
 Se descarga [Marlin](http://reprap.org/wiki/Marlin) de su [repositorio oficial](https://github.com/ErikZalm/Marlin) y se edita o se usa directamente la versión ya modificada para Resincat3D. Se conecta Arduino mediante USB a un ordenador y una vez esté modificado se carga el código.
 

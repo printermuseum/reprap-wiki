@@ -10,7 +10,7 @@ I also shrunk the board to fit inside a <a href="../pages/Printrbot.md">Printrbo
 
 Files are still work in Progress. As of Jul 10, 2012, the USB section still needs to be laid out.
 
-<a href="../images/G/GEN7OpenHardwarecoza.brd">GEN7OpenHardwarecoza.brd</a>
+GEN7OpenHardwarecoza.brd (file not saved)
 
 <img src="../images/G/Gen7openhardwarecoza.jpg" alt="Gen7openhardwarecoza.jpg">
 

@@ -134,7 +134,7 @@ Much of the strife around the Z-table originated from our Delrin bushing plan, w
 
 |  |  |
 |----|----|
-| \<videoflash type="youtube"\>gCUwwuU-w_0 | \[[removed](../images/_/%5Bemail)\|450px\]\] |
+| \<videoflash type="youtube"\>gCUwwuU-w_0 | \[removed (file not saved)\|450px\]\] |
 
 On May 28th, 2011, the Rap@Home awoke. Translation motion on 3 axis and full extruder operation was achieved, after overcoming some initial problems with friction (which we solved with careful alignment and redesigning the belt tensioner mechanism). The printer began printing a raft for a small piece, but ran out of plastic. It was triumphant. The squeaking in the video below is due to the X tensioner bearings not having arrived yet.
 
@@ -157,7 +157,7 @@ We got back to school on the 31st, and printed the parts you see at right. We no
 
 The files for the original version are much to messy and out of order to be made public. However, the very neat and tidy CAD/BOM/notes for the MK2 are finally here!
 
-**<a href="../images/R/Rap%40Home_MK2_Source.zip">Rap@Home MK2 Source (.zip)</a>**
+**<a href="../images/R/Rap@Home_MK2_Source.zip">Rap@Home MK2 Source (.zip)</a>**
 
 # Pictures
 

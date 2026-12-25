@@ -22,26 +22,26 @@ The ABS Prusa, is a Prusa Mendel variant which uses LM8UU linear bearings on all
 
 | Quantity | Description | Type | Comments | Diagram |
 |----|----|----|----|----|
-| 4 | coupling | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/pla_coupling.stl) | <img src="../images/M/Motor-coupling.bmp" alt="Motor-coupling.bmp" width="200"> |
-| 3 | LM8UU holder | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/LM8UU%20holder.stl) | <img src="../images/L/LM8UU-holder2.bmp" alt="LM8UU-holder2.bmp" width="200"> |
-| 3 | endstop-holder | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/endstop-holder.stl) | <img src="../images/E/Endstop-holder.bmp" alt="endstop-holder.bmp" width="200"> |
-| 1 | LM8UU x-end-idler | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/x-end-idler.stl) | <img src="../images/X/X-end-idler.bmp" alt="X-end-idler.bmp" width="200"> |
-| 1 | LM8UU x-end-motor | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/x-end-motor.stl) | <img src="../images/X/X-end-motor.bmp" alt="X-end-motor.bmp" width="200"> |
-| 1 | y motor bracket | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/y-motor.stl) | <img src="../images/Y/Y-motor-mount.bmp" alt="Y-motor-mount.bmp" width="200"> |
-| 2 | z motor-mount | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/z-motor.stl) | <img src="../images/Z/Z-motor-mount.bmp" alt="Z-motor-mount.bmp" width="200"> |
-| 4 | belt clamp | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/belt-clamp.stl) | <img src="../images/B/Belt-clamp2.bmp" alt="belt-clamp2.bmp" width="200"> |
-| 2 | belt clamp nut holder | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/belt-clamp.stl) | <img src="../images/B/Belt-clampnut.bmp" alt="belt-clampnut.bmp" width="200"> |
-| 8 | bar clamp | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/bar-clamp.stl) | <img src="../images/B/Bar-clamp.bmp" alt="bar-clamp.bmp" width="200"> |
-| 2 | rod clamp | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/rod-clamp.stl) | <img src="../images/R/Rod-clamp.bmp" alt="rod-clamp.bmp" width="200"> |
-| 2 | pulley | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/pulley.stl) | <img src="../images/P/Pulley.bmp" alt="pulley.bmp" width="200"> |
-| 4 | frame-vertex with foot | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/frame-vertex-with-foot-np.stl) | <img src="../images/F/Frame-verte-with-foot.bmp" alt="frame-verte-with-foot.bmp" width="200"> |
-| 2 | frame-vertex | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/frame-vertex-without-foot-np.stl) | <img src="../images/F/Frame-vertex.bmp" alt="frame-vertex.bmp" width="200"> |
-| 1 | x carriage | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/x-carriage.stl) | <img src="../images/X/X-carriage.bmp" alt="x-carriage.bmp" width="200"> |
-| 1 | extruder block | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/wade.stl) | <img src="../images/E/Extruder-block.bmp" alt="extruder-block.bmp" width="200"> |
-| 1 | extruder idler block | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/wadebits.stl) | <img src="../images/E/Extruder-idler-block.bmp" alt="extruder-idler-block.bmp" width="200"> |
-| 1 | drive gear | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/wadebits.stl) | <img src="../images/D/Drive-gear.bmp" alt="drive-gear.bmp" width="200"> |
-| 1 | hub gear | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/wadebits.stl) | <img src="../images/H/Hub-gear.bmp" alt="hub-gear.bmp" width="200"> |
-| 3 | pcb clip | RP | [STL](https://github.com/reprappro/Mendel/blob/master/Print-mendel/Individual-STLs/pcb-clip-4off.stl) | <img src="../images/P/Pcb-clip.bmp" alt="pcb-clip.bmp" width="200"> |
+| 4 | coupling | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/pla_coupling.stl) | <img src="../images/M/Motor-coupling.bmp.png" alt="Motor-coupling.bmp" width="200"> |
+| 3 | LM8UU holder | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/LM8UU%20holder.stl) | <img src="../images/L/LM8UU-holder2.bmp.png" alt="LM8UU-holder2.bmp" width="200"> |
+| 3 | endstop-holder | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/endstop-holder.stl) | <img src="../images/E/Endstop-holder.bmp.png" alt="endstop-holder.bmp" width="200"> |
+| 1 | LM8UU x-end-idler | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/x-end-idler.stl) | <img src="../images/X/X-end-idler.bmp.png" alt="X-end-idler.bmp" width="200"> |
+| 1 | LM8UU x-end-motor | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/x-end-motor.stl) | <img src="../images/X/X-end-motor.bmp.png" alt="X-end-motor.bmp" width="200"> |
+| 1 | y motor bracket | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/y-motor.stl) | <img src="../images/Y/Y-motor-mount.bmp.png" alt="Y-motor-mount.bmp" width="200"> |
+| 2 | z motor-mount | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/z-motor.stl) | <img src="../images/Z/Z-motor-mount.bmp.png" alt="Z-motor-mount.bmp" width="200"> |
+| 4 | belt clamp | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/belt-clamp.stl) | <img src="../images/B/Belt-clamp2.bmp.png" alt="belt-clamp2.bmp" width="200"> |
+| 2 | belt clamp nut holder | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/belt-clamp.stl) | <img src="../images/B/Belt-clampnut.bmp.png" alt="belt-clampnut.bmp" width="200"> |
+| 8 | bar clamp | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/bar-clamp.stl) | <img src="../images/B/Bar-clamp.bmp.png" alt="bar-clamp.bmp" width="200"> |
+| 2 | rod clamp | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/rod-clamp.stl) | <img src="../images/R/Rod-clamp.bmp.png" alt="rod-clamp.bmp" width="200"> |
+| 2 | pulley | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/pulley.stl) | <img src="../images/P/Pulley.bmp.png" alt="pulley.bmp" width="200"> |
+| 4 | frame-vertex with foot | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/frame-vertex-with-foot-np.stl) | <img src="../images/F/Frame-verte-with-foot.bmp.png" alt="frame-verte-with-foot.bmp" width="200"> |
+| 2 | frame-vertex | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/frame-vertex-without-foot-np.stl) | <img src="../images/F/Frame-vertex.bmp.png" alt="frame-vertex.bmp" width="200"> |
+| 1 | x carriage | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/x-carriage.stl) | <img src="../images/X/X-carriage.bmp.png" alt="x-carriage.bmp" width="200"> |
+| 1 | extruder block | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/wade.stl) | <img src="../images/E/Extruder-block.bmp.png" alt="extruder-block.bmp" width="200"> |
+| 1 | extruder idler block | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/wadebits.stl) | <img src="../images/E/Extruder-idler-block.bmp.png" alt="extruder-idler-block.bmp" width="200"> |
+| 1 | drive gear | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/wadebits.stl) | <img src="../images/D/Drive-gear.bmp.png" alt="drive-gear.bmp" width="200"> |
+| 1 | hub gear | RP | [STL](https://github.com/TheRepRapKitStore/ABS-Prusa/blob/master/ABS-PrusaSTL/wadebits.stl) | <img src="../images/H/Hub-gear.bmp.png" alt="hub-gear.bmp" width="200"> |
+| 3 | pcb clip | RP | [STL](https://github.com/reprappro/Mendel/blob/master/Print-mendel/Individual-STLs/pcb-clip-4off.stl) | <img src="../images/P/Pcb-clip.bmp.png" alt="pcb-clip.bmp" width="200"> |
 
 ### Smooth Rod
 
@@ -129,9 +129,9 @@ NOTE: Even if you have assembled a RepRap Prusa before please read these instruc
 
 ##### Components
 
-- 4x Frame Vertex with foot<img src="../images/F/Frame-verte-with-foot.bmp" alt="frame-verte-with-foot.bmp"> borderless
-- 2x Frame Vertex <img src="../images/F/Frame-vertex.bmp" alt="frame-vertex.bmp"> borderless
-- 2x Bar Clamps <img src="../images/B/Bar-clamp.bmp" alt="bar-clamp.bmp"> borderless
+- 4x Frame Vertex with foot<img src="../images/F/Frame-verte-with-foot.bmp.png" alt="frame-verte-with-foot.bmp"> borderless
+- 2x Frame Vertex <img src="../images/F/Frame-vertex.bmp.png" alt="frame-vertex.bmp"> borderless
+- 2x Bar Clamps <img src="../images/B/Bar-clamp.bmp.png" alt="bar-clamp.bmp"> borderless
 
 <!-- -->
 
@@ -169,8 +169,8 @@ Place each frame flat on you desk, using your ruler tighten the nuts until each 
 
 ##### Components
 
-- 4x Bar Clamp <img src="../images/B/Bar-clamp.bmp" alt="bar-clamp.bmp"> borderless
-- 1x Y Motor bracket <img src="../images/Y/Y-motor-mount.bmp" alt="Y-motor-mount.bmp" width="200">
+- 4x Bar Clamp <img src="../images/B/Bar-clamp.bmp.png" alt="bar-clamp.bmp"> borderless
+- 1x Y Motor bracket <img src="../images/Y/Y-motor-mount.bmp.png" alt="Y-motor-mount.bmp" width="200">
 
 <!-- -->
 
@@ -253,9 +253,9 @@ Now take the last 470mm length of threaded rod and screw it halfway through the 
 
 ##### Components
 
-- 2x Z motor mounts <img src="../images/Z/Z-motor-mount.bmp" alt="Z-motor-mount.bmp" width="200">
-- 2x Rod clamps <img src="../images/R/Rod-clamp.bmp" alt="rod-clamp.bmp" width="200">
-- 2x Bar clamps <img src="../images/B/Bar-clamp.bmp" alt="bar-clamp.bmp"> borderless
+- 2x Z motor mounts <img src="../images/Z/Z-motor-mount.bmp.png" alt="Z-motor-mount.bmp" width="200">
+- 2x Rod clamps <img src="../images/R/Rod-clamp.bmp.png" alt="rod-clamp.bmp" width="200">
+- 2x Bar clamps <img src="../images/B/Bar-clamp.bmp.png" alt="bar-clamp.bmp"> borderless
 - 2x Stepper Motors
 - 2x clear plastic tube
 - 4x M3 x20 Cap Screw
@@ -297,9 +297,9 @@ Keeping the frame so that the Y motor mount is facing you, add a M8 Nut and M8 L
 
 ##### Components
 
-- 3x LM8UU Holder <img src="../images/L/LM8UU-holder2.bmp" alt="LM8UU-holder2.bmp" width="200">
-- 2x Belt Clamp <img src="../images/B/Belt-clamp2.bmp" alt="belt-clamp2.bmp" width="200">
-- 2x Belt Clamp Nut Holder <img src="../images/B/Belt-clampnut.bmp" alt="belt-clampnut.bmp" width="200">
+- 3x LM8UU Holder <img src="../images/L/LM8UU-holder2.bmp.png" alt="LM8UU-holder2.bmp" width="200">
+- 2x Belt Clamp <img src="../images/B/Belt-clamp2.bmp.png" alt="belt-clamp2.bmp" width="200">
+- 2x Belt Clamp Nut Holder <img src="../images/B/Belt-clampnut.bmp.png" alt="belt-clampnut.bmp" width="200">
 - 3x LM8UU Linear Bearings
 - 1x Y plate
 - 3x Cable ties
@@ -325,7 +325,7 @@ Push M3 Nuts in the the belt clamp nut holder. Using M3 x20 Cap Screws attach th
 
 Pulley Assembly
 
-- Pulley <img src="../images/P/Pulley.bmp" alt="pulley.bmp" width="200">
+- Pulley <img src="../images/P/Pulley.bmp.png" alt="pulley.bmp" width="200">
 - M3 Nut
 - M3 Grub Screw
 
@@ -337,7 +337,7 @@ Take the belt pulley, insert a M3 Nut in to the slot, push it in so that it alig
 
 ##### Components
 
-- Pulley <img src="../images/P/Pulley.bmp" alt="pulley.bmp" width="200">
+- Pulley <img src="../images/P/Pulley.bmp.png" alt="pulley.bmp" width="200">
 - Stepper Motor
 - 3x M3 x10 Cap Screw
 - 2x M3 Washer
@@ -377,10 +377,10 @@ Pass the belt up over the pulley on the motor and back over the bearing and clam
 
 #### Components
 
-- 1x Extruder block <img src="../images/E/Extruder-block.bmp" alt="extruder-block.bmp" width="200">
-- 1x Extruder idler block <img src="../images/E/Extruder-idler-block.bmp" alt="extruder-idler-block.bmp" width="200">
-- 1x Drive gear <img src="../images/D/Drive-gear.bmp" alt="drive-gear.bmp" width="200">
-- 1x Hub gear <img src="../images/H/Hub-gear.bmp" alt="hub-gear.bmp" width="200">
+- 1x Extruder block <img src="../images/E/Extruder-block.bmp.png" alt="extruder-block.bmp" width="200">
+- 1x Extruder idler block <img src="../images/E/Extruder-idler-block.bmp.png" alt="extruder-idler-block.bmp" width="200">
+- 1x Drive gear <img src="../images/D/Drive-gear.bmp.png" alt="drive-gear.bmp" width="200">
+- 1x Hub gear <img src="../images/H/Hub-gear.bmp.png" alt="hub-gear.bmp" width="200">
 
 <!-- -->
 
@@ -451,8 +451,8 @@ Add a spring to each of the bolts followed by a M4 Washer and M4 Nyloc nut Do no
 
 ##### Components
 
-- 1x LM8UU X-end idler <img src="../images/X/X-end-idler.bmp" alt="X-end-idler.bmp" width="200">
-- 1x LM8UU X-end motor <img src="../images/X/X-end-motor.bmp" alt="X-end-motor.bmp" width="200">
+- 1x LM8UU X-end idler <img src="../images/X/X-end-idler.bmp.png" alt="X-end-idler.bmp" width="200">
+- 1x LM8UU X-end motor <img src="../images/X/X-end-motor.bmp.png" alt="X-end-motor.bmp" width="200">
 - 4x LM8UU Linear Bearings
 - 4x Cable Ties
 - 1x 624zz Bearing
@@ -501,7 +501,7 @@ On the outside add a M8 washer followed by a 608zz bearing followed by a M8 wash
 
 ##### Components
 
-- 1x Pulley <img src="../images/P/Pulley.bmp" alt="pulley.bmp" width="200">
+- 1x Pulley <img src="../images/P/Pulley.bmp.png" alt="pulley.bmp" width="200">
 - 1x X-end Idler assembly
 - 1x X-end motor
 - 1x Stepper

@@ -522,27 +522,27 @@ The build instructions for the <a href="../pages/Mondrian3.0_Build_Manual.md">Mo
 
 ### Plugs & Switch
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
 
 - <img src="../images/M/Mondrian-2-2_195.jpg" alt="Mondrian-2-2_195.jpg" width="240">
 - <img src="../images/M/Mondrian-2-2_196.jpg" alt="Mondrian-2-2_196.jpg" width="240">
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
 
 - <img src="../images/M/Mondrian-2-2_197.jpg" alt="Mondrian-2-2_197.jpg" width="240">
 - <img src="../images/M/Mondrian-2-2_198.jpg" alt="Mondrian-2-2_198.jpg" width="240">
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
 
 - <img src="../images/M/Mondrian-2-2_199.jpg" alt="Mondrian-2-2_199.jpg" width="240">
 - <img src="../images/M/Mondrian-2-2_202.jpg" alt="Mondrian-2-2_202.jpg" width="240">
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation)
 
 - <img src="../images/M/Mondrian-2-2_200.jpg" alt="Mondrian-2-2_200.jpg" width="240">
 - <img src="../images/M/Mondrian-2-2_203.jpg" alt="Mondrian-2-2_203.jpg" width="240">
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation)
 
 - <img src="../images/M/Mondrian-2-2_201.jpg" alt="Mondrian-2-2_201.jpg" width="240">
 - <img src="../images/M/Mondrian-2-2_204.jpg" alt="Mondrian-2-2_204.jpg" width="240">

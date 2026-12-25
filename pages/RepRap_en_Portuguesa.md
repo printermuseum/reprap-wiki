@@ -8,7 +8,7 @@ This will be in Portuguese once someone who speaks Portuguese fixes it.
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">Forum/Mailing List
+(picture not saved: 20px-Exquisite-khelpcenter.png)Forum/Mailing List
 
 </h2>
 

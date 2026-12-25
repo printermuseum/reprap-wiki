@@ -75,14 +75,14 @@ Having made the basic shape of the cog, we need to shape the rather square teeth
 
 Once they're extruded and converted into a triangle mesh, edit the mesh using the editor's Edge mode and close the ends up. Just drag the mouse to select all the edges on one end, then use Tools/Close Selected Boundary.
 
-<img src="../images/G/GearDesignInAoI-turntable_raising_gears.jpg" alt="GearDesignInAoI-turntable_raising_gears.jpg" width="250">\
+(picture not saved: GearDesignInAoI-turntable raising gears.jpg)\
 AoI Rendering of a finished set of gears to raise and lower the RepRap turntable
 
 The larger gears in the illustration above have been pierced to save plastic, and a central hole to allow a piece of M5 studding to be inserted through them. A sturdy collar with a hexagonal well has been added, which traps an M5 nut. Adding a large M5 washer and nut to the other side, and doing the nut up tight securely traps the gear in place.
 
 The smaller gear is pierced with a 4mm hole into which a piece of PVC tubing is pushed. The gear is then slipped over the 3mm shaft on a stepper motor, compressing the tubing and forming a snug, centred friction fit. Here is what they looked like after fabrication. They are used the other way up to the modelling illustration, it being quicker to fabricate gears with their flat face oriented at the bottom:
 
-`   <img src="../images/G/GearDesignInAoI-fdmd_raising_gears_sml.jpg" alt="GearDesignInAoI-fdmd_raising_gears_sml.jpg" width="250">`
+`   (picture not saved: GearDesignInAoI-fdmd raising gears sml.jpg)`
 
 <a href="#Index">Back to Index</a>
 
@@ -95,8 +95,8 @@ Sometimes we want the gear to spin on the shaft (such as when we have "stacked g
 But most of them time we want the gear rigidly attached to the shaft, so they turn together. Currently the most popular things to do at the center of the gear are:
 
 - A hole and a slot that traps a wing-nut "inside" the gear. <a href="../pages/Adrian%27s_Geared_Extruder.md#The_gear_drive">Adrian's Geared Extruder#The gear drive</a>, <a href="../pages/RepRap_Universal_Mini_Extruder.md">RepRap Universal Mini Extruder</a>, [3](http://www.ppl-pilot.com/img/insertrep6.jpg)
-- a hexagonal well which traps a hexagonal nut or the head of a hex-head bolt; add a washer and nut to the other side to rigidly mount the nut to the bolt. <a href="../pages/Wade%27s_Geared_Extruder.md">Wade's Geared Extruder</a>, <a href="../pages/Herringbone_Extruder_Driver.md">Herringbone Extruder Driver</a>, <a href="../images/G/GregFrostPrusa3ImprovedWadesGears.jpg">GregFrostPrusa3ImprovedWadesGears.jpg</a>, [4](http://i.imgur.com/onR15.jpg), <a href="../images/H/Hub-gear.bmp">Hub-gear.bmp</a>, <a href="../images/B/Build67.jpg">Build67.jpg</a>
-- grub screw ... <a href="../images/G/GregFrostPrusa1Pulleys.jpg">GregFrostPrusa1Pulleys.jpg</a>, [5](http://i.imgur.com/3FtTw.jpg), <a href="../images/D/Drive-gear.bmp">Drive-gear.bmp</a>, <a href="../images/P/Pulley.bmp">Pulley.bmp</a>
+- a hexagonal well which traps a hexagonal nut or the head of a hex-head bolt; add a washer and nut to the other side to rigidly mount the nut to the bolt. <a href="../pages/Wade%27s_Geared_Extruder.md">Wade's Geared Extruder</a>, <a href="../pages/Herringbone_Extruder_Driver.md">Herringbone Extruder Driver</a>, <a href="../images/G/GregFrostPrusa3ImprovedWadesGears.jpg">GregFrostPrusa3ImprovedWadesGears.jpg</a>, [4](http://i.imgur.com/onR15.jpg), <a href="../images/H/Hub-gear.bmp.png">Hub-gear.bmp</a>, <a href="../images/B/Build67.jpg">Build67.jpg</a>
+- grub screw ... <a href="../images/G/GregFrostPrusa1Pulleys.jpg">GregFrostPrusa1Pulleys.jpg</a>, [5](http://i.imgur.com/3FtTw.jpg), <a href="../images/D/Drive-gear.bmp.png">Drive-gear.bmp</a>, <a href="../images/P/Pulley.bmp.png">Pulley.bmp</a>
 - What am I seeing in <a href="../images/U/Universal_Paste_Extruder.jpg">Universal Paste Extruder.jpg</a> ? or in [6](http://i.imgur.com/RqgnP.jpg) ? <a href="../images/B/Build135.jpg">Build135.jpg</a> ?
 
 (I'm sure clever RepRap researchers will continue to come up with alternatives).

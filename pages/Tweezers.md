@@ -18,7 +18,7 @@ I needed a pair of tweezers, so I designed the following pair. The end of the tw
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
 | N/A - TBD 001? | (Multimaterial <a href="../pages/PLA.md">PLA</a> and Silicone Tweezers) | This tweezers were created to test <a href="../pages/Mendel_Multiple_Extruder.md">Mendel_Multiple_Extruder</a> | <a href="../images/T/Tweezers.zip">Tweezers.zip</a> - Zip file containing the STLs | <a href="User:RhysJones">--RhysJones</a> 04:14, 19 August 2010 (UTC) |
-| N/A - TBD 002? | Original CAD files | This was used to make the stls. | <a href="../images/T/Tweezers.cad.xml.zip">Tweezers.cad.xml.zip</a> | <a href="User:RhysJones">--RhysJones</a> (N/A - TBD) (UTC) |
+| N/A - TBD 002? | Original CAD files | This was used to make the stls. | Tweezers.cad.xml.zip (file not saved) | <a href="User:RhysJones">--RhysJones</a> (N/A - TBD) (UTC) |
 
 ---
 

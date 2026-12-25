@@ -183,7 +183,7 @@ Run the `Reprap` software, and select the extruder tab in the Bot Control Panel.
 
 <center>
 
-<img src="../images/R/RepRapOneDarwinThermoplastExtruder-test-interface.png" alt="RepRapOneDarwinThermoplastExtruder-test-interface.png" width="250">
+(picture not saved: RepRapOneDarwinThermoplastExtruder-test-interface.png)
 
 </center>
 
@@ -234,7 +234,7 @@ For the less flexible polymers like PLA and ABS, I made the cruciform wood spool
 
 ## History
 
-<img src="../images/R/RepRapOneDarwinThermoplastExtruder-../ThermoplastExtruder/whole-extruder-small.jpg" alt="RepRapOneDarwinThermoplastExtruder-../ThermoplastExtruder/whole-extruder-small.jpg" width="250">
+(picture not saved: whole-extruder-small.jpg)
 
 The Darwin extruder is a variation of the <a href="../pages/ThermoplastExtruder.md">RepRap Mk II Extruder</a> designed by Adrian Bowyer from an original idea by Vik Olliver. See that link for details.
 

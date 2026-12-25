@@ -85,7 +85,7 @@ Disadvantages:
 - Not so easy to make a DIY copy.
 
 \
-<img src="../images/W/W%2BH_Tectorque_Inners.jpeg" alt="W+H Tectorque Inners.jpeg">
+<img src="../images/W/W+H_Tectorque_Inners.jpeg" alt="W+H Tectorque Inners.jpeg">
 
 This picture shows a cut out W&H high quality handpiece, specified for 50.000 RPM. About the left half is the (brushless) motor, the right half is the spindle. Both have two roller bearings each, shafts are coupled by some flexible element. This design opens the chuck by twisting the housing (blue).
 

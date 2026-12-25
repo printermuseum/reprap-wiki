@@ -47,7 +47,7 @@ Cooling idea, requires compressed air feed. Probably unnecessary. <http://en.wik
 
 Forrest, if we can't solve the grit contamination issues with mechanical filtering, there's always a \$10-15 microplane rotary tool that works with a drill press: <http://www.leevalley.com/wood/page.aspx?c=1&p=53229&cat=1,42524> <img src="../images/M/Microplane_rotary_shaper.jpg" alt="microplane_rotary_shaper.jpg" width="500">
 
-We can RepRap a machine built around the microplane rotary shaper and a corded drill, with an exhaust port. It would help to make it dishwasher proof. <img src="../images/P/Plastic_recycler_sketch.jpg" alt="plastic_recycler_sketch.jpg" width="500">
+We can RepRap a machine built around the microplane rotary shaper and a corded drill, with an exhaust port. It would help to make it dishwasher proof. (picture not saved: Plastic recycler sketch.jpg)
 
 Those rotary shapers are "discontinued - while stocks last" at that supplier. Maybe there's more milage in Surform plane blades which are cheaper and unlikely to disappear. The drawback is that they are flat, so would need a linear rasping/grating action. -MattyMatt
 
@@ -89,7 +89,7 @@ I expect that polypropylene, which is cheaper still is going to be just about as
 
 Now here is the serendipitous Christmas present. That Makita belt sander grinds HDPE a treat and puts it in a little bag, or a big one if you want to sew one.
 
-<img src="../images/B/Baggie_of_plastic_shavings.jpg" alt="baggie_of_plastic_shavings.jpg" width="500">
+(picture not saved: Baggie of plastic shavings.jpg)
 
 Guess what? The problem of grinding plastic so that it can be recycled into filament has just gone away. Virtually any kind of <a href="../pages/GranuleExtruder.md">GranuleExtruder</a> can eat plastic powder. It takes a heftier one to use 3 mm pellets or shreds of a similar size.
 

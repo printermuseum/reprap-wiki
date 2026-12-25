@@ -33,7 +33,7 @@ Prusa or Mendel thick sheet controller mount board for Sanguinololu or Ramps PCB
 
 ## Instructions
 
-Print the PDF file <a href="../images/E/Example.ogg">Example.ogg</a> or the DXF file <a href="../images/E/Example.ogg">Example.ogg</a>
+Print the PDF file Example.ogg (file not saved) or the DXF file Example.ogg (file not saved)
 
 Then glue with glue stick to MDF.
 

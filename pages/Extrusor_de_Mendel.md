@@ -108,7 +108,7 @@ Corta unos 200 mm de longitud de la faja de 4 hilos y pela uno de sus extremos. 
 
 Debajo hay otro método en lugar de usar férulas de cordones, que pueden ser difíciles de encontrar, y es solo un tipo de conector. Corta el extremo del cabezal conector por la linea negra.
 
-<a href="../images/H/Header_Crimp.jpg%E2%80%8E">Header_Crimp.jpg‎</a>
+<a href="../images/H/Header_Crimp.jpg">Header_Crimp.jpg‎</a>
 
 Enrolla uno de los extremos de los cables largos hacia un extremo del <a href="../pages/Alambre_nicrom.md">alambre nicrom</a>, y aplasta una férula de cordón sobre el para asegurarlo (también se puede modificar cualquier otro cabezal conector en lugar de usar la férula). No deberías soldar las conexiones de <a href="../pages/Alambre_nicrom.md">alambre nicrom</a> porque:
 

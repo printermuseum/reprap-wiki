@@ -14,7 +14,7 @@ These things are pretty important and it will be much harder to do SMT soldering
 
 ### Tweezers
 
-<img src="../images/C/Cache-65asa.gif" alt="cache-65asa.gif" width="250">
+(picture not saved: Cache-65asa.gif)
 
 A good pair of tweezers is priceless. The trickiest part of doing SMT work is placing the tiny components. Some you can do with fingers, and some you can do with normal tweezers, but if you have a really rock solid pair of tweezers, then life will be good. I personally use a \$20 pair of tweezers called the [Erem 65ASA Micro Fine with Bent Tips](http://www.all-spec.com/products/65ASA.html).
 

@@ -306,9 +306,9 @@ The assembly process should take a short weekend to complete. Make sure that you
 - <img src="../images/C/Cossel_ee_flag2.jpg" alt="cossel_ee_flag2.jpg" width="240"> Flag 2
 - <img src="../images/C/Cossel_carriage_eccentric_nut.JPG" alt="cossel_carriage_eccentric_nut.JPG" width="240"> Eccentric nut
 - <img src="../images/C/Cossel_carriage_eccentric_nut2.JPG" alt="cossel_carriage_eccentric_nut2.JPG" width="240"> Eccentric nut 2
-- <a href="../images/C/Cossel_slider_1">cossel_slider_1</a> Slider 1
-- <a href="../images/C/Cossel_slider_2">cossel_slider_2</a> Slider 2
-- <a href="../images/C/Cossel_slider_3">cossel_slider_3</a> Slider 3
+- cossel_slider_1 (file not saved) Slider 1
+- cossel_slider_2 (file not saved) Slider 2
+- cossel_slider_3 (file not saved) Slider 3
 
 </div>
 
@@ -1210,8 +1210,8 @@ Answer. <a href="User:Cdaringe">Cdaringe</a> (talk) 16:47, 17 April 2014 (PDT)
 - <img src="../images/C/Cad_cossel_vert_main_top_view_birds_eye.png" alt="Cad_cossel_vert_main_top_view_birds_eye.png" width="240"> Vert slider interference & ref
 - <img src="../images/C/Cossel_ee_top.JPG" alt="cossel_ee_top.JPG" width="240"> EE r1, 1
 - <img src="../images/C/Cossel_ee2.JPG" alt="cossel_ee2.JPG" width="240"> EE r1, 2
-- <img src="../images/C/Cossel_probe_1.JPG" alt="cossel_probe_1.JPG" width="240"> Probe 1
-- <img src="../images/C/Cossel_probe2.JPG" alt="cossel_probe2.JPG" width="240"> Probe 2
+- (picture not saved: Cossel probe 1.JPG) Probe 1
+- (picture not saved: Cossel probe2.JPG) Probe 2
 
 ---
 

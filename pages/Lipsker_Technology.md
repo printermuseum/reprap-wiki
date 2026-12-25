@@ -50,7 +50,7 @@ What is making the part like?
 
 # Text (Motivation)
 
-This is a generic <a href="../pages/Example.md">Example</a> project! I, (<a href="User:Example_User">Example_User</a>) made it because it's cool and Interesting, because I made it with a <a href="../pages/RepRap.md">RepRap</a>, because it is an innovative new RepRap, or because it is elegant or effective. Share and Enjoy! (This page was made using the wiki page <a href="../pages/Example.md">Example</a> as a model.) <img src="../images/E/Example.jpg" alt="example.jpg" width="400"> Really big example images with lots of descriptive text are a fun part of documentation.
+This is a generic <a href="../pages/Example.md">Example</a> project! I, (<a href="User:Example_User">Example_User</a>) made it because it's cool and Interesting, because I made it with a <a href="../pages/RepRap.md">RepRap</a>, because it is an innovative new RepRap, or because it is elegant or effective. Share and Enjoy! (This page was made using the wiki page <a href="../pages/Example.md">Example</a> as a model.) (picture not saved: Example.jpg) Really big example images with lots of descriptive text are a fun part of documentation.
 
 # More Descriptive Text
 
@@ -68,19 +68,19 @@ Example/SubAssembly and Related Example. (As a gentle style recommendation, it's
 
 ## Downloads
 
-- <a href="../images/U/Uploaded_files_example.zip">uploaded_files_example.zip</a>
-- <a href="../images/E/Even_more_example_files.zip">even_more_example_files.zip</a>
-- <a href="../images/E/Example_part.stl">example_part.stl</a>
-- <a href="../images/O/Other_example_part.stl">other_example_part.stl</a>
+- uploaded_files_example.zip (file not saved)
+- even_more_example_files.zip (file not saved)
+- example_part.stl (file not saved)
+- other_example_part.stl (file not saved)
 
 # Photos and Drawings
 
 - <img src="../images/W/Wiki.png" alt="Wiki.png" width="240">
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> Captioned
+- (picture not saved: Example.jpg) Captioned
 - <img src="../images/W/Wiki.png" alt="Wiki.png" width="240">
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> <a href="Help:Contents/Links">Links</a> can be put in captions.
+- (picture not saved: Example.jpg) <a href="Help:Contents/Links">Links</a> can be put in captions.
 - <img src="../images/W/Wiki.png" alt="Wiki.png" width="240">
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> Full MediaWiki\
+- (picture not saved: Example.jpg) Full MediaWiki\
   <a href="../pages/Syntax.md">syntax</a> may now be used…
 
 # More Examples

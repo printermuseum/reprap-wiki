@@ -56,7 +56,7 @@ It also will mount a LCD control with SD card to give autonomous use without a c
 
 ## Extruder
 
-<img src="../images/G/Garpom_Extrusor_universal.png" alt="Garpom_Extrusor_universal.png" width="400"> Extrusor universal
+(picture not saved: Garpom Extrusor universal.png) Extrusor universal
 
 I made two diferents carreages for X axis. One of them was desinged for Bowden, and the other for a Direct extruder.
 
@@ -79,8 +79,8 @@ Download link STL's [Github](https://github.com/MrPgapom/Garpom)
 - <img src="../images/M/Mount_Bottom_Z_Right.jpg" alt="Mount_Bottom_Z_Right.jpg" width="240"> Mount motor Right side [Download](https://github.com/MrPgapom/Garpom/blob/master/soporte_derecho_Z.stl)
 - <img src="../images/M/Mount_Top_Z_axis.jpg" alt="Mount_Top_Z_axis.jpg" width="240"> Mount top Z Axis[1](https://github.com/MrPgapom/Garpom/blob/master/soporte_polea_Z_fijo.stl) [2](https://github.com/MrPgapom/Garpom/blob/master/soporte_polea_Z_movil.stl)
 - <img src="../images/R/Rollers.jpg" alt="Rollers.jpg" width="240"> Printed rollers [Download](https://github.com/MrPgapom/Garpom/blob/master/rueda_Z.stl)
-- <img src="../images/E/End_StopZ.jpg" alt="End_StopZ.jpg" width="240"> EndStop [Tornillo](https://github.com/MrPgapom/Garpom/blob/master/end_Stop_Z_tornillo.stl)
-- <a href="../images/_/%5Bhttps%3A//github.com/MrPgapom/Garpom/blob/master/End_Stop_Z_cama.stl_Cama%5D">[https://github.com/MrPgapom/Garpom/blob/master/End_Stop_Z_cama.stl Cama]</a>
+- (picture not saved: End StopZ.jpg) EndStop [Tornillo](https://github.com/MrPgapom/Garpom/blob/master/end_Stop_Z_tornillo.stl)
+- [https://github.com/MrPgapom/Garpom/blob/master/End_Stop_Z_cama.stl Cama] (file not saved)
 
 ### Bed
 
@@ -90,17 +90,17 @@ Download link STL's [Github](https://github.com/MrPgapom/Garpom)
 
 ### Eje X
 
-- <img src="../images/C/Carro_Y_derecho.jpg" alt="Carro_Y_derecho.jpg" width="240"> Carro Y [Descarga](https://github.com/MrPgapom/Garpom/blob/master/carroY.stl)
-- <img src="../images/C/CarroXY.jpg" alt="CarroXY.jpg" width="240"> Carro Principal [Descarga](https://github.com/MrPgapom/Garpom/blob/master/carroX.stl)
-- <img src="../images/C/CarroXY_2.jpg" alt="CarroXY_2.jpg" width="240"> Carro Principal
-- <img src="../images/E/E3D_direct.jpg" alt="E3D_direct.jpg" width="240"> Extrusor Directo E3D [Carro](https://github.com/MrPgapom/Garpom/blob/master/carro_x_E3D_direct.stl)[Extrusor](https://github.com/MrPgapom/Garpom/blob/master/extruder_Nema14.stl)[Idler](https://github.com/MrPgapom/Garpom/blob/master/idler_extruder.stl)[Engranaje_grande](https://github.com/MrPgapom/Garpom/blob/master/Gear_big_extruder.stl)[Engranaje_pequeño](https://github.com/MrPgapom/Garpom/blob/master/Gear_small_extruder.stl)
-- <img src="../images/P/Poleas.jpg" alt="Poleas.jpg" width="240"> Poleas [Descarga](https://github.com/MrPgapom/Garpom/blob/master/polea.stl)
-- <img src="../images/B/Bancada_motores_XY.jpg" alt="Bancada_motores_XY.jpg" width="240"> Motor izquierdo y derecho [Derecho](https://github.com/MrPgapom/Garpom/blob/master/bancada_motor_derecha.stl) [Izquierda](https://github.com/MrPgapom/Garpom/blob/master/bancada_motor_izquirda.stl)
+- (picture not saved: Carro Y derecho.jpg) Carro Y [Descarga](https://github.com/MrPgapom/Garpom/blob/master/carroY.stl)
+- (picture not saved: CarroXY.jpg) Carro Principal [Descarga](https://github.com/MrPgapom/Garpom/blob/master/carroX.stl)
+- (picture not saved: CarroXY 2.jpg) Carro Principal
+- (picture not saved: E3D direct.jpg) Extrusor Directo E3D [Carro](https://github.com/MrPgapom/Garpom/blob/master/carro_x_E3D_direct.stl)[Extrusor](https://github.com/MrPgapom/Garpom/blob/master/extruder_Nema14.stl)[Idler](https://github.com/MrPgapom/Garpom/blob/master/idler_extruder.stl)[Engranaje_grande](https://github.com/MrPgapom/Garpom/blob/master/Gear_big_extruder.stl)[Engranaje_pequeño](https://github.com/MrPgapom/Garpom/blob/master/Gear_small_extruder.stl)
+- (picture not saved: Poleas.jpg) Poleas [Descarga](https://github.com/MrPgapom/Garpom/blob/master/polea.stl)
+- (picture not saved: Bancada motores XY.jpg) Motor izquierdo y derecho [Derecho](https://github.com/MrPgapom/Garpom/blob/master/bancada_motor_derecha.stl) [Izquierda](https://github.com/MrPgapom/Garpom/blob/master/bancada_motor_izquirda.stl)
 
 ### Electrónica
 
-- <a href="../images/_/_"></a> Ramps
-- <a href="../images/_/_"></a> Panel
+-  (file not saved) Ramps
+-  (file not saved) Panel
 
 Para el montaje de la **Ramps** he optado por la [<https://www.thingiverse.com/thing:761806>](http://caja) impresa. La podéis encontrar en Thingiverse. De esta formo aporto seguridad y al mismo tiempo vitosidad al montaje de la electrónica RAMPS.\
 Para alimentar toda la impresora uso una fuente conmutada de 300W.
@@ -111,38 +111,38 @@ Para alimentar toda la impresora uso una fuente conmutada de 300W.
 
 Comenzamos el montaje de la extructura de la cama. Para ello empleamos: 2 perfiles de 280 mm. 2 perfiles de 400 mm. 4 esquinas impresas. Tornillos y tuercas. M4. **Recordar** colocar las tuercas de las escuadras móviles de la bandeja antes de cerrar la estructura.
 
-- <img src="../images/E/Extructura_cama.jpg" alt="Extructura_cama.jpg" width="240"> Extructura
-- <img src="../images/E/Esquina_cama1.jpg" alt="Esquina_cama1.jpg" width="240"> Esquina
-- <img src="../images/D/Detalle_esquina_cama.jpg" alt="Detalle_esquina_cama.jpg" width="240"> Detalle 2
-- <img src="../images/T/Tuerca_nivelacion_cama.jpg" alt="Tuerca_nivelacion_cama.jpg" width="240"> Tuerca nivel cama
+- (picture not saved: Extructura cama.jpg) Extructura
+- (picture not saved: Esquina cama1.jpg) Esquina
+- (picture not saved: Detalle esquina cama.jpg) Detalle 2
+- (picture not saved: Tuerca nivelacion cama.jpg) Tuerca nivel cama
 
 ### Core XY
 
-- <img src="../images/M/MotoresXY.jpg" alt="MotoresXY.jpg" width="240"> Motores XY, tensores.
-- <img src="../images/M/MotoresXY_2.jpg" alt="MotoresXY_2.jpg" width="240"> Motores XY, tensores.
-- <img src="../images/M/MotoresXY_3.jpg" alt="MotoresXY_3.jpg" width="240"> Motores XY, tensores.
-- <img src="../images/C/Carro_montado1.jpg" alt="Carro montado1.jpg" width="240"> Detalle poleas de la esquina y el carro.
-- <img src="../images/E/Esquina_poleas.jpg" alt="Esquina_poleas.jpg" width="240"> Esquina frontal de las poleas
-- <img src="../images/V/Vista_poleas_carroY1.jpg" alt="Vista_poleas_carroY1.jpg" width="240"> Vista carro Y con las poleas montadas
-- <img src="../images/V/Vista_poleas_carroY2.jpg" alt="Vista_poleas_carroY2.jpg" width="240"> Vista carro Y con las poleas montadas
-- <img src="../images/V/Vista_poleas_carroY3.jpg" alt="Vista_poleas_carroY3.jpg" width="240"> Vista carro Y con las poleas montadas
+- (picture not saved: MotoresXY.jpg) Motores XY, tensores.
+- (picture not saved: MotoresXY 2.jpg) Motores XY, tensores.
+- (picture not saved: MotoresXY 3.jpg) Motores XY, tensores.
+- (picture not saved: Carro montado1.jpg) Detalle poleas de la esquina y el carro.
+- (picture not saved: Esquina poleas.jpg) Esquina frontal de las poleas
+- (picture not saved: Vista poleas carroY1.jpg) Vista carro Y con las poleas montadas
+- (picture not saved: Vista poleas carroY2.jpg) Vista carro Y con las poleas montadas
+- (picture not saved: Vista poleas carroY3.jpg) Vista carro Y con las poleas montadas
 
 ### Columnas Z
 
 Para montar las columnas Z previamente habremos montado el motor Z y los rodamientos en sus correspondientes lugares. Colocares dos perfiles de alumnio de 460 mm, y los uniremos con las piezas impresas.
 
-- <img src="../images/C/ColumnaZ_1.jpg" alt="ColumnaZ_1.jpg" width="240"> Detalle 1
-- <img src="../images/E/Engranajes_Z.jpg" alt="Engranajes_Z.jpg" width="240"> Motor Z
-- <img src="../images/C/ColumnaZ_2.jpg" alt="ColumnaZ_2.jpg" width="240"> Detalle 2
-- <img src="../images/L/Lateral_montado.jpg" alt="Lateral_montado.jpg" width="240"> Lateral montado
-- <img src="../images/D/Detalle_ruedas_2.jpg" alt="Detalle_ruedas_2.jpg" width="240"> Detalle ruedas cama
-- <img src="../images/D/Detalle_ruedas1.jpg" alt="Detalle_ruedas1.jpg" width="240"> Detalle ruedas cama
+- (picture not saved: ColumnaZ 1.jpg) Detalle 1
+- (picture not saved: Engranajes Z.jpg) Motor Z
+- (picture not saved: ColumnaZ 2.jpg) Detalle 2
+- (picture not saved: Lateral montado.jpg) Lateral montado
+- (picture not saved: Detalle ruedas 2.jpg) Detalle ruedas cama
+- (picture not saved: Detalle ruedas1.jpg) Detalle ruedas cama
 
 En motor del eje Z es un Nema17 equipado con una reductora planetaria, que le da la suficiente resistencia para soportar la cama con los stepper apagados.
 
-- <img src="../images/E/Engranajes_Z.jpg" alt="Engranajes_Z.jpg" width="240"> Reductora
-- <img src="../images/R/Reductora_Z2.jpg" alt="Reductora_Z2.jpg" width="240"> Reductora
-- <img src="../images/A/Aplanamiento_ejeZ.jpg" alt="Aplanamiento_ejeZ.jpg" width="240"> Aplanamiento eje Z
+- (picture not saved: Engranajes Z.jpg) Reductora
+- (picture not saved: Reductora Z2.jpg) Reductora
+- (picture not saved: Aplanamiento ejeZ.jpg) Aplanamiento eje Z
 
 ### Estructura
 
@@ -153,9 +153,9 @@ Para la construcción de la estructura empleo, en perfil 2020:
 Detalles generales de la estructura, para reforzarla, y evitar el pandeo de las puntas he colocado unos fondos de DM de 3mm. Le fondo inferior corre dentro del perfil y tiene unas medidas de 472x472mm. Mientras que le posterior mide 500x500, y va atornillado al perfil, dandole mayor rigided.\
 Además ambos cumplen otra función; el inferior será una bandeja que retendrá los restos de plástico. Y el posterior soportará toda la electrónica y la bobina.
 
-- <img src="../images/E/Esquina_posterior_fondo.jpg" alt="Esquina_posterior_fondo.jpg" width="240"> Esquina posterior con el fondo
-- <img src="../images/M/Motor_esquina_trasera.jpg" alt="Motor_esquina_trasera.jpg" width="240"> Motor esquina trasera
-- <img src="../images/C/Carro_montado1.jpg" alt="Carro_montado1.jpg" width="240"> Carro montado
+- (picture not saved: Esquina posterior fondo.jpg) Esquina posterior con el fondo
+- (picture not saved: Motor esquina trasera.jpg) Motor esquina trasera
+- (picture not saved: Carro montado1.jpg) Carro montado
 
 Las correas miden 162cm
 
@@ -164,7 +164,7 @@ Las correas miden 162cm
 Como accesorios podemos montar un extrusor típico Greg para el Bowden. Y también un soporte de bobina. Yo me he diseñado el mio, pero podéis poner el que queráis.
 
 - <img src="../images/E/Extrusor.jpg" alt="Extrusor.jpg" width="240"> Extrusor
-- <img src="../images/S/Soporte_Bobina.jpg" alt="Soporte_Bobina.jpg" width="240"> Bobina
+- (picture not saved: Soporte Bobina.jpg) Bobina
 
 # Variantes
 

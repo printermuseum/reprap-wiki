@@ -31,11 +31,11 @@ This is the Aluhotend in it's most current format currently it is a 5 piece desi
 
 1 - screw thermal barrier into heatsink
 
-<img src="../images/A/Aluhotend_thermal_barrier_%26_heatsink.jpg" alt="Aluhotend_thermal_barrier_&amp;_heatsink.jpg" width="200">
+<img src="../images/A/Aluhotend_thermal_barrier_&_heatsink.jpg" alt="Aluhotend_thermal_barrier_&amp;_heatsink.jpg" width="200">
 
 2 - screw nozzle into heater block all the way
 
-<img src="../images/A/Aluhotend_nozzle_%26_heatblock.jpg" alt="Aluhotend_nozzle_&amp;_heatblock.jpg" width="200">
+<img src="../images/A/Aluhotend_nozzle_&_heatblock.jpg" alt="Aluhotend_nozzle_&amp;_heatblock.jpg" width="200">
 
 3 - insert ptfe liner into thermal barrier cut off with about 6mm remaining on the end
 

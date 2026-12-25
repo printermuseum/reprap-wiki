@@ -6,11 +6,11 @@
 
 To assure heat does travel through convection and begin morphing the ABS motor support one needs to separate the nozzle from the extruder. Cut the MDF piece about 5mm along its long axis and position it under the x-carraige of the MDF printed block to separate the Prusa nozzle from the MakerGear Motor support.
 
-- <a href="../images/_/_"></a> width=160
-- <a href="../images/_/_"></a> height=170
-- <a href="../images/_/_"></a> lines=4
-- <a href="../images/_/_"></a> align=center
-- <a href="../images/_/_"></a> align = center
+-  (file not saved) width=160
+-  (file not saved) height=170
+-  (file not saved) lines=4
+-  (file not saved) align=center
+-  (file not saved) align = center
 - <img src="../images/P/PrussaNozzleUnderCarriage1.png" alt="PrussaNozzleUnderCarriage1.png" width="240"> Front View
 - <img src="../images/P/PrussaNozleUnderCarriage2.png" alt="PrussaNozleUnderCarriage2.png" width="240"> Underside View
 
@@ -88,11 +88,11 @@ NOTE: By letting the polycarbonate cool after a print you will not have to reapp
 
 **ABS Glue - ABS Pieces + Acetone mixed in a nail polish container.**
 
-- <a href="../images/_/_"></a> width=160
-- <a href="../images/_/_"></a> height=170
-- <a href="../images/_/_"></a> lines=4
-- <a href="../images/_/_"></a> align=center
-- <a href="../images/_/_"></a> align = center
+-  (file not saved) width=160
+-  (file not saved) height=170
+-  (file not saved) lines=4
+-  (file not saved) align=center
+-  (file not saved) align = center
 - <img src="../images/A/ABSGlueBed.jpg" alt="ABSGlueBed.jpg" width="240"> Bed Material
 - <img src="../images/P/PolycarbonateObject.jpg" alt="PolycarbonateObject.jpg" width="240"> Finished Part
 

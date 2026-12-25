@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/Mendel_Y-axis>, revision 190456 of 2024-02-05. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-You may find the <a href="../images/M/Mendel-m4-assembly-data-sheet.ods%E2%80%8E">Mendel assembly data sheet</a> useful during assembly.
+You may find the <a href="../images/M/Mendel-m4-assembly-data-sheet.ods">Mendel assembly data sheet</a> useful during assembly.
 
 This [video](https://vimeo.com/6982104) shows the working principals of the Mendel Y axis, it may be useful for you understand how it performs:
 

@@ -10,7 +10,7 @@ RepRap's Cartesian axes all need a datum (also known as home position or end-sto
 
 |         |         |
 |:-------:|:-------:|
-| <img src="../images/R/RRPTriColourYendstopfitted.JPG" alt="RRPTriColourYendstopfitted.JPG" width="350"> | <a href="../images/R/RepRapResco_zhomestop.jpg%E2%80%8E">RepRapResco_zhomestop.jpg‎</a> |
+| <img src="../images/R/RRPTriColourYendstopfitted.JPG" alt="RRPTriColourYendstopfitted.JPG" width="350"> | <a href="../images/R/RepRapResco_zhomestop.jpg">RepRapResco_zhomestop.jpg‎</a> |
 |         |         |
 
 Examples of a simple mechanical endstop and an adjustable one on the Z axis.

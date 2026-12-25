@@ -204,7 +204,7 @@ Photos of Steves Extruder
 
 #### Step 1.1 - Base Sub Assembly
 
-<a href="../images/R/RostockMAX-Step1-1.PDF%E2%80%8E">RostockMAX-Step1-1.PDF‎</a>
+<a href="../images/R/RostockMAX-Step1-1.PDF">RostockMAX-Step1-1.PDF‎</a>
 
 Assemble the Base of the machine. Start by installing the 6 17505 LEG parts with the 10-32x5/8" pan head nylon screws with the nylon nut onto the 68355 BASE. The Part number on the Base part will be facing downward along with the legs. Once the legs are secured the 44010 FOOT can be installed on the LEG part.
 

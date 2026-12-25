@@ -172,7 +172,7 @@ A use out of these conditions can damage your 3D-printer...
 
 ### Cable 1
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
 
 - <img src="../images/P/Plug-1.jpg" alt="Plug-1.jpg" width="240"> cut a 10 cm red wire and strip the extremities
 - <img src="../images/P/Plug-2.jpg" alt="Plug-2.jpg" width="240"> don't forget to place the insulations before the ferrules (pay attention to the insulations size)
@@ -182,7 +182,7 @@ A use out of these conditions can damage your 3D-printer...
 
 ### Cable 2
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation) <img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation) <img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
 
 - <img src="../images/P/Plug-6.jpg" alt="Plug-6.jpg" width="240"> cut a 10 cm black wire and strip the extremities
 - <img src="../images/P/Plug-7.jpg" alt="Plug-7.jpg" width="240"> crimp firmly a 4,8mm ferrule on one side and a 6,35mm ferrule on the other side
@@ -190,21 +190,21 @@ A use out of these conditions can damage your 3D-printer...
 
 ### Cable 3
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation)
 
 - <img src="../images/P/Plug-9.jpg" alt="Plug-9.jpg" width="240"> take the 25 cm black wire and strip the extremities
 - <img src="../images/P/Plug-10.jpg" alt="Plug-10.jpg" width="240"> crimp firmly a 4,8mm ferrule on one side and bring the insulation over the ferrule
 
 ### Cable 4
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="100"> **x1** 4,8mm ferrule (+ insulation)
 
 - <img src="../images/P/Plug-11.jpg" alt="Plug-11.jpg" width="240"> take the 25 cm red wire and strip the extremities
 - <img src="../images/P/Plug-12.jpg" alt="Plug-12.jpg" width="240"> crimp firmly a 4,8mm ferrule on one side and bring the insulation over the ferrule
 
 ### Cable 5
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="150"> **x1** 6,35mm ferrule (+ insulation)
 
 - <img src="../images/P/Plug-13.jpg" alt="Plug-13.jpg" width="240"> take the 25 cm green wire and strip the extremities
 - <img src="../images/P/Plug-14.jpg" alt="Plug-14.jpg" width="240"> crimp firmly a 6,35mm ferrule on one side and bring the insulation over the ferrule

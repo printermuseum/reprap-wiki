@@ -279,7 +279,7 @@ Firstly, have a look at all the part and learn what everything is.
 
 #### Plug-Switch Wiring
 
-<img src="../images/6/6%2C35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="200"> **x7** ferules <img src="../images/6/6432-heatshrink-sleeve.jpg" alt="6432-heatshrink-sleeve.jpg" width="200"> heat-shrink sleeve <img src="../images/B/Big-blue-power-switch_RS-5287858.jpg" alt="big-blue-power-switch_RS-5287858.jpg" width="200"> **x1** switch <img src="../images/M/M4x8_round-head.jpg" alt="M4x8_round-head.jpg" width="200"> **x3** m4x8 <img src="../images/T/T-nut.jpg" alt="T-nut.jpg" width="200"> **x3** t-nut
+<img src="../images/6/6,35mm-faston-ferule.jpg" alt="6,35mm-faston-ferule.jpg" width="200"> **x7** ferules <img src="../images/6/6432-heatshrink-sleeve.jpg" alt="6432-heatshrink-sleeve.jpg" width="200"> heat-shrink sleeve <img src="../images/B/Big-blue-power-switch_RS-5287858.jpg" alt="big-blue-power-switch_RS-5287858.jpg" width="200"> **x1** switch <img src="../images/M/M4x8_round-head.jpg" alt="M4x8_round-head.jpg" width="200"> **x3** m4x8 <img src="../images/T/T-nut.jpg" alt="T-nut.jpg" width="200"> **x3** t-nut
 
 - <img src="../images/F/FoldaRap_Y-motor_06.jpg" alt="FoldaRap_Y-motor_06.jpg" width="240">
 - <img src="../images/F/FoldaRap_Y-motor_green-plug-psu.jpg" alt="FoldaRap_Y-motor_green-plug-psu.jpg" width="240"> cut some wires : 1 green wire 18WG of 10cm, one end with ferule, the other end just stripped (male plug Ground to power supply Ground)
@@ -689,8 +689,8 @@ Here is a video to show what I mean by "the homing move stop lowering the bed"\
 
 <!-- -->
 
-- <img src="../images/_/%5B%5BFile%3AFoldaRap_Z-leveling_05.jpg" alt="[[File:FoldaRap_Z-leveling_05.jpg" width="240">
-- <img src="../images/_/%5B%5BFile%3AFoldaRap_Z-leveling_06.jpg" alt="[[File:FoldaRap_Z-leveling_06.jpg" width="240">
+- (picture not saved: [[File:FoldaRap Z-leveling 05.jpg)
+- (picture not saved: [[File:FoldaRap Z-leveling 06.jpg)
 
 ## Software side
 

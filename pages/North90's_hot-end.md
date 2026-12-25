@@ -73,7 +73,7 @@ The extra heat transferred through the stainless steel insulator has to be dissi
 
 Cut a piece of stainless steel tube of about 40-45mm long. An easy and very clean way to cut the tube is to use a tube-cutter. Stainless steel is very hard so it will take a while to cut through. **Use (olive) oil to ease the cutting** Personally i put the tube in the drill and let the drill do the hard work.
 
-<a href="../images/N/North90_hot-end_tubecutter.jpg%E2%80%8E">North90_hot-end_tubecutter.jpg‎</a>
+<a href="../images/N/North90_hot-end_tubecutter.jpg">North90_hot-end_tubecutter.jpg‎</a>
 
 Next step is to drill the inside of the stainless steel to have an inner diameter of 5-5.2mm.
 
@@ -82,7 +82,7 @@ Next step is to drill the inside of the stainless steel to have an inner diamete
 - Use loads of oil (olive oil works great) to save your drill bits and make cleaner cuts.
 - Go slow, try to get long pieces of metal coming out of the drill instead of small pieces. If you start smelling the oil: stop, cool and add more oil.
 
-<a href="../images/N/North90_hot-end_tube_drilling.jpg%E2%80%8E">North90_hot-end_tube_drilling.jpg‎</a>
+<a href="../images/N/North90_hot-end_tube_drilling.jpg">North90_hot-end_tube_drilling.jpg‎</a>
 
 When the tube is drilled out to 5-5.2mm inner diameter, at least one end is threaded with m6 thread to be able to attach the hot end. Put the tube in the vice and use a M6 tap to tap thread in the drilled out end of the insulator. Use plenty of oil and go half a turn in, quarter turn out, half a turn in, quarter turn out. etc. Tap the tube as far as you can (when you tap it further the inner diameter of the tube is reduced over a longer length making it a better insulator). At least 10mm deep threads on both ends will work, but preferably try to get threads over the whole length of the tube.
 
@@ -90,7 +90,7 @@ When the tube is drilled out to 5-5.2mm inner diameter, at least one end is thre
 
 The stainless steel tube will be lined on the inside with a PTFE tube to reduce friction. The 1/4" (6.35mm) outer diameter PTFE won't fit in the 5-5.2mm inside diameter insulator. To make this fit the PTFE tube will be reduced in diameter with a M6 die. Put a +/-65mm long piece of PTFE tube 1/4" od (=6.35mm) in the drill, you might want to put a piece of metal in the PTFE tube to clamp it tight in the drill chuck. Slowly drill the PTFE through the die. Thread about 40 mm of the PTFE. Turn the welding tip in one end of the tube and turn the PTFE in the stainless steel tube all the way down until it is stopped by the welding tip.
 
-<a href="../images/N/North90_hot-end_ptfe-thread.jpg%E2%80%8E">North90_hot-end_ptfe-thread.jpg‎</a>
+<a href="../images/N/North90_hot-end_ptfe-thread.jpg">North90_hot-end_ptfe-thread.jpg‎</a>
 
 <img src="../images/N/North90_hot-end_insulator-parts.jpg" alt="North90_hot-end_insulator-parts.jpg">
 
@@ -108,7 +108,7 @@ Sharpen the point of the welding tip, if you don't do this the plastic will stic
 
 Reduce the diameter of the smooth part to about 6mm so it can be threaded with M6 to attach a heater block or wire. (this step (and threading) is not needed when you make a clamping heater block)
 
-<a href="../images/N/North90_hot-end_nozzle-reduce_diameter.jpg%E2%80%8E">North90_hot-end_nozzle-reduce_diameter.jpg‎</a>
+<a href="../images/N/North90_hot-end_nozzle-reduce_diameter.jpg">North90_hot-end_nozzle-reduce_diameter.jpg‎</a>
 
 Now put m6 thread on the smooth part of the welding tip with a M6 die. I found it easy to clamp the drill chuck in the vice and thread it. (so leave the welding tip in the drill and clamp the drill chuck in the vice) otherwise the soft welding tip will likely get damaged in the vice.
 
@@ -118,9 +118,9 @@ Now put m6 thread on the smooth part of the welding tip with a M6 die. I found i
 
 Put some m6 nuts on the m6 thread and tighten them to each other. Put the nuts in the drill chuck and put a 1/8" (=3.2mm) drill in the vice. (update: a slightly bigger hole works better, drill to 3.5-4mm) Drill a hole in the welding tip to about 1-2mm from the nozzle. Use plenty of oil, go slow, make long chips. The drill will follow the 0.6mm hole in the welding tip making centring easy!
 
-<a href="../images/N/North90_hot-end_nozzle-drill.jpg%E2%80%8E">North90_hot-end_nozzle-drill.jpg‎</a>
+<a href="../images/N/North90_hot-end_nozzle-drill.jpg">North90_hot-end_nozzle-drill.jpg‎</a>
 
-<a href="../images/N/North90_hot-end_nozzle-drill2.jpg%E2%80%8E">North90_hot-end_nozzle-drill2.jpg‎</a>
+<a href="../images/N/North90_hot-end_nozzle-drill2.jpg">North90_hot-end_nozzle-drill2.jpg‎</a>
 
 <img src="../images/N/North90_hot-end_nozzle-drill3.jpg" alt="North90_hot-end_nozzle-drill3.jpg">
 
@@ -144,7 +144,7 @@ Put the mounting plate in the vice and drill a 2.3mm hole (3/32") sideways throu
 
 Stick the insulator in the mounting plate and drill a 2.3 mm hole (3/32") through the other side of the aluminium and through the stainless steel AND PTFE tube. Tap m3 thread in this hole too.
 
-<a href="../images/N/North90_hot-end_heatsink_retainer_thread2.jpg%E2%80%8E">North90_hot-end_heatsink_retainer_thread2.jpg‎</a>
+<a href="../images/N/North90_hot-end_heatsink_retainer_thread2.jpg">North90_hot-end_heatsink_retainer_thread2.jpg‎</a>
 
 Now put a m3 bolt in the last host, make certain the bolt goes into the insulator and PTFE, but doesn't stick out inside the hole in the PTFE. Check this by feeling with a 1/8" (3.2mm) drill. Add the right amount of washers and tighten.
 
@@ -180,13 +180,13 @@ I used a thermistor and nichrome heating wire wrapped in kapton tape:
 
 Welding tips are a great easy way to make a heater barrel with a nozzle, but the downside is that the 0.6mm hole is a bit too large for nice prints. An easy way to reduce the size of the hole is to insert an dispensing or injection needle of the right size. Here I used a 0.7mm od and estimated 0.37mm id injection needle. I cut off the needle at the not-sharp end, drilled it manually through the welding tip, pulled it all the way down, and cut it of about 1.5mm from the end of the welding tip.
 
-<a href="../images/N/North90_hot-end_needle-insert_parts.jpg%E2%80%8E">North90_hot-end_needle-insert_parts.jpg‎</a>
+<a href="../images/N/North90_hot-end_needle-insert_parts.jpg">North90_hot-end_needle-insert_parts.jpg‎</a>
 
-<a href="../images/N/North90_hot-end_needle-insert.jpg%E2%80%8E">North90_hot-end_needle-insert.jpg‎</a>
+<a href="../images/N/North90_hot-end_needle-insert.jpg">North90_hot-end_needle-insert.jpg‎</a>
 
 First results are great!
 
-<a href="../images/N/North90_hot-end_needle-insert_printing-400px.jpg%E2%80%8E">North90_hot-end_needle-insert_printing-400px.jpg‎</a>
+<a href="../images/N/North90_hot-end_needle-insert_printing-400px.jpg">North90_hot-end_needle-insert_printing-400px.jpg‎</a>
 
 ## Version 2
 

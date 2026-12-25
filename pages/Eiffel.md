@@ -17,7 +17,7 @@
 
 # Introduction
 
-<img src="../images/E/Eiffel_01.jpg" alt="eiffel_01.jpg" width="400"> This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_02.jpg" alt="eiffel_02.jpg" width="400"> This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_03.jpg" alt="eiffel_03.jpg" width="400"> This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_04.jpg" alt="eiffel_04.jpg" width="400"> This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_05.jpg" alt="eiffel_05.jpg" width="400"> This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_06.jpg" alt="eiffel_06.jpg" width="400"> This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_07.jpg" alt="eiffel_07.jpg" width="400"> This is 400 pixels wide, and on the left.
+<img src="../images/E/Eiffel_01.jpg" alt="eiffel_01.jpg" width="400"> This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_02.jpg" alt="eiffel_02.jpg" width="400"> This is 400 pixels wide, and on the left. (picture not saved: Eiffel 03.jpg) This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_04.jpg" alt="eiffel_04.jpg" width="400"> This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_05.jpg" alt="eiffel_05.jpg" width="400"> This is 400 pixels wide, and on the left. <img src="../images/E/Eiffel_06.jpg" alt="eiffel_06.jpg" width="400"> This is 400 pixels wide, and on the left. (picture not saved: Eiffel 07.jpg) This is 400 pixels wide, and on the left.
 
 Eiffel is a proposal for a post-<a href="../pages/Mendel.md">Mendel</a> <a href="../pages/RepRap.md">RepRap</a>, which will function as a 3D printer, and as a <a href="../pages/CNC_Router.md">CNC_Router</a>.
 

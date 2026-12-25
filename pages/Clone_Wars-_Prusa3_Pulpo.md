@@ -27,7 +27,7 @@ En la construcción se ha intentado ser fiel a la realidad, aunque no se puede t
 <li><strong>Nacimiento</strong>: 5/Noviembre/2012</li>
 </ul></td>
 <td><center>
-<p><img src="../images/T/Tron%26co.jpg" alt="Tron&amp;co.jpg" width="150"></p>
+<p><img src="../images/T/Tron&co.jpg" alt="Tron&amp;co.jpg" width="150"></p>
 </center></td>
 </tr>
 </tbody>
@@ -60,7 +60,7 @@ En la construcción se ha intentado ser fiel a la realidad, aunque no se puede t
 
 |  |
 |----|
-| <a href="../images/L/Logo_cc.png%E2%80%8E">Logo_cc.png‎</a> Este obra está bajo una licencia de [Creative Commons Reconocimiento 3.0 Unported](http://creativecommons.org/licenses/by/3.0/deed.es_ES). |
+| <a href="../images/L/Logo_cc.png">Logo_cc.png‎</a> Este obra está bajo una licencia de [Creative Commons Reconocimiento 3.0 Unported](http://creativecommons.org/licenses/by/3.0/deed.es_ES). |
 
 ## Créditos
 

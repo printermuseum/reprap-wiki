@@ -20,7 +20,7 @@ This page represents an example <a href="../categories/Development.md">developme
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">[Forum/Mailing List](http://forums.reprap.org/feed.php?31)
+(picture not saved: 20px-Exquisite-khelpcenter.png)[Forum/Mailing List](http://forums.reprap.org/feed.php?31)
 
 </h2>
 
@@ -34,9 +34,9 @@ This page represents an example <a href="../categories/Development.md">developme
 
 *Everything below this point is working notes.* Here is a **basic photo example**, which is **resized** to 400 pixels wide, and on the **left** hand side of the screen.
 
-<img src="../images/E/Example.jpg" alt="example.jpg" width="400"> This is 400 pixels wide, and on the left.
+(picture not saved: Example.jpg) This is 400 pixels wide, and on the left.
 
-**Here is the Mediawiki code to make that**: <img src="../images/E/Example.jpg" alt="example.jpg" width="400"> This is 400 pixels wide, and on the left.
+**Here is the Mediawiki code to make that**: (picture not saved: Example.jpg) This is 400 pixels wide, and on the left.
 
 Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text.
 
@@ -50,7 +50,7 @@ Text text text text <a href="../pages/Example.md">Example</a> text text text! I,
 
 ## Image Example
 
-<img src="../images/E/Example.jpg" alt="example.jpg" width="250"> This is a thumbnail
+(picture not saved: Example.jpg) This is a thumbnail
 
 ## Related Projects
 
@@ -64,19 +64,19 @@ Text text text text Example/SubAssembly and Related Example text text text text 
 
 # Downloads
 
-- <a href="../images/U/Uploaded_files_example.zip">uploaded_files_example.zip</a>
-- <a href="../images/E/Even_more_example_files.zip">even_more_example_files.zip</a>
-- <a href="../images/E/Example_part.stl">example_part.stl</a>
-- <a href="../images/O/Other_example_part.stl">other_example_part.stl</a>
+- uploaded_files_example.zip (file not saved)
+- even_more_example_files.zip (file not saved)
+- example_part.stl (file not saved)
+- other_example_part.stl (file not saved)
 
 # Photos and Drawings
 
 - <img src="../images/W/Wiki.png" alt="Wiki.png" width="240">
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> Captioned
+- (picture not saved: Example.jpg) Captioned
 - <img src="../images/W/Wiki.png" alt="Wiki.png" width="240">
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> <a href="Help:Contents/Links">Links</a> can be put in captions.
+- (picture not saved: Example.jpg) <a href="Help:Contents/Links">Links</a> can be put in captions.
 - <img src="../images/W/Wiki.png" alt="Wiki.png" width="240">
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> Full MediaWiki\
+- (picture not saved: Example.jpg) Full MediaWiki\
   <a href="../pages/Syntax.md">syntax</a> may now be used…
 
 # More Examples
@@ -86,7 +86,7 @@ Text text text text Example/SubAssembly and Related Example text text text text 
 
 # Huge Image
 
-<img src="../images/E/Example.jpg" alt="example.jpg" width="250"> Really big example images with lots of descriptive text are a fun part of documentation. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text.
+(picture not saved: Example.jpg) Really big example images with lots of descriptive text are a fun part of documentation. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text.
 
 ---
 

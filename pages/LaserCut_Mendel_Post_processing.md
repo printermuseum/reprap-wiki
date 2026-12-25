@@ -92,7 +92,7 @@ Here are some more pictures taken while processing this part:
 
 Processes: Routing, and Gluing/Clamping
 
-**LaserCut Pieces Used:** <img src="../images/X/X360Plate.JPG" alt="X360Plate.JPG" width="250"> pieces to process into the X 360 end Drive Plate.<img src="../images/X/X360Plate-Processed.jpg" alt="X360Plate-Processed.jpg" width="250"> Processed X 360 Plate. This Piece processes almost exactly like the 180 plate. It just uses different starting pieces. Rather than two bearing supports, this piece uses three bearing supports, which means you have more places to verify alignment between the reinforcing peice and the smaller bottom piece.
+**LaserCut Pieces Used:** <img src="../images/X/X360Plate.JPG" alt="X360Plate.JPG" width="250"> pieces to process into the X 360 end Drive Plate.(picture not saved: X360Plate-Processed.jpg) Processed X 360 Plate. This Piece processes almost exactly like the 180 plate. It just uses different starting pieces. Rather than two bearing supports, this piece uses three bearing supports, which means you have more places to verify alignment between the reinforcing peice and the smaller bottom piece.
 
 \
 Here are the pictures I took of this piece being processed.

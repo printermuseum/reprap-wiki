@@ -18,7 +18,7 @@ Rather than machining a <a href="../pages/Mendel.md">Mendel</a>, you may want to
 
 <a href="../images/M/Mendel_Drawings.zip">Mendel_Drawings.zip</a>
 
-All in a single PDF: <a href="../images/M/Mendel_Drawings_-_Single_PDF.pdf%E2%80%8E">Mendel_Drawings_-_Single_PDF.pdf‎</a>
+All in a single PDF: <a href="../images/M/Mendel_Drawings_-_Single_PDF.pdf">Mendel_Drawings_-_Single_PDF.pdf‎</a>
 
 Note: Mendel_Drawings.zip contains a number of pdfs. These pdfs are engineering drawings of mendel parts, drafted in auto cad.
 

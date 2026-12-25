@@ -8,7 +8,7 @@ Perhaps the simplest idea is to **not** weld them together at all, just to elect
 
 # Weld Your Own Thermocouple
 
-<img src="../images/W/WeldYourOwnThermocouple-thermocouple-weld.jpg" alt="WeldYourOwnThermocouple-thermocouple-weld.jpg" width="250">
+(picture not saved: WeldYourOwnThermocouple-thermocouple-weld.jpg)
 
 This idea is from Vik.
 

@@ -32,7 +32,7 @@ Overview
 
 ------------------------------------------------------------------------
 
-<img src="../images/F/File%3APursa_V_Cimple_Printer_5.jpeg" alt="File:Pursa V Cimple Printer 5.jpeg" width="600">
+(picture not saved: File:Pursa V Cimple Printer 5.jpeg)
 
 ------------------------------------------------------------------------
 

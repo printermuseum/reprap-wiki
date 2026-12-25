@@ -98,7 +98,7 @@ There is no kit. This machine was built using two Saws, Pillar drill, a Screw dr
 
 # Files and Parts
 
-<a href="../images/U/Uploaded_files_example.zip">uploaded_files_example.zip</a>
+uploaded_files_example.zip (file not saved)
 
 See <a href="../pages/Example.md">Example</a> for more wiki tools.
 

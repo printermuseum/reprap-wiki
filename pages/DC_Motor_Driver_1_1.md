@@ -107,7 +107,7 @@ These are the 100nF (0.1uF) ceramic capacitors. They all fit into the rectangula
 <img src="../images/D/DC_Motor_Driver_1_1-dsc04624.jpg" alt="DC_Motor_Driver_1_1-dsc04624.jpg" width="250"> **IC3**
 
 This is the L7805, a voltage regulator. It takes 12v and turns it into 5v. Bend the middle leg out a little bit, and line the flat side up with the flat line on the silkscreen. Push it in as far as you feel comfortable, and solder it into place.\
-<img src="../images/D/DC_Motor_Driver_1_1-dsc04625.jpg" alt="DC_Motor_Driver_1_1-dsc04625.jpg" width="250"> **LED1-LED5**
+(picture not saved: DC Motor Driver 1 1-dsc04625.jpg) **LED1-LED5**
 
 These are various indicator LEDs. There is a flat part on each LED. Line that up with the flat part on the silkscreen. Polarity is important here. Push it all the way in, and solder it into place.\
 <img src="../images/D/DC_Motor_Driver_1_1-dsc04626.jpg" alt="DC_Motor_Driver_1_1-dsc04626.jpg" width="250"> **Power Connector**

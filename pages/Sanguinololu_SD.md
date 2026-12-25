@@ -36,7 +36,7 @@ Mounting Location
 
 </h1>
 
-<a href="../images/S/Sanguinololu-SD-card-slot-mounting-location.png%E2%80%8E">Sanguinololu-SD-card-slot-mounting-location.png‎</a>\
+<a href="../images/S/Sanguinololu-SD-card-slot-mounting-location.png">Sanguinololu-SD-card-slot-mounting-location.png‎</a>\
 
 <h1>
 
@@ -69,7 +69,7 @@ Schematic
 
 </h1>
 
-<a href="../images/S/Sd-adapter.png%E2%80%8E">Sd-adapter.png‎</a>\
+<a href="../images/S/Sd-adapter.png">Sd-adapter.png‎</a>\
 
 <h1>
 

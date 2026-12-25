@@ -10,7 +10,7 @@ A RepRap has the potential to make metal parts or even its own circuit boards. T
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">[Forum/Mailing List](http://forums.reprap.org/feed.php?35,83032)
+(picture not saved: 20px-Exquisite-khelpcenter.png)[Forum/Mailing List](http://forums.reprap.org/feed.php?35,83032)
 
 </h2>
 

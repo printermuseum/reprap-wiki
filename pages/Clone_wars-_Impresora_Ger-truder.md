@@ -9,7 +9,7 @@
 <tr>
 <td><p>Ger-truder es la n-esima hija de Geek-X-truder, de la cual conserva el apellido. Es una impresora clasica pero moderna y totalmente clonewar como puede observarse por su peinado. Nace con la intencion de reproducirse y de servir de herramienta de fabricación de chasis para robots con el fin de entretener a su cuidador.</p></td>
 <td><center>
-<p><a href="../images/G/Ger-truder.jpg%E2%80%8E">Ger-truder.jpg‎</a></p>
+<p><a href="../images/G/Ger-truder.jpg">Ger-truder.jpg‎</a></p>
 </center></td>
 </tr>
 </tbody>

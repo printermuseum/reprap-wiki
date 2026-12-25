@@ -5,11 +5,11 @@
 # Photos and Drawings Gallery
 
 - <img src="../images/W/Wiki.png" alt="Wiki.png" width="240">
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> Captioned
+- (picture not saved: Example.jpg) Captioned
 - <img src="../images/W/Wiki.png" alt="Wiki.png" width="240">
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> <a href="Help:Contents/Links">Links</a> can be put in captions.
+- (picture not saved: Example.jpg) <a href="Help:Contents/Links">Links</a> can be put in captions.
 - <img src="../images/W/Wiki.png" alt="Wiki.png" width="240">
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> Full MediaWiki\
+- (picture not saved: Example.jpg) Full MediaWiki\
   <a href="../pages/Syntax.md">syntax</a> may now be used…
 
 ---

@@ -54,7 +54,7 @@ you can download the package list here or you can refer to the there [store](htt
 
 # Building Instruction
 
-<a href="../images/D/Delta_Rostock_mini_G2%26_G2s_building_instruction%283%29.pdf">Delta Rostock mini G2&amp; G2s building instruction(3).pdf</a>
+<a href="../images/D/Delta_Rostock_mini_G2&_G2s_building_instruction%283%29.pdf">Delta Rostock mini G2&amp; G2s building instruction(3).pdf</a>
 
 You can also read it [here](http://www.geeetech.com/wiki/index.php/Geeetech_G2_%26_G2s_pro_Building_instruction) in the geeetech wiki.
 

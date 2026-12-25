@@ -8,7 +8,7 @@
   - Open source code : <https://osf.io/b9h7y/>
   - Models : <https://osf.io/utp6g/>
 
-<a href="../images/3/360siranee.jpg_%E2%80%8E">360siranee.jpg ‎</a>
+<a href="../images/3/360siranee.jpg_.jpg">360siranee.jpg ‎</a>
 
 ## Abstract
 

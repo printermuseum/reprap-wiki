@@ -68,7 +68,7 @@ La LabRap no requiere piezas impresas, excepto si se utiliza un extrusor directo
 |----|----|----|----|
 | Nombre | Cantidad | Descripción | Imagen |
 | LLave Allen larga Ø 2 mm | 1 | \- | <img src="../images/L/Llave_Allen_2mm.png" alt="Llave Allen 2mm.png" width="100"> |
-| LLave Allen larga Ø 2.5 mm | 1 | \- | <img src="../images/L/Llave_Allen_2%2C5mm.png" alt="Llave Allen 2,5mm.png" width="100"> |
+| LLave Allen larga Ø 2.5 mm | 1 | \- | <img src="../images/L/Llave_Allen_2,5mm.png" alt="Llave Allen 2,5mm.png" width="100"> |
 | Destornillador cerámico trimmer | 1 | Destornillador cerámico trimmer para el ajuste de la corriente de los drivers de los motores paso a paso bipolares Nema 17 y extrusor. | <img src="../images/D/Destornillador_trimmer.PNG" alt="Destornillador trimmer.PNG" width="100"> |
 | Aguja acupuntura 0.32 x 100mm | 2 | Necesaria para el mantenimiento del hotend, previene atascos del mismo. | <img src="../images/A/Aguja_acupuntura.png" alt="Aguja acupuntura.png" width="100"> |
 | Llave fija impresa 10 (M6) - 13 (M8) - 17 (M10) | 1 | LLave fija impresa para el montaje de tuercas M6, M8 y M10 (correspondencia con llaves 10, 13 y 17). | <img src="../images/L/Llave_fija_impresa.png" alt="Llave fija impresa.png" width="100"> |
@@ -86,7 +86,7 @@ La LabRap no requiere piezas impresas, excepto si se utiliza un extrusor directo
 | [Placa RAMPS 1.4](http://reprap.org/wiki/RAMPS_1.4/es) | 1 | \- | \- | <img src="../images/R/RAMPS1-3_fin.JPG" alt="RAMPS1-3_fin.JPG" width="100"> |
 | [Controladores motores paso a paso (Pololu).](http://reprap.org/wiki/Pololu_stepper_driver_board) | 4 | \- | \- | <img src="../images/0/0J4575.1200.jpg" alt="0J4575.1200.jpg" width="100"> |
 | [Final de carrera(EndStop)](http://reprap.org/wiki/Mechanical_Endstop) | 3 | \- | \- | <img src="../images/E/EndStopMecanico.jpeg" alt="EndStopMecanico.jpeg" width="100"> |
-| Cable USB tipo B de 1.8 metros | 1 | \- | \- | <img src="../images/C/Cable_USB_tipo_B_1%2C8_metros.png" alt="Cable_USB_tipo_B_1,8_metros.png" width="100"> |
+| Cable USB tipo B de 1.8 metros | 1 | \- | \- | <img src="../images/C/Cable_USB_tipo_B_1,8_metros.png" alt="Cable_USB_tipo_B_1,8_metros.png" width="100"> |
 | Cable motor Nema 17 | 4 | \- | \- | <img src="../images/C/Cable_motor_Nema_17.png" alt="Cable_motor_Nema_17.png" width="100"> |
 | Cable final de carrera 40 cm | 2 | \- | \- | <img src="../images/C/Cable_para_final_de_carrera.png" alt="Cable_para_final_de_carrera.png" width="100"> |
 | Cable final de carrera 85 cm | 1 | \- | \- | <img src="../images/C/Cable_para_final_de_carrera.png" alt="Cable_para_final_de_carrera.png" width="100"> |
@@ -139,7 +139,7 @@ El modelo LabRap esta diseñado para el uso de un extrusor bowden MK8 y un [hote
 
 <img src="../images/M/MK8_V6_Bowden.JPG" alt="MK8_V6_Bowden.JPG" width="200"> <img src="../images/E/E3d_v6_hotend_versions.png" alt="E3d_v6_hotend_versions.png" width="200">
 
-Cambien es posible utilizar un extrusor MK8 directo con el adaptador correspondiente [Descargar adaptador](http://www.thingiverse.com/thing:835475) <a href="../images/M/Mk8_Extruder_mount_for_Prusa_i3_Rework.zip_Mirror">Mk8_Extruder_mount_for_Prusa_i3_Rework.zip Mirror</a>
+Cambien es posible utilizar un extrusor MK8 directo con el adaptador correspondiente [Descargar adaptador](http://www.thingiverse.com/thing:835475) Mk8_Extruder_mount_for_Prusa_i3_Rework.zip Mirror (file not saved)
 
 <img src="../images/M/MK8_extruder.jpg" alt="MK8_extruder.jpg" width="200"> <img src="../images/A/Adaptador_MK8.JPG" alt="Adaptador_MK8.JPG" width="200"> <img src="../images/A/Adaptador_MK8_2.JPG" alt="Adaptador MK8 2.JPG" width="200"> <img src="../images/A/Adaptador_MK8_3.JPG" alt="Adaptador_MK8_3.JPG" width="200">
 

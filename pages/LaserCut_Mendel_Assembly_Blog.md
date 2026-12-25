@@ -304,7 +304,7 @@ Photos by stevew may-13-10
 
 Package Arrived
 
-<a href="../images/T/TZone_LCut_DSCN3972.JPG%E2%80%8E">TZone_LCut_DSCN3972.JPG‎</a>
+<a href="../images/T/TZone_LCut_DSCN3972.JPG">TZone_LCut_DSCN3972.JPG‎</a>
 
 Opened box
 
@@ -316,11 +316,11 @@ McMaster Carr belt in pulley
 
 \[Needs info\] carriage parts and geared extruder parts
 
-<a href="../images/T/TZone_LCut_DSCN3976.JPG%E2%80%8E">TZone_LCut_DSCN3976.JPG‎</a>
+<a href="../images/T/TZone_LCut_DSCN3976.JPG">TZone_LCut_DSCN3976.JPG‎</a>
 
 Bed springs
 
-<a href="../images/T/TZone_LCut_DSCN3979.JPG%E2%80%8E">TZone_LCut_DSCN3979.JPG‎</a>
+<a href="../images/T/TZone_LCut_DSCN3979.JPG">TZone_LCut_DSCN3979.JPG‎</a>
 
 Y Axis Bearing 360 and Y Axis Bearing 180 \[Need assembly info, please. The Post Processing pictures help.\]
 
@@ -342,15 +342,15 @@ X Axis Carriage
 
 Z Axis Leadscrew Base
 
-<a href="../images/T/TZone_LCut_DSCN3998.JPG%E2%80%8E">TZone_LCut_DSCN3998.JPG‎</a>
+<a href="../images/T/TZone_LCut_DSCN3998.JPG">TZone_LCut_DSCN3998.JPG‎</a>
 
 parts laid out.
 
-<a href="../images/T/TZone_LCut_DSCN3999.JPG%E2%80%8E">TZone_LCut_DSCN3999.JPG‎</a>
+<a href="../images/T/TZone_LCut_DSCN3999.JPG">TZone_LCut_DSCN3999.JPG‎</a>
 
 frame assembled +/- 0.5 mm, nuts tight.
 
-1600 x 1200 <a href="../images/T/TZone_LCut_DSCN4029.JPG%E2%80%8E">TZone_LCut_DSCN4029.JPG‎</a> <a href="../images/T/TZone_LCut_DSCN4029big.JPG">TZone_LCut_DSCN4029big.JPG</a>
+1600 x 1200 <a href="../images/T/TZone_LCut_DSCN4029.JPG">TZone_LCut_DSCN4029.JPG‎</a> <a href="../images/T/TZone_LCut_DSCN4029big.JPG">TZone_LCut_DSCN4029big.JPG</a>
 
 I'm impressed with the accuracy of these parts, compared to hand made. I stripped parts from two partial wooden Mendels to assemble this much. With everything adjusted and tightened, a single threaded rod I could still be removed to add a missed nut. On my (oak) RepStrap attempts this would have meant partial disassembly of the entire frame, because of my inaccurate drilling caused everything to bind.
 

@@ -175,7 +175,7 @@ A long time ago, Extruder Controller board was more of a servo controller for th
 
 <img src="../images/M/Mtg_tt_Tad595.jpg" alt="mtg_tt_Tad595.jpg" width="100"> AD595
 
-\- File download link: <a href="../images/M/Mtg_tt_Tad595_211.zip%E2%80%8E">Mtg_tt_Tad595_211.zip‎</a>
+\- File download link: <a href="../images/M/Mtg_tt_Tad595_211.zip">Mtg_tt_Tad595_211.zip‎</a>
 
 \- General device description: Based on Thermocouple Sensor 2.1 (from svn). It uses ad595 ic which translates the output of a thermocouple wire into linear voltage (10mV/C), voltage which is then sent to one analogue pin on extruder controller to be read and translated into temperature. The board has an alarm circuit and an rc filter. It can be used as the primary temperature sensor (for extruder) while the thermistor output on EC22 (pin3) can be used for heated bed reading. The advantage of this thermocouple ic is that it uses only 1 analog input of the mcu. A disadvantage is that its seems pretty sensitive to noise. Maybe a current mode transmission could solve this (AN369). In dual sensor configuration the EC22 mcu seems to increase the instability (presumably by internal noise) and a "so-so" workaround is to use in firmware 3 fake analogRead() of the pin, before the actual read that will be converted. Bottom line (for me at least), dual temp with thermistors seems to be more stable and robust than with ad595 - sadly.
 
@@ -185,7 +185,7 @@ A long time ago, Extruder Controller board was more of a servo controller for th
 
 ## Thermistor board
 
-<a href="../images/M/Mtg_tt_Ttherm_20.png%E2%80%8E">Thermistor board</a> - File download link: <a href="../images/M/Mtg_tt_Ttherm_20.zip">mtg_tt_Ttherm_20.zip</a>
+<a href="../images/M/Mtg_tt_Ttherm_20.png">Thermistor board</a> - File download link: <a href="../images/M/Mtg_tt_Ttherm_20.zip">mtg_tt_Ttherm_20.zip</a>
 
 \- General device description: Its the <a href="../pages/Temperature_Sensor_2_0.md">Temperature_Sensor_2_0</a>. This incorporates the required components to add a second thermistor to EC 2.2. So the heated bed can be measured with one thermistor and the extruder with the other.
 

@@ -42,7 +42,7 @@ There are three versions of the reprap Wilson design, the newer <a href="../page
 <li>As a result of all of the above changes, the rod-to-rod spacing is not identical to the Prusa i3.</li>
 <li>Most of the plastic parts have been redesigned for both style and functional improvements, and there are some new accessories that can be printed including power supply mounting brackets for the frame, an AC power switch mount, and slide-on brackets for SMART LCD and filament mounts.</li>
 </ol></td>
-<td><p>|<img src="../images/W/Wilson2-sketch.png" alt="Wilson2-sketch.png" width="180"></p></td>
+<td><p>|(picture not saved: Wilson2-sketch.png)</p></td>
 </tr>
 </tbody>
 </table>
@@ -63,7 +63,7 @@ Advantages of the RS:
 </ul>
 </dd>
 </dl></td>
-<td><p>| <img src="../images/W/Wilson-rs.png" alt="wilson-rs.png" width="180"></p></td>
+<td><p>| (picture not saved: Wilson-rs.png)</p></td>
 </tr>
 </tbody>
 </table>
@@ -85,7 +85,7 @@ Advantages of the TS:
 </ul>
 </dd>
 </dl></td>
-<td><p>| <img src="../images/W/Wilson-ts-photo.jpg" alt="wilson-ts-photo.jpg" width="180"></p></td>
+<td><p>| (picture not saved: Wilson-ts-photo.jpg)</p></td>
 </tr>
 </tbody>
 </table>

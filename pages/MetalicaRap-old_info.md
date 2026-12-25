@@ -28,9 +28,9 @@ Vacuum Tube(Valve) bias: This is a complex system that was developed by Leybold 
 
 please add your additional calculations for the above spread sheet by uploading either of the following two files with your fresh calculations in, we will then check and make the addition to the master spreadsheet. (please add to them when they are in the red font state only, to upload select upload from left hand menu, you know you have succeeded when one of the below goes blue)
 
-<a href="../images/M/MetalicaRap_contributor_additions_to_calculator_spread_sheet_Rapatan_checks_adds002.ods">MetalicaRap contributor additions to calculator spread sheet Rapatan checks adds002.ods</a>
+MetalicaRap contributor additions to calculator spread sheet Rapatan checks adds002.ods (file not saved)
 
-<a href="../images/M/MetalicaRap_contributor_additions_to_calculator_spread_sheet_Rapatan_checks_adds003.ods">MetalicaRap contributor additions to calculator spread sheet Rapatan checks adds003.ods</a>
+MetalicaRap contributor additions to calculator spread sheet Rapatan checks adds003.ods (file not saved)
 
 Remember: What is contributed is more important than the expertise or qualifications of the contributor.
 
@@ -353,9 +353,9 @@ thickness needed TBA next steps - Material prices ?? - using next larger standar
 
 by uploading either of the following two files with your fresh calculations in, we will then check and make the addition to the master spreadsheet. (please add to them when they are in the red font state only, to upload select upload from left hand menu, you know you have succeeded when one of the below goes blue)
 
-<a href="../images/M/MetalicaRap_contributor_additions_to_calculator_spread_sheet_Rapatan_checks_adds002.ods">MetalicaRap contributor additions to calculator spread sheet Rapatan checks adds002.ods</a>
+MetalicaRap contributor additions to calculator spread sheet Rapatan checks adds002.ods (file not saved)
 
-<a href="../images/M/MetalicaRap_contributor_additions_to_calculator_spread_sheet_Rapatan_checks_adds003.ods">MetalicaRap contributor additions to calculator spread sheet Rapatan checks adds003.ods</a>
+MetalicaRap contributor additions to calculator spread sheet Rapatan checks adds003.ods (file not saved)
 
 ## Completed designs/research tasks
 

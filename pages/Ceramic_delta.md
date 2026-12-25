@@ -12,7 +12,7 @@
 | author | JKeep |
 | reprap | Rostock |
 | categories | <a href="../categories/Delta.md">Delta</a> <a href="../categories/Extruders.md">Clay</a> <a href="../categories/Extruders.md">Extruders</a> <a href="../categories/Extruders.md">Paste Extruders</a> |
-| cadModel | <a href="../images/D/Delta_All.pdf%E2%80%8E">Delta_All.pdf‎</a> |
+| cadModel | <a href="../images/D/Delta_All.pdf">Delta_All.pdf‎</a> |
 | url | <http://www.keep-art.co.uk> |
 
 Ceramic delta is a 3D printer built in 2013 by <a href="User:JKeep">JKeep</a> in Suffolk, UK.

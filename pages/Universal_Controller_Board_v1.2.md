@@ -310,7 +310,7 @@ Here's what the PCB will look like when you start. The side the components go on
 
 <center>
 
-`   <img src="../images/B/BuildingTheCommonElectronicsForAllTheControlBoards-raw-pcb-small.jpg" alt="BuildingTheCommonElectronicsForAllTheControlBoards-raw-pcb-small.jpg" width="250">`
+`   (picture not saved: BuildingTheCommonElectronicsForAllTheControlBoards-raw-pcb-small.jpg)`
 
 </center>
 
@@ -418,7 +418,7 @@ The connectors CONN_n are 2.54 mm pitch PCB transition connector pins like A her
 
 <center>
 
-<img src="../images/B/BuildingTheCommonElectronicsForAllTheControlBoards-conns-small.jpg" alt="BuildingTheCommonElectronicsForAllTheControlBoards-conns-small.jpg" width="250">
+(picture not saved: BuildingTheCommonElectronicsForAllTheControlBoards-conns-small.jpg)
 
 </center>
 
@@ -456,7 +456,7 @@ Here's what the board will look like when you've finished.
 
 <center>
 
-`   <img src="../images/B/BuildingTheCommonElectronicsForAllTheControlBoards-first-stage-small.jpg" alt="BuildingTheCommonElectronicsForAllTheControlBoards-first-stage-small.jpg" width="250">`
+`   (picture not saved: BuildingTheCommonElectronicsForAllTheControlBoards-first-stage-small.jpg)`
 
 </center>
 
@@ -472,7 +472,7 @@ Take **Great Care** to get the polarity of the power leads (red and black on the
 
 <center>
 
-`   <img src="../images/B/BuildingTheCommonElectronicsForAllTheControlBoards-first-pcb-test-small.jpg" alt="BuildingTheCommonElectronicsForAllTheControlBoards-first-pcb-test-small.jpg" width="250">`
+`   (picture not saved: BuildingTheCommonElectronicsForAllTheControlBoards-first-pcb-test-small.jpg)`
 
 </center>
 
@@ -508,7 +508,7 @@ Now, from the `Tools` menu select `Stepper exerciser`. This should open a window
 
 <center>
 
-`   <img src="../images/B/BuildingTheCommonElectronicsForAllTheControlBoards-stepper-exerciser.jpg" alt="BuildingTheCommonElectronicsForAllTheControlBoards-stepper-exerciser.jpg" width="250">`
+`   (picture not saved: BuildingTheCommonElectronicsForAllTheControlBoards-stepper-exerciser.jpg)`
 
 </center>
 
@@ -522,7 +522,7 @@ Remove the PIC and place it in its anti-static package.
 
 <center>
 
-`   <img src="../images/B/BuildingTheCommonElectronicsForAllTheControlBoards-universal-common-finished-small.jpg" alt="BuildingTheCommonElectronicsForAllTheControlBoards-universal-common-finished-small.jpg" width="250">`
+`   (picture not saved: BuildingTheCommonElectronicsForAllTheControlBoards-universal-common-finished-small.jpg)`
 
 </center>
 

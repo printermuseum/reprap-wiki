@@ -14,7 +14,7 @@ Consequently I decided to revisit an idea of <a href="../pages/VikOlliver.md">Vi
 
 <center>
 
-<img src="../images/T/ThermoplastExtruder-vik-idea.png" alt="ThermoplastExtruder-vik-idea.png" width="250">
+(picture not saved: ThermoplastExtruder-vik-idea.png)
 
 </center>
 
@@ -255,7 +255,7 @@ There are two parts to this:
 
 <center>
 
-<img src="../images/T/ThermoplastExtruder-poly-holder-aoi-small.jpg_%25ATTACHURL%25/clamp-aoi-small.jpg" alt="ThermoplastExtruder-poly-holder-aoi-small.jpg %ATTACHURL%/clamp-aoi-small.jpg" width="250">
+(picture not saved: clamp-aoi-small.jpg)
 
 </center>
 
@@ -333,7 +333,7 @@ The voltage at the top of R3 changes non-linearly with temperature, so I have wr
 
 <center>
 
-<img src="../images/T/ThermoplastExtruder-therm-ss.jpg" alt="ThermoplastExtruder-therm-ss.jpg" width="250">
+(picture not saved: ThermoplastExtruder-therm-ss.jpg)
 
 </center>
 

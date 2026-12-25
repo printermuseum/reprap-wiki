@@ -105,7 +105,7 @@ Text to display</p></td>
 <p><em>Redirects must be placed at the start of the first line.</em></p>
 </div></td>
 <td><p><code>#REDIRECT [[Target page]]</code></p></td>
-<td><p><img src="../images/R/Redirect_arrow_without_text.svg" alt="Redirect arrow without text.svg" width="30"> Target page</p></td>
+<td><p>(picture not saved: Redirect arrow without text.svg) Target page</p></td>
 </tr>
 <tr>
 <td colspan="3"></td>
@@ -116,7 +116,7 @@ Text to display</p></td>
 <p><em>Redirects must be placed at the start of the first line.</em></p>
 </div></td>
 <td><p><code>#REDIRECT [[Target page#anchorName]]</code></p></td>
-<td><p><img src="../images/R/Redirect_arrow_without_text.svg" alt="Redirect arrow without text.svg" width="30"> Target page#anchorName</p></td>
+<td><p>(picture not saved: Redirect arrow without text.svg) Target page#anchorName</p></td>
 </tr>
 <tr>
 <td colspan="3"></td>

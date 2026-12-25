@@ -76,7 +76,7 @@ Click on the pictures to view them bigger.
 
 Now we're done, these pictures show the work of <a href="User:StevBrennan"> StevBrennan</a>:
 
-<img src="../images/G/Gen7_Endstop_1.2_Front.jpeg" alt="Gen7_Endstop_1.2_Front.jpeg" width="200"> <a href="../images/G/Gen7_Endstop_1.2_Back.JPG%E2%80%8E">Gen7_Endstop_1.2_Back.JPG‎</a>
+<img src="../images/G/Gen7_Endstop_1.2_Front.jpeg" alt="Gen7_Endstop_1.2_Front.jpeg" width="200"> <a href="../images/G/Gen7_Endstop_1.2_Back.JPG">Gen7_Endstop_1.2_Back.JPG‎</a>
 
 ## Assembly on Veroboard in Pictures
 

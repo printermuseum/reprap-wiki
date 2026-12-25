@@ -16,7 +16,7 @@
 # X Opto End Stop
 
 <img src="../images/M/MondoXOptoEndStopParts.jpg" alt="MondoXOptoEndStopParts.jpg" width="250"> Photo of the parts used in the motor side unit<img src="../images/M/MondoXOptoEndStopAttached.jpg" alt="MondoXOptoEndStopAttached.jpg" width="250"> Photo of an assembled motor side unit\
-=Y Opto End Stop= <img src="../images/M/MondoYOptoEndStopParts.jpg" alt="MondoYOptoEndStopParts.jpg" width="250"> Photo of the parts used in the motor side unit<img src="../images/M/MondoYOptoEndStopAttached.jpg" alt="MondoYOptoEndStopAttached.jpg" width="250"> Photo of an assembled motor side unit\
+=Y Opto End Stop= (picture not saved: MondoYOptoEndStopParts.jpg) Photo of the parts used in the motor side unit(picture not saved: MondoYOptoEndStopAttached.jpg) Photo of an assembled motor side unit\
 =Z Opto End Stop= <img src="../images/M/MondoZOptoEndStopParts.jpg" alt="MondoZOptoEndStopParts.jpg" width="250"> Photo of the parts used in the motor side unit<img src="../images/M/MondoZOptoEndStopAttached.jpg" alt="MondoZOptoEndStopAttached.jpg" width="250"> Photo of an assembled motor side unit\
 
 ---

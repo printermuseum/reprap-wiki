@@ -30,8 +30,8 @@ Prusa Mendel shrink and enhancement
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
 | Your-File-Name | SOLID MODEL ASSEMBLY | Still very early in development. | <a href="../images/B/Brutis_.heeks.zip">.heeks.zip</a> | <a href="User:Example_User">--Example User</a> Aug.14-2010 |
-| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | <a href="../images/B/Brutis_many_parts.zip">.xml.zip</a>, <a href="../images/B/Brutis_many_parts.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
-| Your-File-Name | EVEN MORE FILES | These are are even more files. | <a href="../images/B/Brutis_even_more_files.zip">.xml.zip</a>, <a href="../images/B/Brutis_even_more_files.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
+| Your-File-Name | CAD FILES FOR PARTS | These are CAD files for each part. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | EVEN MORE FILES | These are are even more files. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
 |  |  |  |  |  |
 | Your-File-Name | SOLID MODEL ASSEMBLY | This is the final finished machine | N/A | <a href="User:Example_User">--Example User</a> 12:00, Tomorrow's Date, 20xx (UTC) |
 
@@ -43,7 +43,7 @@ Prusa Mendel shrink and enhancement
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">[Forum/Mailing List](http://forums.reprap.org/feed.php?152,52823)
+(picture not saved: 20px-Exquisite-khelpcenter.png)[Forum/Mailing List](http://forums.reprap.org/feed.php?152,52823)
 
 </h2>
 

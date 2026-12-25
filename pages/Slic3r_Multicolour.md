@@ -22,7 +22,7 @@ First select the printer profile from the right hand side of the window. For a T
 
 This will then produce more drop down boxes for the filament settings, one corresponding to each extruder. Again choose the "M-PLA-05-03-1mc" filament setting for each extruder. Finally choose "Mendel PLA 05 nozzle - mc" from the print settings drop down menu.
 
-<img src="../images/S/Slic3r.png" alt="Slic3r.png">
+(picture not saved: Slic3r.png)
 
 ## Creating an AMF File
 
@@ -30,7 +30,7 @@ Where as single material prints require STL files for printing, multimaterial fi
 
 To create an AMF select the "Combine multi-material STL files" from the file menu:
 
-<img src="../images/S/Slic3rAMFMenu.png" alt="Slic3rAMFMenu.png">
+(picture not saved: Slic3rAMFMenu.png)
 
 You will be presented with a file window to choose an individual STL. You need to navigate to your STLs in the order the corresponds to their extruder number. Select your first STL, then click 'Open'. The file window will open again; select your second STL, then click 'Open'. The file window will open again; select your third STL, then click 'Open'. The file window will open again; once you have selected all the STLs you require, hit the cancel button. A new window will open allowing you to save your AMF file; give it a sensible name, as it usually gives it the name of the first STL you chose. Then click 'Save'.
 
@@ -40,7 +40,7 @@ The order you choose the STLs relates to the extruder each part will print from;
 
 You may now add your print to the build area. Choose 'Add' from the build area, or from the main window, and navigate to your AMF file if your are producing a multicolour print, or your STL files for a single colour print. If you have multiple files, you can keep adding AMFs/STLs to the tray and position them using the window to the left.
 
-<img src="../images/S/Slic3r_file_loaded.png" alt="Slic3r file loaded.png">
+(picture not saved: Slic3r file loaded.png)
 
 ## Slicing
 

@@ -8,7 +8,7 @@ Do you want to help us improve our software? Excellent, you're in the right plac
 
 # Development Snapshot
 
-In case you're just looking for a more recent version of the host software, try the development snapshot <a href="../images/R/Reprap-mendel-current.zip%E2%80%8E">Reprap-mendel-current.zip‎</a>. It'll be updated from time to time.
+In case you're just looking for a more recent version of the host software, try the development snapshot <a href="../images/R/Reprap-mendel-current.zip">Reprap-mendel-current.zip‎</a>. It'll be updated from time to time.
 
 Even better, jmarsden has started doing [automatic nightly builds](http://jonathan.reprap.org/nightly-builds/).
 

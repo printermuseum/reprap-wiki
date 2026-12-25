@@ -18,7 +18,7 @@ This will be an instruction set for manually bit-banging the bootloader onto a b
 6.  Solder and Soldering Iron
 7.  Completed Arduino, Sanguinololu, Gen6, Gen7, whatever, Board
 
-**Parallel Adapter** First assemble the parallel port adapter: <img src="../images/D/DAPApins.bmp" alt="DAPApins.bmp">
+**Parallel Adapter** First assemble the parallel port adapter: <img src="../images/D/DAPApins.bmp.png" alt="DAPApins.bmp">
 
 1.  Clip the leads of the resistors to ~ 1 inch
 2.  Solder the 220 Ohm resistor to pin 11 of the adapter

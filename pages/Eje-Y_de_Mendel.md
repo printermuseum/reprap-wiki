@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/Eje-Y_de_Mendel>, revision 46460 of 2011-11-25. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-Durante esta fase puede resultarte útil las <a href="../images/M/Mendel-m4-assembly-data-sheet.ods%E2%80%8E">especificaciones de montaje de Mendel</a>.
+Durante esta fase puede resultarte útil las <a href="../images/M/Mendel-m4-assembly-data-sheet.ods">especificaciones de montaje de Mendel</a>.
 
 ## Soporte del motor
 

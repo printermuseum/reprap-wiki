@@ -92,7 +92,7 @@ The smaller is a 4 mm tube with an M4 thread cut on one end. You will need two o
 
 <center>
 
-<img src="../images/S/SupportExtruder_1_0-nozzle-union.png" alt="SupportExtruder_1_0-nozzle-union.png" width="250"> <img src="../images/S/SupportExtruder_1_0-tube-holder.png" alt="SupportExtruder_1_0-tube-holder.png" width="250">
+<img src="../images/S/SupportExtruder_1_0-nozzle-union.png" alt="SupportExtruder_1_0-nozzle-union.png" width="250"> (picture not saved: SupportExtruder 1 0-tube-holder.png)
 
 </center>
 

@@ -6,7 +6,7 @@
 
 For detailed building instruction, please visit [here](http://www.geeetech.com/wiki/index.php/Delta_Rostock_mini_G2_Building_Instruction).
 
-You can also download the PDF version here <a href="../images/D/Delta_Rostock_mini_G2%26_G2s_building_instruction.pdf">Delta Rostock mini G2&amp; G2s building instruction.pdf</a>
+You can also download the PDF version here <a href="../images/D/Delta_Rostock_mini_G2&_G2s_building_instruction.pdf">Delta Rostock mini G2&amp; G2s building instruction.pdf</a>
 
 ### Check Your Kit
 

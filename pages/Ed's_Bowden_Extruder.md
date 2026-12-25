@@ -5,7 +5,7 @@
 |  |  |
 |----|----|
 | description | A detached motor extruder design making the extruder lighter and easier to move. |
-| image | <img src="../images/E/Ed%27s_bwoden_extruder_-_housings.JPG" alt="Ed&#x27;s bwoden extruder - housings.JPG" width="260"> |
+| image | <img src="../images/E/Ed's_bwoden_extruder_-_housings.JPG" alt="Ed&#x27;s bwoden extruder - housings.JPG" width="260"> |
 | author | Ed |
 | reprap | Darwin |
 | categories |  |

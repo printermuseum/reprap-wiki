@@ -73,7 +73,7 @@ This design may be replaced with a homemade hydraulic bottle jack/table combinat
 
 # Files and Parts
 
-Generic/Daughter_part and CarrotStraightener. (I use a Student Edition of Solidworks for my Solid-Modeling and I'm uncomfortable with publishing the files. I will recreate them from blueprints in open source software once I have a working prototype.) <a href="../images/U/Uploaded_files_example.zip">uploaded_files_example.zip</a>
+Generic/Daughter_part and CarrotStraightener. (I use a Student Edition of Solidworks for my Solid-Modeling and I'm uncomfortable with publishing the files. I will recreate them from blueprints in open source software once I have a working prototype.) uploaded_files_example.zip (file not saved)
 
 # Photos and Drawings
 

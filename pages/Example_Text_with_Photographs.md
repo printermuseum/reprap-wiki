@@ -4,7 +4,7 @@
 
 # Example Text (Motivation)
 
-This is a generic <a href="../pages/Example.md">Example</a> project! I, (<a href="User:Example_User">Example_User</a>) made it because it's cool and Interesting, because I made it with a <a href="../pages/RepRap.md">RepRap</a>, because it is an innovative new RepRap, or because it is elegant or effective. Share and Enjoy! (This page was made using the wiki page <a href="../pages/Example.md">Example</a> as a model.) <img src="../images/E/Example.jpg" alt="example.jpg" width="400"> Really big example images with lots of descriptive text are a fun part of documentation.
+This is a generic <a href="../pages/Example.md">Example</a> project! I, (<a href="User:Example_User">Example_User</a>) made it because it's cool and Interesting, because I made it with a <a href="../pages/RepRap.md">RepRap</a>, because it is an innovative new RepRap, or because it is elegant or effective. Share and Enjoy! (This page was made using the wiki page <a href="../pages/Example.md">Example</a> as a model.) (picture not saved: Example.jpg) Really big example images with lots of descriptive text are a fun part of documentation.
 
 ## More Descriptive Example Text
 

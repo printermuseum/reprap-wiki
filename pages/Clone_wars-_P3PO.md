@@ -20,7 +20,7 @@ Impresora 3D P3steel construida partiendo desde cero. Para su construcción se h
 
   <center>
 
-  <img src="../images/X/Xxx.jpeg" alt="xxx.jpeg" width="150">
+  (picture not saved: Xxx.jpeg)
 
   </center>
 

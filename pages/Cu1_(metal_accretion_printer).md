@@ -62,7 +62,7 @@ An FDM/FFF or SLA 3d printer (the Ender 3 or clone can be used to print the part
 
 **Then then these 2 screws** <img src="../images/S/Step_2_hotend_dissasembly.png" alt="Step 2 hotend dissasembly.png">
 
-**After step 2** <a href="../images/S/Step_2_after">Step 2 after</a>
+**After step 2** Step 2 after (file not saved)
 
 ## This is the end of the current page, last updated on 14,2,2024
 

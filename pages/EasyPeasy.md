@@ -5,7 +5,7 @@
 |             |                          |
 |-------------|--------------------------|
 | status      | Prototype                |
-| image       | <img src="../images/E/Easypeasy.jpg" alt="easypeasy.jpg" width="260">                  |
+| image       | (picture not saved: Easypeasy.jpg)                  |
 | description | Easy to build 3D printer |
 | author      | STLPRINTER               |
 

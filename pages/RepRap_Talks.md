@@ -4,7 +4,7 @@
 
 If you have given a talk on RepRap, please post the slides here to help others who may have to do the same.
 
-<a href="../images/B/Bowyer-20-mins.odp_20_minute_talk_by_Adrian_on_RepRap">bowyer-20-mins.odp 20 minute talk by Adrian on RepRap</a>.
+bowyer-20-mins.odp 20 minute talk by Adrian on RepRap (file not saved).
 
 ---
 

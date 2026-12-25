@@ -34,7 +34,7 @@ In addition to these source files, you may find the pinout maps (see section bel
 |----|----|----|----|----|
 | PDF files for PCB layout | MONOTRONICS BOARDS | This file contains a separate Pdf for each layer of the PCB file | <a href="../images/M/MonotronicsPCBLayers-pdf.zip">.zip</a> | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Feb 18, 2011 |
 | Original PCB Drawing | MONOTRONICS BOARDS | This file contains the drawing as it was created in PCB Artist (A free, but proprietary PCB drawing tool) | <a href="../images/M/MonotronicsPCB.zip">.zip</a> | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Feb 18, 2011 |
-| Original PCB Drawing | MONOTRONICS BOARDS | This file contains the schematic as an svg file. We started with the PCB file, not with the schematic (Yes, I know that is backwards) | <a href="../images/M/MonotronicsSCH.zip">.zip</a> | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Feb 18, 2011 |
+| Original PCB Drawing | MONOTRONICS BOARDS | This file contains the schematic as an svg file. We started with the PCB file, not with the schematic (Yes, I know that is backwards) | .zip (file not saved) | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Feb 18, 2011 |
 
 **Tip Manager and Bed Manager**
 
@@ -42,7 +42,7 @@ In addition to these source files, you may find the pinout maps (see section bel
 |----|----|----|----|----|
 | PDF files for PCB layout | MONOTRONICS AUXILIARY BOARDS | This file contains a separate Pdf for each layer of the PCB file | <a href="../images/M/MonotronicsAuxPCBLayers-pdf.zip">.zip</a> | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Feb 18, 2011 |
 | Original PCB Drawing | MONOTRONICS AUXILIARY BOARDS | This file contains the drawing as it was created in PCB Artist (A free, but proprietary PCB drawing tool) | <a href="../images/M/MonotronicsAuxPCB.zip">.zip</a> | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Feb 18, 2011 |
-| Original PCB Drawing | MONOTRONICS AUXILIARY BOARDS | This file contains the schematic as an svg file. We started with the PCB file, not with the schematic (Yes, I know that is backwards) | <a href="../images/M/MonotronicsAuxSCH.zip">.zip</a> | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Feb 18, 2011 |
+| Original PCB Drawing | MONOTRONICS AUXILIARY BOARDS | This file contains the schematic as an svg file. We started with the PCB file, not with the schematic (Yes, I know that is backwards) | .zip (file not saved) | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Feb 18, 2011 |
 
 ## Firmware
 

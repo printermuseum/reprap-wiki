@@ -49,7 +49,7 @@ In comparison with existing solution:
 | 2 | 9 | M3 screw | Length 5mm, thread M3 |
 | 2 | 10 | Silicone cable 20AWG | Length 200mm, 20AWG |
 | 2 | 11 | Silicone cable 25AWG | Length 200mm, 25AWG |
-| 1 | 12 | Loctite 620 Retainer | Temperature range: -55°C to +230°C, 4 drops, <a href="../images/L/Loctite_620.pdf%E2%80%8E">Loctite_620.pdf‎</a> |
+| 1 | 12 | Loctite 620 Retainer | Temperature range: -55°C to +230°C, 4 drops, <a href="../images/L/Loctite_620.pdf">Loctite_620.pdf‎</a> |
 | 1 | 13 | M3 grub screw | Length 3mm |
 
 ## Manual

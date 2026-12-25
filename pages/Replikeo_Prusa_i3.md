@@ -255,7 +255,7 @@
 </thead>
 <tbody>
 <tr>
-<td><p><img src="../images/I/Img.jpg" alt="img.jpg" width="250"></p></td>
+<td><p>(picture not saved: Img.jpg)</p></td>
 <td><ul>
 <li>Endstop Z Holder</li>
 <li>2x Coupling 5x5</li>
@@ -279,7 +279,7 @@
 </thead>
 <tbody>
 <tr>
-<td><p><img src="../images/E/Endstop_z_holder_0.jpg" alt="endstop_z_holder_0.jpg" width="250"></p></td>
+<td><p>(picture not saved: Endstop z holder 0.jpg)</p></td>
 <td><ul>
 <li>Endstop Z Holder</li>
 <li>1x Endstop</li>
@@ -289,11 +289,11 @@
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/E/Endstop_z_holder_1.jpg" alt="endstop_z_holder_1.jpg" width="250"></p></td>
+<td><p>(picture not saved: Endstop z holder 1.jpg)</p></td>
 <td></td>
 </tr>
 <tr>
-<td><p><img src="../images/E/Endstop_z_holder_2.jpg" alt="endstop_z_holder_2.jpg" width="250"></p></td>
+<td><p>(picture not saved: Endstop z holder 2.jpg)</p></td>
 <td></td>
 </tr>
 </tbody>
@@ -307,7 +307,7 @@
 </thead>
 <tbody>
 <tr>
-<td><p><img src="../images/I/Img.jpg" alt="img.jpg" width="250"></p></td>
+<td><p>(picture not saved: Img.jpg)</p></td>
 <td><ul>
 <li>1x NEMA 17 motor</li>
 <li>1x Endstop</li>
@@ -319,7 +319,7 @@
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/I/Img2.jpg" alt="img2.jpg" width="250"></p></td>
+<td><p>(picture not saved: Img2.jpg)</p></td>
 <td><ul>
 <li>b</li>
 </ul></td>
@@ -335,7 +335,7 @@
 </thead>
 <tbody>
 <tr>
-<td><p><img src="../images/I/Img.jpg" alt="img.jpg" width="250"></p></td>
+<td><p>(picture not saved: Img.jpg)</p></td>
 <td><ul>
 <li>1x NEMA 17 motor</li>
 <li>1x GT2 pulley</li>
@@ -345,7 +345,7 @@
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/I/Img2.jpg" alt="img2.jpg" width="250"></p></td>
+<td><p>(picture not saved: Img2.jpg)</p></td>
 <td><ul>
 <li>b</li>
 </ul></td>
@@ -361,14 +361,14 @@
 </thead>
 <tbody>
 <tr>
-<td><p><img src="../images/I/Img.jpg" alt="img.jpg" width="250"></p></td>
+<td><p>(picture not saved: Img.jpg)</p></td>
 <td><ul>
 <li>Y-axis assembly</li>
 <li>Single frame assembly</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/I/Img2.jpg" alt="img2.jpg" width="250"></p></td>
+<td><p>(picture not saved: Img2.jpg)</p></td>
 <td><ul>
 <li>b</li>
 </ul></td>
@@ -473,7 +473,7 @@
 <table>
 <tbody>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_3632.jpg" alt="replikeo_prusa_i3_dual_extruder_3632.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder 3632.jpg)</p></td>
 <td><ul>
 <li>623 bearing (10mm diameter)</li>
 <li>M3 washer</li>
@@ -481,26 +481,26 @@
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_3634.jpg" alt="replikeo_prusa_i3_dual_extruder_3634.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder 3634.jpg)</p></td>
 <td><ul>
 <li>3x M3x12mm countersunk socket screw</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_3636.jpg" alt="replikeo_prusa_i3_dual_extruder_3636.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder 3636.jpg)</p></td>
 <td><ul>
 <li>623 bearing (10mm diameter)</li>
 <li>M3 washer</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_3637.jpg" alt="replikeo_prusa_i3_dual_extruder_3637.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder 3637.jpg)</p></td>
 <td><ul>
 <li>Tighten</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_3643.jpg" alt="replikeo_prusa_i3_dual_extruder_3643.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder 3643.jpg)</p></td>
 <td><ul>
 <li>M3x25mm hex head screw</li>
 <li>2x M3 washer</li>
@@ -511,22 +511,22 @@
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_3647.jpg" alt="replikeo_prusa_i3_dual_extruder_3647.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder 3647.jpg)</p></td>
 <td></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_3648.jpg" alt="replikeo_prusa_i3_dual_extruder_3648.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder 3648.jpg)</p></td>
 <td></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_3650.jpg" alt="replikeo_prusa_i3_dual_extruder_3650.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder 3650.jpg)</p></td>
 <td><ul>
 <li>Small gear</li>
 <li>Large gear</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_3651.jpg" alt="replikeo_prusa_i3_dual_extruder_3651.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder 3651.jpg)</p></td>
 <td></td>
 </tr>
 </tbody>
@@ -794,7 +794,7 @@ Complementary documentation :\
 <td></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_bowden_leveling_3.jpg" alt="replikeo_prusa_i3_bowden_leveling_3.jpg" width="400"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 bowden leveling 3.jpg)</p></td>
 <td></td>
 </tr>
 <tr>
@@ -818,7 +818,7 @@ Complementary documentation :\
 </thead>
 <tbody>
 <tr>
-<td><p><img src="../images/I/Img.jpg" alt="img.jpg" width="250"></p></td>
+<td><p>(picture not saved: Img.jpg)</p></td>
 <td><ul>
 <li>RAMPS</li>
 <li>Arduino Mega 2650</li>
@@ -830,7 +830,7 @@ Complementary documentation :\
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/I/Img2.jpg" alt="img2.jpg" width="250"></p></td>
+<td><p>(picture not saved: Img2.jpg)</p></td>
 <td><ul>
 <li></li>
 </ul></td>
@@ -846,20 +846,20 @@ Complementary documentation :\
 </thead>
 <tbody>
 <tr>
-<td><p><img src="../images/R/Ramps_jumpers_marks.jpg" alt="ramps_jumpers_marks.jpg" width="250"></p></td>
+<td><p>(picture not saved: Ramps jumpers marks.jpg)</p></td>
 <td><ul>
 <li>Yellow : Jumpers</li>
 <li>Green : Proximity sensor</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Rampswire14.png" alt="rampswire14.png" width="250"></p></td>
+<td><p>(picture not saved: Rampswire14.png)</p></td>
 <td><ul>
 <li>RAMPS wiring</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/P/Power_supply_S-400-12.jpg" alt="power_supply_S-400-12.jpg" width="250"></p></td>
+<td><p>(picture not saved: Power supply S-400-12.jpg)</p></td>
 <td><ul>
 <li>1 [V+] : RAMPS [+] (red)</li>
 <li>2 [V+] : RAMPS [+] (red)</li>
@@ -880,7 +880,7 @@ Complementary documentation :\
 <table>
 <tbody>
 <tr>
-<td><p><img src="../images/C/Capture_d%E2%80%99%C3%A9cran_2015-07-08_%C3%A0_16.42.41.png" alt="Capture d’écran 2015-07-08 à 16.42.41.png" width="250"></p></td>
+<td><p>(picture not saved: Capture d’écran 2015-07-08 à 16.42.41.png)</p></td>
 <td><ul>
 <li>Download <a href="http://www.arduino.cc">Arduino IDE</a> (you may need to use a former version of the Arduino IDE if you have compilation errors with the last version of Marlin, i.e. 1.6.1)</li>
 <li>Download <a href="https://github.com/MarlinFirmware/Marlin">Marlin firmware</a></li>
@@ -888,92 +888,92 @@ Complementary documentation :\
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/C/Capture_d%E2%80%99%C3%A9cran_2015-07-08_%C3%A0_16.43.23.png" alt="Capture d’écran 2015-07-08 à 16.43.23.png" width="250"></p></td>
+<td><p>(picture not saved: Capture d’écran 2015-07-08 à 16.43.23.png)</p></td>
 <td><ul>
 <li>Open marlin</li>
 <li>Change file <em>Configuration.h</em> by Replikeo's Configuration.h file</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/C/Capture_d%E2%80%99%C3%A9cran_2015-07-08_%C3%A0_16.43.06.png" alt="Capture d’écran 2015-07-08 à 16.43.06.png" width="250"></p></td>
+<td><p>(picture not saved: Capture d’écran 2015-07-08 à 16.43.06.png)</p></td>
 <td><ul>
 <li>Select Arduino Mega 2560 in <em>Tools &gt; Board Type</em></li>
 <li>Connect to your Arduino through USB, select it in <em>Tools &gt; Serial Port</em></li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/C/Capture_d%E2%80%99%C3%A9cran_2015-07-08_%C3%A0_16.58.37.png" alt="Capture d’écran 2015-07-08 à 16.58.37.png" width="250"></p></td>
+<td><p>(picture not saved: Capture d’écran 2015-07-08 à 16.58.37.png)</p></td>
 <td><ul>
 <li>Compile Marlin</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/C/Capture_d%E2%80%99%C3%A9cran_2015-07-08_%C3%A0_16.58.59.png" alt="Capture d’écran 2015-07-08 à 16.58.59.png" width="250"></p></td>
+<td><p>(picture not saved: Capture d’écran 2015-07-08 à 16.58.59.png)</p></td>
 <td><ul>
 <li>Flash Marlin firmware on your Arduino</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/C/Capture_d%E2%80%99%C3%A9cran_2015-07-08_%C3%A0_17.08.53.png" alt="Capture d’écran 2015-07-08 à 17.08.53.png" width="250"></p></td>
+<td><p>(picture not saved: Capture d’écran 2015-07-08 à 17.08.53.png)</p></td>
 <td><ul>
 <li><a href="http://reprap.org/wiki/Printrun">Download Pronterface</a></li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/C/Capture_d%E2%80%99%C3%A9cran_2015-07-08_%C3%A0_17.09.26.png" alt="Capture d’écran 2015-07-08 à 17.09.26.png" width="250"></p></td>
+<td><p>(picture not saved: Capture d’écran 2015-07-08 à 17.09.26.png)</p></td>
 <td><ul>
 <li>Download <a href="http://slic3r.org/">Slic3r</a></li>
-<li>Download Slic3r configuration file <a href="../images/R/Replikeo_prusa_i3_dual_extruder_slic3r_configuration.zip">replikeo_dual_config.ini</a></li>
+<li>Download Slic3r configuration file replikeo_dual_config.ini (file not saved)</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/C/Capture_d%E2%80%99%C3%A9cran_2015-07-08_%C3%A0_17.24.09.png" alt="Capture d’écran 2015-07-08 à 17.24.09.png" width="250"></p></td>
+<td><p>(picture not saved: Capture d’écran 2015-07-08 à 17.24.09.png)</p></td>
 <td><ul>
 <li>Open Slic3r and and load replikeo_dual_config.ini : <em>File &gt; Load config</em></li>
 <li>Select the new configuration <em>Dual Prusa Ormerod</em> for the different categories within slic3r : <em>Print settings</em>, <em>Filament</em> and <em>Printer</em></li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_calibration_01.jpg" alt="replikeo_prusa_i3_dual_extruder_calibration_01.jpg" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder calibration 01.jpg)</p></td>
 <td><ul>
 <li>Download <a href="http://www.thingiverse.com/thing:482530/#files">calibration files</a> from thingiverse.com</li>
 <li>There is two <em>.stl</em> files that make up the object</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_software_conf_01.png" alt="replikeo_prusa_i3_dual_extruder_software_conf_01.png" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder software conf 01.png)</p></td>
 <td><ul>
 <li>Load a first <em>.stl</em> file into slic3r</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_software_conf_02.png" alt="replikeo_prusa_i3_dual_extruder_software_conf_02.png" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder software conf 02.png)</p></td>
 <td><ul>
 <li>Select your object in slic3r and click on <em>Settings</em></li>
 <li>Load the second part with <em>Load part</em></li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_software_conf_03.png" alt="replikeo_prusa_i3_dual_extruder_software_conf_03.png" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder software conf 03.png)</p></td>
 <td><ul>
 <li>For the first part, select extruder 1</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_software_conf_04.png" alt="replikeo_prusa_i3_dual_extruder_software_conf_04.png" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder software conf 04.png)</p></td>
 <td><ul>
 <li>For the second part, select extruder 2</li>
 <li>Export the <em>.gcode</em> file</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_software_conf_06.png" alt="replikeo_prusa_i3_dual_extruder_software_conf_06.png" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder software conf 06.png)</p></td>
 <td><ul>
 <li>Load the gcode file into slic3r, connect to your printer and start a first print.</li>
 </ul></td>
 </tr>
 <tr>
-<td><p><img src="../images/R/Replikeo_prusa_i3_dual_extruder_software_conf_05.png" alt="replikeo_prusa_i3_dual_extruder_software_conf_05.png" width="250"></p></td>
+<td><p>(picture not saved: Replikeo prusa i3 dual extruder software conf 05.png)</p></td>
 <td><ul>
 <li>According to your print, modify the relative position of the second extruder from the first extruder in <em>Printer Settings &gt; Extruder 2 &gt; Position</em></li>
 </ul></td>

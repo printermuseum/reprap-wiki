@@ -72,7 +72,7 @@ Before we can burn the Sanguino Bootloader we need to program to Arduino to act 
 
 <!-- -->
 
-- <a href="../images/F/Fig1.gif%E2%80%8E">Fig1.gif‎</a> Fig. 1
+- <a href="../images/F/Fig1.gif">Fig1.gif‎</a> Fig. 1
 - <img src="../images/F/Fig2.png" alt="Fig2.png" width="240"> Fig. 2
 - <img src="../images/F/Fig3.png" alt="Fig3.png" width="240"> Fig. 3
 

@@ -17,7 +17,7 @@ Some other ideas I wanted to try, or may try some days :
 
 ### FoldaRap 3 (planned)
 
-<img src="../images/F/Foldarap3_00.jpg" alt="Foldarap3_00.jpg" width="300"><img src="../images/F/Foldarap3_01.jpg" alt="Foldarap3_01.jpg" width="300">
+<img src="../images/F/Foldarap3_00.jpg" alt="Foldarap3_00.jpg" width="300">(picture not saved: Foldarap3 01.jpg)
 
 - Y-gliders on the base frame ! (as tried a little before)
 - 2 RP parts in addition

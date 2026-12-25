@@ -103,7 +103,7 @@ Slide the carriage on the x-axis rods with the idler assembly.
 
 Clamp the motor clamp and bar clamp around the end of the x-axis rods.
 
-<img src="../images/M/Mini-mendel-xmotor-motorclamp.jpg" alt="mini-mendel-xmotor-motorclamp.jpg" width="500">
+(picture not saved: Mini-mendel-xmotor-motorclamp.jpg)
 
 Connect the clamps to the bearing clamps. Through the two long holes. They should be held by nuts that fit in holes in the clamp. The bolts should hold tightly to the nuts, but not extend beyond them. In my case, I had to skip the washers at the head of the bolt to get the right length.
 

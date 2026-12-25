@@ -87,7 +87,7 @@ After reading Open-Source Lab, you will be able to:
 - <img src="../images/O/Openlabware.jpg" alt="openlabware.jpg" width="240"> [Open-Labware.net](https://www.appropedia.org/Open-Labware.net)
 - <img src="../images/O/Openflex.jpg" alt="openflex.jpg" width="240"> [OpenFlexure Microscope](http://docubricks.com/projects/openflexure-microscope), [WaterScope](http://www.waterscope.org/instructions/)
 - <img src="../images/S/Sensors-17-00828-g009.png" alt="Sensors-17-00828-g009.png" width="240"> [nEMoS (nano Environmental Monitoring System)](http://www.mdpi.com/1424-8220/17/4/828/htm)
-- <img src="../images/L/Ludoscope.PNG" alt="Ludoscope.PNG" width="240"> [LudusScope-Accessible Interactive Smartphone Microscopy](https://doi.org/10.1371/journal.pone.0162602)
+- (picture not saved: Ludoscope.PNG) [LudusScope-Accessible Interactive Smartphone Microscopy](https://doi.org/10.1371/journal.pone.0162602)
 - <img src="../images/C/Cheapstat.png" alt="cheapstat.png" width="240"> [CheapStat OS DIY Potentiostat](https://dx.doi.org/10.1371/journal.pone.0023783)
 - <img src="../images/B/BioHackAcademy_Open_Source_Kit.jpg" alt="BioHackAcademy Open Source Kit.jpg" width="240"> [BioHack Academy Kit](http://github.com/biohackacademy)
 - <img src="../images/P/Ploscollection.jpg" alt="ploscollection.jpg" width="240"> [PLOS Open Source Toolkit](http://collections.plos.org/open-source-toolkit-hardware)

@@ -63,7 +63,7 @@ The Sanguinololu design has spawned several derivatives, including the <a href="
 - The USB 5V VBUS is connected to the output of the 5V regulator. This is bad for the regulator and bad for the PC. Some users report the regulator getting very hot (because it is trying to power the PC), other users report the PC giving USB over current errors. Nophead and Nothinman recommend cutting the 5V track to the USB connector. The only downside is the board needs the 12V supply before it will do anything, but who cares?
 
   
-An alternate fix for the 1.3a board is to <a href="../images/S/Sanguinololu-1_3a-usb5v-isolation.jpg%E2%80%8E">cut the trace between the USB chip pin 4 and C13</a>. This is functionally identical to building a Sanguinololu without the USB port and FT232RL and using an offboard USB-serial cable. The advantage over cutting the 5V trace at the USB connector is that the USB serial port doesn't disappear from the host PC when the printer is switched off, which can anger host software that is still running.
+An alternate fix for the 1.3a board is to <a href="../images/S/Sanguinololu-1_3a-usb5v-isolation.jpg">cut the trace between the USB chip pin 4 and C13</a>. This is functionally identical to building a Sanguinololu without the USB port and FT232RL and using an offboard USB-serial cable. The advantage over cutting the 5V trace at the USB connector is that the USB serial port doesn't disappear from the host PC when the printer is switched off, which can anger host software that is still running.
 
 <!-- -->
 
@@ -246,7 +246,7 @@ Parts:
 ` R9       4.7k              RESISTORPTH1             `\
 ` R10      4.7k              RESISTORPTH1             `
 
-<img src="../images/S/Sanguinololu_1.0_Build_8._mosfet_resisitors%2C_highpass_filters.JPG" alt="Sanguinololu_1.0_Build_8._mosfet_resisitors,_highpass_filters.JPG" width="400">
+<img src="../images/S/Sanguinololu_1.0_Build_8._mosfet_resisitors,_highpass_filters.JPG" alt="Sanguinololu_1.0_Build_8._mosfet_resisitors,_highpass_filters.JPG" width="400">
 
 Install the DIP socket and ceramic resonator. Before soldering, bend the resonator leads so that it lays down within the dip socket. It doesn't matter which way round it goes.
 
@@ -255,7 +255,7 @@ Parts:
 ` DIP-40   SOCKET`\
 ` Y1       16MHz 22pF       RESONATORPTH             `
 
-<img src="../images/S/Sanguinololu_1.0_Build_9._dip_socket%2C_resonator.JPG" alt="Sanguinololu_1.0_Build_9._dip_socket,_resonator.JPG" width="400">
+<img src="../images/S/Sanguinololu_1.0_Build_9._dip_socket,_resonator.JPG" alt="Sanguinololu_1.0_Build_9._dip_socket,_resonator.JPG" width="400">
 
 Install the two ceramic caps for the ATmega and the reset pull up resistor.
 
@@ -265,7 +265,7 @@ Parts:
 ` C13      0.1uF            CAPPTH2                  `\
 ` R12      100k             RESISTORPTH1                   `
 
-<img src="../images/S/Sanguinololu_1.0_Build_A._resistors_%26_filter_caps.JPG" alt="Sanguinololu_1.0_Build_A._resistors_&amp;_filter_caps.JPG" width="400">
+<img src="../images/S/Sanguinololu_1.0_Build_A._resistors_&_filter_caps.JPG" alt="Sanguinololu_1.0_Build_A._resistors_&amp;_filter_caps.JPG" width="400">
 
 Solder the <a href="../pages/Protected_Mosfet.md">MOSFETs</a>, the large charge capacitor, the reset button, and the power LED. The power LED's negative lead is on the flat side, or the shorter lead. The negative lead goes to the left in the picture.
 
@@ -277,7 +277,7 @@ Parts:
 ` S1       RESET            TAC_SWITCHPTH            `\
 ` LED1     POWER            LED3MM `
 
-<img src="../images/S/Sanguinololu_1.0_Build_B._reset_button%2C_led%2C_big_cap%2C_mosfets.JPG" alt="Sanguinololu_1.0_Build_B._reset_button,_led,_big_cap,_mosfets.JPG" width="400">
+<img src="../images/S/Sanguinololu_1.0_Build_B._reset_button,_led,_big_cap,_mosfets.JPG" alt="Sanguinololu_1.0_Build_B._reset_button,_led,_big_cap,_mosfets.JPG" width="400">
 
 ### ATX power supply
 
@@ -309,7 +309,7 @@ Parts:
 
 Finally, solder the motor, end stop, thermistor, and bed/tip connectors. Optionally solder the 12V (or supply voltage) connectors along the top of the board, and the ISP 6-pin header (for programming the ATmega).
 
-<img src="../images/S/Sanguinololu_1.0_Build_E._connectors_%26_isp.JPG" alt="Sanguinololu_1.0_Build_E._connectors_&amp;_isp.JPG" width="400">
+<img src="../images/S/Sanguinololu_1.0_Build_E._connectors_&_isp.JPG" alt="Sanguinololu_1.0_Build_E._connectors_&amp;_isp.JPG" width="400">
 
 For speeding up the soldering of the connectors in case you use pin headers, you can use longer strips and just snip the unused positions, like this (top strip left, endstops right), resulting in a board as shown:
 

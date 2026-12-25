@@ -52,17 +52,17 @@ And see the flickr link for more :)
 
 **<a href="../pages/Alto.md">Alto</a>**'s "I made one" page.
 
-- <img src="../images/A/Alto_000.jpg" alt="Alto_000.jpg" width="240"> A-444 (ENSArchi)
+- (picture not saved: Alto 000.jpg) A-444 (ENSArchi)
 - <img src="../images/A/Alto_444_StA.jpg" alt="Alto_444_StA.jpg" width="240"> A-444 (Lycée Charles Jully)
 - <img src="../images/A/Alto_34.jpg" alt="Alto_34.jpg" width="240"> A-333 (Sodilor)
-- <img src="../images/A/Alto_005.jpg" alt="Alto_005.jpg" width="240"> A-422 (Prothèse)
+- (picture not saved: Alto 005.jpg) A-422 (Prothèse)
 - <img src="../images/A/Alto_006.jpg" alt="Alto_006.jpg" width="240"> A-422 (ENSGSI)
 - <img src="../images/A/Alto_333_motoco.jpg" alt="Alto_333_motoco.jpg" width="240"> A-333 (#007 Artisan's Asylum)
 - <img src="../images/A/Alto008.jpg" alt="Alto008.jpg" width="240"> A-422 (#008 STR Industrie)
 - <img src="../images/A/Alto_009.jpg" alt="Alto_009.jpg" width="240"> A-333 (#009 OpenEdge)
-- <img src="../images/A/Alto_010.jpg" alt="Alto_010.jpg" width="240"> A-444 (#010 OpenEdge)
-- <img src="../images/A/Alto_011.jpg" alt="Alto_011.jpg" width="240"> A-444 (#011 OpenEdge)
-- <img src="../images/A/Alto_012.jpg" alt="Alto_012.jpg" width="240"> A2-553 (#012 ATA)
+- (picture not saved: Alto 010.jpg) A-444 (#010 OpenEdge)
+- (picture not saved: Alto 011.jpg) A-444 (#011 OpenEdge)
+- (picture not saved: Alto 012.jpg) A2-553 (#012 ATA)
 
 ---
 

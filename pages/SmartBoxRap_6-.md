@@ -5,7 +5,7 @@
 |  |  |
 |----|----|
 | status | experimental |
-| image | <img src="../images/L/LasercutV6.jpg" alt="LasercutV6.jpg" width="260"> |
+| image | (picture not saved: LasercutV6.jpg) |
 | name | SmartBoxRap 6" |
 | description | A derivative of \[<http://www.reprap.org/wiki/Smartrap_mini>‎ Smartrap mini\]. Low cost low tech. |
 | license |  |

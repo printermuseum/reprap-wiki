@@ -39,7 +39,7 @@ Luis Pérez, de profesión técnico informático, nacido y viviendo en Las Palma
 </ul></td>
 <td><p>|</p>
 <center>
-<p><a href="../images/Y/Yoyo.png%E2%80%8E">yoyo.png‎</a></p>
+<p><a href="../images/Y/Yoyo.png">yoyo.png‎</a></p>
 </center></td>
 </tr>
 </tbody>

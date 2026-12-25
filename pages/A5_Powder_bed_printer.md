@@ -145,7 +145,7 @@ Recoater Roller pulley................. see drawing
 | Description | PDF | Description of powderbed printer | <a href="../images/D/Description.pdf">.pdf</a>, <a href="../images/D/Description.odt">.odt</a> | <a href="User:johnrpm">johnrpm</a> |
 | Powderbins | PDF | Making the powder bins.(unfinished) | <a href="../images/B/Bins.pdf">.pdf</a>, <a href="../images/B/Bins.odt">.odt</a> | <a href="User:johnrpm">johnrpm</a> |
 | Interface | fz | fritzing circuit and etchable pdf | <a href="../images/P/Powderbed-small.zip">.fz.zip</a>, <a href="../images/P/Powderbed-small_etch.pdf">.pdf</a> | <a href="User:johnrpm">johnrpm</a> |
-| Recoater | PDF | building the recoater. | <a href="../images/Y/Your_bot_even_more_files.zip">.xml.zip</a>, <a href="../images/Y/Your_bot_even_more_files.stl.zip">.stl.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
+| Recoater | PDF | building the recoater. | .xml.zip (file not saved), .stl.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC)\|- |
 | Electronics | PDF | Arduino Mega pin allocation. | <a href="../images/M/Mega_pins.pdf">.pdf</a> | <a href="User:johnrpm">johnrpm</a> |
 
 ## Further reading

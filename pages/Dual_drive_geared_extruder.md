@@ -54,19 +54,19 @@ The rear block of the extruder was printed in PLA. The first steps consist on in
 
 |  |  |  |
 |----|----|----|
-| <img src="../images/0/01_-_Captive_nuts.png" alt="01 - Captive nuts.png" width="400"> Figure 1 - Captive nuts. | <img src="../images/0/02_-_fix_motor%26gear.png" alt="02 - fix motor&amp;gear.png" width="400"> Figure 2 - Fix motor&gear. | <img src="../images/0/03_-_insert_bearings.png" alt="03 - insert bearings.png" width="400"> Figure 3 - Insert bearings. |
+| <img src="../images/0/01_-_Captive_nuts.png" alt="01 - Captive nuts.png" width="400"> Figure 1 - Captive nuts. | <img src="../images/0/02_-_fix_motor&gear.png" alt="02 - fix motor&amp;gear.png" width="400"> Figure 2 - Fix motor&gear. | <img src="../images/0/03_-_insert_bearings.png" alt="03 - insert bearings.png" width="400"> Figure 3 - Insert bearings. |
 
 The next three figures show the insertion of the 55 teeth gears and mounting of front pressing levers made in PLA.
 
 |  |  |  |
 |----|----|----|
-| <img src="../images/0/04_-_insert_55Tgears.png" alt="04 - insert 55Tgears.png" width="400"> Figure 4 - Insert 55Tgears. | <img src="../images/0/05_-_rear_finished.png" alt="05 - rear finished.png" width="400"> Figure 5 - Rear finished. | <img src="../images/0/06_-_levers%26bearings.png" alt="06 - levers&amp;bearings.png" width="400"> Figure 6 - Levers and bearings |
+| <img src="../images/0/04_-_insert_55Tgears.png" alt="04 - insert 55Tgears.png" width="400"> Figure 4 - Insert 55Tgears. | <img src="../images/0/05_-_rear_finished.png" alt="05 - rear finished.png" width="400"> Figure 5 - Rear finished. | <img src="../images/0/06_-_levers&bearings.png" alt="06 - levers&amp;bearings.png" width="400"> Figure 6 - Levers and bearings |
 
 The levers are attached to the front block (PLA as well). At the bottom there is an aluminium bracket to hold the hotend. Figure 9 shows the front and read block being joined. It may be easier to hold the lower hobbed driver in place before joining the front and rear blocks.
 
 |  |  |  |
 |----|----|----|
-| <img src="../images/0/07_-_fix_levers_%26_insert_bearing.png" alt="07 - fix levers &amp; insert bearing.png" width="400"> Figure 7 - Fix levers & insert bearings. | <img src="../images/0/08_-_fix_hotend_bracket.png" alt="08 - fix hotend bracket.png" width="400"> Figure 8 - Fix hotend bracket. | <img src="../images/0/09_-_join_front%26rear.png" alt="09 - join front&amp;rear.png" width="400"> Figure 9 - join front&rear. |
+| <img src="../images/0/07_-_fix_levers_&_insert_bearing.png" alt="07 - fix levers &amp; insert bearing.png" width="400"> Figure 7 - Fix levers & insert bearings. | <img src="../images/0/08_-_fix_hotend_bracket.png" alt="08 - fix hotend bracket.png" width="400"> Figure 8 - Fix hotend bracket. | <img src="../images/0/09_-_join_front&rear.png" alt="09 - join front&amp;rear.png" width="400"> Figure 9 - join front&rear. |
 
 To finish, fix drivers' grub screws and mount the pressing spring. The complete set is shown in figure 12
 

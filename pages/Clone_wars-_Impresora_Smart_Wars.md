@@ -44,7 +44,7 @@
 
 |  |  |
 |----|----|
-| <img src="../images/C/Clone_Wars_logo.png" alt="Clone Wars logo.png" width="100"> Proyecto Clone wars | <a href="Proyecto:_Clone_wars">Proyecto Clone Wars</a> |
+| (picture not saved: Clone Wars logo.png) Proyecto Clone wars | <a href="Proyecto:_Clone_wars">Proyecto Clone Wars</a> |
 | <img src="../images/A/Asrob-3d-printer-logo.png" alt="Asrob-3d-printer-logo.png" width="100"> Impresora-3D Open Source | Grupo de Impresoras 3D de la asociación de robótica de la UC3M |
 
 ---

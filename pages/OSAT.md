@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/OSAT>, revision 182350 of 2018-05-17. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-**Open source appropriate technology** (OSAT) refers to technologies that are designed in the same fashion as **free** [^1] and open-source software. These technologies must be "appropriate technology" (AT) - meaning technology that is designed with special consideration to the environmental, ethical, cultural, social, political, and economical aspects of the community it is intended for. The case for OSAT is made <a href="../images/2/2012_case_for_OSAT.pdf">here</a>. [^2] RepRap technology can not only be considered at OSAT itself (as it enables people to manufacture for themselves), but it can also be used to fabricate other OSAT (e.g. <a href="../pages/Applications_of_Open_Source_3-D_Printing_on_Small_Farms.md">Applications of Open Source 3-D Printing on Small Farms</a>)
+**Open source appropriate technology** (OSAT) refers to technologies that are designed in the same fashion as **free** [^1] and open-source software. These technologies must be "appropriate technology" (AT) - meaning technology that is designed with special consideration to the environmental, ethical, cultural, social, political, and economical aspects of the community it is intended for. The case for OSAT is made here (file not saved). [^2] RepRap technology can not only be considered at OSAT itself (as it enables people to manufacture for themselves), but it can also be used to fabricate other OSAT (e.g. <a href="../pages/Applications_of_Open_Source_3-D_Printing_on_Small_Farms.md">Applications of Open Source 3-D Printing on Small Farms</a>)
 
 ## Benefits
 
@@ -66,7 +66,7 @@ The task of providing for basic human necessities such as food, water, shelter, 
 
 #### Free and Open Source Appropriate Technology
 
-<img src="../images/A/Alt-org.jpg" alt="Alt-org.jpg" width="100"> Joshua M. Pearce, “Free and Open Source Appropriate Technology” in Martin Parker, George Cheney, Valerie Fournier and Chris Land (Eds.) *[Routledge Companion to Alternative Organisation](http://www.routledge.com/books/details/9780415782265/)*, Routledge, pp. 308-328, 2014. [on Google Books](http://books.google.com/books?id=mRWMAgAAQBAJ&printsec=frontcover&dq=The+Routledge+Companion+to+Alternative+Organization&hl=en&sa=X&ei=-37UUq7-BMSKrAH04oDACg&ved=0CC0Q6AEwAA#v=onepage&q&f=false)
+(picture not saved: Alt-org.jpg) Joshua M. Pearce, “Free and Open Source Appropriate Technology” in Martin Parker, George Cheney, Valerie Fournier and Chris Land (Eds.) *[Routledge Companion to Alternative Organisation](http://www.routledge.com/books/details/9780415782265/)*, Routledge, pp. 308-328, 2014. [on Google Books](http://books.google.com/books?id=mRWMAgAAQBAJ&printsec=frontcover&dq=The+Routledge+Companion+to+Alternative+Organization&hl=en&sa=X&ei=-37UUq7-BMSKrAH04oDACg&ved=0CC0Q6AEwAA#v=onepage&q&f=false)
 
 - A solution to this general problem of access to critical information for sustainable development is the growth of open source appropriate technology.
 

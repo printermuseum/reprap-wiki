@@ -26,7 +26,7 @@ Features:
 
 # Header
 
-<img src="../images/F/FilWidthHdr.jpg" alt="FilWidthHdr.jpg" width="200">
+(picture not saved: FilWidthHdr.jpg)
 
 - Pin 14 (row 1, left):
 - Pin 13 (row 1, right):

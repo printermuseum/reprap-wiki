@@ -21,7 +21,7 @@ The **Mainstream Machines** are the machines that people are currently printing 
 # Alternative Machines
 
 - <img src="../images/O/Orca02.jpg" alt="Orca02.jpg" width="240"> <a href="../pages/Orca.md">Orca</a>
-- <img src="../images/E/Example.jpg" alt="Example.jpg" width="240"> <a href="../pages/Clonedel.md">Clonedel</a>
+- (picture not saved: Example.jpg) <a href="../pages/Clonedel.md">Clonedel</a>
 - <img src="../images/L/Lasercut_mendel.jpg" alt="Lasercut_mendel.jpg" width="240"> <a href="../pages/LaserCut_Mendel.md">LaserCut Mendel</a>
 
 ## Mass-Produced

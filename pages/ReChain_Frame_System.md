@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/ReChain_Frame_System>, revision 189963 of 2023-03-27. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<img src="../images/R/ReChainConcept_Screenshot_20220922_155651.png" alt="ReChainConcept Screenshot 20220922 155651.png" width="640"> Conceptual sketch of components of a RepRec System
+(picture not saved: ReChainConcept Screenshot 20220922 155651.png) Conceptual sketch of components of a RepRec System
 
 <img src="../images/C/Chain_Reinforcement_Principle.svg" alt="Chain_Reinforcement_Principle.svg" width="350"> A method to make large stiff and strong structures from many small segment parts by using a combination of shape locking and the principle known from reinforcement of concrete. The number of elastic energy clip locks is minimized as much as possible.
 

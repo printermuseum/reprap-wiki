@@ -203,7 +203,7 @@ Take care to remove it vertically by alternating between lifting the left and ri
 <img src="../images/R/RemovingUltimakerShield.png" alt="RemovingUltimakerShield.png">
 
 When you're done, it should look like this:\
-<a href="../images/M/Malepinheadconectionsbottom.jpg%E2%80%8E">thumb left</a>
+<a href="../images/M/Malepinheadconectionsbottom.jpg">thumb left</a>
 
 Now we are going to place the components on printed side (with the white silk-screened texts on it). It is good practice to start with the smallest or lowest components.
 

@@ -30,10 +30,10 @@ Another major difference with Gen6 electronics is that they use [Texas Instrumen
 | GEN6_FIRMWARE_v24082010 | PDE H | GEN6 - Firmware version: August 24 2010 | <a href="../images/G/GEN6_FW_20100824_FiveD_GCode_Interpreter.zip">.zip</a> | <a href="User:Camiel">--Camiel</a> 19:30, October 4, 2010 (UTC) |
 | **MARLIN FIRMWARE for GEN6** | PDE H | GEN6 - Firmware version: 2012-05-02 | [ZIP](http://dashsphere.com/B9Hb) | creators: Camiel Gubbels / Erik van der Zalm; adapted by:<a href="User:danithebest91">danithebest91</a> |
 | GEN6_BOM_v1_04102010 | XLS ODS CSV | GEN6 - BOM in xls, ods, csv format | <a href="../images/G/GEN6-BOM-xls-ods-csv.zip">.zip</a> | <a href="User:Camiel">--Camiel</a> 19:00, October 4, 2010 (UTC) |
-| GEN6_COMPONENT_LAYOUT_13082010 | PDF | GEN6 component_layout in PDF (version: 20100813) | <a href="../images/G/GEN6_component_layout_20100813.pdf%E2%80%8E">.pdf</a> | <a href="User:Camiel">--Camiel</a> 19:45, October 4, 2010 (UTC) |
-| GEN6_CIRCUIT | PDF | GEN6 Circuit in PDF (version: ) | <a href="../images/G/GEN6_Mendel_Circuit.pdf%E2%80%8E">.pdf</a> | <a href="User:Camiel">--Camiel</a> 23:32, October 4, 2010 (UTC) |
+| GEN6_COMPONENT_LAYOUT_13082010 | PDF | GEN6 component_layout in PDF (version: 20100813) | <a href="../images/G/GEN6_component_layout_20100813.pdf">.pdf</a> | <a href="User:Camiel">--Camiel</a> 19:45, October 4, 2010 (UTC) |
+| GEN6_CIRCUIT | PDF | GEN6 Circuit in PDF (version: ) | <a href="../images/G/GEN6_Mendel_Circuit.pdf">.pdf</a> | <a href="User:Camiel">--Camiel</a> 23:32, October 4, 2010 (UTC) |
 | GEN6_EAGLE_FILES_v1 | ZIP | GEN6 Eagle Files (.brd, .sch in a .zip) (version: 04102010) | <a href="../images/G/GEN6_EAGLE_FILES_v1.zip">.zip</a> | <a href="User:Camiel">--Camiel</a> 23.30, October 4, 2010 (UTC) |
-| GEN6_PIN_SPECIFICATIONS | PDF | GEN6 Pin specifications in PDF (version: ) | <a href="../images/G/Gen6_Electronics_pin_specifications.pdf%E2%80%8E">.pdf</a> | <a href="User:Camiel">--Camiel</a> 13:44, October 23, 2010 (UTC) |
+| GEN6_PIN_SPECIFICATIONS | PDF | GEN6 Pin specifications in PDF (version: ) | <a href="../images/G/Gen6_Electronics_pin_specifications.pdf">.pdf</a> | <a href="User:Camiel">--Camiel</a> 13:44, October 23, 2010 (UTC) |
 | GEN6_DRIVER USB WINDOWS FTDI | ZIP | driver USB for GEN6 - 13/09/2010 | [ZIP](http://dashsphere.com/B8SJ) | ftdichip.com |
 |  |  |  |  |  |
 

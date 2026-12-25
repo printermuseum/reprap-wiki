@@ -73,7 +73,7 @@ There are three holes for each pin on the connector housing. There is a big hole
 - <img src="../images/W/WiresAndConnectors-solderconnector2.jpg" alt="WiresAndConnectors-solderconnector2.jpg" width="240"> Tin the end of the connector, using some blue-tack to hold its position.
 - <img src="../images/W/WiresAndConnectors-solderconnector3.jpg" alt="WiresAndConnectors-solderconnector3.jpg" width="240"> Tin the end of the wires.
 - <img src="../images/W/WiresAndConnectors-solderconnector4.jpg" alt="WiresAndConnectors-solderconnector4.jpg" width="240"> Push wire and connector together and heat.
-- <img src="../images/W/WiresAndConnectors-solderconnector5.jpg" alt="WiresAndConnectors-solderconnector5.jpg" width="240"> Slide on heat shrink and insulate
+- (picture not saved: WiresAndConnectors-solderconnector5.jpg) Slide on heat shrink and insulate
 
 ## Suppliers
 

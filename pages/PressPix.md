@@ -28,7 +28,7 @@ Click on each image to download a high-resolution version. All the images on thi
 
 <hr>
 
-<img src="../images/P/PressPix-pc-va.jpg" alt="PressPix-pc-va.jpg" width="250"> <img src="../images/P/PressPix-../WebHome/pc-va-small.jpg" alt="PressPix-../WebHome/pc-va-small.jpg" width="250">
+(picture not saved: PressPix-pc-va.jpg) (picture not saved: pc-va-small.jpg)
 
 - Adrian Bowyer (left) and Vik Olliver (right) with a parent RepRap machine, made on a conventional rapid prototyper, and the first complete working child RepRap machine, made by the RepRap on the left. The child machine made its first successful grandchild part at 14:00 hours UTC on 29 May 2008 at Bath University in the UK, a few minutes after it was assembled.
 
@@ -36,7 +36,7 @@ Click on each image to download a high-resolution version. All the images on thi
 
 <hr>
 
-<img src="../images/P/PressPix-pc.jpg" alt="PressPix-pc.jpg" width="250"> <img src="../images/P/PressPix-../WebHome/pc-small.jpg" alt="PressPix-../WebHome/pc-small.jpg" width="250">
+(picture not saved: PressPix-pc.jpg) (picture not saved: pc-small.jpg)
 
 - The parent and child RepRap machines. The parent is on the left and it made the child machine on the right.
 

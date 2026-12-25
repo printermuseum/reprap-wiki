@@ -240,7 +240,7 @@ Bienvenido a <span id="projectName">Bogohack</span>
 
 <h2 id="mainPage.news.title">
 
-<img src="../images/2/20px-Exquisite-khelpcenter.png" alt="20px-Exquisite-khelpcenter.png">[Foro](http://http://forums.reprap.org/list.php?114)
+(picture not saved: 20px-Exquisite-khelpcenter.png)[Foro](http://http://forums.reprap.org/list.php?114)
 
 </h2>
 

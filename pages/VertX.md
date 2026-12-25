@@ -86,7 +86,7 @@ or <a href="http://www.thingiverse.com/thing:9864">thing:9864</a><br />
 ~xgr/xxmin</p></td>
 <td><p>| 2 608 bearing + 2 M4x20</p></td>
 <td><p>printed opto-flags<br />
-<img src="../images/_/.jpg" alt=".jpg" width="200"><br />
+(picture not saved: .jpg)<br />
 ~xgr/xmin</p></td>
 <td><p>|(seems to work when printed in black)<br />
 M3 nuts</p></td>
@@ -206,16 +206,16 @@ Note : the "double resolution mod" is optional, you can also use a shorter belt 
 
 - <img src="../images/V/VertX_x-carriage_hotendmounted_detail.jpg" alt="VertX_x-carriage_hotendmounted_detail.jpg" width="240">
 - <img src="../images/V/VertX_xcarriage_detail_motorscrew.JPG" alt="VertX_xcarriage_detail_motorscrew.JPG" width="240"> integrate 2 m3 screw inside the carriage to gain some z travel
-- <a href="../images/V/V0.8.1">v0.8.1</a>
+- v0.8.1 (file not saved)
 - <img src="../images/V/VertX_x-carriage_mounting-points.jpg" alt="VertX_x-carriage_mounting-points.jpg" width="240"> now have the two majors distance used as mounting points for better compatibility (except for the thermal break diameter, but not hard to change)\]\]
-- <a href="../images/V/V0.8.0_%3A_x-carriage_v12_%2C_x-end-idler_v9_%2C_x-end-motor_v8">v0.8.0 : x-carriage v12 , x-end-idler v9 , x-end-motor v8</a>
+- v0.8.0 : x-carriage v12 , x-end-idler v9 , x-end-motor v8 (file not saved)
 
 <!-- -->
 
 - <img src="../images/V/VertX_first-print.jpg" alt="VertX_first-print.jpg" width="240"> First print !! --<a href="User:Emmanuel">Emmanuel</a> 17:04, 10 November 2011 (UTC)
-- <a href="../images/T/The_z-opto-endstop_will_be_mounted_directly_on_the_smooth_rod%2C_but_I%27ll_keep_using_a_screw%2Bspring_to_precisely_adjust_it._%3Cflickr%3E6327256102%3C/flickr%3E">The z-opto-endstop will be mounted directly on the smooth rod, but I&#x27;ll keep using a screw+spring to precisely adjust it. &lt;flickr&gt;6327256102&lt;/flickr&gt;</a>
-- <a href="../images/A/Adjustable-z-opto-mount">Adjustable-z-opto-mount</a>
-- <a href="../images/V/VertX_0.7.3">VertX 0.7.3</a>
+- The z-opto-endstop will be mounted directly on the smooth rod, but I&#x27;ll keep using a screw+spring to precisely adjust it. &lt;flickr&gt;6327256102&lt;/flickr&gt; (file not saved)
+- Adjustable-z-opto-mount (file not saved)
+- VertX 0.7.3 (file not saved)
 
 `6sF87FcMKyI `\
 `A2Ip-SDKsBQ `\
@@ -223,62 +223,62 @@ Note : the "double resolution mod" is optional, you can also use a shorter belt 
 `PtAVdr6idRY `\
 `zQ1FfjxCEE0 `
 
-- <a href="../images/E/Extruding/filament_swapping">Extruding/filament swapping</a>
-- <a href="../images/M/Motor_move%2C_front_and_rear">Motor move, front and rear</a>
-- <a href="../images/M/Manual_move_%3A_smooth_%21_%3A_http%3A//www.youtube.com/watch%3Fv%3DgwKG6C917AE">Manual move : smooth ! : http://www.youtube.com/watch?v=gwKG6C917AE</a>
-- <a href="../images/_/%3Cflickr%3E6295678268%3C/flickr%3E">&lt;flickr&gt;6295678268&lt;/flickr&gt;</a>
-- <a href="../images/V/VertX_for_hotends_with_mounting_points_%28for_the_v6_in_my_case%29">VertX for hotends with mounting points (for the v6 in my case)</a>
-- <a href="../images/_/%3Cflickr%3E6198877704%3C/flickr%3E">&lt;flickr&gt;6198877704&lt;/flickr&gt;</a>
-- <a href="../images/_/%3Cflickr%3E6198878278%3C/flickr%3E">&lt;flickr&gt;6198878278&lt;/flickr&gt;</a>
-- <a href="../images/X/X-carriage_and_idler">X-carriage and idler</a>
-- <a href="../images/_/%3Cflickr%3E6192479889%3C/flickr%3E">&lt;flickr&gt;6192479889&lt;/flickr&gt;</a>
-- <a href="../images/_/%3Cflickr%3E6192480835%3C/flickr%3E">&lt;flickr&gt;6192480835&lt;/flickr&gt;</a>
-- <a href="../images/X/X-end-motor">X-end-motor</a>
-- <a href="../images/_/%3Cflickr%3E6189576449ft%3C/flickr%3E">&lt;flickr&gt;6189576449ft&lt;/flickr&gt;</a>
-- <a href="../images/_/%3Cflickr%3E6190095252%3C/flickr%3E">&lt;flickr&gt;6190095252&lt;/flickr&gt;</a>
-- <a href="../images/X/X-end-idler">X-end-idler</a>
-- <a href="../images/7/70mm_between_x-rods_and_minors_improvements">70mm between x-rods and minors improvements</a>
-- <a href="../images/I/In_order_to_center_the_motor_instead_of_the_hotend_I_had_to_invert_the_x-end-motor_orientation_and_thus_we_are_back_to_the_two_motor_on_the_same_side%2C_but_maybe_the_mass_will_not_be_such_a_problem_%28or_compensated_by_the_centered_extruder%29">In order to center the motor instead of the hotend I had to invert the x-end-motor orientation and thus we are back to the two motor on the same side, but maybe the mass will not be such a problem (or compensated by the  centered extruder)</a>
-- <a href="../images/V/VertX_0.7">VertX 0.7</a>
-- <a href="../images/_/%3Cflickr%3E6104181571%3C/flickr%3E">&lt;flickr&gt;6104181571&lt;/flickr&gt;</a> Coming changes
-- <a href="../images/I/I_also_tested_the_heat-resistance_of_the_x-carriage-struder%2C_and_thanks_to_the_little_fan_it_can_handle_270%C2%B0C_%28the_resistance_couldn%27t_heat_more%29_without_any_deformation_and_while_the_upper_part_of_the_v9_is_only_a_little_warm_%28can_be_touched_without_problem%29._Thus_I_suppose_that_it_can_also_extrude_ABS.">I also tested the heat-resistance of the x-carriage-struder, and thanks to the little fan it can handle 270°C (the resistance couldn&#x27;t heat more) without any deformation and while the upper part of the v9 is only a little warm (can be touched without problem). Thus I suppose that it can also extrude ABS.</a>
-- <a href="../images/A/As_expected_in_a_%22double-resolution%22_configuration_it_only_make_half_of_the_distance_with_the_old_E_Step_MM_and_we_must_double_it_in_the_firmware.">As expected in a &quot;double-resolution&quot; configuration it only make half of the distance with the old E_Step_MM and we must double it in the firmware.</a>
-- <a href="../images/I/It_move_%21_more_pictures/videos_on_flickr_%3A_http%3A//www.flickr.com/photos/watsdesign/6093138294/in/photostream">It move ! more pictures/videos on flickr : http://www.flickr.com/photos/watsdesign/6093138294/in/photostream</a>
-- <a href="../images/_/%3Cflickr%3E6104725870">&lt;flickr&gt;6104725870</a> left\</flickr\>\
+- Extruding/filament swapping (file not saved)
+- Motor move, front and rear (file not saved)
+- Manual move : smooth ! : http://www.youtube.com/watch?v=gwKG6C917AE (file not saved)
+- &lt;flickr&gt;6295678268&lt;/flickr&gt; (file not saved)
+- VertX for hotends with mounting points (for the v6 in my case) (file not saved)
+- &lt;flickr&gt;6198877704&lt;/flickr&gt; (file not saved)
+- &lt;flickr&gt;6198878278&lt;/flickr&gt; (file not saved)
+- X-carriage and idler (file not saved)
+- &lt;flickr&gt;6192479889&lt;/flickr&gt; (file not saved)
+- &lt;flickr&gt;6192480835&lt;/flickr&gt; (file not saved)
+- X-end-motor (file not saved)
+- &lt;flickr&gt;6189576449ft&lt;/flickr&gt; (file not saved)
+- &lt;flickr&gt;6190095252&lt;/flickr&gt; (file not saved)
+- X-end-idler (file not saved)
+- 70mm between x-rods and minors improvements (file not saved)
+- In order to center the motor instead of the hotend I had to invert the x-end-motor orientation and thus we are back to the two motor on the same side, but maybe the mass will not be such a problem (or compensated by the  centered extruder) (file not saved)
+- VertX 0.7 (file not saved)
+- &lt;flickr&gt;6104181571&lt;/flickr&gt; (file not saved) Coming changes
+- I also tested the heat-resistance of the x-carriage-struder, and thanks to the little fan it can handle 270°C (the resistance couldn&#x27;t heat more) without any deformation and while the upper part of the v9 is only a little warm (can be touched without problem). Thus I suppose that it can also extrude ABS. (file not saved)
+- As expected in a &quot;double-resolution&quot; configuration it only make half of the distance with the old E_Step_MM and we must double it in the firmware. (file not saved)
+- It move ! more pictures/videos on flickr : http://www.flickr.com/photos/watsdesign/6093138294/in/photostream (file not saved)
+- &lt;flickr&gt;6104725870 (file not saved) left\</flickr\>\
   \| First move/heat test --<a href="User:Emmanuel">Emmanuel</a> 16:08, 29 August 2011 (UTC)
-- <a href="../images/V/Vertical_Axis_V0.6">Vertical Axis V0.6</a>
-- <a href="../images/_/%3Cflickr%3E6090296087%3C/flickr%3E">&lt;flickr&gt;6090296087&lt;/flickr&gt;</a>
-- <a href="../images/F/First_assembly">First assembly</a>
+- Vertical Axis V0.6 (file not saved)
+- &lt;flickr&gt;6090296087&lt;/flickr&gt; (file not saved)
+- First assembly (file not saved)
 - <img src="../images/M/Manu_vertical_x-axis_front-view.jpg" alt="Manu_vertical_x-axis_front-view.jpg" width="240">
 - <img src="../images/M/Manu_vertical_x-axis_rear-view.jpg" alt="Manu_vertical_x-axis_rear-view.jpg" width="240">
 - <img src="../images/M/Manu_x-carriage_v4.jpg" alt="Manu_x-carriage_v4.jpg" width="240"> X-carriage-struder v4
 - <img src="../images/M/Manu_x-carriage_pushspring.jpg" alt="Manu_x-carriage_pushspring.jpg" width="240"> <a href="../images/M/Manu_x-carriage_pushspring.stl">manu_x-carriage_pushspring</a> optional, for comfort to push on the two springs (hmm finally it feel better without))
 - <img src="../images/M/Manu_vertical_x-axis_10.jpg" alt="Manu_vertical_x-axis_10.jpg" width="240">
 - <img src="../images/M/Manu_vertical_x-axis_12.jpg" alt="Manu_vertical_x-axis_12.jpg" width="240"> There is also a version of the x-ends with one added bearing to avoid to bend the belt backward in a "double-resolution" configuration, if you fear for the belt's life (as Droftarts suggested).
-- <a href="../images/X/X-ends_v6">X-ends v6</a>
+- X-ends v6 (file not saved)
 - <img src="../images/M/Manu_x-end-idler_v6.jpg" alt="Manu_x-end-idler_v6.jpg" width="240"> X-end-idler
 - <img src="../images/M/Manu_x-end-motor_v6.jpg" alt="Manu_x-end-motor_v6.jpg" width="240"> X-end-motor
 - <img src="../images/M/Manu_vertical_x-axis_11.jpg" alt="Manu_vertical_x-axis_11.jpg" width="240"> Detail of the mounting of the opto-switch
-- <a href="../images/_/%3Cflickr%3E6083753400%3C/flickr%3E">&lt;flickr&gt;6083753400&lt;/flickr&gt;</a>
-- <a href="../images/_/%3Cflickr%3E6083752324%3C/flickr%3E">&lt;flickr&gt;6083752324&lt;/flickr&gt;</a>
-- <a href="../images/_/%3Cflickr%3E6083753038%3C/flickr%3E">&lt;flickr&gt;6083753038&lt;/flickr&gt;</a>
-- <a href="../images/X/X-end-idler_v5_%3A_Only_~30gr_%2815gr_saved_from_the_v2%29_and_~45min_to_print_%28at_40-120mm/s_with_Marlin%29">X-end-idler v5 : Only ~30gr (15gr saved from the v2) and ~45min to print (at 40-120mm/s with Marlin)</a>
-- <a href="../images/A/Axis_v0.5_%3A_A_LOT_of_modification_were_made_%28quite_time_consuming%29..._but_it%27s_on_its_way_%21_%28some_more_pics_on_flickr%29">Axis v0.5 : A LOT of modification were made (quite time consuming)... but it&#x27;s on its way ! (some more pics on flickr)</a>
-- <a href="../images/_/%3Cflickr%3E6083737416%3C/flickr%3E">&lt;flickr&gt;6083737416&lt;/flickr&gt;</a>
-- <a href="../images/_/%3Cflickr%3E6083195165%3C/flickr%3E">&lt;flickr&gt;6083195165&lt;/flickr&gt;</a>
-- <a href="../images/X/X-end-idler_v2_%3A_33mm_between_the_rods_was_finally_too_much%2C_it_seems_to_be_~28mm">X-end-idler v2 : 33mm between the rods was finally too much, it seems to be ~28mm</a>
-- <a href="../images/_/%3Cflickr%3E6083736386%3C/flickr%3E">&lt;flickr&gt;6083736386&lt;/flickr&gt;</a>
-- <a href="../images/_/%3Cflickr%3E6083194353%3C/flickr%3E">&lt;flickr&gt;6083194353&lt;/flickr&gt;</a> I inverted the angles of the LM8UU seats for the V3 (to avoid removing the carriage when pushing on the filament by hand by example)
-- <a href="../images/X/X-carriage_v2">X-carriage v2</a>
+- &lt;flickr&gt;6083753400&lt;/flickr&gt; (file not saved)
+- &lt;flickr&gt;6083752324&lt;/flickr&gt; (file not saved)
+- &lt;flickr&gt;6083753038&lt;/flickr&gt; (file not saved)
+- X-end-idler v5 : Only ~30gr (15gr saved from the v2) and ~45min to print (at 40-120mm/s with Marlin) (file not saved)
+- Axis v0.5 : A LOT of modification were made (quite time consuming)... but it&#x27;s on its way ! (some more pics on flickr) (file not saved)
+- &lt;flickr&gt;6083737416&lt;/flickr&gt; (file not saved)
+- &lt;flickr&gt;6083195165&lt;/flickr&gt; (file not saved)
+- X-end-idler v2 : 33mm between the rods was finally too much, it seems to be ~28mm (file not saved)
+- &lt;flickr&gt;6083736386&lt;/flickr&gt; (file not saved)
+- &lt;flickr&gt;6083194353&lt;/flickr&gt; (file not saved) I inverted the angles of the LM8UU seats for the V3 (to avoid removing the carriage when pushing on the filament by hand by example)
+- X-carriage v2 (file not saved)
 - <img src="../images/M/Manu_vertical_x-axis_7.jpg" alt="Manu_vertical_x-axis_7.jpg" width="240"> X-ends also integrate something for the opto/microswitch
 - <img src="../images/M/Manu_vertical_x-axis_6.jpg" alt="Manu_vertical_x-axis_6.jpg" width="240"> v0.4 And as Action68 suggested, the bearings seats of the X-carriage_v2 are now at an angle to snap them without removing the smooth rods :)
 - <img src="../images/M/Manu_vertical_x-axis_5.jpg" alt="Manu_vertical_x-axis_5.jpg" width="240">
 - <img src="../images/M/Manu_vertical_x-axis_4.jpg" alt="Manu_vertical_x-axis_4.jpg" width="240"> v0.3 Yay !
 - <img src="../images/M/Manu_x-axis_3.jpg" alt="Manu_x-axis_3.jpg" width="240"> v0.3a Buback suggested to put the motor face to face to center the overall mass :)
-- <a href="../images/_/%3Cflickr%3E6080067127%3C/flickr%3E">&lt;flickr&gt;6080067127&lt;/flickr&gt;</a> v0.2.2
-- <a href="../images/_/%3Cflickr%3E6080604538%3C/flickr%3E">&lt;flickr&gt;6080604538&lt;/flickr&gt;</a>
-- <a href="../images/_/%3Cflickr%3E6060884422%3C/flickr%3E">&lt;flickr&gt;6060884422&lt;/flickr&gt;</a>
-- <a href="../images/_/%3Cflickr%3E6070660239%3C/flickr%3E">&lt;flickr&gt;6070660239&lt;/flickr&gt;</a>
+- &lt;flickr&gt;6080067127&lt;/flickr&gt; (file not saved) v0.2.2
+- &lt;flickr&gt;6080604538&lt;/flickr&gt; (file not saved)
+- &lt;flickr&gt;6060884422&lt;/flickr&gt; (file not saved)
+- &lt;flickr&gt;6070660239&lt;/flickr&gt; (file not saved)
 - <img src="../images/M/Manu_x-axis_2.jpg" alt="Manu_x-axis_2.jpg" width="240"> The spacing between the Z rods are for a Sells Mendel, to replace the classic x-axis (don't checked for a Prusa but if different that may not be difficult to adapt and re-export)
 - <img src="../images/M/Manu_x-axis.jpg" alt="Manu_x-axis.jpg" width="240"> v0.2.1 : The x-ends that will have to be tested too.
 - <img src="../images/V/Vertical_x-carriage_V9_LM8UU.jpg" alt="Vertical_x-carriage_V9_LM8UU.jpg" width="240">

@@ -235,7 +235,7 @@ Take care to remove it vertically by alternating between lifting the left and ri
 <img src="../images/R/RemovingUltimakerShield.png" alt="RemovingUltimakerShield.png">
 
 When you're done, it should look like this:\
-<a href="../images/M/Malepinheadconectionsbottom.jpg%E2%80%8E">thumb left</a>
+<a href="../images/M/Malepinheadconectionsbottom.jpg">thumb left</a>
 
 Now we are going to place the components on printed side (with the white silk-screened texts on it). It is good practice to start with the smallest or lowest components.
 
@@ -322,8 +322,8 @@ It is documented on his blog:\
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| <a href="../pages/Ultimaker.md">Ultimaker</a> SD Add-on v0.9 for v1.5.4.sch | Eagle CAD files | These are Eagle CAD files for the electric circuit | <a href="../images/U/Ultimaker_SD_Add-on_v0.9_for_v1.5.4.sch">Ultimaker_SD_Add-on_v0.9_for_v1.5.4.sch</a> | <a href="User:ErikDeBruijn">--Erik</a> Tue Feb 15 04:00 CET 2011 |
-| <a href="../pages/Ultimaker.md">Ultimaker</a> SD Add-on v0.9 for v1.5.4.brd | Eagle CAD files | These are Eagle CAD files for the PCB layout | <a href="../images/U/Ultimaker_SD_Add-on_v0.9_for_v1.5.4.brd">Ultimaker_SD_Add-on_v0.9_for_v1.5.4.brd</a> | <a href="User:ErikDeBruijn">--Erik</a> Tue Feb 15 04:00 CET 2011 |
+| <a href="../pages/Ultimaker.md">Ultimaker</a> SD Add-on v0.9 for v1.5.4.sch | Eagle CAD files | These are Eagle CAD files for the electric circuit | Ultimaker_SD_Add-on_v0.9_for_v1.5.4.sch (file not saved) | <a href="User:ErikDeBruijn">--Erik</a> Tue Feb 15 04:00 CET 2011 |
+| <a href="../pages/Ultimaker.md">Ultimaker</a> SD Add-on v0.9 for v1.5.4.brd | Eagle CAD files | These are Eagle CAD files for the PCB layout | Ultimaker_SD_Add-on_v0.9_for_v1.5.4.brd (file not saved) | <a href="User:ErikDeBruijn">--Erik</a> Tue Feb 15 04:00 CET 2011 |
 |  |  |  |  |  |
 
 ### Changes

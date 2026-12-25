@@ -14,7 +14,7 @@ This spool is a great addition to the <a href="../pages/TechZoneHuxley.md">TechZ
 
 |  |  |
 |----|----|
-| image | <img src="../images/_/%3F%3F.jpg" alt="??.jpg" width="260"> |
+| image | (picture not saved: ??.jpg) |
 | name | Filament Spool |
 | description | A simple laser cut filament spool |
 | license | <a href="../pages/GPL.md">GPL</a> |
@@ -28,11 +28,11 @@ This spool is a great addition to the <a href="../pages/TechZoneHuxley.md">TechZ
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| Your-File-Name | MONOTRONICS BOARDS | These are the files you need to make a set of boards | <a href="../images/M/Monotronics_design_files.xml.zip">.xml.zip</a> | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
+| Your-File-Name | MONOTRONICS BOARDS | These are the files you need to make a set of boards | .xml.zip (file not saved) | <a href="User:Example_User">--Example User</a> 12:00, Today's Date 20xx (UTC) |
 
 | FILE ID# | TYPE | DESCRIPTION | AVAILABLE FORMATS | CREATED/RESERVED BY |
 |----|----|----|----|----|
-| TechZone Monotronics Firmware | MONOTRONICS Firmware | This file is the firmware for the Monotronics | <a href="../images/M/MonotronicsFirmwar.zip">.zip for use with arduino</a> | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Jan 16, 2011 |
+| TechZone Monotronics Firmware | MONOTRONICS Firmware | This file is the firmware for the Monotronics | .zip for use with arduino (file not saved) | <a href="User:kymberlyaandrus">--Tech Zone Communications</a> Jan 16, 2011 |
 |  |  |  |  |  |
 
 \
@@ -40,7 +40,7 @@ This spool is a great addition to the <a href="../pages/TechZoneHuxley.md">TechZ
 
 <img src="../images/T/TZHorizontalSpoolKitContents.jpg" alt="TZHorizontalSpoolKitContents.jpg" width="250"> The contents of the TechZone Horizontal Filament Spool kit<img src="../images/T/TZHorizontalSpool.jpg" alt="TZHorizontalSpool.jpg" width="250"> The Filament Spool when assembled.There are ten LaserCut pieces in the kit as well as a set of steel hardware. The picture at the left shows the LaserCut parts, all are labeled, except for the reinforcements. If you are missing anything from your kit when you unpack it you should contact TechZoneCommunications (if that is where you purchased your kit) and let them know which parts you still need. The Photo on the right shows the assembled spool, and the picture below it shows the contents of the hardware.
 
-Click on the images to see them larger. <img src="../images/T/TZHFilamentSpoolHardware.jpg" alt="TZHFilamentSpoolHardware.jpg" width="250"> The Hardware included in the kit\
+Click on the images to see them larger. (picture not saved: TZHFilamentSpoolHardware.jpg) The Hardware included in the kit\
 
 # Assembly
 

@@ -97,9 +97,9 @@ Assemble the cubic sliders:
 | 2 | Shaft 8mm. length 465mm | PSFJ8-465 |
 | 2 | Shaft 8mm. length 438mm | PSFJ8-438 |
 | 8 | GT2 20 tooth pulley (8mm bore) |  |
-| 8 | XY Shim | <a href="../images/X/XY_Shim.pdf">XY_Shim.pdf</a> |
+| 8 | XY Shim | XY_Shim.pdf (file not saved) |
 | 8 | 608ZZ Bearings | outer diameter: 22mm, inner: 8mm, thickness: 7mm |
-| 8 | Bearing housing | Aluminum or 3D printed: <a href="../images/B/Bearing_Housing.stl">Bearing Housing.stl</a> |
+| 8 | Bearing housing | Aluminum or 3D printed: Bearing Housing.stl (file not saved) |
 | 32 | M3x14 screw kit | fixes the bearing supports with the plates |
 
 XY Shafts

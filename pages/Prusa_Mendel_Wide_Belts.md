@@ -61,7 +61,7 @@ Additionally, if you have them, you can improve the belt geometry by adding a st
 
 <img src="../images/P/Prusa-y-with-wide-belts-and-standoffs.jpg" alt="Prusa-y-with-wide-belts-and-standoffs.jpg">
 
-<a href="../images/P/Prusa-y-with-wide-belts-and-standoffs-motor.jpg%E2%80%8E">Prusa-y-with-wide-belts-and-standoffs-motor.jpg‎</a>
+<a href="../images/P/Prusa-y-with-wide-belts-and-standoffs-motor.jpg">Prusa-y-with-wide-belts-and-standoffs-motor.jpg‎</a>
 
 ### X Axis
 

@@ -491,7 +491,7 @@ To bend the 4 threaded rods(thanks, Yoyo): 1) Draw two lines on legal paper 3" a
 </tr>
 <tr>
 <td><p>NEED PIC</p></td>
-<td><p><a href="../images/7/71622YAxisBeltClamp_BETA.stl%E2%80%8E">71622YAxisBeltClamp_BETA.stl‎</a></p></td>
+<td><p><a href="../images/7/71622YAxisBeltClamp_BETA.stl">71622YAxisBeltClamp_BETA.stl‎</a></p></td>
 <td><p>NEW printable and adjustable belt clamps for the H-1 AND H-1.1</p></td>
 <td></td>
 <td></td>

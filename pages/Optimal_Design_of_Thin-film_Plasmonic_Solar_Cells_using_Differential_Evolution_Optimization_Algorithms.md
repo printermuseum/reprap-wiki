@@ -2,7 +2,7 @@
 
 > From the RepRap wiki, <https://reprap.org/wiki/Optimal_Design_of_Thin-film_Plasmonic_Solar_Cells_using_Differential_Evolution_Optimization_Algorithms>, revision 184551 of 2019-01-26. Copy made from the public dump of June 2025. GNU Free Documentation License 1.2.
 
-<a href="../images/D/Desolar.jpg_%E2%80%8E">Desolar.jpg ‎</a>
+<a href="../images/D/Desolar.jpg_.jpg">Desolar.jpg ‎</a>
 
 ## Source
 

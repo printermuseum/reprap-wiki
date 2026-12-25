@@ -67,7 +67,7 @@ Las piezas pueden descargarse del sitio prusa3d.com, acá el link: [1](http://ht
 | [Placa RAMPS 1.4](http://reprap.org/wiki/RAMPS_1.4/es) | 1 | \- | \- | <img src="../images/R/RAMPS1-3_fin.JPG" alt="RAMPS1-3_fin.JPG" width="100"> |
 | [Controladores motores paso a paso (Pololu).](http://reprap.org/wiki/Pololu_stepper_driver_board) | 4 | \- | \- | <img src="../images/0/0J4575.1200.jpg" alt="0J4575.1200.jpg" width="100"> |
 | [Final de carrera(EndStop)](http://reprap.org/wiki/Mechanical_Endstop) | 3 | \- | \- | <img src="../images/E/EndStopMecanico.jpeg" alt="EndStopMecanico.jpeg" width="100"> |
-| Cable USB tipo B de 1.8 metros | 1 | \- | \- | <img src="../images/C/Cable_USB_tipo_B_1%2C8_metros.png" alt="Cable_USB_tipo_B_1,8_metros.png" width="100"> |
+| Cable USB tipo B de 1.8 metros | 1 | \- | \- | <img src="../images/C/Cable_USB_tipo_B_1,8_metros.png" alt="Cable_USB_tipo_B_1,8_metros.png" width="100"> |
 | Cable motor Nema 17 | 4 | \- | \- | <img src="../images/C/Cable_motor_Nema_17.png" alt="Cable_motor_Nema_17.png" width="100"> |
 | Cable final de carrera 40 cm | 2 | \- | \- | <img src="../images/C/Cable_para_final_de_carrera.png" alt="Cable_para_final_de_carrera.png" width="100"> |
 | Cable final de carrera 85 cm | 1 | \- | \- | <img src="../images/C/Cable_para_final_de_carrera.png" alt="Cable_para_final_de_carrera.png" width="100"> |

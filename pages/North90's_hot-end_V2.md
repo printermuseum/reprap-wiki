@@ -63,11 +63,11 @@ Drill the tip out to 3.5mm, up to 2-3mm from the end.
 
 Manually drill a injection needle through the tip (21.5GA or 22GA works). If the needle slides through the hole (small needle): cut the base of the needle and slide it through the welding tip form the top.
 
-<a href="../images/N/North9o_he_v2_drill_needle.jpg%E2%80%8E">North9o_he_v2_drill_needle.jpg‎</a>
+<a href="../images/N/North9o_he_v2_drill_needle.jpg">North9o_he_v2_drill_needle.jpg‎</a>
 
 Cut the base of the needle with a dremel with cut-off disk, pull the needle all the way down. (check if you made a clean cut and the needle is still hollow)
 
-<a href="../images/N/North90_he_v2_pull_needle.jpg%E2%80%8E">North90_he_v2_pull_needle.jpg‎</a>
+<a href="../images/N/North90_he_v2_pull_needle.jpg">North90_he_v2_pull_needle.jpg‎</a>
 
 Cut the sharp end of the needle (dremel cut-off disk), and put the welding tip in the drill. Use a file to sharpen the welding tip. If your needle is small and loose in the welding tip: hammer all around on the tip of the welding tip, it might take a while but you'll tighten the hole and seal the needle in. Alternatively you can clamp the tip of the welding tip in a vice, turn it around a few times and make sure the needle is fixed. If you work carefully, you'll only damage the part of the tip that is sharpened with a file anyhow.
 
@@ -101,15 +101,15 @@ Crimp the insulator at 3 or 4 spots to securely fasten it to the nozzle.
 
 Now cut off the stainless steel tube at the length you want it (guideline: choose \>40mm for 5mm inside diameter, and \>20mm for 5.84 inside diameter). Flare the end of the tube with a large drill-bit. (flaring makes the insulator easier to mount to the heatsink/baseplate, because it can't fall through).
 
-<a href="../images/N/North90_he_v2_flare_insulator.jpg%E2%80%8E">North90_he_v2_flare_insulator.jpg‎</a>
+<a href="../images/N/North90_he_v2_flare_insulator.jpg">North90_he_v2_flare_insulator.jpg‎</a>
 
 Now take the cutting wheel out of the tube-cutter, replace it with a normal steel washer. Insert the PTFE tube. Make certain the the end of the ptfe tube that is touching the nozzle is cut of straight. If it isn't straight, plastic will flow in between making switching colors of filament take longer. When the PTFE is in place, crimp the tube at 1-3 spots with the modified washer-tube-cutter.
 
-<a href="../images/N/North90_he_v2_crimp_insulator.jpg%E2%80%8E">North90_he_v2_crimp_insulator.jpg‎</a>
+<a href="../images/N/North90_he_v2_crimp_insulator.jpg">North90_he_v2_crimp_insulator.jpg‎</a>
 
 The finished insulator+nozzle. The crimps in the insulator keep the PTFE liner firmly in place. Drill the insulator out to 3.5mm (it has to be larger than the filament because the filament swells when it heats up).
 
-<a href="../images/N/North90_he_v2_crimp_insulator2.jpg%E2%80%8E">North90_he_v2_crimp_insulator2.jpg‎</a>
+<a href="../images/N/North90_he_v2_crimp_insulator2.jpg">North90_he_v2_crimp_insulator2.jpg‎</a>
 
 ## Mounting the insulator to the heatsink/baseplate
 

@@ -60,7 +60,7 @@ Click picture for larger versions. Link to [pdf version on GitHub](https://githu
 
 It is meant to be fairly easy to decide how to power different sections of the board. The main power supply can be either 12V or 24V (or anything in between).
 
-<img src="../images/R/RAMPS1.7_12V%2B5V-rails.jpg" alt="RAMPS1.7_12V+5V-rails.jpg" width="400">\
+<img src="../images/R/RAMPS1.7_12V+5V-rails.jpg" alt="RAMPS1.7_12V+5V-rails.jpg" width="400">\
 Click picture for larger versions. Link to [pdf version on GitHub](https://github.com/MrAlvin/RAMPS_1.7/blob/master/Schematics/pdf/RAMPS_1.7_12V%2B5V_rails.pdf)
 
 ### 12V, 8V & 5V on-board power

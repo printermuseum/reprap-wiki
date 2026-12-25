@@ -135,11 +135,11 @@ Columbus/Workbook
   
 Design work is progressively advancing. The latest design, COL-TEST-104-0, adds more detail to the X/Y gantry that was proposed in the COL-TEST-103. A method has been devised that allows a single stepper motor to drive both axial belts. This method currently relies on a drive shaft coupled with a gear train to simultaneous transfer moments (torque) from the stepper motor. See the views below.
 
-- <img src="../images/C/COL-TEST-104-0%2C_TRI.png" alt="COL-TEST-104-0,_TRI.png" width="240"> COL-TEST-104 Trimetric View.
-- <img src="../images/C/COL-TEST-104-0%2C_TRI%2C_SR.png" alt="COL-TEST-104-0,_TRI,_SR.png" width="240"> COL-TEST-104 Trimetric View, some components removed for clarity.
-- <img src="../images/C/COL-TEST-104-0%2C_FRONT%2C_SR.png" alt="COL-TEST-104-0,_FRONT,_SR.png" width="240"> COL-TEST-104 Front View, some components removed for clarity.
-- <img src="../images/C/COL-TEST-104-0%2C_DETAIL_1.png" alt="COL-TEST-104-0,_DETAIL_1.png" width="240"> COL-TEST-104 Belt Drive detail, NEMA 17 stepper motor shown.
-- <img src="../images/C/COL-TEST-104-0%2C_TOP.png" alt="COL-TEST-104-0,_TOP.png" width="240"> COL-TEST-104 Top View.
+- <img src="../images/C/COL-TEST-104-0,_TRI.png" alt="COL-TEST-104-0,_TRI.png" width="240"> COL-TEST-104 Trimetric View.
+- <img src="../images/C/COL-TEST-104-0,_TRI,_SR.png" alt="COL-TEST-104-0,_TRI,_SR.png" width="240"> COL-TEST-104 Trimetric View, some components removed for clarity.
+- <img src="../images/C/COL-TEST-104-0,_FRONT,_SR.png" alt="COL-TEST-104-0,_FRONT,_SR.png" width="240"> COL-TEST-104 Front View, some components removed for clarity.
+- <img src="../images/C/COL-TEST-104-0,_DETAIL_1.png" alt="COL-TEST-104-0,_DETAIL_1.png" width="240"> COL-TEST-104 Belt Drive detail, NEMA 17 stepper motor shown.
+- <img src="../images/C/COL-TEST-104-0,_TOP.png" alt="COL-TEST-104-0,_TOP.png" width="240"> COL-TEST-104 Top View.
 
 This method uses NEMA 17 stepper motors, specifically Lin Engineering's [4018M-04](http://www.linengineering.com/line/contents/stepmotors/4018.aspx) which can be found relatively inexpensive at [Alltronics](http://www.alltronics.com/cgi-bin/category/55). A simpler method is envisioned that replaces the gantry support rods with threaded rod. This slows down the gantry a little and could make it more accurate, but more importantly cheaper to build. Such a method will be evaluated in the COL-TEST-105 design. Note that the features that look like \# signs in the above views are future attachment locations for heated print bed components.
 

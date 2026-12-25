@@ -169,7 +169,7 @@ by <a href="User:Triffid_hunter">Triffid Hunter</a>
 
 Complete electronics consisting of 2 stackable boards, RapatanShield_base_board_V1.0 on top of Arduino_Mega_Board. (see link for further details)
 
-<a href="../images/R/Rapatan_shield_base_board_V1.0.png%E2%80%8E">Rapatan_shield_base_board_V1.0.png‎</a>
+<a href="../images/R/Rapatan_shield_base_board_V1.0.png">Rapatan_shield_base_board_V1.0.png‎</a>
 
 Base board provides ; 4 steppers control , 3 opto end stops, 2 heaters (Heater bed 10A, & Extruder Heater 3A) and 2 Thermistors for temperature control. The board is now fully tested and working but I am awaiting firmware update so heater bed control is fully automatic.
 

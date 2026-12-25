@@ -209,7 +209,7 @@ Summary: As the old thermistor was discontinued, the Semitec thermistor was subs
 
 Summary: Uses a heater cartridge and two thermistors. If the firmware (Marlin) is properly configured, and the thermistors are not reporting the same temperature, the firmware will turn off the heater cartridge.
 
-<img src="../images/J/Jhn_mk6b.jpg" alt="Jhn_mk6b.jpg" width="150">
+(picture not saved: Jhn mk6b.jpg)
 
 |  |  |  |  |
 |----|----|----|----|
@@ -228,7 +228,7 @@ Summary: Uses a heater cartridge and two thermistors. If the firmware (Marlin) i
 
 Summary: New nozzle holder design.
 
-<img src="../images/J/Jhn_mk6b.jpg" alt="Jhn_mk6b.jpg" width="150">
+(picture not saved: Jhn mk6b.jpg)
 
 |  |  |  |  |
 |----|----|----|----|
@@ -247,7 +247,7 @@ Summary: New nozzle holder design.
 
 Summary: New brass nozzle with axial thermistor and heater cartridge set-screws.
 
-<img src="../images/J/Jhn_mk8.jpg" alt="Jhn_mk8.jpg" width="150">
+(picture not saved: Jhn mk8.jpg)
 
 |  |  |  |  |
 |----|----|----|----|

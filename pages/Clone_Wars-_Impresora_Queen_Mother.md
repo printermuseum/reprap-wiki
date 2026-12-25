@@ -42,7 +42,7 @@ Sjædric Moreno
 
 - Parece mentira pero imprime todas las piezas que le pido, y sin quejarse!! jajaja :)
 
-<img src="../images/P/Prusita1.jpg" alt="Prusita1.jpg" width="300"> <img src="../images/W/Wq.jpg" alt="wq.jpg" width="300"> <img src="../images/W/Wqq.jpg" alt="wqq.jpg" width="300"> <img src="../images/W/Wqqq.jpg" alt="wqqq.jpg" width="300"> <img src="../images/W/Wqqqq.jpg" alt="wqqqq.jpg" width="300"> <img src="../images/W/Wqqqqq.jpg" alt="wqqqqq.jpg" width="300"> <img src="../images/W/Wqqqqqq.jpg" alt="wqqqqqq.jpg" width="300">
+<img src="../images/P/Prusita1.jpg" alt="Prusita1.jpg" width="300"> (picture not saved: Wq.jpg) (picture not saved: Wqq.jpg) (picture not saved: Wqqq.jpg) (picture not saved: Wqqqq.jpg) (picture not saved: Wqqqqq.jpg) (picture not saved: Wqqqqqq.jpg)
 
 ## Vídeos
 

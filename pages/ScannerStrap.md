@@ -156,7 +156,7 @@ Mounting of the heating plate on plywood working surface and covered with glass 
 
 Addition of PrintrBoard and Power Supply
 
-- <a href="../images/P/PrintrBoard.jpg_%E2%80%8E">PrintrBoard wired up</a> · <img src="../images/F/Full_hookup.jpg" alt="Full hookup.jpg" width="400"> Full System Hooked up
+- <a href="../images/P/PrintrBoard.jpg_.jpg">PrintrBoard wired up</a> · <img src="../images/F/Full_hookup.jpg" alt="Full hookup.jpg" width="400"> Full System Hooked up
 
 ---
 

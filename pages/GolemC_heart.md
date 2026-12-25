@@ -10,7 +10,7 @@
 
 openSCAD SOURCE RELEASED under GPL - <a href="../images/Y/YegahC_rel_20121223.scad">YegahC_rel_20121223.scad</a>
 
-kickstart to custom gears CAUTION! verify diameters! <a href="../images/Y/YegahC_xmasgears.tar.gz%E2%80%8E">YegahC_xmasgears.tar.gz‎</a>
+kickstart to custom gears CAUTION! verify diameters! <a href="../images/Y/YegahC_xmasgears.tar.gz">YegahC_xmasgears.tar.gz‎</a>
 
 and 33mm should work with old stl <a href="../images/Y/YegahC_33mm.tar.gz">YegahC_33mm.tar.gz</a>
 

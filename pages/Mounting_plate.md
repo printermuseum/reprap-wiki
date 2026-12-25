@@ -15,7 +15,7 @@
 
 ## Blueprint
 
-<img src="../images/M/Mounting_plate_v2.bmp" alt="Mounting_plate_v2.bmp" width="600">
+<img src="../images/M/Mounting_plate_v2.bmp.png" alt="Mounting_plate_v2.bmp" width="600">
 
 This is compatible with "Groovemount" hotends.
 

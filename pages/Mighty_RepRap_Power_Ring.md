@@ -12,9 +12,9 @@ None - the ring is just one piece.
 
 ## Files
 
-<a href="../images/R/Reprap_ring.stl%E2%80%8E">Reprap_ring.stl‎</a> - STL File for 20mm signet ring
+<a href="../images/R/Reprap_ring.stl">Reprap_ring.stl‎</a> - STL File for 20mm signet ring
 
-<a href="../images/R/Reprap_ring.aoi%E2%80%8E">Reprap_ring.aoi‎</a> - AoI Source file for 20mm signet ring
+<a href="../images/R/Reprap_ring.aoi">Reprap_ring.aoi‎</a> - AoI Source file for 20mm signet ring
 
 ---
 

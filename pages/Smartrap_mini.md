@@ -76,7 +76,7 @@ For Z-Rods, the current recommended length is 250mm.
 - <img src="../images/0/045_1.png" alt="045_1.png" width="240"> Update v0.4.5: new LM8 holders! The integrated ones broke to easily (due to the printing orientation). Now it's a separated part that's easier to print and more stable!
 - <img src="../images/0/045_2.png" alt="045_2.png" width="240"> Everything put together
 - <img src="../images/0/045_3.png" alt="045_3.png" width="240"> The plate_Base is smaller. Extruder was turned 180 degrees
-- <img src="../images/0/045_4.png" alt="045_4.png" width="240"> Shorter plate_x, LM8 holders and new screw on Z axis for bed leveling
+- (picture not saved: 045 4.png) Shorter plate_x, LM8 holders and new screw on Z axis for bed leveling
 - <img src="../images/6/690.jpg" alt="690.jpg" width="240"> New v0.4 updated. LM8 holders were too low and tight. Now it works great out of the box
 - <img src="../images/S/Smartrap04assembled.jpg" alt="smartrap04assembled.jpg" width="240"> A better picture of this version
 - <img src="../images/V/V04final.png" alt="v04final.png" width="240"> v0.4! No more plate_X_bottom. Only 8 printed parts now :)

@@ -42,9 +42,9 @@ These photos show details of several different systems under test. Description o
 - <img src="../images/M/My_Parts_3.jpg" alt="My_Parts_3.jpg" width="240"> My Parts 3
 - <img src="../images/M/My_Parts_5.jpg" alt="My_Parts_5.jpg" width="240"> My Parts 5
 - <img src="../images/S/Solid_Ink_Droplets_04-22-2013_A.jpg" alt="Solid_Ink_Droplets_04-22-2013_A.jpg" width="240"> Solid Ink Droplets 04-22-2013 A
-- <img src="../images/I/Internal_Chamber-02.bmp" alt="Internal_Chamber-02.bmp" width="240"> Internal Chamber-02
-- <img src="../images/A/A014_-_20130426_120558.bmp" alt="A014_-_20130426_120558.bmp" width="240"> A014 - 20130426 120558
-- <img src="../images/A/A017_-_20130429_161406.bmp" alt="A017_-_20130429_161406.bmp" width="240"> A017 - 20130429 161406
+- <img src="../images/I/Internal_Chamber-02.bmp.png" alt="Internal_Chamber-02.bmp" width="240"> Internal Chamber-02
+- <img src="../images/A/A014_-_20130426_120558.bmp.png" alt="A014_-_20130426_120558.bmp" width="240"> A014 - 20130426 120558
+- <img src="../images/A/A017_-_20130429_161406.bmp.png" alt="A017_-_20130429_161406.bmp" width="240"> A017 - 20130429 161406
 - <img src="../images/I/Image1.jpg" alt="Image1.jpg" width="240"> Image1
 - <img src="../images/I/Image2.jpg" alt="Image2.jpg" width="240"> Image2
 - <img src="../images/I/Image5.jpg" alt="Image5.jpg" width="240"> Image5
